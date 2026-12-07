@@ -8325,6 +8325,10 @@ the home count 578 → 666, runs counted in full):**
 37. 2:127, 41:35, 20:112, 23:101, 36:80, 49:1, 8:61, 47:36 (all already
     pointed at; Monday fill 7 December 2026; Quran only. Return links
     added in 41:34, 47:35, 8:60). Home 874.
+38. 23:102, 39:6, 21:33, 16:37, 28:82, 8:4, 25:3, 2:129 (all already
+    pointed at; Monday fill 7 December 2026; Quran only. Return links
+    added in 62:2, 28:83, 22:73, 28:56 — the last two were caught by
+    check-counts as ONE-WAY and the set was reset and rerun). Home 882.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

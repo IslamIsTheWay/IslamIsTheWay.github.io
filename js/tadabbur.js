@@ -3026,6 +3026,33 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:127), read with 2:128",
         refAr: "سورة البقرة، الآية ١٢٧، مع الآية ١٢٨",
         strength: "quran"
+      },
+      {
+        n: 129,
+        ar: "رَبَّنَا وَٱبۡعَثۡ فِيهِمۡ رَسُولٗا مِّنۡهُمۡ يَتۡلُواْ عَلَيۡهِمۡ ءَايَٰتِكَ وَيُعَلِّمُهُمُ ٱلۡكِتَٰبَ وَٱلۡحِكۡمَةَ وَيُزَكِّيهِمۡۖ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+        why: "Our Lord, and send among them a messenger from themselves who will recite to them Your verses and teach them the Book and wisdom and purify them. Indeed, You are the Almighty, the Wise. It is the last part of the prayer of Ibrahim and Isma'il as they built the House (2:127-128).\n\nThey asked for four things in one messenger: reciting the verses, teaching the Book, teaching wisdom, and purifying the people.\n\nThe prayer was answered in the Prophet ﷺ. Al-Jumu'ah describes him with the same four: it is He who sent among the unlettered a messenger from themselves, reciting to them His verses, purifying them, and teaching them the Book and wisdom (62:2).",
+        whyAr: "﴿رَبَّنَا وَٱبۡعَثۡ فِيهِمۡ رَسُولٗا مِّنۡهُمۡ يَتۡلُواْ عَلَيۡهِمۡ ءَايَٰتِكَ وَيُعَلِّمُهُمُ ٱلۡكِتَٰبَ وَٱلۡحِكۡمَةَ وَيُزَكِّيهِمۡۖ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾. وهي آخرُ دعاء إبراهيم وإسماعيل وهما يبنيان البيت.\n\nسألا أربعةَ أمورٍ في رسولٍ واحد: أن يتلو الآيات، ويعلّم الكتاب، ويعلّم الحكمة، ويزكّي الناس.\n\nوأُجيب الدعاءُ بالنبيّ ﷺ. والجمعةُ تصفه بالأربعة نفسها: ﴿هُوَ ٱلَّذِي بَعَثَ فِي ٱلۡأُمِّيِّـۧنَ رَسُولٗا مِّنۡهُمۡ يَتۡلُواْ عَلَيۡهِمۡ ءَايَٰتِهِۦ وَيُزَكِّيهِمۡ وَيُعَلِّمُهُمُ ٱلۡكِتَٰبَ وَٱلۡحِكۡمَةَ﴾.",
+        plain: "The last part of the prayer of Ibrahim and Isma'il as they built the House: one messenger who would recite the verses, teach the Book and wisdom, and purify the people. It was answered in the Prophet ﷺ — Al-Jumu'ah describes him with the same four (62:2).",
+        plainAr: "آخرُ دعاء إبراهيم وإسماعيل وهما يبنيان البيت: رسولٌ واحد يتلو الآيات، ويعلّم الكتابَ والحكمة، ويزكّي الناس. وأُجيب الدعاءُ بالنبيّ ﷺ، والجمعةُ تصفه بالأمور الأربعة نفسها.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:127)",
+            ar: "وَإِذۡ يَرۡفَعُ إِبۡرَٰهِـۧمُ ٱلۡقَوَاعِدَ مِنَ ٱلۡبَيۡتِ وَإِسۡمَٰعِيلُ رَبَّنَا تَقَبَّلۡ مِنَّآۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلۡعَلِيمُ",
+            en: "And [mention] when Abraham was raising the foundations of the House and [with him] Ishmael, [saying], \"Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing.",
+            how: "The start of the same prayer: our Lord, accept from us.",
+            howAr: "وأوّلُ الدعاء نفسه: ﴿رَبَّنَا تَقَبَّلۡ مِنَّآۖ﴾."
+          },
+          {
+            ref: "Surah Al-Jumu'ah (62:2)",
+            ar: "هُوَ ٱلَّذِي بَعَثَ فِي ٱلۡأُمِّيِّـۧنَ رَسُولٗا مِّنۡهُمۡ يَتۡلُواْ عَلَيۡهِمۡ ءَايَٰتِهِۦ وَيُزَكِّيهِمۡ وَيُعَلِّمُهُمُ ٱلۡكِتَٰبَ وَٱلۡحِكۡمَةَ وَإِن كَانُواْ مِن قَبۡلُ لَفِي ضَلَٰلٖ مُّبِينٖ",
+            en: "It is He who has sent among the unlettered a Messenger from themselves reciting to them His verses and purifying them and teaching them the Book and wisdom - although they were before in clear error -",
+            how: "Al-Jumu'ah shows the prayer answered, with the same four: reciting, purifying, teaching the Book and wisdom.",
+            howAr: "والجمعةُ تُريك الدعاءَ مجابًا بالأمور الأربعة نفسها: ﴿هُوَ ٱلَّذِي بَعَثَ فِي ٱلۡأُمِّيِّـۧنَ رَسُولٗا مِّنۡهُمۡ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:129), read with 2:127-128 and Al-Jumu'ah (62:2)",
+        refAr: "سورة البقرة، الآية ١٢٩، مع الآيتين ١٢٧ و١٢٨ وسورة الجمعة ٢",
+        strength: "quran"
       }
     ]
   },
@@ -4271,6 +4298,33 @@ const TADABBUR = {
         ref: "Surah Al-Anbiya (21:58), read with 21:57-63 and Ibrahim (14:35)",
         refAr: "سورة الأنبياء، الآية ٥٨، مع الآيات ٥٧–٦٣ وسورة إبراهيم ٣٥",
         strength: "quran"
+      },
+      {
+        n: 33,
+        ar: "وَهُوَ ٱلَّذِي خَلَقَ ٱلَّيۡلَ وَٱلنَّهَارَ وَٱلشَّمۡسَ وَٱلۡقَمَرَۖ كُلّٞ فِي فَلَكٖ يَسۡبَحُونَ",
+        why: "And it is He who created the night and the day, and the sun and the moon — each swimming in an orbit. The verse before called the sky a protected ceiling (21:32); this one names what moves within it.\n\nEvery one of them 'swims', and each in its own orbit. Ya-Sin uses the same words: it is not for the sun to overtake the moon, nor does the night outstrip the day — each swims in an orbit (36:40).\n\nThe order that never breaks is itself the sign: things that run so exactly are run by Someone.",
+        whyAr: "﴿وَهُوَ ٱلَّذِي خَلَقَ ٱلَّيۡلَ وَٱلنَّهَارَ وَٱلشَّمۡسَ وَٱلۡقَمَرَۖ كُلّٞ فِي فَلَكٖ يَسۡبَحُونَ﴾. والآيةُ التي قبلها وصفت السماءَ بأنّها سقفٌ مصون، وهذه تذكر ما يتحرّك فيها.\n\nفكلٌّ منها يسبح، وكلٌّ في مداره. ويسُ تستعمل الكلماتِ نفسها: ﴿لَا ٱلشَّمۡسُ يَنۢبَغِي لَهَآ أَن تُدۡرِكَ ٱلۡقَمَرَ وَلَا ٱلَّيۡلُ سَابِقُ ٱلنَّهَارِۚ وَكُلّٞ فِي فَلَكٖ يَسۡبَحُونَ﴾.\n\nفالنظامُ الذي لا ينكسر هو نفسُه الآية: أشياءُ تجري بهذه الدقّة يُجريها أحد.",
+        plain: "After the sky as a protected ceiling (21:32), the verse names what moves within it: night and day, sun and moon, each swimming in its own orbit. Ya-Sin uses the same words (36:40). The order that never breaks is itself the sign: things that run so exactly are run by Someone.",
+        plainAr: "بعد وصف السماء بأنّها سقفٌ مصون، تذكر الآيةُ ما يتحرّك فيها من أوقاتٍ وأجرام، كلٌّ يسبح في مداره. ويسُ تستعمل الكلماتِ نفسها. فالنظامُ الذي لا ينكسر هو الآية: ما يجري بهذه الدقّة يُجريه أحد.",
+        links: [
+          {
+            ref: "Surah Al-Anbiya (21:32)",
+            ar: "وَجَعَلۡنَا ٱلسَّمَآءَ سَقۡفٗا مَّحۡفُوظٗاۖ وَهُمۡ عَنۡ ءَايَٰتِهَا مُعۡرِضُونَ",
+            en: "And We made the sky a protected ceiling, but they, from its signs, are turning away.",
+            how: "The verse before calls the sky a protected ceiling.",
+            howAr: "والآيةُ التي قبلها تصف السماءَ: ﴿وَجَعَلۡنَا ٱلسَّمَآءَ سَقۡفٗا مَّحۡفُوظٗاۖ﴾."
+          },
+          {
+            ref: "Surah Ya-Sin (36:40)",
+            ar: "لَا ٱلشَّمۡسُ يَنۢبَغِي لَهَآ أَن تُدۡرِكَ ٱلۡقَمَرَ وَلَا ٱلَّيۡلُ سَابِقُ ٱلنَّهَارِۚ وَكُلّٞ فِي فَلَكٖ يَسۡبَحُونَ",
+            en: "It is not allowable for the sun to reach the moon, nor does the night overtake the day, but each, in an orbit, is swimming.",
+            how: "Ya-Sin uses the same words: the sun does not overtake the moon — each swims in an orbit.",
+            howAr: "ويسُ تستعمل الكلماتِ نفسها: ﴿لَا ٱلشَّمۡسُ يَنۢبَغِي لَهَآ أَن تُدۡرِكَ ٱلۡقَمَرَ﴾."
+          }
+        ],
+        ref: "Surah Al-Anbiya (21:33), read with 21:32 and Ya-Sin (36:40)",
+        refAr: "سورة الأنبياء، الآية ٣٣، مع الآية ٣٢ وسورة يس ٤٠",
+        strength: "quran"
       }
     ]
   },
@@ -4402,6 +4456,13 @@ const TADABBUR = {
             en: "Then is He who creates like one who does not create? So will you not be reminded?",
             how: "An-Nahl puts the whole argument in one question: is the One who creates like one who does not create?",
             howAr: "النحلُ تضع الحجّةَ كلَّها في سؤال: ﴿أَفَمَن يَخۡلُقُ كَمَن لَّا يَخۡلُقُۚ أَفَلَا تَذَكَّرُونَ﴾؟"
+          },
+          {
+            ref: "Surah Al-Furqan (25:3)",
+            ar: "وَٱتَّخَذُواْ مِن دُونِهِۦٓ ءَالِهَةٗ لَّا يَخۡلُقُونَ شَيۡـٔٗا وَهُمۡ يُخۡلَقُونَ وَلَا يَمۡلِكُونَ لِأَنفُسِهِمۡ ضَرّٗا وَلَا نَفۡعٗا وَلَا يَمۡلِكُونَ مَوۡتٗا وَلَا حَيَوٰةٗ وَلَا نُشُورٗا",
+            en: "But they have taken besides Him gods which create nothing, while they are created, and possess not for themselves any harm or benefit and possess not [power to cause] death or life or resurrection.",
+            how: "Al-Furqan describes the same false gods point for point: they create nothing, while they themselves are created.",
+            howAr: "والفرقانُ تصف الآلهةَ نفسها نقطةً بنقطة: ﴿لَّا يَخۡلُقُونَ شَيۡـٔٗا وَهُمۡ يُخۡلَقُونَ﴾."
           }
         ],
         ref: "Surah Al-Hajj (22:73), read with 22:74 and Al-Baqarah (2:26)",
@@ -4706,6 +4767,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Mu'minun (23:101), read with 23:100-103 and 'Abasa (80:34-36)",
         refAr: "سورة المؤمنون، الآية ١٠١، مع الآيات ١٠٠–١٠٣ وسورة عبس ٣٤–٣٦",
+        strength: "quran"
+      },
+      {
+        n: 102,
+        ar: "فَمَن ثَقُلَتۡ مَوَٰزِينُهُۥ فَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+        why: "And those whose scales are heavy — it is they who are the successful. After the Horn, when family ties no longer count (23:101), only one thing is weighed: deeds.\n\nThe next verse gives the other side: those whose scales are light have lost themselves, abiding in Hell (23:103). Al-A'raf says the same: the weighing that Day is the truth (7:8).\n\nSo the question that decides everything is not whose son a person was, but what he placed in his own scale.",
+        whyAr: "﴿فَمَن ثَقُلَتۡ مَوَٰزِينُهُۥ فَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ﴾. فبعد النفخ في الصور، حين لا تُحسب الأنساب، لا يُوزن إلا العمل.\n\nوالآيةُ التالية تذكر الجانبَ الآخر: ﴿وَمَنۡ خَفَّتۡ مَوَٰزِينُهُۥ فَأُوْلَٰٓئِكَ ٱلَّذِينَ خَسِرُوٓاْ أَنفُسَهُمۡ﴾. والأعرافُ تقول ذلك: ﴿وَٱلۡوَزۡنُ يَوۡمَئِذٍ ٱلۡحَقُّۚ﴾.\n\nفالسؤالُ الذي يحسم كلَّ شيء ليس عن نسب الإنسان، بل عمّا وضعه هو في ميزانه.",
+        plain: "After the Horn, when family ties no longer count (23:101), only deeds are weighed: heavy scales are success, light scales are loss (23:103). The question that decides everything is not whose son a person was, but what he placed in his own scale.",
+        plainAr: "بعد النفخ في الصور، حين لا تُحسب الأنساب، لا يُوزن إلا العمل: فثقلُ الميزان فلاح، وخفّتُه خسارة. فالسؤالُ الحاسم ليس عن نسب الإنسان، بل عمّا وضعه في ميزانه.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:101)",
+            ar: "فَإِذَا نُفِخَ فِي ٱلصُّورِ فَلَآ أَنسَابَ بَيۡنَهُمۡ يَوۡمَئِذٖ وَلَا يَتَسَآءَلُونَ",
+            en: "So when the Horn is blown, no relationship will there be among them that Day, nor will they ask about one another.",
+            how: "The verse before: when the Horn is blown, there will be no lineage among them.",
+            howAr: "والآيةُ التي قبلها: ﴿فَإِذَا نُفِخَ فِي ٱلصُّورِ فَلَآ أَنسَابَ بَيۡنَهُمۡ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:103)",
+            ar: "وَمَنۡ خَفَّتۡ مَوَٰزِينُهُۥ فَأُوْلَٰٓئِكَ ٱلَّذِينَ خَسِرُوٓاْ أَنفُسَهُمۡ فِي جَهَنَّمَ خَٰلِدُونَ",
+            en: "But those whose scales are light - those are the ones who have lost their souls, [being] in Hell, abiding eternally.",
+            how: "The next verse gives the other side: those whose scales are light have lost themselves.",
+            howAr: "والآيةُ التالية تذكر الجانبَ الآخر: ﴿وَمَنۡ خَفَّتۡ مَوَٰزِينُهُۥ فَأُوْلَٰٓئِكَ ٱلَّذِينَ خَسِرُوٓاْ أَنفُسَهُمۡ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:102), read with 23:101-103 and Al-A'raf (7:8)",
+        refAr: "سورة المؤمنون، الآية ١٠٢، مع الآيات ١٠١–١٠٣ وسورة الأعراف ٨",
         strength: "quran"
       }
     ]
@@ -5155,6 +5243,33 @@ const TADABBUR = {
         ref: "Surah Al-Furqan (25:2), read with 25:1-3 and Al-Qamar (54:49)",
         refAr: "سورة الفرقان، الآية ٢، مع الآيات ١–٣ وسورة القمر ٤٩",
         strength: "quran"
+      },
+      {
+        n: 3,
+        ar: "وَٱتَّخَذُواْ مِن دُونِهِۦٓ ءَالِهَةٗ لَّا يَخۡلُقُونَ شَيۡـٔٗا وَهُمۡ يُخۡلَقُونَ وَلَا يَمۡلِكُونَ لِأَنفُسِهِمۡ ضَرّٗا وَلَا نَفۡعٗا وَلَا يَمۡلِكُونَ مَوۡتٗا وَلَا حَيَوٰةٗ وَلَا نُشُورٗا",
+        why: "Yet they have taken besides Him gods that create nothing while they themselves are created, and possess for themselves neither harm nor benefit, and possess neither death nor life nor resurrection.\n\nThe verse before described the true God: His is the dominion, He has no son or partner, and He created everything and measured it exactly (25:2). This verse describes what was taken in His place, point for point: they create nothing, they were created, and they control nothing — not even for themselves.\n\nAl-Hajj makes the same argument with a fly: they could not create a fly even if they all gathered for it (22:73).",
+        whyAr: "﴿وَٱتَّخَذُواْ مِن دُونِهِۦٓ ءَالِهَةٗ لَّا يَخۡلُقُونَ شَيۡـٔٗا وَهُمۡ يُخۡلَقُونَ وَلَا يَمۡلِكُونَ لِأَنفُسِهِمۡ ضَرّٗا وَلَا نَفۡعٗا وَلَا يَمۡلِكُونَ مَوۡتٗا وَلَا حَيَوٰةٗ وَلَا نُشُورٗا﴾.\n\nوالآيةُ التي قبلها وصفت الإلهَ الحقّ: له الملك، ولا ولدَ له ولا شريك، وكلُّ مخلوقٍ عنده بمقدار. وهذه تصف ما اتُّخذ مكانه، نقطةً بنقطة: لا يخلق شيئًا، وهو مخلوق، ولا يملك شيئًا، حتى لنفسه.\n\nوالحجُّ تذكر الحجّةَ نفسها بالذباب: ﴿لَن يَخۡلُقُواْ ذُبَابٗا وَلَوِ ٱجۡتَمَعُواْ لَهُۥۖ﴾.",
+        plain: "The verse before described the true God (25:2); this one describes, point for point, what was taken in His place: it creates nothing, it was itself created, and it controls nothing — not harm or benefit, not death, life or resurrection, not even for itself. Al-Hajj makes the same argument with a fly (22:73).",
+        plainAr: "الآيةُ التي قبلها وصفت الإلهَ الحقّ، وهذه تصف ما اتُّخذ مكانه نقطةً بنقطة. فهو لا يخلق، وهو مخلوق، وعاجزٌ عن الأذى والنفع والإحياء والإماتة، حتى لنفسه. والحجُّ تذكر الحجّةَ نفسها بالذباب.",
+        links: [
+          {
+            ref: "Surah Al-Furqan (25:2)",
+            ar: "ٱلَّذِي لَهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَلَمۡ يَتَّخِذۡ وَلَدٗا وَلَمۡ يَكُن لَّهُۥ شَرِيكٞ فِي ٱلۡمُلۡكِ وَخَلَقَ كُلَّ شَيۡءٖ فَقَدَّرَهُۥ تَقۡدِيرٗا",
+            en: "He to whom belongs the dominion of the heavens and the earth and who has not taken a son and has not had a partner in dominion and has created each thing and determined it with [precise] determination.",
+            how: "The verse before describes the true God: He created everything and determined it with precise measure.",
+            howAr: "والآيةُ التي قبلها تصف الإلهَ الحقّ: ﴿وَخَلَقَ كُلَّ شَيۡءٖ فَقَدَّرَهُۥ تَقۡدِيرٗا﴾."
+          },
+          {
+            ref: "Surah Al-Hajj (22:73)",
+            ar: "يَٰٓأَيُّهَا ٱلنَّاسُ ضُرِبَ مَثَلٞ فَٱسۡتَمِعُواْ لَهُۥٓۚ إِنَّ ٱلَّذِينَ تَدۡعُونَ مِن دُونِ ٱللَّهِ لَن يَخۡلُقُواْ ذُبَابٗا وَلَوِ ٱجۡتَمَعُواْ لَهُۥۖ وَإِن يَسۡلُبۡهُمُ ٱلذُّبَابُ شَيۡـٔٗا لَّا يَسۡتَنقِذُوهُ مِنۡهُۚ ضَعُفَ ٱلطَّالِبُ وَٱلۡمَطۡلُوبُ",
+            en: "O people, an example is presented, so listen to it. Indeed, those you invoke besides Allah will never create [as much as] a fly, even if they gathered together for that purpose. And if the fly should steal away from them a [tiny] thing, they could not recover it from him. Weak are the pursuer and pursued.",
+            how: "Al-Hajj makes the same argument: they could not create a fly even if they all gathered for it.",
+            howAr: "والحجُّ تذكر الحجّةَ نفسها: ﴿لَن يَخۡلُقُواْ ذُبَابٗا وَلَوِ ٱجۡتَمَعُواْ لَهُۥۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Furqan (25:3), read with 25:2 and Al-Hajj (22:73)",
+        refAr: "سورة الفرقان، الآية ٣، مع الآية ٢ وسورة الحجّ ٧٣",
+        strength: "quran"
       }
     ]
   },
@@ -5472,7 +5587,14 @@ const TADABBUR = {
           en: "“Not upon you, [O Muhammad], is [responsibility for] their guidance, but Allah guides whom He wills. And whatever good you [believers] spend is for yourselves, and you do not spend except seeking the countenance of Allah. And whatever you spend of good - it will be fully repaid to you, and you will not be wronged.”",
           how: "The same relief given in a different setting: “Not upon you is their guidance.” The burden a caller carries is the calling, and the verse lifts the rest of it off him by name.",
           howAr: "والتخفيف نفسه في موضعٍ آخر: ﴿لَّيۡسَ عَلَيۡكَ هُدَىٰهُمۡ﴾. فحِمْلُ الداعي دعوتُه، ورفعت الآية عنه ما سواها نصًّا."
-        }
+        },
+          {
+            ref: "Surah An-Nahl (16:37)",
+            ar: "إِن تَحۡرِصۡ عَلَىٰ هُدَىٰهُمۡ فَإِنَّ ٱللَّهَ لَا يَهۡدِي مَن يُضِلُّۖ وَمَا لَهُم مِّن نَّٰصِرِينَ",
+            en: "[Even] if you should strive for their guidance, [O Muhammad], indeed, Allah does not guide those He sends astray, and they will have no helpers.",
+            how: "An-Nahl gives the same comfort: even if you are eager for their guidance, Allah does not guide those He leaves astray.",
+            howAr: "والنحلُ تذكر التسليةَ نفسها: ﴿إِن تَحۡرِصۡ عَلَىٰ هُدَىٰهُمۡ فَإِنَّ ٱللَّهَ لَا يَهۡدِي مَن يُضِلُّۖ﴾."
+          }
         ],
         ref: "Surah Al-Qasas (28:56)",
         strength: "quran"
@@ -5499,6 +5621,13 @@ const TADABBUR = {
             en: "But seek, through that which Allah has given you, the home of the Hereafter; and [yet], do not forget your share of the world. And do good as Allah has done good to you. And desire not corruption in the land. Indeed, Allah does not like corrupters.\"",
             how: "The surah ends by giving the Hereafter to those who want no corruption; six verses earlier Qarun was told the same: do not seek corruption in the land.",
             howAr: "تُختم السورةُ بأنّ الآخرة لمن لا يريد فسادًا، وقبلها بستّ آيات قيل لقارون الشيءُ نفسه: ﴿وَلَا تَبۡغِ ٱلۡفَسَادَ فِي ٱلۡأَرۡضِۖ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:82)",
+            ar: "وَأَصۡبَحَ ٱلَّذِينَ تَمَنَّوۡاْ مَكَانَهُۥ بِٱلۡأَمۡسِ يَقُولُونَ وَيۡكَأَنَّ ٱللَّهَ يَبۡسُطُ ٱلرِّزۡقَ لِمَن يَشَآءُ مِنۡ عِبَادِهِۦ وَيَقۡدِرُۖ لَوۡلَآ أَن مَّنَّ ٱللَّهُ عَلَيۡنَا لَخَسَفَ بِنَاۖ وَيۡكَأَنَّهُۥ لَا يُفۡلِحُ ٱلۡكَٰفِرُونَ",
+            en: "And those who had wished for his position the previous day began to say, \"Oh, how Allah extends provision to whom He wills of His servants and restricts it! If not that Allah had conferred favor on us, He would have caused it to swallow us. Oh, how the disbelievers do not succeed!\"",
+            how: "The verse before shows those who had envied Qarun, now saying: had Allah not been gracious to us.",
+            howAr: "والآيةُ التي قبلها تُري من حسدوا قارون: ﴿لَوۡلَآ أَن مَّنَّ ٱللَّهُ عَلَيۡنَا لَخَسَفَ بِنَاۖ﴾."
           }
         ],
         ref: "Surah Al-Qasas (28:83)",
@@ -5861,6 +5990,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Qasas (28:57), read with Al-Baqarah (2:126)",
         refAr: "سورة القصص، الآية ٥٧، مع سورة البقرة ١٢٦",
+        strength: "quran"
+      },
+      {
+        n: 82,
+        ar: "وَأَصۡبَحَ ٱلَّذِينَ تَمَنَّوۡاْ مَكَانَهُۥ بِٱلۡأَمۡسِ يَقُولُونَ وَيۡكَأَنَّ ٱللَّهَ يَبۡسُطُ ٱلرِّزۡقَ لِمَن يَشَآءُ مِنۡ عِبَادِهِۦ وَيَقۡدِرُۖ لَوۡلَآ أَن مَّنَّ ٱللَّهُ عَلَيۡنَا لَخَسَفَ بِنَاۖ وَيۡكَأَنَّهُۥ لَا يُفۡلِحُ ٱلۡكَٰفِرُونَ",
+        why: "And those who had wished for his position the day before began to say: oh, how Allah extends provision to whom He wills of His servants and restricts it! Had Allah not been gracious to us, He would have made the earth swallow us too. Oh, how the ungrateful do not succeed!\n\nOne day they had wished to be Qarun (28:79); the next day they thanked Allah they were not. Nothing about the wealth had changed in their eyes except its end.\n\nThe next verse draws the lesson: that home of the Hereafter We give to those who do not seek exaltation on the earth or corruption; and the best end is for the God-fearing (28:83).",
+        whyAr: "﴿وَأَصۡبَحَ ٱلَّذِينَ تَمَنَّوۡاْ مَكَانَهُۥ بِٱلۡأَمۡسِ يَقُولُونَ وَيۡكَأَنَّ ٱللَّهَ يَبۡسُطُ ٱلرِّزۡقَ لِمَن يَشَآءُ مِنۡ عِبَادِهِۦ وَيَقۡدِرُۖ لَوۡلَآ أَن مَّنَّ ٱللَّهُ عَلَيۡنَا لَخَسَفَ بِنَاۖ وَيۡكَأَنَّهُۥ لَا يُفۡلِحُ ٱلۡكَٰفِرُونَ﴾.\n\nفي يومٍ تمنّوا أن يكونوا مثل قارون، وفي اليوم التالي حمدوا الله أنّهم لم يكونوا مكانه. فلم يتغيّر في أعينهم من المال شيءٌ إلا خاتمتُه.\n\nوالآيةُ التالية تستخرج الدرس: ﴿تِلۡكَ ٱلدَّارُ ٱلۡأٓخِرَةُ نَجۡعَلُهَا لِلَّذِينَ لَا يُرِيدُونَ عُلُوّٗا فِي ٱلۡأَرۡضِ وَلَا فَسَادٗاۚ وَٱلۡعَٰقِبَةُ لِلۡمُتَّقِينَ﴾.",
+        plain: "One day they wished to be Qarun (28:79); the next day they thanked Allah they were not. Nothing about the wealth had changed in their eyes except its end. The next verse draws the lesson: the Hereafter belongs to those who seek no exaltation or corruption on earth (28:83).",
+        plainAr: "تمنّوا يومًا أن يكونوا مثل قارون، وفي اليوم التالي حمدوا الله أنّهم لم يكونوا مكانه. فلم يتغيّر في أعينهم من المال إلا خاتمتُه. والآيةُ التالية تستخرج الدرس: الآخرةُ لمن لا يطلب علوًّا ولا فسادًا.",
+        links: [
+          {
+            ref: "Surah Al-Qasas (28:81)",
+            ar: "فَخَسَفۡنَا بِهِۦ وَبِدَارِهِ ٱلۡأَرۡضَ فَمَا كَانَ لَهُۥ مِن فِئَةٖ يَنصُرُونَهُۥ مِن دُونِ ٱللَّهِ وَمَا كَانَ مِنَ ٱلۡمُنتَصِرِينَ",
+            en: "And We caused the earth to swallow him and his home. And there was for him no company to aid him other than Allah, nor was he of those who [could] defend themselves.",
+            how: "The verse before is what they saw: the earth swallowed him and his home.",
+            howAr: "والآيةُ التي قبلها هي ما رأوه: ﴿فَخَسَفۡنَا بِهِۦ وَبِدَارِهِ ٱلۡأَرۡضَ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:83)",
+            ar: "تِلۡكَ ٱلدَّارُ ٱلۡأٓخِرَةُ نَجۡعَلُهَا لِلَّذِينَ لَا يُرِيدُونَ عُلُوّٗا فِي ٱلۡأَرۡضِ وَلَا فَسَادٗاۚ وَٱلۡعَٰقِبَةُ لِلۡمُتَّقِينَ",
+            en: "That home of the Hereafter We assign to those who do not desire exaltedness upon the earth or corruption. And the [best] outcome is for the righteous.",
+            how: "The next verse draws the lesson: that home of the Hereafter is for those who do not seek exaltation on earth.",
+            howAr: "والآيةُ التالية تستخرج الدرس: ﴿تِلۡكَ ٱلدَّارُ ٱلۡأٓخِرَةُ نَجۡعَلُهَا لِلَّذِينَ لَا يُرِيدُونَ عُلُوّٗا فِي ٱلۡأَرۡضِ وَلَا فَسَادٗاۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Qasas (28:82), read with 28:79-83",
+        refAr: "سورة القصص، الآية ٨٢، مع الآيات ٧٩–٨٣",
         strength: "quran"
       }
     ]
@@ -10432,6 +10588,33 @@ const TADABBUR = {
         ref: "Surah Al-Anfal (8:61), read with 8:60, 8:62 and Muhammad (47:35)",
         refAr: "سورة الأنفال، الآية ٦١، مع الآيتين ٦٠ و٦٢ وسورة محمّد ٣٥",
         strength: "quran"
+      },
+      {
+        n: 4,
+        ar: "أُوْلَٰٓئِكَ هُمُ ٱلۡمُؤۡمِنُونَ حَقّٗاۚ لَّهُمۡ دَرَجَٰتٌ عِندَ رَبِّهِمۡ وَمَغۡفِرَةٞ وَرِزۡقٞ كَرِيمٞ",
+        why: "Those are the believers in truth. For them are degrees with their Lord, and forgiveness, and noble provision. It closes the description that began two verses before: hearts that tremble at Allah's mention, faith that grows with His verses, reliance on Him (8:2), prayer and spending (8:3).\n\n'In truth' means faith that is real, not only claimed. And the reward has three parts: raised degrees, sins forgiven, and generous provision.\n\nAl-Anfal repeats the same words later for those who believed, emigrated and strove, and those who sheltered and helped them: those are the believers in truth (8:74).",
+        whyAr: "﴿أُوْلَٰٓئِكَ هُمُ ٱلۡمُؤۡمِنُونَ حَقّٗاۚ لَّهُمۡ دَرَجَٰتٌ عِندَ رَبِّهِمۡ وَمَغۡفِرَةٞ وَرِزۡقٞ كَرِيمٞ﴾. وهي تختم الوصفَ الذي بدأ قبلها بآيتين: قلوبٌ تخاف عند ذكر الله، وإيمانٌ يزيد بآياته، واعتمادٌ عليه، ثم الصلاةُ والإنفاق.\n\nوحقًّا تعني إيمانًا صادقًا، لا مجرّدَ دعوى. والجزاءُ ثلاثة: درجاتٌ مرفوعة، وذنوبٌ مغفورة، ورزقٌ كريم.\n\nوالأنفالُ تكرّر الكلماتِ نفسها بعد ذلك للمهاجرين والمجاهدين ومن آووا ونصروا: ﴿أُوْلَٰٓئِكَ هُمُ ٱلۡمُؤۡمِنُونَ حَقّٗاۚ لَّهُم مَّغۡفِرَةٞ وَرِزۡقٞ كَرِيمٞ﴾.",
+        plain: "It closes the description begun two verses before — trembling hearts, growing faith, reliance (8:2), prayer and spending (8:3): those are the believers in truth, with faith that is real and not only claimed. The reward has three parts: degrees, forgiveness, and noble provision. The same words return in 8:74.",
+        plainAr: "تختم الوصفَ الذي بدأ قبلها بآيتين: قلوبٌ تخاف، وإيمانٌ يزيد، واعتماد، ثم صلاةٌ وإنفاق. وهؤلاء أصحابُ الإيمان الصادق لا المدّعى. والجزاءُ ثلاثة: درجات، ومغفرة، ورزقٌ كريم. وتعود الكلماتُ نفسها في الآية ٧٤.",
+        links: [
+          {
+            ref: "Surah Al-Anfal (8:3)",
+            ar: "ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ",
+            en: "The ones who establish prayer, and from what We have provided them, they spend.",
+            how: "The verse before gives the two outer qualities: those who establish prayer and spend.",
+            howAr: "والآيةُ التي قبلها تذكر الصفتين في العمل: ﴿ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:74)",
+            ar: "وَٱلَّذِينَ ءَامَنُواْ وَهَاجَرُواْ وَجَٰهَدُواْ فِي سَبِيلِ ٱللَّهِ وَٱلَّذِينَ ءَاوَواْ وَّنَصَرُوٓاْ أُوْلَٰٓئِكَ هُمُ ٱلۡمُؤۡمِنُونَ حَقّٗاۚ لَّهُم مَّغۡفِرَةٞ وَرِزۡقٞ كَرِيمٞ",
+            en: "But those who have believed and emigrated and fought in the cause of Allah and those who gave shelter and aided - it is they who are the believers, truly. For them is forgiveness and noble provision.",
+            how: "Al-Anfal repeats the same words later for those who emigrated, strove, sheltered and helped.",
+            howAr: "والأنفالُ تكرّر الكلماتِ نفسها بعد ذلك: ﴿أُوْلَٰٓئِكَ هُمُ ٱلۡمُؤۡمِنُونَ حَقّٗاۚ لَّهُم مَّغۡفِرَةٞ وَرِزۡقٞ كَرِيمٞ﴾."
+          }
+        ],
+        ref: "Surah Al-Anfal (8:4), read with 8:2-3 and 8:74",
+        refAr: "سورة الأنفال، الآية ٤، مع الآيتين ٢ و٣ والآية ٧٤",
+        strength: "quran"
       }
     ]
   },
@@ -12713,6 +12896,13 @@ const TADABBUR = {
             en: "“He gives wisdom to whom He wills, and whoever is given wisdom has been given much good.”",
             how: "Al-Baqarah says the wisdom is given by Allah to whom He wills. This verse says how it reached this community in fact: a messenger from among them who recited, purified, and taught the Book and the wisdom.",
             howAr: "قالت البقرةُ إنّ الحكمة يؤتيها الله من يشاء. وتقول هذه الآيةُ كيف بلغت هذه الأمّةَ فعلًا: رسولٌ منهم يتلو ويزكّي ويعلّم الكتابَ والحكمة."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:129)",
+            ar: "رَبَّنَا وَٱبۡعَثۡ فِيهِمۡ رَسُولٗا مِّنۡهُمۡ يَتۡلُواْ عَلَيۡهِمۡ ءَايَٰتِكَ وَيُعَلِّمُهُمُ ٱلۡكِتَٰبَ وَٱلۡحِكۡمَةَ وَيُزَكِّيهِمۡۖ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+            en: "Our Lord, and send among them a messenger from themselves who will recite to them Your verses and teach them the Book and wisdom and purify them. Indeed, You are the Exalted in Might, the Wise.\"",
+            how: "This is the answer to Ibrahim's prayer: our Lord, send among them a messenger from themselves.",
+            howAr: "وهذا جوابُ دعاء إبراهيم: ﴿رَبَّنَا وَٱبۡعَثۡ فِيهِمۡ رَسُولٗا مِّنۡهُمۡ﴾."
           }
         ]
       },
@@ -16318,6 +16508,33 @@ const TADABBUR = {
         ref: "Surah Az-Zumar (39:67), read with 39:68 and Al-Hajj (22:74)",
         refAr: "سورة الزمر، الآية ٦٧، مع الآية ٦٨ وسورة الحجّ ٧٤",
         strength: "quran"
+      },
+      {
+        n: 6,
+        ar: "خَلَقَكُم مِّن نَّفۡسٖ وَٰحِدَةٖ ثُمَّ جَعَلَ مِنۡهَا زَوۡجَهَا وَأَنزَلَ لَكُم مِّنَ ٱلۡأَنۡعَٰمِ ثَمَٰنِيَةَ أَزۡوَٰجٖۚ يَخۡلُقُكُمۡ فِي بُطُونِ أُمَّهَٰتِكُمۡ خَلۡقٗا مِّنۢ بَعۡدِ خَلۡقٖ فِي ظُلُمَٰتٖ ثَلَٰثٖۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمۡ لَهُ ٱلۡمُلۡكُۖ لَآ إِلَٰهَ إِلَّا هُوَۖ فَأَنَّىٰ تُصۡرَفُونَ",
+        why: "He created you from one soul; then He made from it its mate. And He sent down for you of the cattle eight mates. He creates you in the wombs of your mothers, creation after creation, within three darknesses. That is Allah, your Lord; to Him belongs the dominion. There is no god but Him, so how are you turned away?\n\nAfter the heavens, the night and the day, and the sun and moon (39:5), the verse turns to man himself: one origin, then a mate, then growth stage after stage in the womb, hidden in three darknesses.\n\nThe verse draws the conclusion itself: this is your Lord, the only god — so how are you turned away from Him?",
+        whyAr: "﴿خَلَقَكُم مِّن نَّفۡسٖ وَٰحِدَةٖ ثُمَّ جَعَلَ مِنۡهَا زَوۡجَهَا وَأَنزَلَ لَكُم مِّنَ ٱلۡأَنۡعَٰمِ ثَمَٰنِيَةَ أَزۡوَٰجٖۚ يَخۡلُقُكُمۡ فِي بُطُونِ أُمَّهَٰتِكُمۡ خَلۡقٗا مِّنۢ بَعۡدِ خَلۡقٖ فِي ظُلُمَٰتٖ ثَلَٰثٖۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمۡ لَهُ ٱلۡمُلۡكُۖ لَآ إِلَٰهَ إِلَّا هُوَۖ فَأَنَّىٰ تُصۡرَفُونَ﴾.\n\nفبعد السماوات، والليل والنهار، والشمس والقمر، تنتقل الآيةُ إلى الإنسان نفسه: أصلٌ واحد، ثم زوج، ثم نموٌّ مرحلةً بعد مرحلة في الرحم، مستورًا بثلاث طبقاتٍ من العتمة.\n\nوالآيةُ تستخرج النتيجةَ بنفسها: هذا ربُّكم، لا إله غيره، فكيف تُصرفون عنه؟",
+        plain: "After the heavens, night and day, sun and moon (39:5), the verse turns to man himself: one origin, then a mate, then growth stage after stage in the womb, hidden in three darknesses. And it draws the conclusion itself: this is your Lord, the only god — so how are you turned away?",
+        plainAr: "بعد الكون وتعاقب الأوقات وحركة النيّرين، تنتقل الآيةُ إلى الإنسان: أصلٌ واحد، ثم زوج، ثم نموٌّ مرحلةً بعد مرحلة في الرحم، مستورًا بثلاث طبقاتٍ من العتمة. ثم تستخرج النتيجة: هذا ربّكم وحده، فكيف تُصرفون؟",
+        links: [
+          {
+            ref: "Surah Az-Zumar (39:5)",
+            ar: "خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِٱلۡحَقِّۖ يُكَوِّرُ ٱلَّيۡلَ عَلَى ٱلنَّهَارِ وَيُكَوِّرُ ٱلنَّهَارَ عَلَى ٱلَّيۡلِۖ وَسَخَّرَ ٱلشَّمۡسَ وَٱلۡقَمَرَۖ كُلّٞ يَجۡرِي لِأَجَلٖ مُّسَمًّىۗ أَلَا هُوَ ٱلۡعَزِيزُ ٱلۡغَفَّٰرُ",
+            en: "He created the heavens and earth in truth. He wraps the night over the day and wraps the day over the night and has subjected the sun and the moon, each running [its course] for a specified term. Unquestionably, He is the Exalted in Might, the Perpetual Forgiver.",
+            how: "The verse before speaks of the heavens, the night and the day, and the sun and the moon.",
+            howAr: "والآيةُ التي قبلها تذكر الكونَ وتعاقبَ الأوقات: ﴿يُكَوِّرُ ٱلَّيۡلَ عَلَى ٱلنَّهَارِ وَيُكَوِّرُ ٱلنَّهَارَ عَلَى ٱلَّيۡلِۖ﴾."
+          },
+          {
+            ref: "Surah Az-Zumar (39:7)",
+            ar: "إِن تَكۡفُرُواْ فَإِنَّ ٱللَّهَ غَنِيٌّ عَنكُمۡۖ وَلَا يَرۡضَىٰ لِعِبَادِهِ ٱلۡكُفۡرَۖ وَإِن تَشۡكُرُواْ يَرۡضَهُ لَكُمۡۗ وَلَا تَزِرُ وَازِرَةٞ وِزۡرَ أُخۡرَىٰۚ ثُمَّ إِلَىٰ رَبِّكُم مَّرۡجِعُكُمۡ فَيُنَبِّئُكُم بِمَا كُنتُمۡ تَعۡمَلُونَۚ إِنَّهُۥ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+            en: "If you disbelieve - indeed, Allah is Free from need of you. And He does not approve for His servants disbelief. And if you are grateful, He approves it for you; and no bearer of burdens will bear the burden of another. Then to your Lord is your return, and He will inform you about what you used to do. Indeed, He is Knowing of that within the breasts.",
+            how: "The next verse: if you disbelieve, Allah is free of need of you; and He does not approve disbelief for His servants.",
+            howAr: "والآيةُ التالية: ﴿إِن تَكۡفُرُواْ فَإِنَّ ٱللَّهَ غَنِيٌّ عَنكُمۡۖ وَلَا يَرۡضَىٰ لِعِبَادِهِ ٱلۡكُفۡرَۖ﴾."
+          }
+        ],
+        ref: "Surah Az-Zumar (39:6), read with 39:5",
+        refAr: "سورة الزمر، الآية ٦، مع الآية ٥",
+        strength: "quran"
       }
     ]
   },
@@ -19125,6 +19342,33 @@ const TADABBUR = {
         ],
         ref: "Surah An-Nahl (16:81), read with Al-A'raf (7:26)",
         refAr: "سورة النحل، الآية ٨١، مع سورة الأعراف ٢٦",
+        strength: "quran"
+      },
+      {
+        n: 37,
+        ar: "إِن تَحۡرِصۡ عَلَىٰ هُدَىٰهُمۡ فَإِنَّ ٱللَّهَ لَا يَهۡدِي مَن يُضِلُّۖ وَمَا لَهُم مِّن نَّٰصِرِينَ",
+        why: "Even if you are eager for their guidance, Allah does not guide those He leaves astray, and they will have no helpers. It follows the verse that every nation was sent a messenger, and some were guided while others deserved error (16:36).\n\nThe Prophet ﷺ cared deeply that his people be guided. The verse comforts him: his eagerness is good, but guidance is not in his hands. Al-Qasas says it plainly: you do not guide whom you love, but Allah guides whom He wills (28:56).\n\nSo the caller's task is to call with care; the result belongs to Allah.",
+        whyAr: "﴿إِن تَحۡرِصۡ عَلَىٰ هُدَىٰهُمۡ فَإِنَّ ٱللَّهَ لَا يَهۡدِي مَن يُضِلُّۖ وَمَا لَهُم مِّن نَّٰصِرِينَ﴾. وتأتي بعد الآية التي ذكرت أنّ كلَّ أمّةٍ جاءها رسول، فبعضُهم اهتدى، وبعضُهم استحقّ الضلال.\n\nكان النبيّ ﷺ شديدَ الحرص على هداية قومه. فالآيةُ تسلّيه: حرصُه خير، لكنّ الهداية ليست بيده. والقصصُ تقول ذلك صراحة: ﴿إِنَّكَ لَا تَهۡدِي مَنۡ أَحۡبَبۡتَ وَلَٰكِنَّ ٱللَّهَ يَهۡدِي مَن يَشَآءُۚ﴾.\n\nفمهمّةُ الداعي أن يدعو بحرص، والنتيجةُ لله.",
+        plain: "The Prophet ﷺ cared deeply that his people be guided. The verse comforts him: his eagerness is good, but guidance is not in his hands. Al-Qasas says it plainly: you do not guide whom you love (28:56). The caller's task is to call with care; the result belongs to Allah.",
+        plainAr: "كان النبيّ ﷺ شديدَ الحرص على هداية قومه، والآيةُ تسلّيه: حرصُك خير، لكنّ الهداية ليست بيدك. والقصصُ تقول ذلك صراحة. فمهمّةُ الداعي أن يدعو بحرص، والنتيجةُ لله.",
+        links: [
+          {
+            ref: "Surah An-Nahl (16:36)",
+            ar: "وَلَقَدۡ بَعَثۡنَا فِي كُلِّ أُمَّةٖ رَّسُولًا أَنِ ٱعۡبُدُواْ ٱللَّهَ وَٱجۡتَنِبُواْ ٱلطَّٰغُوتَۖ فَمِنۡهُم مَّنۡ هَدَى ٱللَّهُ وَمِنۡهُم مَّنۡ حَقَّتۡ عَلَيۡهِ ٱلضَّلَٰلَةُۚ فَسِيرُواْ فِي ٱلۡأَرۡضِ فَٱنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلۡمُكَذِّبِينَ",
+            en: "And We certainly sent into every nation a messenger, [saying], \"Worship Allah and avoid Taghut.\" And among them were those whom Allah guided, and among them were those upon whom error was [deservedly] decreed. So proceed through the earth and observe how was the end of the deniers.",
+            how: "The verse before: among them were some whom Allah guided, and some upon whom error was established.",
+            howAr: "والآيةُ التي قبلها: ﴿فَمِنۡهُم مَّنۡ هَدَى ٱللَّهُ وَمِنۡهُم مَّنۡ حَقَّتۡ عَلَيۡهِ ٱلضَّلَٰلَةُۚ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:56)",
+            ar: "إِنَّكَ لَا تَهۡدِي مَنۡ أَحۡبَبۡتَ وَلَٰكِنَّ ٱللَّهَ يَهۡدِي مَن يَشَآءُۚ وَهُوَ أَعۡلَمُ بِٱلۡمُهۡتَدِينَ",
+            en: "Indeed, [O Muhammad], you do not guide whom you like, but Allah guides whom He wills. And He is most knowing of the [rightly] guided.",
+            how: "Al-Qasas says it plainly: you do not guide whom you love, but Allah guides whom He wills.",
+            howAr: "والقصصُ تقول ذلك صراحة: ﴿إِنَّكَ لَا تَهۡدِي مَنۡ أَحۡبَبۡتَ وَلَٰكِنَّ ٱللَّهَ يَهۡدِي مَن يَشَآءُۚ﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:37), read with 16:36 and Al-Qasas (28:56)",
+        refAr: "سورة النحل، الآية ٣٧، مع الآية ٣٦ وسورة القصص ٥٦",
         strength: "quran"
       }
     ]
