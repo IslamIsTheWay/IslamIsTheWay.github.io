@@ -8243,6 +8243,11 @@ the home count 578 → 666, runs counted in full):**
     2444, 3443, 4725; Muslim 2732 (edition 6927), 2858 (edition 7197 — the
     quote skips the narrator's aside 'Yahya pointed'). Return links added
     in 3:37, 28:9, 52:21, 57:20). Home 730.
+20. 4:18, 10:90, 7:206, 9:117, 28:25, 23:61, 15:88, 42:36 (all already
+    pointed at; Monday fill 7 December 2026; Muslim 2703 (edition 6861),
+    81 (edition 244 — the quote skips the narrator's aside on Abu
+    Kurayb's wording), 2963 (edition 7430); al-Bukhari 6416. Return links
+    added in 3:133, 7:12, 79:24). Home 738.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

@@ -3936,6 +3936,33 @@ const TADABBUR = {
         ref: "Surah Al-Mu'minun (23:60), read with 23:61 and Al-Anfal (8:2); 'Aishah's question: Jami' at-Tirmidhi 3175 — authenticated by al-Albani",
         refAr: "سورة المؤمنون، الآية ٦٠، مع الآية ٦١ وسورة الأنفال ٢؛ وسؤالُ عائشة: جامع الترمذي ٣١٧٥ — وصحّحه الألباني",
         strength: "hadith"
+      },
+      {
+        n: 61,
+        ar: "أُوْلَٰٓئِكَ يُسَٰرِعُونَ فِي ٱلۡخَيۡرَٰتِ وَهُمۡ لَهَا سَٰبِقُونَ",
+        why: "It is they who hasten to good deeds, and they are foremost in them. 'They' are the people described in the verses before: those who are in awe of their Lord, believe in His signs, associate no one with Him, and give what they give with hearts afraid, because they will return to their Lord (23:57-60).\n\nSo the fear in 23:60 does not slow them down; it makes them run. The ones most worried that their deeds may not be accepted are the ones racing to do more.\n\nAl 'Imran gives the same command to everyone: hasten to forgiveness from your Lord, and a Garden as wide as the heavens and the earth (3:133).",
+        whyAr: "﴿أُوْلَٰٓئِكَ يُسَٰرِعُونَ فِي ٱلۡخَيۡرَٰتِ وَهُمۡ لَهَا سَٰبِقُونَ﴾. وهؤلاء هم الذين وصفتهم الآياتُ قبلها: يخشون ربّهم، ويؤمنون بآياته، ولا يشركون به، ويعطون ما يعطون وقلوبُهم خائفة لأنّهم سيرجعون إليه.\n\nفالخوفُ في الآية ٦٠ لا يُبطئهم، بل يجعلهم يسرعون. فأشدُّ الناس قلقًا ألّا تُقبل أعمالُهم هم أسرعُهم إلى المزيد منها.\n\nوآلُ عمران تأمر الجميعَ بالشيء نفسه: ﴿وَسَارِعُوٓاْ إِلَىٰ مَغۡفِرَةٖ مِّن رَّبِّكُمۡ وَجَنَّةٍ عَرۡضُهَا ٱلسَّمَٰوَٰتُ وَٱلۡأَرۡضُ﴾.",
+        plain: "They are the people of the verses before — in awe of their Lord, giving with hearts afraid that it may not be accepted (23:60). That fear does not slow them down; it makes them race to do more.",
+        plainAr: "هم أهلُ الآيات التي قبلها: يخشون ربّهم، ويعطون وقلوبُهم خائفة ألّا يُقبل منهم. وهذا الخوفُ لا يُبطئهم، بل يجعلهم يتسابقون إلى المزيد.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:60)",
+            ar: "وَٱلَّذِينَ يُؤۡتُونَ مَآ ءَاتَواْ وَّقُلُوبُهُمۡ وَجِلَةٌ أَنَّهُمۡ إِلَىٰ رَبِّهِمۡ رَٰجِعُونَ",
+            en: "And they who give what they give while their hearts are fearful because they will be returning to their Lord -",
+            how: "The verse before describes them: they give what they give with hearts afraid, because they will return to their Lord.",
+            howAr: "والآيةُ التي قبلها تصفهم: ﴿وَٱلَّذِينَ يُؤۡتُونَ مَآ ءَاتَواْ وَّقُلُوبُهُمۡ وَجِلَةٌ أَنَّهُمۡ إِلَىٰ رَبِّهِمۡ رَٰجِعُونَ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:133)",
+            ar: "۞ وَسَارِعُوٓاْ إِلَىٰ مَغۡفِرَةٖ مِّن رَّبِّكُمۡ وَجَنَّةٍ عَرۡضُهَا ٱلسَّمَٰوَٰتُ وَٱلۡأَرۡضُ أُعِدَّتۡ لِلۡمُتَّقِينَ",
+            en: "And hasten to forgiveness from your Lord and a garden as wide as the heavens and earth, prepared for the righteous",
+            how: "Al 'Imran gives the same race as a command to everyone: hasten to forgiveness from your Lord.",
+            howAr: "وآلُ عمران تأمر الجميعَ بالسباق نفسه: ﴿وَسَارِعُوٓاْ إِلَىٰ مَغۡفِرَةٖ مِّن رَّبِّكُمۡ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:61), read with 23:57-60 and Al 'Imran (3:133)",
+        refAr: "سورة المؤمنون، الآية ٦١، مع الآيات ٥٧–٦٠ وسورة آل عمران ١٣٣",
+        strength: "quran"
       }
     ]
   },
@@ -4632,6 +4659,33 @@ const TADABBUR = {
         ref: "Surah Al-Qasas (28:7), read with 28:9, 28:13 and Ta-Ha (20:39)",
         refAr: "سورة القصص، الآية ٧، مع الآيتين ٩ و١٣ وسورة طه ٣٩",
         strength: "quran"
+      },
+      {
+        n: 25,
+        ar: "فَجَآءَتۡهُ إِحۡدَىٰهُمَا تَمۡشِي عَلَى ٱسۡتِحۡيَآءٖ قَالَتۡ إِنَّ أَبِي يَدۡعُوكَ لِيَجۡزِيَكَ أَجۡرَ مَا سَقَيۡتَ لَنَاۚ فَلَمَّا جَآءَهُۥ وَقَصَّ عَلَيۡهِ ٱلۡقَصَصَ قَالَ لَا تَخَفۡۖ نَجَوۡتَ مِنَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ",
+        why: "Then one of the two women came to him, walking with modesty. She said: my father invites you, to reward you for watering our flock for us. And when he came to him and told him his story, he said: do not fear — you have escaped from the wrongdoing people. Musa had just prayed: my Lord, I am in need of whatever good You send down to me (28:24). The answer came walking towards him.\n\nIbn Kathir reports from 'Umar ibn al-Khattab that she came covering her face with her garment, not bold or forward. And she spoke briefly and gave the reason with the invitation — her father wanted to reward him — so it would raise no doubt.\n\nHer father heard the frightened stranger's whole story and answered first with safety: do not fear. And soon she herself would advise: hire him — the best you can hire is the strong, the trustworthy (28:26).",
+        whyAr: "﴿فَجَآءَتۡهُ إِحۡدَىٰهُمَا تَمۡشِي عَلَى ٱسۡتِحۡيَآءٖ قَالَتۡ إِنَّ أَبِي يَدۡعُوكَ لِيَجۡزِيَكَ أَجۡرَ مَا سَقَيۡتَ لَنَاۚ فَلَمَّا جَآءَهُۥ وَقَصَّ عَلَيۡهِ ٱلۡقَصَصَ قَالَ لَا تَخَفۡۖ نَجَوۡتَ مِنَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ﴾. كان موسى قد دعا للتوّ: ﴿رَبِّ إِنِّي لِمَآ أَنزَلۡتَ إِلَيَّ مِنۡ خَيۡرٖ فَقِيرٞ﴾. فجاء الجوابُ يمشي إليه.\n\nونقل ابنُ كثير عن عمر بن الخطّاب أنّها جاءت مستترةً بثوبها على وجهها، لا جريئةً ولا متبذّلة. وتكلّمت بإيجاز، وذكرت سببَ الدعوة معها، أنّ أباها يريد أن يجزيه، حتى لا تثير الدعوةُ ريبة.\n\nوسمع أبوها قصّةَ الغريب الخائف كلَّها، فبدأ جوابَه بالأمان: ﴿لَا تَخَفۡۖ﴾. وبعد قليل نصحت هي: ﴿يَٰٓأَبَتِ ٱسۡتَـٔۡجِرۡهُۖ إِنَّ خَيۡرَ مَنِ ٱسۡتَـٔۡجَرۡتَ ٱلۡقَوِيُّ ٱلۡأَمِينُ﴾.",
+        plain: "Musa had just prayed: my Lord, I am in need of whatever good You send me (28:24) — and the answer came walking towards him, with modesty. 'Umar said she came with her face covered by her garment (Ibn Kathir); she spoke briefly and gave the reason for the invitation, so it would raise no doubt.",
+        plainAr: "كان موسى قد دعا للتوّ ربَّه معترفًا بحاجته إلى خيره، فجاء الجوابُ يمشي إليه، في حياء. قال عمر إنّها جاءت مستترةً بثوبها (ابن كثير)، وتكلّمت بإيجاز، وذكرت سببَ الدعوة، حتى لا تثير ريبة.",
+        links: [
+          {
+            ref: "Surah Al-Qasas (28:24)",
+            ar: "فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّي لِمَآ أَنزَلۡتَ إِلَيَّ مِنۡ خَيۡرٖ فَقِيرٞ",
+            en: "So he watered [their flocks] for them; then he went back to the shade and said, \"My Lord, indeed I am, for whatever good You would send down to me, in need.\"",
+            how: "The verse before is the prayer this answers: my Lord, I am in need of whatever good You send down to me.",
+            howAr: "والآيةُ التي قبلها هي الدعاءُ الذي جاء هذا جوابًا له: ﴿رَبِّ إِنِّي لِمَآ أَنزَلۡتَ إِلَيَّ مِنۡ خَيۡرٖ فَقِيرٞ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:26)",
+            ar: "قَالَتۡ إِحۡدَىٰهُمَا يَٰٓأَبَتِ ٱسۡتَـٔۡجِرۡهُۖ إِنَّ خَيۡرَ مَنِ ٱسۡتَـٔۡجَرۡتَ ٱلۡقَوِيُّ ٱلۡأَمِينُ",
+            en: "One of the women said, \"O my father, hire him. Indeed, the best one you can hire is the strong and the trustworthy.\"",
+            how: "The next verse gives her advice to her father: hire him — the best you can hire is the strong, the trustworthy.",
+            howAr: "والآيةُ التالية تذكر نصيحتها لأبيها: ﴿يَٰٓأَبَتِ ٱسۡتَـٔۡجِرۡهُۖ إِنَّ خَيۡرَ مَنِ ٱسۡتَـٔۡجَرۡتَ ٱلۡقَوِيُّ ٱلۡأَمِينُ﴾."
+          }
+        ],
+        ref: "Surah Al-Qasas (28:25), read with 28:24 and 28:26; her modesty: 'Umar ibn al-Khattab, in Tafsir Ibn Kathir on 28:25",
+        refAr: "سورة القصص، الآية ٢٥، مع الآيتين ٢٤ و٢٦؛ وحياؤها: عمر بن الخطّاب، في تفسير ابن كثير عند الآية",
+        strength: "tafsir"
       }
     ]
   },
@@ -5594,6 +5648,13 @@ const TADABBUR = {
             en: "Race toward forgiveness from your Lord and a Garden whose width is like the width of the heavens and earth, prepared for those who believed in Allah and His messengers. That is the bounty of Allah which He gives to whom He wills, and Allah is the possessor of great bounty.",
             how: "Al-Hadid gives the same garden with another verb — race one another — and one word added: its width is like the width of the heaven and the earth.",
             howAr: "الحديدُ تذكر الجنّةَ نفسها بفعلٍ آخر وكلمةٍ زائدة: ﴿سَابِقُوٓاْ إِلَىٰ مَغۡفِرَةٖ مِّن رَّبِّكُمۡ وَجَنَّةٍ عَرۡضُهَا كَعَرۡضِ ٱلسَّمَآءِ وَٱلۡأَرۡضِ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:61)",
+            ar: "أُوْلَٰٓئِكَ يُسَٰرِعُونَ فِي ٱلۡخَيۡرَٰتِ وَهُمۡ لَهَا سَٰبِقُونَ",
+            en: "It is those who hasten to good deeds, and they outstrip [others] therein.",
+            how: "Al-Mu'minun describes those who already run this race: they hasten to good deeds, and they are foremost in them.",
+            howAr: "والمؤمنون تصف الذين يجرون هذا السباق: ﴿أُوْلَٰٓئِكَ يُسَٰرِعُونَ فِي ٱلۡخَيۡرَٰتِ وَهُمۡ لَهَا سَٰبِقُونَ﴾."
           }
         ],
         ref: "Surah Al 'Imran (3:133), read with 3:134 and Al-Hadid (57:21)",
@@ -6505,6 +6566,33 @@ const TADABBUR = {
         ],
         ref: "Surah An-Nisa' (4:142), read with Al-Ma'un (107:4-6); the heaviest prayers: Sahih al-Bukhari 657, from Abu Hurayrah",
         refAr: "سورة النساء، الآية ١٤٢، مع سورة الماعون ٤–٦؛ وأثقلُ الصلوات: صحيح البخاري ٦٥٧، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 18,
+        ar: "وَلَيۡسَتِ ٱلتَّوۡبَةُ لِلَّذِينَ يَعۡمَلُونَ ٱلسَّيِّـَٔاتِ حَتَّىٰٓ إِذَا حَضَرَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ إِنِّي تُبۡتُ ٱلۡـَٰٔنَ وَلَا ٱلَّذِينَ يَمُوتُونَ وَهُمۡ كُفَّارٌۚ أُوْلَٰٓئِكَ أَعۡتَدۡنَا لَهُمۡ عَذَابًا أَلِيمٗا",
+        why: "And repentance is not for those who keep doing evil deeds until, when death comes to one of them, he says: now I repent; nor for those who die as disbelievers — for them We have prepared a painful punishment. The verse before opened the door: repentance is for those who do evil in ignorance and then repent soon after (4:17). This verse says when the door closes: at the moment death arrives.\n\nIbn Kathir reads it with Pharaoh's last words at the sea: I believe that there is no god but the One the Children of Israel believe in (10:90) — and the answer: now? (10:91).\n\nThere is a deadline for each person, and one for the whole world. The Prophet ﷺ said: whoever repents before the sun rises from its place of setting, Allah accepts his repentance (Muslim 2703, from Abu Hurayrah). Until then the door is open — but no one knows his own hour.",
+        whyAr: "﴿وَلَيۡسَتِ ٱلتَّوۡبَةُ لِلَّذِينَ يَعۡمَلُونَ ٱلسَّيِّـَٔاتِ حَتَّىٰٓ إِذَا حَضَرَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ إِنِّي تُبۡتُ ٱلۡـَٰٔنَ وَلَا ٱلَّذِينَ يَمُوتُونَ وَهُمۡ كُفَّارٌۚ أُوْلَٰٓئِكَ أَعۡتَدۡنَا لَهُمۡ عَذَابًا أَلِيمٗا﴾. والآيةُ التي قبلها فتحت الباب: ﴿إِنَّمَا ٱلتَّوۡبَةُ عَلَى ٱللَّهِ لِلَّذِينَ يَعۡمَلُونَ ٱلسُّوٓءَ بِجَهَٰلَةٖ ثُمَّ يَتُوبُونَ مِن قَرِيبٖ﴾. وهذه الآيةُ تقول متى يُغلق: عند حضور الموت.\n\nوقرأها ابنُ كثير مع كلمات فرعون الأخيرة عند البحر: ﴿ءَامَنتُ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا ٱلَّذِيٓ ءَامَنَتۡ بِهِۦ بَنُوٓاْ إِسۡرَٰٓءِيلَ﴾، وجاءه الجواب: ﴿ءَآلۡـَٰٔنَ﴾.\n\nفلكلّ إنسانٍ موعدٌ أخير، وللعالم كلّه موعد. قال النبيّ ﷺ: «مَنْ تَابَ قَبْلَ أَنْ تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا تَابَ اللَّهُ عَلَيْهِ» (مسلم ٢٧٠٣، عن أبي هريرة رضي الله عنه). فالبابُ مفتوحٌ إلى ذلك اليوم، لكنّ أحدًا لا يعرف ساعته هو.",
+        plain: "The door of repentance closes for a person when death arrives — 'now I repent' is too late, as it was for Pharaoh at the sea (10:90-91). For the world it closes when the sun rises from the west (Muslim 2703). Until then it is open — but no one knows his own hour.",
+        plainAr: "يُغلق بابُ التوبة أمام الإنسان حين يأتيه أجلُه، فقولُه حينها إنّه تاب قد جاء متأخّرًا، كما كان مع فرعون عند البحر. ويُغلق على العالم حين تطلع الشمسُ من مغربها (مسلم ٢٧٠٣). وإلى ذلك اليوم هو مفتوح، لكنّ أحدًا لا يعرف ساعته.",
+        links: [
+          {
+            ref: "Surah An-Nisa (4:17)",
+            ar: "إِنَّمَا ٱلتَّوۡبَةُ عَلَى ٱللَّهِ لِلَّذِينَ يَعۡمَلُونَ ٱلسُّوٓءَ بِجَهَٰلَةٖ ثُمَّ يَتُوبُونَ مِن قَرِيبٖ فَأُوْلَٰٓئِكَ يَتُوبُ ٱللَّهُ عَلَيۡهِمۡۗ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمٗا",
+            en: "The repentance accepted by Allah is only for those who do wrong in ignorance [or carelessness] and then repent soon after. It is those to whom Allah will turn in forgiveness, and Allah is ever Knowing and Wise.",
+            how: "The verse before opens the door: repentance is for those who do evil in ignorance and then repent soon after.",
+            howAr: "والآيةُ التي قبلها تفتح الباب: ﴿إِنَّمَا ٱلتَّوۡبَةُ عَلَى ٱللَّهِ لِلَّذِينَ يَعۡمَلُونَ ٱلسُّوٓءَ بِجَهَٰلَةٖ ثُمَّ يَتُوبُونَ مِن قَرِيبٖ﴾."
+          },
+          {
+            ref: "Surah Yunus (10:90)",
+            ar: "۞ وَجَٰوَزۡنَا بِبَنِيٓ إِسۡرَٰٓءِيلَ ٱلۡبَحۡرَ فَأَتۡبَعَهُمۡ فِرۡعَوۡنُ وَجُنُودُهُۥ بَغۡيٗا وَعَدۡوًاۖ حَتَّىٰٓ إِذَآ أَدۡرَكَهُ ٱلۡغَرَقُ قَالَ ءَامَنتُ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا ٱلَّذِيٓ ءَامَنَتۡ بِهِۦ بَنُوٓاْ إِسۡرَٰٓءِيلَ وَأَنَا۠ مِنَ ٱلۡمُسۡلِمِينَ",
+            en: "And We took the Children of Israel across the sea, and Pharaoh and his soldiers pursued them in tyranny and enmity until, when drowning overtook him, he said, \"I believe that there is no deity except that in whom the Children of Israel believe, and I am of the Muslims.\"",
+            how: "Yunus shows the closed door: Pharaoh believed only when drowning overtook him.",
+            howAr: "ويونسُ تُريك البابَ المغلق: ﴿حَتَّىٰٓ إِذَآ أَدۡرَكَهُ ٱلۡغَرَقُ قَالَ ءَامَنتُ﴾."
+          }
+        ],
+        ref: "Surah An-Nisa' (4:18), read with 4:17 and Yunus (10:90-91); read together: Tafsir Ibn Kathir on 4:18; the sun from the west: Sahih Muslim 2703, from Abu Hurayrah",
+        refAr: "سورة النساء، الآية ١٨، مع الآية ١٧ وسورة يونس ٩٠–٩١؛ وقراءتُهما معًا: تفسير ابن كثير عند الآية. وطلوعُ الشمس من مغربها: صحيح مسلم ٢٧٠٣، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
       }
     ]
@@ -8105,6 +8193,13 @@ const TADABBUR = {
             en: "He said, \"I am better than him. You created me from fire and created him from clay.\"",
             how: "Sad repeats his answer word for word — the same sentence of pride, given twice in the Quran.",
             howAr: "وسورةُ ص تعيد جوابه بألفاظه: ﴿قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:206)",
+            ar: "إِنَّ ٱلَّذِينَ عِندَ رَبِّكَ لَا يَسۡتَكۡبِرُونَ عَنۡ عِبَادَتِهِۦ وَيُسَبِّحُونَهُۥ وَلَهُۥ يَسۡجُدُونَۤ۩",
+            en: "Indeed, those who are near your Lord are not prevented by arrogance from His worship, and they exalt Him, and to Him they prostrate.",
+            how: "The same surah ends with those who never refuse: they glorify Him, and to Him they prostrate.",
+            howAr: "والسورةُ نفسها تُختم بمن لا يأبون أبدًا: ﴿إِنَّ ٱلَّذِينَ عِندَ رَبِّكَ لَا يَسۡتَكۡبِرُونَ عَنۡ عِبَادَتِهِۦ وَيُسَبِّحُونَهُۥ وَلَهُۥ يَسۡجُدُونَۤ۩﴾."
           }
         ],
         ref: "Surah Al-A'raf (7:12), read with Al-Hijr (15:26), Al-Baqarah (2:34) and Sad (38:76); 'the first to make an analogy was Iblis': al-Hasan al-Basri and Ibn Sirin, in Tafsir Ibn Kathir on 7:12; arrogance defined: Sahih Muslim 91, from 'Abdullah ibn Mas'ud",
@@ -8273,6 +8368,33 @@ const TADABBUR = {
         ref: "Surah Al-A'raf (7:16), read with 7:17 and 7:23; 'not from above': Ibn Abbas, in Tafsir Ibn Kathir on 7:17",
         refAr: "سورة الأعراف، الآية ١٦، مع الآيتين ١٧ و٢٣؛ ولم يقل من فوقهم: ابن عبّاس، في تفسير ابن كثير عند الآية ١٧",
         strength: "tafsir"
+      },
+      {
+        n: 206,
+        ar: "إِنَّ ٱلَّذِينَ عِندَ رَبِّكَ لَا يَسۡتَكۡبِرُونَ عَنۡ عِبَادَتِهِۦ وَيُسَبِّحُونَهُۥ وَلَهُۥ يَسۡجُدُونَۤ۩",
+        why: "Those who are with your Lord are not too proud to worship Him; they glorify Him, and to Him they prostrate. This is the last verse of Al-A'raf, and the first place in the Mushaf where the reader prostrates. The surah began with Iblis refusing to prostrate (7:11-12); it ends with the angels who never refuse.\n\nThe verse before told the Prophet ﷺ: remember your Lord within yourself, humbly and in awe, morning and evening (7:205). Then it shows him who does this without pause: those nearest to Allah.\n\nAnd the Prophet ﷺ said: when the son of Adam recites a verse of prostration and prostrates, Satan withdraws weeping, saying: woe to him — the son of Adam was commanded to prostrate and he prostrated, so Paradise is his; I was commanded to prostrate and I refused, so the Fire is mine (Muslim 81, from Abu Hurayrah).",
+        whyAr: "﴿إِنَّ ٱلَّذِينَ عِندَ رَبِّكَ لَا يَسۡتَكۡبِرُونَ عَنۡ عِبَادَتِهِۦ وَيُسَبِّحُونَهُۥ وَلَهُۥ يَسۡجُدُونَۤ۩﴾. وهي آخرُ آيات الأعراف، وأوّلُ موضعٍ في المصحف يسجد فيه القارئ. بدأت السورةُ بإبليس يأبى السجود، وتنتهي بالملائكة الذين لا يأبونه أبدًا.\n\nوالآيةُ التي قبلها أمرت النبيّ ﷺ: ﴿وَٱذۡكُر رَّبَّكَ فِي نَفۡسِكَ تَضَرُّعٗا وَخِيفَةٗ﴾. ثم تُريه أقربَ الخلق إلى الله يفعلونه دائمًا.\n\nوقال النبيّ ﷺ: «إِذَا قَرَأَ ابْنُ آدَمَ السَّجْدَةَ فَسَجَدَ اعْتَزَلَ الشَّيْطَانُ يَبْكِي يَقُولُ يَا وَيْلَهُ»، «أُمِرَ ابْنُ آدَمَ بِالسُّجُودِ فَسَجَدَ فَلَهُ الْجَنَّةُ وَأُمِرْتُ بِالسُّجُودِ فَأَبَيْتُ فَلِيَ النَّارُ» (مسلم ٨١، عن أبي هريرة رضي الله عنه).",
+        plain: "The last verse of Al-A'raf is the first prostration in the Mushaf: the surah began with Iblis refusing to prostrate and ends with the angels who never refuse. The Prophet ﷺ said that when a person prostrates at such a verse, Satan withdraws weeping (Muslim 81).",
+        plainAr: "آخرُ آيات الأعراف هي أوّلُ سجدةٍ في المصحف: بدأت السورةُ بإبليس يأبى السجود، وتنتهي بالملائكة الذين لا يأبونه. وقال النبيّ ﷺ إنّ ابن آدم إذا سجد عند آية السجدة اعتزل الشيطانُ يبكي (مسلم ٨١).",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:205)",
+            ar: "وَٱذۡكُر رَّبَّكَ فِي نَفۡسِكَ تَضَرُّعٗا وَخِيفَةٗ وَدُونَ ٱلۡجَهۡرِ مِنَ ٱلۡقَوۡلِ بِٱلۡغُدُوِّ وَٱلۡأٓصَالِ وَلَا تَكُن مِّنَ ٱلۡغَٰفِلِينَ",
+            en: "And remember your Lord within yourself in humility and in fear without being apparent in speech - in the mornings and the evenings. And do not be among the heedless.",
+            how: "The verse before is the command this verse shows being kept: remember your Lord within yourself, humbly and in awe.",
+            howAr: "والآيةُ التي قبلها هي الأمرُ الذي تُريك هذه الآيةُ من يقوم به: ﴿وَٱذۡكُر رَّبَّكَ فِي نَفۡسِكَ تَضَرُّعٗا وَخِيفَةٗ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:12)",
+            ar: "قَالَ مَا مَنَعَكَ أَلَّا تَسۡجُدَ إِذۡ أَمَرۡتُكَۖ قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ",
+            en: "[Allah] said, \"What prevented you from prostrating when I commanded you?\" [Satan] said, \"I am better than him. You created me from fire and created him from clay.\"",
+            how: "The same surah opens with the one who refused: I am better than him; You created me from fire.",
+            howAr: "والسورةُ نفسها تبدأ بالذي أبى: ﴿قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ﴾."
+          }
+        ],
+        ref: "Surah Al-A'raf (7:206), read with 7:11-12 and 7:205; Satan weeping at the prostration: Sahih Muslim 81, from Abu Hurayrah",
+        refAr: "سورة الأعراف، الآية ٢٠٦، مع الآيات ١١–١٢ و٢٠٥؛ وبكاءُ الشيطان عند السجدة: صحيح مسلم ٨١، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -9027,6 +9149,26 @@ const TADABBUR = {
         ref: "Surah At-Tawbah (9:71), read with 9:67; one body: Sahih al-Bukhari 6011, from an-Nu'man ibn Bashir; the building: Sahih al-Bukhari 481, from Abu Musa",
         refAr: "سورة التوبة، الآية ٧١، مع الآية ٦٧؛ والجسدُ الواحد: صحيح البخاري ٦٠١١، عن النعمان بن بشير رضي الله عنهما؛ والبنيان: صحيح البخاري ٤٨١، عن أبي موسى رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 117,
+        ar: "لَّقَد تَّابَ ٱللَّهُ عَلَى ٱلنَّبِيِّ وَٱلۡمُهَٰجِرِينَ وَٱلۡأَنصَارِ ٱلَّذِينَ ٱتَّبَعُوهُ فِي سَاعَةِ ٱلۡعُسۡرَةِ مِنۢ بَعۡدِ مَا كَادَ يَزِيغُ قُلُوبُ فَرِيقٖ مِّنۡهُمۡ ثُمَّ تَابَ عَلَيۡهِمۡۚ إِنَّهُۥ بِهِمۡ رَءُوفٞ رَّحِيمٞ",
+        why: "Allah has turned in mercy to the Prophet, and to the Emigrants and the Helpers who followed him in the hour of hardship, after the hearts of a party of them had almost swerved; then He turned to them — He is Kind and Merciful to them. Ibn Kathir: the hour of hardship was the expedition of Tabuk, set out in a year of drought and intense heat, with little provision and little water.\n\nSome hearts almost swerved, and the verse says so plainly — and then says that Allah turned to them. Mentioning the Prophet ﷺ first, with those who followed him, honours them by placing their names beside his.\n\nThe next verse continues with the three who stayed behind from that expedition and were forgiven after the earth closed in on them (9:118).",
+        whyAr: "﴿لَّقَد تَّابَ ٱللَّهُ عَلَى ٱلنَّبِيِّ وَٱلۡمُهَٰجِرِينَ وَٱلۡأَنصَارِ ٱلَّذِينَ ٱتَّبَعُوهُ فِي سَاعَةِ ٱلۡعُسۡرَةِ مِنۢ بَعۡدِ مَا كَادَ يَزِيغُ قُلُوبُ فَرِيقٖ مِّنۡهُمۡ ثُمَّ تَابَ عَلَيۡهِمۡۚ إِنَّهُۥ بِهِمۡ رَءُوفٞ رَّحِيمٞ﴾. قال ابنُ كثير: ساعةُ العسرة هي غزوةُ تبوك، خرجوا إليها في سنةٍ مجدبة وحرٍّ شديد، مع قلّةٍ في الزاد والماء.\n\nفبعضُ القلوب كادت تميل، والآيةُ تقول ذلك صراحة، ثم تقول إنّ الله تاب عليهم. وذِكرُ النبيّ ﷺ أوّلًا مع من اتّبعوه تشريفٌ لهم، لأنّ أسماءهم تأتي بجانب اسمه.\n\nوالآيةُ التالية تكمل بالثلاثة الذين تخلّفوا عن تلك الغزوة، فتاب الله عليهم بعد أن اشتدّ عليهم الضيق.",
+        plain: "The hour of hardship was Tabuk — a year of drought, intense heat, little food and water (Ibn Kathir). Some hearts almost swerved, and the verse says so plainly; then it says Allah turned to them, and names them beside the Prophet ﷺ.",
+        plainAr: "ساعةُ العسرة هي تبوك: سنةٌ مجدبة، وحرٌّ شديد، وقلّةٌ في الطعام والماء (ابن كثير). وبعضُ القلوب كادت تميل، والآيةُ تقول ذلك صراحة، ثم تقول إنّ الله تاب عليهم، وتذكرهم بجانب النبيّ ﷺ.",
+        links: [
+          {
+            ref: "Surah At-Tawbah (9:118)",
+            ar: "وَعَلَى ٱلثَّلَٰثَةِ ٱلَّذِينَ خُلِّفُواْ حَتَّىٰٓ إِذَا ضَاقَتۡ عَلَيۡهِمُ ٱلۡأَرۡضُ بِمَا رَحُبَتۡ وَضَاقَتۡ عَلَيۡهِمۡ أَنفُسُهُمۡ وَظَنُّوٓاْ أَن لَّا مَلۡجَأَ مِنَ ٱللَّهِ إِلَّآ إِلَيۡهِ ثُمَّ تَابَ عَلَيۡهِمۡ لِيَتُوبُوٓاْۚ إِنَّ ٱللَّهَ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+            en: "And [He also forgave] the three who were left behind [and regretted their error] to the point that the earth closed in on them in spite of its vastness and their souls confined them and they were certain that there is no refuge from Allah except in Him. Then He turned to them so they could repent. Indeed, Allah is the Accepting of repentance, the Merciful.",
+            how: "The next verse turns to the three who stayed behind, forgiven after the earth closed in on them.",
+            howAr: "والآيةُ التالية تنتقل إلى الثلاثة المتخلّفين: ﴿وَعَلَى ٱلثَّلَٰثَةِ ٱلَّذِينَ خُلِّفُواْ حَتَّىٰٓ إِذَا ضَاقَتۡ عَلَيۡهِمُ ٱلۡأَرۡضُ بِمَا رَحُبَتۡ﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:117), read with 9:118; the hour of hardship: Tafsir Ibn Kathir on 9:117",
+        refAr: "سورة التوبة، الآية ١١٧، مع الآية ١١٨؛ وساعةُ العسرة: تفسير ابن كثير عند الآية",
+        strength: "tafsir"
       }
     ]
   },
@@ -11328,6 +11470,40 @@ const TADABBUR = {
         }
         ],
         ref: "Surah Yunus (10:99-100)",
+        strength: "quran"
+      },
+      {
+        n: 90,
+        ar: "۞ وَجَٰوَزۡنَا بِبَنِيٓ إِسۡرَٰٓءِيلَ ٱلۡبَحۡرَ فَأَتۡبَعَهُمۡ فِرۡعَوۡنُ وَجُنُودُهُۥ بَغۡيٗا وَعَدۡوًاۖ حَتَّىٰٓ إِذَآ أَدۡرَكَهُ ٱلۡغَرَقُ قَالَ ءَامَنتُ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا ٱلَّذِيٓ ءَامَنَتۡ بِهِۦ بَنُوٓاْ إِسۡرَٰٓءِيلَ وَأَنَا۠ مِنَ ٱلۡمُسۡلِمِينَ",
+        why: "We brought the Children of Israel across the sea, and Pharaoh and his soldiers pursued them in tyranny and aggression — until, when drowning overtook him, he said: I believe that there is no god but the One the Children of Israel believe in, and I am of those who submit. The man who had said 'I am your lord, most high' (79:24) now names his God only as 'the One they believe in' — and only with the water at his throat.\n\nThe answer comes in the next verse: now? When you disobeyed before and were of the corrupters (10:91). An-Nisa' gives the rule behind it: repentance is not for the one who says 'now I repent' when death comes to him (4:18).\n\nAnd yet his body was kept: today We will save your body, so that you may be a sign for those after you (10:92).",
+        whyAr: "﴿۞ وَجَٰوَزۡنَا بِبَنِيٓ إِسۡرَٰٓءِيلَ ٱلۡبَحۡرَ فَأَتۡبَعَهُمۡ فِرۡعَوۡنُ وَجُنُودُهُۥ بَغۡيٗا وَعَدۡوًاۖ حَتَّىٰٓ إِذَآ أَدۡرَكَهُ ٱلۡغَرَقُ قَالَ ءَامَنتُ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا ٱلَّذِيٓ ءَامَنَتۡ بِهِۦ بَنُوٓاْ إِسۡرَٰٓءِيلَ وَأَنَا۠ مِنَ ٱلۡمُسۡلِمِينَ﴾. فالذي قال: ﴿أَنَا۠ رَبُّكُمُ ٱلۡأَعۡلَىٰ﴾، لا يسمّي إلهَه الآن إلا بأنّه الذي آمن به بنو إسرائيل، والماءُ قد بلغ حلقه.\n\nوالجوابُ في الآية التالية: ﴿ءَآلۡـَٰٔنَ وَقَدۡ عَصَيۡتَ قَبۡلُ وَكُنتَ مِنَ ٱلۡمُفۡسِدِينَ﴾. والنساءُ تذكر القاعدةَ التي وراء ذلك: ﴿وَلَيۡسَتِ ٱلتَّوۡبَةُ لِلَّذِينَ يَعۡمَلُونَ ٱلسَّيِّـَٔاتِ حَتَّىٰٓ إِذَا حَضَرَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ إِنِّي تُبۡتُ ٱلۡـَٰٔنَ﴾.\n\nومع ذلك حُفظ بدنُه: ﴿فَٱلۡيَوۡمَ نُنَجِّيكَ بِبَدَنِكَ لِتَكُونَ لِمَنۡ خَلۡفَكَ ءَايَةٗۚ﴾.",
+        plain: "The man who had said 'I am your lord, most high' believed only with the water at his throat — and was answered: now? (10:91). An-Nisa' gives the rule: repentance is not accepted when death has already come (4:18). Yet his body was kept as a sign for those after him (10:92).",
+        plainAr: "الذي ادّعى أنّه الربُّ الأعلى لم يؤمن إلا والماءُ عند حلقه، فجاءه الجوابُ مستنكرًا تأخّره. والنساءُ تذكر القاعدة: لا تُقبل التوبةُ حين يحضر الموت. ومع ذلك حُفظ بدنُه علامةً لمن بعده.",
+        links: [
+          {
+            ref: "Surah An-Nisa (4:18)",
+            ar: "وَلَيۡسَتِ ٱلتَّوۡبَةُ لِلَّذِينَ يَعۡمَلُونَ ٱلسَّيِّـَٔاتِ حَتَّىٰٓ إِذَا حَضَرَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ إِنِّي تُبۡتُ ٱلۡـَٰٔنَ وَلَا ٱلَّذِينَ يَمُوتُونَ وَهُمۡ كُفَّارٌۚ أُوْلَٰٓئِكَ أَعۡتَدۡنَا لَهُمۡ عَذَابًا أَلِيمٗا",
+            en: "But repentance is not [accepted] of those who [continue to] do evil deeds up until, when death comes to one of them, he says, \"Indeed, I have repented now,\" or of those who die while they are disbelievers. For them We have prepared a painful punishment.",
+            how: "An-Nisa' gives the rule behind the answer: repentance is not for the one who says 'now I repent' when death comes to him.",
+            howAr: "والنساءُ تذكر القاعدةَ التي وراء الجواب: ﴿حَتَّىٰٓ إِذَا حَضَرَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ إِنِّي تُبۡتُ ٱلۡـَٰٔنَ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:17)",
+            ar: "إِنَّمَا ٱلتَّوۡبَةُ عَلَى ٱللَّهِ لِلَّذِينَ يَعۡمَلُونَ ٱلسُّوٓءَ بِجَهَٰلَةٖ ثُمَّ يَتُوبُونَ مِن قَرِيبٖ فَأُوْلَٰٓئِكَ يَتُوبُ ٱللَّهُ عَلَيۡهِمۡۗ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمٗا",
+            en: "The repentance accepted by Allah is only for those who do wrong in ignorance [or carelessness] and then repent soon after. It is those to whom Allah will turn in forgiveness, and Allah is ever Knowing and Wise.",
+            how: "An-Nisa' gives the open door he missed: repentance is for those who do evil in ignorance and then repent soon after.",
+            howAr: "والنساءُ تذكر البابَ المفتوح الذي فاته: ﴿إِنَّمَا ٱلتَّوۡبَةُ عَلَى ٱللَّهِ لِلَّذِينَ يَعۡمَلُونَ ٱلسُّوٓءَ بِجَهَٰلَةٖ ثُمَّ يَتُوبُونَ مِن قَرِيبٖ﴾."
+          },
+          {
+            ref: "Surah An-Naziat (79:24)",
+            ar: "فَقَالَ أَنَا۠ رَبُّكُمُ ٱلۡأَعۡلَىٰ",
+            en: "And said, \"I am your most exalted lord.\"",
+            how: "An-Nazi'at gives his earlier claim: I am your lord, most high.",
+            howAr: "والنازعاتُ تذكر دعواه من قبل: ﴿فَقَالَ أَنَا۠ رَبُّكُمُ ٱلۡأَعۡلَىٰ﴾."
+          }
+        ],
+        ref: "Surah Yunus (10:90), read with 10:91-92, An-Nazi'at (79:24) and An-Nisa' (4:18)",
+        refAr: "سورة يونس، الآية ٩٠، مع الآيتين ٩١–٩٢ وسورة النازعات ٢٤ وسورة النساء ١٨",
         strength: "quran"
       }
     ]
@@ -13750,6 +13926,26 @@ const TADABBUR = {
         ref: "Surah Ash-Shura (42:37), read with 42:36, 42:38 and Al 'Imran (3:134); 'do not become angry': Sahih al-Bukhari 6116, from Abu Hurayrah",
         refAr: "سورة الشورى، الآية ٣٧، مع الآيتين ٣٦ و٣٨ وسورة آل عمران ١٣٤؛ ولا تغضب: صحيح البخاري ٦١١٦، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 36,
+        ar: "فَمَآ أُوتِيتُم مِّن شَيۡءٖ فَمَتَٰعُ ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۚ وَمَا عِندَ ٱللَّهِ خَيۡرٞ وَأَبۡقَىٰ لِلَّذِينَ ءَامَنُواْ وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ",
+        why: "Whatever you have been given is only the enjoyment of the life of this world; and what is with Allah is better and more lasting, for those who believe and rely on their Lord. The verse sorts everything a person owns into two: what is with you, which is enjoyment and ends, and what is with Allah, which is better and stays.\n\nThen the verses after describe who the lasting good is for: those who avoid the major sins and forgive when angry (42:37), who answer their Lord, establish the prayer, run their affairs by consultation, and spend (42:38).\n\nIbn Umar said: the Prophet ﷺ took me by the shoulder and said: be in this world as if you were a stranger, or a traveller passing through (al-Bukhari 6416).",
+        whyAr: "﴿فَمَآ أُوتِيتُم مِّن شَيۡءٖ فَمَتَٰعُ ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۚ وَمَا عِندَ ٱللَّهِ خَيۡرٞ وَأَبۡقَىٰ لِلَّذِينَ ءَامَنُواْ وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ﴾. فالآيةُ تقسم كلَّ ما يملكه الإنسانُ قسمين: ما عندك، وهو متاعٌ ينتهي، وما ادّخره الله لك، وهو خيرٌ ويبقى.\n\nثم تصف الآياتُ بعدها لمن هذا الخيرُ الباقي: ﴿وَٱلَّذِينَ يَجۡتَنِبُونَ كَبَٰٓئِرَ ٱلۡإِثۡمِ وَٱلۡفَوَٰحِشَ وَإِذَا مَا غَضِبُواْ هُمۡ يَغۡفِرُونَ﴾، ومن يجيبون ربَّهم، ويقيمون صلاتهم، ويتشاورون في أمورهم، ويبذلون من رزقهم.\n\nوقال ابنُ عمر: أخذ رسولُ الله ﷺ بمنكبي فقال: «كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ، أَوْ عَابِرُ سَبِيلٍ» (البخاري ٦٤١٦).",
+        plain: "Everything you own falls into two: what is with you — enjoyment that ends — and what is with Allah, better and lasting, for those who believe and rely on Him. The Prophet ﷺ said: be in this world as a stranger, or a traveller passing through (al-Bukhari 6416).",
+        plainAr: "كلُّ ما تملكه قسمان: ما عندك، وهو متاعٌ ينتهي، وما ادّخره الله لك، وهو خيرٌ يبقى، لمن آمن وتوكّل. وقال النبيّ ﷺ: كن في الدنيا كأنّك غريب، أو عابرُ سبيل (البخاري ٦٤١٦).",
+        links: [
+          {
+            ref: "Surah Ash-Shuraa (42:37)",
+            ar: "وَٱلَّذِينَ يَجۡتَنِبُونَ كَبَٰٓئِرَ ٱلۡإِثۡمِ وَٱلۡفَوَٰحِشَ وَإِذَا مَا غَضِبُواْ هُمۡ يَغۡفِرُونَ",
+            en: "And those who avoid the major sins and immoralities, and when they are angry, they forgive,",
+            how: "The next verse begins the description of who the lasting good is for: those who avoid the major sins, and forgive when angry.",
+            howAr: "والآيةُ التالية تبدأ وصفَ أهل الخير الباقي: ﴿وَٱلَّذِينَ يَجۡتَنِبُونَ كَبَٰٓئِرَ ٱلۡإِثۡمِ وَٱلۡفَوَٰحِشَ وَإِذَا مَا غَضِبُواْ هُمۡ يَغۡفِرُونَ﴾."
+          }
+        ],
+        ref: "Surah Ash-Shura (42:36), read with 42:37-38; the stranger and the traveller: Sahih al-Bukhari 6416, from Ibn Umar",
+        refAr: "سورة الشورى، الآية ٣٦، مع الآيتين ٣٧–٣٨؛ والغريبُ وعابرُ السبيل: صحيح البخاري ٦٤١٦، عن ابن عمر رضي الله عنهما",
+        strength: "hadith"
       }
     ]
   },
@@ -15154,6 +15350,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Hijr (15:74)",
         strength: "quran"
+      },
+      {
+        n: 88,
+        ar: "لَا تَمُدَّنَّ عَيۡنَيۡكَ إِلَىٰ مَا مَتَّعۡنَا بِهِۦٓ أَزۡوَٰجٗا مِّنۡهُمۡ وَلَا تَحۡزَنۡ عَلَيۡهِمۡ وَٱخۡفِضۡ جَنَاحَكَ لِلۡمُؤۡمِنِينَ",
+        why: "Do not extend your eyes towards what We have given some groups of them to enjoy, and do not grieve over them; and lower your wing to the believers. The verse before says: We have given you the seven oft-repeated verses and the great Quran (15:87). Ibn Kathir: having been given the Quran, be content with it, and do not look at the enjoyments they have.\n\nThen two commands about people: do not grieve over those who turn away, and lower your wing — be gentle and close — to those who believe.\n\nThe Prophet ﷺ gave the habit that protects the eye: look at those below you, and do not look at those above you; that is more fitting, so that you do not belittle Allah's blessing on you (Muslim 2963, from Abu Hurayrah). Ta-Ha gives the same command with its reason: do not extend your eyes… the provision of your Lord is better and more lasting (20:131).",
+        whyAr: "﴿لَا تَمُدَّنَّ عَيۡنَيۡكَ إِلَىٰ مَا مَتَّعۡنَا بِهِۦٓ أَزۡوَٰجٗا مِّنۡهُمۡ وَلَا تَحۡزَنۡ عَلَيۡهِمۡ وَٱخۡفِضۡ جَنَاحَكَ لِلۡمُؤۡمِنِينَ﴾. والآيةُ التي قبلها تقول: ﴿وَلَقَدۡ ءَاتَيۡنَٰكَ سَبۡعٗا مِّنَ ٱلۡمَثَانِي وَٱلۡقُرۡءَانَ ٱلۡعَظِيمَ﴾. قال ابنُ كثير: استغنِ بما آتاك الله من القرآن العظيم عمّا هم فيه من المتاع.\n\nثم أمران عن الناس: لا تحزن على من أعرض، وكن ليّنًا قريبًا من المؤمنين: ﴿وَٱخۡفِضۡ جَنَاحَكَ لِلۡمُؤۡمِنِينَ﴾.\n\nودلّ النبيّ ﷺ على العادة التي تحفظ العين: «انْظُرُوا إِلَى مَنْ أَسْفَلَ مِنْكُمْ وَلاَ تَنْظُرُوا إِلَى مَنْ هُوَ فَوْقَكُمْ فَهُوَ أَجْدَرُ أَنْ لاَ تَزْدَرُوا نِعْمَةَ اللَّهِ» (مسلم ٢٩٦٣، عن أبي هريرة رضي الله عنه). وطه تذكر الأمرَ نفسه مع سببه: ﴿وَرِزۡقُ رَبِّكَ خَيۡرٞ وَأَبۡقَىٰ﴾.",
+        plain: "You were given the Quran (15:87) — so do not look longingly at what others enjoy, said Ibn Kathir; do not grieve over those who turn away; and be gentle to the believers. The Prophet ﷺ said: look at those below you, not above you, so you do not belittle Allah's blessing (Muslim 2963).",
+        plainAr: "أُعطيتَ القرآن، فلا تنظر بشوقٍ إلى ما يتمتّع به غيرك، كما قال ابنُ كثير، ولا تحزن على من أعرض، وكن ليّنًا مع المؤمنين. وقال النبيّ ﷺ: انظروا إلى من هو أسفل منكم لا إلى من هو فوقكم، حتى لا تحتقروا نعمةَ الله (مسلم ٢٩٦٣).",
+        links: [
+          {
+            ref: "Surah Ta-Ha (20:131)",
+            ar: "وَلَا تَمُدَّنَّ عَيۡنَيۡكَ إِلَىٰ مَا مَتَّعۡنَا بِهِۦٓ أَزۡوَٰجٗا مِّنۡهُمۡ زَهۡرَةَ ٱلۡحَيَوٰةِ ٱلدُّنۡيَا لِنَفۡتِنَهُمۡ فِيهِۚ وَرِزۡقُ رَبِّكَ خَيۡرٞ وَأَبۡقَىٰ",
+            en: "And do not extend your eyes toward that by which We have given enjoyment to [some] categories of them, [its being but] the splendor of worldly life by which We test them. And the provision of your Lord is better and more enduring.",
+            how: "Ta-Ha gives the same command with its reason: the provision of your Lord is better and more lasting.",
+            howAr: "طه تذكر الأمرَ نفسه مع سببه: ﴿وَرِزۡقُ رَبِّكَ خَيۡرٞ وَأَبۡقَىٰ﴾."
+          },
+          {
+            ref: "Surah Al-Hijr (15:87)",
+            ar: "وَلَقَدۡ ءَاتَيۡنَٰكَ سَبۡعٗا مِّنَ ٱلۡمَثَانِي وَٱلۡقُرۡءَانَ ٱلۡعَظِيمَ",
+            en: "And We have certainly given you, [O Muhammad], seven of the often repeated [verses] and the great Qur'an.",
+            how: "The verse before gives what he already has: the seven oft-repeated verses and the great Quran.",
+            howAr: "والآيةُ التي قبلها تذكر ما أُعطيه: ﴿وَلَقَدۡ ءَاتَيۡنَٰكَ سَبۡعٗا مِّنَ ٱلۡمَثَانِي وَٱلۡقُرۡءَانَ ٱلۡعَظِيمَ﴾."
+          }
+        ],
+        ref: "Surah Al-Hijr (15:88), read with 15:87 and Ta-Ha (20:131); content with the Quran: Tafsir Ibn Kathir on 15:88; 'look at those below you': Sahih Muslim 2963, from Abu Hurayrah",
+        refAr: "سورة الحجر، الآية ٨٨، مع الآية ٨٧ وسورة طه ١٣١؛ والاستغناءُ بالقرآن: تفسير ابن كثير عند الآية. وانظروا إلى من هو أسفل منكم: صحيح مسلم ٢٩٦٣، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -16325,6 +16548,13 @@ const TADABBUR = {
             en: "And Allah presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\"",
             how: "An-Nazi'at gives Pharaoh's claim; At-Tahrim gives his own wife's prayer to be saved from him and from his deeds.",
             howAr: "النازعاتُ تذكر دعوى فرعون، والتحريمُ تذكر دعاءَ زوجته أن تنجو منه ومن عمله: ﴿رَبِّ ٱبۡنِ لِي عِندَكَ بَيۡتٗا فِي ٱلۡجَنَّةِ وَنَجِّنِي مِن فِرۡعَوۡنَ وَعَمَلِهِۦ﴾."
+          },
+          {
+            ref: "Surah Yunus (10:90)",
+            ar: "۞ وَجَٰوَزۡنَا بِبَنِيٓ إِسۡرَٰٓءِيلَ ٱلۡبَحۡرَ فَأَتۡبَعَهُمۡ فِرۡعَوۡنُ وَجُنُودُهُۥ بَغۡيٗا وَعَدۡوًاۖ حَتَّىٰٓ إِذَآ أَدۡرَكَهُ ٱلۡغَرَقُ قَالَ ءَامَنتُ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا ٱلَّذِيٓ ءَامَنَتۡ بِهِۦ بَنُوٓاْ إِسۡرَٰٓءِيلَ وَأَنَا۠ مِنَ ٱلۡمُسۡلِمِينَ",
+            en: "And We took the Children of Israel across the sea, and Pharaoh and his soldiers pursued them in tyranny and enmity until, when drowning overtook him, he said, \"I believe that there is no deity except that in whom the Children of Israel believe, and I am of the Muslims.\"",
+            how: "Yunus gives the end of that claim: drowning, he said he believed in the One the Children of Israel believe in.",
+            howAr: "ويونسُ تذكر نهايةَ تلك الدعوى: ﴿حَتَّىٰٓ إِذَآ أَدۡرَكَهُ ٱلۡغَرَقُ قَالَ ءَامَنتُ﴾."
           }
         ],
         ref: "Surah An-Nazi'at (79:24)",
