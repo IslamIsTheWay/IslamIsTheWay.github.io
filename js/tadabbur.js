@@ -3188,6 +3188,26 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:206), read with 2:204-207",
         refAr: "سورة البقرة، الآية ٢٠٦، مع الآيات ٢٠٤–٢٠٧",
         strength: "quran"
+      },
+      {
+        n: 207,
+        ar: "وَمِنَ ٱلنَّاسِ مَن يَشۡرِي نَفۡسَهُ ٱبۡتِغَآءَ مَرۡضَاتِ ٱللَّهِۚ وَٱللَّهُ رَءُوفُۢ بِٱلۡعِبَادِ",
+        why: "And among the people is he who sells himself, seeking the pleasure of Allah. And Allah is Kind to His servants. It comes straight after the man who is too proud to take advice (2:204-206).\n\nThe two men are set side by side. The first keeps everything for himself and will not give up even his pride; the second gives up his very self — his time, his comfort, his life if needed — and asks only for Allah's pleasure.\n\nAnd the verse ends with kindness: Allah is gentle with His servants, and such a sale is never a loss.",
+        whyAr: "﴿وَمِنَ ٱلنَّاسِ مَن يَشۡرِي نَفۡسَهُ ٱبۡتِغَآءَ مَرۡضَاتِ ٱللَّهِۚ وَٱللَّهُ رَءُوفُۢ بِٱلۡعِبَادِ﴾. وتأتي بعد الرجل الذي يأبى النصيحةَ كبرًا مباشرة.\n\nفالرجلان يوضعان جنبًا إلى جنب. الأوّلُ يحتفظ بكلّ شيءٍ لنفسه ولا يتنازل حتى عن كبره، والثاني يبذل نفسه، من وقته وراحته وحياته إن لزم، ولا يطلب إلا رضا الله.\n\nوتُختم الآيةُ بالرأفة: فالله رفيقٌ بعباده، وهذا البيعُ لا يخسر أبدًا.",
+        plain: "Set beside the proud man who will not take advice (2:204-206): this man gives up his very self — his time, his comfort, his life if needed — asking only for Allah's pleasure. And the verse ends with kindness: Allah is gentle with His servants, and such a sale is never a loss.",
+        plainAr: "يُوضع بجانب المتكبّر الذي يأبى النصيحة: رجلٌ يبذل نفسه، من وقته وراحته وحياته إن لزم، ولا يطلب إلا رضا الله. وتُختم الآيةُ بالرأفة: فالله رفيقٌ بعباده، وهذا البيعُ لا يخسر أبدًا.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:206)",
+            ar: "وَإِذَا قِيلَ لَهُ ٱتَّقِ ٱللَّهَ أَخَذَتۡهُ ٱلۡعِزَّةُ بِٱلۡإِثۡمِۚ فَحَسۡبُهُۥ جَهَنَّمُۖ وَلَبِئۡسَ ٱلۡمِهَادُ",
+            en: "And when it is said to him, \"Fear Allah,\" pride in the sin takes hold of him. Sufficient for him is Hellfire, and how wretched is the resting place.",
+            how: "The verse before is the opposite man: when told to fear Allah, pride in sin takes hold of him.",
+            howAr: "والآيةُ التي قبلها هي الرجلُ المقابل: ﴿وَإِذَا قِيلَ لَهُ ٱتَّقِ ٱللَّهَ أَخَذَتۡهُ ٱلۡعِزَّةُ بِٱلۡإِثۡمِۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:207), read with 2:204-206",
+        refAr: "سورة البقرة، الآية ٢٠٧، مع الآيات ٢٠٤–٢٠٦",
+        strength: "quran"
       }
     ]
   },
@@ -4983,6 +5003,26 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Mu'minun (23:104), read with 23:103, 23:105 and 23:1-2",
         refAr: "سورة المؤمنون، الآية ١٠٤، مع الآيتين ١٠٣ و١٠٥ والآيتين ١ و٢",
+        strength: "quran"
+      },
+      {
+        n: 105,
+        ar: "أَلَمۡ تَكُنۡ ءَايَٰتِي تُتۡلَىٰ عَلَيۡكُمۡ فَكُنتُم بِهَا تُكَذِّبُونَ",
+        why: "Were not My verses recited to you, and you used to deny them? It is said to those whose faces the Fire scorches (23:104).\n\nThe question is not asked for information; it shows that the warning had reached them. Their punishment is tied to what they did with what they heard.\n\nThe next verse gives their answer: our Lord, our wretchedness overcame us, and we were a people astray (23:106).",
+        whyAr: "﴿أَلَمۡ تَكُنۡ ءَايَٰتِي تُتۡلَىٰ عَلَيۡكُمۡ فَكُنتُم بِهَا تُكَذِّبُونَ﴾. يُقال ذلك للذين تلفح النارُ وجوههم.\n\nفالسؤالُ ليس طلبًا لمعلومة، بل إظهارٌ لأنّ الإنذار بلغهم. فعقوبتُهم مربوطةٌ بما فعلوه بما سمعوه.\n\nوالآيةُ التالية تذكر جوابهم: ﴿قَالُواْ رَبَّنَا غَلَبَتۡ عَلَيۡنَا شِقۡوَتُنَا وَكُنَّا قَوۡمٗا ضَآلِّينَ﴾.",
+        plain: "Said to those whose faces the Fire scorches (23:104). The question is not for information; it shows the warning had reached them, and their punishment is tied to what they did with what they heard. Their answer comes next: our wretchedness overcame us (23:106).",
+        plainAr: "يُقال للذين تلفح النارُ وجوههم. والسؤالُ ليس طلبًا لمعلومة، بل إظهارٌ لأنّ الإنذار بلغهم، فعقوبتُهم مربوطةٌ بما فعلوه بما سمعوه. ثم يأتي جوابُهم في الآية التالية.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:104)",
+            ar: "تَلۡفَحُ وُجُوهَهُمُ ٱلنَّارُ وَهُمۡ فِيهَا كَٰلِحُونَ",
+            en: "The Fire will sear their faces, and they therein will have taut smiles.",
+            how: "The verse before: the Fire scorches their faces.",
+            howAr: "والآيةُ التي قبلها: ﴿تَلۡفَحُ وُجُوهَهُمُ ٱلنَّارُ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:105), read with 23:104 and 23:106",
+        refAr: "سورة المؤمنون، الآية ١٠٥، مع الآيتين ١٠٤ و١٠٦",
         strength: "quran"
       }
     ]
@@ -11845,6 +11885,26 @@ const TADABBUR = {
         ref: "Surah At-Tawbah (9:41), read with 9:38 and 9:42",
         refAr: "سورة التوبة، الآية ٤١، مع الآيتين ٣٨ و٤٢",
         strength: "quran"
+      },
+      {
+        n: 42,
+        ar: "لَوۡ كَانَ عَرَضٗا قَرِيبٗا وَسَفَرٗا قَاصِدٗا لَّٱتَّبَعُوكَ وَلَٰكِنۢ بَعُدَتۡ عَلَيۡهِمُ ٱلشُّقَّةُۚ وَسَيَحۡلِفُونَ بِٱللَّهِ لَوِ ٱسۡتَطَعۡنَا لَخَرَجۡنَا مَعَكُمۡ يُهۡلِكُونَ أَنفُسَهُمۡ وَٱللَّهُ يَعۡلَمُ إِنَّهُمۡ لَكَٰذِبُونَ",
+        why: "Had it been a near gain and an easy journey, they would have followed you; but the distance was long for them. And they will swear by Allah: had we been able, we would have gone out with you. They destroy themselves, and Allah knows that they are liars.\n\nIt follows the command to go forth light or heavy (9:41). Their readiness depended on the reward being close and the road short.\n\nTheir excuse was an oath that they could not go; the verse says the oath itself harmed them, because Allah knew it was false.",
+        whyAr: "﴿لَوۡ كَانَ عَرَضٗا قَرِيبٗا وَسَفَرٗا قَاصِدٗا لَّٱتَّبَعُوكَ وَلَٰكِنۢ بَعُدَتۡ عَلَيۡهِمُ ٱلشُّقَّةُۚ وَسَيَحۡلِفُونَ بِٱللَّهِ لَوِ ٱسۡتَطَعۡنَا لَخَرَجۡنَا مَعَكُمۡ يُهۡلِكُونَ أَنفُسَهُمۡ وَٱللَّهُ يَعۡلَمُ إِنَّهُمۡ لَكَٰذِبُونَ﴾.\n\nوتأتي بعد الأمر بالنفير خفافًا وثقالًا. فاستعدادُهم كان مشروطًا بقرب الغنيمة وقصر الطريق.\n\nوعذرُهم كان قسَمًا بأنّهم لم يستطيعوا، والآيةُ تقول إنّ القسمَ نفسه أهلكهم، لأنّ الله يعلم أنّه كاذب.",
+        plain: "After the command to go forth light or heavy (9:41): their readiness depended on the reward being close and the road short. Their excuse was an oath that they could not go — and the oath itself harmed them, because Allah knew it was false.",
+        plainAr: "بعد الأمر بالنفير في كلّ حال: كان استعدادُهم مشروطًا بقرب الغنيمة وقصر الطريق. وعذرُهم قسَمٌ بأنّهم عاجزون، والقسمُ نفسه أهلكهم، لأنّ الله يعلم أنّه كاذب.",
+        links: [
+          {
+            ref: "Surah At-Tawbah (9:41)",
+            ar: "ٱنفِرُواْ خِفَافٗا وَثِقَالٗا وَجَٰهِدُواْ بِأَمۡوَٰلِكُمۡ وَأَنفُسِكُمۡ فِي سَبِيلِ ٱللَّهِۚ ذَٰلِكُمۡ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ",
+            en: "Go forth, whether light or heavy, and strive with your wealth and your lives in the cause of Allah. That is better for you, if you only knew.",
+            how: "The verse before is the command: go forth, light or heavy.",
+            howAr: "والآيةُ التي قبلها هي الأمر: ﴿ٱنفِرُواْ خِفَافٗا وَثِقَالٗا﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:42), read with 9:41",
+        refAr: "سورة التوبة، الآية ٤٢، مع الآية ٤١",
+        strength: "quran"
       }
     ]
   },
@@ -12632,6 +12692,26 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Hadid (57:25), read with Saba' (34:10-11)",
         refAr: "سورة الحديد، الآية ٢٥، مع سورة سبأ ١٠–١١",
+        strength: "quran"
+      },
+      {
+        n: 24,
+        ar: "ٱلَّذِينَ يَبۡخَلُونَ وَيَأۡمُرُونَ ٱلنَّاسَ بِٱلۡبُخۡلِۗ وَمَن يَتَوَلَّ فَإِنَّ ٱللَّهَ هُوَ ٱلۡغَنِيُّ ٱلۡحَمِيدُ",
+        why: "Those who are stingy and order people to be stingy. And whoever turns away — then indeed, Allah is the Free of need, the Praiseworthy. It follows the verse that says Allah does not love every arrogant boaster (57:23).\n\nStinginess here is double: keeping one's own wealth back, and teaching others to do the same. And the answer to it is calm: Allah needs nothing from anyone, and He is praised whether they give or not.\n\nThe next verse names what was sent for justice: the messengers with clear proofs, the Book, the Balance, and iron (57:25).",
+        whyAr: "﴿ٱلَّذِينَ يَبۡخَلُونَ وَيَأۡمُرُونَ ٱلنَّاسَ بِٱلۡبُخۡلِۗ وَمَن يَتَوَلَّ فَإِنَّ ٱللَّهَ هُوَ ٱلۡغَنِيُّ ٱلۡحَمِيدُ﴾. وتأتي بعد الآية التي تذمّ المتكبّر المتباهي.\n\nفالبخلُ هنا مضاعف: إمساكُ المرء ماله، ودعوةُ غيره إلى الإمساك. والجوابُ هادئ: الله لا يحتاج إلى أحد، وهو محمودٌ أعطوا أو منعوا.\n\nوالآيةُ التالية تذكر ما أُرسل لإقامة العدل: ﴿لَقَدۡ أَرۡسَلۡنَا رُسُلَنَا بِٱلۡبَيِّنَٰتِ وَأَنزَلۡنَا مَعَهُمُ ٱلۡكِتَٰبَ وَٱلۡمِيزَانَ﴾.",
+        plain: "Stinginess doubled: keeping one's own wealth back, and teaching others to do the same. The answer is calm: Allah needs nothing from anyone, and He is praised whether they give or not. The next verse names what was sent for justice: messengers, the Book, the Balance and iron (57:25).",
+        plainAr: "البخلُ هنا مضاعف: يمسك المرءُ ماله، ويدعو غيره إلى الإمساك. والجوابُ هادئ: الله لا يحتاج إلى أحد، وهو محمودٌ أعطوا أو منعوا. والآيةُ التالية تذكر ما أُرسل لإقامة العدل.",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:25)",
+            ar: "لَقَدۡ أَرۡسَلۡنَا رُسُلَنَا بِٱلۡبَيِّنَٰتِ وَأَنزَلۡنَا مَعَهُمُ ٱلۡكِتَٰبَ وَٱلۡمِيزَانَ لِيَقُومَ ٱلنَّاسُ بِٱلۡقِسۡطِۖ وَأَنزَلۡنَا ٱلۡحَدِيدَ فِيهِ بَأۡسٞ شَدِيدٞ وَمَنَٰفِعُ لِلنَّاسِ وَلِيَعۡلَمَ ٱللَّهُ مَن يَنصُرُهُۥ وَرُسُلَهُۥ بِٱلۡغَيۡبِۚ إِنَّ ٱللَّهَ قَوِيٌّ عَزِيزٞ",
+            en: "We have already sent Our messengers with clear evidences and sent down with them the Scripture and the balance that the people may maintain [their affairs] in justice. And We sent down iron, wherein is great military might and benefits for the people, and so that Allah may make evident those who support Him and His messengers unseen. Indeed, Allah is Powerful and Exalted in Might.",
+            how: "The next verse names what was sent for justice: the messengers with clear proofs, the Book and the Balance.",
+            howAr: "والآيةُ التالية تذكر ما أُرسل لإقامة العدل: ﴿لَقَدۡ أَرۡسَلۡنَا رُسُلَنَا بِٱلۡبَيِّنَٰتِ وَأَنزَلۡنَا مَعَهُمُ ٱلۡكِتَٰبَ وَٱلۡمِيزَانَ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:24), read with 57:23 and 57:25",
+        refAr: "سورة الحديد، الآية ٢٤، مع الآيتين ٢٣ و٢٥",
         strength: "quran"
       }
     ]
@@ -15705,6 +15785,26 @@ const TADABBUR = {
         ref: "Surah As-Sajdah (32:5), read with Al-Hajj (22:47) and Al-Ma'arij (70:4)",
         refAr: "سورة السجدة، الآية ٥، مع سورة الحجّ ٤٧ وسورة المعارج ٤",
         strength: "quran"
+      },
+      {
+        n: 4,
+        ar: "ٱللَّهُ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَا فِي سِتَّةِ أَيَّامٖ ثُمَّ ٱسۡتَوَىٰ عَلَى ٱلۡعَرۡشِۖ مَا لَكُم مِّن دُونِهِۦ مِن وَلِيّٖ وَلَا شَفِيعٍۚ أَفَلَا تَتَذَكَّرُونَ",
+        why: "It is Allah who created the heavens and the earth and whatever is between them in six days; then He rose above the Throne. You have no protector or intercessor besides Him; will you not then remember?\n\nThe verse moves from creation to dependence: the One who made everything is the only one who can protect and the only one by whose permission anyone intercedes.\n\nThe next verse describes His ongoing rule: He arranges the affair from the heaven to the earth (32:5).",
+        whyAr: "﴿ٱللَّهُ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَا فِي سِتَّةِ أَيَّامٖ ثُمَّ ٱسۡتَوَىٰ عَلَى ٱلۡعَرۡشِۖ مَا لَكُم مِّن دُونِهِۦ مِن وَلِيّٖ وَلَا شَفِيعٍۚ أَفَلَا تَتَذَكَّرُونَ﴾.\n\nفالآيةُ تنتقل من الخلق إلى الحاجة: الذي صنع كلَّ شيء هو وحده الذي يحمي، ولا يشفع أحدٌ إلا بإذنه.\n\nوالآيةُ التالية تصف تدبيرَه المستمرّ: ﴿يُدَبِّرُ ٱلۡأَمۡرَ مِنَ ٱلسَّمَآءِ إِلَى ٱلۡأَرۡضِ﴾.",
+        plain: "The verse moves from creation to dependence: the One who made the heavens, the earth and all between them is the only protector, and none intercedes except by His leave — so remember. The next verse describes His ongoing rule: He arranges the affair from heaven to earth (32:5).",
+        plainAr: "تنتقل الآيةُ من الخلق إلى الحاجة: الذي صنع الكونَ كلَّه هو وحده الحامي، ولا يشفع أحدٌ إلا بإذنه، فتذكّروا. والآيةُ التالية تصف تدبيرَه المستمرّ لأمر الخلق.",
+        links: [
+          {
+            ref: "Surah As-Sajdah (32:5)",
+            ar: "يُدَبِّرُ ٱلۡأَمۡرَ مِنَ ٱلسَّمَآءِ إِلَى ٱلۡأَرۡضِ ثُمَّ يَعۡرُجُ إِلَيۡهِ فِي يَوۡمٖ كَانَ مِقۡدَارُهُۥٓ أَلۡفَ سَنَةٖ مِّمَّا تَعُدُّونَ",
+            en: "He arranges [each] matter from the heaven to the earth; then it will ascend to Him in a Day, the extent of which is a thousand years of those which you count.",
+            how: "The next verse describes His ongoing rule: He arranges the affair from the heaven to the earth.",
+            howAr: "والآيةُ التالية تصف تدبيرَه المستمرّ: ﴿يُدَبِّرُ ٱلۡأَمۡرَ مِنَ ٱلسَّمَآءِ إِلَى ٱلۡأَرۡضِ﴾."
+          }
+        ],
+        ref: "Surah As-Sajdah (32:4), read with 32:5",
+        refAr: "سورة السجدة، الآية ٤، مع الآية ٥",
+        strength: "quran"
       }
     ]
   },
@@ -17121,6 +17221,26 @@ const TADABBUR = {
         ref: "Surah Az-Zumar (39:6), read with 39:5",
         refAr: "سورة الزمر، الآية ٦، مع الآية ٥",
         strength: "quran"
+      },
+      {
+        n: 68,
+        ar: "وَنُفِخَ فِي ٱلصُّورِ فَصَعِقَ مَن فِي ٱلسَّمَٰوَٰتِ وَمَن فِي ٱلۡأَرۡضِ إِلَّا مَن شَآءَ ٱللَّهُۖ ثُمَّ نُفِخَ فِيهِ أُخۡرَىٰ فَإِذَا هُمۡ قِيَامٞ يَنظُرُونَ",
+        why: "And the Horn will be blown, and whoever is in the heavens and whoever is on the earth will fall dead, except whom Allah wills. Then it will be blown again, and at once they will be standing, looking on.\n\nTwo blasts: the first ends all life, the second raises all at once. The verse before showed the earth in His grip and the heavens folded in His right hand (39:67); this is what happens to everyone within them.\n\nThe next verses describe what follows: the earth shining with the light of its Lord, the record placed, and the prophets and witnesses brought (39:69).",
+        whyAr: "﴿وَنُفِخَ فِي ٱلصُّورِ فَصَعِقَ مَن فِي ٱلسَّمَٰوَٰتِ وَمَن فِي ٱلۡأَرۡضِ إِلَّا مَن شَآءَ ٱللَّهُۖ ثُمَّ نُفِخَ فِيهِ أُخۡرَىٰ فَإِذَا هُمۡ قِيَامٞ يَنظُرُونَ﴾.\n\nنفختان: الأولى تُنهي كلَّ حياة، والثانية تُقيم الجميعَ دفعةً واحدة. والآيةُ التي قبلها أرت الأرضَ في قبضته والسماواتِ مطويّةً بيمينه، وهذه ما يحدث لكلّ من فيهما.\n\nوالآيةُ التالية تصف ما بعد ذلك: ﴿وَأَشۡرَقَتِ ٱلۡأَرۡضُ بِنُورِ رَبِّهَا وَوُضِعَ ٱلۡكِتَٰبُ﴾.",
+        plain: "Two blasts: the first ends all life, the second raises everyone at once, standing and looking on. The verse before showed the earth in His grip and the heavens folded in His hand (39:67); this is what happens to all within them. Then the earth shines with its Lord's light and the record is laid open (39:69).",
+        plainAr: "نفختان: الأولى تُنهي كلَّ حياة، والثانية تُقيم الجميعَ دفعةً واحدة ينظرون. والآيةُ التي قبلها أرت الأرضَ في قبضته، وهذه ما يحدث لكلّ من فيها. ثم تضيء الساحةُ بنوره، ويُفتح سجلُّ الأعمال.",
+        links: [
+          {
+            ref: "Surah Az-Zumar (39:67)",
+            ar: "وَمَا قَدَرُواْ ٱللَّهَ حَقَّ قَدۡرِهِۦ وَٱلۡأَرۡضُ جَمِيعٗا قَبۡضَتُهُۥ يَوۡمَ ٱلۡقِيَٰمَةِ وَٱلسَّمَٰوَٰتُ مَطۡوِيَّٰتُۢ بِيَمِينِهِۦۚ سُبۡحَٰنَهُۥ وَتَعَٰلَىٰ عَمَّا يُشۡرِكُونَ",
+            en: "They have not appraised Allah with true appraisal, while the earth entirely will be [within] His grip on the Day of Resurrection, and the heavens will be folded in His right hand. Exalted is He and high above what they associate with Him.",
+            how: "The verse before: the whole earth within His grip on the Day of Resurrection.",
+            howAr: "والآيةُ التي قبلها: ﴿وَٱلۡأَرۡضُ جَمِيعٗا قَبۡضَتُهُۥ يَوۡمَ ٱلۡقِيَٰمَةِ﴾."
+          }
+        ],
+        ref: "Surah Az-Zumar (39:68), read with 39:67 and 39:69",
+        refAr: "سورة الزمر، الآية ٦٨، مع الآيتين ٦٧ و٦٩",
+        strength: "quran"
       }
     ]
   },
@@ -17389,6 +17509,26 @@ const TADABBUR = {
         ],
         ref: "Surah Ghafir (40:83), read with 40:82",
         refAr: "سورة غافر، الآية ٨٣، مع الآية ٨٢",
+        strength: "quran"
+      },
+      {
+        n: 47,
+        ar: "وَإِذۡ يَتَحَآجُّونَ فِي ٱلنَّارِ فَيَقُولُ ٱلضُّعَفَٰٓؤُاْ لِلَّذِينَ ٱسۡتَكۡبَرُوٓاْ إِنَّا كُنَّا لَكُمۡ تَبَعٗا فَهَلۡ أَنتُم مُّغۡنُونَ عَنَّا نَصِيبٗا مِّنَ ٱلنَّارِ",
+        why: "And when they argue within the Fire, the weak will say to those who were arrogant: we were your followers, so will you take from us some share of the Fire? It follows the exposure of Pharaoh's people to the Fire morning and evening (40:46).\n\nThe followers turn to the leaders they obeyed in this world and ask for help. The next verse gives the answer: we are all in it; Allah has already judged between His servants (40:48).\n\nFollowing someone does not move the account to him: each answers for himself.",
+        whyAr: "﴿وَإِذۡ يَتَحَآجُّونَ فِي ٱلنَّارِ فَيَقُولُ ٱلضُّعَفَٰٓؤُاْ لِلَّذِينَ ٱسۡتَكۡبَرُوٓاْ إِنَّا كُنَّا لَكُمۡ تَبَعٗا فَهَلۡ أَنتُم مُّغۡنُونَ عَنَّا نَصِيبٗا مِّنَ ٱلنَّارِ﴾. وتأتي بعد عرض آل فرعون على النار صباحًا ومساءً.\n\nفالأتباعُ يلجؤون إلى القادة الذين أطاعوهم في الدنيا ويطلبون العون. والآيةُ التالية تذكر الجواب: ﴿إِنَّا كُلّٞ فِيهَآ إِنَّ ٱللَّهَ قَدۡ حَكَمَ بَيۡنَ ٱلۡعِبَادِ﴾.\n\nفاتّباعُ أحدٍ لا ينقل الحسابَ إليه: كلٌّ يُسأل عن نفسه.",
+        plain: "In the Fire, the followers turn to the leaders they obeyed and ask them to carry some of the punishment. The answer: we are all in it; Allah has judged between His servants (40:48). Following someone does not move the account to him — each answers for himself.",
+        plainAr: "في النار يلجأ الأتباعُ إلى القادة الذين أطاعوهم، ويطلبون أن يحملوا عنهم شيئًا. والجواب: كلُّنا في العذاب سواء، والحكمُ قد صدر. فاتّباعُ أحدٍ لا ينقل الحسابَ إليه، بل يُسأل كلٌّ عن نفسه.",
+        links: [
+          {
+            ref: "Surah Ghafir (40:46)",
+            ar: "ٱلنَّارُ يُعۡرَضُونَ عَلَيۡهَا غُدُوّٗا وَعَشِيّٗاۚ وَيَوۡمَ تَقُومُ ٱلسَّاعَةُ أَدۡخِلُوٓاْ ءَالَ فِرۡعَوۡنَ أَشَدَّ ٱلۡعَذَابِ",
+            en: "The Fire, they are exposed to it morning and evening. And the Day the Hour appears [it will be said], \"Make the people of Pharaoh enter the severest punishment.\"",
+            how: "The verse before: the Fire, to which they are exposed morning and evening.",
+            howAr: "والآيةُ التي قبلها: ﴿ٱلنَّارُ يُعۡرَضُونَ عَلَيۡهَا غُدُوّٗا وَعَشِيّٗاۚ﴾."
+          }
+        ],
+        ref: "Surah Ghafir (40:47), read with 40:46 and 40:48",
+        refAr: "سورة غافر، الآية ٤٧، مع الآيتين ٤٦ و٤٨",
         strength: "quran"
       }
     ]
@@ -19424,6 +19564,26 @@ const TADABBUR = {
         ],
         ref: "Surah Ibrahim (14:43), read with 14:42",
         refAr: "سورة إبراهيم، الآية ٤٣، مع الآية ٤٢",
+        strength: "quran"
+      },
+      {
+        n: 28,
+        ar: "۞ أَلَمۡ تَرَ إِلَى ٱلَّذِينَ بَدَّلُواْ نِعۡمَتَ ٱللَّهِ كُفۡرٗا وَأَحَلُّواْ قَوۡمَهُمۡ دَارَ ٱلۡبَوَارِ",
+        why: "Have you not seen those who exchanged the favour of Allah for disbelief and settled their people in the home of ruin? It comes straight after the firm word that keeps believers steady (14:27).\n\nThey were given a favour — a message, a safe land, provision — and they traded it for disbelief. The verse says they did not fall alone: they led their people down with them.\n\nThe next verse names that home: Hell, which they will enter — and what a wretched place to settle (14:29).",
+        whyAr: "﴿۞ أَلَمۡ تَرَ إِلَى ٱلَّذِينَ بَدَّلُواْ نِعۡمَتَ ٱللَّهِ كُفۡرٗا وَأَحَلُّواْ قَوۡمَهُمۡ دَارَ ٱلۡبَوَارِ﴾. وتأتي بعد القول الثابت الذي يُثبّت المؤمنين مباشرة.\n\nأُعطوا نعمةً، من رسالةٍ وأمنٍ ورزق، فبادلوها بالكفر. والآيةُ تقول إنّهم لم يسقطوا وحدهم، بل أنزلوا قومهم معهم.\n\nوالآيةُ التالية تسمّي تلك الدار: ﴿جَهَنَّمَ يَصۡلَوۡنَهَاۖ وَبِئۡسَ ٱلۡقَرَارُ﴾.",
+        plain: "Right after the firm word that steadies the believers (14:27): people who were given a favour — a message, safety, provision — and traded it for disbelief. They did not fall alone; they led their people down with them, into the home named in the next verse (14:29).",
+        plainAr: "بعد القول الثابت الذي يُثبّت المؤمنين: قومٌ أُعطوا نعمةً من رسالةٍ وأمنٍ ورزق، فبادلوها بالكفر. ولم يسقطوا وحدهم، بل أنزلوا قومهم معهم إلى الدار التي تسمّيها الآيةُ التالية.",
+        links: [
+          {
+            ref: "Surah Ibrahim (14:27)",
+            ar: "يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ بِٱلۡقَوۡلِ ٱلثَّابِتِ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَفِي ٱلۡأٓخِرَةِۖ وَيُضِلُّ ٱللَّهُ ٱلظَّٰلِمِينَۚ وَيَفۡعَلُ ٱللَّهُ مَا يَشَآءُ",
+            en: "Allah keeps firm those who believe, with the firm word, in worldly life and in the Hereafter. And Allah sends astray the wrongdoers. And Allah does what He wills.",
+            how: "The verse before is the opposite: Allah keeps firm those who believe with the firm word.",
+            howAr: "والآيةُ التي قبلها هي العكس: ﴿يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ بِٱلۡقَوۡلِ ٱلثَّابِتِ﴾."
+          }
+        ],
+        ref: "Surah Ibrahim (14:28), read with 14:27 and 14:29",
+        refAr: "سورة إبراهيم، الآية ٢٨، مع الآيتين ٢٧ و٢٩",
         strength: "quran"
       }
     ]
