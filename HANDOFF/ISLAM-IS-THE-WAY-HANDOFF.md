@@ -8238,6 +8238,11 @@ the home count 578 → 666, runs counted in full):**
     657. Return links added in 14:34, 29:45, 12:86, 12:87). Home 722.
     4615 (Ibn Mas'ud on 5:87) was left out on purpose: it mentions the
     temporary marriage later forbidden, which would need its own note.
+19. 66:12, 59:22, 49:9, 28:7, 40:8, 18:82, 21:25, 29:64 (all already
+    pointed at; Monday fill 7 December 2026; al-Bukhari 3411, 7392, 2691,
+    2444, 3443, 4725; Muslim 2732 (edition 6927), 2858 (edition 7197 — the
+    quote skips the narrator's aside 'Yahya pointed'). Return links added
+    in 3:37, 28:9, 52:21, 57:20). Home 730.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

@@ -2996,6 +2996,33 @@ const TADABBUR = {
         ref: "Surah Al-Kahf (18:1), read with 18:2, Al-Fatihah (1:2) and Al-An'am (6:1); the greatest blessing: Tafsir Ibn Kathir on 18:1; the first ten verses: Sahih Muslim 809, from Abu ad-Darda'",
         refAr: "سورة الكهف، الآية ١، مع الآية ٢ وسورة الفاتحة ٢ وسورة الأنعام ١؛ وأعظمُ النعم: تفسير ابن كثير عند الآية. والعشرُ الأوائل: صحيح مسلم ٨٠٩، عن أبي الدرداء رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 82,
+        ar: "وَأَمَّا ٱلۡجِدَارُ فَكَانَ لِغُلَٰمَيۡنِ يَتِيمَيۡنِ فِي ٱلۡمَدِينَةِ وَكَانَ تَحۡتَهُۥ كَنزٞ لَّهُمَا وَكَانَ أَبُوهُمَا صَٰلِحٗا فَأَرَادَ رَبُّكَ أَن يَبۡلُغَآ أَشُدَّهُمَا وَيَسۡتَخۡرِجَا كَنزَهُمَا رَحۡمَةٗ مِّن رَّبِّكَۚ وَمَا فَعَلۡتُهُۥ عَنۡ أَمۡرِيۚ ذَٰلِكَ تَأۡوِيلُ مَا لَمۡ تَسۡطِع عَّلَيۡهِ صَبۡرٗا",
+        why: "As for the wall, it belonged to two orphan boys in the city; beneath it was a treasure of theirs, and their father had been a righteous man. So your Lord wanted them to reach their full strength and bring out their treasure, as a mercy from your Lord; I did not do it of my own accord. That is the explanation of what you could not bear patiently. Three strange acts, three hidden reasons — and this last one rests on a father: their father had been righteous.\n\nIbn Kathir: this shows that a righteous man is protected in his children, and the blessing of his worship reaches them in this world and the next. The father was dead; his goodness was still guarding his sons' wealth.\n\nAnd al-Khidr gives the credit away: I did not do it of my own accord. The Prophet ﷺ, having told the whole story, said: we wished Musa had been patient, so that Allah would tell us more of their story (al-Bukhari 4725, from Ubayy ibn Ka'b).",
+        whyAr: "﴿وَأَمَّا ٱلۡجِدَارُ فَكَانَ لِغُلَٰمَيۡنِ يَتِيمَيۡنِ فِي ٱلۡمَدِينَةِ وَكَانَ تَحۡتَهُۥ كَنزٞ لَّهُمَا وَكَانَ أَبُوهُمَا صَٰلِحٗا فَأَرَادَ رَبُّكَ أَن يَبۡلُغَآ أَشُدَّهُمَا وَيَسۡتَخۡرِجَا كَنزَهُمَا رَحۡمَةٗ مِّن رَّبِّكَۚ وَمَا فَعَلۡتُهُۥ عَنۡ أَمۡرِيۚ ذَٰلِكَ تَأۡوِيلُ مَا لَمۡ تَسۡطِع عَّلَيۡهِ صَبۡرٗا﴾. ثلاثةُ أفعالٍ غريبة، وثلاثةُ أسبابٍ خفيّة، وهذا الأخير يقوم على أب: ﴿وَكَانَ أَبُوهُمَا صَٰلِحٗا﴾.\n\nقال ابنُ كثير: فيه دليلٌ على أنّ الرجل الصالح يُحفظ في ذرّيته، وتشملهم بركةُ عبادته في حياتهم وفي آخرتهم. فالأبُ قد مات، وصلاحُه ما زال يحرس مالَ ولديه.\n\nوالخضرُ يردّ الفضلَ إلى ربّه: ﴿وَمَا فَعَلۡتُهُۥ عَنۡ أَمۡرِيۚ﴾. وقال النبيّ ﷺ بعد أن حكى القصّة كلَّها: «وَدِدْنَا أَنَّ مُوسَى كَانَ صَبَرَ حَتَّى يَقُصَّ اللَّهُ عَلَيْنَا مِنْ خَبَرِهِمَا» (البخاري ٤٧٢٥، عن أبيّ بن كعب رضي الله عنه).",
+        plain: "Three strange acts, three hidden reasons — and the last rests on a dead father: their father had been righteous. Ibn Kathir: a righteous man is protected in his children; his goodness was still guarding his sons' wealth. And al-Khidr gave the credit away: I did not do it of my own accord.",
+        plainAr: "ثلاثةُ أفعالٍ غريبة، وثلاثةُ أسبابٍ خفيّة، والأخيرُ يقوم على أبٍ ميّت كان صالحًا. قال ابنُ كثير: الرجلُ الصالح يُحفظ في ذرّيته، فصلاحُه ما زال يحرس مالَ ولديه. والخضرُ ردّ الفضلَ إلى ربّه، فلم ينسب الفعلَ إلى نفسه.",
+        links: [
+          {
+            ref: "Surah Al-Kahf (18:65)",
+            ar: "فَوَجَدَا عَبۡدٗا مِّنۡ عِبَادِنَآ ءَاتَيۡنَٰهُ رَحۡمَةٗ مِّنۡ عِندِنَا وَعَلَّمۡنَٰهُ مِن لَّدُنَّا عِلۡمٗا",
+            en: "And they found a servant from among Our servants to whom we had given mercy from us and had taught him from Us a [certain] knowledge.",
+            how: "The story's opening describes al-Khidr: a servant given mercy from Us and taught knowledge from Us — the mercy this verse explains.",
+            howAr: "وأوّلُ القصّة يصف الخضر: ﴿ءَاتَيۡنَٰهُ رَحۡمَةٗ مِّنۡ عِندِنَا وَعَلَّمۡنَٰهُ مِن لَّدُنَّا عِلۡمٗا﴾."
+          },
+          {
+            ref: "Surah Al-Kahf (18:77)",
+            ar: "فَٱنطَلَقَا حَتَّىٰٓ إِذَآ أَتَيَآ أَهۡلَ قَرۡيَةٍ ٱسۡتَطۡعَمَآ أَهۡلَهَا فَأَبَوۡاْ أَن يُضَيِّفُوهُمَا فَوَجَدَا فِيهَا جِدَارٗا يُرِيدُ أَن يَنقَضَّ فَأَقَامَهُۥۖ قَالَ لَوۡ شِئۡتَ لَتَّخَذۡتَ عَلَيۡهِ أَجۡرٗا",
+            en: "So they set out, until when they came to the people of a town, they asked its people for food, but they refused to offer them hospitality. And they found therein a wall about to collapse, so al-Khidh r restored it. [Moses] said, \"If you wished, you could have taken for it a payment.\"",
+            how: "The act this verse explains: they found a wall about to fall down, and he set it straight.",
+            howAr: "والفعلُ الذي تفسّره هذه الآية: ﴿فَوَجَدَا فِيهَا جِدَارٗا يُرِيدُ أَن يَنقَضَّ فَأَقَامَهُۥۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Kahf (18:82), read with 18:65 and 18:77; the righteous father: Tafsir Ibn Kathir on 18:82; 'we wished Musa had been patient': Sahih al-Bukhari 4725, from Ubayy ibn Ka'b",
+        refAr: "سورة الكهف، الآية ٨٢، مع الآيتين ٦٥ و٧٧؛ والأبُ الصالح: تفسير ابن كثير عند الآية. ووددنا أنّ موسى صبر: صحيح البخاري ٤٧٢٥، عن أبيّ بن كعب رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -3615,6 +3642,33 @@ const TADABBUR = {
         ref: "Surah Al-Anbiya' (21:90), read with 21:89, Al 'Imran (3:38) and Al-A'raf (7:56); 'set his wife right': Tafsir Ibn Kathir on 21:90",
         refAr: "سورة الأنبياء، الآية ٩٠، مع الآية ٨٩ وسورة آل عمران ٣٨ وسورة الأعراف ٥٦؛ وإصلاحُ الزوجة: تفسير ابن كثير عند الآية",
         strength: "tafsir"
+      },
+      {
+        n: 25,
+        ar: "وَمَآ أَرۡسَلۡنَا مِن قَبۡلِكَ مِن رَّسُولٍ إِلَّا نُوحِيٓ إِلَيۡهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدُونِ",
+        why: "And We sent no messenger before you except that We revealed to him: there is no god but Me, so worship Me. Every messenger, one sentence. The laws differed from prophet to prophet; the message at their centre did not.\n\nThe Prophet ﷺ said: the prophets are brothers from one father — their mothers differ, and their religion is one (al-Bukhari 3443, from Abu Hurayrah). An-Nahl says the same of every nation: We sent to every nation a messenger: worship Allah and avoid false gods (16:36).\n\nAnd Ta-Ha gives the words as Musa first heard them at the fire: I am Allah, there is no god but Me, so worship Me, and establish the prayer for My remembrance (20:14).",
+        whyAr: "﴿وَمَآ أَرۡسَلۡنَا مِن قَبۡلِكَ مِن رَّسُولٍ إِلَّا نُوحِيٓ إِلَيۡهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدُونِ﴾. كلُّ رسول، وجملةٌ واحدة. فالشرائعُ اختلفت من نبيٍّ إلى نبيّ، أمّا الرسالةُ التي في قلبها فلم تختلف.\n\nوقال النبيّ ﷺ: «وَالأَنْبِيَاءُ إِخْوَةٌ لِعَلاَّتٍ، أُمَّهَاتُهُمْ شَتَّى، وَدِينُهُمْ وَاحِدٌ» (البخاري ٣٤٤٣، عن أبي هريرة رضي الله عنه). والنحلُ تقول الشيءَ نفسه عن كلّ أمّة: ﴿وَلَقَدۡ بَعَثۡنَا فِي كُلِّ أُمَّةٖ رَّسُولًا أَنِ ٱعۡبُدُواْ ٱللَّهَ وَٱجۡتَنِبُواْ ٱلطَّٰغُوتَۖ﴾.\n\nوطه تذكر الكلماتِ كما سمعها موسى أوّلَ مرّة عند النار: ﴿إِنَّنِيٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدۡنِي وَأَقِمِ ٱلصَّلَوٰةَ لِذِكۡرِيٓ﴾.",
+        plain: "Every messenger was sent with one sentence: there is no god but Me, so worship Me. The laws differed; the message at their centre did not. The Prophet ﷺ said: the prophets are brothers — their mothers differ, and their religion is one (al-Bukhari 3443).",
+        plainAr: "أُرسل كلُّ رسولٍ بجملةٍ واحدة: لا معبودَ بحقٍّ إلا الله فاعبدوه. فالشرائعُ اختلفت، والرسالةُ التي في قلبها لم تختلف. وقال النبيّ ﷺ إنّ الأنبياء إخوة، أمّهاتُهم شتّى ودينُهم واحد (البخاري ٣٤٤٣).",
+        links: [
+          {
+            ref: "Surah Ta-Ha (20:14)",
+            ar: "إِنَّنِيٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدۡنِي وَأَقِمِ ٱلصَّلَوٰةَ لِذِكۡرِيٓ",
+            en: "Indeed, I am Allah. There is no deity except Me, so worship Me and establish prayer for My remembrance.",
+            how: "Ta-Ha gives the words as Musa first heard them: I am Allah, there is no god but Me, so worship Me.",
+            howAr: "طه تذكر الكلماتِ كما سمعها موسى أوّلَ مرّة: ﴿إِنَّنِيٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدۡنِي﴾."
+          },
+          {
+            ref: "Surah An-Nahl (16:36)",
+            ar: "وَلَقَدۡ بَعَثۡنَا فِي كُلِّ أُمَّةٖ رَّسُولًا أَنِ ٱعۡبُدُواْ ٱللَّهَ وَٱجۡتَنِبُواْ ٱلطَّٰغُوتَۖ فَمِنۡهُم مَّنۡ هَدَى ٱللَّهُ وَمِنۡهُم مَّنۡ حَقَّتۡ عَلَيۡهِ ٱلضَّلَٰلَةُۚ فَسِيرُواْ فِي ٱلۡأَرۡضِ فَٱنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلۡمُكَذِّبِينَ",
+            en: "And We certainly sent into every nation a messenger, [saying], \"Worship Allah and avoid Taghut.\" And among them were those whom Allah guided, and among them were those upon whom error was [deservedly] decreed. So proceed through the earth and observe how was the end of the deniers.",
+            how: "An-Nahl says it of every nation: We sent to every nation a messenger: worship Allah and avoid false gods.",
+            howAr: "والنحلُ تقولها عن كلّ أمّة: ﴿وَلَقَدۡ بَعَثۡنَا فِي كُلِّ أُمَّةٖ رَّسُولًا أَنِ ٱعۡبُدُواْ ٱللَّهَ وَٱجۡتَنِبُواْ ٱلطَّٰغُوتَۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Anbiya' (21:25), read with An-Nahl (16:36) and Ta-Ha (20:14); 'their religion is one': Sahih al-Bukhari 3443, from Abu Hurayrah",
+        refAr: "سورة الأنبياء، الآية ٢٥، مع سورة النحل ٣٦ وسورة طه ١٤؛ ودينُهم واحد: صحيح البخاري ٣٤٤٣، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -4532,11 +4586,52 @@ const TADABBUR = {
             en: "So her Lord accepted her with good acceptance and caused her to grow in a good manner and put her in the care of Zechariah. Every time Zechariah entered upon her in the prayer chamber, he found with her provision. He said, \"O Mary, from where is this [coming] to you?\" She said, \"It is from Allah. Indeed, Allah provides for whom He wills without account.\"",
             how: "Al 'Imran gives Maryam, the other woman named with her among the perfect: whenever Zakariyya entered upon her, he found provision with her.",
             howAr: "وآلُ عمران تذكر مريمَ، المرأةَ الأخرى التي ذُكرت معها في الكُمَّل: ﴿كُلَّمَا دَخَلَ عَلَيۡهَا زَكَرِيَّا ٱلۡمِحۡرَابَ وَجَدَ عِندَهَا رِزۡقٗاۖ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:7)",
+            ar: "وَأَوۡحَيۡنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنۡ أَرۡضِعِيهِۖ فَإِذَا خِفۡتِ عَلَيۡهِ فَأَلۡقِيهِ فِي ٱلۡيَمِّ وَلَا تَخَافِي وَلَا تَحۡزَنِيٓۖ إِنَّا رَآدُّوهُ إِلَيۡكِ وَجَاعِلُوهُ مِنَ ٱلۡمُرۡسَلِينَ",
+            en: "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\"",
+            how: "Two verses earlier is the inspiration that sent him down the river: nurse him, and when you fear for him, cast him into the river.",
+            howAr: "وقبلها بآيتين الوحيُ الذي أرسله في النهر: ﴿أَنۡ أَرۡضِعِيهِۖ فَإِذَا خِفۡتِ عَلَيۡهِ فَأَلۡقِيهِ فِي ٱلۡيَمِّ﴾."
           }
         ],
         ref: "Surah Al-Qasas (28:9), read with 28:4, Ta-Ha (20:39) and At-Tahrim (66:11); 'they did not perceive': Tafsir Ibn Kathir on 28:9; Asiyah among the perfect: Sahih al-Bukhari 3411, from Abu Musa",
         refAr: "سورة القصص، الآية ٩، مع الآية ٤ وسورة طه ٣٩ وسورة التحريم ١١؛ وأنّهم لم يدروا: تفسير ابن كثير عند الآية. وآسيةُ في الكُمَّل: صحيح البخاري ٣٤١١، عن أبي موسى رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 7,
+        ar: "وَأَوۡحَيۡنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنۡ أَرۡضِعِيهِۖ فَإِذَا خِفۡتِ عَلَيۡهِ فَأَلۡقِيهِ فِي ٱلۡيَمِّ وَلَا تَخَافِي وَلَا تَحۡزَنِيٓۖ إِنَّا رَآدُّوهُ إِلَيۡكِ وَجَاعِلُوهُ مِنَ ٱلۡمُرۡسَلِينَ",
+        why: "And We inspired Musa's mother: nurse him; and when you fear for him, cast him into the river, and do not fear and do not grieve — We will return him to you and make him one of the messengers. One verse holds two commands (nurse him, cast him in), two prohibitions (do not fear, do not grieve), and two promises (We will return him, and make him a messenger).\n\nThe instruction runs against every instinct: when the fear for him is greatest, put him in the river. And the promises came true in order. Later in the surah: so We returned him to his mother, that her eye might be comforted and she not grieve, and that she might know that Allah's promise is true (28:13). The second promise came years later, at the fire on the mountain.\n\nThe river carried him straight to Pharaoh's house, where Pharaoh's wife said: a comfort of the eye for me and for you (28:9). Ta-Ha recalls the same moment to Musa as a favour, and adds: I cast upon you love from Me (20:39).",
+        whyAr: "﴿وَأَوۡحَيۡنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنۡ أَرۡضِعِيهِۖ فَإِذَا خِفۡتِ عَلَيۡهِ فَأَلۡقِيهِ فِي ٱلۡيَمِّ وَلَا تَخَافِي وَلَا تَحۡزَنِيٓۖ إِنَّا رَآدُّوهُ إِلَيۡكِ وَجَاعِلُوهُ مِنَ ٱلۡمُرۡسَلِينَ﴾. ففي آيةٍ واحدة أمران: الإرضاعُ والإلقاءُ في اليمّ، ونهيان: ﴿وَلَا تَخَافِي وَلَا تَحۡزَنِيٓۖ﴾، ووعدان: ﴿إِنَّا رَآدُّوهُ إِلَيۡكِ وَجَاعِلُوهُ مِنَ ٱلۡمُرۡسَلِينَ﴾.\n\nوالتوجيهُ يخالف كلَّ غريزة: حين يشتدّ خوفُكِ عليه، ضعيه في النهر. ثم تحقّق الوعدان بالترتيب. ففي السورة نفسها: ﴿فَرَدَدۡنَٰهُ إِلَىٰٓ أُمِّهِۦ كَيۡ تَقَرَّ عَيۡنُهَا وَلَا تَحۡزَنَ وَلِتَعۡلَمَ أَنَّ وَعۡدَ ٱللَّهِ حَقّٞ﴾. والوعدُ الثاني تحقّق بعد سنين، عند النار على الجبل.\n\nوحمل النهرُ الرضيعَ إلى بيت فرعون نفسه، فقالت امرأتُه: ﴿قُرَّتُ عَيۡنٖ لِّي وَلَكَۖ﴾. وطه تذكّر موسى بهذه اللحظة نعمةً عليه، وتزيد: ﴿وَأَلۡقَيۡتُ عَلَيۡكَ مَحَبَّةٗ مِّنِّي﴾.",
+        plain: "One verse, two commands, two prohibitions and two promises: nurse him, then — when the fear is greatest — put him in the river; do not fear, do not grieve; We will return him to you and make him a messenger. Both promises came true: the first a few verses later (28:13), the second years after.",
+        plainAr: "آيةٌ واحدة فيها أمران ونهيان ووعدان: أرضعيه، ثم حين يشتدّ الخوفُ ضعيه في النهر، فلا تقلقي ولا تأسَي، وسنردّه إليك ونجعله رسولًا. وتحقّق الوعدان: الأوّلُ بعد آياتٍ قليلة، والثاني بعد سنين.",
+        links: [
+          {
+            ref: "Surah Ta-Ha (20:39)",
+            ar: "أَنِ ٱقۡذِفِيهِ فِي ٱلتَّابُوتِ فَٱقۡذِفِيهِ فِي ٱلۡيَمِّ فَلۡيُلۡقِهِ ٱلۡيَمُّ بِٱلسَّاحِلِ يَأۡخُذۡهُ عَدُوّٞ لِّي وَعَدُوّٞ لَّهُۥۚ وَأَلۡقَيۡتُ عَلَيۡكَ مَحَبَّةٗ مِّنِّي وَلِتُصۡنَعَ عَلَىٰ عَيۡنِيٓ",
+            en: "[Saying], 'Cast him into the chest and cast it into the river, and the river will throw it onto the bank; there will take him an enemy to Me and an enemy to him.' And I bestowed upon you love from Me that you would be brought up under My eye.",
+            how: "Ta-Ha gives the next step of the plan: put him into the chest and into the river — and I cast upon you love from Me.",
+            howAr: "طه تذكر الخطوةَ التالية من الخطّة: ﴿أَنِ ٱقۡذِفِيهِ فِي ٱلتَّابُوتِ فَٱقۡذِفِيهِ فِي ٱلۡيَمِّ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:9)",
+            ar: "وَقَالَتِ ٱمۡرَأَتُ فِرۡعَوۡنَ قُرَّتُ عَيۡنٖ لِّي وَلَكَۖ لَا تَقۡتُلُوهُ عَسَىٰٓ أَن يَنفَعَنَآ أَوۡ نَتَّخِذَهُۥ وَلَدٗا وَهُمۡ لَا يَشۡعُرُونَ",
+            en: "And the wife of Pharaoh said, \"[He will be] a comfort of the eye for me and for you. Do not kill him; perhaps he may benefit us, or we may adopt him as a son.\" And they perceived not.",
+            how: "Two verses later the river has delivered him to Pharaoh's house: a comfort of the eye for me and for you, said Pharaoh's wife.",
+            howAr: "وبعد آيتين يكون النهرُ قد أوصله إلى بيت فرعون: ﴿قُرَّتُ عَيۡنٖ لِّي وَلَكَۖ لَا تَقۡتُلُوهُ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:13)",
+            ar: "فَرَدَدۡنَٰهُ إِلَىٰٓ أُمِّهِۦ كَيۡ تَقَرَّ عَيۡنُهَا وَلَا تَحۡزَنَ وَلِتَعۡلَمَ أَنَّ وَعۡدَ ٱللَّهِ حَقّٞ وَلَٰكِنَّ أَكۡثَرَهُمۡ لَا يَعۡلَمُونَ",
+            en: "So We restored him to his mother that she might be content and not grieve and that she would know that the promise of Allah is true. But most of the people do not know.",
+            how: "The first promise kept: We returned him to his mother, that her eye might be comforted and she not grieve.",
+            howAr: "والوعدُ الأوّل يتحقّق: ﴿فَرَدَدۡنَٰهُ إِلَىٰٓ أُمِّهِۦ كَيۡ تَقَرَّ عَيۡنُهَا وَلَا تَحۡزَنَ﴾."
+          }
+        ],
+        ref: "Surah Al-Qasas (28:7), read with 28:9, 28:13 and Ta-Ha (20:39)",
+        refAr: "سورة القصص، الآية ٧، مع الآيتين ٩ و١٣ وسورة طه ٣٩",
+        strength: "quran"
       }
     ]
   },
@@ -4648,6 +4743,33 @@ const TADABBUR = {
         ref: "Surah Al-'Ankabut (29:69), read with 29:2",
         refAr: "سورة العنكبوت، الآية ٦٩، مع الآية ٢ من السورة نفسها",
         strength: "quran"
+      },
+      {
+        n: 64,
+        ar: "وَمَا هَٰذِهِ ٱلۡحَيَوٰةُ ٱلدُّنۡيَآ إِلَّا لَهۡوٞ وَلَعِبٞۚ وَإِنَّ ٱلدَّارَ ٱلۡأٓخِرَةَ لَهِيَ ٱلۡحَيَوَانُۚ لَوۡ كَانُواْ يَعۡلَمُونَ",
+        why: "And the life of this world is nothing but distraction and play; and the home of the Hereafter — that is the true life, if only they knew. Ibn Kathir: al-hayawan is the lasting, true life that has no end.\n\nDistraction and play are things that fill time and then are over. The Prophet ﷺ measured it: by Allah, this world compared to the Hereafter is only like what one of you gets when he dips this finger of his into the sea — let him see what it brings back (Muslim 2858, from al-Mustawrid; the narrator pointed with his index finger).\n\nAl-Hadid says the same at length: know that the life of this world is play, distraction, adornment, boasting among you, and rivalry in wealth and children (57:20). And Al-Fajr gives the regret of one who learns it too late: if only I had sent ahead for my life (89:24).",
+        whyAr: "﴿وَمَا هَٰذِهِ ٱلۡحَيَوٰةُ ٱلدُّنۡيَآ إِلَّا لَهۡوٞ وَلَعِبٞۚ وَإِنَّ ٱلدَّارَ ٱلۡأٓخِرَةَ لَهِيَ ٱلۡحَيَوَانُۚ لَوۡ كَانُواْ يَعۡلَمُونَ﴾. قال ابنُ كثير: ﴿ٱلۡحَيَوَانُۚ﴾ هي الحياةُ الدائمة الحقّ التي لا زوال لها.\n\nواللهوُ واللعبُ أشياءُ تملأ الوقتَ ثم تنقضي. وقاس النبيّ ﷺ ذلك: «وَاللَّهِ مَا الدُّنْيَا فِي الآخِرَةِ إِلاَّ مِثْلُ مَا يَجْعَلُ أَحَدُكُمْ إِصْبَعَهُ هَذِهِ»، وأشار الراوي بالسبّابة، «فِي الْيَمِّ فَلْيَنْظُرْ بِمَ يَرْجِعُ» (مسلم ٢٨٥٨، عن المستورد رضي الله عنه).\n\nوالحديدُ تقول الشيءَ نفسه بتفصيل: ﴿ٱعۡلَمُوٓاْ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞ وَزِينَةٞ وَتَفَاخُرُۢ بَيۡنَكُمۡ وَتَكَاثُرٞ فِي ٱلۡأَمۡوَٰلِ وَٱلۡأَوۡلَٰدِۖ﴾. والفجرُ تذكر ندمَ من عرف ذلك متأخّرًا: ﴿يَقُولُ يَٰلَيۡتَنِي قَدَّمۡتُ لِحَيَاتِي﴾.",
+        plain: "This world is distraction and play — things that fill time and end; the Hereafter is the true life that has no end (Ibn Kathir). The Prophet ﷺ said: this world beside the Hereafter is like what your finger brings back when you dip it in the sea (Muslim 2858).",
+        plainAr: "الدنيا لهوٌ ولعب: أشياءُ تملأ الوقتَ ثم تنتهي، والآخرةُ هي الحياةُ الحقّ التي لا تنتهي (ابن كثير). وقال النبيّ ﷺ إنّ الدنيا إذا قيست بالآخرة كالذي تُرجعه إصبعُك إذا غمستها في البحر (مسلم ٢٨٥٨).",
+        links: [
+          {
+            ref: "Surah Al-Fajr (89:24)",
+            ar: "يَقُولُ يَٰلَيۡتَنِي قَدَّمۡتُ لِحَيَاتِي",
+            en: "He will say, \"Oh, I wish I had sent ahead [some good] for my life.\"",
+            how: "Al-Fajr gives the regret of one who learns it too late: if only I had sent ahead for my life.",
+            howAr: "والفجرُ تذكر ندمَ من عرف ذلك متأخّرًا: ﴿يَقُولُ يَٰلَيۡتَنِي قَدَّمۡتُ لِحَيَاتِي﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:20)",
+            ar: "ٱعۡلَمُوٓاْ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞ وَزِينَةٞ وَتَفَاخُرُۢ بَيۡنَكُمۡ وَتَكَاثُرٞ فِي ٱلۡأَمۡوَٰلِ وَٱلۡأَوۡلَٰدِۖ كَمَثَلِ غَيۡثٍ أَعۡجَبَ ٱلۡكُفَّارَ نَبَاتُهُۥ ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصۡفَرّٗا ثُمَّ يَكُونُ حُطَٰمٗاۖ وَفِي ٱلۡأٓخِرَةِ عَذَابٞ شَدِيدٞ وَمَغۡفِرَةٞ مِّنَ ٱللَّهِ وَرِضۡوَٰنٞۚ وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَآ إِلَّا مَتَٰعُ ٱلۡغُرُورِ",
+            en: "Know that the life of this world is but amusement and diversion and adornment and boasting to one another and competition in increase of wealth and children - like the example of a rain whose [resulting] plant growth pleases the tillers; then it dries and you see it turned yellow; then it becomes [scattered] debris. And in the Hereafter is severe punishment and forgiveness from Allah and approval. And what is the worldly life except the enjoyment of delusion.",
+            how: "Al-Hadid gives the same at length: the life of this world is play, distraction, adornment, boasting, and rivalry in wealth and children.",
+            howAr: "والحديدُ تذكر الشيءَ نفسه بتفصيل: ﴿ٱعۡلَمُوٓاْ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞ وَزِينَةٞ وَتَفَاخُرُۢ بَيۡنَكُمۡ وَتَكَاثُرٞ فِي ٱلۡأَمۡوَٰلِ وَٱلۡأَوۡلَٰدِۖ﴾."
+          }
+        ],
+        ref: "Surah Al-'Ankabut (29:64), read with Al-Hadid (57:20) and Al-Fajr (89:24); the true life: Tafsir Ibn Kathir on 29:64; the finger in the sea: Sahih Muslim 2858, from al-Mustawrid",
+        refAr: "سورة العنكبوت، الآية ٦٤، مع سورة الحديد ٢٠ وسورة الفجر ٢٤؛ ومعنى الحيوان: تفسير ابن كثير عند الآية. والإصبعُ في اليمّ: صحيح مسلم ٢٨٥٨، عن المستورد رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -5743,6 +5865,13 @@ const TADABBUR = {
             en: "And the wife of Pharaoh said, \"[He will be] a comfort of the eye for me and for you. Do not kill him; perhaps he may benefit us, or we may adopt him as a son.\" And they perceived not.",
             how: "Al-Qasas gives the other woman the Prophet ﷺ named with her among the perfect: Pharaoh's wife, who took in the baby Musa.",
             howAr: "والقصصُ تذكر المرأةَ الأخرى التي ذكرها النبيّ ﷺ معها في الكُمَّل: امرأةَ فرعون، التي آوت موسى رضيعًا."
+          },
+          {
+            ref: "Surah At-Tahrim (66:12)",
+            ar: "وَمَرۡيَمَ ٱبۡنَتَ عِمۡرَٰنَ ٱلَّتِيٓ أَحۡصَنَتۡ فَرۡجَهَا فَنَفَخۡنَا فِيهِ مِن رُّوحِنَا وَصَدَّقَتۡ بِكَلِمَٰتِ رَبِّهَا وَكُتُبِهِۦ وَكَانَتۡ مِنَ ٱلۡقَٰنِتِينَ",
+            en: "And [the example of] Mary, the daughter of 'Imran, who guarded her chastity, so We blew into [her garment] through Our angel, and she believed in the words of her Lord and His scriptures and was of the devoutly obedient.",
+            how: "At-Tahrim closes with her as an example: she believed in the words of her Lord and His Books, and was among the devoutly obedient.",
+            howAr: "والتحريمُ تُختم بها مثلًا: ﴿وَصَدَّقَتۡ بِكَلِمَٰتِ رَبِّهَا وَكُتُبِهِۦ وَكَانَتۡ مِنَ ٱلۡقَٰنِتِينَ﴾."
           }
         ],
         ref: "Surah Al 'Imran (3:37), read with 3:35-36 and 3:38; fruit out of season: Mujahid and others, in Tafsir Ibn Kathir on 3:37; 'the best of its women': Sahih al-Bukhari 3432, from 'Ali; Maryam and Asiyah: Sahih al-Bukhari 3411, from Abu Musa",
@@ -8941,6 +9070,13 @@ const TADABBUR = {
             en: "Every soul, for what it has earned, will be retained",
             how: "At-Tur says every person is held by what he earned; Al-Muddaththir says it of every soul — and the very next verse names who are set free: the people of the right hand.",
             howAr: "الطورُ تقول إنّ كلّ امرئٍ مرهونٌ بما كسب، والمدثّرُ تقولها في كلّ نفس — ثم تسمّي في الآية التي بعدها من يُفكّ رهنُه: ﴿إِلَّآ أَصۡحَٰبَ ٱلۡيَمِينِ﴾."
+          },
+          {
+            ref: "Surah Ghafir (40:8)",
+            ar: "رَبَّنَا وَأَدۡخِلۡهُمۡ جَنَّٰتِ عَدۡنٍ ٱلَّتِي وَعَدتَّهُمۡ وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۚ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+            en: "Our Lord, and admit them to gardens of perpetual residence which You have promised them and whoever was righteous among their fathers, their spouses and their offspring. Indeed, it is You who is the Exalted in Might, the Wise.",
+            how: "Ghafir gives the angels asking for this joining: admit them, and those who were righteous among their fathers, wives and offspring.",
+            howAr: "وغافرُ تذكر الملائكةَ يسألون هذا الإلحاق: ﴿وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۚ﴾."
           }
         ],
         ref: "Surah At-Tur (52:21)",
@@ -9423,6 +9559,13 @@ const TADABBUR = {
             en: "Every soul will taste death, and you will only be given your [full] compensation on the Day of Resurrection. So he who is drawn away from the Fire and admitted to Paradise has attained [his desire]. And what is the life of this world except the enjoyment of delusion.",
             how: "Both end on the same words: the life of this world is only the enjoyment of delusion. Al-'Imran reaches them through death; Al-Hadid through a season of rain.",
             howAr: "الآيتان تنتهيان بالكلمات نفسِها: ﴿وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَآ إِلَّا مَتَٰعُ ٱلۡغُرُورِ﴾. آلُ عمران تصل إليها من باب الموت، والحديدُ من باب موسم المطر."
+          },
+          {
+            ref: "Surah Al-Ankabut (29:64)",
+            ar: "وَمَا هَٰذِهِ ٱلۡحَيَوٰةُ ٱلدُّنۡيَآ إِلَّا لَهۡوٞ وَلَعِبٞۚ وَإِنَّ ٱلدَّارَ ٱلۡأٓخِرَةَ لَهِيَ ٱلۡحَيَوَانُۚ لَوۡ كَانُواْ يَعۡلَمُونَ",
+            en: "And this worldly life is not but diversion and amusement. And indeed, the home of the Hereafter - that is the [eternal] life, if only they knew.",
+            how: "Al-'Ankabut gives the other half: the home of the Hereafter — that is the true life, if only they knew.",
+            howAr: "والعنكبوتُ تذكر النصفَ الآخر: ﴿وَإِنَّ ٱلدَّارَ ٱلۡأٓخِرَةَ لَهِيَ ٱلۡحَيَوَانُۚ لَوۡ كَانُواْ يَعۡلَمُونَ﴾."
           }
         ],
         ref: "Surah Al-Hadid (57:20), read with Al-Kahf (18:46) and Al-'Imran (3:185)",
@@ -9833,6 +9976,40 @@ const TADABBUR = {
         ref: "Surah Al-Hashr (59:21), read with Al-Baqarah (2:74) and Al-A'raf (7:143)",
         refAr: "سورة الحشر، الآية ٢١، مع سورة البقرة ٧٤ وسورة الأعراف ١٤٣",
         strength: "quran"
+      },
+      {
+        n: 22,
+        ar: "هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ",
+        why: "He is Allah — there is no god but Him — Knower of the unseen and the seen; He is the Most Merciful, the Especially Merciful. The verse before says: had We sent this Quran down on a mountain, you would have seen it humbled and split apart in awe of Allah (59:21). Then come three verses made almost entirely of His names (59:22-24).\n\nThis first one joins two kinds of name: knowledge — of the unseen and the seen, what is hidden from you and what you witness — and mercy. He knows everything about you, and He is merciful to you.\n\nThe Prophet ﷺ said: Allah has ninety-nine names, one hundred less one; whoever counts them enters Paradise (al-Bukhari 7392, from Abu Hurayrah) — and al-Bukhari explains 'counts' as 'knows by heart'. The last of the three verses says: to Him belong the most beautiful names (59:24).",
+        whyAr: "﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ﴾. والآيةُ التي قبلها تقول: ﴿لَوۡ أَنزَلۡنَا هَٰذَا ٱلۡقُرۡءَانَ عَلَىٰ جَبَلٖ لَّرَأَيۡتَهُۥ خَٰشِعٗا مُّتَصَدِّعٗا مِّنۡ خَشۡيَةِ ٱللَّهِۚ﴾. ثم تأتي ثلاثُ آياتٍ تكاد تكون كلُّها أسماءَه.\n\nوهذه الأولى تجمع نوعين من الأسماء: العلمَ بالغيب والشهادة، ما خفي عنك وما تراه، والرحمةَ. فهو يعلم كلَّ شيءٍ عنك، وهو رحيمٌ بك.\n\nوقال النبيّ ﷺ: «إِنَّ لِلَّهِ تِسْعَةً وَتِسْعِينَ اسْمًا مِائَةً إِلاَّ وَاحِدًا، مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ» (البخاري ٧٣٩٢، عن أبي هريرة رضي الله عنه)، وفسّر البخاريُّ الإحصاءَ بالحفظ. وآخرُ الآيات الثلاث يقول: ﴿لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ﴾.",
+        plain: "After the mountain that would split in awe of the Quran (59:21) come three verses made almost entirely of Allah's names. This first joins knowledge of the unseen and the seen with mercy: He knows everything about you, and He is merciful to you. Whoever learns His ninety-nine names enters Paradise (al-Bukhari 7392).",
+        plainAr: "بعد الجبل الذي يتصدّع من خشية القرآن تأتي ثلاثُ آياتٍ تكاد تكون كلُّها أسماءَ الله. وهذه الأولى تجمع العلمَ بالغيب والشهادة مع الرحمة: فهو يعلم كلَّ شيءٍ عنك، وهو رحيمٌ بك. ومن حفظ أسماءَه التسعة والتسعين دخل الجنّة (البخاري ٧٣٩٢).",
+        links: [
+          {
+            ref: "Surah Al-Hashr (59:21)",
+            ar: "لَوۡ أَنزَلۡنَا هَٰذَا ٱلۡقُرۡءَانَ عَلَىٰ جَبَلٖ لَّرَأَيۡتَهُۥ خَٰشِعٗا مُّتَصَدِّعٗا مِّنۡ خَشۡيَةِ ٱللَّهِۚ وَتِلۡكَ ٱلۡأَمۡثَٰلُ نَضۡرِبُهَا لِلنَّاسِ لَعَلَّهُمۡ يَتَفَكَّرُونَ",
+            en: "If We had sent down this Qur'an upon a mountain, you would have seen it humbled and coming apart from fear of Allah. And these examples We present to the people that perhaps they will give thought.",
+            how: "The verse before: had We sent this Quran down on a mountain, you would have seen it humbled and split apart in awe of Allah.",
+            howAr: "والآيةُ التي قبلها: ﴿لَوۡ أَنزَلۡنَا هَٰذَا ٱلۡقُرۡءَانَ عَلَىٰ جَبَلٖ لَّرَأَيۡتَهُۥ خَٰشِعٗا مُّتَصَدِّعٗا مِّنۡ خَشۡيَةِ ٱللَّهِۚ﴾."
+          },
+          {
+            ref: "Surah Al-Hashr (59:24)",
+            ar: "هُوَ ٱللَّهُ ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+            en: "He is Allah, the Creator, the Inventor, the Fashioner; to Him belong the best names. Whatever is in the heavens and earth is exalting Him. And He is the Exalted in Might, the Wise.",
+            how: "Two verses later the names close: to Him belong the most beautiful names; all in the heavens and the earth glorify Him.",
+            howAr: "وبعد آيتين تُختم الأسماء: ﴿لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:180)",
+            ar: "وَلِلَّهِ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰ فَٱدۡعُوهُ بِهَاۖ وَذَرُواْ ٱلَّذِينَ يُلۡحِدُونَ فِيٓ أَسۡمَٰٓئِهِۦۚ سَيُجۡزَوۡنَ مَا كَانُواْ يَعۡمَلُونَ",
+            en: "And to Allah belong the best names, so invoke Him by them. And leave [the company of] those who practice deviation concerning His names. They will be recompensed for what they have been doing.",
+            how: "Al-A'raf tells you what to do with the names: to Allah belong the most beautiful names, so call on Him by them.",
+            howAr: "والأعرافُ تذكر ما تصنع بالأسماء: ﴿وَلِلَّهِ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰ فَٱدۡعُوهُ بِهَاۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Hashr (59:22), read with 59:21 and 59:24; the ninety-nine names: Sahih al-Bukhari 7392, from Abu Hurayrah",
+        refAr: "سورة الحشر، الآية ٢٢، مع الآيتين ٢١ و٢٤؛ والأسماءُ التسعة والتسعون: صحيح البخاري ٧٣٩٢، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -10603,6 +10780,40 @@ const TADABBUR = {
         ],
         ref: "Surah At-Tahrim (66:11), read with 66:10, 66:12 and Al-Qasas (28:9); the women who reached perfection: Sahih al-Bukhari 3411, from Abu Musa",
         refAr: "سورة التحريم، الآية ١١، مع الآيتين ١٠ و١٢ وسورة القصص ٩؛ ومن كَمُل من النساء: صحيح البخاري ٣٤١١، عن أبي موسى رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 12,
+        ar: "وَمَرۡيَمَ ٱبۡنَتَ عِمۡرَٰنَ ٱلَّتِيٓ أَحۡصَنَتۡ فَرۡجَهَا فَنَفَخۡنَا فِيهِ مِن رُّوحِنَا وَصَدَّقَتۡ بِكَلِمَٰتِ رَبِّهَا وَكُتُبِهِۦ وَكَانَتۡ مِنَ ٱلۡقَٰنِتِينَ",
+        why: "And Maryam, daughter of 'Imran, who guarded her chastity, so We breathed into it of Our spirit; she believed in the words of her Lord and His Books, and she was among the devoutly obedient. At-Tahrim ends with four women as examples: two wives of prophets who betrayed them (66:10) — in faith, Ibn Abbas said, not in honour — and then two believing women: Pharaoh's wife (66:11) and Maryam.\n\nIbn Kathir draws the lesson: living with a prophet did not help the first two, and living with Pharaoh did not harm the third. Maryam is praised for three things: her chastity, her belief in her Lord's words and Books, and her lasting devotion.\n\nThe Prophet ﷺ named her and Asiyah together: many men reached perfection, and of women none reached it except Asiyah, Pharaoh's wife, and Maryam daughter of 'Imran (al-Bukhari 3411, from Abu Musa).",
+        whyAr: "﴿وَمَرۡيَمَ ٱبۡنَتَ عِمۡرَٰنَ ٱلَّتِيٓ أَحۡصَنَتۡ فَرۡجَهَا فَنَفَخۡنَا فِيهِ مِن رُّوحِنَا وَصَدَّقَتۡ بِكَلِمَٰتِ رَبِّهَا وَكُتُبِهِۦ وَكَانَتۡ مِنَ ٱلۡقَٰنِتِينَ﴾. تُختم سورةُ التحريم بأربع نساءٍ أمثلة: امرأتان لنبيّين خانتاهما، في الدين لا في العِرض كما قال ابنُ عبّاس، ثم مؤمنتان: امرأةُ فرعون ومريم.\n\nواستخرج ابنُ كثير الدرس: العيشُ مع النبيّ لم ينفع الأوليين، والعيشُ مع فرعون لم يضرّ الثالثة. وتُمدح مريمُ بثلاثة أشياء: عفّتها، وإيمانها بما أنزل ربُّها من كلماتٍ وكتب، وطاعتها الدائمة: ﴿وَكَانَتۡ مِنَ ٱلۡقَٰنِتِينَ﴾.\n\nوذكرها النبيّ ﷺ مع آسية: «كَمَلَ مِنَ الرِّجَالِ كَثِيرٌ، وَلَمْ يَكْمُلْ مِنَ النِّسَاءِ إِلاَّ آسِيَةُ امْرَأَةُ فِرْعَوْنَ، وَمَرْيَمُ بِنْتُ عِمْرَانَ» (البخاري ٣٤١١، عن أبي موسى رضي الله عنه).",
+        plain: "At-Tahrim ends with four women: two wives of prophets whom the prophet's house did not save, and two believing women — Pharaoh's wife, whom Pharaoh's house did not harm, and Maryam, praised for her chastity, her belief and her devotion (Ibn Kathir).",
+        plainAr: "تُختم سورةُ التحريم بأربع نساء: زوجتان لنبيّين لم ينفعهما بيتُ النبيّ، ومؤمنتان: امرأةُ فرعون التي لم يضرّها بيتُ فرعون، ومريمُ التي مُدحت بعفّتها وتصديقها وطاعتها (ابن كثير).",
+        links: [
+          {
+            ref: "Surah At-Tahrim (66:11)",
+            ar: "وَضَرَبَ ٱللَّهُ مَثَلٗا لِّلَّذِينَ ءَامَنُواْ ٱمۡرَأَتَ فِرۡعَوۡنَ إِذۡ قَالَتۡ رَبِّ ٱبۡنِ لِي عِندَكَ بَيۡتٗا فِي ٱلۡجَنَّةِ وَنَجِّنِي مِن فِرۡعَوۡنَ وَعَمَلِهِۦ وَنَجِّنِي مِنَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ",
+            en: "And Allah presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\"",
+            how: "The verse before gives the other believing woman: Pharaoh's wife, and her prayer for a house with Allah in Paradise.",
+            howAr: "والآيةُ التي قبلها تذكر المؤمنةَ الأخرى: امرأةَ فرعون، ودعاءَها: ﴿رَبِّ ٱبۡنِ لِي عِندَكَ بَيۡتٗا فِي ٱلۡجَنَّةِ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:37)",
+            ar: "فَتَقَبَّلَهَا رَبُّهَا بِقَبُولٍ حَسَنٖ وَأَنۢبَتَهَا نَبَاتًا حَسَنٗا وَكَفَّلَهَا زَكَرِيَّاۖ كُلَّمَا دَخَلَ عَلَيۡهَا زَكَرِيَّا ٱلۡمِحۡرَابَ وَجَدَ عِندَهَا رِزۡقٗاۖ قَالَ يَٰمَرۡيَمُ أَنَّىٰ لَكِ هَٰذَاۖ قَالَتۡ هُوَ مِنۡ عِندِ ٱللَّهِۖ إِنَّ ٱللَّهَ يَرۡزُقُ مَن يَشَآءُ بِغَيۡرِ حِسَابٍ",
+            en: "So her Lord accepted her with good acceptance and caused her to grow in a good manner and put her in the care of Zechariah. Every time Zechariah entered upon her in the prayer chamber, he found with her provision. He said, \"O Mary, from where is this [coming] to you?\" She said, \"It is from Allah. Indeed, Allah provides for whom He wills without account.\"",
+            how: "Al 'Imran shows her devotion as a girl: whenever Zakariyya entered the prayer-chamber, he found provision with her.",
+            howAr: "وآلُ عمران تُريك طاعتها وهي صغيرة: ﴿كُلَّمَا دَخَلَ عَلَيۡهَا زَكَرِيَّا ٱلۡمِحۡرَابَ وَجَدَ عِندَهَا رِزۡقٗاۖ﴾."
+          },
+          {
+            ref: "Surah At-Tahrim (66:10)",
+            ar: "ضَرَبَ ٱللَّهُ مَثَلٗا لِّلَّذِينَ كَفَرُواْ ٱمۡرَأَتَ نُوحٖ وَٱمۡرَأَتَ لُوطٖۖ كَانَتَا تَحۡتَ عَبۡدَيۡنِ مِنۡ عِبَادِنَا صَٰلِحَيۡنِ فَخَانَتَاهُمَا فَلَمۡ يُغۡنِيَا عَنۡهُمَا مِنَ ٱللَّهِ شَيۡـٔٗا وَقِيلَ ٱدۡخُلَا ٱلنَّارَ مَعَ ٱلدَّٰخِلِينَ",
+            en: "Allah presents an example of those who disbelieved: the wife of Noah and the wife of Lot. They were under two of Our righteous servants but betrayed them, so those prophets did not avail them from Allah at all, and it was said, \"Enter the Fire with those who enter.\"",
+            how: "Two verses earlier, the other pair: the wives of Nuh and Lut, under two righteous servants, who betrayed them.",
+            howAr: "وقبلها بآيتين الزوجان الأخريان: ﴿ٱمۡرَأَتَ نُوحٖ وَٱمۡرَأَتَ لُوطٖۖ كَانَتَا تَحۡتَ عَبۡدَيۡنِ مِنۡ عِبَادِنَا صَٰلِحَيۡنِ فَخَانَتَاهُمَا﴾."
+          }
+        ],
+        ref: "Surah At-Tahrim (66:12), read with 66:10-11 and Al 'Imran (3:37); the lesson of the four women and 'betrayal in faith': Tafsir Ibn Kathir on 66:10-12; the women who reached perfection: Sahih al-Bukhari 3411, from Abu Musa",
+        refAr: "سورة التحريم، الآية ١٢، مع الآيتين ١٠–١١ وسورة آل عمران ٣٧؛ ودرسُ النساء الأربع وأنّ الخيانة في الدين: تفسير ابن كثير عند الآيات. والكُمَّلُ من النساء: صحيح البخاري ٣٤١١، عن أبي موسى رضي الله عنه",
         strength: "hadith"
       }
     ]
@@ -13205,6 +13416,33 @@ const TADABBUR = {
         ref: "Surah Ghafir (40:7), read with 40:8 and Al-A'raf (7:156)",
         refAr: "سورة غافر، الآية ٧، مع الآية ٨ وسورة الأعراف ١٥٦",
         strength: "quran"
+      },
+      {
+        n: 8,
+        ar: "رَبَّنَا وَأَدۡخِلۡهُمۡ جَنَّٰتِ عَدۡنٍ ٱلَّتِي وَعَدتَّهُمۡ وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۚ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+        why: "Our Lord, and admit them into the Gardens of Eden which You have promised them, and those who were righteous among their fathers, their wives and their offspring; You are the Mighty, the Wise. This is the prayer of the angels who carry the Throne and those around it (40:7): they ask forgiveness for the believers, and then ask that their families be with them.\n\nThe condition is in the verse: 'those who were righteous' — family is joined by its own faith, not by the bond of blood alone. At-Tur says the same: those who believed, and whose offspring followed them in faith — We join their offspring with them (52:21).\n\nSo a believer is prayed for by angels he has never seen. And the Prophet ﷺ showed a way to have the same: no Muslim servant prays for his brother behind his back but the angel says: and for you the same (Muslim 2732, from Abu ad-Darda').",
+        whyAr: "﴿رَبَّنَا وَأَدۡخِلۡهُمۡ جَنَّٰتِ عَدۡنٍ ٱلَّتِي وَعَدتَّهُمۡ وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۚ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾. وهذا دعاءُ حملةِ العرش والملائكةِ حولَه: يستغفرون للمؤمنين، ثم يسألون أن يكون أهلُهم معهم.\n\nوالشرطُ في الآية: ﴿وَمَن صَلَحَ﴾، فالأهلُ يلحقون بإيمانهم هم، لا بالنسب وحده. والطورُ تقول الشيءَ نفسه: ﴿وَٱلَّذِينَ ءَامَنُواْ وَٱتَّبَعَتۡهُمۡ ذُرِّيَّتُهُم بِإِيمَٰنٍ أَلۡحَقۡنَا بِهِمۡ ذُرِّيَّتَهُمۡ﴾.\n\nفالمؤمنُ تدعو له ملائكةٌ لم يرها. ودلّ النبيّ ﷺ على طريقٍ إلى مثل ذلك: «مَا مِنْ عَبْدٍ مُسْلِمٍ يَدْعُو لأَخِيهِ بِظَهْرِ الْغَيْبِ إِلاَّ قَالَ الْمَلَكُ وَلَكَ بِمِثْلٍ» (مسلم ٢٧٣٢، عن أبي الدرداء رضي الله عنه).",
+        plain: "The angels who carry the Throne ask Paradise for the believers — and for the righteous among their fathers, wives and children: family joined by its own faith. And the Prophet ﷺ said that whoever prays for his brother behind his back, an angel says: and for you the same (Muslim 2732).",
+        plainAr: "حملةُ العرش من الملائكة يسألون الجنّةَ للمؤمنين، ولأهلهم الصالحين من آباءٍ وأزواجٍ وذرّيّة: فالأهلُ يلحقون بإيمانهم. وقال النبيّ ﷺ إنّ من دعا لأخيه بظهر الغيب قال الملَك: ولك بمثل (مسلم ٢٧٣٢).",
+        links: [
+          {
+            ref: "Surah Ghafir (40:7)",
+            ar: "ٱلَّذِينَ يَحۡمِلُونَ ٱلۡعَرۡشَ وَمَنۡ حَوۡلَهُۥ يُسَبِّحُونَ بِحَمۡدِ رَبِّهِمۡ وَيُؤۡمِنُونَ بِهِۦ وَيَسۡتَغۡفِرُونَ لِلَّذِينَ ءَامَنُواْۖ رَبَّنَا وَسِعۡتَ كُلَّ شَيۡءٖ رَّحۡمَةٗ وَعِلۡمٗا فَٱغۡفِرۡ لِلَّذِينَ تَابُواْ وَٱتَّبَعُواْ سَبِيلَكَ وَقِهِمۡ عَذَابَ ٱلۡجَحِيمِ",
+            en: "Those [angels] who carry the Throne and those around it exalt [Allah] with praise of their Lord and believe in Him and ask forgiveness for those who have believed, [saying], \"Our Lord, You have encompassed all things in mercy and knowledge, so forgive those who have repented and followed Your way and protect them from the punishment of Hellfire.",
+            how: "The verse before gives who is praying: those who carry the Throne and those around it, asking forgiveness for those who believe.",
+            howAr: "والآيةُ التي قبلها تذكر من يدعو: ﴿ٱلَّذِينَ يَحۡمِلُونَ ٱلۡعَرۡشَ وَمَنۡ حَوۡلَهُۥ يُسَبِّحُونَ بِحَمۡدِ رَبِّهِمۡ وَيُؤۡمِنُونَ بِهِۦ وَيَسۡتَغۡفِرُونَ لِلَّذِينَ ءَامَنُواْۖ﴾."
+          },
+          {
+            ref: "Surah At-Tur (52:21)",
+            ar: "وَٱلَّذِينَ ءَامَنُواْ وَٱتَّبَعَتۡهُمۡ ذُرِّيَّتُهُم بِإِيمَٰنٍ أَلۡحَقۡنَا بِهِمۡ ذُرِّيَّتَهُمۡ وَمَآ أَلَتۡنَٰهُم مِّنۡ عَمَلِهِم مِّن شَيۡءٖۚ كُلُّ ٱمۡرِيِٕۭ بِمَا كَسَبَ رَهِينٞ",
+            en: "And those who believed and whose descendants followed them in faith - We will join with them their descendants, and We will not deprive them of anything of their deeds. Every person, for what he earned, is retained.",
+            how: "At-Tur gives the same joining: those whose offspring followed them in faith — We join their offspring with them.",
+            howAr: "والطورُ تذكر الإلحاقَ نفسه: ﴿وَٱلَّذِينَ ءَامَنُواْ وَٱتَّبَعَتۡهُمۡ ذُرِّيَّتُهُم بِإِيمَٰنٍ أَلۡحَقۡنَا بِهِمۡ ذُرِّيَّتَهُمۡ﴾."
+          }
+        ],
+        ref: "Surah Ghafir (40:8), read with 40:7 and At-Tur (52:21); 'and for you the same': Sahih Muslim 2732, from Abu ad-Darda'",
+        refAr: "سورة غافر، الآية ٨، مع الآية ٧ وسورة الطور ٢١؛ وولك بمثل: صحيح مسلم ٢٧٣٢، عن أبي الدرداء رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -14245,6 +14483,26 @@ const TADABBUR = {
         ref: "Surah Al-Hujurat (49:11), read with 49:12-13",
         refAr: "سورة الحجرات، الآية ١١، مع الآيتين ١٢–١٣",
         strength: "quran"
+      },
+      {
+        n: 9,
+        ar: "وَإِن طَآئِفَتَانِ مِنَ ٱلۡمُؤۡمِنِينَ ٱقۡتَتَلُواْ فَأَصۡلِحُواْ بَيۡنَهُمَاۖ فَإِنۢ بَغَتۡ إِحۡدَىٰهُمَا عَلَى ٱلۡأُخۡرَىٰ فَقَٰتِلُواْ ٱلَّتِي تَبۡغِي حَتَّىٰ تَفِيٓءَ إِلَىٰٓ أَمۡرِ ٱللَّهِۚ فَإِن فَآءَتۡ فَأَصۡلِحُواْ بَيۡنَهُمَا بِٱلۡعَدۡلِ وَأَقۡسِطُوٓاْۖ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُقۡسِطِينَ",
+        why: "If two groups of believers fight, make peace between them; if one of them transgresses against the other, fight the one that transgresses until it returns to Allah's command; then, if it returns, make peace between them with justice, and be fair — Allah loves the fair. Ibn Kathir notes that the verse still calls both sides believers while they fight: fighting does not take them out of faith. And the next verse says: the believers are brothers, so make peace between your brothers (49:10).\n\nAnas described a quarrel of that time: the Prophet ﷺ rode to 'Abdullah ibn Ubayy, words were exchanged, and the two sides came to blows with palm-stalks, hands and sandals; Anas said: we were told this verse came down about them (al-Bukhari 2691).\n\nAnd the second peace-making is tied to justice: even after one side was in the wrong, the settlement must be fair. The Prophet ﷺ said: help your brother, whether he does wrong or is wronged. They asked how to help him when he does wrong, and he said: you take hold of his hands (al-Bukhari 2444, from Anas).",
+        whyAr: "﴿وَإِن طَآئِفَتَانِ مِنَ ٱلۡمُؤۡمِنِينَ ٱقۡتَتَلُواْ فَأَصۡلِحُواْ بَيۡنَهُمَاۖ فَإِنۢ بَغَتۡ إِحۡدَىٰهُمَا عَلَى ٱلۡأُخۡرَىٰ فَقَٰتِلُواْ ٱلَّتِي تَبۡغِي حَتَّىٰ تَفِيٓءَ إِلَىٰٓ أَمۡرِ ٱللَّهِۚ فَإِن فَآءَتۡ فَأَصۡلِحُواْ بَيۡنَهُمَا بِٱلۡعَدۡلِ وَأَقۡسِطُوٓاْۖ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُقۡسِطِينَ﴾. وقال ابنُ كثير إنّ الآية سمّت الفريقين مؤمنين مع الاقتتال، فلا يُخرجهم القتالُ من الإيمان. والآيةُ التالية تقول: ﴿إِنَّمَا ٱلۡمُؤۡمِنُونَ إِخۡوَةٞ فَأَصۡلِحُواْ بَيۡنَ أَخَوَيۡكُمۡۚ﴾.\n\nووصف أنسٌ خصومةً وقعت يومها: ذهب النبيّ ﷺ راكبًا ليزور عبدَ الله بن أُبيّ، فجرى كلام، فاقتتل الفريقان بالجريد والأيدي والنعال. قال أنس: فبلغنا أنّ هذه الآية نزلت فيهم (البخاري ٢٦٩١).\n\nوالصلحُ الثاني مقيّدٌ بالعدل: فحتى بعد أن أخطأ أحدُ الفريقين يجب أن يكون الصلحُ منصفًا. وقال النبيّ ﷺ: «انْصُرْ أَخَاكَ ظَالِمًا أَوْ مَظْلُومًا ‏\"‏‏.‏ قَالُوا يَا رَسُولَ اللَّهِ هَذَا نَنْصُرُهُ مَظْلُومًا، فَكَيْفَ نَنْصُرُهُ ظَالِمًا قَالَ ‏\"‏ تَأْخُذُ فَوْقَ يَدَيْهِ» (البخاري ٢٤٤٤، عن أنس رضي الله عنه).",
+        plain: "Two groups of believers fighting are still called believers (Ibn Kathir) — so make peace between them, stop the side that transgresses, and then settle with justice. The Prophet ﷺ said: help your brother whether he does wrong or is wronged — when he does wrong, take hold of his hands (al-Bukhari 2444).",
+        plainAr: "الفريقان المقتتلان من المؤمنين ما زالا يُسمّيان مؤمنين (ابن كثير)، فأصلحوا بينهما، وردّوا الفريقَ الباغي، ثم أصلحوا بالعدل. وقال النبيّ ﷺ: انصر أخاك ظالمًا أو مظلومًا، فإن كان ظالمًا فخذ على يديه (البخاري ٢٤٤٤).",
+        links: [
+          {
+            ref: "Surah Al-Hujurat (49:10)",
+            ar: "إِنَّمَا ٱلۡمُؤۡمِنُونَ إِخۡوَةٞ فَأَصۡلِحُواْ بَيۡنَ أَخَوَيۡكُمۡۚ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ تُرۡحَمُونَ",
+            en: "The believers are but brothers, so make settlement between your brothers. And fear Allah that you may receive mercy.",
+            how: "The next verse gives the reason: the believers are brothers, so make peace between your brothers.",
+            howAr: "والآيةُ التالية تذكر السبب: ﴿إِنَّمَا ٱلۡمُؤۡمِنُونَ إِخۡوَةٞ فَأَصۡلِحُواْ بَيۡنَ أَخَوَيۡكُمۡۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Hujurat (49:9), read with 49:10; still called believers: Tafsir Ibn Kathir on 49:9; the quarrel: Sahih al-Bukhari 2691, from Anas; 'help your brother': Sahih al-Bukhari 2444, from Anas",
+        refAr: "سورة الحجرات، الآية ٩، مع الآية ١٠؛ وتسميتُهم مؤمنين: تفسير ابن كثير عند الآية. والخصومة: صحيح البخاري ٢٦٩١، عن أنس؛ وانصر أخاك: صحيح البخاري ٢٤٤٤، عن أنس رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
