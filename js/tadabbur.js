@@ -2918,6 +2918,33 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:128), read with 2:127 and Al-Hajj (22:78)",
         refAr: "سورة البقرة، الآية ١٢٨، مع الآية ١٢٧ وسورة الحجّ ٧٨",
         strength: "quran"
+      },
+      {
+        n: 205,
+        ar: "وَإِذَا تَوَلَّىٰ سَعَىٰ فِي ٱلۡأَرۡضِ لِيُفۡسِدَ فِيهَا وَيُهۡلِكَ ٱلۡحَرۡثَ وَٱلنَّسۡلَۚ وَٱللَّهُ لَا يُحِبُّ ٱلۡفَسَادَ",
+        why: "And when he turns away, he strives throughout the land to cause corruption in it and to destroy crops and livestock. And Allah does not love corruption. The verse before describes the same man while he is present: his speech about this worldly life pleases you, and he calls Allah to witness what is in his heart, yet he is the fiercest of opponents (2:204).\n\nSo there are two faces: pleasing words in front of you, and ruin once he turns away. The crops and the livestock are what people live on; his corruption reaches their food.\n\nAnd the next verse shows the last sign: when he is told to fear Allah, pride takes him to sin (2:206). The test of a man is not his speech, but what he does when he leaves, and how he takes advice.",
+        whyAr: "﴿وَإِذَا تَوَلَّىٰ سَعَىٰ فِي ٱلۡأَرۡضِ لِيُفۡسِدَ فِيهَا وَيُهۡلِكَ ٱلۡحَرۡثَ وَٱلنَّسۡلَۚ وَٱللَّهُ لَا يُحِبُّ ٱلۡفَسَادَ﴾. والآيةُ التي قبلها تصف الرجلَ نفسه وهو حاضر: كلامُه في أمور الدنيا يعجبك، ويحلف بالله أنّ قلبه صادق، وهو في الحقيقة أشدُّ الخصوم.\n\nفهما وجهان: كلامٌ يعجبك أمامك، وخرابٌ إذا انصرف. والزرعُ والماشية هما ما يعيش عليه الناس، ففسادُه يبلغ طعامهم.\n\nوالآيةُ التالية تذكر العلامةَ الأخيرة: ﴿وَإِذَا قِيلَ لَهُ ٱتَّقِ ٱللَّهَ أَخَذَتۡهُ ٱلۡعِزَّةُ بِٱلۡإِثۡمِۚ﴾. فميزانُ الرجل ليس كلامَه، بل ما يفعله إذا انصرف، وكيف يتلقّى النصيحة.",
+        plain: "Two faces: pleasing words while he is with you (2:204), and ruin of crops and livestock — what people live on — once he turns away. And when told to fear Allah, pride drives him to sin (2:206). Judge a man not by his speech, but by what he does when he leaves and how he takes advice.",
+        plainAr: "وجهان: كلامٌ يعجبك وهو معك، ثم إفسادٌ للزرع والماشية، وهما ما يعيش عليه الناس، إذا انصرف. وإذا نُصح بتقوى الله حملته الكبرياءُ على الإثم. فلا تحكم على الرجل بكلامه، بل بما يفعله إذا انصرف، وبكيف يتلقّى النصيحة.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:204)",
+            ar: "وَمِنَ ٱلنَّاسِ مَن يُعۡجِبُكَ قَوۡلُهُۥ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَيُشۡهِدُ ٱللَّهَ عَلَىٰ مَا فِي قَلۡبِهِۦ وَهُوَ أَلَدُّ ٱلۡخِصَامِ",
+            en: "And of the people is he whose speech pleases you in worldly life, and he calls Allah to witness as to what is in his heart, yet he is the fiercest of opponents.",
+            how: "The verse before shows the same man while present: his speech pleases you, yet he is the fiercest of opponents.",
+            howAr: "والآيةُ التي قبلها تُري الرجلَ نفسه وهو حاضر: ﴿وَمِنَ ٱلنَّاسِ مَن يُعۡجِبُكَ قَوۡلُهُۥ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:206)",
+            ar: "وَإِذَا قِيلَ لَهُ ٱتَّقِ ٱللَّهَ أَخَذَتۡهُ ٱلۡعِزَّةُ بِٱلۡإِثۡمِۚ فَحَسۡبُهُۥ جَهَنَّمُۖ وَلَبِئۡسَ ٱلۡمِهَادُ",
+            en: "And when it is said to him, \"Fear Allah,\" pride in the sin takes hold of him. Sufficient for him is Hellfire, and how wretched is the resting place.",
+            how: "The next verse gives the last sign: when told to fear Allah, pride takes him to sin.",
+            howAr: "والآيةُ التالية تذكر العلامةَ الأخيرة: ﴿وَإِذَا قِيلَ لَهُ ٱتَّقِ ٱللَّهَ أَخَذَتۡهُ ٱلۡعِزَّةُ بِٱلۡإِثۡمِۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:205), read with 2:204 and 2:206",
+        refAr: "سورة البقرة، الآية ٢٠٥، مع الآيتين ٢٠٤ و٢٠٦",
+        strength: "quran"
       }
     ]
   },
@@ -3673,6 +3700,33 @@ const TADABBUR = {
         ref: "Surah Ta-Ha (20:121), read with 20:122, Al-Baqarah (2:37) and Al-A'raf (7:23)",
         refAr: "سورة طه، الآية ١٢١، مع الآية ١٢٢ وسورة البقرة ٣٧ وسورة الأعراف ٢٣",
         strength: "quran"
+      },
+      {
+        n: 122,
+        ar: "ثُمَّ ٱجۡتَبَٰهُ رَبُّهُۥ فَتَابَ عَلَيۡهِ وَهَدَىٰ",
+        why: "Then his Lord chose him, and turned to him in forgiveness, and guided him. It comes straight after Adam's slip: Adam disobeyed his Lord and went astray (20:121). The story does not end at the mistake.\n\nThree gifts follow in one verse: he was chosen, forgiven, and guided. Al-Baqarah tells how the forgiveness came: Adam received words from his Lord, and He accepted his repentance (2:37) — and Al-A'raf gives those words: our Lord, we have wronged ourselves (7:23).\n\nSo the first man's story teaches every one of his children: a slip is not the end, if it is followed by turning back to Allah.",
+        whyAr: "﴿ثُمَّ ٱجۡتَبَٰهُ رَبُّهُۥ فَتَابَ عَلَيۡهِ وَهَدَىٰ﴾. وتأتي بعد زلّة آدم مباشرة: ﴿وَعَصَىٰٓ ءَادَمُ رَبَّهُۥ فَغَوَىٰ﴾. فالقصّةُ لا تنتهي عند الخطأ.\n\nثلاثُ عطايا في آيةٍ واحدة: اختاره، وتاب عليه، وهداه. والبقرةُ تذكر كيف جاءت التوبة: ﴿فَتَلَقَّىٰٓ ءَادَمُ مِن رَّبِّهِۦ كَلِمَٰتٖ فَتَابَ عَلَيۡهِۚ﴾، والأعرافُ تذكر تلك الكلمات: ﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا﴾.\n\nفقصّةُ الإنسان الأوّل تعلّم كلَّ أبنائه: الزلّةُ ليست النهاية، إذا تبعها رجوعٌ إلى الله.",
+        plain: "The story of Adam does not end at the slip (20:121): he was chosen, forgiven, and guided. Al-Baqarah tells how — he received words from his Lord (2:37) — and Al-A'raf gives the words: our Lord, we have wronged ourselves (7:23). A slip is not the end, if it is followed by turning back.",
+        plainAr: "قصّةُ آدم لا تنتهي عند الزلّة: فقد اختاره ربُّه، وتاب عليه، وهداه. والبقرةُ تذكر كيف تلقّى كلماتٍ من ربّه، والأعرافُ تذكر تلك الكلمات. فالزلّةُ ليست النهاية، إذا تبعها رجوعٌ إلى الله.",
+        links: [
+          {
+            ref: "Surah Ta-Ha (20:121)",
+            ar: "فَأَكَلَا مِنۡهَا فَبَدَتۡ لَهُمَا سَوۡءَٰتُهُمَا وَطَفِقَا يَخۡصِفَانِ عَلَيۡهِمَا مِن وَرَقِ ٱلۡجَنَّةِۚ وَعَصَىٰٓ ءَادَمُ رَبَّهُۥ فَغَوَىٰ",
+            en: "And Adam and his wife ate of it, and their private parts became apparent to them, and they began to fasten over themselves from the leaves of Paradise. And Adam disobeyed his Lord and erred.",
+            how: "The verse before is the slip this answers: Adam disobeyed his Lord and went astray.",
+            howAr: "والآيةُ التي قبلها هي الزلّةُ التي تجيب عنها: ﴿وَعَصَىٰٓ ءَادَمُ رَبَّهُۥ فَغَوَىٰ﴾."
+          },
+          {
+            ref: "Surah Ta-Ha (20:123)",
+            ar: "قَالَ ٱهۡبِطَا مِنۡهَا جَمِيعَۢاۖ بَعۡضُكُمۡ لِبَعۡضٍ عَدُوّٞۖ فَإِمَّا يَأۡتِيَنَّكُم مِّنِّي هُدٗى فَمَنِ ٱتَّبَعَ هُدَايَ فَلَا يَضِلُّ وَلَا يَشۡقَىٰ",
+            en: "[Allah] said, \"Descend from Paradise - all, [your descendants] being enemies to one another. And if there should come to you guidance from Me - then whoever follows My guidance will neither go astray [in the world] nor suffer [in the Hereafter].",
+            how: "The next verse sends him down with a promise: whoever follows My guidance will not go astray nor suffer.",
+            howAr: "والآيةُ التالية تُهبطه ومعه وعد: ﴿فَمَنِ ٱتَّبَعَ هُدَايَ فَلَا يَضِلُّ وَلَا يَشۡقَىٰ﴾."
+          }
+        ],
+        ref: "Surah Ta-Ha (20:122), read with 20:121, Al-Baqarah (2:37) and Al-A'raf (7:23)",
+        refAr: "سورة طه، الآية ١٢٢، مع الآية ١٢١ وسورة البقرة ٣٧ وسورة الأعراف ٢٣",
+        strength: "quran"
       }
     ]
   },
@@ -4130,6 +4184,33 @@ const TADABBUR = {
         ref: "Surah Al-Hajj (22:78), read with Al-Baqarah (2:128, 2:143); 'the religion is ease': Sahih al-Bukhari 39, from Abu Hurayrah; who named them Muslims: Tafsir Ibn Kathir on 22:78",
         refAr: "سورة الحجّ، الآية ٧٨، مع سورة البقرة ١٢٨ و١٤٣؛ وإنّ الدين يسر: صحيح البخاري ٣٩، عن أبي هريرة رضي الله عنه. ومن سمّاهم المسلمين: تفسير ابن كثير عند الآية",
         strength: "ikhtilaf"
+      },
+      {
+        n: 74,
+        ar: "مَا قَدَرُواْ ٱللَّهَ حَقَّ قَدۡرِهِۦٓۚ إِنَّ ٱللَّهَ لَقَوِيٌّ عَزِيزٌ",
+        why: "They have not appraised Allah with His true worth. Indeed, Allah is Powerful and Almighty. It comes straight after the parable of the fly: those you call on besides Allah could never create a fly, even if they all gathered for it; and if the fly took something from them, they could not take it back (22:73).\n\nWhoever puts beside Allah something that cannot make a fly, or win back what a fly took, has not understood who Allah is. The verse names the fault exactly: a failure to give Allah His true worth.\n\nAz-Zumar uses the same words and shows the true worth: the whole earth in His grip on the Day of Resurrection, and the heavens folded in His right hand (39:67).",
+        whyAr: "﴿مَا قَدَرُواْ ٱللَّهَ حَقَّ قَدۡرِهِۦٓۚ إِنَّ ٱللَّهَ لَقَوِيٌّ عَزِيزٌ﴾. وتأتي بعد مثل الذباب مباشرة: ﴿إِنَّ ٱلَّذِينَ تَدۡعُونَ مِن دُونِ ٱللَّهِ لَن يَخۡلُقُواْ ذُبَابٗا وَلَوِ ٱجۡتَمَعُواْ لَهُۥۖ﴾.\n\nفمن عبد مع ربّه شيئًا لا يخلق ذبابة، ولا يستردّ ما أخذته الذبابة، فإنّه لم يعرف الله. والآيةُ تسمّي الخطأ بدقّة: تقصيرٌ في تعظيم الله كما يستحقّ.\n\nوالزمرُ تستعمل الكلماتِ نفسها وتُريك القدرَ الحقّ: ﴿وَٱلۡأَرۡضُ جَمِيعٗا قَبۡضَتُهُۥ يَوۡمَ ٱلۡقِيَٰمَةِ وَٱلسَّمَٰوَٰتُ مَطۡوِيَّٰتُۢ بِيَمِينِهِۦۚ﴾.",
+        plain: "After the parable of the fly (22:73): whoever sets beside Allah things that cannot create a fly, or win back what a fly took, has not given Allah His true worth. Az-Zumar uses the same words and shows that worth: the whole earth in His grip, the heavens folded in His right hand (39:67).",
+        plainAr: "بعد مثل الذباب: من عبد مع ربّه أشياءَ تعجز عن خلق ذبابة، ولا يستردّ ما أخذته، فإنّه لم يعظّم الله كما يستحقّ. والزمرُ تستعمل الكلماتِ نفسها وتُريك عظمته: الأرضُ كلُّها في قبضته، والسماواتُ مطويّةٌ بيمينه.",
+        links: [
+          {
+            ref: "Surah Al-Hajj (22:73)",
+            ar: "يَٰٓأَيُّهَا ٱلنَّاسُ ضُرِبَ مَثَلٞ فَٱسۡتَمِعُواْ لَهُۥٓۚ إِنَّ ٱلَّذِينَ تَدۡعُونَ مِن دُونِ ٱللَّهِ لَن يَخۡلُقُواْ ذُبَابٗا وَلَوِ ٱجۡتَمَعُواْ لَهُۥۖ وَإِن يَسۡلُبۡهُمُ ٱلذُّبَابُ شَيۡـٔٗا لَّا يَسۡتَنقِذُوهُ مِنۡهُۚ ضَعُفَ ٱلطَّالِبُ وَٱلۡمَطۡلُوبُ",
+            en: "O people, an example is presented, so listen to it. Indeed, those you invoke besides Allah will never create [as much as] a fly, even if they gathered together for that purpose. And if the fly should steal away from them a [tiny] thing, they could not recover it from him. Weak are the pursuer and pursued.",
+            how: "The verse before is the parable it concludes: those you call on besides Allah could never create a fly.",
+            howAr: "والآيةُ التي قبلها هي المثلُ الذي تختمه: ﴿لَن يَخۡلُقُواْ ذُبَابٗا وَلَوِ ٱجۡتَمَعُواْ لَهُۥۖ﴾."
+          },
+          {
+            ref: "Surah Az-Zumar (39:67)",
+            ar: "وَمَا قَدَرُواْ ٱللَّهَ حَقَّ قَدۡرِهِۦ وَٱلۡأَرۡضُ جَمِيعٗا قَبۡضَتُهُۥ يَوۡمَ ٱلۡقِيَٰمَةِ وَٱلسَّمَٰوَٰتُ مَطۡوِيَّٰتُۢ بِيَمِينِهِۦۚ سُبۡحَٰنَهُۥ وَتَعَٰلَىٰ عَمَّا يُشۡرِكُونَ",
+            en: "They have not appraised Allah with true appraisal, while the earth entirely will be [within] His grip on the Day of Resurrection, and the heavens will be folded in His right hand. Exalted is He and high above what they associate with Him.",
+            how: "Az-Zumar uses the same words and shows the true worth: the whole earth in His grip on the Day of Resurrection.",
+            howAr: "والزمرُ تستعمل الكلماتِ نفسها وتُريك القدرَ الحقّ: ﴿وَٱلۡأَرۡضُ جَمِيعٗا قَبۡضَتُهُۥ يَوۡمَ ٱلۡقِيَٰمَةِ﴾."
+          }
+        ],
+        ref: "Surah Al-Hajj (22:74), read with 22:73 and Az-Zumar (39:67)",
+        refAr: "سورة الحجّ، الآية ٧٤، مع الآية ٧٣ وسورة الزمر ٦٧",
+        strength: "quran"
       }
     ]
   },
@@ -4321,6 +4402,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Mu'minun (23:99), read with 23:100, Al-Munafiqun (63:10) and An-Nisa' (4:18)",
         refAr: "سورة المؤمنون، الآية ٩٩، مع الآية ١٠٠ وسورة المنافقون ١٠ وسورة النساء ١٨",
+        strength: "quran"
+      },
+      {
+        n: 100,
+        ar: "لَعَلِّيٓ أَعۡمَلُ صَٰلِحٗا فِيمَا تَرَكۡتُۚ كـَلَّآۚ إِنَّهَا كَلِمَةٌ هُوَ قَآئِلُهَاۖ وَمِن وَرَآئِهِم بَرۡزَخٌ إِلَىٰ يَوۡمِ يُبۡعَثُونَ",
+        why: "That I might do righteousness in what I left behind. No! It is only a word he is saying; and behind them is a barrier until the Day they are resurrected. These are the words of the dying man in the verse before: my Lord, send me back (23:99).\n\nHe does not ask for wealth or family, only for a chance to do good — and the answer is no. His request is called 'only a word he is saying': nothing will come of it. Then comes the barrier (barzakh) between this world and the Resurrection, which no one crosses back.\n\nAl-Munafiqun gives the same scene, with the same wish to give charity, and the same answer: Allah will not delay a soul when its term has come (63:10-11).",
+        whyAr: "﴿لَعَلِّيٓ أَعۡمَلُ صَٰلِحٗا فِيمَا تَرَكۡتُۚ كـَلَّآۚ إِنَّهَا كَلِمَةٌ هُوَ قَآئِلُهَاۖ وَمِن وَرَآئِهِم بَرۡزَخٌ إِلَىٰ يَوۡمِ يُبۡعَثُونَ﴾. وهذه كلماتُ المحتضر في الآية التي قبلها: ﴿رَبِّ ٱرۡجِعُونِ﴾.\n\nلا يطلب مالًا ولا أهلًا، بل فرصةً لعمل الخير فقط، والجوابُ: لا. ووُصف طلبُه بأنّه كلامٌ يقوله فقط، لا يترتّب عليه شيء. ثم يأتي البرزخ: حاجزٌ بين الدنيا والبعث، لا يعود منه أحد.\n\nوالمنافقون تذكر المشهدَ نفسه، مع أمنية الصدقة نفسها، والجوابِ نفسه: ﴿وَلَن يُؤَخِّرَ ٱللَّهُ نَفۡسًا إِذَا جَآءَ أَجَلُهَاۚ﴾.",
+        plain: "The dying man asks to be sent back (23:99) — not for wealth or family, only to do good — and the answer is no: it is only a word he says. Behind him is the barrier (barzakh) until the Resurrection. Al-Munafiqun gives the same scene and answer: Allah does not delay a soul when its term has come (63:10-11).",
+        plainAr: "يطلب المحتضرُ أن يُردّ، لا لمالٍ ولا لأهل، بل ليعمل خيرًا فقط، والجوابُ: لا، إنّه كلامٌ يقوله فقط. ووراءه البرزخ حتى البعث. والمنافقون تذكر المشهدَ نفسه والجوابَ نفسه: إذا حلّ الأجلُ لم يتأخّر.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:99)",
+            ar: "حَتَّىٰٓ إِذَا جَآءَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ رَبِّ ٱرۡجِعُونِ",
+            en: "[For such is the state of the disbelievers], until, when death comes to one of them, he says, \"My Lord, send me back",
+            how: "The verse before gives the start of his plea: when death comes to one of them, he says: my Lord, send me back.",
+            howAr: "والآيةُ التي قبلها تذكر أوّلَ رجائه: ﴿حَتَّىٰٓ إِذَا جَآءَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ رَبِّ ٱرۡجِعُونِ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:101)",
+            ar: "فَإِذَا نُفِخَ فِي ٱلصُّورِ فَلَآ أَنسَابَ بَيۡنَهُمۡ يَوۡمَئِذٖ وَلَا يَتَسَآءَلُونَ",
+            en: "So when the Horn is blown, no relationship will there be among them that Day, nor will they ask about one another.",
+            how: "The next verse moves to the end of the barrier: when the Horn is blown, there will be no family ties among them that Day.",
+            howAr: "والآيةُ التالية تنتقل إلى نهاية البرزخ: ﴿فَإِذَا نُفِخَ فِي ٱلصُّورِ فَلَآ أَنسَابَ بَيۡنَهُمۡ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:100), read with 23:99 and Al-Munafiqun (63:10-11)",
+        refAr: "سورة المؤمنون، الآية ١٠٠، مع الآية ٩٩ وسورة المنافقون ١٠–١١",
         strength: "quran"
       }
     ]
@@ -4544,6 +4652,26 @@ const TADABBUR = {
         ],
         ref: "Surah An-Nur (24:40), read with 24:35, 24:39 and Al-An'am (6:122)",
         refAr: "سورة النور، الآية ٤٠، مع الآيتين ٣٥ و٣٩ وسورة الأنعام ١٢٢",
+        strength: "quran"
+      },
+      {
+        n: 39,
+        ar: "وَٱلَّذِينَ كَفَرُوٓاْ أَعۡمَٰلُهُمۡ كَسَرَابِۭ بِقِيعَةٖ يَحۡسَبُهُ ٱلظَّمۡـَٔانُ مَآءً حَتَّىٰٓ إِذَا جَآءَهُۥ لَمۡ يَجِدۡهُ شَيۡـٔٗا وَوَجَدَ ٱللَّهَ عِندَهُۥ فَوَفَّىٰهُ حِسَابَهُۥۗ وَٱللَّهُ سَرِيعُ ٱلۡحِسَابِ",
+        why: "And those who disbelieve — their deeds are like a mirage in a plain, which a thirsty man thinks is water, until, when he comes to it, he finds it is nothing, and finds Allah there, who pays him his account in full. And Allah is swift in account.\n\nIt is the first of two parables. The mirage is the deed that looked like something from far away, and is nothing up close. The thirsty man walked to it with hope; what he finds at the end is not the water, but Allah and his account.\n\nThe next verse gives the second parable: darknesses in a deep sea, one above another, so that if he holds out his hand he can hardly see it (24:40). The first is a man misled by a false light; the second is a man with no light at all.",
+        whyAr: "﴿وَٱلَّذِينَ كَفَرُوٓاْ أَعۡمَٰلُهُمۡ كَسَرَابِۭ بِقِيعَةٖ يَحۡسَبُهُ ٱلظَّمۡـَٔانُ مَآءً حَتَّىٰٓ إِذَا جَآءَهُۥ لَمۡ يَجِدۡهُ شَيۡـٔٗا وَوَجَدَ ٱللَّهَ عِندَهُۥ فَوَفَّىٰهُ حِسَابَهُۥۗ وَٱللَّهُ سَرِيعُ ٱلۡحِسَابِ﴾.\n\nوهو الأوّلُ من مثلين. فالسرابُ هو العملُ الذي بدا شيئًا من بعيد، وليس شيئًا من قريب. مشى إليه العطشانُ وهو يرجو، فلم يجد في آخر الطريق ماءً، بل وجد اللهَ وحسابه.\n\nوالآيةُ التالية تذكر المثلَ الثاني: ﴿أَوۡ كَظُلُمَٰتٖ فِي بَحۡرٖ لُّجِّيّٖ﴾. فالأوّلُ رجلٌ خدعه ضوءٌ كاذب، والثاني رجلٌ بلا ضوءٍ أصلًا.",
+        plain: "The first of two parables: deeds like a mirage that a thirsty man walks to with hope, and at the end he finds not water but Allah and his account. The second (24:40) is darkness upon darkness in a deep sea. One man is misled by a false light; the other has no light at all.",
+        plainAr: "الأوّلُ من مثلين: أعمالٌ كالسراب، يمشي إليه العطشانُ وهو يرجو، فلا يجد في آخر الطريق ماءً، بل يجد اللهَ وحسابه. والثاني عتمةٌ تتراكم طبقاتٍ في بحرٍ عميق. فالأوّلُ خدعه ضوءٌ كاذب، والثاني بلا ضوءٍ أصلًا.",
+        links: [
+          {
+            ref: "Surah An-Nur (24:40)",
+            ar: "أَوۡ كَظُلُمَٰتٖ فِي بَحۡرٖ لُّجِّيّٖ يَغۡشَىٰهُ مَوۡجٞ مِّن فَوۡقِهِۦ مَوۡجٞ مِّن فَوۡقِهِۦ سَحَابٞۚ ظُلُمَٰتُۢ بَعۡضُهَا فَوۡقَ بَعۡضٍ إِذَآ أَخۡرَجَ يَدَهُۥ لَمۡ يَكَدۡ يَرَىٰهَاۗ وَمَن لَّمۡ يَجۡعَلِ ٱللَّهُ لَهُۥ نُورٗا فَمَا لَهُۥ مِن نُّورٍ",
+            en: "Or [they are] like darknesses within an unfathomable sea which is covered by waves, upon which are waves, over which are clouds - darknesses, some of them upon others. When one puts out his hand [therein], he can hardly see it. And he to whom Allah has not granted light - for him there is no light.",
+            how: "The next verse gives the second parable: darknesses in a deep sea, one above another.",
+            howAr: "والآيةُ التالية تذكر المثلَ الثاني: ﴿ظُلُمَٰتُۢ بَعۡضُهَا فَوۡقَ بَعۡضٍ﴾."
+          }
+        ],
+        ref: "Surah An-Nur (24:39), read with 24:40",
+        refAr: "سورة النور، الآية ٣٩، مع الآية ٤٠",
         strength: "quran"
       }
     ]
@@ -4826,6 +4954,33 @@ const TADABBUR = {
         ],
         ref: "Surah Ash-Shu'ara' (26:215), read with 26:214 and Al-Isra' (17:24); the warning to his family: Sahih al-Bukhari 4771, from Abu Hurayrah",
         refAr: "سورة الشعراء، الآية ٢١٥، مع الآية ٢١٤ وسورة الإسراء ٢٤؛ وإنذارُ أهله: صحيح البخاري ٤٧٧١، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 214,
+        ar: "وَأَنذِرۡ عَشِيرَتَكَ ٱلۡأَقۡرَبِينَ",
+        why: "And warn your nearest kinsmen. When it was revealed, the Prophet ﷺ stood and called out to Quraysh, then to his clan, then to his uncle al-'Abbas, his aunt Safiyyah, and his daughter: 'O Fatimah daughter of Muhammad, ask me whatever you wish of my wealth; I cannot avail you anything against Allah' (al-Bukhari 4771, from Abu Hurayrah).\n\nThe call starts with the closest, because they are the hardest to warn and the easiest to leave out. And kinship with the Prophet ﷺ himself saves no one without faith and deeds.\n\nThe next verse gives the other half: lower your wing to those of the believers who follow you (26:215).",
+        whyAr: "﴿وَأَنذِرۡ عَشِيرَتَكَ ٱلۡأَقۡرَبِينَ﴾. وحين نزلت قام النبيّ ﷺ فنادى قريشًا، ثم بني عبد مناف، ثم عمَّه العبّاس، وعمّتَه صفيّة، وابنتَه: «يَا فَاطِمَةُ بِنْتَ مُحَمَّدٍ سَلِينِي مَا شِئْتِ مِنْ مَالِي، لاَ أُغْنِي عَنْكِ مِنَ اللَّهِ شَيْئًا» (البخاري ٤٧٧١، عن أبي هريرة رضي الله عنه).\n\nفالدعوةُ تبدأ بالأقرب، لأنّهم أصعبُ من يُنذَر وأسهلُ من يُترك. والقرابةُ من النبيّ ﷺ نفسه لا تنجّي أحدًا بلا إيمانٍ وعمل.\n\nوالآيةُ التالية تذكر النصفَ الآخر: ﴿وَٱخۡفِضۡ جَنَاحَكَ لِمَنِ ٱتَّبَعَكَ مِنَ ٱلۡمُؤۡمِنِينَ﴾.",
+        plain: "When it was revealed the Prophet ﷺ called Quraysh, his clan, his uncle, his aunt, and his own daughter: 'O Fatimah, ask me what you wish of my wealth; I cannot avail you anything against Allah' (al-Bukhari 4771). The warning starts with the closest — and kinship with the Prophet ﷺ saves no one without faith and deeds.",
+        plainAr: "حين نزلت نادى النبيّ ﷺ قريشًا، ثم عشيرته، ثم عمَّه وعمّته وابنتَه فاطمة، وقال لكلٍّ منهم إنّه لا يُغني عنه من الله شيئًا (البخاري ٤٧٧١). فالإنذارُ يبدأ بالأقرب، والقرابةُ من النبيّ ﷺ لا تنجّي أحدًا بلا إيمانٍ وعمل.",
+        links: [
+          {
+            ref: "Surah Ash-Shu'ara (26:215)",
+            ar: "وَٱخۡفِضۡ جَنَاحَكَ لِمَنِ ٱتَّبَعَكَ مِنَ ٱلۡمُؤۡمِنِينَ",
+            en: "And lower your wing to those who follow you of the believers.",
+            how: "The next verse gives the other half: lower your wing to the believers who follow you.",
+            howAr: "والآيةُ التالية تذكر النصفَ الآخر: ﴿وَٱخۡفِضۡ جَنَاحَكَ لِمَنِ ٱتَّبَعَكَ مِنَ ٱلۡمُؤۡمِنِينَ﴾."
+          },
+          {
+            ref: "Surah Ash-Shu'ara (26:216)",
+            ar: "فَإِنۡ عَصَوۡكَ فَقُلۡ إِنِّي بَرِيٓءٞ مِّمَّا تَعۡمَلُونَ",
+            en: "And if they disobey you, then say, \"Indeed, I am disassociated from what you are doing.\"",
+            how: "And if they disobey you, say: I am free of what you do.",
+            howAr: "ثم: ﴿فَإِنۡ عَصَوۡكَ فَقُلۡ إِنِّي بَرِيٓءٞ مِّمَّا تَعۡمَلُونَ﴾."
+          }
+        ],
+        ref: "Surah Ash-Shu'ara (26:214), read with 26:215; the call to his kin: Sahih al-Bukhari 4771, from Abu Hurayrah",
+        refAr: "سورة الشعراء، الآية ٢١٤، مع الآية ٢١٥؛ ونداؤه لأقاربه: صحيح البخاري ٤٧٧١، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
       }
     ]
@@ -5294,6 +5449,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Qasas (28:17), read with 28:15-18",
         refAr: "سورة القصص، الآية ١٧، مع الآيات ١٥–١٨",
+        strength: "quran"
+      },
+      {
+        n: 26,
+        ar: "قَالَتۡ إِحۡدَىٰهُمَا يَٰٓأَبَتِ ٱسۡتَـٔۡجِرۡهُۖ إِنَّ خَيۡرَ مَنِ ٱسۡتَـٔۡجَرۡتَ ٱلۡقَوِيُّ ٱلۡأَمِينُ",
+        why: "One of the two women said: O my father, hire him; indeed, the best one you can hire is the strong and the trustworthy. She had seen both qualities herself: Musa watered their flock for them when the shepherds crowded the well (28:23-24), and he came to her father in a way that showed his modesty (28:25).\n\nTwo qualities, and both are needed: strength without trustworthiness ruins the work, and trustworthiness without strength cannot do it.\n\nThe next verse gives the outcome: her father offered Musa one of his daughters in marriage, for eight or ten years of work (28:27).",
+        whyAr: "﴿قَالَتۡ إِحۡدَىٰهُمَا يَٰٓأَبَتِ ٱسۡتَـٔۡجِرۡهُۖ إِنَّ خَيۡرَ مَنِ ٱسۡتَـٔۡجَرۡتَ ٱلۡقَوِيُّ ٱلۡأَمِينُ﴾. وقد رأت الصفتين بنفسها: سقى موسى لهما غنمَهما حين ازدحم الرعاةُ على البئر، ثم جاءت إليه تدعوه إلى أبيها فرأت حياءه.\n\nصفتان، ولا بدّ من الاثنتين: القوّةُ بلا أمانة تُفسد العمل، والأمانةُ بلا قوّة لا تقدر عليه.\n\nوالآيةُ التالية تذكر النتيجة: عرض أبوها على موسى أن يزوّجه إحدى ابنتيه، مقابل ثماني سنين أو عشر من العمل.",
+        plain: "She had seen both qualities herself: Musa's strength at the crowded well, and his modesty (28:23-25). Strength and trustworthiness are both needed: strength without trust ruins the work, and trust without strength cannot do it. Her father then offered him marriage to one of his daughters (28:27).",
+        plainAr: "رأت الصفتين بنفسها: قوّةَ موسى عند البئر المزدحمة، وحياءه. ولا بدّ من الاثنتين: القوّةُ بلا أمانة تُفسد العمل، والأمانةُ بلا قوّة لا تقدر عليه. ثم عرض عليه أبوها أن يزوّجه إحدى ابنتيه.",
+        links: [
+          {
+            ref: "Surah Al-Qasas (28:25)",
+            ar: "فَجَآءَتۡهُ إِحۡدَىٰهُمَا تَمۡشِي عَلَى ٱسۡتِحۡيَآءٖ قَالَتۡ إِنَّ أَبِي يَدۡعُوكَ لِيَجۡزِيَكَ أَجۡرَ مَا سَقَيۡتَ لَنَاۚ فَلَمَّا جَآءَهُۥ وَقَصَّ عَلَيۡهِ ٱلۡقَصَصَ قَالَ لَا تَخَفۡۖ نَجَوۡتَ مِنَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ",
+            en: "Then one of the two women came to him walking with shyness. She said, \"Indeed, my father invites you that he may reward you for having watered for us.\" So when he came to him and related to him the story, he said, \"Fear not. You have escaped from the wrongdoing people.\"",
+            how: "The verse before shows what she saw: one of the two women came to him walking with modesty.",
+            howAr: "والآيةُ التي قبلها تُريك ما رأته: ﴿فَجَآءَتۡهُ إِحۡدَىٰهُمَا تَمۡشِي عَلَى ٱسۡتِحۡيَآءٖ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:27)",
+            ar: "قَالَ إِنِّيٓ أُرِيدُ أَنۡ أُنكِحَكَ إِحۡدَى ٱبۡنَتَيَّ هَٰتَيۡنِ عَلَىٰٓ أَن تَأۡجُرَنِي ثَمَٰنِيَ حِجَجٖۖ فَإِنۡ أَتۡمَمۡتَ عَشۡرٗا فَمِنۡ عِندِكَۖ وَمَآ أُرِيدُ أَنۡ أَشُقَّ عَلَيۡكَۚ سَتَجِدُنِيٓ إِن شَآءَ ٱللَّهُ مِنَ ٱلصَّٰلِحِينَ",
+            en: "He said, \"Indeed, I wish to wed you one of these, my two daughters, on [the condition] that you serve me for eight years; but if you complete ten, it will be [as a favor] from you. And I do not wish to put you in difficulty. You will find me, if Allah wills, from among the righteous.\"",
+            how: "The next verse gives the outcome: I wish to marry you to one of these two daughters of mine.",
+            howAr: "والآيةُ التالية تذكر النتيجة: ﴿إِنِّيٓ أُرِيدُ أَنۡ أُنكِحَكَ إِحۡدَى ٱبۡنَتَيَّ هَٰتَيۡنِ﴾."
+          }
+        ],
+        ref: "Surah Al-Qasas (28:26), read with 28:23-27",
+        refAr: "سورة القصص، الآية ٢٦، مع الآيات ٢٣–٢٧",
         strength: "quran"
       }
     ]
@@ -14484,6 +14666,33 @@ const TADABBUR = {
         ],
         ref: "Surah As-Saffat (37:106), read with 37:102-107 and Al-Baqarah (2:124)",
         refAr: "سورة الصافّات، الآية ١٠٦، مع الآيات ١٠٢–١٠٧ وسورة البقرة ١٢٤",
+        strength: "quran"
+      },
+      {
+        n: 97,
+        ar: "قَالُواْ ٱبۡنُواْ لَهُۥ بُنۡيَٰنٗا فَأَلۡقُوهُ فِي ٱلۡجَحِيمِ",
+        why: "They said: build for him a structure and throw him into the blazing fire. It came after Ibrahim had broken their idols and asked them: do you worship what you carve yourselves, while Allah created you and what you do? (37:95-96). With no answer to give, they turned to force.\n\nThe next verse gives the outcome: they intended a plot against him, but We made them the lowest (37:98). Al-Anbiya tells what happened in the fire itself: We said, O fire, be coolness and safety for Ibrahim (21:69).\n\nWhen people lose the argument, they often reach for force — and the fire did not obey them.",
+        whyAr: "﴿قَالُواْ ٱبۡنُواْ لَهُۥ بُنۡيَٰنٗا فَأَلۡقُوهُ فِي ٱلۡجَحِيمِ﴾. وجاء ذلك بعد أن كسر إبراهيمُ أصنامهم وسألهم: ﴿أَتَعۡبُدُونَ مَا تَنۡحِتُونَ﴾. فلم يجدوا جوابًا، فلجؤوا إلى القوّة.\n\nوالآيةُ التالية تذكر النتيجة: ﴿فَأَرَادُواْ بِهِۦ كَيۡدٗا فَجَعَلۡنَٰهُمُ ٱلۡأَسۡفَلِينَ﴾. والأنبياءُ تذكر ما جرى في النار نفسها: ﴿قُلۡنَا يَٰنَارُ كُونِي بَرۡدٗا وَسَلَٰمًا عَلَىٰٓ إِبۡرَٰهِيمَ﴾.\n\nفحين يخسر الناسُ الحجّة يلجؤون كثيرًا إلى القوّة، والنارُ لم تطعهم.",
+        plain: "Ibrahim had asked them why they worshipped what they carved themselves (37:95). With no answer, they turned to force: build a structure and throw him in the fire. They intended a plot and were made the lowest (37:98) — and the fire was made coolness and safety for him (21:69).",
+        plainAr: "سألهم إبراهيمُ لماذا يعبدون ما ينحتون بأيديهم، فلم يجدوا جوابًا، فلجؤوا إلى القوّة: ابنوا له بناءً وألقوه في النار. فدبّروا له مكيدة، فكانت العاقبةُ أن صاروا هم الأذلّين، وصارت النارُ عليه بردًا وسلامًا.",
+        links: [
+          {
+            ref: "Surah Al-Anbiya (21:69)",
+            ar: "قُلۡنَا يَٰنَارُ كُونِي بَرۡدٗا وَسَلَٰمًا عَلَىٰٓ إِبۡرَٰهِيمَ",
+            en: "Allah said, \"O fire, be coolness and safety upon Abraham.\"",
+            how: "Al-Anbiya tells what happened in the fire itself: O fire, be coolness and safety for Ibrahim.",
+            howAr: "والأنبياءُ تذكر ما جرى في النار نفسها: ﴿قُلۡنَا يَٰنَارُ كُونِي بَرۡدٗا وَسَلَٰمًا عَلَىٰٓ إِبۡرَٰهِيمَ﴾."
+          },
+          {
+            ref: "Surah As-Saffat (37:98)",
+            ar: "فَأَرَادُواْ بِهِۦ كَيۡدٗا فَجَعَلۡنَٰهُمُ ٱلۡأَسۡفَلِينَ",
+            en: "And they intended for him a plan, but We made them the most debased.",
+            how: "The next verse gives the outcome: they intended a plot against him, but We made them the lowest.",
+            howAr: "والآيةُ التالية تذكر النتيجة: ﴿فَأَرَادُواْ بِهِۦ كَيۡدٗا فَجَعَلۡنَٰهُمُ ٱلۡأَسۡفَلِينَ﴾."
+          }
+        ],
+        ref: "Surah As-Saffat (37:97), read with 37:95-98 and Al-Anbiya (21:69)",
+        refAr: "سورة الصافّات، الآية ٩٧، مع الآيات ٩٥–٩٨ وسورة الأنبياء ٦٩",
         strength: "quran"
       }
     ]

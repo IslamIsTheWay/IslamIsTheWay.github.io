@@ -8289,6 +8289,10 @@ the home count 578 → 666, runs counted in full):**
     pointed at; Monday fill 7 December 2026; Muslim 2404 (edition 6220 —
     only 'O Allah, these are my family' is quoted), al-Bukhari 4380).
     Home 794.
+28. 2:205, 20:122, 37:97, 22:74, 23:100, 24:39, 26:214, 28:26 (all already
+    pointed at; Monday fill 7 December 2026; al-Bukhari 4771). Home 802.
+    Trap: hexact's end phrase is matched after NFD, so ئ becomes يي —
+    'شيئا' must be written 'شييا' (and 'شئت' 'شيت').
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
