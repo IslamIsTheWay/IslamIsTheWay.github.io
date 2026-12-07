@@ -2527,6 +2527,13 @@ const TADABBUR = {
             en: "Indeed, Abraham was a [comprehensive] leader, devoutly obedient to Allah, inclining toward truth, and he was not of those who associate others with Allah.",
             how: "An-Nahl gives what the fulfilling made of him: Ibrahim was a nation in himself, devoutly obedient to Allah, inclining to the truth.",
             howAr: "النحلُ تذكر ما صنعه به الإتمام: ﴿إِنَّ إِبۡرَٰهِيمَ كَانَ أُمَّةٗ قَانِتٗا لِّلَّهِ حَنِيفٗا﴾."
+          },
+          {
+            ref: "Surah As-Saffat (37:106)",
+            ar: "إِنَّ هَٰذَا لَهُوَ ٱلۡبَلَٰٓؤُاْ ٱلۡمُبِينُ",
+            en: "Indeed, this was the clear trial.",
+            how: "As-Saffat names the hardest of those tests: indeed, this was the clear trial.",
+            howAr: "والصافّاتُ تسمّي أشدَّ تلك الابتلاءات: ﴿إِنَّ هَٰذَا لَهُوَ ٱلۡبَلَٰٓؤُاْ ٱلۡمُبِينُ﴾."
           }
         ],
         ref: "Surah Al-Baqarah (2:124), read with 2:126 and As-Saffat (37:102-106); what the words were: Tafsir Ibn Kathir on 2:124",
@@ -3220,8 +3227,42 @@ const TADABBUR = {
             en: "At that, Zechariah called upon his Lord, saying, \"My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication.\"",
             how: "Al 'Imran gives the moment of this prayer: Zakariyya saw Maryam's provision and called there and then — my Lord, grant me from Yourself good offspring.",
             howAr: "آلُ عمران تذكر لحظةَ هذا الدعاء: رأى زكريّا رزقَ مريم فدعا في الحال: ﴿رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ﴾."
+          },
+          {
+            ref: "Surah Maryam (19:3)",
+            ar: "إِذۡ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيّٗا",
+            en: "When he called to his Lord a private supplication.",
+            how: "The verse before gives how this prayer was made: he called on his Lord with a call in secret.",
+            howAr: "والآيةُ التي قبلها تذكر كيف كان هذا الدعاء: ﴿إِذۡ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيّٗا﴾."
           }
         ]
+      },
+      {
+        n: 3,
+        ar: "إِذۡ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيّٗا",
+        why: "When he called on his Lord with a call in secret. Zakariyya's prayer begins quietly. The next verse gives its words: my Lord, my bones have weakened, and my head is aflame with white hair, and I have never been disappointed in calling on You, my Lord (19:4).\n\nAl-A'raf gives the manner as a command to all: call on your Lord humbly and in secret (7:55). And Zakariyya's prayer shows it in practice: a secret call, a plain description of his weakness, and a reminder of Allah's past answers.\n\nThe answer came a few verses later: O Zakariyya, We give you good news of a boy whose name is Yahya (19:7).",
+        whyAr: "﴿إِذۡ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيّٗا﴾. دعاءُ زكريّا يبدأ بهدوء. والآيةُ التالية تذكر كلماته: ﴿قَالَ رَبِّ إِنِّي وَهَنَ ٱلۡعَظۡمُ مِنِّي وَٱشۡتَعَلَ ٱلرَّأۡسُ شَيۡبٗا وَلَمۡ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيّٗا﴾.\n\nوالأعرافُ تذكر هذا الأدبَ أمرًا للجميع: ﴿ٱدۡعُواْ رَبَّكُمۡ تَضَرُّعٗا وَخُفۡيَةًۚ﴾. ودعاءُ زكريّا يُريك كيف يكون: نداءٌ خفيّ، ووصفٌ صريح لضعفه، وتذكيرٌ بإجابات الله السابقة.\n\nوجاء الجوابُ بعد آياتٍ قليلة: ﴿يَٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَٰمٍ ٱسۡمُهُۥ يَحۡيَىٰ﴾.",
+        plain: "Zakariyya's prayer began quietly, as Al-A'raf commands (7:55): a secret call, a plain description of his weakness — weakened bones, a head white with age — and a reminder that Allah had never disappointed him (19:4). The answer came a few verses later: a boy named Yahya (19:7).",
+        plainAr: "بدأ دعاءُ زكريّا بهدوء، كما تأمر الأعراف: نداءٌ خفيّ، ووصفٌ صريح لضعفه وشيبه، وتذكيرٌ بأنّ ربّه أجاب دعاءه دائمًا. وجاء الجوابُ بعد آياتٍ قليلة: غلامٌ اسمه يحيى.",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:55)",
+            ar: "ٱدۡعُواْ رَبَّكُمۡ تَضَرُّعٗا وَخُفۡيَةًۚ إِنَّهُۥ لَا يُحِبُّ ٱلۡمُعۡتَدِينَ",
+            en: "Call upon your Lord in humility and privately; indeed, He does not like transgressors.",
+            how: "Al-A'raf gives the same manner as a command to all: call on your Lord humbly and in secret.",
+            howAr: "والأعرافُ تذكر الأدبَ نفسه أمرًا للجميع: ﴿ٱدۡعُواْ رَبَّكُمۡ تَضَرُّعٗا وَخُفۡيَةًۚ﴾."
+          },
+          {
+            ref: "Surah Maryam (19:4)",
+            ar: "قَالَ رَبِّ إِنِّي وَهَنَ ٱلۡعَظۡمُ مِنِّي وَٱشۡتَعَلَ ٱلرَّأۡسُ شَيۡبٗا وَلَمۡ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيّٗا",
+            en: "He said, \"My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been in my supplication to You, my Lord, unhappy.",
+            how: "The next verse gives the words of the secret call: my Lord, my bones have weakened.",
+            howAr: "والآيةُ التالية تذكر كلماتِ النداء الخفيّ: ﴿رَبِّ إِنِّي وَهَنَ ٱلۡعَظۡمُ مِنِّي وَٱشۡتَعَلَ ٱلرَّأۡسُ شَيۡبٗا﴾."
+          }
+        ],
+        ref: "Surah Maryam (19:3), read with 19:4-7 and Al-A'raf (7:55)",
+        refAr: "سورة مريم، الآية ٣، مع الآيات ٤–٧ وسورة الأعراف ٥٥",
+        strength: "quran"
       }
     ]
   },
@@ -6479,6 +6520,40 @@ const TADABBUR = {
         ref: "Surah Al 'Imran (3:153), read with 3:154 and Al-Hadid (57:23); the scene at Uhud: Tafsir Ibn Kathir on 3:153",
         refAr: "سورة آل عمران، الآية ١٥٣، مع الآية ١٥٤ وسورة الحديد ٢٣؛ ومشهدُ أُحُد: تفسير ابن كثير عند الآية",
         strength: "tafsir"
+      },
+      {
+        n: 67,
+        ar: "مَا كَانَ إِبۡرَٰهِيمُ يَهُودِيّٗا وَلَا نَصۡرَانِيّٗا وَلَٰكِن كَانَ حَنِيفٗا مُّسۡلِمٗا وَمَا كَانَ مِنَ ٱلۡمُشۡرِكِينَ",
+        why: "Ibrahim was neither a Jew nor a Christian, but he was upright, submitting to Allah — a Muslim — and he was not of those who associate partners with Allah. The verses before answer an argument: the People of the Book each claimed Ibrahim, and Allah asked them: why do you argue about Ibrahim, when the Torah and the Gospel were sent down only after him? (3:65).\n\nIbrahim belongs to no name that came after him, only to the submission that every prophet taught. The next verse says who is closest to him: those who followed him, and this Prophet, and those who believe (3:68).\n\nAn-Nahl gives the same portrait: Ibrahim was an ummah, devoutly obedient to Allah, upright, and he was not of those who associate partners with Allah (16:120).",
+        whyAr: "﴿مَا كَانَ إِبۡرَٰهِيمُ يَهُودِيّٗا وَلَا نَصۡرَانِيّٗا وَلَٰكِن كَانَ حَنِيفٗا مُّسۡلِمٗا وَمَا كَانَ مِنَ ٱلۡمُشۡرِكِينَ﴾. والآياتُ قبلها تجيب عن جدال: فاليهودُ والنصارى ادّعى كلٌّ منهم إبراهيم، فسألهم الله: ﴿لِمَ تُحَآجُّونَ فِيٓ إِبۡرَٰهِيمَ وَمَآ أُنزِلَتِ ٱلتَّوۡرَىٰةُ وَٱلۡإِنجِيلُ إِلَّا مِنۢ بَعۡدِهِۦٓۚ﴾.\n\nفإبراهيمُ لا ينتمي إلى اسمٍ جاء بعده، بل إلى الإسلام الذي علّمه كلُّ نبيّ. والآيةُ التالية تذكر أولى الناس به: ﴿إِنَّ أَوۡلَى ٱلنَّاسِ بِإِبۡرَٰهِيمَ لَلَّذِينَ ٱتَّبَعُوهُ وَهَٰذَا ٱلنَّبِيُّ وَٱلَّذِينَ ءَامَنُواْۗ﴾.\n\nوالنحلُ ترسم الصورةَ نفسها: ﴿إِنَّ إِبۡرَٰهِيمَ كَانَ أُمَّةٗ قَانِتٗا لِّلَّهِ حَنِيفٗا وَلَمۡ يَكُ مِنَ ٱلۡمُشۡرِكِينَ﴾.",
+        plain: "Each side claimed Ibrahim, though the Torah and the Gospel came only after him (3:65). He belongs to no later name — only to the submission every prophet taught — and the people closest to him are those who followed him, this Prophet, and the believers (3:68).",
+        plainAr: "ادّعى كلُّ فريقٍ إبراهيم، مع أنّ التوراة والإنجيل نزلا بعده. فهو لا ينتمي إلى اسمٍ جاء بعده، بل إلى الإسلام الذي علّمه كلُّ نبيّ، وأولى الناس به من اتّبعه، وهذا النبيّ، والمؤمنون.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:85)",
+            ar: "وَمَن يَبۡتَغِ غَيۡرَ ٱلۡإِسۡلَٰمِ دِينٗا فَلَن يُقۡبَلَ مِنۡهُ وَهُوَ فِي ٱلۡأٓخِرَةِ مِنَ ٱلۡخَٰسِرِينَ",
+            en: "And whoever desires other than Islam as religion - never will it be accepted from him, and he, in the Hereafter, will be among the losers.",
+            how: "Al 'Imran gives the rule behind it: whoever seeks a religion other than submission, it will never be accepted from him.",
+            howAr: "وآلُ عمران تذكر القاعدةَ التي وراء ذلك: ﴿وَمَن يَبۡتَغِ غَيۡرَ ٱلۡإِسۡلَٰمِ دِينٗا فَلَن يُقۡبَلَ مِنۡهُ﴾."
+          },
+          {
+            ref: "Surah An-Nahl (16:120)",
+            ar: "إِنَّ إِبۡرَٰهِيمَ كَانَ أُمَّةٗ قَانِتٗا لِّلَّهِ حَنِيفٗا وَلَمۡ يَكُ مِنَ ٱلۡمُشۡرِكِينَ",
+            en: "Indeed, Abraham was a [comprehensive] leader, devoutly obedient to Allah, inclining toward truth, and he was not of those who associate others with Allah.",
+            how: "An-Nahl gives the same portrait: an ummah, devoutly obedient to Allah, upright, not of those who associate partners.",
+            howAr: "والنحلُ ترسم الصورةَ نفسها: ﴿إِنَّ إِبۡرَٰهِيمَ كَانَ أُمَّةٗ قَانِتٗا لِّلَّهِ حَنِيفٗا وَلَمۡ يَكُ مِنَ ٱلۡمُشۡرِكِينَ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:68)",
+            ar: "إِنَّ أَوۡلَى ٱلنَّاسِ بِإِبۡرَٰهِيمَ لَلَّذِينَ ٱتَّبَعُوهُ وَهَٰذَا ٱلنَّبِيُّ وَٱلَّذِينَ ءَامَنُواْۗ وَٱللَّهُ وَلِيُّ ٱلۡمُؤۡمِنِينَ",
+            en: "Indeed, the most worthy of Abraham among the people are those who followed him [in submission to Allah] and this prophet, and those who believe [in his message]. And Allah is the ally of the believers.",
+            how: "The next verse says who is closest to him: those who followed him, and this Prophet, and those who believe.",
+            howAr: "والآيةُ التالية تذكر أولى الناس به: ﴿إِنَّ أَوۡلَى ٱلنَّاسِ بِإِبۡرَٰهِيمَ لَلَّذِينَ ٱتَّبَعُوهُ وَهَٰذَا ٱلنَّبِيُّ وَٱلَّذِينَ ءَامَنُواْۗ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:67), read with 3:65, 3:68 and An-Nahl (16:120)",
+        refAr: "سورة آل عمران، الآية ٦٧، مع الآيتين ٦٥ و٦٨ وسورة النحل ١٢٠",
+        strength: "quran"
       }
     ]
   },
@@ -8175,6 +8250,26 @@ const TADABBUR = {
         ref: "Surah Al-An'am (6:60), read with Az-Zumar (39:42); sleeping and waking: Sahih al-Bukhari 6312, from Hudhayfah",
         refAr: "سورة الأنعام، الآية ٦٠، مع سورة الزمر ٤٢؛ وذكرُ النوم والاستيقاظ: صحيح البخاري ٦٣١٢، عن حذيفة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 101,
+        ar: "بَدِيعُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ أَنَّىٰ يَكُونُ لَهُۥ وَلَدٞ وَلَمۡ تَكُن لَّهُۥ صَٰحِبَةٞۖ وَخَلَقَ كُلَّ شَيۡءٖۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٞ",
+        why: "Originator of the heavens and the earth — how could He have a son, when He has no companion, and He created everything, and He knows everything? The verse argues in three steps: He originated the heavens and the earth with no model before them; a son comes from a mate, and He has none; and everything else is His creation, not His kin.\n\nThe Prophet ﷺ reported Allah's words: the son of Adam insulted Me, and he had no right to; his insult is his saying that Allah has taken a son (al-Bukhari 4974, from Abu Hurayrah).\n\nAl-Ikhlas gives the same truth in four words: He neither begets nor is begotten (112:3).",
+        whyAr: "﴿بَدِيعُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ أَنَّىٰ يَكُونُ لَهُۥ وَلَدٞ وَلَمۡ تَكُن لَّهُۥ صَٰحِبَةٞۖ وَخَلَقَ كُلَّ شَيۡءٖۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٞ﴾. فالآيةُ تحتجّ بثلاث خطوات: هو مُبدعُ السماوات والأرض على غير مثالٍ سابق، والولدُ يكون من زوجة ولا زوجةَ له، وكلُّ ما سواه خلقُه لا قرابتُه.\n\nونقل النبيّ ﷺ قولَ الله تعالى عن ابن آدم: «وَشَتَمَنِي وَلَمْ يَكُنْ لَهُ ذَلِكَ»، ثم قال: «وَأَمَّا شَتْمُهُ إِيَّاىَ فَقَوْلُهُ اتَّخَذَ اللَّهُ وَلَدًا» (البخاري ٤٩٧٤، عن أبي هريرة رضي الله عنه).\n\nوالإخلاصُ تذكر الحقيقةَ نفسها في أربع كلمات: ﴿لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ﴾.",
+        plain: "Three steps of an argument: He originated the heavens and the earth with no model before them; a son comes from a mate, and He has none; and everything else is His creation, not His kin. Al-Ikhlas says it in four words: He neither begets nor is begotten (112:3).",
+        plainAr: "ثلاثُ خطواتٍ في حجّة واحدة: هو الذي أبدع الكونَ كلَّه بلا مثالٍ سابق، والولدُ يكون من زوجة ولا زوجةَ له، وكلُّ ما سواه خلقُه لا قرابتُه. والإخلاصُ تقول ذلك في أربع كلمات.",
+        links: [
+          {
+            ref: "Surah Al-Ikhlas (112:3)",
+            ar: "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ",
+            en: "He neither begets nor is born,",
+            how: "Al-Ikhlas gives the same truth in four words: He neither begets nor is begotten.",
+            howAr: "والإخلاصُ تذكر الحقيقةَ نفسها في أربع كلمات: ﴿لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ﴾."
+          }
+        ],
+        ref: "Surah Al-An'am (6:101), read with Al-Ikhlas (112:3); 'the son of Adam insulted Me': Sahih al-Bukhari 4974, from Abu Hurayrah",
+        refAr: "سورة الأنعام، الآية ١٠١، مع سورة الإخلاص ٣؛ وشتمني ابنُ آدم: صحيح البخاري ٤٩٧٤، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -9195,6 +9290,33 @@ const TADABBUR = {
         ref: "Surah Al-Anfal (8:63), read with Al 'Imran (3:103) and Maryam (19:96); the day of Bu'ath: Sahih al-Bukhari 3777, from 'A'ishah",
         refAr: "سورة الأنفال، الآية ٦٣، مع سورة آل عمران ١٠٣ وسورة مريم ٩٦؛ ويومُ بُعاث: صحيح البخاري ٣٧٧٧، عن عائشة رضي الله عنها",
         strength: "hadith"
+      },
+      {
+        n: 62,
+        ar: "وَإِن يُرِيدُوٓاْ أَن يَخۡدَعُوكَ فَإِنَّ حَسۡبَكَ ٱللَّهُۚ هُوَ ٱلَّذِيٓ أَيَّدَكَ بِنَصۡرِهِۦ وَبِٱلۡمُؤۡمِنِينَ",
+        why: "And if they intend to deceive you, then Allah is enough for you. It is He who supported you with His help and with the believers. The verse before had said: if they incline to peace, incline to it too, and rely on Allah (8:61). Accept the peace — and if it is a trick, Allah is enough.\n\nAnd the support came in two forms: His own help, and the believers. The next verse explains the second: He united their hearts; had you spent all that is on earth, you could not have united their hearts, but Allah united them (8:63).\n\nSo the believers themselves are counted among Allah's gifts to His Messenger ﷺ.",
+        whyAr: "﴿وَإِن يُرِيدُوٓاْ أَن يَخۡدَعُوكَ فَإِنَّ حَسۡبَكَ ٱللَّهُۚ هُوَ ٱلَّذِيٓ أَيَّدَكَ بِنَصۡرِهِۦ وَبِٱلۡمُؤۡمِنِينَ﴾. والآيةُ التي قبلها قالت: ﴿وَإِن جَنَحُواْ لِلسَّلۡمِ فَٱجۡنَحۡ لَهَا وَتَوَكَّلۡ عَلَى ٱللَّهِۚ﴾. فاقبل السلم، فإن كان خدعةً فالله يكفيك.\n\nوجاء التأييدُ بصورتين: نصرُه هو، والمؤمنون. والآيةُ التالية تشرح الثانية: ﴿وَأَلَّفَ بَيۡنَ قُلُوبِهِمۡۚ لَوۡ أَنفَقۡتَ مَا فِي ٱلۡأَرۡضِ جَمِيعٗا مَّآ أَلَّفۡتَ بَيۡنَ قُلُوبِهِمۡ وَلَٰكِنَّ ٱللَّهَ أَلَّفَ بَيۡنَهُمۡۚ﴾.\n\nفالمؤمنون أنفسُهم من عطايا الله لرسوله ﷺ.",
+        plain: "Accept the peace offered (8:61) — and if it is a trick, Allah is enough. His support came in two forms: His own help, and the believers, whose hearts He alone could unite (8:63). The believers themselves are counted among Allah's gifts to His Messenger ﷺ.",
+        plainAr: "اقبل السلمَ إذا عُرض، فإن كان خدعةً فالله يكفيك. وجاء تأييدُه بصورتين: نصرُه، والمؤمنون الذين لم يكن يجمع قلوبَهم إلا هو. فالمؤمنون أنفسُهم من عطايا الله لرسوله ﷺ.",
+        links: [
+          {
+            ref: "Surah Al-Anfal (8:63)",
+            ar: "وَأَلَّفَ بَيۡنَ قُلُوبِهِمۡۚ لَوۡ أَنفَقۡتَ مَا فِي ٱلۡأَرۡضِ جَمِيعٗا مَّآ أَلَّفۡتَ بَيۡنَ قُلُوبِهِمۡ وَلَٰكِنَّ ٱللَّهَ أَلَّفَ بَيۡنَهُمۡۚ إِنَّهُۥ عَزِيزٌ حَكِيمٞ",
+            en: "And brought together their hearts. If you had spent all that is in the earth, you could not have brought their hearts together; but Allah brought them together. Indeed, He is Exalted in Might and Wise.",
+            how: "The next verse explains the second support: He united their hearts — had you spent all that is on earth you could not have.",
+            howAr: "والآيةُ التالية تشرح التأييدَ الثاني: ﴿لَوۡ أَنفَقۡتَ مَا فِي ٱلۡأَرۡضِ جَمِيعٗا مَّآ أَلَّفۡتَ بَيۡنَ قُلُوبِهِمۡ وَلَٰكِنَّ ٱللَّهَ أَلَّفَ بَيۡنَهُمۡۚ﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:61)",
+            ar: "۞ وَإِن جَنَحُواْ لِلسَّلۡمِ فَٱجۡنَحۡ لَهَا وَتَوَكَّلۡ عَلَى ٱللَّهِۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ",
+            en: "And if they incline to peace, then incline to it [also] and rely upon Allah. Indeed, it is He who is the Hearing, the Knowing.",
+            how: "The verse before: if they incline to peace, incline to it too, and rely on Allah.",
+            howAr: "والآيةُ التي قبلها: ﴿وَإِن جَنَحُواْ لِلسَّلۡمِ فَٱجۡنَحۡ لَهَا وَتَوَكَّلۡ عَلَى ٱللَّهِۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Anfal (8:62), read with 8:61 and 8:63",
+        refAr: "سورة الأنفال، الآية ٦٢، مع الآيتين ٦١ و٦٣",
+        strength: "quran"
       }
     ]
   },
@@ -11058,6 +11180,33 @@ const TADABBUR = {
         ],
         ref: "Surah As-Saff (61:5), read with Al 'Imran (3:8) and Al-Ahzab (33:69); their hearts turned: Tafsir Ibn Kathir on 61:5; 'Musa was hurt with more than this': Sahih al-Bukhari 3405, from 'Abdullah ibn Mas'ud",
         refAr: "سورة الصفّ، الآية ٥، مع سورة آل عمران ٨ وسورة الأحزاب ٦٩؛ وصرفُ القلوب: تفسير ابن كثير عند الآية. وأُوذي بأكثر من هذا: صحيح البخاري ٣٤٠٥، عن عبد الله بن مسعود رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 11,
+        ar: "تُؤۡمِنُونَ بِٱللَّهِ وَرَسُولِهِۦ وَتُجَٰهِدُونَ فِي سَبِيلِ ٱللَّهِ بِأَمۡوَٰلِكُمۡ وَأَنفُسِكُمۡۚ ذَٰلِكُمۡ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ",
+        why: "That you believe in Allah and His Messenger, and strive in Allah's way with your wealth and your lives — that is better for you, if you only knew. This answers the question of the verse before: shall I guide you to a trade that will save you from a painful punishment? (61:10). The trade has two parts, in order: faith first, then striving with what you own and with yourself.\n\nThe Prophet ﷺ was asked which deed is best, and gave the same order: faith in Allah and His Messenger; then striving in Allah's way; then an accepted Hajj (al-Bukhari 26, from Abu Hurayrah).\n\nAnd the profit follows in the next verses: forgiveness, gardens and good dwellings (61:12), and another thing you love: help from Allah and a victory near at hand (61:13).",
+        whyAr: "﴿تُؤۡمِنُونَ بِٱللَّهِ وَرَسُولِهِۦ وَتُجَٰهِدُونَ فِي سَبِيلِ ٱللَّهِ بِأَمۡوَٰلِكُمۡ وَأَنفُسِكُمۡۚ ذَٰلِكُمۡ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ﴾. وهي جوابُ سؤال الآية التي قبلها: ﴿هَلۡ أَدُلُّكُمۡ عَلَىٰ تِجَٰرَةٖ تُنجِيكُم مِّنۡ عَذَابٍ أَلِيمٖ﴾. فالتجارةُ جزءان بالترتيب: الإيمانُ أوّلًا، ثم الجهادُ بما تملك وبنفسك.\n\nوسُئل النبيّ ﷺ: أيُّ العمل أفضل؟ فذكر الترتيبَ نفسه: الإيمانُ بالله ورسوله، ثم الجهادُ في سبيله، ثم حجٌّ مبرور (البخاري ٢٦، عن أبي هريرة رضي الله عنه).\n\nوالربحُ في الآيات التالية: المغفرة، والجنّات، والمساكنُ الطيّبة، ثم: ﴿وَأُخۡرَىٰ تُحِبُّونَهَاۖ نَصۡرٞ مِّنَ ٱللَّهِ وَفَتۡحٞ قَرِيبٞۗ﴾.",
+        plain: "The saving trade has two parts, in order: faith in Allah and His Messenger, then striving with your wealth and yourself. Asked which deed is best, the Prophet ﷺ gave the same order: faith, then striving in Allah's way, then an accepted Hajj (al-Bukhari 26).",
+        plainAr: "التجارةُ المنجية جزءان بالترتيب: الإيمانُ بالله ورسوله، ثم الجهادُ بالمال والنفس. وسُئل النبيّ ﷺ عن أفضل العمل فذكر الترتيبَ نفسه: الإيمان، ثم الجهاد، ثم الحجُّ المبرور (البخاري ٢٦).",
+        links: [
+          {
+            ref: "Surah As-Saff (61:10)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ هَلۡ أَدُلُّكُمۡ عَلَىٰ تِجَٰرَةٖ تُنجِيكُم مِّنۡ عَذَابٍ أَلِيمٖ",
+            en: "O you who have believed, shall I guide you to a transaction that will save you from a painful punishment?",
+            how: "The verse before is the question this answers: shall I guide you to a trade that will save you from a painful punishment?",
+            howAr: "والآيةُ التي قبلها هي السؤالُ الذي تجيب عنه: ﴿هَلۡ أَدُلُّكُمۡ عَلَىٰ تِجَٰرَةٖ تُنجِيكُم مِّنۡ عَذَابٍ أَلِيمٖ﴾."
+          },
+          {
+            ref: "Surah As-Saff (61:13)",
+            ar: "وَأُخۡرَىٰ تُحِبُّونَهَاۖ نَصۡرٞ مِّنَ ٱللَّهِ وَفَتۡحٞ قَرِيبٞۗ وَبَشِّرِ ٱلۡمُؤۡمِنِينَ",
+            en: "And [you will obtain] another [favor] that you love - victory from Allah and an imminent conquest; and give good tidings to the believers.",
+            how: "Two verses later comes the profit you can see: another thing you love — help from Allah and a victory near at hand.",
+            howAr: "وبعد آيتين يأتي الربحُ الذي يُرى: ﴿وَأُخۡرَىٰ تُحِبُّونَهَاۖ نَصۡرٞ مِّنَ ٱللَّهِ وَفَتۡحٞ قَرِيبٞۗ﴾."
+          }
+        ],
+        ref: "Surah As-Saff (61:11), read with 61:10-13; the best deeds in order: Sahih al-Bukhari 26, from Abu Hurayrah",
+        refAr: "سورة الصفّ، الآية ١١، مع الآيات ١٠–١٣؛ وأفضلُ الأعمال بالترتيب: صحيح البخاري ٢٦، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
       }
     ]
@@ -14018,6 +14167,40 @@ const TADABBUR = {
         ref: "Surah As-Saffat (37:84), read with Ash-Shu'ara (26:89)",
         refAr: "سورة الصافّات، الآية ٨٤، مع سورة الشعراء، الآية ٨٩",
         strength: "quran"
+      },
+      {
+        n: 106,
+        ar: "إِنَّ هَٰذَا لَهُوَ ٱلۡبَلَٰٓؤُاْ ٱلۡمُبِينُ",
+        why: "Indeed, this was the clear trial. It is said of Ibrahim and his son, after the son had answered: my father, do what you are commanded; you will find me, if Allah wills, among the patient (37:102) — and after both had submitted, and Ibrahim had laid him down on his forehead.\n\nThe trial was in the submitting itself: once both had submitted, Ibrahim was told: you have fulfilled the vision (37:105). Then came the ransom: We ransomed him with a great sacrifice (37:107) — the sacrifice Muslims remember every Eid al-Adha.\n\nAl-Baqarah sums up his whole life the same way: when his Lord tested Ibrahim with commands and he fulfilled them, He said: I will make you a leader for the people (2:124).",
+        whyAr: "﴿إِنَّ هَٰذَا لَهُوَ ٱلۡبَلَٰٓؤُاْ ٱلۡمُبِينُ﴾. تُقال عن إبراهيم وابنه، بعد أن قال الابن: ﴿يَٰٓأَبَتِ ٱفۡعَلۡ مَا تُؤۡمَرُۖ سَتَجِدُنِيٓ إِن شَآءَ ٱللَّهُ مِنَ ٱلصَّٰبِرِينَ﴾، وبعد أن استسلما معًا، وأضجعه أبوه على جبينه.\n\nفالامتحانُ كان في الاستسلام نفسه: فحين استسلما قيل له: ﴿قَدۡ صَدَّقۡتَ ٱلرُّءۡيَآۚ﴾. ثم جاء الفداء: ﴿وَفَدَيۡنَٰهُ بِذِبۡحٍ عَظِيمٖ﴾، وهو الذبحُ الذي يتذكّره المسلمون في كلّ عيد أضحى.\n\nوالبقرةُ تلخّص حياته كلَّها بالطريقة نفسها: ﴿وَإِذِ ٱبۡتَلَىٰٓ إِبۡرَٰهِـۧمَ رَبُّهُۥ بِكَلِمَٰتٖ فَأَتَمَّهُنَّۖ قَالَ إِنِّي جَاعِلُكَ لِلنَّاسِ إِمَامٗاۖ﴾.",
+        plain: "The clear trial was in the submitting itself: once father and son had both submitted, Ibrahim was told he had fulfilled the vision (37:105), and the son was ransomed with a great sacrifice (37:107) — remembered every Eid al-Adha.",
+        plainAr: "كان الامتحانُ الواضح في الاستسلام نفسه: فحين استسلم الأبُ والابن معًا قيل لإبراهيم إنّه صدّق الرؤيا، وفُدي الابنُ بذبحٍ عظيم، يتذكّره المسلمون في كلّ عيد أضحى.",
+        links: [
+          {
+            ref: "Surah As-Saffat (37:102)",
+            ar: "فَلَمَّا بَلَغَ مَعَهُ ٱلسَّعۡيَ قَالَ يَٰبُنَيَّ إِنِّيٓ أَرَىٰ فِي ٱلۡمَنَامِ أَنِّيٓ أَذۡبَحُكَ فَٱنظُرۡ مَاذَا تَرَىٰۚ قَالَ يَٰٓأَبَتِ ٱفۡعَلۡ مَا تُؤۡمَرُۖ سَتَجِدُنِيٓ إِن شَآءَ ٱللَّهُ مِنَ ٱلصَّٰبِرِينَ",
+            en: "And when he reached with him [the age of] exertion, he said, \"O my son, indeed I have seen in a dream that I [must] sacrifice you, so see what you think.\" He said, \"O my father, do as you are commanded. You will find me, if Allah wills, of the steadfast.\"",
+            how: "The son's answer that made the trial clear: my father, do what you are commanded; you will find me among the patient.",
+            howAr: "وجوابُ الابن الذي أظهر الامتحان: ﴿يَٰٓأَبَتِ ٱفۡعَلۡ مَا تُؤۡمَرُۖ سَتَجِدُنِيٓ إِن شَآءَ ٱللَّهُ مِنَ ٱلصَّٰبِرِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:124)",
+            ar: "۞ وَإِذِ ٱبۡتَلَىٰٓ إِبۡرَٰهِـۧمَ رَبُّهُۥ بِكَلِمَٰتٖ فَأَتَمَّهُنَّۖ قَالَ إِنِّي جَاعِلُكَ لِلنَّاسِ إِمَامٗاۖ قَالَ وَمِن ذُرِّيَّتِيۖ قَالَ لَا يَنَالُ عَهۡدِي ٱلظَّٰلِمِينَ",
+            en: "And [mention, O Muhammad], when Abraham was tried by his Lord with commands and he fulfilled them. [Allah] said, \"Indeed, I will make you a leader for the people.\" [Abraham] said, \"And of my descendants?\" [Allah] said, \"My covenant does not include the wrongdoers.\"",
+            how: "Al-Baqarah sums up his life the same way: his Lord tested him with commands, and he fulfilled them.",
+            howAr: "والبقرةُ تلخّص حياته بالطريقة نفسها: ﴿وَإِذِ ٱبۡتَلَىٰٓ إِبۡرَٰهِـۧمَ رَبُّهُۥ بِكَلِمَٰتٖ فَأَتَمَّهُنَّۖ﴾."
+          },
+          {
+            ref: "Surah As-Saffat (37:107)",
+            ar: "وَفَدَيۡنَٰهُ بِذِبۡحٍ عَظِيمٖ",
+            en: "And We ransomed him with a great sacrifice,",
+            how: "The next verse is the ransom: We ransomed him with a great sacrifice.",
+            howAr: "والآيةُ التالية هي الفداء: ﴿وَفَدَيۡنَٰهُ بِذِبۡحٍ عَظِيمٖ﴾."
+          }
+        ],
+        ref: "Surah As-Saffat (37:106), read with 37:102-107 and Al-Baqarah (2:124)",
+        refAr: "سورة الصافّات، الآية ١٠٦، مع الآيات ١٠٢–١٠٧ وسورة البقرة ١٢٤",
+        strength: "quran"
       }
     ]
   },
@@ -16084,6 +16267,13 @@ const TADABBUR = {
             en: "Falsehood cannot approach it from before it or from behind it; [it is] a revelation from a [Lord who is] Wise and Praiseworthy.",
             how: "Fussilat says how complete the guarding is: falsehood cannot reach it from before it or from behind it.",
             howAr: "فصّلتْ تقول كم هو تامٌّ هذا الحفظ: ﴿لَّا يَأۡتِيهِ ٱلۡبَٰطِلُ مِنۢ بَيۡنِ يَدَيۡهِ وَلَا مِنۡ خَلۡفِهِۦۖ﴾."
+          },
+          {
+            ref: "Surah Al-Qiyamah (75:17)",
+            ar: "إِنَّ عَلَيۡنَا جَمۡعَهُۥ وَقُرۡءَانَهُۥ",
+            en: "Indeed, upon Us is its collection [in your heart] and [to make possible] its recitation.",
+            how: "Al-Qiyamah shows the promise at its beginning, in one heart: it is on Us to gather it and to recite it.",
+            howAr: "والقيامةُ تُريك الوعدَ في بدايته، في قلبٍ واحد: ﴿إِنَّ عَلَيۡنَا جَمۡعَهُۥ وَقُرۡءَانَهُۥ﴾."
           }
         ],
         ref: "Surah Al-Hijr (15:9)",
@@ -16464,6 +16654,13 @@ const TADABBUR = {
             en: "Then We revealed to you, [O Muhammad], to follow the religion of Abraham, inclining toward truth; and he was not of those who associate with Allah.",
             how: "Three verses later the Prophet ﷺ is commanded to follow the way of Ibrahim, the upright.",
             howAr: "وبعد ثلاث آياتٍ يُؤمر النبيّ ﷺ: ﴿أَنِ ٱتَّبِعۡ مِلَّةَ إِبۡرَٰهِيمَ حَنِيفٗاۖ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:67)",
+            ar: "مَا كَانَ إِبۡرَٰهِيمُ يَهُودِيّٗا وَلَا نَصۡرَانِيّٗا وَلَٰكِن كَانَ حَنِيفٗا مُّسۡلِمٗا وَمَا كَانَ مِنَ ٱلۡمُشۡرِكِينَ",
+            en: "Abraham was neither a Jew nor a Christian, but he was one inclining toward truth, a Muslim [submitting to Allah]. And he was not of the polytheists.",
+            how: "Al 'Imran gives the same portrait against the later claims: Ibrahim was neither a Jew nor a Christian, but upright, a Muslim.",
+            howAr: "وآلُ عمران ترسم الصورةَ نفسها ردًّا على الدعاوى اللاحقة: ﴿مَا كَانَ إِبۡرَٰهِيمُ يَهُودِيّٗا وَلَا نَصۡرَانِيّٗا وَلَٰكِن كَانَ حَنِيفٗا مُّسۡلِمٗا﴾."
           }
         ],
         ref: "Surah An-Nahl (16:120), read with 16:121-123 and Al-Baqarah (2:124); the two meanings of ummah: Ibn Mas'ud and Mujahid, in Tafsir Ibn Kathir on 16:120; 'no believer but me and you': Sahih al-Bukhari 3358, from Abu Hurayrah",
@@ -17205,6 +17402,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Qiyamah (75:16), read with 75:17-19 and Ta-Ha (20:114); listening first: Sahih al-Bukhari 5, from Ibn Abbas",
         refAr: "سورة القيامة، الآية ١٦، مع الآيات ١٧–١٩ وسورة طه ١١٤؛ والاستماعُ أوّلًا: صحيح البخاري ٥، عن ابن عبّاس رضي الله عنهما",
+        strength: "hadith"
+      },
+      {
+        n: 17,
+        ar: "إِنَّ عَلَيۡنَا جَمۡعَهُۥ وَقُرۡءَانَهُۥ",
+        why: "It is on Us to gather it and to recite it. Ibn Abbas explained: to gather it in your heart, and its recitation — that you recite it (al-Bukhari 4928). The Prophet ﷺ used to move his lips with the revelation as it came, afraid it would slip from him; this verse lifted that fear.\n\nThe promise has three parts in three verses: gathering it in his heart and its recitation (75:17); following its reading when Jibril recited (75:18); and its explanation (75:19). The preservation of the Quran began in one heart, by Allah's promise.\n\nAl-Hijr gives the same promise for all time: it is We who sent down the Reminder, and We are its Guardians (15:9).",
+        whyAr: "﴿إِنَّ عَلَيۡنَا جَمۡعَهُۥ وَقُرۡءَانَهُۥ﴾. قال ابنُ عبّاس: «أَنْ نَجْمَعَهُ فِي صَدْرِكَ، وَقُرْآنَهُ أَنْ تَقْرَأَهُ» (البخاري ٤٩٢٨). كان النبيّ ﷺ يحرّك شفتيه بالوحي وهو ينزل، خوفًا أن يتفلّت منه، فرفعت هذه الآيةُ ذلك الخوف.\n\nوالوعدُ ثلاثةُ أجزاء في ثلاث آيات: الجمعُ في صدره والقراءة، ثم اتّباعُ القراءة حين يقرأ جبريل: ﴿فَإِذَا قَرَأۡنَٰهُ فَٱتَّبِعۡ قُرۡءَانَهُۥ﴾، ثم البيان: ﴿ثُمَّ إِنَّ عَلَيۡنَا بَيَانَهُۥ﴾. فحفظُ القرآن بدأ في قلبٍ واحد، بوعدٍ من الله.\n\nوالحجرُ تذكر الوعدَ نفسه لكلّ زمان: ﴿إِنَّا نَحۡنُ نَزَّلۡنَا ٱلذِّكۡرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ﴾.",
+        plain: "To gather it in your heart, and to have you recite it (Ibn Abbas, al-Bukhari 4928): the Prophet ﷺ had feared the revelation would slip from him, and this lifted the fear. The preservation of the Quran began in one heart, by Allah's promise — the same promise Al-Hijr gives for all time (15:9).",
+        plainAr: "أن يُجمع في صدرك، وأن تقرأه (ابن عبّاس، البخاري ٤٩٢٨): كان النبيّ ﷺ يخشى أن يتفلّت منه الوحي، فرفعت الآيةُ هذا الخوف. فحفظُ القرآن بدأ في قلبٍ واحد بوعدٍ من الله، وهو الوعدُ الذي تذكره سورةُ الحجر لكلّ زمان.",
+        links: [
+          {
+            ref: "Surah Al-Qiyamah (75:16)",
+            ar: "لَا تُحَرِّكۡ بِهِۦ لِسَانَكَ لِتَعۡجَلَ بِهِۦٓ",
+            en: "Move not your tongue with it, [O Muhammad], to hasten with recitation of the Qur'an.",
+            how: "The verse before is the haste this answers: do not move your tongue with it to hurry it.",
+            howAr: "والآيةُ التي قبلها هي العجلةُ التي يجيب عنها: ﴿لَا تُحَرِّكۡ بِهِۦ لِسَانَكَ لِتَعۡجَلَ بِهِۦٓ﴾."
+          },
+          {
+            ref: "Surah Al-Hijr (15:9)",
+            ar: "إِنَّا نَحۡنُ نَزَّلۡنَا ٱلذِّكۡرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ",
+            en: "Indeed, it is We who sent down the Qur'an and indeed, We will be its guardian.",
+            how: "Al-Hijr gives the same promise for all time: it is We who sent down the Reminder, and We are its Guardians.",
+            howAr: "والحجرُ تذكر الوعدَ نفسه لكلّ زمان: ﴿إِنَّا نَحۡنُ نَزَّلۡنَا ٱلذِّكۡرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Qiyamah (75:17), read with 75:16-19 and Al-Hijr (15:9); 'to gather it in your heart': Sahih al-Bukhari 4928, from Ibn Abbas",
+        refAr: "سورة القيامة، الآية ١٧، مع الآيات ١٦–١٩ وسورة الحجر ٩؛ وجمعُه في الصدر: صحيح البخاري ٤٩٢٨، عن ابن عبّاس رضي الله عنهما",
         strength: "hadith"
       }
     ]
@@ -18247,6 +18471,26 @@ const TADABBUR = {
         ref: "Surah Al-Fajr (89:24), read with 89:23, Al-'Ankabut (29:64) and An-Naba (78:40)",
         refAr: "سورة الفجر، الآية ٢٤، مع الآية ٢٣ وسورة العنكبوت ٦٤ وسورة النبأ ٤٠",
         strength: "quran"
+      },
+      {
+        n: 23,
+        ar: "وَجِاْيٓءَ يَوۡمَئِذِۭ بِجَهَنَّمَۚ يَوۡمَئِذٖ يَتَذَكَّرُ ٱلۡإِنسَٰنُ وَأَنَّىٰ لَهُ ٱلذِّكۡرَىٰ",
+        why: "And Hell is brought near that Day; that Day man will remember — but how will the remembering help him then? The Prophet ﷺ said: Hell will be brought that Day with seventy thousand reins, and with every rein seventy thousand angels pulling it (Muslim 2842, from 'Abdullah ibn Mas'ud).\n\nMan remembers at last — when remembering can no longer change anything. The next verse gives his words: he will say, if only I had sent ahead for my life (89:24); Ibn Kathir: that is, for his Hereafter.\n\nThat is why the Quran calls itself a reminder now: remembering helps only while there is still time to act.",
+        whyAr: "﴿وَجِاْيٓءَ يَوۡمَئِذِۭ بِجَهَنَّمَۚ يَوۡمَئِذٖ يَتَذَكَّرُ ٱلۡإِنسَٰنُ وَأَنَّىٰ لَهُ ٱلذِّكۡرَىٰ﴾. وقال النبيّ ﷺ: «يُؤْتَى بِجَهَنَّمَ يَوْمَئِذٍ لَهَا سَبْعُونَ أَلْفَ زِمَامٍ مَعَ كُلِّ زِمَامٍ سَبْعُونَ أَلْفَ مَلَكٍ يَجُرُّونَهَا» (مسلم ٢٨٤٢، عن عبد الله بن مسعود رضي الله عنه).\n\nفالإنسانُ يتذكّر أخيرًا، حين لا يغيّر التذكّرُ شيئًا. والآيةُ التالية تذكر قوله: ﴿يَقُولُ يَٰلَيۡتَنِي قَدَّمۡتُ لِحَيَاتِي﴾، قال ابنُ كثير: يعني لآخرته.\n\nولذلك يسمّي القرآنُ نفسه ذكرًا الآن: فالتذكّرُ لا ينفع إلا ما دام في الوقت متّسعٌ للعمل.",
+        plain: "Hell is brought near, pulled by seventy thousand reins (Muslim 2842), and man finally remembers — when remembering can no longer change anything. So the Quran reminds now, while there is still time to act.",
+        plainAr: "يُؤتى بجهنّم تجرّها الملائكةُ بسبعين ألف زمام (مسلم ٢٨٤٢)، فيتذكّر الإنسانُ أخيرًا، حين لا يغيّر التذكّرُ شيئًا. ولذلك يذكّر القرآنُ الآن، ما دام في الوقت متّسع.",
+        links: [
+          {
+            ref: "Surah Al-Fajr (89:24)",
+            ar: "يَقُولُ يَٰلَيۡتَنِي قَدَّمۡتُ لِحَيَاتِي",
+            en: "He will say, \"Oh, I wish I had sent ahead [some good] for my life.\"",
+            how: "The next verse gives his words: if only I had sent ahead for my life.",
+            howAr: "والآيةُ التالية تذكر قوله: ﴿يَقُولُ يَٰلَيۡتَنِي قَدَّمۡتُ لِحَيَاتِي﴾."
+          }
+        ],
+        ref: "Surah Al-Fajr (89:23), read with 89:24; Hell brought near: Sahih Muslim 2842, from 'Abdullah ibn Mas'ud; 'for my life': Tafsir Ibn Kathir on 89:24",
+        refAr: "سورة الفجر، الآية ٢٣، مع الآية ٢٤؛ والإتيانُ بجهنّم: صحيح مسلم ٢٨٤٢، عن عبد الله بن مسعود رضي الله عنه. ومعنى حياتي: تفسير ابن كثير عند الآية ٢٤",
+        strength: "hadith"
       }
     ]
   },

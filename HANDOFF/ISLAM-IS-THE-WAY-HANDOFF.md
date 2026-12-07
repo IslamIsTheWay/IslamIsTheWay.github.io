@@ -8274,6 +8274,10 @@ the home count 578 → 666, runs counted in full):**
     Trap: a link to an EXPLAINED verse that is not one of the inbound
     sources needs a RETURNS line too — check-counts reports it as ONE-WAY,
     under a generic 'number no longer matches' footer.
+25. 61:11, 3:67, 19:3, 37:106, 75:17, 89:23, 8:62, 6:101 (all already
+    pointed at; Monday fill 7 December 2026; al-Bukhari 26, 4928, 4974;
+    Muslim 2842 (edition 7164). Return links added in 16:120, 19:4, 2:124,
+    15:9). Home 778.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
