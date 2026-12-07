@@ -2803,6 +2803,33 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:200), read with 2:201; the boasting of fathers: Ibn Abbas, in Tafsir Ibn Kathir on 2:200",
         refAr: "سورة البقرة، الآية ٢٠٠، مع الآية ٢٠١؛ والمفاخرةُ بالآباء: ابن عبّاس، في تفسير ابن كثير عند الآية",
         strength: "tafsir"
+      },
+      {
+        n: 204,
+        ar: "وَمِنَ ٱلنَّاسِ مَن يُعۡجِبُكَ قَوۡلُهُۥ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَيُشۡهِدُ ٱللَّهَ عَلَىٰ مَا فِي قَلۡبِهِۦ وَهُوَ أَلَدُّ ٱلۡخِصَامِ",
+        why: "And among people is one whose speech about the life of this world pleases you, and he calls Allah to witness to what is in his heart — yet he is the fiercest of opponents. The next verse shows what he does when he turns away: he strives through the land to cause corruption in it, and to destroy crops and livestock (2:205). Speech is not proof; what follows it is.\n\nThe Prophet ﷺ said: the most hated of men to Allah is the fiercely argumentative (al-Bukhari 2457, from 'A'ishah) — the same word, aladd, that this verse uses.\n\nAl-Munafiqun gives the same warning about appearances: when you see them, their bodies please you, and when they speak, you listen to their speech (63:4).",
+        whyAr: "﴿وَمِنَ ٱلنَّاسِ مَن يُعۡجِبُكَ قَوۡلُهُۥ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَيُشۡهِدُ ٱللَّهَ عَلَىٰ مَا فِي قَلۡبِهِۦ وَهُوَ أَلَدُّ ٱلۡخِصَامِ﴾. والآيةُ التالية تُريك ما يفعل حين ينصرف: ﴿وَإِذَا تَوَلَّىٰ سَعَىٰ فِي ٱلۡأَرۡضِ لِيُفۡسِدَ فِيهَا وَيُهۡلِكَ ٱلۡحَرۡثَ وَٱلنَّسۡلَۚ﴾. فالكلامُ ليس دليلًا، بل ما يأتي بعده.\n\nوقال النبيّ ﷺ: «إِنَّ أَبْغَضَ الرِّجَالِ إِلَى اللَّهِ الأَلَدُّ الْخَصِمُ» (البخاري ٢٤٥٧، عن عائشة رضي الله عنها)، بالكلمة نفسها التي في الآية.\n\nوالمنافقون تحذّر من المظاهر بالطريقة نفسها: ﴿وَإِذَا رَأَيۡتَهُمۡ تُعۡجِبُكَ أَجۡسَامُهُمۡۖ وَإِن يَقُولُواْ تَسۡمَعۡ لِقَوۡلِهِمۡۖ﴾.",
+        plain: "His words please you, and he swears by Allah to what is in his heart — but watch what he does when he turns away (2:205). The Prophet ﷺ said: the most hated of men to Allah is the fiercely argumentative (al-Bukhari 2457).",
+        plainAr: "كلامُه يُعجبك، ويحلف بالله أنّه صادق، لكن انظر ما يفعل حين ينصرف. وقال النبيّ ﷺ إنّ أبغض الرجال إلى الله الشديدُ الخصومة (البخاري ٢٤٥٧).",
+        links: [
+          {
+            ref: "Surah Al-Munafiqun (63:4)",
+            ar: "۞ وَإِذَا رَأَيۡتَهُمۡ تُعۡجِبُكَ أَجۡسَامُهُمۡۖ وَإِن يَقُولُواْ تَسۡمَعۡ لِقَوۡلِهِمۡۖ كَأَنَّهُمۡ خُشُبٞ مُّسَنَّدَةٞۖ يَحۡسَبُونَ كُلَّ صَيۡحَةٍ عَلَيۡهِمۡۚ هُمُ ٱلۡعَدُوُّ فَٱحۡذَرۡهُمۡۚ قَٰتَلَهُمُ ٱللَّهُۖ أَنَّىٰ يُؤۡفَكُونَ",
+            en: "And when you see them, their forms please you, and if they speak, you listen to their speech. [They are] as if they were pieces of wood propped up - they think that every shout is against them. They are the enemy, so beware of them. May Allah destroy them; how are they deluded?",
+            how: "Al-Munafiqun gives the same warning about appearances: their bodies please you, and you listen to their speech.",
+            howAr: "والمنافقون تحذّر من المظاهر بالطريقة نفسها: ﴿وَإِذَا رَأَيۡتَهُمۡ تُعۡجِبُكَ أَجۡسَامُهُمۡۖ وَإِن يَقُولُواْ تَسۡمَعۡ لِقَوۡلِهِمۡۖ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:205)",
+            ar: "وَإِذَا تَوَلَّىٰ سَعَىٰ فِي ٱلۡأَرۡضِ لِيُفۡسِدَ فِيهَا وَيُهۡلِكَ ٱلۡحَرۡثَ وَٱلنَّسۡلَۚ وَٱللَّهُ لَا يُحِبُّ ٱلۡفَسَادَ",
+            en: "And when he goes away, he strives throughout the land to cause corruption therein and destroy crops and animals. And Allah does not like corruption.",
+            how: "The next verse shows what follows the fine words: when he turns away, he strives through the land to cause corruption.",
+            howAr: "والآيةُ التالية تُريك ما يأتي بعد الكلام الجميل: ﴿وَإِذَا تَوَلَّىٰ سَعَىٰ فِي ٱلۡأَرۡضِ لِيُفۡسِدَ فِيهَا﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:204), read with 2:205 and Al-Munafiqun (63:4); the fiercely argumentative: Sahih al-Bukhari 2457, from 'A'ishah",
+        refAr: "سورة البقرة، الآية ٢٠٤، مع الآية ٢٠٥ وسورة المنافقون ٤؛ والألدُّ الخصم: صحيح البخاري ٢٤٥٧، عن عائشة رضي الله عنها",
+        strength: "hadith"
       }
     ]
   },
@@ -3409,6 +3436,33 @@ const TADABBUR = {
         ref: "Surah Ta-Ha (20:39), read with Al-Qasas (28:7, 28:9) and Maryam (19:96); 'when Allah loves a servant': Sahih al-Bukhari 3209, from Abu Hurayrah",
         refAr: "سورة طه، الآية ٣٩، مع سورة القصص ٧ و٩ وسورة مريم ٩٦؛ وإذا أحبّ الله العبد: صحيح البخاري ٣٢٠٩، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 45,
+        ar: "قَالَا رَبَّنَآ إِنَّنَا نَخَافُ أَن يَفۡرُطَ عَلَيۡنَآ أَوۡ أَن يَطۡغَىٰ",
+        why: "They said: our Lord, we fear that he will hasten against us, or that he will transgress. Musa and Harun had just been commanded: go to Pharaoh — he has transgressed — and speak to him gently (20:43-44). Two prophets tell their Lord their fear plainly.\n\nThe answer came at once: do not fear — I am with you both; I hear and I see (20:46). It was not a promise that Pharaoh would be gentle, but that they would not be alone.\n\nAt-Tawbah records the same words of company in the cave: do not grieve; Allah is with us (9:40).",
+        whyAr: "﴿قَالَا رَبَّنَآ إِنَّنَا نَخَافُ أَن يَفۡرُطَ عَلَيۡنَآ أَوۡ أَن يَطۡغَىٰ﴾. وكان موسى وهارون قد أُمرا للتوّ: ﴿ٱذۡهَبَآ إِلَىٰ فِرۡعَوۡنَ إِنَّهُۥ طَغَىٰ﴾ ﴿فَقُولَا لَهُۥ قَوۡلٗا لَّيِّنٗا﴾. فنبيّان يعترفان لربّهما بخوفهما صراحة.\n\nوجاء الجوابُ في الحال: ﴿لَا تَخَافَآۖ إِنَّنِي مَعَكُمَآ أَسۡمَعُ وَأَرَىٰ﴾. لم يعدهما بأنّ فرعون سيلين، بل بأنّهما لن يكونا وحدهما.\n\nوالتوبةُ تذكر كلمةَ المعيّة نفسها في الغار: ﴿لَا تَحۡزَنۡ إِنَّ ٱللَّهَ مَعَنَاۖ﴾.",
+        plain: "Two prophets, sent to Pharaoh, told their Lord their fear plainly. The answer was not that Pharaoh would be gentle, but that they would not be alone: do not fear — I am with you both; I hear and I see (20:46).",
+        plainAr: "نبيّان أُرسلا إلى فرعون، فاعترفا لربّهما بخوفهما صراحة. ولم يكن الجوابُ أنّ فرعون سيلين، بل أنّهما لن يكونا وحدهما: فالله معهما يسمع ويرى.",
+        links: [
+          {
+            ref: "Surah Ta-Ha (20:46)",
+            ar: "قَالَ لَا تَخَافَآۖ إِنَّنِي مَعَكُمَآ أَسۡمَعُ وَأَرَىٰ",
+            en: "[Allah] said, \"Fear not. Indeed, I am with you both; I hear and I see.",
+            how: "The next verse is the answer: do not fear — I am with you both; I hear and I see.",
+            howAr: "والآيةُ التالية هي الجواب: ﴿لَا تَخَافَآۖ إِنَّنِي مَعَكُمَآ أَسۡمَعُ وَأَرَىٰ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:40)",
+            ar: "إِلَّا تَنصُرُوهُ فَقَدۡ نَصَرَهُ ٱللَّهُ إِذۡ أَخۡرَجَهُ ٱلَّذِينَ كَفَرُواْ ثَانِيَ ٱثۡنَيۡنِ إِذۡ هُمَا فِي ٱلۡغَارِ إِذۡ يَقُولُ لِصَٰحِبِهِۦ لَا تَحۡزَنۡ إِنَّ ٱللَّهَ مَعَنَاۖ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيۡهِ وَأَيَّدَهُۥ بِجُنُودٖ لَّمۡ تَرَوۡهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُواْ ٱلسُّفۡلَىٰۗ وَكَلِمَةُ ٱللَّهِ هِيَ ٱلۡعُلۡيَاۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+            en: "If you do not aid the Prophet - Allah has already aided him when those who disbelieved had driven him out [of Makkah] as one of two, when they were in the cave and he said to his companion, \"Do not grieve; indeed Allah is with us.\" And Allah sent down his tranquillity upon him and supported him with angels you did not see and made the word of those who disbelieved the lowest, while the word of Allah - that is the highest. And Allah is Exalted in Might and Wise.",
+            how: "At-Tawbah gives the same words of company in the cave: do not grieve; Allah is with us.",
+            howAr: "والتوبةُ تذكر كلمةَ المعيّة نفسها في الغار: ﴿لَا تَحۡزَنۡ إِنَّ ٱللَّهَ مَعَنَاۖ﴾."
+          }
+        ],
+        ref: "Surah Ta-Ha (20:45), read with 20:43-46 and At-Tawbah (9:40)",
+        refAr: "سورة طه، الآية ٤٥، مع الآيات ٤٣–٤٦ وسورة التوبة ٤٠",
+        strength: "quran"
       }
     ]
   },
@@ -4111,6 +4165,13 @@ const TADABBUR = {
             en: "They want to extinguish the light of Allah with their mouths, but Allah will perfect His light, although the disbelievers dislike it.",
             how: "An-Nur describes the light of Allah — light upon light; As-Saff shows people trying to blow it out with their mouths, and Allah completing it.",
             howAr: "النورُ تصف نورَ الله: ﴿نُّورٌ عَلَىٰ نُورٖۚ﴾، والصفُّ تُريك قومًا يحاولون إطفاءه بأفواههم، واللهُ يُتمّه: ﴿وَٱللَّهُ مُتِمُّ نُورِهِۦ﴾."
+          },
+          {
+            ref: "Surah An-Nur (24:40)",
+            ar: "أَوۡ كَظُلُمَٰتٖ فِي بَحۡرٖ لُّجِّيّٖ يَغۡشَىٰهُ مَوۡجٞ مِّن فَوۡقِهِۦ مَوۡجٞ مِّن فَوۡقِهِۦ سَحَابٞۚ ظُلُمَٰتُۢ بَعۡضُهَا فَوۡقَ بَعۡضٍ إِذَآ أَخۡرَجَ يَدَهُۥ لَمۡ يَكَدۡ يَرَىٰهَاۗ وَمَن لَّمۡ يَجۡعَلِ ٱللَّهُ لَهُۥ نُورٗا فَمَا لَهُۥ مِن نُّورٍ",
+            en: "Or [they are] like darknesses within an unfathomable sea which is covered by waves, upon which are waves, over which are clouds - darknesses, some of them upon others. When one puts out his hand [therein], he can hardly see it. And he to whom Allah has not granted light - for him there is no light.",
+            how: "A few verses later, the opposite: darknesses one above another — and whoever Allah does not give light has no light.",
+            howAr: "وبعدها بآياتٍ الضدّ: ﴿وَمَن لَّمۡ يَجۡعَلِ ٱللَّهُ لَهُۥ نُورٗا فَمَا لَهُۥ مِن نُّورٍ﴾."
           }
         ],
         ref: "Surah An-Nur (24:35), read with Ash-Shura (42:11)",
@@ -4240,6 +4301,40 @@ const TADABBUR = {
         ref: "Surah An-Nur (24:51), read with 24:48-49 and Al-Baqarah (2:284-285); 'say: we hear and we obey': Sahih Muslim 125, from Abu Hurayrah",
         refAr: "سورة النور، الآية ٥١، مع الآيتين ٤٨–٤٩ وسورة البقرة ٢٨٤–٢٨٥؛ وقولوا سمعنا وأطعنا: صحيح مسلم ١٢٥، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 40,
+        ar: "أَوۡ كَظُلُمَٰتٖ فِي بَحۡرٖ لُّجِّيّٖ يَغۡشَىٰهُ مَوۡجٞ مِّن فَوۡقِهِۦ مَوۡجٞ مِّن فَوۡقِهِۦ سَحَابٞۚ ظُلُمَٰتُۢ بَعۡضُهَا فَوۡقَ بَعۡضٍ إِذَآ أَخۡرَجَ يَدَهُۥ لَمۡ يَكَدۡ يَرَىٰهَاۗ وَمَن لَّمۡ يَجۡعَلِ ٱللَّهُ لَهُۥ نُورٗا فَمَا لَهُۥ مِن نُّورٍ",
+        why: "Or like darkness in a deep sea, covered by waves, above which are waves, above which are clouds — darknesses one above another; when he puts out his hand he can hardly see it. And whoever Allah does not give light has no light. This is the second of two parables for the deeds of those who disbelieve: the first is a mirage that a thirsty man takes for water, until he reaches it and finds nothing (24:39); the second is layer upon layer of darkness.\n\nThe passage comes a few verses after the Verse of Light: Allah is the light of the heavens and the earth (24:35). And it ends with the rule for both: whoever Allah does not give light has no light.\n\nAl-An'am gives the same contrast as two people: is one who was dead and We gave him life, and made for him a light to walk by among people, like one in darknesses he cannot leave? (6:122).",
+        whyAr: "﴿أَوۡ كَظُلُمَٰتٖ فِي بَحۡرٖ لُّجِّيّٖ يَغۡشَىٰهُ مَوۡجٞ مِّن فَوۡقِهِۦ مَوۡجٞ مِّن فَوۡقِهِۦ سَحَابٞۚ ظُلُمَٰتُۢ بَعۡضُهَا فَوۡقَ بَعۡضٍ إِذَآ أَخۡرَجَ يَدَهُۥ لَمۡ يَكَدۡ يَرَىٰهَاۗ وَمَن لَّمۡ يَجۡعَلِ ٱللَّهُ لَهُۥ نُورٗا فَمَا لَهُۥ مِن نُّورٍ﴾. وهو الثاني من مثلين لأعمال الكافرين: الأوّلُ سرابٌ يظنّه العطشانُ ماءً، حتى إذا وصل إليه لم يجد شيئًا، والثاني ظلماتٌ متراكبة طبقةً فوق طبقة.\n\nوالمقطعُ يأتي بعد آية النور بآيات: ﴿ٱللَّهُ نُورُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ﴾. ثم يُختم بالقاعدة للاثنين: ﴿وَمَن لَّمۡ يَجۡعَلِ ٱللَّهُ لَهُۥ نُورٗا فَمَا لَهُۥ مِن نُّورٍ﴾.\n\nوالأنعامُ تذكر المقابلةَ نفسها في شخصين: ﴿أَوَمَن كَانَ مَيۡتٗا فَأَحۡيَيۡنَٰهُ وَجَعَلۡنَا لَهُۥ نُورٗا يَمۡشِي بِهِۦ فِي ٱلنَّاسِ كَمَن مَّثَلُهُۥ فِي ٱلظُّلُمَٰتِ لَيۡسَ بِخَارِجٖ مِّنۡهَاۚ﴾.",
+        plain: "The second of two parables for the deeds of those who disbelieve: a mirage that turns out to be nothing (24:39), and darkness layered on darkness, where a man can hardly see his own hand. It comes just after the Verse of Light (24:35) and ends with the rule: whoever Allah does not give light has no light.",
+        plainAr: "الثاني من مثلين لأعمال الكافرين: سرابٌ يتبيّن أنّه لا شيء، وظلماتٌ متراكبة لا يكاد المرءُ يرى فيها يدَه. ويأتي بعد آية النور، ويُختم بالقاعدة: من لم يعطه الله نورًا فلا نورَ له.",
+        links: [
+          {
+            ref: "Surah Al-An'am (6:122)",
+            ar: "أَوَمَن كَانَ مَيۡتٗا فَأَحۡيَيۡنَٰهُ وَجَعَلۡنَا لَهُۥ نُورٗا يَمۡشِي بِهِۦ فِي ٱلنَّاسِ كَمَن مَّثَلُهُۥ فِي ٱلظُّلُمَٰتِ لَيۡسَ بِخَارِجٖ مِّنۡهَاۚ كَذَٰلِكَ زُيِّنَ لِلۡكَٰفِرِينَ مَا كَانُواْ يَعۡمَلُونَ",
+            en: "And is one who was dead and We gave him life and made for him light by which to walk among the people like one who is in darkness, never to emerge therefrom? Thus it has been made pleasing to the disbelievers that which they were doing.",
+            how: "Al-An'am gives the same contrast as two people: one given a light to walk by, and one in darknesses he cannot leave.",
+            howAr: "والأنعامُ تذكر المقابلةَ نفسها في شخصين: ﴿وَجَعَلۡنَا لَهُۥ نُورٗا يَمۡشِي بِهِۦ فِي ٱلنَّاسِ كَمَن مَّثَلُهُۥ فِي ٱلظُّلُمَٰتِ لَيۡسَ بِخَارِجٖ مِّنۡهَاۚ﴾."
+          },
+          {
+            ref: "Surah An-Nur (24:35)",
+            ar: "۞ ٱللَّهُ نُورُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ مَثَلُ نُورِهِۦ كَمِشۡكَوٰةٖ فِيهَا مِصۡبَاحٌۖ ٱلۡمِصۡبَاحُ فِي زُجَاجَةٍۖ ٱلزُّجَاجَةُ كَأَنَّهَا كَوۡكَبٞ دُرِّيّٞ يُوقَدُ مِن شَجَرَةٖ مُّبَٰرَكَةٖ زَيۡتُونَةٖ لَّا شَرۡقِيَّةٖ وَلَا غَرۡبِيَّةٖ يَكَادُ زَيۡتُهَا يُضِيٓءُ وَلَوۡ لَمۡ تَمۡسَسۡهُ نَارٞۚ نُّورٌ عَلَىٰ نُورٖۚ يَهۡدِي ٱللَّهُ لِنُورِهِۦ مَن يَشَآءُۚ وَيَضۡرِبُ ٱللَّهُ ٱلۡأَمۡثَٰلَ لِلنَّاسِۗ وَٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٞ",
+            en: "Allah is the Light of the heavens and the earth. The example of His light is like a niche within which is a lamp, the lamp is within glass, the glass as if it were a pearly [white] star lit from [the oil of] a blessed olive tree, neither of the east nor of the west, whose oil would almost glow even if untouched by fire. Light upon light. Allah guides to His light whom He wills. And Allah presents examples for the people, and Allah is Knowing of all things.",
+            how: "A few verses earlier, the Verse of Light: Allah is the light of the heavens and the earth.",
+            howAr: "وقبلها بآياتٍ آيةُ النور: ﴿ٱللَّهُ نُورُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ﴾."
+          },
+          {
+            ref: "Surah An-Nur (24:39)",
+            ar: "وَٱلَّذِينَ كَفَرُوٓاْ أَعۡمَٰلُهُمۡ كَسَرَابِۭ بِقِيعَةٖ يَحۡسَبُهُ ٱلظَّمۡـَٔانُ مَآءً حَتَّىٰٓ إِذَا جَآءَهُۥ لَمۡ يَجِدۡهُ شَيۡـٔٗا وَوَجَدَ ٱللَّهَ عِندَهُۥ فَوَفَّىٰهُ حِسَابَهُۥۗ وَٱللَّهُ سَرِيعُ ٱلۡحِسَابِ",
+            en: "But those who disbelieved - their deeds are like a mirage in a lowland which a thirsty one thinks is water until, when he comes to it, he finds it is nothing but finds Allah before Him, and He will pay him in full his due; and Allah is swift in account.",
+            how: "The verse before is the first parable: a mirage the thirsty man takes for water, until he reaches it and finds nothing.",
+            howAr: "والآيةُ التي قبلها هي المثلُ الأوّل: ﴿كَسَرَابِۭ بِقِيعَةٖ يَحۡسَبُهُ ٱلظَّمۡـَٔانُ مَآءً حَتَّىٰٓ إِذَا جَآءَهُۥ لَمۡ يَجِدۡهُ شَيۡـٔٗا﴾."
+          }
+        ],
+        ref: "Surah An-Nur (24:40), read with 24:35, 24:39 and Al-An'am (6:122)",
+        refAr: "سورة النور، الآية ٤٠، مع الآيتين ٣٥ و٣٩ وسورة الأنعام ١٢٢",
+        strength: "quran"
       }
     ]
   },
@@ -4397,6 +4492,26 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Furqan (25:32), read with Al-Isra' (17:106); the order of revelation: Sahih al-Bukhari 4993, from 'A'ishah",
         refAr: "سورة الفرقان، الآية ٣٢، مع سورة الإسراء ١٠٦؛ وترتيبُ النزول: صحيح البخاري ٤٩٩٣، عن عائشة رضي الله عنها",
+        strength: "hadith"
+      },
+      {
+        n: 71,
+        ar: "وَمَن تَابَ وَعَمِلَ صَٰلِحٗا فَإِنَّهُۥ يَتُوبُ إِلَى ٱللَّهِ مَتَابٗا",
+        why: "And whoever repents and does good, he turns to Allah with a true turning. The verses before name the gravest sins — calling on another god besides Allah, killing a soul Allah has made sacred, adultery (25:68) — and then make the exception: except whoever repents, believes and does good deeds; for them Allah will change their evil deeds into good ones (25:70). This verse closes the passage with the door left open for anyone.\n\nIbn Kathir: that is, Allah accepts his repentance.\n\nAnd the Prophet ﷺ described how it is received: Allah is more pleased with His servant's repentance than one of you who comes upon his camel after losing it in a desert (al-Bukhari 6309, from Anas).",
+        whyAr: "﴿وَمَن تَابَ وَعَمِلَ صَٰلِحٗا فَإِنَّهُۥ يَتُوبُ إِلَى ٱللَّهِ مَتَابٗا﴾. والآياتُ قبلها تذكر أعظمَ الذنوب: الشركَ بالله، وقتلَ النفس المعصومة، والزنا، ثم تستثني: ﴿إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلٗا صَٰلِحٗا فَأُوْلَٰٓئِكَ يُبَدِّلُ ٱللَّهُ سَيِّـَٔاتِهِمۡ حَسَنَٰتٖۗ﴾. وهذه الآيةُ تختم المقطع والبابُ مفتوحٌ لكلّ أحد.\n\nقال ابنُ كثير: أي إنّ الله يقبل توبته.\n\nووصف النبيّ ﷺ كيف تُستقبل التوبة: «اللَّهُ أَفْرَحُ بِتَوْبَةِ عَبْدِهِ مِنْ أَحَدِكُمْ سَقَطَ عَلَى بَعِيرِهِ، وَقَدْ أَضَلَّهُ فِي أَرْضِ فَلاَةٍ» (البخاري ٦٣٠٩، عن أنس رضي الله عنه).",
+        plain: "After the gravest sins and the exception for whoever repents (25:68-70), the passage closes with the door open for anyone: whoever repents and does good, Allah accepts him (Ibn Kathir). And Allah is more pleased with a servant's repentance than a man who finds his lost camel in the desert (al-Bukhari 6309).",
+        plainAr: "بعد أعظم الذنوب، والاستثناءِ لمن تاب، يُختم المقطعُ والبابُ مفتوحٌ لكلّ أحد: من رجع إلى ربّه وأصلح عمله قُبلت توبته (ابن كثير). والله أفرحُ بتوبة عبده من رجلٍ وجد بعيرَه الضائع في الصحراء (البخاري ٦٣٠٩).",
+        links: [
+          {
+            ref: "Surah Al-Furqan (25:70)",
+            ar: "إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلٗا صَٰلِحٗا فَأُوْلَٰٓئِكَ يُبَدِّلُ ٱللَّهُ سَيِّـَٔاتِهِمۡ حَسَنَٰتٖۗ وَكَانَ ٱللَّهُ غَفُورٗا رَّحِيمٗا",
+            en: "Except for those who repent, believe and do righteous work. For them Allah will replace their evil deeds with good. And ever is Allah Forgiving and Merciful.",
+            how: "The verse before makes the exception: except whoever repents, believes and does good — Allah will change their evil deeds into good ones.",
+            howAr: "والآيةُ التي قبلها تستثني: ﴿إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلٗا صَٰلِحٗا فَأُوْلَٰٓئِكَ يُبَدِّلُ ٱللَّهُ سَيِّـَٔاتِهِمۡ حَسَنَٰتٖۗ﴾."
+          }
+        ],
+        ref: "Surah Al-Furqan (25:71), read with 25:68-70; repentance accepted: Tafsir Ibn Kathir on 25:71; Allah's joy at repentance: Sahih al-Bukhari 6309, from Anas",
+        refAr: "سورة الفرقان، الآية ٧١، مع الآيات ٦٨–٧٠؛ وقبولُ التوبة: تفسير ابن كثير عند الآية. وفرحُ الله بالتوبة: صحيح البخاري ٦٣٠٩، عن أنس رضي الله عنه",
         strength: "hadith"
       }
     ]
@@ -6195,6 +6310,33 @@ const TADABBUR = {
         ref: "Surah Al 'Imran (3:37), read with 3:35-36 and 3:38; fruit out of season: Mujahid and others, in Tafsir Ibn Kathir on 3:37; 'the best of its women': Sahih al-Bukhari 3432, from 'Ali; Maryam and Asiyah: Sahih al-Bukhari 3411, from Abu Musa",
         refAr: "سورة آل عمران، الآية ٣٧، مع الآيات ٣٥–٣٦ و٣٨؛ وفاكهةُ غير الموسم: مجاهد وغيره، في تفسير ابن كثير عند الآية. وخيرُ نسائها: صحيح البخاري ٣٤٣٢، عن عليّ رضي الله عنه؛ ومريمُ وآسية: صحيح البخاري ٣٤١١، عن أبي موسى رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 153,
+        ar: "۞ إِذۡ تُصۡعِدُونَ وَلَا تَلۡوُۥنَ عَلَىٰٓ أَحَدٖ وَٱلرَّسُولُ يَدۡعُوكُمۡ فِيٓ أُخۡرَىٰكُمۡ فَأَثَٰبَكُمۡ غَمَّۢا بِغَمّٖ لِّكَيۡلَا تَحۡزَنُواْ عَلَىٰ مَا فَاتَكُمۡ وَلَا مَآ أَصَٰبَكُمۡۗ وَٱللَّهُ خَبِيرُۢ بِمَا تَعۡمَلُونَ",
+        why: "Remember when you were fleeing up the slope, not turning back for anyone, while the Messenger was calling you from behind you. So He repaid you with grief upon grief, so that you would not grieve over what escaped you, nor over what struck you; and Allah is aware of what you do. This is Uhud, after the archers left their post and the battle turned, as Ibn Kathir describes: the Companions ran, and the Prophet ﷺ stood calling them back.\n\nThe verse does not hide the scene — and then gives its purpose: so that you would not grieve over what escaped you, nor over what struck you. Al-Hadid gives the same aim in other words: so that you do not despair over what escaped you, nor exult over what came to you (57:23).\n\nAnd the next verse continues with mercy: then, after the grief, He sent down security upon you — a drowsiness that overcame a group of you (3:154).",
+        whyAr: "﴿۞ إِذۡ تُصۡعِدُونَ وَلَا تَلۡوُۥنَ عَلَىٰٓ أَحَدٖ وَٱلرَّسُولُ يَدۡعُوكُمۡ فِيٓ أُخۡرَىٰكُمۡ فَأَثَٰبَكُمۡ غَمَّۢا بِغَمّٖ لِّكَيۡلَا تَحۡزَنُواْ عَلَىٰ مَا فَاتَكُمۡ وَلَا مَآ أَصَٰبَكُمۡۗ وَٱللَّهُ خَبِيرُۢ بِمَا تَعۡمَلُونَ﴾. وهذا يومُ أُحُد، بعد أن ترك الرماةُ مواقعهم وانقلبت المعركة، كما ذكر ابنُ كثير: فرّ الصحابة، ووقف النبيّ ﷺ يناديهم.\n\nفالآيةُ لا تُخفي المشهد، ثم تذكر غايته: ﴿لِّكَيۡلَا تَحۡزَنُواْ عَلَىٰ مَا فَاتَكُمۡ وَلَا مَآ أَصَٰبَكُمۡۗ﴾. والحديدُ تذكر الغايةَ نفسها بكلماتٍ أخرى: ﴿لِّكَيۡلَا تَأۡسَوۡاْ عَلَىٰ مَا فَاتَكُمۡ وَلَا تَفۡرَحُواْ بِمَآ ءَاتَىٰكُمۡۗ﴾.\n\nوالآيةُ التالية تكمل بالرحمة: ﴿ثُمَّ أَنزَلَ عَلَيۡكُم مِّنۢ بَعۡدِ ٱلۡغَمِّ أَمَنَةٗ نُّعَاسٗا يَغۡشَىٰ طَآئِفَةٗ مِّنكُمۡۖ﴾.",
+        plain: "At Uhud the Companions fled while the Prophet ﷺ called them from behind — and the verse does not hide it. Then it gives the purpose of what followed: so that you would not grieve over what escaped you, nor what struck you — the same aim as Al-Hadid (57:23). And the next verse sends down calm (3:154).",
+        plainAr: "في أُحُد فرّ الصحابةُ والنبيّ ﷺ يناديهم من خلفهم، والآيةُ لا تُخفي ذلك. ثم تذكر الغاية: ألّا يحزنكم فوتُ شيءٍ ولا مصيبة، وهي الغايةُ نفسها في سورة الحديد. والآيةُ التالية تُنزل الطمأنينة.",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:23)",
+            ar: "لِّكَيۡلَا تَأۡسَوۡاْ عَلَىٰ مَا فَاتَكُمۡ وَلَا تَفۡرَحُواْ بِمَآ ءَاتَىٰكُمۡۗ وَٱللَّهُ لَا يُحِبُّ كُلَّ مُخۡتَالٖ فَخُورٍ",
+            en: "In order that you not despair over what has eluded you and not exult [in pride] over what He has given you. And Allah does not like everyone self-deluded and boastful -",
+            how: "Al-Hadid gives the same aim: so that you do not despair over what escaped you, nor exult over what came to you.",
+            howAr: "والحديدُ تذكر الغايةَ نفسها: ﴿لِّكَيۡلَا تَأۡسَوۡاْ عَلَىٰ مَا فَاتَكُمۡ وَلَا تَفۡرَحُواْ بِمَآ ءَاتَىٰكُمۡۗ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:154)",
+            ar: "ثُمَّ أَنزَلَ عَلَيۡكُم مِّنۢ بَعۡدِ ٱلۡغَمِّ أَمَنَةٗ نُّعَاسٗا يَغۡشَىٰ طَآئِفَةٗ مِّنكُمۡۖ وَطَآئِفَةٞ قَدۡ أَهَمَّتۡهُمۡ أَنفُسُهُمۡ يَظُنُّونَ بِٱللَّهِ غَيۡرَ ٱلۡحَقِّ ظَنَّ ٱلۡجَٰهِلِيَّةِۖ يَقُولُونَ هَل لَّنَا مِنَ ٱلۡأَمۡرِ مِن شَيۡءٖۗ قُلۡ إِنَّ ٱلۡأَمۡرَ كُلَّهُۥ لِلَّهِۗ يُخۡفُونَ فِيٓ أَنفُسِهِم مَّا لَا يُبۡدُونَ لَكَۖ يَقُولُونَ لَوۡ كَانَ لَنَا مِنَ ٱلۡأَمۡرِ شَيۡءٞ مَّا قُتِلۡنَا هَٰهُنَاۗ قُل لَّوۡ كُنتُمۡ فِي بُيُوتِكُمۡ لَبَرَزَ ٱلَّذِينَ كُتِبَ عَلَيۡهِمُ ٱلۡقَتۡلُ إِلَىٰ مَضَاجِعِهِمۡۖ وَلِيَبۡتَلِيَ ٱللَّهُ مَا فِي صُدُورِكُمۡ وَلِيُمَحِّصَ مَا فِي قُلُوبِكُمۡۚ وَٱللَّهُ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+            en: "Then after distress, He sent down upon you security [in the form of] drowsiness, overcoming a faction of you, while another faction worried about themselves, thinking of Allah other than the truth - the thought of ignorance, saying, \"Is there anything for us [to have done] in this matter?\" Say, \"Indeed, the matter belongs completely to Allah.\" They conceal within themselves what they will not reveal to you. They say, \"If there was anything we could have done in the matter, some of us would not have been killed right here.\" Say, \"Even if you had been inside your houses, those decreed to be killed would have come out to their death beds.\" [It was] so that Allah might test what is in your breasts and purify what is in your hearts. And Allah is Knowing of that within the breasts.",
+            how: "The next verse continues with mercy: after the grief, He sent down security upon you — a drowsiness.",
+            howAr: "والآيةُ التالية تكمل بالرحمة: ﴿ثُمَّ أَنزَلَ عَلَيۡكُم مِّنۢ بَعۡدِ ٱلۡغَمِّ أَمَنَةٗ نُّعَاسٗا﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:153), read with 3:154 and Al-Hadid (57:23); the scene at Uhud: Tafsir Ibn Kathir on 3:153",
+        refAr: "سورة آل عمران، الآية ١٥٣، مع الآية ١٥٤ وسورة الحديد ٢٣؛ ومشهدُ أُحُد: تفسير ابن كثير عند الآية",
+        strength: "tafsir"
       }
     ]
   },
@@ -8985,6 +9127,13 @@ const TADABBUR = {
             en: "[Allah] said, \"Fear not. Indeed, I am with you both; I hear and I see.",
             how: "In the cave the Prophet ﷺ said 'Allah is with us'; Ta-Ha gives the same words to two prophets afraid of Pharaoh: do not fear — I am with you both; I hear and I see.",
             howAr: "في الغار طمأن النبيّ ﷺ صاحبَه بمعيّة الله، وطه تذكر الكلماتِ نفسها لنبيّين يخافان فرعون: ﴿قَالَ لَا تَخَافَآۖ إِنَّنِي مَعَكُمَآ أَسۡمَعُ وَأَرَىٰ﴾."
+          },
+          {
+            ref: "Surah Ta-Ha (20:45)",
+            ar: "قَالَا رَبَّنَآ إِنَّنَا نَخَافُ أَن يَفۡرُطَ عَلَيۡنَآ أَوۡ أَن يَطۡغَىٰ",
+            en: "They said, \"Our Lord, indeed we are afraid that he will hasten [punishment] against us or that he will transgress.\"",
+            how: "Ta-Ha gives two prophets who feared and were answered with the same company: I am with you both; I hear and I see.",
+            howAr: "وطه تذكر نبيّين خافا فجاءهما الجوابُ بالمعيّة نفسها: ﴿إِنَّنِي مَعَكُمَآ أَسۡمَعُ وَأَرَىٰ﴾."
           }
         ],
         plain: "In plain words: at the most dangerous moment of his life he did not offer a plan. He said do not grieve — and he said Allah is with US, not with me.",
@@ -10700,6 +10849,33 @@ const TADABBUR = {
         ref: "Surah As-Saff (61:10), read with 61:11-13 and At-Tawbah (9:111)",
         refAr: "سورة الصفّ، الآية ١٠، مع الآيات ١١–١٣ وسورة التوبة ١١١",
         strength: "quran"
+      },
+      {
+        n: 5,
+        ar: "وَإِذۡ قَالَ مُوسَىٰ لِقَوۡمِهِۦ يَٰقَوۡمِ لِمَ تُؤۡذُونَنِي وَقَد تَّعۡلَمُونَ أَنِّي رَسُولُ ٱللَّهِ إِلَيۡكُمۡۖ فَلَمَّا زَاغُوٓاْ أَزَاغَ ٱللَّهُ قُلُوبَهُمۡۚ وَٱللَّهُ لَا يَهۡدِي ٱلۡقَوۡمَ ٱلۡفَٰسِقِينَ",
+        why: "And when Musa said to his people: my people, why do you hurt me, when you know that I am Allah's messenger to you? So when they swerved, Allah made their hearts swerve; and Allah does not guide the defiantly disobedient. Ibn Kathir: when they turned from the truth while knowing it, Allah turned their hearts away from guidance. The swerving began with them.\n\nThat is why the believers pray in Al 'Imran: our Lord, do not let our hearts swerve after You have guided us (3:8).\n\nAnd when a man said that one of the Prophet's ﷺ distributions was not done for Allah's sake, the Prophet ﷺ grew angry, and then said: may Allah have mercy on Musa — he was hurt with more than this, and he was patient (al-Bukhari 3405, from 'Abdullah ibn Mas'ud).",
+        whyAr: "﴿وَإِذۡ قَالَ مُوسَىٰ لِقَوۡمِهِۦ يَٰقَوۡمِ لِمَ تُؤۡذُونَنِي وَقَد تَّعۡلَمُونَ أَنِّي رَسُولُ ٱللَّهِ إِلَيۡكُمۡۖ فَلَمَّا زَاغُوٓاْ أَزَاغَ ٱللَّهُ قُلُوبَهُمۡۚ وَٱللَّهُ لَا يَهۡدِي ٱلۡقَوۡمَ ٱلۡفَٰسِقِينَ﴾. قال ابنُ كثير: حين عدلوا عن الحقّ مع علمهم به، أمال الله قلوبَهم عن الهدى. فالزيغُ بدأ منهم.\n\nولذلك يدعو المؤمنون في آل عمران: ﴿رَبَّنَا لَا تُزِغۡ قُلُوبَنَا بَعۡدَ إِذۡ هَدَيۡتَنَا﴾.\n\nوحين قال رجلٌ إنّ قسمةً قسمها النبيّ ﷺ لم يُرَد بها وجهُ الله، غضب ﷺ، ثم قال: «يَرْحَمُ اللَّهُ مُوسَى قَدْ أُوذِيَ بِأَكْثَرَ مِنْ هَذَا فَصَبَرَ» (البخاري ٣٤٠٥، عن عبد الله بن مسعود رضي الله عنه).",
+        plain: "Musa's people hurt him though they knew he was Allah's messenger; when they swerved from the truth knowingly, Allah turned their hearts away (Ibn Kathir). So believers pray: do not let our hearts swerve after You have guided us (3:8). And the Prophet ﷺ, hurt by a man's words, said: Musa was hurt with more than this, and was patient (al-Bukhari 3405).",
+        plainAr: "آذى قومُ موسى نبيَّهم وهم يعلمون أنّه رسولُ الله، فحين مالوا عن الحقّ عامدين أمال الله قلوبَهم عن الهدى (ابن كثير). ولذلك يدعو المؤمنون ألّا يُزيغ الله قلوبهم بعد الهداية. وقال النبيّ ﷺ حين آذاه رجلٌ بكلامه: يرحم الله موسى، أُوذي بأكثر من هذا فصبر (البخاري ٣٤٠٥).",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:8)",
+            ar: "رَبَّنَا لَا تُزِغۡ قُلُوبَنَا بَعۡدَ إِذۡ هَدَيۡتَنَا وَهَبۡ لَنَا مِن لَّدُنكَ رَحۡمَةًۚ إِنَّكَ أَنتَ ٱلۡوَهَّابُ",
+            en: "[Who say], \"Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower.",
+            how: "Al 'Imran gives the prayer against this: our Lord, do not let our hearts swerve after You have guided us.",
+            howAr: "وآلُ عمران تذكر الدعاءَ من ذلك: ﴿رَبَّنَا لَا تُزِغۡ قُلُوبَنَا بَعۡدَ إِذۡ هَدَيۡتَنَا﴾."
+          },
+          {
+            ref: "Surah Al-Ahzab (33:69)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَكُونُواْ كَٱلَّذِينَ ءَاذَوۡاْ مُوسَىٰ فَبَرَّأَهُ ٱللَّهُ مِمَّا قَالُواْۚ وَكَانَ عِندَ ٱللَّهِ وَجِيهٗا",
+            en: "O you who have believed, be not like those who abused Moses; then Allah cleared him of what they said. And he, in the sight of Allah, was distinguished.",
+            how: "Al-Ahzab warns the believers: do not be like those who hurt Musa; Allah cleared him of what they said.",
+            howAr: "والأحزابُ تحذّر المؤمنين: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَكُونُواْ كَٱلَّذِينَ ءَاذَوۡاْ مُوسَىٰ فَبَرَّأَهُ ٱللَّهُ مِمَّا قَالُواْۚ﴾."
+          }
+        ],
+        ref: "Surah As-Saff (61:5), read with Al 'Imran (3:8) and Al-Ahzab (33:69); their hearts turned: Tafsir Ibn Kathir on 61:5; 'Musa was hurt with more than this': Sahih al-Bukhari 3405, from 'Abdullah ibn Mas'ud",
+        refAr: "سورة الصفّ، الآية ٥، مع سورة آل عمران ٨ وسورة الأحزاب ٦٩؛ وصرفُ القلوب: تفسير ابن كثير عند الآية. وأُوذي بأكثر من هذا: صحيح البخاري ٣٤٠٥، عن عبد الله بن مسعود رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -11388,6 +11564,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Mulk (67:14), read with 67:13 and Qaf (50:16)",
         refAr: "سورة الملك، الآية ١٤، مع الآية ١٣ وسورة ق ١٦",
+        strength: "quran"
+      },
+      {
+        n: 13,
+        ar: "وَأَسِرُّواْ قَوۡلَكُمۡ أَوِ ٱجۡهَرُواْ بِهِۦٓۖ إِنَّهُۥ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+        why: "Keep your speech secret or say it openly — He knows what is in the hearts. The next verse gives the reason: does He who created not know, when He is the Subtle, the All-Aware? (67:14). Secret and open are the same to the One who made the speaker.\n\nAnd the verse goes further than words: what is in the hearts — not only what you whisper, but what you never say at all.\n\nQaf says the same from closer still: We know what his soul whispers to him, and We are nearer to him than his jugular vein (50:16).",
+        whyAr: "﴿وَأَسِرُّواْ قَوۡلَكُمۡ أَوِ ٱجۡهَرُواْ بِهِۦٓۖ إِنَّهُۥ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ﴾. والآيةُ التالية تذكر السبب: ﴿أَلَا يَعۡلَمُ مَنۡ خَلَقَ وَهُوَ ٱللَّطِيفُ ٱلۡخَبِيرُ﴾. فالسرُّ والجهرُ سواءٌ عند من خلق المتكلّم.\n\nوالآيةُ تتجاوز الكلام: ﴿بِذَاتِ ٱلصُّدُورِ﴾، لا ما تهمس به فقط، بل ما لا تقوله أبدًا.\n\nوقاف تقول الشيءَ نفسه من مسافةٍ أقرب: ﴿وَنَعۡلَمُ مَا تُوَسۡوِسُ بِهِۦ نَفۡسُهُۥۖ وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنۡ حَبۡلِ ٱلۡوَرِيدِ﴾.",
+        plain: "Secret or open, it is the same to the One who made the speaker: does He who created not know? (67:14). And He knows not only what you whisper but what is in the heart — what you never say at all.",
+        plainAr: "السرُّ والجهرُ سواءٌ عند من خلق المتكلّم، فالخالقُ أعلمُ بخلقه. وهو لا يعلم ما تهمس به فقط، بل ما في القلب، ما لا تقوله أبدًا.",
+        links: [
+          {
+            ref: "Surah Al-Mulk (67:14)",
+            ar: "أَلَا يَعۡلَمُ مَنۡ خَلَقَ وَهُوَ ٱللَّطِيفُ ٱلۡخَبِيرُ",
+            en: "Does He who created not know, while He is the Subtle, the Acquainted?",
+            how: "The next verse gives the reason: does He who created not know, when He is the Subtle, the All-Aware?",
+            howAr: "والآيةُ التالية تذكر السبب: ﴿أَلَا يَعۡلَمُ مَنۡ خَلَقَ وَهُوَ ٱللَّطِيفُ ٱلۡخَبِيرُ﴾."
+          },
+          {
+            ref: "Surah Qaf (50:16)",
+            ar: "وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ وَنَعۡلَمُ مَا تُوَسۡوِسُ بِهِۦ نَفۡسُهُۥۖ وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنۡ حَبۡلِ ٱلۡوَرِيدِ",
+            en: "And We have already created man and know what his soul whispers to him, and We are closer to him than [his] jugular vein",
+            how: "Qaf says the same from closer still: We are nearer to him than his jugular vein.",
+            howAr: "وقاف تقول الشيءَ نفسه من مسافةٍ أقرب: ﴿وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنۡ حَبۡلِ ٱلۡوَرِيدِ﴾."
+          }
+        ],
+        ref: "Surah Al-Mulk (67:13), read with 67:14 and Qaf (50:16)",
+        refAr: "سورة الملك، الآية ١٣، مع الآية ١٤ وسورة ق ١٦",
         strength: "quran"
       }
     ]
@@ -15183,6 +15386,13 @@ const TADABBUR = {
             en: "Does He who created not know, while He is the Subtle, the Acquainted?",
             how: "Qaf says He knows what the self whispers; Al-Mulk gives the reason in one line: does He not know, the One who created?",
             howAr: "سورةُ ق تقول إنه يعلم وسوسةَ النفس، والملكُ تذكر السببَ في سطر: ﴿أَلَا يَعۡلَمُ مَنۡ خَلَقَ وَهُوَ ٱللَّطِيفُ ٱلۡخَبِيرُ﴾؟"
+          },
+          {
+            ref: "Surah Al-Mulk (67:13)",
+            ar: "وَأَسِرُّواْ قَوۡلَكُمۡ أَوِ ٱجۡهَرُواْ بِهِۦٓۖ إِنَّهُۥ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+            en: "And conceal your speech or publicize it; indeed, He is Knowing of that within the breasts.",
+            how: "Al-Mulk gives the same knowledge of speech: keep your speech secret or say it openly — He knows what is in the hearts.",
+            howAr: "والملكُ تذكر العلمَ نفسه بالكلام: ﴿وَأَسِرُّواْ قَوۡلَكُمۡ أَوِ ٱجۡهَرُواْ بِهِۦٓۖ إِنَّهُۥ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ﴾."
           }
         ],
         ref: "Surah Qaf (50:16), read with 50:17-18",
@@ -16315,6 +16525,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Isra' (17:82), read with Yunus (10:57), Fussilat (41:44) and Al-A'raf (7:204); al-Fatihah as ruqyah: Sahih al-Bukhari 5749, from Abu Sa'id al-Khudri",
         refAr: "سورة الإسراء، الآية ٨٢، مع سورة يونس ٥٧ وسورة فصّلت ٤٤ وسورة الأعراف ٢٠٤؛ والفاتحةُ رقيةً: صحيح البخاري ٥٧٤٩، عن أبي سعيد الخدريّ رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 21,
+        ar: "ٱنظُرۡ كَيۡفَ فَضَّلۡنَا بَعۡضَهُمۡ عَلَىٰ بَعۡضٖۚ وَلَلۡأٓخِرَةُ أَكۡبَرُ دَرَجَٰتٖ وَأَكۡبَرُ تَفۡضِيلٗا",
+        why: "Look how We have favoured some of them over others; and the Hereafter is greater in ranks and greater in favour. The verse before says: to each We extend — these and those — from your Lord's giving, and your Lord's giving is not withheld (17:20). In this world the differences are plain to see: wealth, health, position.\n\nThen the verse lifts the eyes: the differences in the Hereafter are greater. The Prophet ﷺ said: in Paradise there are a hundred ranks that Allah has prepared for those who strive in His way; between each two ranks is as between the heaven and the earth (al-Bukhari 2790, from Abu Hurayrah).\n\nAz-Zukhruf gives the same: We have divided their livelihood among them in the life of this world — and the mercy of your Lord is better than what they gather (43:32).",
+        whyAr: "﴿ٱنظُرۡ كَيۡفَ فَضَّلۡنَا بَعۡضَهُمۡ عَلَىٰ بَعۡضٖۚ وَلَلۡأٓخِرَةُ أَكۡبَرُ دَرَجَٰتٖ وَأَكۡبَرُ تَفۡضِيلٗا﴾. والآيةُ التي قبلها تقول: ﴿كُلّٗا نُّمِدُّ هَٰٓؤُلَآءِ وَهَٰٓؤُلَآءِ مِنۡ عَطَآءِ رَبِّكَۚ وَمَا كَانَ عَطَآءُ رَبِّكَ مَحۡظُورًا﴾. ففي الدنيا ترى الفروقَ واضحة: في المال، والصحّة، والمكانة.\n\nثم ترفع الآيةُ البصر: فالفروقُ في الآخرة أعظم. وقال النبيّ ﷺ: «إِنَّ فِي الْجَنَّةِ مِائَةَ دَرَجَةٍ أَعَدَّهَا اللَّهُ لِلْمُجَاهِدِينَ فِي سَبِيلِ اللَّهِ، مَا بَيْنَ الدَّرَجَتَيْنِ كَمَا بَيْنَ السَّمَاءِ وَالأَرْضِ» (البخاري ٢٧٩٠، عن أبي هريرة رضي الله عنه).\n\nوالزخرفُ تذكر الشيءَ نفسه: ﴿نَحۡنُ قَسَمۡنَا بَيۡنَهُم مَّعِيشَتَهُمۡ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۚ﴾، ثم: ﴿وَرَحۡمَتُ رَبِّكَ خَيۡرٞ مِّمَّا يَجۡمَعُونَ﴾.",
+        plain: "The differences of this world — wealth, health, position — are plain to see; the verse lifts the eyes to greater ones. In Paradise are a hundred ranks, and between each two ranks is as between the heaven and the earth (al-Bukhari 2790).",
+        plainAr: "فروقُ الدنيا، في المال والصحّة والمكانة، ظاهرة، والآيةُ ترفع البصر إلى فروقٍ أعظم. ففي الجنّة مئةُ درجة، وكلُّ درجةٍ تعلو التي تحتها بُعدَ السماء عن الأرض (البخاري ٢٧٩٠).",
+        links: [
+          {
+            ref: "Surah Az-Zukhruf (43:32)",
+            ar: "أَهُمۡ يَقۡسِمُونَ رَحۡمَتَ رَبِّكَۚ نَحۡنُ قَسَمۡنَا بَيۡنَهُم مَّعِيشَتَهُمۡ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۚ وَرَفَعۡنَا بَعۡضَهُمۡ فَوۡقَ بَعۡضٖ دَرَجَٰتٖ لِّيَتَّخِذَ بَعۡضُهُم بَعۡضٗا سُخۡرِيّٗاۗ وَرَحۡمَتُ رَبِّكَ خَيۡرٞ مِّمَّا يَجۡمَعُونَ",
+            en: "Do they distribute the mercy of your Lord? It is We who have apportioned among them their livelihood in the life of this world and have raised some of them above others in degrees [of rank] that they may make use of one another for service. But the mercy of your Lord is better than whatever they accumulate.",
+            how: "Az-Zukhruf gives the same: We have divided their livelihood among them — and the mercy of your Lord is better than what they gather.",
+            howAr: "والزخرفُ تذكر الشيءَ نفسه: ﴿وَرَحۡمَتُ رَبِّكَ خَيۡرٞ مِّمَّا يَجۡمَعُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:20)",
+            ar: "كُلّٗا نُّمِدُّ هَٰٓؤُلَآءِ وَهَٰٓؤُلَآءِ مِنۡ عَطَآءِ رَبِّكَۚ وَمَا كَانَ عَطَآءُ رَبِّكَ مَحۡظُورًا",
+            en: "To each [category] We extend - to these and to those - from the gift of your Lord. And never has the gift of your Lord been restricted.",
+            how: "The verse before: to each We extend, these and those, from your Lord's giving; and your Lord's giving is not withheld.",
+            howAr: "والآيةُ التي قبلها: ﴿كُلّٗا نُّمِدُّ هَٰٓؤُلَآءِ وَهَٰٓؤُلَآءِ مِنۡ عَطَآءِ رَبِّكَۚ وَمَا كَانَ عَطَآءُ رَبِّكَ مَحۡظُورًا﴾."
+          }
+        ],
+        ref: "Surah Al-Isra' (17:21), read with 17:20 and Az-Zukhruf (43:32); the hundred ranks: Sahih al-Bukhari 2790, from Abu Hurayrah",
+        refAr: "سورة الإسراء، الآية ٢١، مع الآية ٢٠ وسورة الزخرف ٣٢؛ والدرجاتُ المئة: صحيح البخاري ٢٧٩٠، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
       }
     ]

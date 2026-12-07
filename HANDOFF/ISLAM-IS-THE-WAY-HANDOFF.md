@@ -8260,6 +8260,12 @@ the home count 578 → 666, runs counted in full):**
     22:78 is ikhtilaf: who 'named you Muslims' — Allah (Ibn Abbas,
     Mujahid; Ibn Kathir's choice) or Ibrahim (Ibn Zayd). Return links
     added in 57:20, 20:114, 87:16). Home 754.
+23. 2:204, 3:153, 67:13, 25:71, 20:45, 61:5, 24:40, 17:21 (all already
+    pointed at; Monday fill 7 December 2026; al-Bukhari 2457, 6309, 3405,
+    2790. Return links added in 50:16, 9:40, 24:35). Home 762.
+    qscan catches common Quran phrases in plain Arabic summaries every
+    time ('ما بين السماء والأرض', 'صرف الله قلوبهم', 'أفلا يعلم من خلق') —
+    describe the meaning instead of echoing the verse's wording.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
