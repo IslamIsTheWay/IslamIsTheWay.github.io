@@ -5602,6 +5602,33 @@ const TADABBUR = {
         ref: "Surah Ar-Rum (30:39), read with Al-Baqarah (2:275-276); the two views of riba here: Tafsir Ibn Kathir on 30:39",
         refAr: "سورة الروم، الآية ٣٩، مع سورة البقرة ٢٧٥–٢٧٦؛ والقولان في الربا هنا: تفسير ابن كثير عند الآية",
         strength: "ikhtilaf"
+      },
+      {
+        n: 48,
+        ar: "ٱللَّهُ ٱلَّذِي يُرۡسِلُ ٱلرِّيَٰحَ فَتُثِيرُ سَحَابٗا فَيَبۡسُطُهُۥ فِي ٱلسَّمَآءِ كَيۡفَ يَشَآءُ وَيَجۡعَلُهُۥ كِسَفٗا فَتَرَى ٱلۡوَدۡقَ يَخۡرُجُ مِنۡ خِلَٰلِهِۦۖ فَإِذَآ أَصَابَ بِهِۦ مَن يَشَآءُ مِنۡ عِبَادِهِۦٓ إِذَا هُمۡ يَسۡتَبۡشِرُونَ",
+        why: "It is Allah who sends the winds, and they stir up clouds; then He spreads them in the sky as He wills, and makes them into fragments, and you see the rain coming out from within them. And when He makes it fall on whom He wills of His servants, they rejoice.\n\nThe verse describes rain in stages: wind, then cloud, then spreading, then breaking apart, then rain from inside it, then joy. And the next verse adds: though before it was sent down on them they were in despair (30:49).\n\nThen comes the command to look: so look at the effects of Allah's mercy — how He gives life to the earth after its death (30:50). Al-Baqarah counts the same winds and clouds among the signs for people who reason (2:164).",
+        whyAr: "﴿ٱللَّهُ ٱلَّذِي يُرۡسِلُ ٱلرِّيَٰحَ فَتُثِيرُ سَحَابٗا فَيَبۡسُطُهُۥ فِي ٱلسَّمَآءِ كَيۡفَ يَشَآءُ وَيَجۡعَلُهُۥ كِسَفٗا فَتَرَى ٱلۡوَدۡقَ يَخۡرُجُ مِنۡ خِلَٰلِهِۦۖ فَإِذَآ أَصَابَ بِهِۦ مَن يَشَآءُ مِنۡ عِبَادِهِۦٓ إِذَا هُمۡ يَسۡتَبۡشِرُونَ﴾.\n\nفالآيةُ تصف المطرَ مراحل: ريح، ثم سحاب، ثم بسط، ثم تقطيع، ثم مطرٌ يخرج من داخله، ثم فرح. والآيةُ التالية تضيف أنّ اليأس كان قد أصابهم قبل المطر.\n\nثم يأتي الأمرُ بالنظر: ﴿فَٱنظُرۡ إِلَىٰٓ ءَاثَٰرِ رَحۡمَتِ ٱللَّهِ كَيۡفَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَآۚ﴾. والبقرةُ تعدّ الرياحَ والسحاب نفسها من الآيات لمن يعقل.",
+        plain: "Rain in stages: wind, cloud, spreading, breaking apart, rain from within, then joy — for people who were in despair just before (30:49). Then the command: look at the effects of Allah's mercy, how He gives life to the earth after its death (30:50).",
+        plainAr: "المطرُ مراحل: ريح، ثم سحاب، ثم بسط، ثم تقطيع، ثم مطرٌ من داخله، ثم فرحٌ لأناسٍ كانوا آيسين قبله بقليل. ثم يأتي الأمر: انظر إلى أثر رحمة الله حين تعود الأرضُ حيّةً بعد جفافها.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:164)",
+            ar: "إِنَّ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَٱخۡتِلَٰفِ ٱلَّيۡلِ وَٱلنَّهَارِ وَٱلۡفُلۡكِ ٱلَّتِي تَجۡرِي فِي ٱلۡبَحۡرِ بِمَا يَنفَعُ ٱلنَّاسَ وَمَآ أَنزَلَ ٱللَّهُ مِنَ ٱلسَّمَآءِ مِن مَّآءٖ فَأَحۡيَا بِهِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَا وَبَثَّ فِيهَا مِن كُلِّ دَآبَّةٖ وَتَصۡرِيفِ ٱلرِّيَٰحِ وَٱلسَّحَابِ ٱلۡمُسَخَّرِ بَيۡنَ ٱلسَّمَآءِ وَٱلۡأَرۡضِ لَأٓيَٰتٖ لِّقَوۡمٖ يَعۡقِلُونَ",
+            en: "Indeed, in the creation of the heavens and earth, and the alternation of the night and the day, and the [great] ships which sail through the sea with that which benefits people, and what Allah has sent down from the heavens of rain, giving life thereby to the earth after its lifelessness and dispersing therein every [kind of] moving creature, and [His] directing of the winds and the clouds controlled between the heaven and the earth are signs for a people who use reason.",
+            how: "Al-Baqarah counts the same winds and clouds among the signs for people who reason.",
+            howAr: "والبقرةُ تعدّ الرياحَ والسحاب نفسها من الآيات: ﴿وَتَصۡرِيفِ ٱلرِّيَٰحِ وَٱلسَّحَابِ ٱلۡمُسَخَّرِ بَيۡنَ ٱلسَّمَآءِ وَٱلۡأَرۡضِ لَأٓيَٰتٖ لِّقَوۡمٖ يَعۡقِلُونَ﴾."
+          },
+          {
+            ref: "Surah Ar-Rum (30:50)",
+            ar: "فَٱنظُرۡ إِلَىٰٓ ءَاثَٰرِ رَحۡمَتِ ٱللَّهِ كَيۡفَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَآۚ إِنَّ ذَٰلِكَ لَمُحۡيِ ٱلۡمَوۡتَىٰۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ",
+            en: "So observe the effects of the mercy of Allah - how He gives life to the earth after its lifelessness. Indeed, that [same one] will give life to the dead, and He is over all things competent.",
+            how: "Two verses later comes the command to look at the effects of Allah's mercy: how He gives life to the earth after its death.",
+            howAr: "وبعد آيتين يأتي الأمرُ بالنظر: ﴿فَٱنظُرۡ إِلَىٰٓ ءَاثَٰرِ رَحۡمَتِ ٱللَّهِ كَيۡفَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَآۚ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rum (30:48), read with 30:49-50 and Al-Baqarah (2:164)",
+        refAr: "سورة الروم، الآية ٤٨، مع الآيتين ٤٩ و٥٠ وسورة البقرة ١٦٤",
+        strength: "quran"
       }
     ]
   },
@@ -6635,6 +6662,33 @@ const TADABBUR = {
         ref: "Surah Al 'Imran (3:67), read with 3:65, 3:68 and An-Nahl (16:120)",
         refAr: "سورة آل عمران، الآية ٦٧، مع الآيتين ٦٥ و٦٨ وسورة النحل ١٢٠",
         strength: "quran"
+      },
+      {
+        n: 61,
+        ar: "فَمَنۡ حَآجَّكَ فِيهِ مِنۢ بَعۡدِ مَا جَآءَكَ مِنَ ٱلۡعِلۡمِ فَقُلۡ تَعَالَوۡاْ نَدۡعُ أَبۡنَآءَنَا وَأَبۡنَآءَكُمۡ وَنِسَآءَنَا وَنِسَآءَكُمۡ وَأَنفُسَنَا وَأَنفُسَكُمۡ ثُمَّ نَبۡتَهِلۡ فَنَجۡعَل لَّعۡنَتَ ٱللَّهِ عَلَى ٱلۡكَٰذِبِينَ",
+        why: "Whoever argues with you about him after the knowledge has come to you, say: come, let us call our sons and your sons, our women and your women, ourselves and yourselves, then let us pray earnestly and place the curse of Allah upon the liars. It came after the verse on 'Isa: his example with Allah is like Adam's, created from dust (3:59).\n\nWhen it was revealed, the Prophet ﷺ called 'Ali, Fatimah, Hasan and Husayn and said: 'O Allah, these are my family' (Muslim 2404, from Sa'd ibn Abi Waqqas).\n\nThe leaders of Najran came, then turned back. One said to the other: do not do it — if he is a prophet and we invoke the curse with him, neither we nor our descendants after us will ever succeed (al-Bukhari 4380, from Hudhayfah).",
+        whyAr: "﴿فَمَنۡ حَآجَّكَ فِيهِ مِنۢ بَعۡدِ مَا جَآءَكَ مِنَ ٱلۡعِلۡمِ فَقُلۡ تَعَالَوۡاْ نَدۡعُ أَبۡنَآءَنَا وَأَبۡنَآءَكُمۡ وَنِسَآءَنَا وَنِسَآءَكُمۡ وَأَنفُسَنَا وَأَنفُسَكُمۡ ثُمَّ نَبۡتَهِلۡ فَنَجۡعَل لَّعۡنَتَ ٱللَّهِ عَلَى ٱلۡكَٰذِبِينَ﴾. ونزلت بعد الآية عن عيسى: ﴿إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَۖ خَلَقَهُۥ مِن تُرَابٖ﴾.\n\nوحين نزلت دعا النبيّ ﷺ عليًّا وفاطمةَ والحسن والحسين، وقال: «اللَّهُمَّ هَؤُلاَءِ أَهْلِي» (مسلم ٢٤٠٤، عن سعد بن أبي وقّاص رضي الله عنه).\n\nوجاء صاحبا نجران يريدان الملاعنة، ثم رجعا. فقال أحدهما للآخر: «لاَ تَفْعَلْ، فَوَاللَّهِ لَئِنْ كَانَ نَبِيًّا فَلاَعَنَّا، لاَ نُفْلِحُ نَحْنُ وَلاَ عَقِبُنَا مِنْ بَعْدِنَا» (البخاري ٤٣٨٠، عن حذيفة رضي الله عنه).",
+        plain: "The Prophet ﷺ was told to invite those who argued about 'Isa to bring their families and invoke Allah's curse on the liars. He called 'Ali, Fatimah, Hasan and Husayn — 'O Allah, these are my family' (Muslim 2404) — and the leaders of Najran turned back, afraid that if he was a prophet they would never succeed (al-Bukhari 4380).",
+        plainAr: "أُمر النبيّ ﷺ أن يدعو من جادلوه في عيسى إلى أن يأتوا بأهلهم ويدعوا جميعًا أن يلعن اللهُ من كان كاذبًا. فدعا عليًّا وفاطمةَ والحسن والحسين وقال: اللهمّ هؤلاء أهلي (مسلم ٢٤٠٤). ورجع صاحبا نجران خوفًا من ألّا يفلحا إن كان نبيًّا (البخاري ٤٣٨٠).",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:59)",
+            ar: "إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَۖ خَلَقَهُۥ مِن تُرَابٖ ثُمَّ قَالَ لَهُۥ كُن فَيَكُونُ",
+            en: "Indeed, the example of Jesus to Allah is like that of Adam. He created Him from dust; then He said to him, \"Be,\" and he was.",
+            how: "Two verses before is the knowledge they argued about: the example of 'Isa with Allah is like that of Adam, created from dust.",
+            howAr: "وقبلها بآيتين العلمُ الذي جادلوا فيه: ﴿إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَۖ خَلَقَهُۥ مِن تُرَابٖ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:62)",
+            ar: "إِنَّ هَٰذَا لَهُوَ ٱلۡقَصَصُ ٱلۡحَقُّۚ وَمَا مِنۡ إِلَٰهٍ إِلَّا ٱللَّهُۚ وَإِنَّ ٱللَّهَ لَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+            en: "Indeed, this is the true narration. And there is no deity except Allah. And indeed, Allah is the Exalted in Might, the Wise.",
+            how: "The next verse settles it: this is the true account, and there is no god except Allah.",
+            howAr: "والآيةُ التالية تحسم الأمر: ﴿إِنَّ هَٰذَا لَهُوَ ٱلۡقَصَصُ ٱلۡحَقُّۚ وَمَا مِنۡ إِلَٰهٍ إِلَّا ٱللَّهُۚ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:61), read with 3:59; 'these are my family': Sahih Muslim 2404, from Sa'd ibn Abi Waqqas; the leaders of Najran: Sahih al-Bukhari 4380, from Hudhayfah",
+        refAr: "سورة آل عمران، الآية ٦١، مع الآية ٥٩؛ واللهمّ هؤلاء أهلي: صحيح مسلم ٢٤٠٤، عن سعد بن أبي وقّاص رضي الله عنه. وصاحبا نجران: صحيح البخاري ٤٣٨٠، عن حذيفة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -10015,6 +10069,33 @@ const TADABBUR = {
         ref: "Surah At-Tawbah (9:18), read with 9:17 and Al-Jinn (72:18); building a mosque: Sahih al-Bukhari 450, from 'Uthman ibn 'Affan",
         refAr: "سورة التوبة، الآية ١٨، مع الآية ١٧ وسورة الجنّ ١٨؛ وبناءُ المسجد: صحيح البخاري ٤٥٠، عن عثمان بن عفّان رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 124,
+        ar: "وَإِذَا مَآ أُنزِلَتۡ سُورَةٞ فَمِنۡهُم مَّن يَقُولُ أَيُّكُمۡ زَادَتۡهُ هَٰذِهِۦٓ إِيمَٰنٗاۚ فَأَمَّا ٱلَّذِينَ ءَامَنُواْ فَزَادَتۡهُمۡ إِيمَٰنٗا وَهُمۡ يَسۡتَبۡشِرُونَ",
+        why: "And whenever a surah is sent down, among them are some who say: which of you has this increased in faith? As for those who believe, it has increased them in faith, and they rejoice. The same revelation reaches two kinds of hearts and has two opposite effects.\n\nThe next verse gives the other effect: as for those in whose hearts is a disease, it has increased them in filth added to their filth, and they died as disbelievers (9:125). And Al-Baqarah says it at the start of the Quran: in their hearts is a disease, so Allah increased their disease (2:10).\n\nThe verse also shows that faith grows: a new surah increased the believers in faith. The question is not what the words are, but what the heart does with them.",
+        whyAr: "﴿وَإِذَا مَآ أُنزِلَتۡ سُورَةٞ فَمِنۡهُم مَّن يَقُولُ أَيُّكُمۡ زَادَتۡهُ هَٰذِهِۦٓ إِيمَٰنٗاۚ فَأَمَّا ٱلَّذِينَ ءَامَنُواْ فَزَادَتۡهُمۡ إِيمَٰنٗا وَهُمۡ يَسۡتَبۡشِرُونَ﴾. الوحيُ نفسه يصل إلى نوعين من القلوب، فيكون له أثران متعاكسان.\n\nوالآيةُ التالية تذكر الأثرَ الآخر: ﴿وَأَمَّا ٱلَّذِينَ فِي قُلُوبِهِم مَّرَضٞ فَزَادَتۡهُمۡ رِجۡسًا إِلَىٰ رِجۡسِهِمۡ﴾. والبقرةُ تقول ذلك في أوّل القرآن: ﴿فِي قُلُوبِهِم مَّرَضٞ فَزَادَهُمُ ٱللَّهُ مَرَضٗاۖ﴾.\n\nوالآيةُ تُريك أيضًا أنّ الإيمان يزيد: فسورةٌ جديدة زادت المؤمنين إيمانًا. فالسؤالُ ليس عن الكلمات، بل عمّا يفعله القلبُ بها.",
+        plain: "The same surah reaches two kinds of hearts: it increases the believers in faith and they rejoice, and it increases the diseased heart in filth (9:125; and 2:10). Faith grows — and the question is not the words, but what the heart does with them.",
+        plainAr: "السورةُ نفسها تصل إلى نوعين من القلوب: تزيد المؤمنين إيمانًا فيفرحون، وتزيد القلبَ المريض رجسًا. فالإيمانُ يزيد، والسؤالُ ليس عن الكلمات، بل عمّا يفعله القلبُ بها.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:10)",
+            ar: "فِي قُلُوبِهِم مَّرَضٞ فَزَادَهُمُ ٱللَّهُ مَرَضٗاۖ وَلَهُمۡ عَذَابٌ أَلِيمُۢ بِمَا كَانُواْ يَكۡذِبُونَ",
+            en: "In their hearts is disease, so Allah has increased their disease; and for them is a painful punishment because they [habitually] used to lie.",
+            how: "Al-Baqarah says it at the start of the Quran: in their hearts is a disease, so Allah increased their disease.",
+            howAr: "والبقرةُ تقول ذلك في أوّل القرآن: ﴿فِي قُلُوبِهِم مَّرَضٞ فَزَادَهُمُ ٱللَّهُ مَرَضٗاۖ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:125)",
+            ar: "وَأَمَّا ٱلَّذِينَ فِي قُلُوبِهِم مَّرَضٞ فَزَادَتۡهُمۡ رِجۡسًا إِلَىٰ رِجۡسِهِمۡ وَمَاتُواْ وَهُمۡ كَٰفِرُونَ",
+            en: "But as for those in whose hearts is disease, it has [only] increased them in evil [in addition] to their evil. And they will have died while they are disbelievers.",
+            how: "The next verse gives the other effect: those with disease in their hearts — it increased them in filth added to their filth.",
+            howAr: "والآيةُ التالية تذكر الأثرَ الآخر: ﴿وَأَمَّا ٱلَّذِينَ فِي قُلُوبِهِم مَّرَضٞ فَزَادَتۡهُمۡ رِجۡسًا إِلَىٰ رِجۡسِهِمۡ﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:124), read with 9:125 and Al-Baqarah (2:10)",
+        refAr: "سورة التوبة، الآية ١٢٤، مع الآية ١٢٥ وسورة البقرة ١٠",
+        strength: "quran"
       }
     ]
   },
@@ -14649,6 +14730,33 @@ const TADABBUR = {
         ref: "Surah Az-Zumar (39:42), read with Al-An'am (6:60) and An-Naba (78:9); the prayer at lying down: Sahih al-Bukhari 6320, from Abu Hurayrah",
         refAr: "سورة الزمر، الآية ٤٢، مع سورة الأنعام ٦٠ وسورة النبأ ٩؛ ودعاءُ النوم: صحيح البخاري ٦٣٢٠، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 5,
+        ar: "خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِٱلۡحَقِّۖ يُكَوِّرُ ٱلَّيۡلَ عَلَى ٱلنَّهَارِ وَيُكَوِّرُ ٱلنَّهَارَ عَلَى ٱلَّيۡلِۖ وَسَخَّرَ ٱلشَّمۡسَ وَٱلۡقَمَرَۖ كُلّٞ يَجۡرِي لِأَجَلٖ مُّسَمًّىۗ أَلَا هُوَ ٱلۡعَزِيزُ ٱلۡغَفَّٰرُ",
+        why: "He created the heavens and the earth in truth. He wraps the night over the day and wraps the day over the night, and He has subjected the sun and the moon, each running for an appointed term. Is He not the Almighty, the Forgiving?\n\nNight and day are not switched on and off: each is wound over the other, one gradually covering the other. Al-A'raf describes the same motion: He covers the day with the night, which pursues it swiftly (7:54).\n\nAnd the sun and moon run 'for an appointed term': their course is fixed, and it has an end. The verse closes with two names that belong together: the Almighty who holds all this, and the Forgiving who still waits for His servants.",
+        whyAr: "﴿خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِٱلۡحَقِّۖ يُكَوِّرُ ٱلَّيۡلَ عَلَى ٱلنَّهَارِ وَيُكَوِّرُ ٱلنَّهَارَ عَلَى ٱلَّيۡلِۖ وَسَخَّرَ ٱلشَّمۡسَ وَٱلۡقَمَرَۖ كُلّٞ يَجۡرِي لِأَجَلٖ مُّسَمًّىۗ أَلَا هُوَ ٱلۡعَزِيزُ ٱلۡغَفَّٰرُ﴾.\n\nفالليلُ والنهار لا يتبدّلان فجأة: كلٌّ منهما يُلفّ على الآخر، يغطّيه شيئًا فشيئًا. والأعرافُ تصف الحركةَ نفسها: ﴿يُغۡشِي ٱلَّيۡلَ ٱلنَّهَارَ يَطۡلُبُهُۥ حَثِيثٗا﴾.\n\nوالشمسُ والقمر يجريان إلى وقتٍ محدّد: فمسارُهما مقدّر، وله نهاية. وتُختم الآيةُ باسمين متلازمين: العزيزُ الذي يمسك هذا كلَّه، والغفّارُ الذي ما زال ينتظر عباده.",
+        plain: "Night and day are wound over each other, one gradually covering the other — the same motion Al-A'raf describes (7:54). The sun and moon run on a fixed course with an end. And the verse closes with two names together: the Almighty who holds it all, and the Forgiving who still waits for His servants.",
+        plainAr: "الليلُ والنهار يُلفّ كلٌّ منهما على الآخر، يغطّيه شيئًا فشيئًا، وهي الحركةُ التي تصفها الأعراف. والشمسُ والقمر يجريان في مسارٍ مقدّر له نهاية. وتُختم الآيةُ باسمين معًا: العزيزُ الذي يمسك ذلك كلَّه، والغفّارُ الذي ما زال ينتظر عباده.",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:54)",
+            ar: "إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ فِي سِتَّةِ أَيَّامٖ ثُمَّ ٱسۡتَوَىٰ عَلَى ٱلۡعَرۡشِۖ يُغۡشِي ٱلَّيۡلَ ٱلنَّهَارَ يَطۡلُبُهُۥ حَثِيثٗا وَٱلشَّمۡسَ وَٱلۡقَمَرَ وَٱلنُّجُومَ مُسَخَّرَٰتِۭ بِأَمۡرِهِۦٓۗ أَلَا لَهُ ٱلۡخَلۡقُ وَٱلۡأَمۡرُۗ تَبَارَكَ ٱللَّهُ رَبُّ ٱلۡعَٰلَمِينَ",
+            en: "Indeed, your Lord is Allah, who created the heavens and earth in six days and then established Himself above the Throne. He covers the night with the day, [another night] chasing it rapidly; and [He created] the sun, the moon, and the stars, subjected by His command. Unquestionably, His is the creation and the command; blessed is Allah, Lord of the worlds.",
+            how: "Al-A'raf describes the same motion: He covers the day with the night, which pursues it swiftly.",
+            howAr: "والأعرافُ تصف الحركةَ نفسها: ﴿يُغۡشِي ٱلَّيۡلَ ٱلنَّهَارَ يَطۡلُبُهُۥ حَثِيثٗا﴾."
+          },
+          {
+            ref: "Surah Az-Zumar (39:6)",
+            ar: "خَلَقَكُم مِّن نَّفۡسٖ وَٰحِدَةٖ ثُمَّ جَعَلَ مِنۡهَا زَوۡجَهَا وَأَنزَلَ لَكُم مِّنَ ٱلۡأَنۡعَٰمِ ثَمَٰنِيَةَ أَزۡوَٰجٖۚ يَخۡلُقُكُمۡ فِي بُطُونِ أُمَّهَٰتِكُمۡ خَلۡقٗا مِّنۢ بَعۡدِ خَلۡقٖ فِي ظُلُمَٰتٖ ثَلَٰثٖۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمۡ لَهُ ٱلۡمُلۡكُۖ لَآ إِلَٰهَ إِلَّا هُوَۖ فَأَنَّىٰ تُصۡرَفُونَ",
+            en: "He created you from one soul. Then He made from it its mate, and He produced for you from the grazing livestock eight mates. He creates you in the wombs of your mothers, creation after creation, within three darknesses. That is Allah, your Lord; to Him belongs dominion. There is no deity except Him, so how are you averted?",
+            how: "The next verse turns from the sky to man: He created you from one soul.",
+            howAr: "والآيةُ التالية تنتقل من الكون إلى خلق الإنسان: ﴿خَلَقَكُم مِّن نَّفۡسٖ وَٰحِدَةٖ﴾."
+          }
+        ],
+        ref: "Surah Az-Zumar (39:5), read with Al-A'raf (7:54)",
+        refAr: "سورة الزمر، الآية ٥، مع سورة الأعراف ٥٤",
+        strength: "quran"
       }
     ]
   },
@@ -16069,6 +16177,33 @@ const TADABBUR = {
         ref: "Surah Qaf (50:37), read with Al-A'raf (7:179)",
         refAr: "سورة ق، الآية ٣٧، مع سورة الأعراف ١٧٩",
         strength: "quran"
+      },
+      {
+        n: 9,
+        ar: "وَنَزَّلۡنَا مِنَ ٱلسَّمَآءِ مَآءٗ مُّبَٰرَكٗا فَأَنۢبَتۡنَا بِهِۦ جَنَّٰتٖ وَحَبَّ ٱلۡحَصِيدِ",
+        why: "And We sent down from the sky blessed water, and grew with it gardens and grain that is harvested. The next verses continue: tall palm trees with fruit stacked in layers (50:10), as provision for the servants, and We gave life with it to a dead land — so too will be the coming out (50:11).\n\nThe verse is part of an answer. The surah opens with the deniers' wonder: when we have died and become dust, that is a far return (50:3). The answer is in front of them every year: dead land, water from the sky, then gardens and harvest.\n\nAl-A'raf draws the same lesson from the same rain: thus We will bring out the dead, so that you may remember (7:57).",
+        whyAr: "﴿وَنَزَّلۡنَا مِنَ ٱلسَّمَآءِ مَآءٗ مُّبَٰرَكٗا فَأَنۢبَتۡنَا بِهِۦ جَنَّٰتٖ وَحَبَّ ٱلۡحَصِيدِ﴾. والآياتُ التالية تُكمل: النخلُ الباسقات ذاتُ الطلع المنضود، رزقًا للعباد، ثم: ﴿وَأَحۡيَيۡنَا بِهِۦ بَلۡدَةٗ مَّيۡتٗاۚ كَذَٰلِكَ ٱلۡخُرُوجُ﴾.\n\nوالآيةُ جزءٌ من جواب. فالسورةُ تبدأ بتعجّب المكذّبين: ﴿أَءِذَا مِتۡنَا وَكُنَّا تُرَابٗاۖ ذَٰلِكَ رَجۡعُۢ بَعِيدٞ﴾. والجوابُ أمام أعينهم كلَّ عام: أرضٌ ميتة، وماءٌ من السماء، ثم بساتينُ وحصاد.\n\nوالأعرافُ تستخرج الدرسَ نفسه من المطر نفسه: ﴿كَذَٰلِكَ نُخۡرِجُ ٱلۡمَوۡتَىٰ لَعَلَّكُمۡ تَذَكَّرُونَ﴾.",
+        plain: "The deniers wondered how the dead could return once they were dust (50:3). The answer comes back every year: dead land, blessed water from the sky, then gardens and harvest — 'so too will be the coming out' (50:11). Al-A'raf draws the same lesson from the same rain (7:57).",
+        plainAr: "تعجّب المكذّبون كيف يعود الموتى بعد أن يصيروا ترابًا. والجوابُ يتكرّر أمامهم كلَّ عام: أرضٌ ميتة، ثم ماءٌ مبارك من السماء، ثم بساتينُ وحصاد، وكذلك يكون البعث. والأعرافُ تستخرج الدرسَ نفسه من المطر نفسه.",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:57)",
+            ar: "وَهُوَ ٱلَّذِي يُرۡسِلُ ٱلرِّيَٰحَ بُشۡرَۢا بَيۡنَ يَدَيۡ رَحۡمَتِهِۦۖ حَتَّىٰٓ إِذَآ أَقَلَّتۡ سَحَابٗا ثِقَالٗا سُقۡنَٰهُ لِبَلَدٖ مَّيِّتٖ فَأَنزَلۡنَا بِهِ ٱلۡمَآءَ فَأَخۡرَجۡنَا بِهِۦ مِن كُلِّ ٱلثَّمَرَٰتِۚ كَذَٰلِكَ نُخۡرِجُ ٱلۡمَوۡتَىٰ لَعَلَّكُمۡ تَذَكَّرُونَ",
+            en: "And it is He who sends the winds as good tidings before His mercy until, when they have carried heavy rainclouds, We drive them to a dead land and We send down rain therein and bring forth thereby [some] of all the fruits. Thus will We bring forth the dead; perhaps you may be reminded.",
+            how: "Al-A'raf draws the same lesson from the same rain: thus We will bring out the dead.",
+            howAr: "والأعرافُ تستخرج الدرسَ نفسه من المطر نفسه: ﴿كَذَٰلِكَ نُخۡرِجُ ٱلۡمَوۡتَىٰ لَعَلَّكُمۡ تَذَكَّرُونَ﴾."
+          },
+          {
+            ref: "Surah Qaf (50:11)",
+            ar: "رِّزۡقٗا لِّلۡعِبَادِۖ وَأَحۡيَيۡنَا بِهِۦ بَلۡدَةٗ مَّيۡتٗاۚ كَذَٰلِكَ ٱلۡخُرُوجُ",
+            en: "As provision for the servants, and We have given life thereby to a dead land. Thus is the resurrection.",
+            how: "Two verses later the lesson is said outright: We gave life with it to a dead land — so too will be the coming out.",
+            howAr: "وبعد آيتين يُقال الدرسُ صريحًا: ﴿وَأَحۡيَيۡنَا بِهِۦ بَلۡدَةٗ مَّيۡتٗاۚ كَذَٰلِكَ ٱلۡخُرُوجُ﴾."
+          }
+        ],
+        ref: "Surah Qaf (50:9), read with 50:3, 50:10-11 and Al-A'raf (7:57)",
+        refAr: "سورة ق، الآية ٩، مع الآيات ٣ و١٠–١١ وسورة الأعراف ٥٧",
+        strength: "quran"
       }
     ]
   },
@@ -16903,6 +17038,60 @@ const TADABBUR = {
         ref: "Surah An-Nahl (16:120), read with 16:121-123 and Al-Baqarah (2:124); the two meanings of ummah: Ibn Mas'ud and Mujahid, in Tafsir Ibn Kathir on 16:120; 'no believer but me and you': Sahih al-Bukhari 3358, from Abu Hurayrah",
         refAr: "سورة النحل، الآية ١٢٠، مع الآيات ١٢١–١٢٣ وسورة البقرة ١٢٤؛ ومعنيا الأمّة: ابن مسعود ومجاهد، في تفسير ابن كثير عند الآية. وليس على الأرض مؤمنٌ غيري وغيرك: صحيح البخاري ٣٣٥٨، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 36,
+        ar: "وَلَقَدۡ بَعَثۡنَا فِي كُلِّ أُمَّةٖ رَّسُولًا أَنِ ٱعۡبُدُواْ ٱللَّهَ وَٱجۡتَنِبُواْ ٱلطَّٰغُوتَۖ فَمِنۡهُم مَّنۡ هَدَى ٱللَّهُ وَمِنۡهُم مَّنۡ حَقَّتۡ عَلَيۡهِ ٱلضَّلَٰلَةُۚ فَسِيرُواْ فِي ٱلۡأَرۡضِ فَٱنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلۡمُكَذِّبِينَ",
+        why: "And We certainly sent into every nation a messenger, saying: worship Allah and avoid false gods. Among them were some whom Allah guided, and some upon whom error was established. So travel through the land and see how was the end of the deniers.\n\nNo nation was left without a warner, and every messenger carried the same two-part message: worship Allah, and turn away from everything else that is worshipped. Al-Anbiya says it of every messenger before the Prophet ﷺ: there is no god but Me, so worship Me (21:25).\n\nThe verse ends with a method, not only a statement: go and look at what is left of the nations that denied.",
+        whyAr: "﴿وَلَقَدۡ بَعَثۡنَا فِي كُلِّ أُمَّةٖ رَّسُولًا أَنِ ٱعۡبُدُواْ ٱللَّهَ وَٱجۡتَنِبُواْ ٱلطَّٰغُوتَۖ فَمِنۡهُم مَّنۡ هَدَى ٱللَّهُ وَمِنۡهُم مَّنۡ حَقَّتۡ عَلَيۡهِ ٱلضَّلَٰلَةُۚ فَسِيرُواْ فِي ٱلۡأَرۡضِ فَٱنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلۡمُكَذِّبِينَ﴾.\n\nفلم تُترك أمّةٌ بلا نذير، وحمل كلُّ رسولٍ الرسالةَ نفسها بجزأيها: اعبدوا الله، واتركوا كلَّ معبودٍ سواه. والأنبياءُ تقول ذلك عن كلّ رسولٍ قبل النبيّ ﷺ: ﴿أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدُونِ﴾.\n\nوالآيةُ تُختم بطريقةٍ للنظر، لا بخبرٍ فقط: اذهب وشاهد آثارَ الأمم التي كذّبت.",
+        plain: "No nation was left without a messenger, and every messenger brought the same two-part message: worship Allah, and leave every other object of worship (21:25). Then the verse gives a method: go and see what is left of the nations that denied.",
+        plainAr: "لم تُترك أمّةٌ بلا رسول، وجاء كلُّ رسولٍ بالرسالة نفسها بجزأيها: اعبدوا الله، واتركوا كلَّ معبودٍ سواه. ثم تعطيك الآيةُ طريقةً: اذهب وشاهد آثارَ الأمم التي كذّبت.",
+        links: [
+          {
+            ref: "Surah Al-Anbiya (21:25)",
+            ar: "وَمَآ أَرۡسَلۡنَا مِن قَبۡلِكَ مِن رَّسُولٍ إِلَّا نُوحِيٓ إِلَيۡهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدُونِ",
+            en: "And We sent not before you any messenger except that We revealed to him that, \"There is no deity except Me, so worship Me.\"",
+            how: "Al-Anbiya gives the same message as every messenger's: there is no god but Me, so worship Me.",
+            howAr: "والأنبياءُ تذكر الرسالةَ نفسها لكلّ رسول: ﴿أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدُونِ﴾."
+          },
+          {
+            ref: "Surah An-Nahl (16:37)",
+            ar: "إِن تَحۡرِصۡ عَلَىٰ هُدَىٰهُمۡ فَإِنَّ ٱللَّهَ لَا يَهۡدِي مَن يُضِلُّۖ وَمَا لَهُم مِّن نَّٰصِرِينَ",
+            en: "[Even] if you should strive for their guidance, [O Muhammad], indeed, Allah does not guide those He sends astray, and they will have no helpers.",
+            how: "The next verse comforts the Prophet ﷺ: even if you are eager for their guidance, Allah does not guide those He leaves astray.",
+            howAr: "والآيةُ التالية تسلّي النبيَّ ﷺ: ﴿إِن تَحۡرِصۡ عَلَىٰ هُدَىٰهُمۡ فَإِنَّ ٱللَّهَ لَا يَهۡدِي مَن يُضِلُّۖ﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:36), read with Al-Anbiya (21:25)",
+        refAr: "سورة النحل، الآية ٣٦، مع سورة الأنبياء ٢٥",
+        strength: "quran"
+      },
+      {
+        n: 16,
+        ar: "وَعَلَٰمَٰتٖۚ وَبِٱلنَّجۡمِ هُمۡ يَهۡتَدُونَ",
+        why: "And landmarks; and by the stars they are guided. The verse before lists what Allah placed on the earth for travellers: mountains so that it does not shift with you, rivers, and roads, so that you may be guided (16:15). This verse adds the signs on the land by day, and the stars by night.\n\nAl-An'am says the same of the stars: it is He who placed the stars for you, so that you may be guided by them in the darknesses of land and sea (6:97).\n\nThe word 'guided' runs through these verses: the traveller finds his road by signs that Allah set in place — and the same signs point to the One who set them.",
+        whyAr: "﴿وَعَلَٰمَٰتٖۚ وَبِٱلنَّجۡمِ هُمۡ يَهۡتَدُونَ﴾. والآيةُ التي قبلها تعدّ ما وضعه الله على وجه الأرض للمسافرين: الجبالَ حتى لا تضطرب بهم، والأنهارَ، والطرق، ثم: ﴿لَّعَلَّكُمۡ تَهۡتَدُونَ﴾. وهذه الآيةُ تضيف علاماتِ الأرض في النهار، والنجومَ في الليل.\n\nوالأنعامُ تقول ذلك عن النجوم: ﴿وَهُوَ ٱلَّذِي جَعَلَ لَكُمُ ٱلنُّجُومَ لِتَهۡتَدُواْ بِهَا فِي ظُلُمَٰتِ ٱلۡبَرِّ وَٱلۡبَحۡرِۗ﴾.\n\nوالهدايةُ تتكرّر في هذه الآيات: فالمسافرُ يجد طريقه بعلاماتٍ وضعها الله، وهي نفسُها تدلّ على من وضعها.",
+        plain: "The verse before lists mountains, rivers and roads for the traveller (16:15); this adds the signs on the land by day and the stars by night (6:97). The traveller finds his road by signs Allah set in place — and the same signs point to the One who set them.",
+        plainAr: "الآيةُ التي قبلها تذكر الجبالَ والأنهار والطرق للمسافر، وهذه تضيف علاماتِ الأرض في النهار والنجومَ في الليل. فالمسافرُ يجد طريقه بعلاماتٍ وضعها الله، وهي نفسُها تدلّ على من وضعها.",
+        links: [
+          {
+            ref: "Surah Al-An'am (6:97)",
+            ar: "وَهُوَ ٱلَّذِي جَعَلَ لَكُمُ ٱلنُّجُومَ لِتَهۡتَدُواْ بِهَا فِي ظُلُمَٰتِ ٱلۡبَرِّ وَٱلۡبَحۡرِۗ قَدۡ فَصَّلۡنَا ٱلۡأٓيَٰتِ لِقَوۡمٖ يَعۡلَمُونَ",
+            en: "And it is He who placed for you the stars that you may be guided by them through the darknesses of the land and sea. We have detailed the signs for a people who know.",
+            how: "Al-An'am says the same of the stars: placed for you so that you may be guided by them in the darknesses of land and sea.",
+            howAr: "والأنعامُ تقول ذلك عن النجوم: ﴿جَعَلَ لَكُمُ ٱلنُّجُومَ لِتَهۡتَدُواْ بِهَا فِي ظُلُمَٰتِ ٱلۡبَرِّ وَٱلۡبَحۡرِۗ﴾."
+          },
+          {
+            ref: "Surah An-Nahl (16:15)",
+            ar: "وَأَلۡقَىٰ فِي ٱلۡأَرۡضِ رَوَٰسِيَ أَن تَمِيدَ بِكُمۡ وَأَنۡهَٰرٗا وَسُبُلٗا لَّعَلَّكُمۡ تَهۡتَدُونَ",
+            en: "And He has cast into the earth firmly set mountains, lest it shift with you, and [made] rivers and roads, that you may be guided,",
+            how: "The verse before lists the other signs for travellers: mountains, rivers and roads.",
+            howAr: "والآيةُ التي قبلها تذكر علاماتٍ أخرى للمسافرين: ﴿وَأَنۡهَٰرٗا وَسُبُلٗا لَّعَلَّكُمۡ تَهۡتَدُونَ﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:16), read with 16:15 and Al-An'am (6:97)",
+        refAr: "سورة النحل، الآية ١٦، مع الآية ١٥ وسورة الأنعام ٩٧",
+        strength: "quran"
       }
     ]
   },
@@ -17224,6 +17413,33 @@ const TADABBUR = {
         ref: "Surah Al-Isra' (17:21), read with 17:20 and Az-Zukhruf (43:32); the hundred ranks: Sahih al-Bukhari 2790, from Abu Hurayrah",
         refAr: "سورة الإسراء، الآية ٢١، مع الآية ٢٠ وسورة الزخرف ٣٢؛ والدرجاتُ المئة: صحيح البخاري ٢٧٩٠، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 20,
+        ar: "كُلّٗا نُّمِدُّ هَٰٓؤُلَآءِ وَهَٰٓؤُلَآءِ مِنۡ عَطَآءِ رَبِّكَۚ وَمَا كَانَ عَطَآءُ رَبِّكَ مَحۡظُورًا",
+        why: "To each We extend — to these and to those — from the gift of your Lord, and the gift of your Lord is never withheld. The two verses before describe two people: one who wants only this fleeting world, and gets of it what Allah wills for whom He wills (17:18); and one who wants the Hereafter and strives for it as it should be striven for, while a believer, whose striving is appreciated (17:19).\n\nThis verse says that in this world both receive: the believer and the one who wants only this world. Provision here is not a sign of Allah's pleasure.\n\nThe difference shows in the next verse: see how We preferred some over others here — and the Hereafter is greater in degrees and greater in preference (17:21).",
+        whyAr: "﴿كُلّٗا نُّمِدُّ هَٰٓؤُلَآءِ وَهَٰٓؤُلَآءِ مِنۡ عَطَآءِ رَبِّكَۚ وَمَا كَانَ عَطَآءُ رَبِّكَ مَحۡظُورًا﴾. والآيتان قبلها تصفان رجلين: من يريد العاجلةَ فقط، فينال منها ما يشاء الله لمن يريد، ومن يريد الآخرة ويعمل لها بجدّ مع الإيمان، فيشكر الله عمله.\n\nوهذه الآيةُ تقول إنّ كليهما يُعطى في الدنيا: المؤمنُ ومن لا يريد إلا الدنيا. فالرزقُ هنا ليس علامةً على رضا الله.\n\nوالفرقُ يظهر في الآية التالية: ﴿ٱنظُرۡ كَيۡفَ فَضَّلۡنَا بَعۡضَهُمۡ عَلَىٰ بَعۡضٖۚ وَلَلۡأٓخِرَةُ أَكۡبَرُ دَرَجَٰتٖ وَأَكۡبَرُ تَفۡضِيلٗا﴾.",
+        plain: "In this world both receive from Allah's gift: the one who wants only this world (17:18) and the believer who strives for the Hereafter (17:19). So provision here is not a sign of Allah's pleasure; the real difference is in the Hereafter, greater in degrees (17:21).",
+        plainAr: "في الدنيا يُعطى الاثنان من عطاء الله: من لا يريد إلا الدنيا، والمؤمنُ الذي يسعى للآخرة. فالرزقُ هنا ليس علامةً على رضا الله، والفرقُ الحقيقيّ في الآخرة، وهي أعظمُ درجات.",
+        links: [
+          {
+            ref: "Surah Al-Isra (17:21)",
+            ar: "ٱنظُرۡ كَيۡفَ فَضَّلۡنَا بَعۡضَهُمۡ عَلَىٰ بَعۡضٖۚ وَلَلۡأٓخِرَةُ أَكۡبَرُ دَرَجَٰتٖ وَأَكۡبَرُ تَفۡضِيلٗا",
+            en: "Look how We have favored [in provision] some of them over others. But the Hereafter is greater in degrees [of difference] and greater in distinction.",
+            how: "The next verse shows where the real difference lies: the Hereafter is greater in degrees and greater in preference.",
+            howAr: "والآيةُ التالية تُريك أين الفرقُ الحقيقيّ: ﴿وَلَلۡأٓخِرَةُ أَكۡبَرُ دَرَجَٰتٖ وَأَكۡبَرُ تَفۡضِيلٗا﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:18)",
+            ar: "مَّن كَانَ يُرِيدُ ٱلۡعَاجِلَةَ عَجَّلۡنَا لَهُۥ فِيهَا مَا نَشَآءُ لِمَن نُّرِيدُ ثُمَّ جَعَلۡنَا لَهُۥ جَهَنَّمَ يَصۡلَىٰهَا مَذۡمُومٗا مَّدۡحُورٗا",
+            en: "Whoever should desire the immediate - We hasten for him from it what We will to whom We intend. Then We have made for him Hell, which he will [enter to] burn, censured and banished.",
+            how: "Two verses before is the first of the two people: whoever wants the fleeting world, We hasten for him in it what We will.",
+            howAr: "وقبلها بآيتين الأوّلُ من الرجلين: ﴿مَّن كَانَ يُرِيدُ ٱلۡعَاجِلَةَ عَجَّلۡنَا لَهُۥ فِيهَا مَا نَشَآءُ لِمَن نُّرِيدُ﴾."
+          }
+        ],
+        ref: "Surah Al-Isra (17:20), read with 17:18-21",
+        refAr: "سورة الإسراء، الآية ٢٠، مع الآيات ١٨–٢١",
+        strength: "quran"
       }
     ]
   },

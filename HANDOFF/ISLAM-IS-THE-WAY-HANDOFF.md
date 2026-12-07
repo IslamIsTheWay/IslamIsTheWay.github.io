@@ -8282,7 +8282,13 @@ the home count 578 → 666, runs counted in full):**
     pointed at; Monday fill 7 December 2026, run by hand after the 17:30
     run stopped at 92% weekly; al-Bukhari 1410, 2736; Ibn Kathir from Ibn
     Abbas on 66:10 and 14:26, from Mujahid on 7:180. Return link added in
-    62:9). Home 786.
+    62:9). Home 786. A whole set cost under 1% of the weekly limit and
+    about 4% of the 5-hour one, so the task's stop thresholds were raised
+    (weekly 98, 5-hour 85).
+27. 16:36, 50:9, 16:16, 30:48, 39:5, 9:124, 17:20, 3:61 (all already
+    pointed at; Monday fill 7 December 2026; Muslim 2404 (edition 6220 —
+    only 'O Allah, these are my family' is quoted), al-Bukhari 4380).
+    Home 794.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
