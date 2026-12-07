@@ -3161,6 +3161,33 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:281), read with 2:280",
         refAr: "سورة البقرة، الآية ٢٨١، مع الآية ٢٨٠",
         strength: "quran"
+      },
+      {
+        n: 206,
+        ar: "وَإِذَا قِيلَ لَهُ ٱتَّقِ ٱللَّهَ أَخَذَتۡهُ ٱلۡعِزَّةُ بِٱلۡإِثۡمِۚ فَحَسۡبُهُۥ جَهَنَّمُۖ وَلَبِئۡسَ ٱلۡمِهَادُ",
+        why: "And when it is said to him: fear Allah, pride in sin takes hold of him. Sufficient for him is Hell, and how wretched a resting place. It is the last sign of the man described in the two verses before: pleasing words (2:204), and ruin once he turns away (2:205).\n\nThe test is how a person takes advice. Told to fear Allah, he does not reflect; he feels insulted, and pride pushes him further into the sin.\n\nThe next verse gives the opposite man: among the people is one who sells himself seeking the pleasure of Allah (2:207).",
+        whyAr: "﴿وَإِذَا قِيلَ لَهُ ٱتَّقِ ٱللَّهَ أَخَذَتۡهُ ٱلۡعِزَّةُ بِٱلۡإِثۡمِۚ فَحَسۡبُهُۥ جَهَنَّمُۖ وَلَبِئۡسَ ٱلۡمِهَادُ﴾. وهي آخرُ علامةٍ للرجل الموصوف في الآيتين قبلها: كلامٌ يعجبك، ثم فسادٌ إذا انصرف.\n\nفالامتحانُ هو كيف يتلقّى الإنسانُ النصيحة. يُنصح بتقوى ربّه فلا يراجع نفسه، بل يشعر بالإهانة، ويدفعه كبرُه إلى مزيدٍ من الذنب.\n\nوالآيةُ التالية تذكر الرجلَ المقابل: ﴿وَمِنَ ٱلنَّاسِ مَن يَشۡرِي نَفۡسَهُ ٱبۡتِغَآءَ مَرۡضَاتِ ٱللَّهِۚ﴾.",
+        plain: "The last sign of the man of 2:204-205: told to fear Allah, he does not reflect but feels insulted, and pride pushes him deeper into sin. The test of a person is how he takes advice. The next verse gives the opposite: one who sells himself seeking Allah's pleasure (2:207).",
+        plainAr: "آخرُ علامةٍ لذلك الرجل: يُنصح بتقوى الله فلا يراجع نفسه، بل يشعر بالإهانة، فيدفعه كبرُه إلى مزيدٍ من الذنب. فامتحانُ الإنسان في تلقّيه النصيحة. والآيةُ التالية تذكر من يبيع نفسه طلبًا لرضا الله.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:205)",
+            ar: "وَإِذَا تَوَلَّىٰ سَعَىٰ فِي ٱلۡأَرۡضِ لِيُفۡسِدَ فِيهَا وَيُهۡلِكَ ٱلۡحَرۡثَ وَٱلنَّسۡلَۚ وَٱللَّهُ لَا يُحِبُّ ٱلۡفَسَادَ",
+            en: "And when he goes away, he strives throughout the land to cause corruption therein and destroy crops and animals. And Allah does not like corruption.",
+            how: "The verse before: when he turns away, he strives in the land to cause corruption.",
+            howAr: "والآيةُ التي قبلها: ﴿وَإِذَا تَوَلَّىٰ سَعَىٰ فِي ٱلۡأَرۡضِ لِيُفۡسِدَ فِيهَا﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:207)",
+            ar: "وَمِنَ ٱلنَّاسِ مَن يَشۡرِي نَفۡسَهُ ٱبۡتِغَآءَ مَرۡضَاتِ ٱللَّهِۚ وَٱللَّهُ رَءُوفُۢ بِٱلۡعِبَادِ",
+            en: "And of the people is he who sells himself, seeking means to the approval of Allah. And Allah is kind to [His] servants.",
+            how: "The next verse gives the opposite man: one who sells himself seeking the pleasure of Allah.",
+            howAr: "والآيةُ التالية تذكر الرجلَ المقابل: ﴿وَمِنَ ٱلنَّاسِ مَن يَشۡرِي نَفۡسَهُ ٱبۡتِغَآءَ مَرۡضَاتِ ٱللَّهِۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:206), read with 2:204-207",
+        refAr: "سورة البقرة، الآية ٢٠٦، مع الآيات ٢٠٤–٢٠٧",
+        strength: "quran"
       }
     ]
   },
@@ -6180,6 +6207,26 @@ const TADABBUR = {
         ref: "Surah Al-Qasas (28:82), read with 28:79-83",
         refAr: "سورة القصص، الآية ٨٢، مع الآيات ٧٩–٨٣",
         strength: "quran"
+      },
+      {
+        n: 58,
+        ar: "وَكَمۡ أَهۡلَكۡنَا مِن قَرۡيَةِۭ بَطِرَتۡ مَعِيشَتَهَاۖ فَتِلۡكَ مَسَٰكِنُهُمۡ لَمۡ تُسۡكَن مِّنۢ بَعۡدِهِمۡ إِلَّا قَلِيلٗاۖ وَكُنَّا نَحۡنُ ٱلۡوَٰرِثِينَ",
+        why: "And how many a town have We destroyed that was ungrateful for its livelihood! Those are their dwellings, not inhabited after them except a little; and it is We who were the inheritors.\n\nIt answers the people of Makkah who feared that faith would cost them their safety and trade (28:57). The verse points to towns that had plenty and lost everything — not for following guidance, but for ingratitude.\n\nThe empty dwellings are the evidence: the danger was never in faith, but in being ungrateful for what one has.",
+        whyAr: "﴿وَكَمۡ أَهۡلَكۡنَا مِن قَرۡيَةِۭ بَطِرَتۡ مَعِيشَتَهَاۖ فَتِلۡكَ مَسَٰكِنُهُمۡ لَمۡ تُسۡكَن مِّنۢ بَعۡدِهِمۡ إِلَّا قَلِيلٗاۖ وَكُنَّا نَحۡنُ ٱلۡوَٰرِثِينَ﴾.\n\nوهي جوابٌ لأهل مكّة الذين خافوا أن يذهب الإيمانُ بأمنهم وتجارتهم. فالآيةُ تشير إلى قرى كانت في سعة ثم فقدت كلَّ شيء، لا لأنّها اتّبعت الهدى، بل لأنّها جحدت النعمة.\n\nوالمساكنُ الخالية هي الدليل: فالخطرُ لم يكن في الإيمان، بل في جحود ما عندك.",
+        plain: "It answers those in Makkah who feared that faith would cost them safety and trade (28:57): look at towns that had plenty and lost everything — not for following guidance, but for ingratitude. The empty dwellings are the evidence: the danger was never in faith, but in being ungrateful.",
+        plainAr: "جوابٌ لمن خافوا في مكّة أن يذهب الإيمانُ بأمنهم وتجارتهم: انظروا إلى قرى كانت في سعة ثم فقدت كلَّ شيء، لا لاتّباع الهدى، بل لجحود النعمة. فالمساكنُ الخالية دليلٌ على أنّ الخطر في الجحود لا في الإيمان.",
+        links: [
+          {
+            ref: "Surah Al-Qasas (28:57)",
+            ar: "وَقَالُوٓاْ إِن نَّتَّبِعِ ٱلۡهُدَىٰ مَعَكَ نُتَخَطَّفۡ مِنۡ أَرۡضِنَآۚ أَوَلَمۡ نُمَكِّن لَّهُمۡ حَرَمًا ءَامِنٗا يُجۡبَىٰٓ إِلَيۡهِ ثَمَرَٰتُ كُلِّ شَيۡءٖ رِّزۡقٗا مِّن لَّدُنَّا وَلَٰكِنَّ أَكۡثَرَهُمۡ لَا يَعۡلَمُونَ",
+            en: "And they say, \"If we were to follow the guidance with you, we would be swept from our land.\" Have we not established for them a safe sanctuary to which are brought the fruits of all things as provision from Us? But most of them do not know.",
+            how: "The verse before is the fear it answers: if we follow the guidance with you, we will be snatched from our land.",
+            howAr: "والآيةُ التي قبلها هي الخوفُ الذي تجيب عنه: ﴿إِن نَّتَّبِعِ ٱلۡهُدَىٰ مَعَكَ نُتَخَطَّفۡ مِنۡ أَرۡضِنَآۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Qasas (28:58), read with 28:57",
+        refAr: "سورة القصص، الآية ٥٨، مع الآية ٥٧",
+        strength: "quran"
       }
     ]
   },
@@ -6574,6 +6621,26 @@ const TADABBUR = {
         ],
         ref: "Surah Ar-Rum (30:50), read with 30:48",
         refAr: "سورة الروم، الآية ٥٠، مع الآية ٤٨",
+        strength: "quran"
+      },
+      {
+        n: 51,
+        ar: "وَلَئِنۡ أَرۡسَلۡنَا رِيحٗا فَرَأَوۡهُ مُصۡفَرّٗا لَّظَلُّواْ مِنۢ بَعۡدِهِۦ يَكۡفُرُونَ",
+        why: "And if We sent a wind and they saw their crops turned yellow, they would after that remain ungrateful. Two verses before, the rain brought joy to people who had been in despair (30:48-49), and the earth came back to life (30:50).\n\nNow the other side: the same people, if a harmful wind yellowed their crops, would turn to ingratitude. Their joy and their complaint both follow what they see, not what they know of Allah.\n\nThe verse describes a heart that thanks only when things go well.",
+        whyAr: "﴿وَلَئِنۡ أَرۡسَلۡنَا رِيحٗا فَرَأَوۡهُ مُصۡفَرّٗا لَّظَلُّواْ مِنۢ بَعۡدِهِۦ يَكۡفُرُونَ﴾. فقبل آيتين جاء المطرُ ففرح الناسُ بعد يأسهم، وعادت الأرضُ إلى الحياة.\n\nوالآن الجانبُ الآخر: الناسُ أنفسهم، لو أصابت ريحٌ زرعهم فاصفرّ، لانقلبوا إلى الجحود. ففرحُهم وشكواهم يتبعان ما يرون، لا ما يعرفون عن الله.\n\nفالآيةُ تصف قلبًا لا يشكر إلا حين تسير الأمورُ كما يحبّ.",
+        plain: "Two verses before, rain brought joy after despair and the earth came back to life (30:48-50). Now the other side: if a harmful wind yellowed their crops, the same people would turn ungrateful. Their joy and complaint both follow what they see, not what they know of Allah.",
+        plainAr: "قبل آيتين جاء المطرُ ففرحوا بعد اليأس وعادت الأرضُ حيّة. والآن الجانبُ الآخر: لو اصفرّ زرعُهم بريحٍ لانقلبوا إلى الجحود. ففرحُهم وشكواهم يتبعان ما يرون، لا ما يعرفون عن الله.",
+        links: [
+          {
+            ref: "Surah Ar-Rum (30:50)",
+            ar: "فَٱنظُرۡ إِلَىٰٓ ءَاثَٰرِ رَحۡمَتِ ٱللَّهِ كَيۡفَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَآۚ إِنَّ ذَٰلِكَ لَمُحۡيِ ٱلۡمَوۡتَىٰۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ",
+            en: "So observe the effects of the mercy of Allah - how He gives life to the earth after its lifelessness. Indeed, that [same one] will give life to the dead, and He is over all things competent.",
+            how: "The verse before: look at the effects of Allah's mercy, how He gives life to the earth after its death.",
+            howAr: "والآيةُ التي قبلها: ﴿فَٱنظُرۡ إِلَىٰٓ ءَاثَٰرِ رَحۡمَتِ ٱللَّهِ كَيۡفَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَآۚ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rum (30:51), read with 30:48-50",
+        refAr: "سورة الروم، الآية ٥١، مع الآيات ٤٨–٥٠",
         strength: "quran"
       }
     ]
@@ -7762,6 +7829,26 @@ const TADABBUR = {
         ],
         ref: "Surah Al 'Imran (3:53), read with 3:52 and 3:54",
         refAr: "سورة آل عمران، الآية ٥٣، مع الآيتين ٥٢ و٥٤",
+        strength: "quran"
+      },
+      {
+        n: 182,
+        ar: "ذَٰلِكَ بِمَا قَدَّمَتۡ أَيۡدِيكُمۡ وَأَنَّ ٱللَّهَ لَيۡسَ بِظَلَّامٖ لِّلۡعَبِيدِ",
+        why: "That is for what your hands have put forth, and because Allah is not ever unjust to His servants. It follows the record of those who said 'Allah is poor, and we are rich' (3:181).\n\nThe punishment is tied to what their own hands did — not to anything they did not do. And the verse closes every door of complaint: Allah is never unjust to His servants.\n\nThe same sentence returns in Al-Anfal (8:51) and Al-Hajj (22:10): what a person meets is what he sent ahead.",
+        whyAr: "﴿ذَٰلِكَ بِمَا قَدَّمَتۡ أَيۡدِيكُمۡ وَأَنَّ ٱللَّهَ لَيۡسَ بِظَلَّامٖ لِّلۡعَبِيدِ﴾. وتأتي بعد تسجيل مقالة من وصفوا ربَّهم بالفقر.\n\nفالعقوبةُ مربوطةٌ بما فعلته أيديهم، لا بشيءٍ لم يفعلوه. والآيةُ تُغلق كلَّ بابٍ للشكوى: فالله لا يظلم عباده أبدًا.\n\nوالجملةُ نفسها تعود في الأنفال والحجّ: ما يلقاه الإنسانُ هو ما قدّمه.",
+        plain: "After the record of those who said 'Allah is poor' (3:181): the punishment is tied to what their own hands did, and nothing else; and Allah is never unjust to His servants. The same sentence returns in Al-Anfal (8:51) and Al-Hajj (22:10): what a person meets is what he sent ahead.",
+        plainAr: "بعد تسجيل مقالة من وصفوا ربَّهم بالفقر: العقوبةُ مربوطةٌ بما فعلته أيديهم لا بغيره، والله لا يظلم عباده أبدًا. والجملةُ نفسها تعود في الأنفال والحجّ: ما يلقاه الإنسانُ هو ما قدّمه.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:181)",
+            ar: "لَّقَدۡ سَمِعَ ٱللَّهُ قَوۡلَ ٱلَّذِينَ قَالُوٓاْ إِنَّ ٱللَّهَ فَقِيرٞ وَنَحۡنُ أَغۡنِيَآءُۘ سَنَكۡتُبُ مَا قَالُواْ وَقَتۡلَهُمُ ٱلۡأَنۢبِيَآءَ بِغَيۡرِ حَقّٖ وَنَقُولُ ذُوقُواْ عَذَابَ ٱلۡحَرِيقِ",
+            en: "Allah has certainly heard the statement of those [Jews] who said, \"Indeed, Allah is poor, while we are rich.\" We will record what they said and their killing of the prophets without right and will say, \"Taste the punishment of the Burning Fire.",
+            how: "The verse before is the saying recorded: Allah is poor, and we are rich.",
+            howAr: "والآيةُ التي قبلها هي القولُ المسجَّل: ﴿إِنَّ ٱللَّهَ فَقِيرٞ وَنَحۡنُ أَغۡنِيَآءُۘ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:182), read with 3:181, Al-Anfal (8:51) and Al-Hajj (22:10)",
+        refAr: "سورة آل عمران، الآية ١٨٢، مع الآية ١٨١ وسورة الأنفال ٥١ وسورة الحجّ ١٠",
         strength: "quran"
       }
     ]
@@ -17283,6 +17370,26 @@ const TADABBUR = {
         ref: "Surah Ghafir (40:46), read with 40:45; the punishment of the barzakh: Tafsir Ibn Kathir on 40:46",
         refAr: "سورة غافر، الآية ٤٦، مع الآية ٤٥؛ وعذابُ البرزخ: تفسير ابن كثير عند الآية ٤٦",
         strength: "tafsir"
+      },
+      {
+        n: 83,
+        ar: "فَلَمَّا جَآءَتۡهُمۡ رُسُلُهُم بِٱلۡبَيِّنَٰتِ فَرِحُواْ بِمَا عِندَهُم مِّنَ ٱلۡعِلۡمِ وَحَاقَ بِهِم مَّا كَانُواْ بِهِۦ يَسۡتَهۡزِءُونَ",
+        why: "And when their messengers came to them with clear proofs, they rejoiced in what they had of knowledge, and they were enveloped by what they used to ridicule. It gives the cause of the end described in the verse before: the strong nations whose strength did not avail them (40:82).\n\nTheir problem was not ignorance but satisfaction: they were pleased with the knowledge they already had, and saw no need for what the messengers brought.\n\nAnd the thing they mocked is what surrounded them in the end.",
+        whyAr: "﴿فَلَمَّا جَآءَتۡهُمۡ رُسُلُهُم بِٱلۡبَيِّنَٰتِ فَرِحُواْ بِمَا عِندَهُم مِّنَ ٱلۡعِلۡمِ وَحَاقَ بِهِم مَّا كَانُواْ بِهِۦ يَسۡتَهۡزِءُونَ﴾. فهي تذكر سببَ النهاية الموصوفة في الآية التي قبلها: أممٌ قويّة لم تنفعها قوّتها.\n\nفمشكلتُهم لم تكن الجهل، بل الاكتفاء: اكتفوا بمعارفهم واغترّوا بها، ولم يروا حاجةً إلى ما جاءت به الرسل.\n\nوالشيءُ الذي سخروا منه هو الذي أحاط بهم في النهاية.",
+        plain: "The cause of the end in the verse before (40:82): their problem was not ignorance but satisfaction. They were pleased with the knowledge they already had, and saw no need for what the messengers brought. And what they mocked is what surrounded them in the end.",
+        plainAr: "سببُ النهاية في الآية التي قبلها: لم تكن مشكلتُهم الجهل، بل الاكتفاء. اكتفوا بمعارفهم واغترّوا بها، ولم يروا حاجةً إلى ما جاءت به الرسل. والشيءُ الذي سخروا منه أحاط بهم في النهاية.",
+        links: [
+          {
+            ref: "Surah Ghafir (40:82)",
+            ar: "أَفَلَمۡ يَسِيرُواْ فِي ٱلۡأَرۡضِ فَيَنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبۡلِهِمۡۚ كَانُوٓاْ أَكۡثَرَ مِنۡهُمۡ وَأَشَدَّ قُوَّةٗ وَءَاثَارٗا فِي ٱلۡأَرۡضِ فَمَآ أَغۡنَىٰ عَنۡهُم مَّا كَانُواْ يَكۡسِبُونَ",
+            en: "Have they not traveled through the land and observed how was the end of those before them? They were more numerous than themselves and greater in strength and in impression on the land, but they were not availed by what they used to earn.",
+            how: "The verse before: they were more numerous and stronger, but what they earned did not avail them.",
+            howAr: "والآيةُ التي قبلها: ﴿فَمَآ أَغۡنَىٰ عَنۡهُم مَّا كَانُواْ يَكۡسِبُونَ﴾."
+          }
+        ],
+        ref: "Surah Ghafir (40:83), read with 40:82",
+        refAr: "سورة غافر، الآية ٨٣، مع الآية ٨٢",
+        strength: "quran"
       }
     ]
   },
@@ -19298,6 +19405,26 @@ const TADABBUR = {
         ref: "Surah Ibrahim (14:42), read with 14:43-44",
         refAr: "سورة إبراهيم، الآية ٤٢، مع الآيتين ٤٣ و٤٤",
         strength: "quran"
+      },
+      {
+        n: 43,
+        ar: "مُهۡطِعِينَ مُقۡنِعِي رُءُوسِهِمۡ لَا يَرۡتَدُّ إِلَيۡهِمۡ طَرۡفُهُمۡۖ وَأَفۡـِٔدَتُهُمۡ هَوَآءٞ",
+        why: "Racing ahead, their heads raised up, their gaze not returning to them, and their hearts empty. It describes the Day of 14:42, for which Allah delays the wrongdoers: a Day when eyes will stare in horror.\n\nFour images: hurrying forward, heads lifted, eyes that cannot blink, and hearts emptied by fear. The wrongdoer who seemed so secure in this world is shown at his most helpless.\n\nThe verse answers the oppressed person's question from the other end: the delay is real, and so is this Day.",
+        whyAr: "﴿مُهۡطِعِينَ مُقۡنِعِي رُءُوسِهِمۡ لَا يَرۡتَدُّ إِلَيۡهِمۡ طَرۡفُهُمۡۖ وَأَفۡـِٔدَتُهُمۡ هَوَآءٞ﴾. وهي تصف اليومَ الذي يُؤخَّر له الظالمون: ﴿إِنَّمَا يُؤَخِّرُهُمۡ لِيَوۡمٖ تَشۡخَصُ فِيهِ ٱلۡأَبۡصَٰرُ﴾.\n\nأربعُ صور: إسراعٌ إلى الأمام، ورؤوسٌ مرفوعة، وعيونٌ لا تطرف، وقلوبٌ أفرغها الخوف. فالظالمُ الذي بدا آمنًا في الدنيا يُعرض في أشدّ عجزه.\n\nوالآيةُ تجيب عن سؤال المظلوم من الطرف الآخر: التأخيرُ حقيقيّ، وهذا اليومُ حقيقيّ أيضًا.",
+        plain: "It describes the Day the wrongdoers are delayed for (14:42) in four images: rushing forward, heads lifted, eyes that cannot blink, and hearts emptied by fear. The one who seemed so secure is shown at his most helpless. The delay is real — and so is this Day.",
+        plainAr: "تصف اليومَ الذي يُؤخَّر له الظالمون بأربع صور: إسراعٌ، ورؤوسٌ مرفوعة، وعيونٌ لا تطرف، وقلوبٌ أفرغها الخوف. فمن بدا آمنًا يُعرض في أشدّ عجزه. فالتأخيرُ حقيقيّ، وهذا اليومُ حقيقيّ أيضًا.",
+        links: [
+          {
+            ref: "Surah Ibrahim (14:42)",
+            ar: "وَلَا تَحۡسَبَنَّ ٱللَّهَ غَٰفِلًا عَمَّا يَعۡمَلُ ٱلظَّٰلِمُونَۚ إِنَّمَا يُؤَخِّرُهُمۡ لِيَوۡمٖ تَشۡخَصُ فِيهِ ٱلۡأَبۡصَٰرُ",
+            en: "And never think that Allah is unaware of what the wrongdoers do. He only delays them for a Day when eyes will stare [in horror].",
+            how: "The verse before: He only delays them for a Day when eyes will stare in horror.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّمَا يُؤَخِّرُهُمۡ لِيَوۡمٖ تَشۡخَصُ فِيهِ ٱلۡأَبۡصَٰرُ﴾."
+          }
+        ],
+        ref: "Surah Ibrahim (14:43), read with 14:42",
+        refAr: "سورة إبراهيم، الآية ٤٣، مع الآية ٤٢",
+        strength: "quran"
       }
     ]
   },
@@ -19542,6 +19669,26 @@ const TADABBUR = {
         ref: "Surah Al-Hijr (15:87), read with 15:88; al-Fatihah is the seven oft-repeated: Sahih al-Bukhari 4474, from Abu Sa'id ibn al-Mu'alla",
         refAr: "سورة الحجر، الآية ٨٧، مع الآية ٨٨؛ والفاتحةُ هي السبع المثاني: صحيح البخاري ٤٤٧٤، عن أبي سعيد بن المعلّى رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 86,
+        ar: "إِنَّ رَبَّكَ هُوَ ٱلۡخَلَّٰقُ ٱلۡعَلِيمُ",
+        why: "Indeed, your Lord — He is the Creator, the All-Knowing. It comes after the command: so overlook their faults with gracious forgiveness (15:85). The One who created them knows them, and their account is with Him.\n\nThe name al-Khallaq is a strong form: the One who creates again and again. And al-'Alim: who knows all that He created.\n\nThe next verse names what He gave the Prophet ﷺ: seven of the oft-repeated, and the Great Quran (15:87).",
+        whyAr: "﴿إِنَّ رَبَّكَ هُوَ ٱلۡخَلَّٰقُ ٱلۡعَلِيمُ﴾. وتأتي بعد الأمر: ﴿فَٱصۡفَحِ ٱلصَّفۡحَ ٱلۡجَمِيلَ﴾. فالذي خلقهم يعلمهم، وحسابُهم عنده.\n\nواسمُ الخلّاق صيغةُ مبالغة: الذي يخلق مرّةً بعد مرّة. والعليم: الذي يعلم كلَّ ما خلق.\n\nوالآيةُ التالية تذكر ما أعطاه النبيَّ ﷺ: ﴿وَلَقَدۡ ءَاتَيۡنَٰكَ سَبۡعٗا مِّنَ ٱلۡمَثَانِي وَٱلۡقُرۡءَانَ ٱلۡعَظِيمَ﴾.",
+        plain: "After the command to overlook with gracious forgiveness (15:85): the One who created them knows them, and their account is with Him. Al-Khallaq is a strong form — the One who creates again and again — and al-'Alim knows all He created. The next verse names what He gave the Prophet ﷺ (15:87).",
+        plainAr: "بعد الأمر بالصفح الجميل: الذي خلقهم يعلمهم، وحسابُهم عنده. والخلّاقُ صيغةُ مبالغة: الذي يخلق مرّةً بعد مرّة، والعليمُ يعلم كلَّ ما خلق. والآيةُ التالية تذكر ما أعطاه النبيَّ ﷺ.",
+        links: [
+          {
+            ref: "Surah Al-Hijr (15:87)",
+            ar: "وَلَقَدۡ ءَاتَيۡنَٰكَ سَبۡعٗا مِّنَ ٱلۡمَثَانِي وَٱلۡقُرۡءَانَ ٱلۡعَظِيمَ",
+            en: "And We have certainly given you, [O Muhammad], seven of the often repeated [verses] and the great Qur'an.",
+            how: "The next verse names what He gave the Prophet ﷺ: seven of the oft-repeated, and the Great Quran.",
+            howAr: "والآيةُ التالية تذكر ما أعطاه النبيَّ ﷺ: ﴿وَلَقَدۡ ءَاتَيۡنَٰكَ سَبۡعٗا مِّنَ ٱلۡمَثَانِي وَٱلۡقُرۡءَانَ ٱلۡعَظِيمَ﴾."
+          }
+        ],
+        ref: "Surah Al-Hijr (15:86), read with 15:85 and 15:87",
+        refAr: "سورة الحجر، الآية ٨٦، مع الآيتين ٨٥ و٨٧",
+        strength: "quran"
       }
     ]
   },
@@ -19922,6 +20069,26 @@ const TADABBUR = {
         ],
         ref: "Surah An-Nahl (16:37), read with 16:36 and Al-Qasas (28:56)",
         refAr: "سورة النحل، الآية ٣٧، مع الآية ٣٦ وسورة القصص ٥٦",
+        strength: "quran"
+      },
+      {
+        n: 15,
+        ar: "وَأَلۡقَىٰ فِي ٱلۡأَرۡضِ رَوَٰسِيَ أَن تَمِيدَ بِكُمۡ وَأَنۡهَٰرٗا وَسُبُلٗا لَّعَلَّكُمۡ تَهۡتَدُونَ",
+        why: "And He has cast into the earth firm mountains, lest it shift with you, and rivers and roads, that you may be guided. It is part of An-Nahl's long list of favours.\n\nThree things for the traveller: mountains that steady the ground, rivers that carry water and mark the land, and roads to follow. And the purpose is given: that you may be guided — on the road, and beyond it.\n\nThe next verse adds landmarks by day and the stars by night (16:16).",
+        whyAr: "﴿وَأَلۡقَىٰ فِي ٱلۡأَرۡضِ رَوَٰسِيَ أَن تَمِيدَ بِكُمۡ وَأَنۡهَٰرٗا وَسُبُلٗا لَّعَلَّكُمۡ تَهۡتَدُونَ﴾. وهي جزءٌ من قائمة النعم الطويلة في النحل.\n\nثلاثةُ أشياء للمسافر: جبالٌ تثبّت الأرض، وأنهارٌ تحمل الماء وتعلّم الطريق، ودروبٌ تُسلك. والغايةُ مذكورة: لعلّكم تهتدون، في الطريق وفيما وراءه.\n\nوالآيةُ التالية تضيف علاماتِ النهار ونجومَ الليل: ﴿وَعَلَٰمَٰتٖۚ وَبِٱلنَّجۡمِ هُمۡ يَهۡتَدُونَ﴾.",
+        plain: "Part of An-Nahl's long list of favours: mountains that steady the ground, rivers that carry water and mark the land, and roads to follow — 'that you may be guided', on the road and beyond it. The next verse adds landmarks by day and the stars by night (16:16).",
+        plainAr: "جزءٌ من قائمة النعم الطويلة في النحل: جبالٌ تثبّت الأرض، وأنهارٌ تحمل الماء وتعلّم الطريق، ودروبٌ تُسلك، والغايةُ الهداية في الطريق وفيما وراءه. والآيةُ التالية تضيف علاماتِ النهار ونجومَ الليل.",
+        links: [
+          {
+            ref: "Surah An-Nahl (16:16)",
+            ar: "وَعَلَٰمَٰتٖۚ وَبِٱلنَّجۡمِ هُمۡ يَهۡتَدُونَ",
+            en: "And landmarks. And by the stars they are [also] guided.",
+            how: "The next verse adds landmarks by day and the stars by night: by the stars they are guided.",
+            howAr: "والآيةُ التالية تضيف علاماتِ النهار ونجومَ الليل: ﴿وَعَلَٰمَٰتٖۚ وَبِٱلنَّجۡمِ هُمۡ يَهۡتَدُونَ﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:15), read with 16:16",
+        refAr: "سورة النحل، الآية ١٥، مع الآية ١٦",
         strength: "quran"
       }
     ]

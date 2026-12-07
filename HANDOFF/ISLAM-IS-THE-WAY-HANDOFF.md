@@ -8337,8 +8337,10 @@ the home count 578 → 666, runs counted in full):**
     Return link added in 2:168). Home 898.
 41. 2:281, 3:53, 9:41, 7:28, 8:20, 17:19, 72:21, 23:104 (all already
     pointed at; Monday fill 7 December 2026; Quran only). Home 906.
-    That run (sets 26–41 and Good character) went from 92% to about 97%
+    That run (sets 26–42 and Good character) went from 92% to about 97%
     weekly: one set costs roughly half a percent.
+42. 2:206, 3:182, 28:58, 30:51, 40:83, 14:43, 15:86, 16:15 (all already
+    pointed at; Monday fill 7 December 2026; Quran only). Home 914.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
