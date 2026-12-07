@@ -8314,6 +8314,10 @@ the home count 578 → 666, runs counted in full):**
 34. 71:19, 8:3, 31:5, 28:57, 9:39, 43:31, 40:45, 9:52 (all already
     pointed at; Monday fill 7 December 2026; Quran only. Return links
     added in 8:2, 9:51). Home 850.
+35. 6:124, 40:82, 7:30, 21:58, 16:81, 55:43, 80:13, 81:19 (all already
+    pointed at; Monday fill 7 December 2026; 81:19 cites Ibn Kathir on
+    who the 'noble messenger' is — Jibril there, Muhammad ﷺ in 69:40.
+    A link to a run entry uses L(69, 38, …, 40)). Home 858.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

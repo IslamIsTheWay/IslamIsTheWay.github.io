@@ -4129,6 +4129,33 @@ const TADABBUR = {
         ref: "Surah Al-Anbiya (21:32), read with 21:30-33 and Al-Baqarah (2:22)",
         refAr: "سورة الأنبياء، الآية ٣٢، مع الآيات ٣٠–٣٣ وسورة البقرة ٢٢",
         strength: "quran"
+      },
+      {
+        n: 58,
+        ar: "فَجَعَلَهُمۡ جُذَٰذًا إِلَّا كَبِيرٗا لَّهُمۡ لَعَلَّهُمۡ إِلَيۡهِ يَرۡجِعُونَ",
+        why: "So he broke them into pieces, except the largest of them, so that they might return to it. Ibrahim had told his people: by Allah, I will surely plan against your idols after you have turned your backs (21:57).\n\nHe left the largest idol standing on purpose. When they asked who had done this, he said: rather, this largest of them did it — so ask them, if they can speak (21:63). The broken idols and the silent one were the argument.\n\nIbrahim's prayer in Surah Ibrahim shows what moved him: keep me and my sons away from worshipping idols (14:35).",
+        whyAr: "﴿فَجَعَلَهُمۡ جُذَٰذًا إِلَّا كَبِيرٗا لَّهُمۡ لَعَلَّهُمۡ إِلَيۡهِ يَرۡجِعُونَ﴾. وكان إبراهيمُ قد قال لقومه: ﴿وَتَٱللَّهِ لَأَكِيدَنَّ أَصۡنَٰمَكُم بَعۡدَ أَن تُوَلُّواْ مُدۡبِرِينَ﴾.\n\nترك أكبرَ الأصنام قائمًا عن قصد. وحين سألوه عن الفاعل قال: ﴿بَلۡ فَعَلَهُۥ كَبِيرُهُمۡ هَٰذَا فَسۡـَٔلُوهُمۡ إِن كَانُواْ يَنطِقُونَ﴾. فالأصنامُ المكسورة والصنمُ الصامت كانت هي الحجّة.\n\nودعاءُ إبراهيم في سورة إبراهيم يُريك ما كان يحرّكه: ﴿وَٱجۡنُبۡنِي وَبَنِيَّ أَن نَّعۡبُدَ ٱلۡأَصۡنَامَ﴾.",
+        plain: "Ibrahim broke the idols and left the largest standing on purpose. When asked, he said: the largest did it — ask them, if they can speak (21:63). The broken idols and the silent one were the argument. His prayer shows what moved him: keep me and my sons from worshipping idols (14:35).",
+        plainAr: "كسر إبراهيمُ الأصنام وترك أكبرها قائمًا عن قصد. وحين سألوه أحالهم على الصنم الكبير، وطلب أن يسألوا الأصنامَ إن كانت تتكلّم. فالأصنامُ المكسورة والصنمُ الصامت كانت هي الحجّة. ودعاؤه يُريك ما كان يحرّكه.",
+        links: [
+          {
+            ref: "Surah Ibrahim (14:35)",
+            ar: "وَإِذۡ قَالَ إِبۡرَٰهِيمُ رَبِّ ٱجۡعَلۡ هَٰذَا ٱلۡبَلَدَ ءَامِنٗا وَٱجۡنُبۡنِي وَبَنِيَّ أَن نَّعۡبُدَ ٱلۡأَصۡنَامَ",
+            en: "And [mention, O Muhammad], when Abraham said, \"My Lord, make this city [Makkah] secure and keep me and my sons away from worshipping idols.",
+            how: "Ibrahim's prayer shows what moved him: keep me and my sons away from worshipping idols.",
+            howAr: "ودعاءُ إبراهيم يُريك ما كان يحرّكه: ﴿وَٱجۡنُبۡنِي وَبَنِيَّ أَن نَّعۡبُدَ ٱلۡأَصۡنَامَ﴾."
+          },
+          {
+            ref: "Surah Al-Anbiya (21:57)",
+            ar: "وَتَٱللَّهِ لَأَكِيدَنَّ أَصۡنَٰمَكُم بَعۡدَ أَن تُوَلُّواْ مُدۡبِرِينَ",
+            en: "And [I swear] by Allah, I will surely plan against your idols after you have turned and gone away.\"",
+            how: "The verse before is his promise: by Allah, I will surely plan against your idols.",
+            howAr: "والآيةُ التي قبلها وعدُه: ﴿وَتَٱللَّهِ لَأَكِيدَنَّ أَصۡنَٰمَكُم﴾."
+          }
+        ],
+        ref: "Surah Al-Anbiya (21:58), read with 21:57-63 and Ibrahim (14:35)",
+        refAr: "سورة الأنبياء، الآية ٥٨، مع الآيات ٥٧–٦٣ وسورة إبراهيم ٣٥",
+        strength: "quran"
       }
     ]
   },
@@ -8891,6 +8918,33 @@ const TADABBUR = {
         ref: "Surah Al-An'am (6:101), read with Al-Ikhlas (112:3); 'the son of Adam insulted Me': Sahih al-Bukhari 4974, from Abu Hurayrah",
         refAr: "سورة الأنعام، الآية ١٠١، مع سورة الإخلاص ٣؛ وشتمني ابنُ آدم: صحيح البخاري ٤٩٧٤، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 124,
+        ar: "وَإِذَا جَآءَتۡهُمۡ ءَايَةٞ قَالُواْ لَن نُّؤۡمِنَ حَتَّىٰ نُؤۡتَىٰ مِثۡلَ مَآ أُوتِيَ رُسُلُ ٱللَّهِۘ ٱللَّهُ أَعۡلَمُ حَيۡثُ يَجۡعَلُ رِسَالَتَهُۥۗ سَيُصِيبُ ٱلَّذِينَ أَجۡرَمُواْ صَغَارٌ عِندَ ٱللَّهِ وَعَذَابٞ شَدِيدُۢ بِمَا كَانُواْ يَمۡكُرُونَ",
+        why: "And when a sign comes to them, they say: we will never believe until we are given the like of what the messengers of Allah were given. Allah knows best where to place His message. Those who committed crimes will be struck with humiliation before Allah, and a severe punishment for what they used to plot.\n\nTheir demand was really pride: they wanted to be messengers themselves before they would follow one. The reply is short: the choice of messenger is Allah's, and He knows best where His message belongs.\n\nAz-Zukhruf shows the same pride from another side: why was this Quran not sent down to a great man from the two towns? (43:31) — and the answer: is it they who distribute the mercy of your Lord? (43:32).",
+        whyAr: "﴿وَإِذَا جَآءَتۡهُمۡ ءَايَةٞ قَالُواْ لَن نُّؤۡمِنَ حَتَّىٰ نُؤۡتَىٰ مِثۡلَ مَآ أُوتِيَ رُسُلُ ٱللَّهِۘ ٱللَّهُ أَعۡلَمُ حَيۡثُ يَجۡعَلُ رِسَالَتَهُۥۗ سَيُصِيبُ ٱلَّذِينَ أَجۡرَمُواْ صَغَارٌ عِندَ ٱللَّهِ وَعَذَابٞ شَدِيدُۢ بِمَا كَانُواْ يَمۡكُرُونَ﴾.\n\nفطلبُهم كان كبرًا في حقيقته: أرادوا أن يكونوا هم رسلًا قبل أن يتّبعوا رسولًا. والردُّ قصير: اختيارُ الرسول لله، وهو أعلمُ بموضع رسالته.\n\nوالزخرفُ تُريك الكبرَ نفسه من جهةٍ أخرى: ﴿لَوۡلَا نُزِّلَ هَٰذَا ٱلۡقُرۡءَانُ عَلَىٰ رَجُلٖ مِّنَ ٱلۡقَرۡيَتَيۡنِ عَظِيمٍ﴾، والجواب: ﴿أَهُمۡ يَقۡسِمُونَ رَحۡمَتَ رَبِّكَۚ﴾.",
+        plain: "Their demand was pride: they wanted to be given what the messengers were given before they would follow one. The reply: Allah knows best where to place His message. Az-Zukhruf shows the same pride — why not a great man from the two towns? (43:31) — and the same answer (43:32).",
+        plainAr: "كان طلبُهم كبرًا: أرادوا أن يُعطَوا مثلَ ما أُعطي الرسل قبل أن يتّبعوا رسولًا. والردّ: الله أعلم بموضع رسالته. والزخرفُ تُريك الكبرَ نفسه، حين أرادوها لرجلٍ عظيم من القريتين، والجوابَ نفسه.",
+        links: [
+          {
+            ref: "Surah Az-Zukhruf (43:32)",
+            ar: "أَهُمۡ يَقۡسِمُونَ رَحۡمَتَ رَبِّكَۚ نَحۡنُ قَسَمۡنَا بَيۡنَهُم مَّعِيشَتَهُمۡ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۚ وَرَفَعۡنَا بَعۡضَهُمۡ فَوۡقَ بَعۡضٖ دَرَجَٰتٖ لِّيَتَّخِذَ بَعۡضُهُم بَعۡضٗا سُخۡرِيّٗاۗ وَرَحۡمَتُ رَبِّكَ خَيۡرٞ مِّمَّا يَجۡمَعُونَ",
+            en: "Do they distribute the mercy of your Lord? It is We who have apportioned among them their livelihood in the life of this world and have raised some of them above others in degrees [of rank] that they may make use of one another for service. But the mercy of your Lord is better than whatever they accumulate.",
+            how: "Az-Zukhruf gives the same answer: is it they who distribute the mercy of your Lord?",
+            howAr: "والزخرفُ تذكر الجوابَ نفسه: ﴿أَهُمۡ يَقۡسِمُونَ رَحۡمَتَ رَبِّكَۚ﴾."
+          },
+          {
+            ref: "Surah Az-Zukhruf (43:31)",
+            ar: "وَقَالُواْ لَوۡلَا نُزِّلَ هَٰذَا ٱلۡقُرۡءَانُ عَلَىٰ رَجُلٖ مِّنَ ٱلۡقَرۡيَتَيۡنِ عَظِيمٍ",
+            en: "And they said, \"Why was this Qur'an not sent down upon a great man from [one of] the two cities?\"",
+            how: "Az-Zukhruf shows the same pride: why was this Quran not sent down to a great man from the two towns?",
+            howAr: "والزخرفُ تُريك الكبرَ نفسه: ﴿لَوۡلَا نُزِّلَ هَٰذَا ٱلۡقُرۡءَانُ عَلَىٰ رَجُلٖ مِّنَ ٱلۡقَرۡيَتَيۡنِ عَظِيمٍ﴾."
+          }
+        ],
+        ref: "Surah Al-An'am (6:124), read with Az-Zukhruf (43:31-32)",
+        refAr: "سورة الأنعام، الآية ١٢٤، مع سورة الزخرف ٣١–٣٢",
+        strength: "quran"
       }
     ]
   },
@@ -9780,6 +9834,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-A'raf (7:187), read with 7:188 and Luqman (31:34)",
         refAr: "سورة الأعراف، الآية ١٨٧، مع الآية ١٨٨ وسورة لقمان ٣٤",
+        strength: "quran"
+      },
+      {
+        n: 30,
+        ar: "فَرِيقًا هَدَىٰ وَفَرِيقًا حَقَّ عَلَيۡهِمُ ٱلضَّلَٰلَةُۚ إِنَّهُمُ ٱتَّخَذُواْ ٱلشَّيَٰطِينَ أَوۡلِيَآءَ مِن دُونِ ٱللَّهِ وَيَحۡسَبُونَ أَنَّهُم مُّهۡتَدُونَ",
+        why: "A group He guided, and a group deserved to be astray. Indeed, they took the devils as allies instead of Allah, and they think they are rightly guided. The verse divides people into two, and gives the reason for the second group: they chose their allies.\n\nThe saddest words are the last: they think they are guided. Az-Zukhruf explains how that happens: whoever turns away from the remembrance of the Most Merciful, a devil is assigned to him as a companion (43:36), and they think they are rightly guided (43:37).\n\nAl-Kahf gives the same picture of those who lose most: their effort is lost while they think they are doing well (18:104).",
+        whyAr: "﴿فَرِيقًا هَدَىٰ وَفَرِيقًا حَقَّ عَلَيۡهِمُ ٱلضَّلَٰلَةُۚ إِنَّهُمُ ٱتَّخَذُواْ ٱلشَّيَٰطِينَ أَوۡلِيَآءَ مِن دُونِ ٱللَّهِ وَيَحۡسَبُونَ أَنَّهُم مُّهۡتَدُونَ﴾. فالآيةُ تقسم الناسَ قسمين، وتذكر سببَ الثاني: هم الذين اختاروا أولياءهم.\n\nوأشدُّ الكلمات حزنًا آخرُها: يظنّون أنّهم على هدى. والزخرفُ تشرح كيف يحدث ذلك: ﴿وَمَن يَعۡشُ عَن ذِكۡرِ ٱلرَّحۡمَٰنِ نُقَيِّضۡ لَهُۥ شَيۡطَٰنٗا فَهُوَ لَهُۥ قَرِينٞ﴾، ثم: ﴿وَيَحۡسَبُونَ أَنَّهُم مُّهۡتَدُونَ﴾.\n\nوالكهفُ ترسم الصورةَ نفسها لأخسر الناس: ﴿وَهُمۡ يَحۡسَبُونَ أَنَّهُمۡ يُحۡسِنُونَ صُنۡعًا﴾.",
+        plain: "People are divided into two, and the second group chose its own allies: the devils instead of Allah. The saddest words are the last — they think they are guided. Az-Zukhruf explains how it happens (43:36-37), and Al-Kahf gives the same picture (18:104).",
+        plainAr: "ينقسم الناسُ قسمين، والقسمُ الثاني اختار أولياءه: الشياطينَ بدل الله. وأشدُّ الكلمات حزنًا آخرُها: يظنّون أنّهم على هدى. والزخرفُ تشرح كيف يحدث ذلك، والكهفُ ترسم الصورةَ نفسها.",
+        links: [
+          {
+            ref: "Surah Az-Zukhruf (43:36)",
+            ar: "وَمَن يَعۡشُ عَن ذِكۡرِ ٱلرَّحۡمَٰنِ نُقَيِّضۡ لَهُۥ شَيۡطَٰنٗا فَهُوَ لَهُۥ قَرِينٞ",
+            en: "And whoever is blinded from remembrance of the Most Merciful - We appoint for him a devil, and he is to him a companion.",
+            how: "Az-Zukhruf explains how it happens: whoever turns away from the remembrance of the Most Merciful, a devil becomes his companion.",
+            howAr: "والزخرفُ تشرح كيف يحدث ذلك: ﴿وَمَن يَعۡشُ عَن ذِكۡرِ ٱلرَّحۡمَٰنِ نُقَيِّضۡ لَهُۥ شَيۡطَٰنٗا فَهُوَ لَهُۥ قَرِينٞ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:29)",
+            ar: "قُلۡ أَمَرَ رَبِّي بِٱلۡقِسۡطِۖ وَأَقِيمُواْ وُجُوهَكُمۡ عِندَ كُلِّ مَسۡجِدٖ وَٱدۡعُوهُ مُخۡلِصِينَ لَهُ ٱلدِّينَۚ كَمَا بَدَأَكُمۡ تَعُودُونَ",
+            en: "Say, [O Muhammad], \"My Lord has ordered justice and that you maintain yourselves [in worship of Him] at every place [or time] of prostration, and invoke Him, sincere to Him in religion.\" Just as He originated you, you will return [to life] -",
+            how: "The verse before gives the command they left: call upon Him, sincere to Him in religion.",
+            howAr: "والآيةُ التي قبلها تذكر الأمرَ الذي تركوه: ﴿وَٱدۡعُوهُ مُخۡلِصِينَ لَهُ ٱلدِّينَۚ﴾."
+          }
+        ],
+        ref: "Surah Al-A'raf (7:30), read with Az-Zukhruf (43:36-37) and Al-Kahf (18:104)",
+        refAr: "سورة الأعراف، الآية ٣٠، مع سورة الزخرف ٣٦–٣٧ وسورة الكهف ١٠٤",
         strength: "quran"
       }
     ]
@@ -11176,6 +11257,33 @@ const TADABBUR = {
         ],
         ref: "Surah Ar-Rahman (55:3), read with 55:1-4 and Al-Baqarah (2:31)",
         refAr: "سورة الرحمن، الآية ٣، مع الآيات ١–٤ وسورة البقرة ٣١",
+        strength: "quran"
+      },
+      {
+        n: 43,
+        ar: "هَٰذِهِۦ جَهَنَّمُ ٱلَّتِي يُكَذِّبُ بِهَا ٱلۡمُجۡرِمُونَ",
+        why: "This is Hell, which the criminals deny. The verse speaks as if Hell is already in front of them: 'this'. What they denied in this world is now pointed at.\n\nThe next verse describes them: they will go around between it and scalding water (55:44). And then the refrain comes again: so which of the favours of your Lord would you deny? (55:45).\n\nThe refrain that runs through the surah is the same one that first follows the creation of the earth and its fruits (55:13). The surah keeps asking it — through blessings and through warnings.",
+        whyAr: "﴿هَٰذِهِۦ جَهَنَّمُ ٱلَّتِي يُكَذِّبُ بِهَا ٱلۡمُجۡرِمُونَ﴾. فالآيةُ تتكلّم كأنّ جهنّم أمامهم الآن: هذه. فما أنكروه في الدنيا صار يُشار إليه.\n\nوالآيةُ التالية تصفهم: ﴿يَطُوفُونَ بَيۡنَهَا وَبَيۡنَ حَمِيمٍ ءَانٖ﴾. ثم يعود السؤالُ المتكرّر في السورة.\n\nوهو السؤالُ نفسه الذي جاء أوّلَ مرّة بعد ذكر الأرض وثمارها: ﴿فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ﴾. فالسورةُ تظلّ تسأله، في النعم وفي الإنذار.",
+        plain: "'This is Hell' — what they denied in this world is now pointed at in front of them. They go around between it and scalding water (55:44), and then the surah's refrain comes again (55:45): the same question first asked after the earth and its fruits (55:13), asked through blessings and through warnings alike.",
+        plainAr: "هذه جهنّم: فما أنكروه في الدنيا صار يُشار إليه أمامهم. يتردّدون بين النار وبين ماءٍ يغلي، ثم يعود السؤالُ المتكرّر، وهو السؤالُ نفسه الذي جاء بعد ذكر الأرض وثمارها. فالسورةُ تسأله في النعم وفي الإنذار.",
+        links: [
+          {
+            ref: "Surah Ar-Rahman (55:13)",
+            ar: "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+            en: "So which of the favors of your Lord would you deny?",
+            how: "The refrain that follows is the same one first asked after the earth and its fruits.",
+            howAr: "والسؤالُ الذي يليها هو نفسه الذي جاء أوّلَ مرّة: ﴿فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ﴾."
+          },
+          {
+            ref: "Surah Ar-Rahman (55:44)",
+            ar: "يَطُوفُونَ بَيۡنَهَا وَبَيۡنَ حَمِيمٍ ءَانٖ",
+            en: "They will go around between it and scalding water, heated [to the utmost degree].",
+            how: "The next verse describes them: they go around between it and scalding water.",
+            howAr: "والآيةُ التالية تصفهم: ﴿يَطُوفُونَ بَيۡنَهَا وَبَيۡنَ حَمِيمٍ ءَانٖ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rahman (55:43), read with 55:13 and 55:44-45",
+        refAr: "سورة الرحمن، الآية ٤٣، مع الآية ١٣ والآيتين ٤٤ و٤٥",
         strength: "quran"
       }
     ]
@@ -16060,6 +16168,33 @@ const TADABBUR = {
         ref: "Surah Ghafir (40:45), read with 40:44 and 40:46",
         refAr: "سورة غافر، الآية ٤٥، مع الآيتين ٤٤ و٤٦",
         strength: "quran"
+      },
+      {
+        n: 82,
+        ar: "أَفَلَمۡ يَسِيرُواْ فِي ٱلۡأَرۡضِ فَيَنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبۡلِهِمۡۚ كَانُوٓاْ أَكۡثَرَ مِنۡهُمۡ وَأَشَدَّ قُوَّةٗ وَءَاثَارٗا فِي ٱلۡأَرۡضِ فَمَآ أَغۡنَىٰ عَنۡهُم مَّا كَانُواْ يَكۡسِبُونَ",
+        why: "Have they not travelled through the land and seen how was the end of those before them? They were more numerous than them and greater in strength and in the traces they left in the land, but what they used to earn did not avail them.\n\nNumbers, strength and great buildings — the three things people trust — are named, and then the verdict: none of it helped. The next verse gives the cause: when their messengers came with clear proofs, they rejoiced in the knowledge they had (40:83).\n\nAr-Rum asks the same: they were stronger than them, and built up the earth more than they have (30:9).",
+        whyAr: "﴿أَفَلَمۡ يَسِيرُواْ فِي ٱلۡأَرۡضِ فَيَنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبۡلِهِمۡۚ كَانُوٓاْ أَكۡثَرَ مِنۡهُمۡ وَأَشَدَّ قُوَّةٗ وَءَاثَارٗا فِي ٱلۡأَرۡضِ فَمَآ أَغۡنَىٰ عَنۡهُم مَّا كَانُواْ يَكۡسِبُونَ﴾.\n\nالعددُ والقوّة والآثارُ العظيمة، وهي الثلاثةُ التي يثق بها الناس، تُذكر ثم يأتي الحكم: لم ينفعهم شيءٌ منها. والآيةُ التالية تذكر السبب: ﴿فَلَمَّا جَآءَتۡهُمۡ رُسُلُهُم بِٱلۡبَيِّنَٰتِ فَرِحُواْ بِمَا عِندَهُم مِّنَ ٱلۡعِلۡمِ﴾.\n\nوالرومُ تسأل السؤالَ نفسه: ﴿كَانُوٓاْ أَشَدَّ مِنۡهُمۡ قُوَّةٗ وَأَثَارُواْ ٱلۡأَرۡضَ وَعَمَرُوهَآ أَكۡثَرَ مِمَّا عَمَرُوهَا﴾.",
+        plain: "Numbers, strength and great buildings — the three things people trust — are named, then the verdict: none of it helped. The cause: when the messengers came, they were pleased with the knowledge they already had (40:83). Ar-Rum asks the same (30:9).",
+        plainAr: "العددُ والقوّة والآثارُ العظيمة، وهي ما يثق به الناس، تُذكر ثم الحكم: لم ينفعهم شيءٌ منها. والسبب: حين جاءتهم الرسلُ اكتفوا بمعارفهم واغترّوا بها. والرومُ تسأل السؤالَ نفسه.",
+        links: [
+          {
+            ref: "Surah Ar-Rum (30:9)",
+            ar: "أَوَلَمۡ يَسِيرُواْ فِي ٱلۡأَرۡضِ فَيَنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبۡلِهِمۡۚ كَانُوٓاْ أَشَدَّ مِنۡهُمۡ قُوَّةٗ وَأَثَارُواْ ٱلۡأَرۡضَ وَعَمَرُوهَآ أَكۡثَرَ مِمَّا عَمَرُوهَا وَجَآءَتۡهُمۡ رُسُلُهُم بِٱلۡبَيِّنَٰتِۖ فَمَا كَانَ ٱللَّهُ لِيَظۡلِمَهُمۡ وَلَٰكِن كَانُوٓاْ أَنفُسَهُمۡ يَظۡلِمُونَ",
+            en: "Have they not traveled through the earth and observed how was the end of those before them? They were greater than them in power, and they plowed the earth and built it up more than they have built it up, and their messengers came to them with clear evidences. And Allah would not ever have wronged them, but they were wronging themselves.",
+            how: "Ar-Rum asks the same: they were stronger than them and built up the earth more.",
+            howAr: "والرومُ تسأل السؤالَ نفسه: ﴿كَانُوٓاْ أَشَدَّ مِنۡهُمۡ قُوَّةٗ وَأَثَارُواْ ٱلۡأَرۡضَ﴾."
+          },
+          {
+            ref: "Surah Ghafir (40:83)",
+            ar: "فَلَمَّا جَآءَتۡهُمۡ رُسُلُهُم بِٱلۡبَيِّنَٰتِ فَرِحُواْ بِمَا عِندَهُم مِّنَ ٱلۡعِلۡمِ وَحَاقَ بِهِم مَّا كَانُواْ بِهِۦ يَسۡتَهۡزِءُونَ",
+            en: "And when their messengers came to them with clear proofs, they [merely] rejoiced in what they had of knowledge, but they were enveloped by what they used to ridicule.",
+            how: "The next verse gives the cause: they rejoiced in the knowledge they had.",
+            howAr: "والآيةُ التالية تذكر السبب: ﴿فَرِحُواْ بِمَا عِندَهُم مِّنَ ٱلۡعِلۡمِ﴾."
+          }
+        ],
+        ref: "Surah Ghafir (40:82), read with 40:83 and Ar-Rum (30:9)",
+        refAr: "سورة غافر، الآية ٨٢، مع الآية ٨٣ وسورة الروم ٩",
+        strength: "quran"
       }
     ]
   },
@@ -18497,6 +18632,33 @@ const TADABBUR = {
         ref: "Surah An-Nahl (16:61), read with Fatir (35:45)",
         refAr: "سورة النحل، الآية ٦١، مع سورة فاطر ٤٥",
         strength: "quran"
+      },
+      {
+        n: 81,
+        ar: "وَٱللَّهُ جَعَلَ لَكُم مِّمَّا خَلَقَ ظِلَٰلٗا وَجَعَلَ لَكُم مِّنَ ٱلۡجِبَالِ أَكۡنَٰنٗا وَجَعَلَ لَكُمۡ سَرَٰبِيلَ تَقِيكُمُ ٱلۡحَرَّ وَسَرَٰبِيلَ تَقِيكُم بَأۡسَكُمۡۚ كَذَٰلِكَ يُتِمُّ نِعۡمَتَهُۥ عَلَيۡكُمۡ لَعَلَّكُمۡ تُسۡلِمُونَ",
+        why: "And Allah has made for you shade from what He created, and made for you shelters in the mountains, and garments that protect you from the heat, and garments that protect you in your battles. Thus He completes His favour upon you, that you may submit.\n\nThe verse lists ordinary things — shade, caves, clothes, armour — and calls them a completed favour. Each protects from something: the sun, the weather, the heat, the blow.\n\nAl-A'raf speaks of clothing too, and adds a garment that is better: We have sent down clothing to cover you and for adornment — but the clothing of taqwa, that is best (7:26).",
+        whyAr: "﴿وَٱللَّهُ جَعَلَ لَكُم مِّمَّا خَلَقَ ظِلَٰلٗا وَجَعَلَ لَكُم مِّنَ ٱلۡجِبَالِ أَكۡنَٰنٗا وَجَعَلَ لَكُمۡ سَرَٰبِيلَ تَقِيكُمُ ٱلۡحَرَّ وَسَرَٰبِيلَ تَقِيكُم بَأۡسَكُمۡۚ كَذَٰلِكَ يُتِمُّ نِعۡمَتَهُۥ عَلَيۡكُمۡ لَعَلَّكُمۡ تُسۡلِمُونَ﴾.\n\nفالآيةُ تعدّ أشياءَ عاديّة: الظلَّ، والكهوف، والثياب، والدروع، وتسمّيها نعمةً تامّة. وكلٌّ منها يحمي من شيء: الشمس، والجوّ، والحرّ، والضربة.\n\nوالأعرافُ تذكر اللباسَ أيضًا، وتضيف لباسًا أفضل: ﴿وَلِبَاسُ ٱلتَّقۡوَىٰ ذَٰلِكَ خَيۡرٞۚ﴾.",
+        plain: "Ordinary things — shade, mountain shelters, clothes, armour — are called a completed favour, each protecting from something: the sun, the weather, the heat, the blow. Al-A'raf speaks of clothing too, and names a better garment: the clothing of taqwa (7:26).",
+        plainAr: "أشياءُ عاديّة: الظلُّ، والكهوف، والثياب، والدروع، تُسمّى نعمةً تامّة، وكلٌّ منها يحمي من شيء. والأعرافُ تذكر اللباسَ أيضًا، وتذكر لباسًا أفضل: لباسَ التقوى.",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:26)",
+            ar: "يَٰبَنِيٓ ءَادَمَ قَدۡ أَنزَلۡنَا عَلَيۡكُمۡ لِبَاسٗا يُوَٰرِي سَوۡءَٰتِكُمۡ وَرِيشٗاۖ وَلِبَاسُ ٱلتَّقۡوَىٰ ذَٰلِكَ خَيۡرٞۚ ذَٰلِكَ مِنۡ ءَايَٰتِ ٱللَّهِ لَعَلَّهُمۡ يَذَّكَّرُونَ",
+            en: "O children of Adam, We have bestowed upon you clothing to conceal your private parts and as adornment. But the clothing of righteousness - that is best. That is from the signs of Allah that perhaps they will remember.",
+            how: "Al-A'raf speaks of clothing too, and names a better garment: the clothing of taqwa, that is best.",
+            howAr: "والأعرافُ تذكر اللباسَ أيضًا: ﴿وَلِبَاسُ ٱلتَّقۡوَىٰ ذَٰلِكَ خَيۡرٞۚ﴾."
+          },
+          {
+            ref: "Surah An-Nahl (16:80)",
+            ar: "وَٱللَّهُ جَعَلَ لَكُم مِّنۢ بُيُوتِكُمۡ سَكَنٗا وَجَعَلَ لَكُم مِّن جُلُودِ ٱلۡأَنۡعَٰمِ بُيُوتٗا تَسۡتَخِفُّونَهَا يَوۡمَ ظَعۡنِكُمۡ وَيَوۡمَ إِقَامَتِكُمۡ وَمِنۡ أَصۡوَافِهَا وَأَوۡبَارِهَا وَأَشۡعَارِهَآ أَثَٰثٗا وَمَتَٰعًا إِلَىٰ حِينٖ",
+            en: "And Allah has made for you from your homes a place of rest and made for you from the hides of the animals tents which you find light on your day of travel and your day of encampment; and from their wool, fur and hair is furnishing and enjoyment for a time.",
+            how: "The verse before begins the list at home: Allah made your houses a place of rest.",
+            howAr: "والآيةُ التي قبلها تبدأ القائمةَ من البيت: ﴿وَٱللَّهُ جَعَلَ لَكُم مِّنۢ بُيُوتِكُمۡ سَكَنٗا﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:81), read with Al-A'raf (7:26)",
+        refAr: "سورة النحل، الآية ٨١، مع سورة الأعراف ٢٦",
+        strength: "quran"
       }
     ]
   },
@@ -19737,6 +19899,33 @@ const TADABBUR = {
         ],
         ref: "Surah Abasa (80:34-37)",
         strength: "quran"
+      },
+      {
+        n: 13,
+        ar: "فِي صُحُفٖ مُّكَرَّمَةٖ",
+        why: "In honoured sheets. 'Abasa describes the Quran after the Prophet ﷺ was told not to turn from the blind man who came seeking: no — it is a reminder; so whoever wills may remember it (80:11-12).\n\nThe description continues: exalted and purified (80:14), in the hands of scribes (80:15), noble and righteous (80:16). The reminder that was offered to one poor blind man is kept in honoured sheets by noble hands.\n\nAl-Waqi'ah describes the same: none touch it except the purified (56:79).",
+        whyAr: "﴿فِي صُحُفٖ مُّكَرَّمَةٖ﴾. تصف عبسُ القرآنَ بعد أن عُوتب النبيّ ﷺ في إعراضه عن الأعمى الذي جاء يطلب: ﴿كـَلَّآ إِنَّهَا تَذۡكِرَةٞ﴾.\n\nويستمرّ الوصف: ﴿مَّرۡفُوعَةٖ مُّطَهَّرَةِۭ﴾، بأيدي كتبةٍ كرامٍ بررة. فالتذكرةُ التي عُرضت على رجلٍ أعمى فقير محفوظةٌ في أوراقٍ معظّمة بأيدٍ كريمة.\n\nوالواقعةُ تصف ذلك: ﴿لَّا يَمَسُّهُۥٓ إِلَّا ٱلۡمُطَهَّرُونَ﴾.",
+        plain: "After the Prophet ﷺ was told not to turn from the blind man (80:1-12), the Quran is described: in honoured sheets, exalted and purified, in the hands of noble, righteous scribes (80:13-16). The reminder offered to one poor blind man is kept by the noblest hands. Al-Waqi'ah: none touch it but the purified (56:79).",
+        plainAr: "بعد أن عُوتب النبيّ ﷺ في إعراضه عن الأعمى، يُوصف القرآن: في أوراقٍ معظّمة، عاليةٍ طاهرة، بأيدي كتبةٍ كرامٍ بررة. فالتذكرةُ التي عُرضت على أعمى فقير محفوظةٌ بأكرم الأيدي. والواقعةُ تقول إنّه لا يلمسه إلا من طهُر.",
+        links: [
+          {
+            ref: "Surah Al-Waqi'ah (56:79)",
+            ar: "لَّا يَمَسُّهُۥٓ إِلَّا ٱلۡمُطَهَّرُونَ",
+            en: "None touch it except the purified.",
+            how: "Al-Waqi'ah describes the same: none touch it except the purified.",
+            howAr: "والواقعةُ تصف ذلك: ﴿لَّا يَمَسُّهُۥٓ إِلَّا ٱلۡمُطَهَّرُونَ﴾."
+          },
+          {
+            ref: "Surah Abasa (80:14)",
+            ar: "مَّرۡفُوعَةٖ مُّطَهَّرَةِۭ",
+            en: "Exalted and purified,",
+            how: "The next verse continues the description: exalted and purified.",
+            howAr: "والآيةُ التالية تُكمل الوصف: ﴿مَّرۡفُوعَةٖ مُّطَهَّرَةِۭ﴾."
+          }
+        ],
+        ref: "Surah 'Abasa (80:13), read with 80:11-16 and Al-Waqi'ah (56:79)",
+        refAr: "سورة عبس، الآية ١٣، مع الآيات ١١–١٦ وسورة الواقعة ٧٩",
+        strength: "quran"
       }
     ]
   },
@@ -19788,6 +19977,33 @@ const TADABBUR = {
             howAr: "قرّرت التكويرُ الحقيقة: لا تشاؤون إلّا أن يشاء الله. وحوّلت الكهفُ الحقيقةَ إلى أدبٍ في الكلام عن الغد، وزادت ما يُصنع إذا نسيه المرء."
           }
         ]
+      },
+      {
+        n: 19,
+        ar: "إِنَّهُۥ لَقَوۡلُ رَسُولٖ كَرِيمٖ",
+        why: "Indeed, it is the word of a noble messenger. At-Takwir describes the one who brought the Quran down: possessing strength, with standing before the Owner of the Throne (81:20), obeyed there and trustworthy (81:21). Ibn Kathir says the messenger here is Jibril.\n\nAl-Haqqah uses the same words — indeed, it is the word of a noble messenger (69:40) — and there Ibn Kathir says it is Muhammad ﷺ, because the next verse says: it is not the word of a poet (69:41).\n\nSo the same words honour both messengers: the angel who brought the Quran down, and the Prophet ﷺ who delivered it. The word is called theirs because they conveyed it; the next verses in each surah make clear it is revelation from the Lord of the worlds.",
+        whyAr: "﴿إِنَّهُۥ لَقَوۡلُ رَسُولٖ كَرِيمٖ﴾. تصف التكويرُ من نزل بالقرآن: ﴿ذِي قُوَّةٍ عِندَ ذِي ٱلۡعَرۡشِ مَكِينٖ﴾، مطاعٍ هناك، أمين. قال ابنُ كثير: الرسولُ هنا جبريل.\n\nوالحاقّةُ تذكر الكلماتِ نفسها، وهناك قال ابنُ كثير إنّه محمّد ﷺ، لأنّ الآية التالية تقول: ﴿وَمَا هُوَ بِقَوۡلِ شَاعِرٖۚ﴾.\n\nفالكلماتُ نفسها تكرّم الرسولين: الملكَ الذي نزل بالقرآن، والنبيَّ ﷺ الذي بلّغه. ونُسب القولُ إليهما لأنّهما بلّغاه، والآياتُ بعدهما في السورتين تبيّن أنّه وحيٌ أنزله الله.",
+        plain: "The same words appear twice. Here the noble messenger is Jibril — strong, honoured before the Owner of the Throne, obeyed and trustworthy (81:20-21); in Al-Haqqah (69:40) it is Muhammad ﷺ, since the next verse says 'not the word of a poet' — both as Ibn Kathir explains. The word is called theirs because they conveyed it.",
+        plainAr: "جاءت الكلماتُ نفسها مرّتين. والرسولُ الكريم هنا جبريل: قويّ، رفيعُ المنزلة عند الله، مطاعٌ أمين. وفي الحاقّة هو محمّد ﷺ، لأنّ الآية بعدها تنفي أن يكون قولَ شاعر، كما قال ابنُ كثير في الموضعين. ونُسب القولُ إليهما لأنّهما بلّغاه.",
+        links: [
+          {
+            ref: "Surah Al-Haqqah (69:38-40)",
+            ar: "فَلَآ أُقۡسِمُ بِمَا تُبۡصِرُونَ ۝ وَمَا لَا تُبۡصِرُونَ ۝ إِنَّهُۥ لَقَوۡلُ رَسُولٖ كَرِيمٖ",
+            en: "So I swear by what you see And what you do not see [That] indeed, the Qur'an is the word of a noble Messenger.",
+            how: "Al-Haqqah uses the same words — it is the word of a noble messenger — and there the messenger is Muhammad ﷺ.",
+            howAr: "والحاقّةُ تذكر الكلماتِ نفسها، والرسولُ هناك محمّد ﷺ: ﴿إِنَّهُۥ لَقَوۡلُ رَسُولٖ كَرِيمٖ﴾."
+          },
+          {
+            ref: "Surah At-Takwir (81:20)",
+            ar: "ذِي قُوَّةٍ عِندَ ذِي ٱلۡعَرۡشِ مَكِينٖ",
+            en: "[Who is] possessed of power and with the Owner of the Throne, secure [in position],",
+            how: "The next verse describes the messenger: possessing strength, with standing before the Owner of the Throne.",
+            howAr: "والآيةُ التالية تصف الرسول: ﴿ذِي قُوَّةٍ عِندَ ذِي ٱلۡعَرۡشِ مَكِينٖ﴾."
+          }
+        ],
+        ref: "Surah At-Takwir (81:19), read with 81:20-21 and Al-Haqqah (69:40-41); who the messenger is in each: Tafsir Ibn Kathir on 81:19 and 69:40",
+        refAr: "سورة التكوير، الآية ١٩، مع الآيتين ٢٠ و٢١ وسورة الحاقّة ٤٠–٤١؛ ومن الرسولُ في كلّ موضع: تفسير ابن كثير عند الآيتين",
+        strength: "tafsir"
       }
     ]
   },
