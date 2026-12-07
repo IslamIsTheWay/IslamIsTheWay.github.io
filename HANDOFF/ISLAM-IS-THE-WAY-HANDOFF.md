@@ -8342,6 +8342,10 @@ site and were left for a separate task.
 failed once mid-build and the commit went ahead; it passed on every rerun,
 but read the test lines before committing.
 
+Monday fill, 7 December 2026: Travel 12→18 (11:41, 36:41-42, 5:106 with
+al-Bukhari 2738 and 2780, 10:22, 28:29, 2:239 with al-Bukhari 1000) — home
+954 verses in 34 areas. Script: C:\Users\User\iitw-monday-sets\life_travel2.py.
+
 ## The Monday fill task (scheduled 4 December 2026)
 
 The owner: every Monday, use whatever is left of the week's usage (the
