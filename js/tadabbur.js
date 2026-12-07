@@ -3141,6 +3141,26 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:169), read with 2:168 and 2:170",
         refAr: "سورة البقرة، الآية ١٦٩، مع الآيتين ١٦٨ و١٧٠",
         strength: "quran"
+      },
+      {
+        n: 281,
+        ar: "وَٱتَّقُواْ يَوۡمٗا تُرۡجَعُونَ فِيهِ إِلَى ٱللَّهِۖ ثُمَّ تُوَفَّىٰ كُلُّ نَفۡسٖ مَّا كَسَبَتۡ وَهُمۡ لَا يُظۡلَمُونَ",
+        why: "And fear a Day when you will be returned to Allah. Then every soul will be paid in full for what it earned, and they will not be wronged. It closes the long passage on charity, interest and debt (2:261-280).\n\nAfter all the rules about money — giving, lending, forgiving debts — the passage ends by looking past money altogether: a Day when every soul is paid in full, not in coins but in deeds.\n\nThe verse before ended with forgiving a debt as charity (2:280); this one names the Day when that charity will be found.",
+        whyAr: "﴿وَٱتَّقُواْ يَوۡمٗا تُرۡجَعُونَ فِيهِ إِلَى ٱللَّهِۖ ثُمَّ تُوَفَّىٰ كُلُّ نَفۡسٖ مَّا كَسَبَتۡ وَهُمۡ لَا يُظۡلَمُونَ﴾. وهي تختم المقطعَ الطويل في الصدقة والربا والدَّين.\n\nفبعد أحكام المال كلّها، من إنفاقٍ وإقراضٍ وإسقاطٍ للديون، يُختم المقطعُ بالنظر إلى ما وراء المال: يومٌ تُوفّى فيه كلُّ نفسٍ حسابها، لا بالدراهم بل بالأعمال.\n\nوالآيةُ التي قبلها خُتمت بإسقاط الدَّين صدقة، وهذه تذكر اليومَ الذي تُوجد فيه تلك الصدقة.",
+        plain: "After all the rules on money in this passage — giving, lending, forgiving debts — it ends by looking past money altogether: a Day when every soul is paid in full, in deeds rather than coins. The verse before ended with forgiving a debt as charity (2:280); this names the Day it will be found.",
+        plainAr: "بعد أحكام المال كلّها في هذا المقطع، يُختم بالنظر إلى ما وراء المال: يومٌ تُوفّى فيه كلُّ نفسٍ حسابها بالأعمال لا بالدراهم. والآيةُ التي قبلها خُتمت بإسقاط الدَّين صدقة، وهذه تذكر يومَ تُوجد تلك الصدقة.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:280)",
+            ar: "وَإِن كَانَ ذُو عُسۡرَةٖ فَنَظِرَةٌ إِلَىٰ مَيۡسَرَةٖۚ وَأَن تَصَدَّقُواْ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ",
+            en: "And if someone is in hardship, then [let there be] postponement until [a time of] ease. But if you give [from your right as] charity, then it is better for you, if you only knew.",
+            how: "The verse before ends with forgiving a debt as charity: to give it as charity is better for you.",
+            howAr: "والآيةُ التي قبلها تُختم بإسقاط الدَّين صدقة: ﴿وَأَن تَصَدَّقُواْ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:281), read with 2:280",
+        refAr: "سورة البقرة، الآية ٢٨١، مع الآية ٢٨٠",
+        strength: "quran"
       }
     ]
   },
@@ -4909,6 +4929,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Mu'minun (23:103), read with 23:102, 23:104 and Al-A'raf (7:9)",
         refAr: "سورة المؤمنون، الآية ١٠٣، مع الآيتين ١٠٢ و١٠٤ وسورة الأعراف ٩",
+        strength: "quran"
+      },
+      {
+        n: 104,
+        ar: "تَلۡفَحُ وُجُوهَهُمُ ٱلنَّارُ وَهُمۡ فِيهَا كَٰلِحُونَ",
+        why: "The Fire will scorch their faces, and they will grimace therein. It describes those whose scales were light and who lost themselves (23:103).\n\nThe face — the most honoured part of a person, and the one that prostrates — is the part named. The next verses give their words: were My verses not recited to you, and you used to deny them? (23:105).\n\nThe surah opened with the successful believers who are humble in their prayers (23:1-2); this is the end of those who refused.",
+        whyAr: "﴿تَلۡفَحُ وُجُوهَهُمُ ٱلنَّارُ وَهُمۡ فِيهَا كَٰلِحُونَ﴾. وهي تصف الذين خفّت موازينهم وخسروا أنفسهم.\n\nفالوجهُ، أكرمُ ما في الإنسان والذي يسجد، هو المذكور. والآيةُ التالية تذكر ما يُقال لهم: ﴿أَلَمۡ تَكُنۡ ءَايَٰتِي تُتۡلَىٰ عَلَيۡكُمۡ فَكُنتُم بِهَا تُكَذِّبُونَ﴾.\n\nوالسورةُ بدأت بالمؤمنين المفلحين الخاشعين في صلاتهم، وهذه نهايةُ من رفضوا.",
+        plain: "It describes those whose scales were light (23:103). The face — the most honoured part of a person, the part that prostrates — is the one named. They are asked: were My verses not recited to you? (23:105). The surah opened with the successful, humble in prayer (23:1-2); this is the end of those who refused.",
+        plainAr: "تصف الذين خفّت موازينهم. فالوجهُ، أكرمُ ما في الإنسان والذي يسجد، هو المذكور. ويُذكَّرون بأنّ الوحي قُرئ عليهم فكذّبوا به. والسورةُ بدأت بالمؤمنين الخاشعين في صلاتهم، وهذه نهايةُ من رفضوا.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:103)",
+            ar: "وَمَنۡ خَفَّتۡ مَوَٰزِينُهُۥ فَأُوْلَٰٓئِكَ ٱلَّذِينَ خَسِرُوٓاْ أَنفُسَهُمۡ فِي جَهَنَّمَ خَٰلِدُونَ",
+            en: "But those whose scales are light - those are the ones who have lost their souls, [being] in Hell, abiding eternally.",
+            how: "The verse before names them: those whose scales are light have lost themselves.",
+            howAr: "والآيةُ التي قبلها تذكرهم: ﴿وَمَنۡ خَفَّتۡ مَوَٰزِينُهُۥ فَأُوْلَٰٓئِكَ ٱلَّذِينَ خَسِرُوٓاْ أَنفُسَهُمۡ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:105)",
+            ar: "أَلَمۡ تَكُنۡ ءَايَٰتِي تُتۡلَىٰ عَلَيۡكُمۡ فَكُنتُم بِهَا تُكَذِّبُونَ",
+            en: "[It will be said]. \"Were not My verses recited to you and you used to deny them?\"",
+            how: "The next verse gives what is said to them: were My verses not recited to you, and you used to deny them?",
+            howAr: "والآيةُ التالية تذكر ما يُقال لهم: ﴿أَلَمۡ تَكُنۡ ءَايَٰتِي تُتۡلَىٰ عَلَيۡكُمۡ فَكُنتُم بِهَا تُكَذِّبُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:104), read with 23:103, 23:105 and 23:1-2",
+        refAr: "سورة المؤمنون، الآية ١٠٤، مع الآيتين ١٠٣ و١٠٥ والآيتين ١ و٢",
         strength: "quran"
       }
     ]
@@ -7696,6 +7743,26 @@ const TADABBUR = {
         ref: "Surah Al 'Imran (3:52), read with 3:53 and As-Saff (61:14)",
         refAr: "سورة آل عمران، الآية ٥٢، مع الآية ٥٣ وسورة الصفّ ١٤",
         strength: "quran"
+      },
+      {
+        n: 53,
+        ar: "رَبَّنَآ ءَامَنَّا بِمَآ أَنزَلۡتَ وَٱتَّبَعۡنَا ٱلرَّسُولَ فَٱكۡتُبۡنَا مَعَ ٱلشَّٰهِدِينَ",
+        why: "Our Lord, we have believed in what You sent down and have followed the messenger, so record us among the witnesses. These are the words of the disciples of 'Isa, continuing their answer: we are the helpers of Allah (3:52).\n\nTheir prayer joins belief in the revelation with following the messenger who brought it. And they ask to be written among the witnesses — those who testify to the truth.\n\nThe next verse turns to the others: they planned, and Allah planned, and Allah is the best of planners (3:54).",
+        whyAr: "﴿رَبَّنَآ ءَامَنَّا بِمَآ أَنزَلۡتَ وَٱتَّبَعۡنَا ٱلرَّسُولَ فَٱكۡتُبۡنَا مَعَ ٱلشَّٰهِدِينَ﴾. هذه كلماتُ الحواريّين يُكملون جوابهم: ﴿نَحۡنُ أَنصَارُ ٱللَّهِ ءَامَنَّا بِٱللَّهِ﴾.\n\nفدعاؤهم يجمع الإيمانَ بالوحي واتّباعَ الرسول الذي حمله إليهم. ويسألون أن يُكتبوا مع الذين يشهدون بالحقّ.\n\nوالآيةُ التالية تنتقل إلى الآخرين: ﴿وَمَكَرُواْ وَمَكَرَ ٱللَّهُۖ وَٱللَّهُ خَيۡرُ ٱلۡمَٰكِرِينَ﴾.",
+        plain: "The disciples of 'Isa continue their answer (3:52) with a prayer that joins belief in the revelation with following the messenger who brought it, and asks to be written among those who testify to the truth. The next verse turns to the others: they planned, and Allah planned (3:54).",
+        plainAr: "يُكمل الحواريّون جوابَهم بدعاءٍ يجمع الإيمانَ بالوحي واتّباعَ الرسول الذي حمله إليهم، ويسألون أن يُكتبوا مع الذين يشهدون بالحقّ. والآيةُ التالية تنتقل إلى الآخرين ومكرهم.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:52)",
+            ar: "۞ فَلَمَّآ أَحَسَّ عِيسَىٰ مِنۡهُمُ ٱلۡكُفۡرَ قَالَ مَنۡ أَنصَارِيٓ إِلَى ٱللَّهِۖ قَالَ ٱلۡحَوَارِيُّونَ نَحۡنُ أَنصَارُ ٱللَّهِ ءَامَنَّا بِٱللَّهِ وَٱشۡهَدۡ بِأَنَّا مُسۡلِمُونَ",
+            en: "But when Jesus felt [persistence in] disbelief from them, he said, \"Who are my supporters for [the cause of] Allah?\" The disciples said, \"We are supporters for Allah. We have believed in Allah and testify that we are Muslims [submitting to Him].",
+            how: "The verse before is the start of their answer: we are the helpers of Allah.",
+            howAr: "والآيةُ التي قبلها أوّلُ جوابهم: ﴿نَحۡنُ أَنصَارُ ٱللَّهِ ءَامَنَّا بِٱللَّهِ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:53), read with 3:52 and 3:54",
+        refAr: "سورة آل عمران، الآية ٥٣، مع الآيتين ٥٢ و٥٤",
+        strength: "quran"
       }
     ]
   },
@@ -10437,6 +10504,26 @@ const TADABBUR = {
         ref: "Surah Al-A'raf (7:29), read with 7:28 and 7:30",
         refAr: "سورة الأعراف، الآية ٢٩، مع الآيتين ٢٨ و٣٠",
         strength: "quran"
+      },
+      {
+        n: 28,
+        ar: "وَإِذَا فَعَلُواْ فَٰحِشَةٗ قَالُواْ وَجَدۡنَا عَلَيۡهَآ ءَابَآءَنَا وَٱللَّهُ أَمَرَنَا بِهَاۗ قُلۡ إِنَّ ٱللَّهَ لَا يَأۡمُرُ بِٱلۡفَحۡشَآءِۖ أَتَقُولُونَ عَلَى ٱللَّهِ مَا لَا تَعۡلَمُونَ",
+        why: "And when they commit an indecency, they say: we found our fathers doing it, and Allah has commanded us to it. Say: indeed, Allah does not command indecency. Do you say about Allah what you do not know?\n\nThey gave two excuses: custom, and a claim about Allah. The verse answers the second directly — Allah does not command indecency — and turns their claim into a question: do you speak about Allah without knowledge?\n\nThe next verse says what He does command: justice, facing Him in every prayer, and calling upon Him sincerely (7:29).",
+        whyAr: "﴿وَإِذَا فَعَلُواْ فَٰحِشَةٗ قَالُواْ وَجَدۡنَا عَلَيۡهَآ ءَابَآءَنَا وَٱللَّهُ أَمَرَنَا بِهَاۗ قُلۡ إِنَّ ٱللَّهَ لَا يَأۡمُرُ بِٱلۡفَحۡشَآءِۖ أَتَقُولُونَ عَلَى ٱللَّهِ مَا لَا تَعۡلَمُونَ﴾.\n\nفقدّموا عذرين: العادة، ودعوى على الله. والآيةُ تردّ الثاني مباشرة، فربّنا لا يأمر بالقبائح، ثم تقلب دعواهم سؤالًا: أتنسبون إليه ما لا تعرفون؟\n\nوالآيةُ التالية تذكر ما أمر به حقًّا: ﴿قُلۡ أَمَرَ رَبِّي بِٱلۡقِسۡطِۖ﴾.",
+        plain: "Two excuses — custom, and a claim that Allah commanded it. The verse answers the second directly: Allah does not command indecency; and it turns their claim into a question: do you speak about Allah without knowledge? The next verse says what He does command: justice (7:29).",
+        plainAr: "عذران: العادة، ودعوى أنّ الله أمر بها. والآيةُ تردّ الثاني مباشرة: ربّنا لا يأمر بالقبائح، ثم تسألهم: أتنسبون إليه ما لا تعرفون؟ والآيةُ التالية تذكر ما أمر به حقًّا: العدل.",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:29)",
+            ar: "قُلۡ أَمَرَ رَبِّي بِٱلۡقِسۡطِۖ وَأَقِيمُواْ وُجُوهَكُمۡ عِندَ كُلِّ مَسۡجِدٖ وَٱدۡعُوهُ مُخۡلِصِينَ لَهُ ٱلدِّينَۚ كَمَا بَدَأَكُمۡ تَعُودُونَ",
+            en: "Say, [O Muhammad], \"My Lord has ordered justice and that you maintain yourselves [in worship of Him] at every place [or time] of prostration, and invoke Him, sincere to Him in religion.\" Just as He originated you, you will return [to life] -",
+            how: "The next verse says what He does command: my Lord has commanded justice.",
+            howAr: "والآيةُ التالية تذكر ما أمر به حقًّا: ﴿قُلۡ أَمَرَ رَبِّي بِٱلۡقِسۡطِۖ﴾."
+          }
+        ],
+        ref: "Surah Al-A'raf (7:28), read with 7:29",
+        refAr: "سورة الأعراف، الآية ٢٨، مع الآية ٢٩",
+        strength: "quran"
       }
     ]
   },
@@ -10864,6 +10951,26 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Anfal (8:21), read with 8:20 and 8:22",
         refAr: "سورة الأنفال، الآية ٢١، مع الآيتين ٢٠ و٢٢",
+        strength: "quran"
+      },
+      {
+        n: 20,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ أَطِيعُواْ ٱللَّهَ وَرَسُولَهُۥ وَلَا تَوَلَّوۡاْ عَنۡهُ وَأَنتُمۡ تَسۡمَعُونَ",
+        why: "O you who believe, obey Allah and His Messenger, and do not turn away from him while you hear. The command is short, and its last words carry the weight: 'while you hear'.\n\nTurning away after hearing is worse than not hearing at all. The next verse warns against it: do not be like those who say 'we have heard' while they do not hear (8:21).\n\nAnd four verses later comes the reason to answer: respond to Allah and the Messenger when he calls you to what gives you life (8:24).",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ أَطِيعُواْ ٱللَّهَ وَرَسُولَهُۥ وَلَا تَوَلَّوۡاْ عَنۡهُ وَأَنتُمۡ تَسۡمَعُونَ﴾. فالأمرُ قصير، وثقلُه في آخر كلماته: وأنتم تسمعون.\n\nفالإعراضُ بعد السماع أسوأ من عدم السماع. والآيةُ التالية تحذّر منه: ﴿وَلَا تَكُونُواْ كَٱلَّذِينَ قَالُواْ سَمِعۡنَا وَهُمۡ لَا يَسۡمَعُونَ﴾.\n\nوبعد أربع آيات يأتي سببُ الاستجابة: ﴿ٱسۡتَجِيبُواْ لِلَّهِ وَلِلرَّسُولِ إِذَا دَعَاكُمۡ لِمَا يُحۡيِيكُمۡۖ﴾.",
+        plain: "A short command whose weight is in the last words: 'while you hear'. Turning away after hearing is worse than not hearing at all, and the next verse warns against it (8:21). Four verses later comes the reason to answer: the call is to what gives you life (8:24).",
+        plainAr: "أمرٌ قصير ثقلُه في آخره: وأنتم تسمعون. فالإعراضُ بعد السماع أسوأ من عدم السماع، والآيةُ التالية تحذّر منه. وبعد أربع آيات يأتي سببُ الاستجابة: الدعوةُ إلى ما فيه حياتكم.",
+        links: [
+          {
+            ref: "Surah Al-Anfal (8:21)",
+            ar: "وَلَا تَكُونُواْ كَٱلَّذِينَ قَالُواْ سَمِعۡنَا وَهُمۡ لَا يَسۡمَعُونَ",
+            en: "And do not be like those who say, \"We have heard,\" while they do not hear.",
+            how: "The next verse warns: do not be like those who say 'we have heard' while they do not hear.",
+            howAr: "والآيةُ التالية تحذّر: ﴿وَلَا تَكُونُواْ كَٱلَّذِينَ قَالُواْ سَمِعۡنَا وَهُمۡ لَا يَسۡمَعُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Anfal (8:20), read with 8:21 and 8:24",
+        refAr: "سورة الأنفال، الآية ٢٠، مع الآيتين ٢١ و٢٤",
         strength: "quran"
       }
     ]
@@ -11623,6 +11730,33 @@ const TADABBUR = {
         ],
         ref: "Surah At-Tawbah (9:38), read with 9:39",
         refAr: "سورة التوبة، الآية ٣٨، مع الآية ٣٩",
+        strength: "quran"
+      },
+      {
+        n: 41,
+        ar: "ٱنفِرُواْ خِفَافٗا وَثِقَالٗا وَجَٰهِدُواْ بِأَمۡوَٰلِكُمۡ وَأَنفُسِكُمۡ فِي سَبِيلِ ٱللَّهِۚ ذَٰلِكُمۡ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ",
+        why: "Go forth, light or heavy, and strive with your wealth and your lives in the way of Allah. That is better for you, if you only knew. It comes three verses after the question: why do you cling heavily to the earth? (9:38).\n\n'Light or heavy' leaves no excuse in the general call: whether the going is easy or hard for you, whether you have little or much.\n\nThe next verse describes those who held back: had it been a near gain and an easy journey, they would have followed you (9:42).",
+        whyAr: "﴿ٱنفِرُواْ خِفَافٗا وَثِقَالٗا وَجَٰهِدُواْ بِأَمۡوَٰلِكُمۡ وَأَنفُسِكُمۡ فِي سَبِيلِ ٱللَّهِۚ ذَٰلِكُمۡ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ﴾. وتأتي بعد ثلاث آياتٍ من السؤال: ﴿مَا لَكُمۡ إِذَا قِيلَ لَكُمُ ٱنفِرُواْ فِي سَبِيلِ ٱللَّهِ ٱثَّاقَلۡتُمۡ إِلَى ٱلۡأَرۡضِۚ﴾.\n\nفخفافًا وثقالًا لا تترك عذرًا في النداء العامّ: سواءٌ كان الخروجُ سهلًا عليك أو صعبًا، وسواءٌ كان عندك قليلٌ أو كثير.\n\nوالآيةُ التالية تصف المتخلّفين: ﴿لَوۡ كَانَ عَرَضٗا قَرِيبٗا وَسَفَرٗا قَاصِدٗا لَّٱتَّبَعُوكَ﴾.",
+        plain: "Three verses after 'why do you cling heavily to the earth?' (9:38) comes the command: go forth, light or heavy — whether it is easy or hard for you, whether you have little or much. The next verse describes those who would have come only for a near gain and an easy journey (9:42).",
+        plainAr: "بعد السؤال عن التثاقل إلى الأرض بثلاث آيات يأتي الأمرُ بالخروج في كلّ حال، سهلًا كان الخروجُ أو صعبًا، قليلًا كان ما عندك أو كثيرًا. والآيةُ التالية تصف من كانوا سيخرجون لغنيمةٍ قريبة وسفرٍ سهل فقط.",
+        links: [
+          {
+            ref: "Surah At-Tawbah (9:38)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ مَا لَكُمۡ إِذَا قِيلَ لَكُمُ ٱنفِرُواْ فِي سَبِيلِ ٱللَّهِ ٱثَّاقَلۡتُمۡ إِلَى ٱلۡأَرۡضِۚ أَرَضِيتُم بِٱلۡحَيَوٰةِ ٱلدُّنۡيَا مِنَ ٱلۡأٓخِرَةِۚ فَمَا مَتَٰعُ ٱلۡحَيَوٰةِ ٱلدُّنۡيَا فِي ٱلۡأٓخِرَةِ إِلَّا قَلِيلٌ",
+            en: "O you who have believed, what is [the matter] with you that, when you are told to go forth in the cause of Allah, you adhere heavily to the earth? Are you satisfied with the life of this world rather than the Hereafter? But what is the enjoyment of worldly life compared to the Hereafter except a [very] little.",
+            how: "Three verses before is the question it answers: why do you cling heavily to the earth?",
+            howAr: "وقبلها بثلاث آيات السؤال: ﴿ٱثَّاقَلۡتُمۡ إِلَى ٱلۡأَرۡضِۚ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:42)",
+            ar: "لَوۡ كَانَ عَرَضٗا قَرِيبٗا وَسَفَرٗا قَاصِدٗا لَّٱتَّبَعُوكَ وَلَٰكِنۢ بَعُدَتۡ عَلَيۡهِمُ ٱلشُّقَّةُۚ وَسَيَحۡلِفُونَ بِٱللَّهِ لَوِ ٱسۡتَطَعۡنَا لَخَرَجۡنَا مَعَكُمۡ يُهۡلِكُونَ أَنفُسَهُمۡ وَٱللَّهُ يَعۡلَمُ إِنَّهُمۡ لَكَٰذِبُونَ",
+            en: "Had it been an easy gain and a moderate trip, the hypocrites would have followed you, but distant to them was the journey. And they will swear by Allah, \"If we were able, we would have gone forth with you,\" destroying themselves [through false oaths], and Allah knows that indeed they are liars.",
+            how: "The next verse describes those who held back: had it been a near gain and an easy journey, they would have followed you.",
+            howAr: "والآيةُ التالية تصف المتخلّفين: ﴿لَوۡ كَانَ عَرَضٗا قَرِيبٗا وَسَفَرٗا قَاصِدٗا لَّٱتَّبَعُوكَ﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:41), read with 9:38 and 9:42",
+        refAr: "سورة التوبة، الآية ٤١، مع الآيتين ٣٨ و٤٢",
         strength: "quran"
       }
     ]
@@ -20164,6 +20298,26 @@ const TADABBUR = {
         ref: "Surah Al-Isra (17:18), read with 17:19-20",
         refAr: "سورة الإسراء، الآية ١٨، مع الآيتين ١٩ و٢٠",
         strength: "quran"
+      },
+      {
+        n: 19,
+        ar: "وَمَنۡ أَرَادَ ٱلۡأٓخِرَةَ وَسَعَىٰ لَهَا سَعۡيَهَا وَهُوَ مُؤۡمِنٞ فَأُوْلَٰٓئِكَ كَانَ سَعۡيُهُم مَّشۡكُورٗا",
+        why: "And whoever desires the Hereafter and strives for it as it should be striven for, while he is a believer — it is those whose striving is ever appreciated. It is the second of the two men; the first desired only the fleeting world (17:18).\n\nThree conditions: wanting the Hereafter, striving for it with the effort it deserves, and faith. Wanting without effort is not enough, and effort without faith is not enough.\n\nAnd the reward is described as appreciation: their striving is thanked. Allah Himself acknowledges the effort.",
+        whyAr: "﴿وَمَنۡ أَرَادَ ٱلۡأٓخِرَةَ وَسَعَىٰ لَهَا سَعۡيَهَا وَهُوَ مُؤۡمِنٞ فَأُوْلَٰٓئِكَ كَانَ سَعۡيُهُم مَّشۡكُورٗا﴾. وهو الثاني من الرجلين، والأوّلُ لم يُرد إلا الدنيا العاجلة.\n\nثلاثةُ شروط: إرادةُ الآخرة، والسعيُ لها بالجهد الذي تستحقّه، والإيمان. فالإرادةُ بلا جهد لا تكفي، والجهدُ بلا إيمان لا يكفي.\n\nوالجزاءُ وُصف بالشكر: فالله نفسُه يشكر هذا الجهد.",
+        plain: "The second of two men; the first wanted only this fleeting world (17:18). Three conditions: wanting the Hereafter, striving for it with the effort it deserves, and faith. Wanting without effort is not enough, nor effort without faith. And the reward is that Allah Himself appreciates the striving.",
+        plainAr: "الثاني من رجلين، والأوّلُ لم يُرد إلا الدنيا. ثلاثةُ شروط: إرادةُ الآخرة، والجهدُ الذي تستحقّه، والإيمان. فالإرادةُ بلا جهد لا تكفي، والجهدُ بلا إيمان لا يكفي. والجزاءُ أنّ الله نفسه يشكر هذا الجهد.",
+        links: [
+          {
+            ref: "Surah Al-Isra (17:18)",
+            ar: "مَّن كَانَ يُرِيدُ ٱلۡعَاجِلَةَ عَجَّلۡنَا لَهُۥ فِيهَا مَا نَشَآءُ لِمَن نُّرِيدُ ثُمَّ جَعَلۡنَا لَهُۥ جَهَنَّمَ يَصۡلَىٰهَا مَذۡمُومٗا مَّدۡحُورٗا",
+            en: "Whoever should desire the immediate - We hasten for him from it what We will to whom We intend. Then We have made for him Hell, which he will [enter to] burn, censured and banished.",
+            how: "The verse before is the first man: whoever desires the fleeting world.",
+            howAr: "والآيةُ التي قبلها هي الرجلُ الأوّل: ﴿مَّن كَانَ يُرِيدُ ٱلۡعَاجِلَةَ عَجَّلۡنَا لَهُۥ فِيهَا مَا نَشَآءُ لِمَن نُّرِيدُ﴾."
+          }
+        ],
+        ref: "Surah Al-Isra (17:19), read with 17:18",
+        refAr: "سورة الإسراء، الآية ١٩، مع الآية ١٨",
+        strength: "quran"
       }
     ]
   },
@@ -20364,6 +20518,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Jinn (72:20), read with 72:18-21",
         refAr: "سورة الجنّ، الآية ٢٠، مع الآيات ١٨–٢١",
+        strength: "quran"
+      },
+      {
+        n: 21,
+        ar: "قُلۡ إِنِّي لَآ أَمۡلِكُ لَكُمۡ ضَرّٗا وَلَا رَشَدٗا",
+        why: "Say: I do not possess for you any harm or guidance. It follows the Prophet's ﷺ statement that he calls upon his Lord alone (72:20). He calls on Allah alone, and he claims no power over others.\n\nThe next verse goes further: no one can protect me from Allah, and I will find no refuge except in Him (72:22). The messenger himself needs Allah's protection like everyone else.\n\nAl-A'raf gives the same humility: I hold no power to benefit or harm myself, except as Allah wills (7:188).",
+        whyAr: "﴿قُلۡ إِنِّي لَآ أَمۡلِكُ لَكُمۡ ضَرّٗا وَلَا رَشَدٗا﴾. وتأتي بعد قول النبيّ ﷺ إنّه يدعو ربّه وحده. فهو يدعو اللهَ وحده، ولا يدّعي قدرةً على غيره.\n\nوالآيةُ التالية تذهب أبعد: ﴿قُلۡ إِنِّي لَن يُجِيرَنِي مِنَ ٱللَّهِ أَحَدٞ وَلَنۡ أَجِدَ مِن دُونِهِۦ مُلۡتَحَدًا﴾. فالرسولُ نفسه يحتاج إلى حماية الله كغيره.\n\nوالأعرافُ تذكر التواضعَ نفسه: ﴿قُل لَّآ أَمۡلِكُ لِنَفۡسِي نَفۡعٗا وَلَا ضَرًّا إِلَّا مَا شَآءَ ٱللَّهُۚ﴾.",
+        plain: "After saying he calls upon his Lord alone (72:20), the Prophet ﷺ is told to say he holds no power over anyone's harm or guidance. The next verse goes further: none can protect him from Allah (72:22). Al-A'raf gives the same humility (7:188).",
+        plainAr: "بعد قوله إنّه يدعو ربّه وحده، يُؤمر النبيّ ﷺ أن يقول إنّه لا يملك لأحدٍ أذًى ولا هداية. والآيةُ التالية تذهب أبعد: لا أحدَ يجيره إن أراده ربّه بشيء. والأعرافُ تذكر التواضعَ نفسه.",
+        links: [
+          {
+            ref: "Surah Al-Jinn (72:20)",
+            ar: "قُلۡ إِنَّمَآ أَدۡعُواْ رَبِّي وَلَآ أُشۡرِكُ بِهِۦٓ أَحَدٗا",
+            en: "Say, [O Muhammad], \"I only invoke my Lord and do not associate with Him anyone.\"",
+            how: "The verse before: say, I only call upon my Lord, and I do not associate anyone with Him.",
+            howAr: "والآيةُ التي قبلها: ﴿قُلۡ إِنَّمَآ أَدۡعُواْ رَبِّي وَلَآ أُشۡرِكُ بِهِۦٓ أَحَدٗا﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:188)",
+            ar: "قُل لَّآ أَمۡلِكُ لِنَفۡسِي نَفۡعٗا وَلَا ضَرًّا إِلَّا مَا شَآءَ ٱللَّهُۚ وَلَوۡ كُنتُ أَعۡلَمُ ٱلۡغَيۡبَ لَٱسۡتَكۡثَرۡتُ مِنَ ٱلۡخَيۡرِ وَمَا مَسَّنِيَ ٱلسُّوٓءُۚ إِنۡ أَنَا۠ إِلَّا نَذِيرٞ وَبَشِيرٞ لِّقَوۡمٖ يُؤۡمِنُونَ",
+            en: "Say, \"I hold not for myself [the power of] benefit or harm, except what Allah has willed. And if I knew the unseen, I could have acquired much wealth, and no harm would have touched me. I am not except a warner and a bringer of good tidings to a people who believe.\"",
+            how: "Al-A'raf gives the same humility: I hold no power to benefit or harm myself, except as Allah wills.",
+            howAr: "والأعرافُ تذكر التواضعَ نفسه: ﴿قُل لَّآ أَمۡلِكُ لِنَفۡسِي نَفۡعٗا وَلَا ضَرًّا إِلَّا مَا شَآءَ ٱللَّهُۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Jinn (72:21), read with 72:20-22 and Al-A'raf (7:188)",
+        refAr: "سورة الجنّ، الآية ٢١، مع الآيات ٢٠–٢٢ وسورة الأعراف ١٨٨",
         strength: "quran"
       }
     ]
