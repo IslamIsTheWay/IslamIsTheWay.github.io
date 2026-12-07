@@ -8254,6 +8254,12 @@ the home count 578 → 666, runs counted in full):**
     'knowledge I have', and of the riba there (a gift given to get more
     back — Ibn Abbas, Mujahid — or forbidden interest). Return links added
     in 4:18 and 80:34). Home 746.
+22. 22:78, 24:51, 25:32, 49:3, 57:21, 18:66, 9:50, 87:17 (all already
+    pointed at; Monday fill 7 December 2026; al-Bukhari 39, 4993, 4845,
+    4846, 122, 6415; Muslim 125 (edition 329), 595 (edition 1347), 2999.
+    22:78 is ikhtilaf: who 'named you Muslims' — Allah (Ibn Abbas,
+    Mujahid; Ibn Kathir's choice) or Ibrahim (Ibn Zayd). Return links
+    added in 57:20, 20:114, 87:16). Home 754.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

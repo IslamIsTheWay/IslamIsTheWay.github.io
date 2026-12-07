@@ -3023,6 +3023,33 @@ const TADABBUR = {
         ref: "Surah Al-Kahf (18:82), read with 18:65 and 18:77; the righteous father: Tafsir Ibn Kathir on 18:82; 'we wished Musa had been patient': Sahih al-Bukhari 4725, from Ubayy ibn Ka'b",
         refAr: "سورة الكهف، الآية ٨٢، مع الآيتين ٦٥ و٧٧؛ والأبُ الصالح: تفسير ابن كثير عند الآية. ووددنا أنّ موسى صبر: صحيح البخاري ٤٧٢٥، عن أبيّ بن كعب رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 66,
+        ar: "قَالَ لَهُۥ مُوسَىٰ هَلۡ أَتَّبِعُكَ عَلَىٰٓ أَن تُعَلِّمَنِ مِمَّا عُلِّمۡتَ رُشۡدٗا",
+        why: "Musa said to him: may I follow you, so that you teach me some of the right guidance you have been taught? A prophet who had spoken with Allah asks to be a student — and asks as a student: he asks permission, offers to follow, and asks only for some of what his teacher knows.\n\nThe journey began with a correction. The Prophet ﷺ said: Musa stood to speak among the Children of Israel and was asked: who is the most knowledgeable of people? He said: I am. Allah reproached him for not referring knowledge back to Him, and revealed to him: a servant of Mine at the meeting of the two seas knows more than you (al-Bukhari 122, from Ubayy ibn Ka'b).\n\nThe verse before describes that servant: given mercy from Us and taught knowledge from Us (18:65). And Ta-Ha gives the prayer every learner may make: my Lord, increase me in knowledge (20:114).",
+        whyAr: "﴿قَالَ لَهُۥ مُوسَىٰ هَلۡ أَتَّبِعُكَ عَلَىٰٓ أَن تُعَلِّمَنِ مِمَّا عُلِّمۡتَ رُشۡدٗا﴾. نبيٌّ كلّمه الله يطلب أن يكون تلميذًا، ويطلب بأدب التلميذ: يستأذن، ويعرض أن يتبع، ولا يسأل إلا بعضَ ما عند معلّمه.\n\nوبدأت الرحلةُ بعتاب. قال النبيّ ﷺ: «قَامَ مُوسَى النَّبِيُّ خَطِيبًا فِي بَنِي إِسْرَائِيلَ، فَسُئِلَ أَىُّ النَّاسِ أَعْلَمُ فَقَالَ أَنَا أَعْلَمُ‏.‏ فَعَتَبَ اللَّهُ عَلَيْهِ، إِذْ لَمْ يَرُدَّ الْعِلْمَ إِلَيْهِ، فَأَوْحَى اللَّهُ إِلَيْهِ أَنَّ عَبْدًا مِنْ عِبَادِي بِمَجْمَعِ الْبَحْرَيْنِ هُوَ أَعْلَمُ مِنْكَ» (البخاري ١٢٢، عن أُبيّ بن كعب رضي الله عنه).\n\nوالآيةُ التي قبلها تصف ذلك العبد: ﴿ءَاتَيۡنَٰهُ رَحۡمَةٗ مِّنۡ عِندِنَا وَعَلَّمۡنَٰهُ مِن لَّدُنَّا عِلۡمٗا﴾. وطه تذكر الدعاءَ الذي يدعو به كلُّ متعلّم: ﴿وَقُل رَّبِّ زِدۡنِي عِلۡمٗا﴾.",
+        plain: "A prophet who had spoken with Allah asked to be a student, and asked like one: permission first, an offer to follow, and only some of what his teacher knew. The journey began after Musa said 'I am the most knowledgeable' and Allah reproached him (al-Bukhari 122).",
+        plainAr: "نبيٌّ كلّمه الله طلب أن يكون تلميذًا، وطلب كما يطلب التلميذ: يستأذن أوّلًا، ويعرض أن يتبع، ولا يسأل إلا بعضَ ما عند معلّمه. وبدأت الرحلةُ بعد أن قال موسى إنّه أعلمُ الناس فعاتبه الله (البخاري ١٢٢).",
+        links: [
+          {
+            ref: "Surah Al-Kahf (18:65)",
+            ar: "فَوَجَدَا عَبۡدٗا مِّنۡ عِبَادِنَآ ءَاتَيۡنَٰهُ رَحۡمَةٗ مِّنۡ عِندِنَا وَعَلَّمۡنَٰهُ مِن لَّدُنَّا عِلۡمٗا",
+            en: "And they found a servant from among Our servants to whom we had given mercy from us and had taught him from Us a [certain] knowledge.",
+            how: "The verse before describes the teacher: given mercy from Us and taught knowledge from Us.",
+            howAr: "والآيةُ التي قبلها تصف المعلّم: ﴿ءَاتَيۡنَٰهُ رَحۡمَةٗ مِّنۡ عِندِنَا وَعَلَّمۡنَٰهُ مِن لَّدُنَّا عِلۡمٗا﴾."
+          },
+          {
+            ref: "Surah Ta-Ha (20:114)",
+            ar: "فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا",
+            en: "So high [above all] is Allah, the Sovereign, the Truth. And, [O Muhammad], do not hasten with [recitation of] the Qur'an before its revelation is completed to you, and say, \"My Lord, increase me in knowledge.\"",
+            how: "Ta-Ha gives the prayer of every learner: my Lord, increase me in knowledge.",
+            howAr: "وطه تذكر دعاءَ كلّ متعلّم: ﴿وَقُل رَّبِّ زِدۡنِي عِلۡمٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Kahf (18:66), read with 18:65 and Ta-Ha (20:114); 'who is the most knowledgeable': Sahih al-Bukhari 122, from Ubayy ibn Ka'b",
+        refAr: "سورة الكهف، الآية ٦٦، مع الآية ٦٥ وسورة طه ١١٤؛ وأيُّ الناس أعلم: صحيح البخاري ١٢٢، عن أُبيّ بن كعب رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -3268,6 +3295,13 @@ const TADABBUR = {
             en: "Move not your tongue with it, [O Muhammad], to hasten with recitation of the Qur'an. Indeed, upon Us is its collection [in your heart] and [to make possible] its recitation.",
             how: "Al-Qiyamah gives the same instruction about receiving the revelation: do not move your tongue with it to hurry it — upon Us is its gathering and its recitation.",
             howAr: "القيامةُ تذكر التوجيهَ نفسه في تلقّي الوحي: ﴿لَا تُحَرِّكۡ بِهِۦ لِسَانَكَ لِتَعۡجَلَ بِهِۦٓ﴾ ﴿إِنَّ عَلَيۡنَا جَمۡعَهُۥ وَقُرۡءَانَهُۥ﴾."
+          },
+          {
+            ref: "Surah Al-Kahf (18:66)",
+            ar: "قَالَ لَهُۥ مُوسَىٰ هَلۡ أَتَّبِعُكَ عَلَىٰٓ أَن تُعَلِّمَنِ مِمَّا عُلِّمۡتَ رُشۡدٗا",
+            en: "Moses said to him, \"May I follow you on [the condition] that you teach me from what you have been taught of sound judgement?\"",
+            how: "Al-Kahf shows a prophet asking to learn: may I follow you, so that you teach me some of what you have been taught?",
+            howAr: "والكهفُ تُريك نبيًّا يطلب العلم: ﴿هَلۡ أَتَّبِعُكَ عَلَىٰٓ أَن تُعَلِّمَنِ مِمَّا عُلِّمۡتَ رُشۡدٗا﴾."
           }
         ],
         ref: "Surah Ta-Ha (20:114), read with Al-Qiyamah (75:16-17); moving his lips with the revelation: Sahih al-Bukhari 4927, from Ibn Abbas",
@@ -3805,6 +3839,33 @@ const TADABBUR = {
         ref: "Surah Al-Hajj (22:73), read with 22:74 and Al-Baqarah (2:26)",
         refAr: "سورة الحجّ، الآية ٧٣، مع الآية ٧٤ وسورة البقرة ٢٦",
         strength: "quran"
+      },
+      {
+        n: 78,
+        ar: "وَجَٰهِدُواْ فِي ٱللَّهِ حَقَّ جِهَادِهِۦۚ هُوَ ٱجۡتَبَىٰكُمۡ وَمَا جَعَلَ عَلَيۡكُمۡ فِي ٱلدِّينِ مِنۡ حَرَجٖۚ مِّلَّةَ أَبِيكُمۡ إِبۡرَٰهِيمَۚ هُوَ سَمَّىٰكُمُ ٱلۡمُسۡلِمِينَ مِن قَبۡلُ وَفِي هَٰذَا لِيَكُونَ ٱلرَّسُولُ شَهِيدًا عَلَيۡكُمۡ وَتَكُونُواْ شُهَدَآءَ عَلَى ٱلنَّاسِۚ فَأَقِيمُواْ ٱلصَّلَوٰةَ وَءَاتُواْ ٱلزَّكَوٰةَ وَٱعۡتَصِمُواْ بِٱللَّهِ هُوَ مَوۡلَىٰكُمۡۖ فَنِعۡمَ ٱلۡمَوۡلَىٰ وَنِعۡمَ ٱلنَّصِيرُ",
+        why: "And strive for Allah as He should be striven for. He has chosen you, and has placed no hardship on you in religion — the way of your father Ibrahim. He named you Muslims before, and in this, so that the Messenger may be a witness over you and you witnesses over the people. So establish the prayer, give zakah, and hold fast to Allah: He is your Protector — how excellent a Protector, and how excellent a Helper. The last verse of Al-Hajj gathers the whole religion: chosen, without hardship, named, made witnesses.\n\nOn 'no hardship in religion' the Prophet ﷺ said: the religion is ease, and no one makes it hard on himself but it overcomes him; so keep to what is right, come as close as you can, and rejoice (al-Bukhari 39, from Abu Hurayrah).\n\nOn 'He named you Muslims', Ibn Kathir reports that Ibn Abbas, Mujahid and others said 'He' is Allah, while Ibn Zayd said it is Ibrahim, who had prayed: and of our offspring a nation submitting to You (2:128). Ibn Kathir took the first: Allah named you so in the earlier Books and in this one. And Al-Baqarah gives the witnessing too: a middle nation, to be witnesses over the people (2:143).",
+        whyAr: "﴿وَجَٰهِدُواْ فِي ٱللَّهِ حَقَّ جِهَادِهِۦۚ هُوَ ٱجۡتَبَىٰكُمۡ وَمَا جَعَلَ عَلَيۡكُمۡ فِي ٱلدِّينِ مِنۡ حَرَجٖۚ مِّلَّةَ أَبِيكُمۡ إِبۡرَٰهِيمَۚ هُوَ سَمَّىٰكُمُ ٱلۡمُسۡلِمِينَ مِن قَبۡلُ وَفِي هَٰذَا لِيَكُونَ ٱلرَّسُولُ شَهِيدًا عَلَيۡكُمۡ وَتَكُونُواْ شُهَدَآءَ عَلَى ٱلنَّاسِۚ فَأَقِيمُواْ ٱلصَّلَوٰةَ وَءَاتُواْ ٱلزَّكَوٰةَ وَٱعۡتَصِمُواْ بِٱللَّهِ هُوَ مَوۡلَىٰكُمۡۖ فَنِعۡمَ ٱلۡمَوۡلَىٰ وَنِعۡمَ ٱلنَّصِيرُ﴾. فآخرُ آيات الحجّ تجمع الدينَ كلَّه: اختيار، ولا حرج، واسم، وشهادة.\n\nوفي رفع الحرج قال النبيّ ﷺ: «إِنَّ الدِّينَ يُسْرٌ، وَلَنْ يُشَادَّ الدِّينَ أَحَدٌ إِلاَّ غَلَبَهُ، فَسَدِّدُوا وَقَارِبُوا وَأَبْشِرُوا» (البخاري ٣٩، عن أبي هريرة رضي الله عنه).\n\nوفي قوله ﴿هُوَ سَمَّىٰكُمُ ٱلۡمُسۡلِمِينَ﴾ نقل ابنُ كثير أنّ ابن عبّاس ومجاهدًا وغيرهما قالوا: الضميرُ لله، وقال ابنُ زيد: هو إبراهيم، الذي دعا: ﴿وَمِن ذُرِّيَّتِنَآ أُمَّةٗ مُّسۡلِمَةٗ لَّكَ﴾. واختار ابنُ كثير القولَ الأوّل: سمّاكم الله بذلك في الكتب السابقة وفي هذا الكتاب. والبقرةُ تذكر الشهادةَ أيضًا: ﴿وَكَذَٰلِكَ جَعَلۡنَٰكُمۡ أُمَّةٗ وَسَطٗا لِّتَكُونُواْ شُهَدَآءَ عَلَى ٱلنَّاسِ﴾.",
+        plain: "The last verse of Al-Hajj gathers the whole religion: chosen, with no hardship — 'the religion is ease' (al-Bukhari 39) — named Muslims, and made witnesses over the people. Who named them? Ibn Abbas and Mujahid said Allah; Ibn Zayd said Ibrahim (Ibn Kathir, who took the first view).",
+        plainAr: "آخرُ آيات الحجّ تجمع الدينَ كلَّه: اختيارٌ بلا حرج، فالدينُ يسر (البخاري ٣٩)، واسمُ المسلمين، والشهادةُ على الناس. ومن الذي سمّاهم؟ قال ابنُ عبّاس ومجاهد: الله، وقال ابنُ زيد: إبراهيم (ابن كثير، واختار الأوّل).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:143)",
+            ar: "وَكَذَٰلِكَ جَعَلۡنَٰكُمۡ أُمَّةٗ وَسَطٗا لِّتَكُونُواْ شُهَدَآءَ عَلَى ٱلنَّاسِ وَيَكُونَ ٱلرَّسُولُ عَلَيۡكُمۡ شَهِيدٗاۗ وَمَا جَعَلۡنَا ٱلۡقِبۡلَةَ ٱلَّتِي كُنتَ عَلَيۡهَآ إِلَّا لِنَعۡلَمَ مَن يَتَّبِعُ ٱلرَّسُولَ مِمَّن يَنقَلِبُ عَلَىٰ عَقِبَيۡهِۚ وَإِن كَانَتۡ لَكَبِيرَةً إِلَّا عَلَى ٱلَّذِينَ هَدَى ٱللَّهُۗ وَمَا كَانَ ٱللَّهُ لِيُضِيعَ إِيمَٰنَكُمۡۚ إِنَّ ٱللَّهَ بِٱلنَّاسِ لَرَءُوفٞ رَّحِيمٞ",
+            en: "And thus we have made you a just community that you will be witnesses over the people and the Messenger will be a witness over you. And We did not make the qiblah which you used to face except that We might make evident who would follow the Messenger from who would turn back on his heels. And indeed, it is difficult except for those whom Allah has guided. And never would Allah have caused you to lose your faith. Indeed Allah is, to the people, Kind and Merciful.",
+            how: "Al-Baqarah gives the same witnessing: a middle nation, to be witnesses over the people, with the Messenger a witness over you.",
+            howAr: "والبقرةُ تذكر الشهادةَ نفسها: ﴿لِّتَكُونُواْ شُهَدَآءَ عَلَى ٱلنَّاسِ وَيَكُونَ ٱلرَّسُولُ عَلَيۡكُمۡ شَهِيدٗاۗ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:128)",
+            ar: "رَبَّنَا وَٱجۡعَلۡنَا مُسۡلِمَيۡنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةٗ مُّسۡلِمَةٗ لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبۡ عَلَيۡنَآۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+            en: "Our Lord, and make us Muslims [in submission] to You and from our descendants a Muslim nation [in submission] to You. And show us our rites and accept our repentance. Indeed, You are the Accepting of repentance, the Merciful.",
+            how: "Ibrahim's prayer, which Ibn Zayd read as the naming: and of our offspring a nation submitting to You.",
+            howAr: "ودعاءُ إبراهيم، الذي حمل عليه ابنُ زيد التسمية: ﴿وَمِن ذُرِّيَّتِنَآ أُمَّةٗ مُّسۡلِمَةٗ لَّكَ﴾."
+          }
+        ],
+        ref: "Surah Al-Hajj (22:78), read with Al-Baqarah (2:128, 2:143); 'the religion is ease': Sahih al-Bukhari 39, from Abu Hurayrah; who named them Muslims: Tafsir Ibn Kathir on 22:78",
+        refAr: "سورة الحجّ، الآية ٧٨، مع سورة البقرة ١٢٨ و١٤٣؛ وإنّ الدين يسر: صحيح البخاري ٣٩، عن أبي هريرة رضي الله عنه. ومن سمّاهم المسلمين: تفسير ابن كثير عند الآية",
+        strength: "ikhtilaf"
       }
     ]
   },
@@ -4152,6 +4213,33 @@ const TADABBUR = {
         ref: "Surah An-Nur (24:36), read with 24:37 and Al-Jinn (72:18); 'raised': Tafsir Ibn Kathir on 24:36; the beloved places: Sahih Muslim 671, from Abu Hurayrah",
         refAr: "سورة النور، الآية ٣٦، مع الآية ٣٧ وسورة الجنّ ١٨. ومعنى الرفع: تفسير ابن كثير عند الآية. وأحبُّ البلاد إلى الله: صحيح مسلم ٦٧١، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 51,
+        ar: "إِنَّمَا كَانَ قَوۡلَ ٱلۡمُؤۡمِنِينَ إِذَا دُعُوٓاْ إِلَى ٱللَّهِ وَرَسُولِهِۦ لِيَحۡكُمَ بَيۡنَهُمۡ أَن يَقُولُواْ سَمِعۡنَا وَأَطَعۡنَاۚ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+        why: "The only saying of the believers, when they are called to Allah and His Messenger so that he may judge between them, is: we hear and we obey — and they are the successful. The verses before describe the other group: when called to judgment they turn away — unless the right is on their side, then they come quickly (24:48-49).\n\nThe believers' answer is the same whether the ruling is for them or against them. It is the answer the Companions were taught when a verse weighed on them: when 2:284 came down they came to the Prophet ﷺ distressed, and he told them: say, we hear and we obey; Your forgiveness, our Lord, and to You is the return (Muslim 125, from Abu Hurayrah).\n\nAnd Allah sent down the end of Al-Baqarah with those very words (2:285).",
+        whyAr: "﴿إِنَّمَا كَانَ قَوۡلَ ٱلۡمُؤۡمِنِينَ إِذَا دُعُوٓاْ إِلَى ٱللَّهِ وَرَسُولِهِۦ لِيَحۡكُمَ بَيۡنَهُمۡ أَن يَقُولُواْ سَمِعۡنَا وَأَطَعۡنَاۚ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ﴾. والآياتُ قبلها تصف الفريقَ الآخر: يُعرضون حين يُطلبون للتحاكم، فإن كان الحقُّ في صفّهم جاؤوا مسرعين.\n\nوجوابُ المؤمنين واحدٌ سواءٌ كان الحكمُ لهم أو عليهم. وهو الجوابُ الذي عُلّمه الصحابةُ حين ثقلت عليهم آية. فحين نزلت الآيةُ ٢٨٤ من البقرة جاؤوا إلى النبيّ ﷺ وقد اشتدّ عليهم ذلك، فقال لهم: «قُولُوا سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ» (مسلم ١٢٥، عن أبي هريرة رضي الله عنه).\n\nفأنزل الله خاتمةَ البقرة بهذه الكلمات نفسها: ﴿وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ﴾.",
+        plain: "The believers' answer to Allah's ruling is the same whether it is for them or against them: we hear and we obey. The Prophet ﷺ taught the Companions to say it when a verse weighed on them (Muslim 125), and Allah sent down the end of Al-Baqarah with those words (2:285).",
+        plainAr: "جوابُ المؤمنين على حكم الله واحدٌ سواءٌ كان لهم أو عليهم: سمعنا وأطعنا. وقد علّمه النبيّ ﷺ الصحابةَ حين ثقلت عليهم آية (مسلم ١٢٥)، فأنزل الله خاتمةَ البقرة بهذه الكلمات.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:285)",
+            ar: "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ وَٱلۡمُؤۡمِنُونَۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيۡنَ أَحَدٖ مِّن رُّسُلِهِۦۚ وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ",
+            en: "The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers, [saying], \"We make no distinction between any of His messengers.\" And they say, \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination.\"",
+            how: "Al-Baqarah ends with the same answer: we hear and we obey; Your forgiveness, our Lord.",
+            howAr: "والبقرةُ تُختم بالجواب نفسه: ﴿وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ﴾."
+          },
+          {
+            ref: "Surah An-Nur (24:48)",
+            ar: "وَإِذَا دُعُوٓاْ إِلَى ٱللَّهِ وَرَسُولِهِۦ لِيَحۡكُمَ بَيۡنَهُمۡ إِذَا فَرِيقٞ مِّنۡهُم مُّعۡرِضُونَ",
+            en: "And when they are called to [the words of] Allah and His Messenger to judge between them, at once a party of them turns aside [in refusal].",
+            how: "Three verses earlier, the other group: when called to Allah and His Messenger to judge between them, a party of them turns away.",
+            howAr: "وقبلها بثلاث آياتٍ الفريقُ الآخر: ﴿وَإِذَا دُعُوٓاْ إِلَى ٱللَّهِ وَرَسُولِهِۦ لِيَحۡكُمَ بَيۡنَهُمۡ إِذَا فَرِيقٞ مِّنۡهُم مُّعۡرِضُونَ﴾."
+          }
+        ],
+        ref: "Surah An-Nur (24:51), read with 24:48-49 and Al-Baqarah (2:284-285); 'say: we hear and we obey': Sahih Muslim 125, from Abu Hurayrah",
+        refAr: "سورة النور، الآية ٥١، مع الآيتين ٤٨–٤٩ وسورة البقرة ٢٨٤–٢٨٥؛ وقولوا سمعنا وأطعنا: صحيح مسلم ١٢٥، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -4282,6 +4370,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Furqan (25:70), read with 25:68-71 and Az-Zumar (39:53); the man whose sins were changed: Sahih Muslim 190, from Abu Dharr",
         refAr: "سورة الفرقان، الآية ٧٠، مع الآيات ٦٨–٧١ وسورة الزمر ٥٣؛ والرجلُ الذي بُدّلت سيّئاتُه: صحيح مسلم ١٩٠، عن أبي ذرّ رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 32,
+        ar: "وَقَالَ ٱلَّذِينَ كَفَرُواْ لَوۡلَا نُزِّلَ عَلَيۡهِ ٱلۡقُرۡءَانُ جُمۡلَةٗ وَٰحِدَةٗۚ كَذَٰلِكَ لِنُثَبِّتَ بِهِۦ فُؤَادَكَۖ وَرَتَّلۡنَٰهُ تَرۡتِيلٗا",
+        why: "Those who disbelieve say: why was the Quran not sent down to him all at once? Thus it was — so that We may make your heart firm by it, and We have recited it in measured stages. The objection was that a real book would come complete. The answer: it came in parts over the years, so that the Prophet's ﷺ heart would be steadied again and again, each part arriving when it was needed.\n\n'A'ishah explained the wisdom for the people too: the first to come down was a surah of the mufassal mentioning Paradise and the Fire; when people had turned to Islam, the lawful and the forbidden came down. Had the first thing revealed been 'do not drink wine', they would have said: we will never leave wine (al-Bukhari 4993).\n\nAl-Isra' says the same: a Quran We have divided, so that you may recite it to the people at intervals, and We sent it down in stages (17:106).",
+        whyAr: "﴿وَقَالَ ٱلَّذِينَ كَفَرُواْ لَوۡلَا نُزِّلَ عَلَيۡهِ ٱلۡقُرۡءَانُ جُمۡلَةٗ وَٰحِدَةٗۚ كَذَٰلِكَ لِنُثَبِّتَ بِهِۦ فُؤَادَكَۖ وَرَتَّلۡنَٰهُ تَرۡتِيلٗا﴾. كان اعتراضُهم أنّ الكتاب الحقّ يأتي كاملًا. والجوابُ: نزل مفرّقًا على السنين ليُثبَّت قلبُ النبيّ ﷺ مرّةً بعد مرّة، وتأتي كلُّ قطعةٍ حين يُحتاج إليها.\n\nوبيّنت عائشةُ الحكمةَ للناس أيضًا: «إِنَّمَا نَزَلَ أَوَّلَ مَا نَزَلَ مِنْهُ سُورَةٌ مِنَ الْمُفَصَّلِ فِيهَا ذِكْرُ الْجَنَّةِ وَالنَّارِ حَتَّى إِذَا ثَابَ النَّاسُ إِلَى الإِسْلاَمِ نَزَلَ الْحَلاَلُ وَالْحَرَامُ، وَلَوْ نَزَلَ أَوَّلَ شَىْءٍ لاَ تَشْرَبُوا الْخَمْرَ‏.‏ لَقَالُوا لاَ نَدَعُ الْخَمْرَ أَبَدًا‏.‏ وَلَوْ نَزَلَ‏.‏ لاَ تَزْنُوا‏.‏ لَقَالُوا لاَ نَدَعُ الزِّنَا أَبَدًا» (البخاري ٤٩٩٣).\n\nوالإسراءُ تقول الشيءَ نفسه: ﴿وَقُرۡءَانٗا فَرَقۡنَٰهُ لِتَقۡرَأَهُۥ عَلَى ٱلنَّاسِ عَلَىٰ مُكۡثٖ وَنَزَّلۡنَٰهُ تَنزِيلٗا﴾.",
+        plain: "Why not all at once? So that the Prophet's ﷺ heart would be steadied again and again. And 'A'ishah gave the wisdom for the people: Paradise and the Fire came first; the lawful and forbidden came once hearts had turned — had 'do not drink wine' come first, they would never have left it (al-Bukhari 4993).",
+        plainAr: "لماذا لم ينزل جملةً واحدة؟ ليُثبَّت قلبُ النبيّ ﷺ مرّةً بعد مرّة. وذكرت عائشةُ الحكمةَ للناس: نزل ذكرُ الجنّة والنار أوّلًا، ثم الحلالُ والحرام بعد أن أقبلت القلوب، ولو نزل النهيُ عن الخمر أوّلَ شيءٍ ما تركوها (البخاري ٤٩٩٣).",
+        links: [
+          {
+            ref: "Surah An-Nisa (4:82)",
+            ar: "أَفَلَا يَتَدَبَّرُونَ ٱلۡقُرۡءَانَۚ وَلَوۡ كَانَ مِنۡ عِندِ غَيۡرِ ٱللَّهِ لَوَجَدُواْ فِيهِ ٱخۡتِلَٰفٗا كَثِيرٗا",
+            en: "Then do they not reflect upon the Qur'an? If it had been from [any] other than Allah, they would have found within it much contradiction.",
+            how: "An-Nisa' gives the other proof from the same Book: had it been from other than Allah, they would have found much contradiction in it — though it came in parts over the years.",
+            howAr: "والنساءُ تذكر دليلًا آخر من الكتاب نفسه، مع أنّه نزل مفرّقًا على السنين: ﴿وَلَوۡ كَانَ مِنۡ عِندِ غَيۡرِ ٱللَّهِ لَوَجَدُواْ فِيهِ ٱخۡتِلَٰفٗا كَثِيرٗا﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:106)",
+            ar: "وَقُرۡءَانٗا فَرَقۡنَٰهُ لِتَقۡرَأَهُۥ عَلَى ٱلنَّاسِ عَلَىٰ مُكۡثٖ وَنَزَّلۡنَٰهُ تَنزِيلٗا",
+            en: "And [it is] a Qur'an which We have separated [by intervals] that you might recite it to the people over a prolonged period. And We have sent it down progressively.",
+            how: "Al-Isra' says the same: a Quran We have divided, so you may recite it to the people at intervals.",
+            howAr: "والإسراءُ تقول الشيءَ نفسه: ﴿وَقُرۡءَانٗا فَرَقۡنَٰهُ لِتَقۡرَأَهُۥ عَلَى ٱلنَّاسِ عَلَىٰ مُكۡثٖ﴾."
+          }
+        ],
+        ref: "Surah Al-Furqan (25:32), read with Al-Isra' (17:106); the order of revelation: Sahih al-Bukhari 4993, from 'A'ishah",
+        refAr: "سورة الفرقان، الآية ٣٢، مع سورة الإسراء ١٠٦؛ وترتيبُ النزول: صحيح البخاري ٤٩٩٣، عن عائشة رضي الله عنها",
         strength: "hadith"
       }
     ]
@@ -9318,6 +9433,33 @@ const TADABBUR = {
         ref: "Surah At-Tawbah (9:117), read with 9:118; the hour of hardship: Tafsir Ibn Kathir on 9:117",
         refAr: "سورة التوبة، الآية ١١٧، مع الآية ١١٨؛ وساعةُ العسرة: تفسير ابن كثير عند الآية",
         strength: "tafsir"
+      },
+      {
+        n: 50,
+        ar: "إِن تُصِبۡكَ حَسَنَةٞ تَسُؤۡهُمۡۖ وَإِن تُصِبۡكَ مُصِيبَةٞ يَقُولُواْ قَدۡ أَخَذۡنَآ أَمۡرَنَا مِن قَبۡلُ وَيَتَوَلَّواْ وَّهُمۡ فَرِحُونَ",
+        why: "If good befalls you, it grieves them; and if a calamity befalls you, they say: we took our precautions beforehand — and they turn away rejoicing. The hypocrites' feelings run the wrong way: the believers' good saddens them, and their hardship pleases them.\n\nThe next verse gives the answer the Prophet ﷺ was told to say: nothing will befall us except what Allah has written for us; He is our Protector (9:51). And then: are you waiting for anything for us except one of the two best things? (9:52) — victory or martyrdom, said Ibn Kathir.\n\nThe Prophet ﷺ gave the believer's side of the same picture: how wonderful is the believer's affair — all of it is good for him, and that is for no one but the believer; if good comes to him he is grateful, and that is good for him; and if harm comes to him he is patient, and that is good for him (Muslim 2999, from Suhayb).",
+        whyAr: "﴿إِن تُصِبۡكَ حَسَنَةٞ تَسُؤۡهُمۡۖ وَإِن تُصِبۡكَ مُصِيبَةٞ يَقُولُواْ قَدۡ أَخَذۡنَآ أَمۡرَنَا مِن قَبۡلُ وَيَتَوَلَّواْ وَّهُمۡ فَرِحُونَ﴾. فمشاعرُ المنافقين تجري بالعكس: خيرُ المؤمنين يُحزنهم، وشدّتُهم تُفرحهم.\n\nوالآيةُ التالية تذكر الجوابَ الذي أُمر النبيّ ﷺ أن يقوله: ﴿قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوۡلَىٰنَاۚ﴾. ثم: ﴿قُلۡ هَلۡ تَرَبَّصُونَ بِنَآ إِلَّآ إِحۡدَى ٱلۡحُسۡنَيَيۡنِۖ﴾، قال ابنُ كثير: النصرُ أو الشهادة.\n\nووصف النبيّ ﷺ الجهةَ الأخرى من الصورة: «عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ» (مسلم ٢٩٩٩، عن صهيب رضي الله عنه).",
+        plain: "The hypocrites' feelings run the wrong way: the believers' good saddens them, and their hardship pleases them. The believer's run the right way: whatever comes is good for him — gratitude for good, patience in harm (Muslim 2999).",
+        plainAr: "مشاعرُ المنافقين تجري بالعكس: خيرُ المؤمنين يُحزنهم، وشدّتُهم تُفرحهم. ومشاعرُ المؤمن تجري على وجهها: كلُّ ما يأتيه خيرٌ له، يشكر في السرّاء، ويصبر في الضرّاء (مسلم ٢٩٩٩).",
+        links: [
+          {
+            ref: "Surah At-Tawbah (9:51)",
+            ar: "قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوۡلَىٰنَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ",
+            en: "Say, \"Never will we be struck except by what Allah has decreed for us; He is our protector.\" And upon Allah let the believers rely.",
+            how: "The next verse is the answer: nothing will befall us except what Allah has written for us; He is our Protector.",
+            howAr: "والآيةُ التالية هي الجواب: ﴿قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوۡلَىٰنَاۚ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:52)",
+            ar: "قُلۡ هَلۡ تَرَبَّصُونَ بِنَآ إِلَّآ إِحۡدَى ٱلۡحُسۡنَيَيۡنِۖ وَنَحۡنُ نَتَرَبَّصُ بِكُمۡ أَن يُصِيبَكُمُ ٱللَّهُ بِعَذَابٖ مِّنۡ عِندِهِۦٓ أَوۡ بِأَيۡدِينَاۖ فَتَرَبَّصُوٓاْ إِنَّا مَعَكُم مُّتَرَبِّصُونَ",
+            en: "Say, \"Do you await for us except one of the two best things while we await for you that Allah will afflict you with punishment from Himself or at our hands? So wait; indeed we, along with you, are waiting.\"",
+            how: "And then: are you waiting for anything for us except one of the two best things?",
+            howAr: "ثم: ﴿قُلۡ هَلۡ تَرَبَّصُونَ بِنَآ إِلَّآ إِحۡدَى ٱلۡحُسۡنَيَيۡنِۖ﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:50), read with 9:51-52; 'the two best things': Tafsir Ibn Kathir on 9:52; 'how wonderful is the believer's affair': Sahih Muslim 2999, from Suhayb",
+        refAr: "سورة التوبة، الآية ٥٠، مع الآيتين ٥١–٥٢؛ والحسنيان: تفسير ابن كثير عند الآية ٥٢. وعجبًا لأمر المؤمن: صحيح مسلم ٢٩٩٩، عن صهيب رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -9857,6 +9999,13 @@ const TADABBUR = {
             en: "And this worldly life is not but diversion and amusement. And indeed, the home of the Hereafter - that is the [eternal] life, if only they knew.",
             how: "Al-'Ankabut gives the other half: the home of the Hereafter — that is the true life, if only they knew.",
             howAr: "والعنكبوتُ تذكر النصفَ الآخر: ﴿وَإِنَّ ٱلدَّارَ ٱلۡأٓخِرَةَ لَهِيَ ٱلۡحَيَوَانُۚ لَوۡ كَانُواْ يَعۡلَمُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:21)",
+            ar: "سَابِقُوٓاْ إِلَىٰ مَغۡفِرَةٖ مِّن رَّبِّكُمۡ وَجَنَّةٍ عَرۡضُهَا كَعَرۡضِ ٱلسَّمَآءِ وَٱلۡأَرۡضِ أُعِدَّتۡ لِلَّذِينَ ءَامَنُواْ بِٱللَّهِ وَرُسُلِهِۦۚ ذَٰلِكَ فَضۡلُ ٱللَّهِ يُؤۡتِيهِ مَن يَشَآءُۚ وَٱللَّهُ ذُو ٱلۡفَضۡلِ ٱلۡعَظِيمِ",
+            en: "Race toward forgiveness from your Lord and a Garden whose width is like the width of the heavens and earth, prepared for those who believed in Allah and His messengers. That is the bounty of Allah which He gives to whom He wills, and Allah is the possessor of great bounty.",
+            how: "The next verse gives the race worth running: race to forgiveness from your Lord, and a Garden as wide as the heaven and the earth.",
+            howAr: "والآيةُ التالية تذكر السباقَ الذي يستحقّ: ﴿سَابِقُوٓاْ إِلَىٰ مَغۡفِرَةٖ مِّن رَّبِّكُمۡ وَجَنَّةٍ عَرۡضُهَا كَعَرۡضِ ٱلسَّمَآءِ وَٱلۡأَرۡضِ﴾."
           }
         ],
         ref: "Surah Al-Hadid (57:20), read with Al-Kahf (18:46) and Al-'Imran (3:185)",
@@ -9929,6 +10078,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Hadid (57:23), read with 57:22, At-Taghabun (64:11) and Al 'Imran (3:153); 'if only' opens Shaytan's work: Sahih Muslim 2664, from Abu Hurayrah",
         refAr: "سورة الحديد، الآية ٢٣، مع الآية ٢٢ وسورة التغابن ١١ وسورة آل عمران ١٥٣؛ ولو تفتح عمل الشيطان: صحيح مسلم ٢٦٦٤، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 21,
+        ar: "سَابِقُوٓاْ إِلَىٰ مَغۡفِرَةٖ مِّن رَّبِّكُمۡ وَجَنَّةٍ عَرۡضُهَا كَعَرۡضِ ٱلسَّمَآءِ وَٱلۡأَرۡضِ أُعِدَّتۡ لِلَّذِينَ ءَامَنُواْ بِٱللَّهِ وَرُسُلِهِۦۚ ذَٰلِكَ فَضۡلُ ٱللَّهِ يُؤۡتِيهِ مَن يَشَآءُۚ وَٱللَّهُ ذُو ٱلۡفَضۡلِ ٱلۡعَظِيمِ",
+        why: "Race to forgiveness from your Lord, and to a Garden as wide as the heaven and the earth, prepared for those who believe in Allah and His messengers. That is Allah's favour; He gives it to whom He wills, and Allah is the Owner of great favour. The verse before described this world as play and distraction (57:20); this one gives the race worth running.\n\nAl 'Imran says 'hasten' and gives the Garden to the people of taqwa (3:133); Al-Hadid says 'race' and opens it to all who believe in Allah and His messengers.\n\nThe poor of the Emigrants came to the Prophet ﷺ: the wealthy have taken the high ranks and the lasting bliss — they pray and fast as we do, and they give charity and free slaves, and we cannot. He taught them to say subhan Allah, Allahu akbar and al-hamdu lillah thirty-three times after every prayer. They came back: our wealthy brothers heard and did the same. He said: that is Allah's favour, which He gives to whom He wills (Muslim 595, from Abu Hurayrah).",
+        whyAr: "﴿سَابِقُوٓاْ إِلَىٰ مَغۡفِرَةٖ مِّن رَّبِّكُمۡ وَجَنَّةٍ عَرۡضُهَا كَعَرۡضِ ٱلسَّمَآءِ وَٱلۡأَرۡضِ أُعِدَّتۡ لِلَّذِينَ ءَامَنُواْ بِٱللَّهِ وَرُسُلِهِۦۚ ذَٰلِكَ فَضۡلُ ٱللَّهِ يُؤۡتِيهِ مَن يَشَآءُۚ وَٱللَّهُ ذُو ٱلۡفَضۡلِ ٱلۡعَظِيمِ﴾. والآيةُ التي قبلها وصفت الدنيا بأنّها لعبٌ ولهو، وهذه تذكر السباقَ الذي يستحقّ أن يُجرى.\n\nوآلُ عمران تقول: ﴿وَسَارِعُوٓاْ إِلَىٰ مَغۡفِرَةٖ مِّن رَّبِّكُمۡ﴾ وتجعل الجنّةَ للمتّقين، والحديدُ تقول: ﴿سَابِقُوٓاْ﴾، وتفتحها لكلّ مؤمنٍ بالله وبرسله.\n\nوجاء فقراءُ المهاجرين إلى النبيّ ﷺ فقالوا: «ذَهَبَ أَهْلُ الدُّثُورِ بِالدَّرَجَاتِ الْعُلَى وَالنَّعِيمِ الْمُقِيمِ». فعلّمهم التسبيحَ والتكبيرَ والتحميد ثلاثًا وثلاثين دبرَ كلّ صلاة. ثم رجعوا: سمع إخوانُنا أهلُ الأموال بما فعلنا ففعلوا مثله. فقال ﷺ: «ذَلِكَ فَضْلُ اللَّهِ يُؤْتِيهِ مَنْ يَشَاءُ» (مسلم ٥٩٥، عن أبي هريرة رضي الله عنه).",
+        plain: "After 'this world is play and distraction' (57:20) comes the race worth running. The poor Emigrants feared the rich had won it; the Prophet ﷺ taught them the dhikr after prayer, and when the rich did the same he said: that is Allah's favour, which He gives to whom He wills (Muslim 595).",
+        plainAr: "بعد وصف الدنيا باللعب واللهو يأتي السباقُ الذي يستحقّ أن يُجرى. وخاف فقراءُ المهاجرين أن يكون الأغنياءُ قد سبقوهم، فعلّمهم النبيّ ﷺ الذكرَ بعد الصلاة، وحين فعل الأغنياءُ مثلهم قال إنّ هذا عطاءُ الله لمن شاء (مسلم ٥٩٥).",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:133)",
+            ar: "۞ وَسَارِعُوٓاْ إِلَىٰ مَغۡفِرَةٖ مِّن رَّبِّكُمۡ وَجَنَّةٍ عَرۡضُهَا ٱلسَّمَٰوَٰتُ وَٱلۡأَرۡضُ أُعِدَّتۡ لِلۡمُتَّقِينَ",
+            en: "And hasten to forgiveness from your Lord and a garden as wide as the heavens and earth, prepared for the righteous",
+            how: "Al 'Imran gives the same command as 'hasten': to forgiveness from your Lord, and a Garden as wide as the heavens and the earth.",
+            howAr: "وآلُ عمران تذكر الأمرَ نفسه: ﴿وَسَارِعُوٓاْ إِلَىٰ مَغۡفِرَةٖ مِّن رَّبِّكُمۡ وَجَنَّةٍ عَرۡضُهَا ٱلسَّمَٰوَٰتُ وَٱلۡأَرۡضُ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:20)",
+            ar: "ٱعۡلَمُوٓاْ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞ وَزِينَةٞ وَتَفَاخُرُۢ بَيۡنَكُمۡ وَتَكَاثُرٞ فِي ٱلۡأَمۡوَٰلِ وَٱلۡأَوۡلَٰدِۖ كَمَثَلِ غَيۡثٍ أَعۡجَبَ ٱلۡكُفَّارَ نَبَاتُهُۥ ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصۡفَرّٗا ثُمَّ يَكُونُ حُطَٰمٗاۖ وَفِي ٱلۡأٓخِرَةِ عَذَابٞ شَدِيدٞ وَمَغۡفِرَةٞ مِّنَ ٱللَّهِ وَرِضۡوَٰنٞۚ وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَآ إِلَّا مَتَٰعُ ٱلۡغُرُورِ",
+            en: "Know that the life of this world is but amusement and diversion and adornment and boasting to one another and competition in increase of wealth and children - like the example of a rain whose [resulting] plant growth pleases the tillers; then it dries and you see it turned yellow; then it becomes [scattered] debris. And in the Hereafter is severe punishment and forgiveness from Allah and approval. And what is the worldly life except the enjoyment of delusion.",
+            how: "The verse before is the race not worth running: the life of this world is play, distraction and adornment.",
+            howAr: "والآيةُ التي قبلها هي السباقُ الذي لا يستحقّ: ﴿ٱعۡلَمُوٓاْ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞ وَزِينَةٞ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:21), read with 57:20 and Al 'Imran (3:133); the poor Emigrants: Sahih Muslim 595, from Abu Hurayrah",
+        refAr: "سورة الحديد، الآية ٢١، مع الآية ٢٠ وسورة آل عمران ١٣٣؛ وفقراءُ المهاجرين: صحيح مسلم ٥٩٥، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
       }
     ]
@@ -14929,6 +15105,33 @@ const TADABBUR = {
         ref: "Surah Al-Hujurat (49:9), read with 49:10; still called believers: Tafsir Ibn Kathir on 49:9; the quarrel: Sahih al-Bukhari 2691, from Anas; 'help your brother': Sahih al-Bukhari 2444, from Anas",
         refAr: "سورة الحجرات، الآية ٩، مع الآية ١٠؛ وتسميتُهم مؤمنين: تفسير ابن كثير عند الآية. والخصومة: صحيح البخاري ٢٦٩١، عن أنس؛ وانصر أخاك: صحيح البخاري ٢٤٤٤، عن أنس رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 3,
+        ar: "إِنَّ ٱلَّذِينَ يَغُضُّونَ أَصۡوَٰتَهُمۡ عِندَ رَسُولِ ٱللَّهِ أُوْلَٰٓئِكَ ٱلَّذِينَ ٱمۡتَحَنَ ٱللَّهُ قُلُوبَهُمۡ لِلتَّقۡوَىٰۚ لَهُم مَّغۡفِرَةٞ وَأَجۡرٌ عَظِيمٌ",
+        why: "Those who lower their voices in the presence of Allah's Messenger — they are the ones whose hearts Allah has tested for taqwa; for them is forgiveness and a great reward. The verse before warned: do not raise your voices above the Prophet's voice, lest your deeds be lost without your knowing (49:2).\n\nIbn Abi Mulaykah said: the two best men nearly perished — Abu Bakr and 'Umar raised their voices before the Prophet ﷺ over who should lead the delegation of Banu Tamim, and the verse came down. Ibn az-Zubayr said that after it, 'Umar spoke to the Prophet ﷺ so quietly that he had to ask him to repeat (al-Bukhari 4845). And Thabit ibn Qays, who used to raise his voice above the Prophet's, sat at home sure his deeds were lost — until the Prophet ﷺ sent word: you are not of the people of the Fire, but of the people of Paradise (al-Bukhari 4846, from Anas).\n\nLuqman's advice gives the everyday form: lower your voice (31:19).",
+        whyAr: "﴿إِنَّ ٱلَّذِينَ يَغُضُّونَ أَصۡوَٰتَهُمۡ عِندَ رَسُولِ ٱللَّهِ أُوْلَٰٓئِكَ ٱلَّذِينَ ٱمۡتَحَنَ ٱللَّهُ قُلُوبَهُمۡ لِلتَّقۡوَىٰۚ لَهُم مَّغۡفِرَةٞ وَأَجۡرٌ عَظِيمٌ﴾. والآيةُ التي قبلها حذّرت: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَرۡفَعُوٓاْ أَصۡوَٰتَكُمۡ فَوۡقَ صَوۡتِ ٱلنَّبِيِّ﴾.\n\nقال ابنُ أبي مُليكة: كاد الخيّران أن يهلكا، أبو بكر وعمر، رفعا أصواتهما عند النبيّ ﷺ في أمر وفد بني تميم، فنزلت الآية. وقال ابنُ الزبير: «فَمَا كَانَ عُمَرُ يُسْمِعُ رَسُولَ اللَّهِ صلى الله عليه وسلم بَعْدَ هَذِهِ الآيَةِ حَتَّى يَسْتَفْهِمَهُ» (البخاري ٤٨٤٥). وجلس ثابتُ بن قيس في بيته، وكان صوتُه يعلو في مجلس النبيّ ﷺ، يظنّ أنّ عمله قد بطل، حتى أرسل إليه النبيّ ﷺ: «إِنَّكَ لَسْتَ مِنْ أَهْلِ النَّارِ، وَلَكِنَّكَ مِنْ أَهْلِ الْجَنَّةِ» (البخاري ٤٨٤٦، عن أنس رضي الله عنه).\n\nووصيّةُ لقمان تذكر الصورةَ اليوميّة: ﴿وَٱغۡضُضۡ مِن صَوۡتِكَۚ﴾.",
+        plain: "After the verse forbidding raised voices, 'Umar spoke to the Prophet ﷺ so quietly that he had to ask him to repeat (al-Bukhari 4845); and Thabit ibn Qays, afraid his deeds were lost, was told: you are of the people of Paradise (al-Bukhari 4846). Lowering the voice is a sign of a heart tested for taqwa.",
+        plainAr: "بعد الآية التي نهت عن رفع الصوت صار عمرُ يكلّم النبيّ ﷺ بصوتٍ خافت حتى يستفهمه (البخاري ٤٨٤٥). وخاف ثابتُ بن قيس أن يكون عملُه قد بطل، فبُشّر بأنّه من أهل الجنّة (البخاري ٤٨٤٦). فخفضُ الصوت علامةُ قلبٍ امتُحن للتقوى.",
+        links: [
+          {
+            ref: "Surah Luqman (31:19)",
+            ar: "وَٱقۡصِدۡ فِي مَشۡيِكَ وَٱغۡضُضۡ مِن صَوۡتِكَۚ إِنَّ أَنكَرَ ٱلۡأَصۡوَٰتِ لَصَوۡتُ ٱلۡحَمِيرِ",
+            en: "And be moderate in your pace and lower your voice; indeed, the most disagreeable of sounds is the voice of donkeys.\"",
+            how: "Luqman gives the everyday form of the same manners: lower your voice.",
+            howAr: "ولقمانُ يذكر الصورةَ اليوميّة للأدب نفسه: ﴿وَٱغۡضُضۡ مِن صَوۡتِكَۚ﴾."
+          },
+          {
+            ref: "Surah Al-Hujurat (49:2)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَرۡفَعُوٓاْ أَصۡوَٰتَكُمۡ فَوۡقَ صَوۡتِ ٱلنَّبِيِّ وَلَا تَجۡهَرُواْ لَهُۥ بِٱلۡقَوۡلِ كَجَهۡرِ بَعۡضِكُمۡ لِبَعۡضٍ أَن تَحۡبَطَ أَعۡمَٰلُكُمۡ وَأَنتُمۡ لَا تَشۡعُرُونَ",
+            en: "O you who have believed, do not raise your voices above the voice of the Prophet or be loud to him in speech like the loudness of some of you to others, lest your deeds become worthless while you perceive not.",
+            how: "The verse before is the warning: do not raise your voices above the Prophet's voice, lest your deeds be lost.",
+            howAr: "والآيةُ التي قبلها هي التحذير: ﴿لَا تَرۡفَعُوٓاْ أَصۡوَٰتَكُمۡ فَوۡقَ صَوۡتِ ٱلنَّبِيِّ﴾."
+          }
+        ],
+        ref: "Surah Al-Hujurat (49:3), read with 49:2 and Luqman (31:19); Abu Bakr and 'Umar: Sahih al-Bukhari 4845, from Ibn Abi Mulaykah and Ibn az-Zubayr; Thabit ibn Qays: Sahih al-Bukhari 4846, from Anas",
+        refAr: "سورة الحجرات، الآية ٣، مع الآية ٢ وسورة لقمان ١٩؛ وأبو بكر وعمر: صحيح البخاري ٤٨٤٥، عن ابن أبي مليكة وابن الزبير. وثابتُ بن قيس: صحيح البخاري ٤٨٤٦، عن أنس رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -17315,6 +17518,13 @@ const TADABBUR = {
             en: "And do not extend your eyes toward that by which We have given enjoyment to [some] categories of them, [its being but] the splendor of worldly life by which We test them. And the provision of your Lord is better and more enduring.",
             how: "Al-A'la says people prefer the life of this world; Ta-Ha tells the Prophet ﷺ not to stretch his eyes towards it — and gives the provision of his Lord the same two words: better and more lasting.",
             howAr: "الأعلى تقول إنّ الناس يؤثرون الدنيا، وطه تنهى النبيَّ ﷺ أن يمدّ عينيه إليها، وتصف رزقَ ربّه بالكلمتين نفسيهما: ﴿وَرِزۡقُ رَبِّكَ خَيۡرٞ وَأَبۡقَىٰ﴾."
+          },
+          {
+            ref: "Surah Al-A'la (87:17)",
+            ar: "وَٱلۡأٓخِرَةُ خَيۡرٞ وَأَبۡقَىٰٓ",
+            en: "While the Hereafter is better and more enduring.",
+            how: "The next verse is the answer: and the Hereafter is better and more lasting.",
+            howAr: "والآيةُ التالية هي الجواب: ﴿وَٱلۡأٓخِرَةُ خَيۡرٞ وَأَبۡقَىٰٓ﴾."
           }
         ],
         ref: "Surah Al-A'la (87:16-19)",
@@ -17375,6 +17585,33 @@ const TADABBUR = {
         ref: "Surah Al-A'la (87:8), read with Al-Layl (92:5-7)",
         refAr: "سورة الأعلى، الآية ٨، مع سورة الليل، الآيات ٥–٧",
         strength: "quran"
+      },
+      {
+        n: 17,
+        ar: "وَٱلۡأٓخِرَةُ خَيۡرٞ وَأَبۡقَىٰٓ",
+        why: "And the Hereafter is better and more lasting. The verse before says: but you prefer the life of this world (87:16). Two words weigh the comparison: better, in what it is, and more lasting, in how long it stays. Ibn Kathir: how can a sensible person prefer what perishes over what remains?\n\nThe verses after say this is not new: it is in the earliest scriptures, the scriptures of Ibrahim and Musa (87:18-19). And Ad-Duha promises the Prophet ﷺ the same: the Hereafter is better for you than the first (93:4).\n\nThe Prophet ﷺ measured it: the space of a whip in Paradise is better than the world and all that is in it (al-Bukhari 6415, from Sahl ibn Sa'd).",
+        whyAr: "﴿وَٱلۡأٓخِرَةُ خَيۡرٞ وَأَبۡقَىٰٓ﴾. والآيةُ التي قبلها تقول: ﴿بَلۡ تُؤۡثِرُونَ ٱلۡحَيَوٰةَ ٱلدُّنۡيَا﴾. وكلمتان تزنان المقارنة: ﴿خَيۡرٞ﴾ في ذاتها، و﴿وَأَبۡقَىٰٓ﴾ في مدّتها. قال ابنُ كثير: فكيف يُؤثر عاقلٌ ما يفنى على ما يبقى؟\n\nوالآياتُ بعدها تقول إنّ هذا ليس جديدًا: ﴿إِنَّ هَٰذَا لَفِي ٱلصُّحُفِ ٱلۡأُولَىٰ﴾. والضحى تعد النبيّ ﷺ بالشيء نفسه: ﴿وَلَلۡأٓخِرَةُ خَيۡرٞ لَّكَ مِنَ ٱلۡأُولَىٰ﴾.\n\nوقاس النبيّ ﷺ ذلك: «مَوْضِعُ سَوْطٍ فِي الْجَنَّةِ خَيْرٌ مِنَ الدُّنْيَا وَمَا فِيهَا» (البخاري ٦٤١٥، عن سهل بن سعد رضي الله عنه).",
+        plain: "Better in what it is, more lasting in how long it stays: how can a sensible person prefer what perishes over what remains? (Ibn Kathir). The Prophet ﷺ said the space of a whip in Paradise is better than the world and all that is in it (al-Bukhari 6415).",
+        plainAr: "أفضلُ في ذاتها، وأبقى في مدّتها: فكيف يؤثر عاقلٌ ما يفنى على ما يبقى؟ (ابن كثير). وقال النبيّ ﷺ إنّ موضع سوطٍ في الجنّة أفضلُ من الدنيا كلّها (البخاري ٦٤١٥).",
+        links: [
+          {
+            ref: "Surah Ad-Duhaa (93:4)",
+            ar: "وَلَلۡأٓخِرَةُ خَيۡرٞ لَّكَ مِنَ ٱلۡأُولَىٰ",
+            en: "And the Hereafter is better for you than the first [life].",
+            how: "Ad-Duha promises the Prophet ﷺ the same: the Hereafter is better for you than the first.",
+            howAr: "والضحى تعد النبيّ ﷺ بالشيء نفسه: ﴿وَلَلۡأٓخِرَةُ خَيۡرٞ لَّكَ مِنَ ٱلۡأُولَىٰ﴾."
+          },
+          {
+            ref: "Surah Al-A'la (87:16)",
+            ar: "بَلۡ تُؤۡثِرُونَ ٱلۡحَيَوٰةَ ٱلدُّنۡيَا",
+            en: "But you prefer the worldly life,",
+            how: "The verse before is what this answers: but you prefer the life of this world.",
+            howAr: "والآيةُ التي قبلها هي ما تجيب عنه: ﴿بَلۡ تُؤۡثِرُونَ ٱلۡحَيَوٰةَ ٱلدُّنۡيَا﴾."
+          }
+        ],
+        ref: "Surah Al-A'la (87:17), read with 87:16-19 and Ad-Duha (93:4); what perishes and what remains: Tafsir Ibn Kathir on 87:17; the space of a whip: Sahih al-Bukhari 6415, from Sahl ibn Sa'd",
+        refAr: "سورة الأعلى، الآية ١٧، مع الآيات ١٦–١٩ وسورة الضحى ٤؛ وما يفنى وما يبقى: تفسير ابن كثير عند الآية. وموضعُ السوط: صحيح البخاري ٦٤١٥، عن سهل بن سعد رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
