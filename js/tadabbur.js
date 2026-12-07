@@ -2972,6 +2972,33 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:170), read with 2:171",
         refAr: "سورة البقرة، الآية ١٧٠، مع الآية ١٧١",
         strength: "quran"
+      },
+      {
+        n: 278,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَذَرُواْ مَا بَقِيَ مِنَ ٱلرِّبَوٰٓاْ إِن كُنتُم مُّؤۡمِنِينَ",
+        why: "O you who believe, fear Allah and give up what remains of interest, if you are believers. The command is addressed to people who already believe, and it reaches into money already owed to them.\n\nThe next verse gives the weight of it: if you do not, then be informed of a war from Allah and His Messenger; and if you repent, you may have your principal — do no wrong, and you will not be wronged (2:279).\n\nTwo verses before, Allah set out the rule behind it: He destroys interest and makes charity grow (2:276).",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَذَرُواْ مَا بَقِيَ مِنَ ٱلرِّبَوٰٓاْ إِن كُنتُم مُّؤۡمِنِينَ﴾. فالأمرُ موجّهٌ إلى من آمنوا أصلًا، ويصل إلى مالٍ لهم في ذمّة غيرهم.\n\nوالآيةُ التالية تُريك ثقلَه: ﴿فَإِن لَّمۡ تَفۡعَلُواْ فَأۡذَنُواْ بِحَرۡبٖ مِّنَ ٱللَّهِ وَرَسُولِهِۦۖ﴾، ثم: ﴿لَا تَظۡلِمُونَ وَلَا تُظۡلَمُونَ﴾.\n\nوقبلها بآيتين القاعدةُ التي وراءه: ﴿يَمۡحَقُ ٱللَّهُ ٱلرِّبَوٰاْ وَيُرۡبِي ٱلصَّدَقَٰتِۗ﴾.",
+        plain: "Addressed to people who already believe, the command reaches into interest still owed to them: give it up. The next verse shows its weight — otherwise, a war from Allah and His Messenger — and its fairness: keep your principal; wrong no one and be wronged by no one (2:279).",
+        plainAr: "الأمرُ موجّهٌ إلى المؤمنين، ويصل إلى الربا الذي ما زال لهم عند غيرهم: اتركوه. والآيةُ التالية تُريك ثقلَه وعدلَه: لكم رؤوسُ أموالكم، فلا تظلمون أحدًا ولا يظلمكم أحد.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:276)",
+            ar: "يَمۡحَقُ ٱللَّهُ ٱلرِّبَوٰاْ وَيُرۡبِي ٱلصَّدَقَٰتِۗ وَٱللَّهُ لَا يُحِبُّ كُلَّ كَفَّارٍ أَثِيمٍ",
+            en: "Allah destroys interest and gives increase for charities. And Allah does not like every sinning disbeliever.",
+            how: "Two verses before is the rule behind it: Allah destroys interest and makes charity grow.",
+            howAr: "وقبلها بآيتين القاعدة: ﴿يَمۡحَقُ ٱللَّهُ ٱلرِّبَوٰاْ وَيُرۡبِي ٱلصَّدَقَٰتِۗ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:279)",
+            ar: "فَإِن لَّمۡ تَفۡعَلُواْ فَأۡذَنُواْ بِحَرۡبٖ مِّنَ ٱللَّهِ وَرَسُولِهِۦۖ وَإِن تُبۡتُمۡ فَلَكُمۡ رُءُوسُ أَمۡوَٰلِكُمۡ لَا تَظۡلِمُونَ وَلَا تُظۡلَمُونَ",
+            en: "And if you do not, then be informed of a war [against you] from Allah and His Messenger. But if you repent, you may have your principal - [thus] you do no wrong, nor are you wronged.",
+            how: "The next verse gives the weight and the fairness: a war from Allah and His Messenger — and you may keep your principal.",
+            howAr: "والآيةُ التالية تذكر الثقلَ والعدل: ﴿وَإِن تُبۡتُمۡ فَلَكُمۡ رُءُوسُ أَمۡوَٰلِكُمۡ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:278), read with 2:276 and 2:279",
+        refAr: "سورة البقرة، الآية ٢٧٨، مع الآيتين ٢٧٦ و٢٧٩",
+        strength: "quran"
       }
     ]
   },
@@ -3476,6 +3503,13 @@ const TADABBUR = {
             en: "And whoever is blinded from remembrance of the Most Merciful - We appoint for him a devil, and he is to him a companion.",
             how: "Ta-Ha names the narrow life of the one who turns away; Az-Zukhruf names who keeps him company in it: whoever is blind to the remembrance of ar-Rahman, We assign him a devil as companion.",
             howAr: "سورةُ طه تذكر معيشةَ المُعرض الضنك، والزخرفُ تذكر من يرافقه فيها: ﴿وَمَن يَعۡشُ عَن ذِكۡرِ ٱلرَّحۡمَٰنِ نُقَيِّضۡ لَهُۥ شَيۡطَٰنٗا فَهُوَ لَهُۥ قَرِينٞ﴾."
+          },
+          {
+            ref: "Surah Ta-Ha (20:123)",
+            ar: "قَالَ ٱهۡبِطَا مِنۡهَا جَمِيعَۢاۖ بَعۡضُكُمۡ لِبَعۡضٍ عَدُوّٞۖ فَإِمَّا يَأۡتِيَنَّكُم مِّنِّي هُدٗى فَمَنِ ٱتَّبَعَ هُدَايَ فَلَا يَضِلُّ وَلَا يَشۡقَىٰ",
+            en: "[Allah] said, \"Descend from Paradise - all, [your descendants] being enemies to one another. And if there should come to you guidance from Me - then whoever follows My guidance will neither go astray [in the world] nor suffer [in the Hereafter].",
+            how: "The verse before gives the opposite path: whoever follows My guidance will neither go astray nor suffer.",
+            howAr: "والآيةُ التي قبلها تذكر الطريقَ المقابل: ﴿فَمَنِ ٱتَّبَعَ هُدَايَ فَلَا يَضِلُّ وَلَا يَشۡقَىٰ﴾."
           }
         ],
         ref: "Surah Ta-Ha (20:124), read with 20:125-126",
@@ -3807,6 +3841,33 @@ const TADABBUR = {
         ],
         ref: "Surah Ta-Ha (20:111), read with 20:112, Al 'Imran (3:2) and Al-Baqarah (2:255)",
         refAr: "سورة طه، الآية ١١١، مع الآية ١١٢ وسورة آل عمران ٢ وسورة البقرة ٢٥٥",
+        strength: "quran"
+      },
+      {
+        n: 123,
+        ar: "قَالَ ٱهۡبِطَا مِنۡهَا جَمِيعَۢاۖ بَعۡضُكُمۡ لِبَعۡضٍ عَدُوّٞۖ فَإِمَّا يَأۡتِيَنَّكُم مِّنِّي هُدٗى فَمَنِ ٱتَّبَعَ هُدَايَ فَلَا يَضِلُّ وَلَا يَشۡقَىٰ",
+        why: "He said: go down from it, both of you, all together, some of you enemies to others. And if guidance comes to you from Me, then whoever follows My guidance will neither go astray nor suffer.\n\nIt comes straight after Adam's forgiveness (20:122). The descent to earth is not a punishment without hope: it comes with a promise. Follow the guidance, and two things are removed: going astray in this world, and misery in the next.\n\nThe next verse gives the other path: whoever turns away from My remembrance, his will be a straitened life, and We will raise him blind on the Day of Resurrection (20:124).",
+        whyAr: "﴿قَالَ ٱهۡبِطَا مِنۡهَا جَمِيعَۢاۖ بَعۡضُكُمۡ لِبَعۡضٍ عَدُوّٞۖ فَإِمَّا يَأۡتِيَنَّكُم مِّنِّي هُدٗى فَمَنِ ٱتَّبَعَ هُدَايَ فَلَا يَضِلُّ وَلَا يَشۡقَىٰ﴾.\n\nوتأتي بعد التوبة على آدم مباشرة. فالهبوطُ إلى الأرض ليس عقوبةً بلا رجاء، بل معه وعد: اتّبع الهدى، فيُرفع عنك أمران: الضلالُ في الدنيا، والشقاءُ في الآخرة.\n\nوالآيةُ التالية تذكر الطريقَ الآخر: ﴿وَمَنۡ أَعۡرَضَ عَن ذِكۡرِي فَإِنَّ لَهُۥ مَعِيشَةٗ ضَنكٗا﴾.",
+        plain: "Right after Adam's forgiveness (20:122), the descent to earth comes with a promise: whoever follows Allah's guidance will neither go astray nor suffer. The next verse gives the other path: turning from His remembrance brings a straitened life (20:124).",
+        plainAr: "بعد التوبة على آدم يأتي الهبوطُ إلى الأرض ومعه وعد: من اتّبع هدى الله لم يضلّ ولم يشقَ. والآيةُ التالية تذكر الطريقَ الآخر: من أعرض عن ذكره عاش في ضيق.",
+        links: [
+          {
+            ref: "Surah Ta-Ha (20:122)",
+            ar: "ثُمَّ ٱجۡتَبَٰهُ رَبُّهُۥ فَتَابَ عَلَيۡهِ وَهَدَىٰ",
+            en: "Then his Lord chose him and turned to him in forgiveness and guided [him].",
+            how: "The verse before is the forgiveness it follows: his Lord chose him, turned to him, and guided him.",
+            howAr: "والآيةُ التي قبلها هي التوبةُ التي تأتي بعدها: ﴿ثُمَّ ٱجۡتَبَٰهُ رَبُّهُۥ فَتَابَ عَلَيۡهِ وَهَدَىٰ﴾."
+          },
+          {
+            ref: "Surah Ta-Ha (20:124)",
+            ar: "وَمَنۡ أَعۡرَضَ عَن ذِكۡرِي فَإِنَّ لَهُۥ مَعِيشَةٗ ضَنكٗا وَنَحۡشُرُهُۥ يَوۡمَ ٱلۡقِيَٰمَةِ أَعۡمَىٰ",
+            en: "And whoever turns away from My remembrance - indeed, he will have a depressed life, and We will gather him on the Day of Resurrection blind.\"",
+            how: "The next verse gives the other path: whoever turns away from My remembrance, his will be a straitened life.",
+            howAr: "والآيةُ التالية تذكر الطريقَ الآخر: ﴿وَمَنۡ أَعۡرَضَ عَن ذِكۡرِي فَإِنَّ لَهُۥ مَعِيشَةٗ ضَنكٗا﴾."
+          }
+        ],
+        ref: "Surah Ta-Ha (20:123), read with 20:122 and 20:124",
+        refAr: "سورة طه، الآية ١٢٣، مع الآيتين ١٢٢ و١٢٤",
         strength: "quran"
       }
     ]
@@ -6088,6 +6149,33 @@ const TADABBUR = {
         ref: "Surah Ar-Rum (30:8), read with 30:9 and Adh-Dhariyat (51:21)",
         refAr: "سورة الروم، الآية ٨، مع الآية ٩ وسورة الذاريات ٢١",
         strength: "quran"
+      },
+      {
+        n: 50,
+        ar: "فَٱنظُرۡ إِلَىٰٓ ءَاثَٰرِ رَحۡمَتِ ٱللَّهِ كَيۡفَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَآۚ إِنَّ ذَٰلِكَ لَمُحۡيِ ٱلۡمَوۡتَىٰۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ",
+        why: "So look at the effects of Allah's mercy — how He gives life to the earth after its death. Indeed, that is the One who gives life to the dead, and He is over all things competent.\n\nThe verse turns rain into an argument. Two verses before described it in stages: wind, cloud, breaking, rain, joy (30:48). Now the conclusion: the One who does this to dead ground will do it to the dead.\n\nAnd the rain is called 'the effects of Allah's mercy': green after dryness is mercy you can see.",
+        whyAr: "﴿فَٱنظُرۡ إِلَىٰٓ ءَاثَٰرِ رَحۡمَتِ ٱللَّهِ كَيۡفَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَآۚ إِنَّ ذَٰلِكَ لَمُحۡيِ ٱلۡمَوۡتَىٰۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ﴾.\n\nفالآيةُ تجعل المطرَ حجّة. والآيةُ قبلها بآيتين وصفته مراحل: ريح، ثم سحاب، ثم تقطيع، ثم مطر، ثم فرح. والآن النتيجة: من يفعل هذا بأرضٍ ميتة يفعله بالموتى.\n\nوالمطرُ سُمّي أثرًا لرحمة الله: فالخضرةُ بعد الجفاف رحمةٌ تُرى بالعين.",
+        plain: "Rain becomes an argument. Two verses before, it was described in stages (30:48); now the conclusion: the One who does this to dead ground will do it to the dead. And the rain is called 'the effects of Allah's mercy' — green after dryness is mercy you can see.",
+        plainAr: "يصير المطرُ حجّة. فقد وُصف قبل آيتين مراحل، والآن النتيجة: من يفعل هذا بأرضٍ ميتة يفعله بالموتى. والمطرُ سُمّي أثرًا للرحمة، فالخضرةُ بعد الجفاف رحمةٌ تُرى بالعين.",
+        links: [
+          {
+            ref: "Surah Ar-Rum (30:48)",
+            ar: "ٱللَّهُ ٱلَّذِي يُرۡسِلُ ٱلرِّيَٰحَ فَتُثِيرُ سَحَابٗا فَيَبۡسُطُهُۥ فِي ٱلسَّمَآءِ كَيۡفَ يَشَآءُ وَيَجۡعَلُهُۥ كِسَفٗا فَتَرَى ٱلۡوَدۡقَ يَخۡرُجُ مِنۡ خِلَٰلِهِۦۖ فَإِذَآ أَصَابَ بِهِۦ مَن يَشَآءُ مِنۡ عِبَادِهِۦٓ إِذَا هُمۡ يَسۡتَبۡشِرُونَ",
+            en: "It is Allah who sends the winds, and they stir the clouds and spread them in the sky however He wills, and He makes them fragments so you see the rain emerge from within them. And when He causes it to fall upon whom He wills of His servants, immediately they rejoice",
+            how: "Two verses before, the rain is described in stages: wind, cloud, breaking, rain, joy.",
+            howAr: "وقبلها بآيتين يُوصف المطرُ مراحل: ﴿ٱللَّهُ ٱلَّذِي يُرۡسِلُ ٱلرِّيَٰحَ فَتُثِيرُ سَحَابٗا﴾."
+          },
+          {
+            ref: "Surah Ar-Rum (30:51)",
+            ar: "وَلَئِنۡ أَرۡسَلۡنَا رِيحٗا فَرَأَوۡهُ مُصۡفَرّٗا لَّظَلُّواْ مِنۢ بَعۡدِهِۦ يَكۡفُرُونَ",
+            en: "But if We should send a [bad] wind and they saw [their crops] turned yellow, they would remain thereafter disbelievers.",
+            how: "The next verse warns: if We sent a wind and they saw it turn yellow, they would become ungrateful after it.",
+            howAr: "والآيةُ التالية تحذّر: ﴿وَلَئِنۡ أَرۡسَلۡنَا رِيحٗا فَرَأَوۡهُ مُصۡفَرّٗا لَّظَلُّواْ مِنۢ بَعۡدِهِۦ يَكۡفُرُونَ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rum (30:50), read with 30:48",
+        refAr: "سورة الروم، الآية ٥٠، مع الآية ٤٨",
+        strength: "quran"
       }
     ]
   },
@@ -7174,6 +7262,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al 'Imran (3:181), read with 3:182 and Al-Mujadilah (58:1)",
         refAr: "سورة آل عمران، الآية ١٨١، مع الآية ١٨٢ وسورة المجادلة ١",
+        strength: "quran"
+      },
+      {
+        n: 68,
+        ar: "إِنَّ أَوۡلَى ٱلنَّاسِ بِإِبۡرَٰهِيمَ لَلَّذِينَ ٱتَّبَعُوهُ وَهَٰذَا ٱلنَّبِيُّ وَٱلَّذِينَ ءَامَنُواْۗ وَٱللَّهُ وَلِيُّ ٱلۡمُؤۡمِنِينَ",
+        why: "Indeed, the people closest to Ibrahim are those who followed him, and this Prophet, and those who believe. And Allah is the Ally of the believers. It answers the claims of the verse before: Ibrahim was neither a Jew nor a Christian (3:67).\n\nCloseness to Ibrahim is not by lineage or by name, but by following. Three groups are named: those who followed him in his own time, the Prophet ﷺ, and the believers with him.\n\nAn-Nahl gives the command behind it: follow the religion of Ibrahim, upright (16:123).",
+        whyAr: "﴿إِنَّ أَوۡلَى ٱلنَّاسِ بِإِبۡرَٰهِيمَ لَلَّذِينَ ٱتَّبَعُوهُ وَهَٰذَا ٱلنَّبِيُّ وَٱلَّذِينَ ءَامَنُواْۗ وَٱللَّهُ وَلِيُّ ٱلۡمُؤۡمِنِينَ﴾. وهي جوابُ الدعاوى في الآية التي قبلها: ﴿مَا كَانَ إِبۡرَٰهِيمُ يَهُودِيّٗا وَلَا نَصۡرَانِيّٗا﴾.\n\nفالقربُ من إبراهيم ليس بالنسب ولا بالاسم، بل بالاتّباع. وتذكر الآيةُ ثلاثَ فئات: من اتّبعوه في زمانه، والنبيَّ ﷺ، والمؤمنين معه.\n\nوالنحلُ تذكر الأمرَ الذي وراء ذلك: ﴿أَنِ ٱتَّبِعۡ مِلَّةَ إِبۡرَٰهِيمَ حَنِيفٗاۖ﴾.",
+        plain: "Closeness to Ibrahim is not by lineage or name but by following: those who followed him in his time, the Prophet ﷺ, and the believers. It answers the claims that he was a Jew or a Christian (3:67), and An-Nahl gives the command behind it: follow the religion of Ibrahim (16:123).",
+        plainAr: "القربُ من إبراهيم ليس بالنسب ولا بالاسم، بل بالاتّباع: من اتّبعوه في زمانه، والنبيّ ﷺ، والمؤمنون. وهي جوابُ من ادّعوا أنّه يهوديّ أو نصرانيّ، والنحلُ تذكر الأمرَ باتّباع ملّته.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:67)",
+            ar: "مَا كَانَ إِبۡرَٰهِيمُ يَهُودِيّٗا وَلَا نَصۡرَانِيّٗا وَلَٰكِن كَانَ حَنِيفٗا مُّسۡلِمٗا وَمَا كَانَ مِنَ ٱلۡمُشۡرِكِينَ",
+            en: "Abraham was neither a Jew nor a Christian, but he was one inclining toward truth, a Muslim [submitting to Allah]. And he was not of the polytheists.",
+            how: "The verse before is the claim it answers: Ibrahim was neither a Jew nor a Christian.",
+            howAr: "والآيةُ التي قبلها هي الدعوى التي تجيب عنها: ﴿مَا كَانَ إِبۡرَٰهِيمُ يَهُودِيّٗا وَلَا نَصۡرَانِيّٗا﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:69)",
+            ar: "وَدَّت طَّآئِفَةٞ مِّنۡ أَهۡلِ ٱلۡكِتَٰبِ لَوۡ يُضِلُّونَكُمۡ وَمَا يُضِلُّونَ إِلَّآ أَنفُسَهُمۡ وَمَا يَشۡعُرُونَ",
+            en: "A faction of the people of the Scripture wish they could mislead you. But they do not mislead except themselves, and they perceive [it] not.",
+            how: "The next verse warns of a group who wish to lead the believers astray.",
+            howAr: "والآيةُ التالية تحذّر: ﴿وَدَّت طَّآئِفَةٞ مِّنۡ أَهۡلِ ٱلۡكِتَٰبِ لَوۡ يُضِلُّونَكُمۡ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:68), read with 3:67 and An-Nahl (16:123)",
+        refAr: "سورة آل عمران، الآية ٦٨، مع الآية ٦٧ وسورة النحل ١٢٣",
         strength: "quran"
       }
     ]
@@ -10873,6 +10988,33 @@ const TADABBUR = {
         ref: "Surah At-Tawbah (9:52), read with 9:50-51",
         refAr: "سورة التوبة، الآية ٥٢، مع الآيتين ٥٠ و٥١",
         strength: "quran"
+      },
+      {
+        n: 125,
+        ar: "وَأَمَّا ٱلَّذِينَ فِي قُلُوبِهِم مَّرَضٞ فَزَادَتۡهُمۡ رِجۡسًا إِلَىٰ رِجۡسِهِمۡ وَمَاتُواْ وَهُمۡ كَٰفِرُونَ",
+        why: "But as for those in whose hearts is a disease, it increases them in filth added to their filth, and they die while they are disbelievers. The verse before gave the believers' side: a new surah increased them in faith, and they rejoiced (9:124).\n\nThe same revelation adds to what is already in the heart: faith to faith, and filth to filth. The danger is not one bad moment, but the slow addition until death.\n\nThe next verse asks: do they not see that they are tested every year once or twice, yet they do not repent or remember? (9:126).",
+        whyAr: "﴿وَأَمَّا ٱلَّذِينَ فِي قُلُوبِهِم مَّرَضٞ فَزَادَتۡهُمۡ رِجۡسًا إِلَىٰ رِجۡسِهِمۡ وَمَاتُواْ وَهُمۡ كَٰفِرُونَ﴾. والآيةُ التي قبلها ذكرت جانبَ المؤمنين: سورةٌ جديدة زادتهم إيمانًا ففرحوا.\n\nفالوحيُ نفسه يزيد ما في القلب أصلًا: إيمانًا على إيمان، ورجسًا على رجس. والخطرُ ليس لحظةً سيّئة واحدة، بل الزيادةُ البطيئة حتى الموت.\n\nوالآيةُ التالية تسأل: ﴿أَوَلَا يَرَوۡنَ أَنَّهُمۡ يُفۡتَنُونَ فِي كُلِّ عَامٖ مَّرَّةً أَوۡ مَرَّتَيۡنِ ثُمَّ لَا يَتُوبُونَ وَلَا هُمۡ يَذَّكَّرُونَ﴾.",
+        plain: "The same revelation adds to what is already in the heart: faith to faith for the believers (9:124), filth to filth for the diseased heart. The danger is not one bad moment but slow addition until death. They are tested once or twice a year, and still do not turn back (9:126).",
+        plainAr: "الوحيُ نفسه يزيد ما في القلب: إيمانًا على إيمان للمؤمنين، ورجسًا على رجس للقلب المريض. والخطرُ ليس لحظةً سيّئة، بل الزيادةُ البطيئة حتى الموت. وتأتيهم الفتنُ سنةً بعد سنة، ثم لا يرجعون.",
+        links: [
+          {
+            ref: "Surah At-Tawbah (9:124)",
+            ar: "وَإِذَا مَآ أُنزِلَتۡ سُورَةٞ فَمِنۡهُم مَّن يَقُولُ أَيُّكُمۡ زَادَتۡهُ هَٰذِهِۦٓ إِيمَٰنٗاۚ فَأَمَّا ٱلَّذِينَ ءَامَنُواْ فَزَادَتۡهُمۡ إِيمَٰنٗا وَهُمۡ يَسۡتَبۡشِرُونَ",
+            en: "And whenever a surah is revealed, there are among the hypocrites those who say, \"Which of you has this increased faith?\" As for those who believed, it has increased them in faith, while they are rejoicing.",
+            how: "The verse before gives the believers' side: it increased them in faith, and they rejoice.",
+            howAr: "والآيةُ التي قبلها تذكر جانبَ المؤمنين: ﴿فَأَمَّا ٱلَّذِينَ ءَامَنُواْ فَزَادَتۡهُمۡ إِيمَٰنٗا وَهُمۡ يَسۡتَبۡشِرُونَ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:126)",
+            ar: "أَوَلَا يَرَوۡنَ أَنَّهُمۡ يُفۡتَنُونَ فِي كُلِّ عَامٖ مَّرَّةً أَوۡ مَرَّتَيۡنِ ثُمَّ لَا يَتُوبُونَ وَلَا هُمۡ يَذَّكَّرُونَ",
+            en: "Do they not see that they are tried every year once or twice but then they do not repent nor do they remember?",
+            how: "The next verse asks: do they not see that they are tested every year once or twice?",
+            howAr: "والآيةُ التالية تسأل: ﴿أَوَلَا يَرَوۡنَ أَنَّهُمۡ يُفۡتَنُونَ فِي كُلِّ عَامٖ مَّرَّةً أَوۡ مَرَّتَيۡنِ﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:125), read with 9:124 and 9:126",
+        refAr: "سورة التوبة، الآية ١٢٥، مع الآيتين ١٢٤ و١٢٦",
+        strength: "quran"
       }
     ]
   },
@@ -12065,6 +12207,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Hashr (59:24), read with 59:1 and Al-A'raf (7:180)",
         refAr: "سورة الحشر، الآية ٢٤، مع الآية ١ وسورة الأعراف ١٨٠",
+        strength: "quran"
+      },
+      {
+        n: 1,
+        ar: "سَبَّحَ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+        why: "Whatever is in the heavens and whatever is on the earth glorifies Allah, and He is the Almighty, the Wise. Al-Hashr opens with glorification, and its last verse closes with the same: whatever is in the heavens and the earth glorifies Him, and He is the Almighty, the Wise (59:24).\n\nBetween the two, the surah tells of a siege, an exile, the division of wealth, and the hypocrites' broken promises. All of it is placed inside the same frame: everything glorifies Allah, and He is Almighty and Wise in what He decrees.\n\nThe next verse begins the story: it is He who expelled those who disbelieved among the People of the Book from their homes (59:2).",
+        whyAr: "﴿سَبَّحَ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾. تبدأ الحشرُ بالتسبيح، وآخرُ آيةٍ فيها تُختم به: ﴿يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾.\n\nوبين الطرفين تحكي السورةُ حصارًا، وجلاءً، وقسمةَ أموال، ووعودَ المنافقين التي نقضوها. وكلُّ ذلك داخلَ الإطار نفسه: كلُّ شيءٍ يسبّح الله، والله غالبٌ لا يُغلب، حكيمٌ فيما يقضي.\n\nوالآيةُ التالية تبدأ القصّة: ﴿هُوَ ٱلَّذِيٓ أَخۡرَجَ ٱلَّذِينَ كَفَرُواْ مِنۡ أَهۡلِ ٱلۡكِتَٰبِ مِن دِيَٰرِهِمۡ﴾.",
+        plain: "Al-Hashr opens and closes with the same glorification (59:24). Between the two it tells of a siege, an exile, the division of wealth and the hypocrites' broken promises — all set inside one frame: everything glorifies Allah, and He is Almighty and Wise in what He decrees.",
+        plainAr: "تبدأ الحشرُ بالتسبيح وتُختم به. وبين الطرفين حصارٌ، وجلاء، وقسمةُ أموال، ووعودٌ نقضها المنافقون، وكلُّ ذلك داخلَ إطارٍ واحد: كلُّ شيءٍ يسبّح الله، والله غالبٌ لا يُغلب، حكيمٌ فيما يقضي.",
+        links: [
+          {
+            ref: "Surah Al-Hashr (59:24)",
+            ar: "هُوَ ٱللَّهُ ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+            en: "He is Allah, the Creator, the Inventor, the Fashioner; to Him belong the best names. Whatever is in the heavens and earth is exalting Him. And He is the Exalted in Might, the Wise.",
+            how: "The last verse of the surah closes with the same glorification.",
+            howAr: "وآخرُ آيةٍ في السورة تُختم بالتسبيح نفسه: ﴿يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾."
+          },
+          {
+            ref: "Surah Al-Hashr (59:2)",
+            ar: "هُوَ ٱلَّذِيٓ أَخۡرَجَ ٱلَّذِينَ كَفَرُواْ مِنۡ أَهۡلِ ٱلۡكِتَٰبِ مِن دِيَٰرِهِمۡ لِأَوَّلِ ٱلۡحَشۡرِۚ مَا ظَنَنتُمۡ أَن يَخۡرُجُواْۖ وَظَنُّوٓاْ أَنَّهُم مَّانِعَتُهُمۡ حُصُونُهُم مِّنَ ٱللَّهِ فَأَتَىٰهُمُ ٱللَّهُ مِنۡ حَيۡثُ لَمۡ يَحۡتَسِبُواْۖ وَقَذَفَ فِي قُلُوبِهِمُ ٱلرُّعۡبَۚ يُخۡرِبُونَ بُيُوتَهُم بِأَيۡدِيهِمۡ وَأَيۡدِي ٱلۡمُؤۡمِنِينَ فَٱعۡتَبِرُواْ يَٰٓأُوْلِي ٱلۡأَبۡصَٰرِ",
+            en: "It is He who expelled the ones who disbelieved among the People of the Scripture from their homes at the first gathering. You did not think they would leave, and they thought that their fortresses would protect them from Allah; but [the decree of] Allah came upon them from where they had not expected, and He cast terror into their hearts [so] they destroyed their houses by their [own] hands and the hands of the believers. So take warning, O people of vision.",
+            how: "The next verse begins the story: it is He who expelled those who disbelieved from their homes.",
+            howAr: "والآيةُ التالية تبدأ القصّة: ﴿هُوَ ٱلَّذِيٓ أَخۡرَجَ ٱلَّذِينَ كَفَرُواْ مِنۡ أَهۡلِ ٱلۡكِتَٰبِ مِن دِيَٰرِهِمۡ﴾."
+          }
+        ],
+        ref: "Surah Al-Hashr (59:1), read with 59:2 and 59:24",
+        refAr: "سورة الحشر، الآية ١، مع الآيتين ٢ و٢٤",
         strength: "quran"
       }
     ]
@@ -15973,6 +16142,33 @@ const TADABBUR = {
         ref: "Surah Az-Zumar (39:5), read with Al-A'raf (7:54)",
         refAr: "سورة الزمر، الآية ٥، مع سورة الأعراف ٥٤",
         strength: "quran"
+      },
+      {
+        n: 67,
+        ar: "وَمَا قَدَرُواْ ٱللَّهَ حَقَّ قَدۡرِهِۦ وَٱلۡأَرۡضُ جَمِيعٗا قَبۡضَتُهُۥ يَوۡمَ ٱلۡقِيَٰمَةِ وَٱلسَّمَٰوَٰتُ مَطۡوِيَّٰتُۢ بِيَمِينِهِۦۚ سُبۡحَٰنَهُۥ وَتَعَٰلَىٰ عَمَّا يُشۡرِكُونَ",
+        why: "They have not appraised Allah with His true worth, while the whole earth will be within His grip on the Day of Resurrection, and the heavens will be folded in His right hand. Glorified and exalted is He above what they associate with Him.\n\nThe verse sets the measure: what the whole earth and the heavens are in His grip and His hand. Whoever sets an idol beside Him has not understood that measure. Al-Hajj uses the same opening words after the parable of the fly (22:74).\n\nAnd the next verse moves to the Horn: it is blown, and whoever is in the heavens and the earth falls dead, except whom Allah wills (39:68).",
+        whyAr: "﴿وَمَا قَدَرُواْ ٱللَّهَ حَقَّ قَدۡرِهِۦ وَٱلۡأَرۡضُ جَمِيعٗا قَبۡضَتُهُۥ يَوۡمَ ٱلۡقِيَٰمَةِ وَٱلسَّمَٰوَٰتُ مَطۡوِيَّٰتُۢ بِيَمِينِهِۦۚ سُبۡحَٰنَهُۥ وَتَعَٰلَىٰ عَمَّا يُشۡرِكُونَ﴾.\n\nفالآيةُ تضع الميزان: ما الأرضُ كلُّها والسماواتُ في قبضته ويمينه. فمن جعل معه صنمًا لم يعرف هذا الميزان. والحجُّ تستعمل الكلماتِ نفسها في أوّلها بعد مثل الذباب: ﴿مَا قَدَرُواْ ٱللَّهَ حَقَّ قَدۡرِهِۦٓۚ إِنَّ ٱللَّهَ لَقَوِيٌّ عَزِيزٌ﴾.\n\nوالآيةُ التالية تنتقل إلى الصور: ﴿وَنُفِخَ فِي ٱلصُّورِ فَصَعِقَ مَن فِي ٱلسَّمَٰوَٰتِ وَمَن فِي ٱلۡأَرۡضِ﴾.",
+        plain: "The verse sets the measure of Allah's greatness: the whole earth in His grip, the heavens folded in His right hand on the Day of Resurrection. Whoever sets an idol beside Him has not understood that measure — the same words Al-Hajj uses after the parable of the fly (22:74).",
+        plainAr: "الآيةُ تضع ميزانَ عظمة الله: الأرضُ كلُّها في قبضته، والسماواتُ مطويّةٌ بيمينه يوم القيامة. فمن جعل معه صنمًا لم يعرف هذا الميزان، وهي الكلماتُ نفسها التي تستعملها سورةُ الحجّ بعد مثل الذباب.",
+        links: [
+          {
+            ref: "Surah Al-Hajj (22:74)",
+            ar: "مَا قَدَرُواْ ٱللَّهَ حَقَّ قَدۡرِهِۦٓۚ إِنَّ ٱللَّهَ لَقَوِيٌّ عَزِيزٌ",
+            en: "They have not appraised Allah with true appraisal. Indeed, Allah is Powerful and Exalted in Might.",
+            how: "Al-Hajj uses the same opening words after the parable of the fly.",
+            howAr: "والحجُّ تستعمل الكلماتِ نفسها: ﴿مَا قَدَرُواْ ٱللَّهَ حَقَّ قَدۡرِهِۦٓۚ﴾."
+          },
+          {
+            ref: "Surah Az-Zumar (39:68)",
+            ar: "وَنُفِخَ فِي ٱلصُّورِ فَصَعِقَ مَن فِي ٱلسَّمَٰوَٰتِ وَمَن فِي ٱلۡأَرۡضِ إِلَّا مَن شَآءَ ٱللَّهُۖ ثُمَّ نُفِخَ فِيهِ أُخۡرَىٰ فَإِذَا هُمۡ قِيَامٞ يَنظُرُونَ",
+            en: "And the Horn will be blown, and whoever is in the heavens and whoever is on the earth will fall dead except whom Allah wills. Then it will be blown again, and at once they will be standing, looking on.",
+            how: "The next verse moves to the Horn: it is blown, and whoever is in the heavens and the earth falls dead.",
+            howAr: "والآيةُ التالية تنتقل إلى الصور: ﴿وَنُفِخَ فِي ٱلصُّورِ فَصَعِقَ مَن فِي ٱلسَّمَٰوَٰتِ وَمَن فِي ٱلۡأَرۡضِ﴾."
+          }
+        ],
+        ref: "Surah Az-Zumar (39:67), read with 39:68 and Al-Hajj (22:74)",
+        refAr: "سورة الزمر، الآية ٦٧، مع الآية ٦٨ وسورة الحجّ ٧٤",
+        strength: "quran"
       }
     ]
   },
@@ -18061,6 +18257,33 @@ const TADABBUR = {
         ref: "Surah Ibrahim (14:44), read with 14:42-43 and Al-Munafiqun (63:10)",
         refAr: "سورة إبراهيم، الآية ٤٤، مع الآيتين ٤٢ و٤٣ وسورة المنافقون ١٠",
         strength: "quran"
+      },
+      {
+        n: 27,
+        ar: "يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ بِٱلۡقَوۡلِ ٱلثَّابِتِ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَفِي ٱلۡأٓخِرَةِۖ وَيُضِلُّ ٱللَّهُ ٱلظَّٰلِمِينَۚ وَيَفۡعَلُ ٱللَّهُ مَا يَشَآءُ",
+        why: "Allah keeps firm those who believe with the firm word, in the life of this world and in the Hereafter. And Allah sends astray the wrongdoers, and Allah does what He wills.\n\nThe Prophet ﷺ explained the firm word in the grave: when the believer is seated in his grave and is visited, he bears witness that there is no god but Allah and that Muhammad is the Messenger of Allah — that is His saying, Allah keeps firm those who believe (al-Bukhari 1369, from al-Bara' ibn 'Azib).\n\nIt comes after the parable of the two trees (14:24-26): the good word has a firm root, and here is what that root does — it holds the believer steady when everything else shakes.",
+        whyAr: "﴿يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ بِٱلۡقَوۡلِ ٱلثَّابِتِ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَفِي ٱلۡأٓخِرَةِۖ وَيُضِلُّ ٱللَّهُ ٱلظَّٰلِمِينَۚ وَيَفۡعَلُ ٱللَّهُ مَا يَشَآءُ﴾.\n\nوفسّر النبيّ ﷺ القولَ الثابت في القبر: «إِذَا أُقْعِدَ الْمُؤْمِنُ فِي قَبْرِهِ أُتِيَ، ثُمَّ شَهِدَ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ، وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ»، وقال إنّ ذلك هو المرادُ بهذه الآية (البخاري ١٣٦٩، رواه البراءُ بن عازب).\n\nوتأتي بعد مثل الشجرتين: الكلمةُ الطيّبة أصلُها ثابت، وهذا ما يفعله ذلك الأصل: يُثبّت المؤمنَ حين يهتزّ كلُّ شيءٍ سواه.",
+        plain: "The firm word holds the believer steady in this life and the next. The Prophet ﷺ explained it in the grave: the believer, seated and questioned, bears witness that there is no god but Allah and that Muhammad is His Messenger (al-Bukhari 1369). It is what the good tree's firm root does (14:24).",
+        plainAr: "القولُ الثابت يُثبّت المؤمنَ في حياته وبعد موته. وفسّره النبيّ ﷺ في القبر: يُقعد المؤمن ويُسأل، فيشهد بالتوحيد وبرسالة محمّد ﷺ (البخاري ١٣٦٩). وهذا ما يفعله الأصلُ الثابت للشجرة الطيّبة.",
+        links: [
+          {
+            ref: "Surah Ibrahim (14:26)",
+            ar: "وَمَثَلُ كَلِمَةٍ خَبِيثَةٖ كَشَجَرَةٍ خَبِيثَةٍ ٱجۡتُثَّتۡ مِن فَوۡقِ ٱلۡأَرۡضِ مَا لَهَا مِن قَرَارٖ",
+            en: "And the example of a bad word is like a bad tree, uprooted from the surface of the earth, not having any stability.",
+            how: "The verse before is the other tree: a bad word, uprooted, with no stability.",
+            howAr: "والآيةُ التي قبلها هي الشجرةُ الأخرى: ﴿ٱجۡتُثَّتۡ مِن فَوۡقِ ٱلۡأَرۡضِ مَا لَهَا مِن قَرَارٖ﴾."
+          },
+          {
+            ref: "Surah Ibrahim (14:28)",
+            ar: "۞ أَلَمۡ تَرَ إِلَى ٱلَّذِينَ بَدَّلُواْ نِعۡمَتَ ٱللَّهِ كُفۡرٗا وَأَحَلُّواْ قَوۡمَهُمۡ دَارَ ٱلۡبَوَارِ",
+            en: "Have you not considered those who exchanged the favor of Allah for disbelief and settled their people [in] the home of ruin?",
+            how: "The next verse turns to those who exchanged Allah's favour for disbelief.",
+            howAr: "والآيةُ التالية تنتقل إلى من بدّلوا النعمة: ﴿أَلَمۡ تَرَ إِلَى ٱلَّذِينَ بَدَّلُواْ نِعۡمَتَ ٱللَّهِ كُفۡرٗا﴾."
+          }
+        ],
+        ref: "Surah Ibrahim (14:27), read with 14:24-26; the firm word in the grave: Sahih al-Bukhari 1369, from al-Bara' ibn 'Azib",
+        refAr: "سورة إبراهيم، الآية ٢٧، مع الآيات ٢٤–٢٦؛ والقولُ الثابت في القبر: صحيح البخاري ١٣٦٩، عن البراء بن عازب رضي الله عنهما",
+        strength: "hadith"
       }
     ]
   },

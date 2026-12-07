@@ -8318,6 +8318,10 @@ the home count 578 → 666, runs counted in full):**
     pointed at; Monday fill 7 December 2026; 81:19 cites Ibn Kathir on
     who the 'noble messenger' is — Jibril there, Muhammad ﷺ in 69:40.
     A link to a run entry uses L(69, 38, …, 40)). Home 858.
+36. 39:67, 14:27, 20:123, 3:68, 9:125, 2:278, 30:50, 59:1 (all already
+    pointed at; Monday fill 7 December 2026; al-Bukhari 1369 — the firm
+    word in the grave. Return link added in 20:124). Home 866.
+    qscan flags 'رضي الله عنهما' inside whyAr — name the narrator plainly.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
