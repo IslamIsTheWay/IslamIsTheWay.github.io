@@ -3053,6 +3053,33 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:129), read with 2:127-128 and Al-Jumu'ah (62:2)",
         refAr: "سورة البقرة، الآية ١٢٩، مع الآيتين ١٢٧ و١٢٨ وسورة الجمعة ٢",
         strength: "quran"
+      },
+      {
+        n: 279,
+        ar: "فَإِن لَّمۡ تَفۡعَلُواْ فَأۡذَنُواْ بِحَرۡبٖ مِّنَ ٱللَّهِ وَرَسُولِهِۦۖ وَإِن تُبۡتُمۡ فَلَكُمۡ رُءُوسُ أَمۡوَٰلِكُمۡ لَا تَظۡلِمُونَ وَلَا تُظۡلَمُونَ",
+        why: "And if you do not, then be informed of a war from Allah and His Messenger. And if you repent, you may have your principal — do no wrong, and you will not be wronged. It follows the command to give up what remains of interest (2:278).\n\nNo other sin in the Quran is described with these words: a war from Allah and His Messenger. Yet the door is open in the same verse: repent, and you keep what you lent.\n\nThe rule is fairness on both sides: the lender takes no extra, and loses nothing of his own. The next verse adds mercy: if the debtor is in hardship, give him time until ease — and to forgive it as charity is better (2:280).",
+        whyAr: "﴿فَإِن لَّمۡ تَفۡعَلُواْ فَأۡذَنُواْ بِحَرۡبٖ مِّنَ ٱللَّهِ وَرَسُولِهِۦۖ وَإِن تُبۡتُمۡ فَلَكُمۡ رُءُوسُ أَمۡوَٰلِكُمۡ لَا تَظۡلِمُونَ وَلَا تُظۡلَمُونَ﴾. وتأتي بعد الأمر بالتخلّي عن بقيّة الفوائد الربويّة.\n\nفإعلانُ الحرب على المرابي وصفٌ شديدٌ جدًّا لهذا الذنب. ومع ذلك فالبابُ مفتوحٌ في الآية نفسها: تُب، ولك ما أقرضت.\n\nوالقاعدةُ عدلٌ من الجهتين: المُقرض لا يأخذ زيادة، ولا يخسر شيئًا من ماله. والآيةُ التالية تضيف الرحمة: ﴿وَإِن كَانَ ذُو عُسۡرَةٖ فَنَظِرَةٌ إِلَىٰ مَيۡسَرَةٖۚ وَأَن تَصَدَّقُواْ خَيۡرٞ لَّكُمۡ﴾.",
+        plain: "A very severe description of the sin — a war from Allah and His Messenger — and in the same verse an open door: repent, and keep what you lent. Fairness on both sides: the lender takes no extra and loses nothing of his own. Then mercy: give the struggling debtor time, and forgiving it is better (2:280).",
+        plainAr: "وصفٌ شديد لهذا الذنب: إعلانُ حربٍ على المرابي، وفي الآية نفسها بابٌ مفتوح: تُب، ولك رأسُ مالك. والعدلُ من الجهتين: لا زيادةَ للمُقرض، ولا نقصَ عليه. ثم الرحمة: أمهِل المعسر، والعفوُ أفضل.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:278)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَذَرُواْ مَا بَقِيَ مِنَ ٱلرِّبَوٰٓاْ إِن كُنتُم مُّؤۡمِنِينَ",
+            en: "O you who have believed, fear Allah and give up what remains [due to you] of interest, if you should be believers.",
+            how: "The verse before is the command: fear Allah and give up what remains of interest.",
+            howAr: "والآيةُ التي قبلها هي الأمر: ﴿ٱتَّقُواْ ٱللَّهَ وَذَرُواْ مَا بَقِيَ مِنَ ٱلرِّبَوٰٓاْ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:280)",
+            ar: "وَإِن كَانَ ذُو عُسۡرَةٖ فَنَظِرَةٌ إِلَىٰ مَيۡسَرَةٖۚ وَأَن تَصَدَّقُواْ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ",
+            en: "And if someone is in hardship, then [let there be] postponement until [a time of] ease. But if you give [from your right as] charity, then it is better for you, if you only knew.",
+            how: "The next verse adds mercy: if the debtor is in hardship, give him time until ease.",
+            howAr: "والآيةُ التالية تضيف الرحمة: ﴿وَإِن كَانَ ذُو عُسۡرَةٖ فَنَظِرَةٌ إِلَىٰ مَيۡسَرَةٖۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:279), read with 2:278 and 2:280",
+        refAr: "سورة البقرة، الآية ٢٧٩، مع الآيتين ٢٧٨ و٢٨٠",
+        strength: "quran"
       }
     ]
   },
@@ -4794,6 +4821,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Mu'minun (23:102), read with 23:101-103 and Al-A'raf (7:8)",
         refAr: "سورة المؤمنون، الآية ١٠٢، مع الآيات ١٠١–١٠٣ وسورة الأعراف ٨",
+        strength: "quran"
+      },
+      {
+        n: 103,
+        ar: "وَمَنۡ خَفَّتۡ مَوَٰزِينُهُۥ فَأُوْلَٰٓئِكَ ٱلَّذِينَ خَسِرُوٓاْ أَنفُسَهُمۡ فِي جَهَنَّمَ خَٰلِدُونَ",
+        why: "And those whose scales are light — those are the ones who have lost themselves, abiding in Hell forever. It is the other side of the verse before: those whose scales are heavy are the successful (23:102).\n\nThe loss is described as losing 'themselves': not wealth or family, but the very self that was given to them to use well.\n\nThe next verses describe them: the Fire burns their faces, and they grimace in it (23:104). Al-A'raf says the same of light scales: those are the ones who have lost themselves, because they used to wrong Our signs (7:9).",
+        whyAr: "﴿وَمَنۡ خَفَّتۡ مَوَٰزِينُهُۥ فَأُوْلَٰٓئِكَ ٱلَّذِينَ خَسِرُوٓاْ أَنفُسَهُمۡ فِي جَهَنَّمَ خَٰلِدُونَ﴾. وهي الجانبُ الآخر من الآية التي قبلها: ﴿فَمَن ثَقُلَتۡ مَوَٰزِينُهُۥ فَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ﴾.\n\nوالخسارةُ وُصفت بأنّها خسارةُ النفس: لا المال ولا الأهل، بل النفسُ ذاتُها التي أُعطيت لتُحسن استعمالها.\n\nوالآيةُ التالية تصفهم: ﴿تَلۡفَحُ وُجُوهَهُمُ ٱلنَّارُ وَهُمۡ فِيهَا كَٰلِحُونَ﴾.",
+        plain: "The other side of heavy scales (23:102): light scales are the loss of 'themselves' — not wealth or family, but the very self they were given to use well. The next verse describes the Fire on their faces (23:104), and Al-A'raf uses the same words (7:9).",
+        plainAr: "الجانبُ الآخر من ثقل الموازين: خفّتُها خسارةُ النفس، لا المال ولا الأهل، بل النفسُ ذاتُها التي أُعطيت لتُحسن استعمالها. والآيةُ التالية تصف لهيبًا يصيب الوجوه.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:102)",
+            ar: "فَمَن ثَقُلَتۡ مَوَٰزِينُهُۥ فَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+            en: "And those whose scales are heavy [with good deeds] - it is they who are the successful.",
+            how: "The verse before is the other side: those whose scales are heavy are the successful.",
+            howAr: "والآيةُ التي قبلها هي الجانبُ الآخر: ﴿فَمَن ثَقُلَتۡ مَوَٰزِينُهُۥ فَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:104)",
+            ar: "تَلۡفَحُ وُجُوهَهُمُ ٱلنَّارُ وَهُمۡ فِيهَا كَٰلِحُونَ",
+            en: "The Fire will sear their faces, and they therein will have taut smiles.",
+            how: "The next verse describes them: the Fire burns their faces.",
+            howAr: "والآيةُ التالية تصفهم: ﴿تَلۡفَحُ وُجُوهَهُمُ ٱلنَّارُ وَهُمۡ فِيهَا كَٰلِحُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:103), read with 23:102, 23:104 and Al-A'raf (7:9)",
+        refAr: "سورة المؤمنون، الآية ١٠٣، مع الآيتين ١٠٢ و١٠٤ وسورة الأعراف ٩",
         strength: "quran"
       }
     ]
@@ -7526,6 +7580,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al 'Imran (3:68), read with 3:67 and An-Nahl (16:123)",
         refAr: "سورة آل عمران، الآية ٦٨، مع الآية ٦٧ وسورة النحل ١٢٣",
+        strength: "quran"
+      },
+      {
+        n: 62,
+        ar: "إِنَّ هَٰذَا لَهُوَ ٱلۡقَصَصُ ٱلۡحَقُّۚ وَمَا مِنۡ إِلَٰهٍ إِلَّا ٱللَّهُۚ وَإِنَّ ٱللَّهَ لَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+        why: "Indeed, this is the true account, and there is no god except Allah; and indeed, Allah is the Almighty, the Wise. It closes the passage about 'Isa: his example with Allah is like Adam's (3:59), and the invitation to invoke Allah's curse upon the liars (3:61).\n\nAfter all the argument about 'Isa, the verse settles it in one sentence: this account is the true one, and there is no god but Allah — not 'Isa, not anyone.\n\nThe next verse adds: if they turn away, Allah knows the corrupters (3:63). The truth is stated; the response is theirs.",
+        whyAr: "﴿إِنَّ هَٰذَا لَهُوَ ٱلۡقَصَصُ ٱلۡحَقُّۚ وَمَا مِنۡ إِلَٰهٍ إِلَّا ٱللَّهُۚ وَإِنَّ ٱللَّهَ لَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾. وهي تختم المقطعَ عن عيسى: ﴿إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَۖ﴾، ثم الدعوةَ إلى المباهلة.\n\nفبعد الجدال كلّه في عيسى، تحسم الآيةُ الأمرَ بجملة: هذه القصّةُ هي الحقّ، ولا معبودَ بحقٍّ سوى الله، لا عيسى ولا غيره.\n\nوالآيةُ التالية تضيف: ﴿فَإِن تَوَلَّوۡاْ فَإِنَّ ٱللَّهَ عَلِيمُۢ بِٱلۡمُفۡسِدِينَ﴾. فالحقُّ قد قيل، والجوابُ عليهم.",
+        plain: "After all the argument about 'Isa — his example like Adam's (3:59), and the invitation to invoke Allah's curse on the liars (3:61) — the verse settles it: this is the true account, and there is no god but Allah. If they turn away, Allah knows the corrupters (3:63).",
+        plainAr: "بعد الجدال كلّه في عيسى، ومثله كمثل آدم، والدعوة إلى المباهلة، تحسم الآيةُ الأمر: هذه القصّةُ هي الحقّ، ولا معبودَ بحقٍّ سوى الله. فإن أعرضوا فالله عليمٌ بالمفسدين.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:61)",
+            ar: "فَمَنۡ حَآجَّكَ فِيهِ مِنۢ بَعۡدِ مَا جَآءَكَ مِنَ ٱلۡعِلۡمِ فَقُلۡ تَعَالَوۡاْ نَدۡعُ أَبۡنَآءَنَا وَأَبۡنَآءَكُمۡ وَنِسَآءَنَا وَنِسَآءَكُمۡ وَأَنفُسَنَا وَأَنفُسَكُمۡ ثُمَّ نَبۡتَهِلۡ فَنَجۡعَل لَّعۡنَتَ ٱللَّهِ عَلَى ٱلۡكَٰذِبِينَ",
+            en: "Then whoever argues with you about it after [this] knowledge has come to you - say, \"Come, let us call our sons and your sons, our women and your women, ourselves and yourselves, then supplicate earnestly [together] and invoke the curse of Allah upon the liars [among us].\"",
+            how: "The verse before is the invitation it closes: come, let us call our sons and your sons.",
+            howAr: "والآيةُ التي قبلها هي الدعوةُ التي تختمها: ﴿فَقُلۡ تَعَالَوۡاْ نَدۡعُ أَبۡنَآءَنَا وَأَبۡنَآءَكُمۡ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:63)",
+            ar: "فَإِن تَوَلَّوۡاْ فَإِنَّ ٱللَّهَ عَلِيمُۢ بِٱلۡمُفۡسِدِينَ",
+            en: "But if they turn away, then indeed - Allah is Knowing of the corrupters.",
+            how: "The next verse: if they turn away, Allah knows the corrupters.",
+            howAr: "والآيةُ التالية: ﴿فَإِن تَوَلَّوۡاْ فَإِنَّ ٱللَّهَ عَلِيمُۢ بِٱلۡمُفۡسِدِينَ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:62), read with 3:59-63",
+        refAr: "سورة آل عمران، الآية ٦٢، مع الآيات ٥٩–٦٣",
         strength: "quran"
       }
     ]
@@ -11320,6 +11401,33 @@ const TADABBUR = {
         ref: "Surah At-Tawbah (9:125), read with 9:124 and 9:126",
         refAr: "سورة التوبة، الآية ١٢٥، مع الآيتين ١٢٤ و١٢٦",
         strength: "quran"
+      },
+      {
+        n: 126,
+        ar: "أَوَلَا يَرَوۡنَ أَنَّهُمۡ يُفۡتَنُونَ فِي كُلِّ عَامٖ مَّرَّةً أَوۡ مَرَّتَيۡنِ ثُمَّ لَا يَتُوبُونَ وَلَا هُمۡ يَذَّكَّرُونَ",
+        why: "Do they not see that they are tested every year once or twice? Yet they do not repent, nor do they take heed. It follows the description of hearts whose disease grows with each surah (9:125).\n\nThe tests come again and again — hardship, exposure, loss — each one a chance to turn back. The verse's sorrow is not that they were tested, but that the tests taught them nothing.\n\nThe next verse shows them at the next surah: they look at one another — does anyone see you? — then they slip away (9:127).",
+        whyAr: "﴿أَوَلَا يَرَوۡنَ أَنَّهُمۡ يُفۡتَنُونَ فِي كُلِّ عَامٖ مَّرَّةً أَوۡ مَرَّتَيۡنِ ثُمَّ لَا يَتُوبُونَ وَلَا هُمۡ يَذَّكَّرُونَ﴾. وتأتي بعد وصف القلوب التي يزيد مرضُها مع كلّ سورة.\n\nفالابتلاءاتُ تأتي مرّةً بعد مرّة: شدّة، وفضيحة، وخسارة، وكلٌّ منها فرصةٌ للرجوع. وحزنُ الآية ليس أنّهم ابتُلوا، بل أنّ الابتلاءات لم تعلّمهم شيئًا.\n\nوالآيةُ التالية تُريهم عند نزول سورةٍ أخرى: ﴿نَّظَرَ بَعۡضُهُمۡ إِلَىٰ بَعۡضٍ هَلۡ يَرَىٰكُم مِّنۡ أَحَدٖ ثُمَّ ٱنصَرَفُواْۚ﴾.",
+        plain: "Tests come again and again, once or twice a year — each a chance to turn back. The verse's sorrow is not that they were tested, but that the tests taught them nothing. At the next surah they glance at each other and slip away (9:127).",
+        plainAr: "تأتي الابتلاءاتُ مرّةً بعد مرّة، وكلٌّ منها فرصةٌ للرجوع. وحزنُ الآية ليس أنّهم ابتُلوا، بل أنّ الابتلاءات لم تعلّمهم شيئًا. وعند نزول سورةٍ أخرى يتبادلون النظرات ثم يتسلّلون.",
+        links: [
+          {
+            ref: "Surah At-Tawbah (9:125)",
+            ar: "وَأَمَّا ٱلَّذِينَ فِي قُلُوبِهِم مَّرَضٞ فَزَادَتۡهُمۡ رِجۡسًا إِلَىٰ رِجۡسِهِمۡ وَمَاتُواْ وَهُمۡ كَٰفِرُونَ",
+            en: "But as for those in whose hearts is disease, it has [only] increased them in evil [in addition] to their evil. And they will have died while they are disbelievers.",
+            how: "The verse before describes the hearts whose disease grows with each surah.",
+            howAr: "والآيةُ التي قبلها تصف القلوبَ التي يزيد مرضُها: ﴿فَزَادَتۡهُمۡ رِجۡسًا إِلَىٰ رِجۡسِهِمۡ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:127)",
+            ar: "وَإِذَا مَآ أُنزِلَتۡ سُورَةٞ نَّظَرَ بَعۡضُهُمۡ إِلَىٰ بَعۡضٍ هَلۡ يَرَىٰكُم مِّنۡ أَحَدٖ ثُمَّ ٱنصَرَفُواْۚ صَرَفَ ٱللَّهُ قُلُوبَهُم بِأَنَّهُمۡ قَوۡمٞ لَّا يَفۡقَهُونَ",
+            en: "And whenever a surah is revealed, they look at each other, [saying], \"Does anyone see you?\" and then they dismiss themselves. Allah has dismissed their hearts because they are a people who do not understand.",
+            how: "The next verse shows them at the next surah: they look at one another, then slip away.",
+            howAr: "والآيةُ التالية تُريهم عند سورةٍ أخرى: ﴿ثُمَّ ٱنصَرَفُواْۚ صَرَفَ ٱللَّهُ قُلُوبَهُم﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:126), read with 9:125 and 9:127",
+        refAr: "سورة التوبة، الآية ١٢٦، مع الآيتين ١٢٥ و١٢٧",
+        strength: "quran"
       }
     ]
   },
@@ -12843,6 +12951,33 @@ const TADABBUR = {
         ],
         ref: "Surah As-Saff (61:13), read with 61:10-14",
         refAr: "سورة الصفّ، الآية ١٣، مع الآيات ١٠–١٤",
+        strength: "quran"
+      },
+      {
+        n: 14,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ كُونُوٓاْ أَنصَارَ ٱللَّهِ كَمَا قَالَ عِيسَى ٱبۡنُ مَرۡيَمَ لِلۡحَوَارِيِّـۧنَ مَنۡ أَنصَارِيٓ إِلَى ٱللَّهِۖ قَالَ ٱلۡحَوَارِيُّونَ نَحۡنُ أَنصَارُ ٱللَّهِۖ فَـَٔامَنَت طَّآئِفَةٞ مِّنۢ بَنِيٓ إِسۡرَٰٓءِيلَ وَكَفَرَت طَّآئِفَةٞۖ فَأَيَّدۡنَا ٱلَّذِينَ ءَامَنُواْ عَلَىٰ عَدُوِّهِمۡ فَأَصۡبَحُواْ ظَٰهِرِينَ",
+        why: "O you who believe, be helpers of Allah, as 'Isa son of Maryam said to the disciples: who are my helpers for Allah? The disciples said: we are the helpers of Allah. Then a group of the Children of Israel believed and a group disbelieved; so We supported those who believed against their enemy, and they became dominant.\n\nThe surah closes with an example after its promise of help and a near victory (61:13): be what the disciples were. They answered 'Isa with one sentence, and that sentence made them helpers of Allah.\n\nAl 'Imran tells the same moment: when 'Isa sensed disbelief from them, he asked who his helpers for Allah were, and the disciples answered (3:52).",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ كُونُوٓاْ أَنصَارَ ٱللَّهِ كَمَا قَالَ عِيسَى ٱبۡنُ مَرۡيَمَ لِلۡحَوَارِيِّـۧنَ مَنۡ أَنصَارِيٓ إِلَى ٱللَّهِۖ قَالَ ٱلۡحَوَارِيُّونَ نَحۡنُ أَنصَارُ ٱللَّهِۖ فَـَٔامَنَت طَّآئِفَةٞ مِّنۢ بَنِيٓ إِسۡرَٰٓءِيلَ وَكَفَرَت طَّآئِفَةٞۖ فَأَيَّدۡنَا ٱلَّذِينَ ءَامَنُواْ عَلَىٰ عَدُوِّهِمۡ فَأَصۡبَحُواْ ظَٰهِرِينَ﴾.\n\nفالسورةُ تُختم بمثالٍ بعد وعدها بالنصر والفتح القريب: كونوا كما كان الحواريّون. أجابوا عيسى بجملةٍ واحدة، فصاروا بها أنصارَ الله.\n\nوآلُ عمران تذكر اللحظةَ نفسها: ﴿فَلَمَّآ أَحَسَّ عِيسَىٰ مِنۡهُمُ ٱلۡكُفۡرَ قَالَ مَنۡ أَنصَارِيٓ إِلَى ٱللَّهِۖ﴾.",
+        plain: "After the promise of help and a near victory (61:13), the surah closes with an example: be what the disciples were. They answered 'Isa with one sentence — we are the helpers of Allah — and that made them so. Al 'Imran tells the same moment (3:52).",
+        plainAr: "بعد الوعد بالنصر والفتح القريب، تُختم السورةُ بمثال: كونوا كما كان الحواريّون. أجابوا عيسى بجملةٍ واحدة فصاروا بها أنصارًا لله. وآلُ عمران تذكر اللحظةَ نفسها.",
+        links: [
+          {
+            ref: "Surah As-Saff (61:13)",
+            ar: "وَأُخۡرَىٰ تُحِبُّونَهَاۖ نَصۡرٞ مِّنَ ٱللَّهِ وَفَتۡحٞ قَرِيبٞۗ وَبَشِّرِ ٱلۡمُؤۡمِنِينَ",
+            en: "And [you will obtain] another [favor] that you love - victory from Allah and an imminent conquest; and give good tidings to the believers.",
+            how: "The verse before is the promise this example follows: help from Allah and a victory near at hand.",
+            howAr: "والآيةُ التي قبلها هي الوعدُ الذي يأتي بعده المثال: ﴿نَصۡرٞ مِّنَ ٱللَّهِ وَفَتۡحٞ قَرِيبٞۗ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:52)",
+            ar: "۞ فَلَمَّآ أَحَسَّ عِيسَىٰ مِنۡهُمُ ٱلۡكُفۡرَ قَالَ مَنۡ أَنصَارِيٓ إِلَى ٱللَّهِۖ قَالَ ٱلۡحَوَارِيُّونَ نَحۡنُ أَنصَارُ ٱللَّهِ ءَامَنَّا بِٱللَّهِ وَٱشۡهَدۡ بِأَنَّا مُسۡلِمُونَ",
+            en: "But when Jesus felt [persistence in] disbelief from them, he said, \"Who are my supporters for [the cause of] Allah?\" The disciples said, \"We are supporters for Allah. We have believed in Allah and testify that we are Muslims [submitting to Him].",
+            how: "Al 'Imran tells the same moment: who are my helpers for Allah?",
+            howAr: "وآلُ عمران تذكر اللحظةَ نفسها: ﴿قَالَ مَنۡ أَنصَارِيٓ إِلَى ٱللَّهِۖ قَالَ ٱلۡحَوَارِيُّونَ نَحۡنُ أَنصَارُ ٱللَّهِ﴾."
+          }
+        ],
+        ref: "Surah As-Saff (61:14), read with 61:13 and Al 'Imran (3:52)",
+        refAr: "سورة الصفّ، الآية ١٤، مع الآية ١٣ وسورة آل عمران ٥٢",
         strength: "quran"
       }
     ]
@@ -15827,6 +15962,13 @@ const TADABBUR = {
             en: "Indeed, the example of Jesus to Allah is like that of Adam. He created Him from dust; then He said to him, \"Be,\" and he was.",
             how: "Al 'Imran uses the same word for the creation of 'Isa: like Adam, He created him from dust, then said to him Be, and he was.",
             howAr: "آلُ عمران تستعمل الكلمةَ نفسها في خلق عيسى: ﴿إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَۖ خَلَقَهُۥ مِن تُرَابٖ ثُمَّ قَالَ لَهُۥ كُن فَيَكُونُ﴾."
+          },
+          {
+            ref: "Surah Ya-Sin (36:81)",
+            ar: "أَوَلَيۡسَ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِقَٰدِرٍ عَلَىٰٓ أَن يَخۡلُقَ مِثۡلَهُمۚ بَلَىٰ وَهُوَ ٱلۡخَلَّٰقُ ٱلۡعَلِيمُ",
+            en: "Is not He who created the heavens and the earth Able to create the likes of them? Yes, [it is so]; and He is the Knowing Creator.",
+            how: "The verse before asks: is not He who created the heavens and the earth able to create their like?",
+            howAr: "والآيةُ التي قبلها تسأل: ﴿أَوَلَيۡسَ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِقَٰدِرٍ عَلَىٰٓ أَن يَخۡلُقَ مِثۡلَهُمۚ﴾."
           }
         ],
         ref: "Surah Ya-Sin (36:82), read with 36:78",
@@ -15911,6 +16053,33 @@ const TADABBUR = {
         ],
         ref: "Surah Ya-Sin (36:80), read with 36:79 and 36:81",
         refAr: "سورة يس، الآية ٨٠، مع الآيتين ٧٩ و٨١",
+        strength: "quran"
+      },
+      {
+        n: 81,
+        ar: "أَوَلَيۡسَ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِقَٰدِرٍ عَلَىٰٓ أَن يَخۡلُقَ مِثۡلَهُمۚ بَلَىٰ وَهُوَ ٱلۡخَلَّٰقُ ٱلۡعَلِيمُ",
+        why: "Is not He who created the heavens and the earth able to create the like of them? Yes; and He is the Knowing Creator. After the green tree that gives fire (36:80), the argument grows to its widest: the heavens and the earth.\n\nWhoever made the heavens and the earth can make man again; the greater includes the lesser. Ghafir says it directly: the creation of the heavens and the earth is greater than the creation of mankind (40:57).\n\nAnd the next verse says how easily: His command, when He wills a thing, is only to say to it 'Be', and it is (36:82).",
+        whyAr: "﴿أَوَلَيۡسَ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِقَٰدِرٍ عَلَىٰٓ أَن يَخۡلُقَ مِثۡلَهُمۚ بَلَىٰ وَهُوَ ٱلۡخَلَّٰقُ ٱلۡعَلِيمُ﴾. فبعد الشجر الأخضر الذي يخرج منه النار، تتّسع الحجّةُ إلى أوسعها: السماوات والأرض.\n\nفخالقُ الكون كلّه قادرٌ على إعادة الإنسان، فالأكبرُ يشمل الأصغر. وغافرُ تقول ذلك صراحة: ﴿لَخَلۡقُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ أَكۡبَرُ مِنۡ خَلۡقِ ٱلنَّاسِ﴾.\n\nوالآيةُ التالية تذكر كيف يكون ذلك بسهولة: ﴿إِنَّمَآ أَمۡرُهُۥٓ إِذَآ أَرَادَ شَيۡـًٔا أَن يَقُولَ لَهُۥ كُن فَيَكُونُ﴾.",
+        plain: "After the green tree that gives fire (36:80), the argument grows to its widest: whoever made the heavens and the earth can make man again — the greater includes the lesser, as Ghafir says (40:57). And it takes only a word: 'Be', and it is (36:82).",
+        plainAr: "بعد الشجر الأخضر الذي يخرج منه النار، تتّسع الحجّة: من خلق الكونَ كلَّه يقدر أن يعيد الإنسان، فالأكبرُ يشمل الأصغر كما تقول غافر. ويكفي لذلك أمرٌ واحد منه.",
+        links: [
+          {
+            ref: "Surah Ya-Sin (36:80)",
+            ar: "ٱلَّذِي جَعَلَ لَكُم مِّنَ ٱلشَّجَرِ ٱلۡأَخۡضَرِ نَارٗا فَإِذَآ أَنتُم مِّنۡهُ تُوقِدُونَ",
+            en: "[It is] He who made for you from the green tree, fire, and then from it you ignite.",
+            how: "The verse before is the smaller sign: fire from the green tree.",
+            howAr: "والآيةُ التي قبلها هي الآيةُ الأصغر: ﴿ٱلَّذِي جَعَلَ لَكُم مِّنَ ٱلشَّجَرِ ٱلۡأَخۡضَرِ نَارٗا﴾."
+          },
+          {
+            ref: "Surah Ya-Sin (36:82)",
+            ar: "إِنَّمَآ أَمۡرُهُۥٓ إِذَآ أَرَادَ شَيۡـًٔا أَن يَقُولَ لَهُۥ كُن فَيَكُونُ",
+            en: "His command is only when He intends a thing that He says to it, \"Be,\" and it is.",
+            how: "The next verse says how easily: His command, when He wills a thing, is only to say 'Be', and it is.",
+            howAr: "والآيةُ التالية تذكر كيف يكون ذلك: ﴿إِنَّمَآ أَمۡرُهُۥٓ إِذَآ أَرَادَ شَيۡـًٔا أَن يَقُولَ لَهُۥ كُن فَيَكُونُ﴾."
+          }
+        ],
+        ref: "Surah Ya-Sin (36:81), read with 36:80-82 and Ghafir (40:57)",
+        refAr: "سورة يس، الآية ٨١، مع الآيات ٨٠–٨٢ وسورة غافر ٥٧",
         strength: "quran"
       }
     ]
@@ -16757,6 +16926,33 @@ const TADABBUR = {
         ref: "Surah Ghafir (40:82), read with 40:83 and Ar-Rum (30:9)",
         refAr: "سورة غافر، الآية ٨٢، مع الآية ٨٣ وسورة الروم ٩",
         strength: "quran"
+      },
+      {
+        n: 46,
+        ar: "ٱلنَّارُ يُعۡرَضُونَ عَلَيۡهَا غُدُوّٗا وَعَشِيّٗاۚ وَيَوۡمَ تَقُومُ ٱلسَّاعَةُ أَدۡخِلُوٓاْ ءَالَ فِرۡعَوۡنَ أَشَدَّ ٱلۡعَذَابِ",
+        why: "The Fire, to which they are exposed morning and evening. And on the Day the Hour is established: admit the people of Pharaoh into the severest punishment. The verse speaks of two times: a punishment now, every morning and evening, and a greater one when the Hour comes.\n\nIbn Kathir says this verse is a great foundation for the belief of Ahl as-Sunnah in the punishment of the barzakh in the graves, because the exposure happens before the Day of Resurrection.\n\nIt follows the end of the believing man of Pharaoh's family, whom Allah protected from their plots (40:45). The plotters were surrounded by what they planned for others.",
+        whyAr: "﴿ٱلنَّارُ يُعۡرَضُونَ عَلَيۡهَا غُدُوّٗا وَعَشِيّٗاۚ وَيَوۡمَ تَقُومُ ٱلسَّاعَةُ أَدۡخِلُوٓاْ ءَالَ فِرۡعَوۡنَ أَشَدَّ ٱلۡعَذَابِ﴾. فالآيةُ تذكر وقتين: عذابًا الآن، كلَّ صباحٍ ومساء، وعذابًا أشدّ حين تقوم الساعة.\n\nوقال ابنُ كثير إنّ هذه الآية أصلٌ كبير في استدلال أهل السنّة على عذاب البرزخ في القبور، لأنّ هذا العرضَ يسبق البعث.\n\nوتأتي بعد نهاية مؤمن آل فرعون: ﴿فَوَقَىٰهُ ٱللَّهُ سَيِّـَٔاتِ مَا مَكَرُواْۖ﴾. فأحاط بالماكرين ما دبّروه لغيرهم.",
+        plain: "Two times of punishment: now, every morning and evening, and a severer one when the Hour comes. Ibn Kathir calls this verse a great foundation for the punishment of the barzakh in the grave, since the exposure comes before the Resurrection. It follows the rescue of the believing man of Pharaoh's family (40:45).",
+        plainAr: "وقتان للعذاب: الآن، كلَّ صباحٍ ومساء، وعذابٌ أشدّ حين تقوم الساعة. وقال ابنُ كثير إنّ الآية أصلٌ كبير في عذاب البرزخ، لأنّ العرض قبل القيامة. وتأتي بعد نجاة مؤمن آل فرعون.",
+        links: [
+          {
+            ref: "Surah Ghafir (40:45)",
+            ar: "فَوَقَىٰهُ ٱللَّهُ سَيِّـَٔاتِ مَا مَكَرُواْۖ وَحَاقَ بِـَٔالِ فِرۡعَوۡنَ سُوٓءُ ٱلۡعَذَابِ",
+            en: "So Allah protected him from the evils they plotted, and the people of Pharaoh were enveloped by the worst of punishment -",
+            how: "The verse before: Allah protected the believer from their plots, and the worst punishment surrounded Pharaoh's people.",
+            howAr: "والآيةُ التي قبلها: ﴿فَوَقَىٰهُ ٱللَّهُ سَيِّـَٔاتِ مَا مَكَرُواْۖ وَحَاقَ بِـَٔالِ فِرۡعَوۡنَ سُوٓءُ ٱلۡعَذَابِ﴾."
+          },
+          {
+            ref: "Surah Ghafir (40:47)",
+            ar: "وَإِذۡ يَتَحَآجُّونَ فِي ٱلنَّارِ فَيَقُولُ ٱلضُّعَفَٰٓؤُاْ لِلَّذِينَ ٱسۡتَكۡبَرُوٓاْ إِنَّا كُنَّا لَكُمۡ تَبَعٗا فَهَلۡ أَنتُم مُّغۡنُونَ عَنَّا نَصِيبٗا مِّنَ ٱلنَّارِ",
+            en: "And [mention] when they will argue within the Fire, and the weak will say to those who had been arrogant, \"Indeed, we were [only] your followers, so will you relieve us of a share of the Fire?\"",
+            how: "The next verse shows them arguing in the Fire: the weak say to the arrogant, we were your followers.",
+            howAr: "والآيةُ التالية تُريهم يتخاصمون في العذاب: ﴿فَيَقُولُ ٱلضُّعَفَٰٓؤُاْ لِلَّذِينَ ٱسۡتَكۡبَرُوٓاْ إِنَّا كُنَّا لَكُمۡ تَبَعٗا﴾."
+          }
+        ],
+        ref: "Surah Ghafir (40:46), read with 40:45; the punishment of the barzakh: Tafsir Ibn Kathir on 40:46",
+        refAr: "سورة غافر، الآية ٤٦، مع الآية ٤٥؛ وعذابُ البرزخ: تفسير ابن كثير عند الآية ٤٦",
+        strength: "tafsir"
       }
     ]
   },
@@ -18745,6 +18941,33 @@ const TADABBUR = {
         ref: "Surah Ibrahim (14:27), read with 14:24-26; the firm word in the grave: Sahih al-Bukhari 1369, from al-Bara' ibn 'Azib",
         refAr: "سورة إبراهيم، الآية ٢٧، مع الآيات ٢٤–٢٦؛ والقولُ الثابت في القبر: صحيح البخاري ١٣٦٩، عن البراء بن عازب رضي الله عنهما",
         strength: "hadith"
+      },
+      {
+        n: 42,
+        ar: "وَلَا تَحۡسَبَنَّ ٱللَّهَ غَٰفِلًا عَمَّا يَعۡمَلُ ٱلظَّٰلِمُونَۚ إِنَّمَا يُؤَخِّرُهُمۡ لِيَوۡمٖ تَشۡخَصُ فِيهِ ٱلۡأَبۡصَٰرُ",
+        why: "And never think that Allah is unaware of what the wrongdoers do. He only delays them for a Day when eyes will stare in horror. It answers the question that troubles the oppressed: why does the wrongdoer go on?\n\nThe answer is two words: not unaware, only delaying. The next verse describes that Day: running forward, heads raised, their gaze not returning to them, their hearts empty (14:43).\n\nTwo verses later the wrongdoers ask for the very thing they have now: our Lord, delay us for a short term (14:44).",
+        whyAr: "﴿وَلَا تَحۡسَبَنَّ ٱللَّهَ غَٰفِلًا عَمَّا يَعۡمَلُ ٱلظَّٰلِمُونَۚ إِنَّمَا يُؤَخِّرُهُمۡ لِيَوۡمٖ تَشۡخَصُ فِيهِ ٱلۡأَبۡصَٰرُ﴾. فهي تجيب عن السؤال الذي يُقلق المظلوم: لماذا يستمرّ الظالم؟\n\nوالجوابُ كلمتان: ليس غافلًا، بل يؤخّر. والآيةُ التالية تصف ذلك اليوم: ﴿مُهۡطِعِينَ مُقۡنِعِي رُءُوسِهِمۡ لَا يَرۡتَدُّ إِلَيۡهِمۡ طَرۡفُهُمۡۖ وَأَفۡـِٔدَتُهُمۡ هَوَآءٞ﴾.\n\nوبعدها بآيتين يطلب الظالمون ما هو عندهم الآن: ﴿رَبَّنَآ أَخِّرۡنَآ إِلَىٰٓ أَجَلٖ قَرِيبٖ﴾.",
+        plain: "It answers the question that troubles the oppressed: why does the wrongdoer go on? Not because Allah is unaware — He only delays them for a Day of staring eyes and empty hearts (14:43). And two verses later they ask for the very thing they have now: a little more time (14:44).",
+        plainAr: "تجيب عن السؤال الذي يُقلق المظلوم: لماذا يستمرّ الظالم؟ ليس لأنّ الله غافل، بل لأنّه يؤخّره إلى يومٍ تتجمّد فيه العيون من الرعب وتخلو القلوب. وبعدها بآيتين يطلبون ما عندهم الآن: مهلةً قليلة.",
+        links: [
+          {
+            ref: "Surah Ibrahim (14:44)",
+            ar: "وَأَنذِرِ ٱلنَّاسَ يَوۡمَ يَأۡتِيهِمُ ٱلۡعَذَابُ فَيَقُولُ ٱلَّذِينَ ظَلَمُواْ رَبَّنَآ أَخِّرۡنَآ إِلَىٰٓ أَجَلٖ قَرِيبٖ نُّجِبۡ دَعۡوَتَكَ وَنَتَّبِعِ ٱلرُّسُلَۗ أَوَلَمۡ تَكُونُوٓاْ أَقۡسَمۡتُم مِّن قَبۡلُ مَا لَكُم مِّن زَوَالٖ",
+            en: "And, [O Muhammad], warn the people of a Day when the punishment will come to them and those who did wrong will say, \"Our Lord, delay us for a short term; we will answer Your call and follow the messengers.\" [But it will be said], \"Had you not sworn, before, that for you there would be no cessation?",
+            how: "Two verses later they ask for what they have now: our Lord, delay us for a short term.",
+            howAr: "وبعدها بآيتين يطلبون ما عندهم الآن: ﴿رَبَّنَآ أَخِّرۡنَآ إِلَىٰٓ أَجَلٖ قَرِيبٖ﴾."
+          },
+          {
+            ref: "Surah Ibrahim (14:43)",
+            ar: "مُهۡطِعِينَ مُقۡنِعِي رُءُوسِهِمۡ لَا يَرۡتَدُّ إِلَيۡهِمۡ طَرۡفُهُمۡۖ وَأَفۡـِٔدَتُهُمۡ هَوَآءٞ",
+            en: "Racing ahead, their heads raised up, their glance does not come back to them, and their hearts are void.",
+            how: "The next verse describes that Day: heads raised, gaze fixed, hearts empty.",
+            howAr: "والآيةُ التالية تصف ذلك اليوم: ﴿لَا يَرۡتَدُّ إِلَيۡهِمۡ طَرۡفُهُمۡۖ وَأَفۡـِٔدَتُهُمۡ هَوَآءٞ﴾."
+          }
+        ],
+        ref: "Surah Ibrahim (14:42), read with 14:43-44",
+        refAr: "سورة إبراهيم، الآية ٤٢، مع الآيتين ٤٣ و٤٤",
+        strength: "quran"
       }
     ]
   },
