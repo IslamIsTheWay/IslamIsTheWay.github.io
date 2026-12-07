@@ -7067,6 +7067,33 @@ const TADABBUR = {
         ref: "Surah Al 'Imran (3:61), read with 3:59; 'these are my family': Sahih Muslim 2404, from Sa'd ibn Abi Waqqas; the leaders of Najran: Sahih al-Bukhari 4380, from Hudhayfah",
         refAr: "سورة آل عمران، الآية ٦١، مع الآية ٥٩؛ واللهمّ هؤلاء أهلي: صحيح مسلم ٢٤٠٤، عن سعد بن أبي وقّاص رضي الله عنه. وصاحبا نجران: صحيح البخاري ٤٣٨٠، عن حذيفة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 181,
+        ar: "لَّقَدۡ سَمِعَ ٱللَّهُ قَوۡلَ ٱلَّذِينَ قَالُوٓاْ إِنَّ ٱللَّهَ فَقِيرٞ وَنَحۡنُ أَغۡنِيَآءُۘ سَنَكۡتُبُ مَا قَالُواْ وَقَتۡلَهُمُ ٱلۡأَنۢبِيَآءَ بِغَيۡرِ حَقّٖ وَنَقُولُ ذُوقُواْ عَذَابَ ٱلۡحَرِيقِ",
+        why: "Allah has certainly heard the saying of those who said: Allah is poor, and we are rich. We will record what they said, and their killing of the prophets without right, and We will say: taste the punishment of the burning Fire.\n\nIn the whole Quran only two passages open with the words 'Allah has heard': this one and Al-Mujadilah (58:1). There, Allah heard a woman complaining to Him about her husband, and answered her; here, He heard a mockery, and recorded it.\n\nThe same hearing brings relief to one and account to another. The next verse adds: that is for what your hands put forth, and Allah is not unjust to His servants (3:182).",
+        whyAr: "﴿لَّقَدۡ سَمِعَ ٱللَّهُ قَوۡلَ ٱلَّذِينَ قَالُوٓاْ إِنَّ ٱللَّهَ فَقِيرٞ وَنَحۡنُ أَغۡنِيَآءُۘ سَنَكۡتُبُ مَا قَالُواْ وَقَتۡلَهُمُ ٱلۡأَنۢبِيَآءَ بِغَيۡرِ حَقّٖ وَنَقُولُ ذُوقُواْ عَذَابَ ٱلۡحَرِيقِ﴾.\n\nوفي القرآن كلّه لا يبدأ بهذا الخبر عن سمع الله إلا موضعان: هذه الآية، وأوّلُ المجادلة. هناك سمع اللهُ امرأةً تشكو إليه زوجها فأجابها، وهنا سمع سخريةً فكتبها.\n\nفالسمعُ نفسه فرجٌ لواحد، وحسابٌ لآخر. والآيةُ التالية تضيف: ﴿ذَٰلِكَ بِمَا قَدَّمَتۡ أَيۡدِيكُمۡ وَأَنَّ ٱللَّهَ لَيۡسَ بِظَلَّامٖ لِّلۡعَبِيدِ﴾.",
+        plain: "Only two passages in the Quran open with 'Allah has heard': this one and Al-Mujadilah (58:1). There He heard a woman's complaint and answered her; here He heard a mockery — 'Allah is poor and we are rich' — and recorded it. The same hearing brings relief to one and account to another.",
+        plainAr: "لا يبدأ بخبر سمع الله في القرآن إلا موضعان: هذه الآية، وأوّلُ المجادلة. هناك سمع شكوى امرأةٍ فأجابها، وهنا سمع سخريةً فكتبها. فالسمعُ نفسه فرجٌ لواحد، وحسابٌ لآخر.",
+        links: [
+          {
+            ref: "Surah Al-Mujadila (58:1)",
+            ar: "قَدۡ سَمِعَ ٱللَّهُ قَوۡلَ ٱلَّتِي تُجَٰدِلُكَ فِي زَوۡجِهَا وَتَشۡتَكِيٓ إِلَى ٱللَّهِ وَٱللَّهُ يَسۡمَعُ تَحَاوُرَكُمَآۚ إِنَّ ٱللَّهَ سَمِيعُۢ بَصِيرٌ",
+            en: "Certainly has Allah heard the speech of the one who argues with you, [O Muhammad], concerning her husband and directs her complaint to Allah. And Allah hears your dialogue; indeed, Allah is Hearing and Seeing.",
+            how: "Al-Mujadilah is the only other passage that opens this way: Allah has heard the woman who argues with you about her husband.",
+            howAr: "والمجادلةُ هي الموضعُ الآخر الوحيد الذي يبدأ هكذا: ﴿قَدۡ سَمِعَ ٱللَّهُ قَوۡلَ ٱلَّتِي تُجَٰدِلُكَ فِي زَوۡجِهَا﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:182)",
+            ar: "ذَٰلِكَ بِمَا قَدَّمَتۡ أَيۡدِيكُمۡ وَأَنَّ ٱللَّهَ لَيۡسَ بِظَلَّامٖ لِّلۡعَبِيدِ",
+            en: "That is for what your hands have put forth and because Allah is not ever unjust to [His] servants.\"",
+            how: "The next verse adds: that is for what your hands put forth, and Allah is not unjust to His servants.",
+            howAr: "والآيةُ التالية تضيف: ﴿ذَٰلِكَ بِمَا قَدَّمَتۡ أَيۡدِيكُمۡ وَأَنَّ ٱللَّهَ لَيۡسَ بِظَلَّامٖ لِّلۡعَبِيدِ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:181), read with 3:182 and Al-Mujadilah (58:1)",
+        refAr: "سورة آل عمران، الآية ١٨١، مع الآية ١٨٢ وسورة المجادلة ١",
+        strength: "quran"
       }
     ]
   },
@@ -9646,6 +9673,33 @@ const TADABBUR = {
         ref: "Surah Al-A'raf (7:17), read with 7:16-18 and Al-Hijr (15:42)",
         refAr: "سورة الأعراف، الآية ١٧، مع الآيات ١٦–١٨ وسورة الحجر ٤٢",
         strength: "quran"
+      },
+      {
+        n: 202,
+        ar: "وَإِخۡوَٰنُهُمۡ يَمُدُّونَهُمۡ فِي ٱلۡغَيِّ ثُمَّ لَا يُقۡصِرُونَ",
+        why: "But their brothers — the devils draw them further into error, and then they do not stop short. It is the opposite of the verse before: those who fear Allah, when a passing thought from Satan touches them, remember, and at once they see clearly (7:201).\n\nTwo people meet the same whisper. One remembers Allah and wakes up; the other has devils for brothers, who keep pulling him further, and he never stops.\n\nThe difference is not whether the whisper comes — it comes to both — but what happens after it: remembrance, or being drawn on without end.",
+        whyAr: "﴿وَإِخۡوَٰنُهُمۡ يَمُدُّونَهُمۡ فِي ٱلۡغَيِّ ثُمَّ لَا يُقۡصِرُونَ﴾. وهي عكسُ الآية التي قبلها: ﴿إِنَّ ٱلَّذِينَ ٱتَّقَوۡاْ إِذَا مَسَّهُمۡ طَٰٓئِفٞ مِّنَ ٱلشَّيۡطَٰنِ تَذَكَّرُواْ فَإِذَا هُم مُّبۡصِرُونَ﴾.\n\nفرجلان يأتيهما الوسواسُ نفسه. الأوّلُ يذكر الله فينتبه، والثاني إخوانُه الشياطين يجرّونه أبعد فأبعد، ولا يتوقّف.\n\nفالفرقُ ليس في مجيء الوسوسة، فهي تأتي الاثنين، بل فيما بعدها: ذكرٌ لله، أو انجرارٌ بلا نهاية.",
+        plain: "Two people meet the same whisper. The one who fears Allah remembers and at once sees clearly (7:201); the other has devils for brothers who keep pulling him further, and he never stops. The difference is not whether the whisper comes, but what follows it.",
+        plainAr: "رجلان يأتيهما الوسواسُ نفسه. الذي يتّقي الله يذكر فيبصر، والآخرُ يجرّه إخوانُه الشياطين أبعد فأبعد ولا يتوقّف. فالفرقُ ليس في مجيء الوسوسة، بل فيما بعدها.",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:201)",
+            ar: "إِنَّ ٱلَّذِينَ ٱتَّقَوۡاْ إِذَا مَسَّهُمۡ طَٰٓئِفٞ مِّنَ ٱلشَّيۡطَٰنِ تَذَكَّرُواْ فَإِذَا هُم مُّبۡصِرُونَ",
+            en: "Indeed, those who fear Allah - when an impulse touches them from Satan, they remember [Him] and at once they have insight.",
+            how: "The verse before is the opposite: those who fear Allah remember, and at once they see clearly.",
+            howAr: "والآيةُ التي قبلها هي العكس: ﴿تَذَكَّرُواْ فَإِذَا هُم مُّبۡصِرُونَ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:203)",
+            ar: "وَإِذَا لَمۡ تَأۡتِهِم بِـَٔايَةٖ قَالُواْ لَوۡلَا ٱجۡتَبَيۡتَهَاۚ قُلۡ إِنَّمَآ أَتَّبِعُ مَا يُوحَىٰٓ إِلَيَّ مِن رَّبِّيۚ هَٰذَا بَصَآئِرُ مِن رَّبِّكُمۡ وَهُدٗى وَرَحۡمَةٞ لِّقَوۡمٖ يُؤۡمِنُونَ",
+            en: "And when you, [O Muhammad], do not bring them a sign, they say, \"Why have you not contrived it?\" Say, \"I only follow what is revealed to me from my Lord. This [Qur'an] is enlightenment from your Lord and guidance and mercy for a people who believe.\"",
+            how: "The next verse shows the same people demanding a sign on their own terms: why have you not brought one?",
+            howAr: "والآيةُ التالية تُريهم يطلبون آيةً على هواهم: ﴿وَإِذَا لَمۡ تَأۡتِهِم بِـَٔايَةٖ قَالُواْ لَوۡلَا ٱجۡتَبَيۡتَهَاۚ﴾."
+          }
+        ],
+        ref: "Surah Al-A'raf (7:202), read with 7:201",
+        refAr: "سورة الأعراف، الآية ٢٠٢، مع الآية ٢٠١",
+        strength: "quran"
       }
     ]
   },
@@ -10913,6 +10967,33 @@ const TADABBUR = {
         ref: "Surah Ar-Rahman (55:14), read with 55:15-16 and Al-Hijr (15:26)",
         refAr: "سورة الرحمن، الآية ١٤، مع الآيتين ١٥ و١٦ وسورة الحجر ٢٦",
         strength: "quran"
+      },
+      {
+        n: 3,
+        ar: "خَلَقَ ٱلۡإِنسَٰنَ",
+        why: "He created man. Ar-Rahman opens with an unusual order: the Most Merciful taught the Quran (55:1-2), then created man (55:3), then taught him clear speech (55:4).\n\nTeaching the Quran is mentioned before creating man: the purpose comes before the one it was made for. And man is given speech so that he can carry and explain what he was taught.\n\nAl-Baqarah tells the first teaching: He taught Adam the names, all of them (2:31).",
+        whyAr: "﴿خَلَقَ ٱلۡإِنسَٰنَ﴾. تبدأ الرحمنُ بترتيبٍ لافت: الرحمنُ علّم القرآن، ثم خلق الإنسان، ثم: ﴿عَلَّمَهُ ٱلۡبَيَانَ﴾.\n\nفذُكر تعليمُ القرآن قبل خلق الإنسان: الغايةُ تأتي قبل من خُلق لها. وأُعطي الإنسانُ البيانَ ليحمل ما تعلّمه ويشرحه.\n\nوالبقرةُ تذكر أوّلَ تعليم: ﴿وَعَلَّمَ ءَادَمَ ٱلۡأَسۡمَآءَ كُلَّهَا﴾.",
+        plain: "Ar-Rahman opens in an unusual order: He taught the Quran, then created man, then taught him clear speech (55:1-4). The purpose comes before the one it was made for, and man is given speech to carry and explain it. Al-Baqarah tells the first teaching: the names (2:31).",
+        plainAr: "تبدأ الرحمنُ بترتيبٍ لافت: تعليمُ القرآن، ثم خلقُ الإنسان، ثم تعليمُه البيان. فالغايةُ تأتي قبل من خُلق لها، والبيانُ ليحمل الإنسانُ ما تعلّمه ويشرحه. والبقرةُ تذكر أوّلَ تعليم: الأسماء.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:31)",
+            ar: "وَعَلَّمَ ءَادَمَ ٱلۡأَسۡمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمۡ عَلَى ٱلۡمَلَٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِي بِأَسۡمَآءِ هَٰٓؤُلَآءِ إِن كُنتُمۡ صَٰدِقِينَ",
+            en: "And He taught Adam the names - all of them. Then He showed them to the angels and said, \"Inform Me of the names of these, if you are truthful.\"",
+            how: "Al-Baqarah tells the first teaching: He taught Adam the names, all of them.",
+            howAr: "والبقرةُ تذكر أوّلَ تعليم: ﴿وَعَلَّمَ ءَادَمَ ٱلۡأَسۡمَآءَ كُلَّهَا﴾."
+          },
+          {
+            ref: "Surah Ar-Rahman (55:4)",
+            ar: "عَلَّمَهُ ٱلۡبَيَانَ",
+            en: "[And] taught him eloquence.",
+            how: "The next verse completes the order: He taught him clear speech.",
+            howAr: "والآيةُ التالية تُكمل الترتيب: ﴿عَلَّمَهُ ٱلۡبَيَانَ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rahman (55:3), read with 55:1-4 and Al-Baqarah (2:31)",
+        refAr: "سورة الرحمن، الآية ٣، مع الآيات ١–٤ وسورة البقرة ٣١",
+        strength: "quran"
       }
     ]
   },
@@ -11033,6 +11114,33 @@ const TADABBUR = {
         ref: "Surah Al-Waqi'ah (56:95), read with At-Takathur (102:5-7) and Al-Haqqah (69:51)",
         refAr: "سورة الواقعة، الآية ٩٥، مع سورة التكاثر، الآيات ٥–٧، وسورة الحاقّة، الآية ٥١",
         strength: "tafsir"
+      },
+      {
+        n: 58,
+        ar: "أَفَرَءَيۡتُم مَّا تُمۡنُونَ",
+        why: "Have you seen what you emit? It opens a series of questions in Al-Waqi'ah, each about something people use every day: the drop of fluid (56:58-59), the seed you sow (56:63-64), the water you drink (56:68-69), and the fire you kindle (56:71-72).\n\nThe next verse asks: is it you who create it, or are We the Creator? (56:59). The question is about the most ordinary beginning of every human being.\n\nAt-Tur asks the same from the other side: or were they created by nothing, or are they the creators? (52:35).",
+        whyAr: "﴿أَفَرَءَيۡتُم مَّا تُمۡنُونَ﴾. تفتح سلسلةً من الأسئلة في الواقعة، كلُّ سؤالٍ عن شيءٍ يستعمله الناسُ كلَّ يوم: النطفة، ثم الزرع، ثم الماء الذي يشربون، ثم النار التي يوقدون.\n\nوالآيةُ التالية تسأل: ﴿ءَأَنتُمۡ تَخۡلُقُونَهُۥٓ أَمۡ نَحۡنُ ٱلۡخَٰلِقُونَ﴾. فالسؤالُ عن أبسط بدايةٍ لكلّ إنسان.\n\nوالطورُ تسأل السؤالَ من الجهة الأخرى: ﴿أَمۡ خُلِقُواْ مِنۡ غَيۡرِ شَيۡءٍ أَمۡ هُمُ ٱلۡخَٰلِقُونَ﴾.",
+        plain: "It opens Al-Waqi'ah's series of everyday questions: the drop of fluid, the seed, the water, the fire (56:58-72). Is it you who create it, or are We the Creator? (56:59). At-Tur asks it from the other side: were they created by nothing, or are they the creators? (52:35).",
+        plainAr: "تفتح سلسلةَ أسئلةٍ في الواقعة عن أشياء يومية: النطفة، والزرع، والماء، والنار. ثم تسأل: من الذي يخلق ذلك حقًّا؟ والطورُ تسأل السؤالَ من الجهة الأخرى: هل وُجدوا بلا خالق، أو خلقوا أنفسهم؟",
+        links: [
+          {
+            ref: "Surah At-Tur (52:35)",
+            ar: "أَمۡ خُلِقُواْ مِنۡ غَيۡرِ شَيۡءٍ أَمۡ هُمُ ٱلۡخَٰلِقُونَ",
+            en: "Or were they created by nothing, or were they the creators [of themselves]?",
+            how: "At-Tur asks the same from the other side: or were they created by nothing, or are they the creators?",
+            howAr: "والطورُ تسأل السؤالَ من الجهة الأخرى: ﴿أَمۡ خُلِقُواْ مِنۡ غَيۡرِ شَيۡءٍ أَمۡ هُمُ ٱلۡخَٰلِقُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Waqi'ah (56:59)",
+            ar: "ءَأَنتُمۡ تَخۡلُقُونَهُۥٓ أَمۡ نَحۡنُ ٱلۡخَٰلِقُونَ",
+            en: "Is it you who creates it, or are We the Creator?",
+            how: "The next verse asks the question itself: is it you who create it, or are We the Creator?",
+            howAr: "والآيةُ التالية تسأل: ﴿ءَأَنتُمۡ تَخۡلُقُونَهُۥٓ أَمۡ نَحۡنُ ٱلۡخَٰلِقُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Waqi'ah (56:58), read with 56:59-72 and At-Tur (52:35)",
+        refAr: "سورة الواقعة، الآية ٥٨، مع الآيات ٥٩–٧٢ وسورة الطور ٣٥",
+        strength: "quran"
       }
     ]
   },
@@ -11944,6 +12052,33 @@ const TADABBUR = {
         ref: "Surah As-Saff (61:11), read with 61:10-13; the best deeds in order: Sahih al-Bukhari 26, from Abu Hurayrah",
         refAr: "سورة الصفّ، الآية ١١، مع الآيات ١٠–١٣؛ وأفضلُ الأعمال بالترتيب: صحيح البخاري ٢٦، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 13,
+        ar: "وَأُخۡرَىٰ تُحِبُّونَهَاۖ نَصۡرٞ مِّنَ ٱللَّهِ وَفَتۡحٞ قَرِيبٞۗ وَبَشِّرِ ٱلۡمُؤۡمِنِينَ",
+        why: "And another thing you love: help from Allah and a victory near at hand; and give good news to the believers. After the reward of the Hereafter — forgiveness and gardens (61:12) — comes a reward in this world as well.\n\nThe words 'another thing you love' are honest about people: Allah knows they love to see help and victory now, and He promises that too, on top of the greater reward.\n\nIt completes the trade offered in 61:10-11: faith and striving, then forgiveness, Paradise, and victory. The next verse calls the believers to be helpers of Allah, as the disciples were for 'Isa (61:14).",
+        whyAr: "﴿وَأُخۡرَىٰ تُحِبُّونَهَاۖ نَصۡرٞ مِّنَ ٱللَّهِ وَفَتۡحٞ قَرِيبٞۗ وَبَشِّرِ ٱلۡمُؤۡمِنِينَ﴾. فبعد جزاء الآخرة، المغفرةِ والجنّات، يأتي جزاءٌ في الدنيا أيضًا.\n\nوكلمةُ أخرى تحبّونها صادقةٌ مع الناس: فالله يعلم أنّهم يحبّون أن يروا النصرَ الآن، فوعدهم به أيضًا، فوق الجزاء الأكبر.\n\nوهي تُكمل التجارةَ المعروضة في الآيتين ١٠ و١١: إيمانٌ وجهاد، ثم مغفرةٌ وجنّةٌ ونصر. والآيةُ التالية تدعو المؤمنين: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ كُونُوٓاْ أَنصَارَ ٱللَّهِ﴾.",
+        plain: "After the reward of the Hereafter (61:12) comes a reward in this world too: help and a near victory. 'Another thing you love' is honest about people — Allah knows they love to see victory now, and promises that as well. It completes the trade offered in 61:10-11.",
+        plainAr: "بعد جزاء الآخرة يأتي جزاءٌ في الدنيا أيضًا: النصرُ والفتحُ القريب. وكلمةُ أخرى تحبّونها صادقةٌ مع الناس، فالله يعلم أنّهم يحبّون رؤيةَ النصر الآن، فوعدهم به أيضًا. وهي تُكمل التجارةَ المعروضة قبلها.",
+        links: [
+          {
+            ref: "Surah As-Saff (61:11)",
+            ar: "تُؤۡمِنُونَ بِٱللَّهِ وَرَسُولِهِۦ وَتُجَٰهِدُونَ فِي سَبِيلِ ٱللَّهِ بِأَمۡوَٰلِكُمۡ وَأَنفُسِكُمۡۚ ذَٰلِكُمۡ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ",
+            en: "[It is that] you believe in Allah and His Messenger and strive in the cause of Allah with your wealth and your lives. That is best for you, if you should know.",
+            how: "Two verses before is the trade this completes: believe in Allah and His Messenger, and strive in His way.",
+            howAr: "وقبلها بآيتين التجارةُ التي تُكملها: ﴿تُؤۡمِنُونَ بِٱللَّهِ وَرَسُولِهِۦ وَتُجَٰهِدُونَ فِي سَبِيلِ ٱللَّهِ﴾."
+          },
+          {
+            ref: "Surah As-Saff (61:14)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ كُونُوٓاْ أَنصَارَ ٱللَّهِ كَمَا قَالَ عِيسَى ٱبۡنُ مَرۡيَمَ لِلۡحَوَارِيِّـۧنَ مَنۡ أَنصَارِيٓ إِلَى ٱللَّهِۖ قَالَ ٱلۡحَوَارِيُّونَ نَحۡنُ أَنصَارُ ٱللَّهِۖ فَـَٔامَنَت طَّآئِفَةٞ مِّنۢ بَنِيٓ إِسۡرَٰٓءِيلَ وَكَفَرَت طَّآئِفَةٞۖ فَأَيَّدۡنَا ٱلَّذِينَ ءَامَنُواْ عَلَىٰ عَدُوِّهِمۡ فَأَصۡبَحُواْ ظَٰهِرِينَ",
+            en: "O you who have believed, be supporters of Allah, as when Jesus, the son of Mary, said to the disciples, \"Who are my supporters for Allah?\" The disciples said, \"We are supporters of Allah.\" And a faction of the Children of Israel believed and a faction disbelieved. So We supported those who believed against their enemy, and they became dominant.",
+            how: "The next verse calls the believers to be helpers of Allah, as the disciples were for 'Isa.",
+            howAr: "والآيةُ التالية تدعو المؤمنين: ﴿كُونُوٓاْ أَنصَارَ ٱللَّهِ﴾."
+          }
+        ],
+        ref: "Surah As-Saff (61:13), read with 61:10-14",
+        refAr: "سورة الصفّ، الآية ١٣، مع الآيات ١٠–١٤",
+        strength: "quran"
       }
     ]
   },
@@ -15113,6 +15248,33 @@ const TADABBUR = {
         ref: "Surah As-Saffat (37:97), read with 37:95-98 and Al-Anbiya (21:69)",
         refAr: "سورة الصافّات، الآية ٩٧، مع الآيات ٩٥–٩٨ وسورة الأنبياء ٦٩",
         strength: "quran"
+      },
+      {
+        n: 107,
+        ar: "وَفَدَيۡنَٰهُ بِذِبۡحٍ عَظِيمٖ",
+        why: "And We ransomed him with a great sacrifice. After Ibrahim and his son had both submitted, and the trial was declared clear (37:106), Allah gave a ram in the son's place.\n\nThe son was spared; the obedience was kept. Allah did not want the son's death — He wanted the father's readiness, and once it was shown, the ransom came. Muslims remember this every Eid al-Adha with their own sacrifices.\n\nAnd the next verses tell what remained: We left for him among later generations: peace be upon Ibrahim (37:108-109).",
+        whyAr: "﴿وَفَدَيۡنَٰهُ بِذِبۡحٍ عَظِيمٖ﴾. فبعد أن استسلم إبراهيمُ وابنُه، ووُصف الامتحانُ بأنّه البلاءُ المبين، جعل الله كبشًا مكانَ الابن.\n\nفنجا الابن، وبقيت الطاعة. فالمرادُ لم يكن ذبحَ الابن، بل استعدادَ الأب، فحين ظهر جاء الفداء. ويتذكّر المسلمون ذلك كلَّ عيد أضحى بذبائحهم.\n\nوالآياتُ التالية تذكر ما بقي: ﴿وَتَرَكۡنَا عَلَيۡهِ فِي ٱلۡأٓخِرِينَ﴾، ثم السلامُ على إبراهيم.",
+        plain: "Once father and son had both submitted and the trial was declared clear (37:106), a ram was given in the son's place. Allah did not want the son's death but the father's readiness; once it was shown, the ransom came — remembered every Eid al-Adha. And his name was left with peace among later generations (37:108-109).",
+        plainAr: "حين استسلم الأبُ والابن وظهر الامتحان، جُعل كبشٌ مكانَ الابن. فالمرادُ لم يكن ذبحَ الابن، بل استعدادَ الأب، فحين ظهر جاء الفداء، ويتذكّره المسلمون كلَّ عيد أضحى. وبقي ذكرُ إبراهيم بالسلام في الأجيال اللاحقة.",
+        links: [
+          {
+            ref: "Surah As-Saffat (37:106)",
+            ar: "إِنَّ هَٰذَا لَهُوَ ٱلۡبَلَٰٓؤُاْ ٱلۡمُبِينُ",
+            en: "Indeed, this was the clear trial.",
+            how: "The verse before names the trial: indeed, this was the clear trial.",
+            howAr: "والآيةُ التي قبلها تسمّي الامتحان: ﴿إِنَّ هَٰذَا لَهُوَ ٱلۡبَلَٰٓؤُاْ ٱلۡمُبِينُ﴾."
+          },
+          {
+            ref: "Surah As-Saffat (37:108)",
+            ar: "وَتَرَكۡنَا عَلَيۡهِ فِي ٱلۡأٓخِرِينَ",
+            en: "And We left for him [favorable mention] among later generations:",
+            how: "The next verse tells what remained: We left for him a good name among later generations.",
+            howAr: "والآيةُ التالية تذكر ما بقي: ﴿وَتَرَكۡنَا عَلَيۡهِ فِي ٱلۡأٓخِرِينَ﴾."
+          }
+        ],
+        ref: "Surah As-Saffat (37:107), read with 37:102-109",
+        refAr: "سورة الصافّات، الآية ١٠٧، مع الآيات ١٠٢–١٠٩",
+        strength: "quran"
       }
     ]
   },
@@ -15797,6 +15959,33 @@ const TADABBUR = {
         ref: "Surah Fussilat (41:36), read with 41:34-35 and Al-A'raf (7:199-200)",
         refAr: "سورة فصّلت، الآية ٣٦، مع الآيتين ٣٤ و٣٥ وسورة الأعراف ١٩٩–٢٠٠",
         strength: "quran"
+      },
+      {
+        n: 44,
+        ar: "وَلَوۡ جَعَلۡنَٰهُ قُرۡءَانًا أَعۡجَمِيّٗا لَّقَالُواْ لَوۡلَا فُصِّلَتۡ ءَايَٰتُهُۥٓۖ ءَا۬عۡجَمِيّٞ وَعَرَبِيّٞۗ قُلۡ هُوَ لِلَّذِينَ ءَامَنُواْ هُدٗى وَشِفَآءٞۚ وَٱلَّذِينَ لَا يُؤۡمِنُونَ فِيٓ ءَاذَانِهِمۡ وَقۡرٞ وَهُوَ عَلَيۡهِمۡ عَمًىۚ أُوْلَٰٓئِكَ يُنَادَوۡنَ مِن مَّكَانِۭ بَعِيدٖ",
+        why: "Had We made it a foreign-language Quran, they would have said: why are its verses not made clear — a foreign book and an Arab messenger? Say: it is, for those who believe, guidance and healing. And those who do not believe — in their ears is deafness, and it is blindness for them.\n\nThe verse first closes off an excuse: had the Quran come in another language, they would have objected to that. Then it says what decides the effect of the Quran: not its language, but the heart that receives it.\n\nAl-Isra says the same: We send down of the Quran what is healing and mercy for the believers, and it increases the wrongdoers only in loss (17:82).",
+        whyAr: "﴿وَلَوۡ جَعَلۡنَٰهُ قُرۡءَانًا أَعۡجَمِيّٗا لَّقَالُواْ لَوۡلَا فُصِّلَتۡ ءَايَٰتُهُۥٓۖ ءَا۬عۡجَمِيّٞ وَعَرَبِيّٞۗ قُلۡ هُوَ لِلَّذِينَ ءَامَنُواْ هُدٗى وَشِفَآءٞۚ وَٱلَّذِينَ لَا يُؤۡمِنُونَ فِيٓ ءَاذَانِهِمۡ وَقۡرٞ وَهُوَ عَلَيۡهِمۡ عَمًىۚ أُوْلَٰٓئِكَ يُنَادَوۡنَ مِن مَّكَانِۭ بَعِيدٖ﴾.\n\nفالآيةُ تُغلق أوّلًا بابَ عذر: لو نزل القرآنُ بلغةٍ أخرى لاعترضوا عليها. ثم تذكر ما يحدّد أثرَ القرآن: ليس لغتَه، بل القلبَ الذي يستقبله.\n\nوالإسراءُ تقول ذلك: ﴿وَنُنَزِّلُ مِنَ ٱلۡقُرۡءَانِ مَا هُوَ شِفَآءٞ وَرَحۡمَةٞ لِّلۡمُؤۡمِنِينَ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارٗا﴾.",
+        plain: "An excuse is closed first: had the Quran come in another language, they would have objected to that. Then the verse names what decides its effect — not its language, but the heart that receives it: guidance and healing for believers, deafness and blindness for others. Al-Isra says the same (17:82).",
+        plainAr: "تُغلق الآيةُ أوّلًا بابَ عذر: لو نزل القرآنُ بلغةٍ أخرى لاعترضوا عليها. ثم تذكر ما يحدّد أثره: ليس لغتَه، بل القلبَ الذي يستقبله، فهو هدايةٌ وشفاء للمؤمن، وعمًى على غيره. والإسراءُ تقول المعنى نفسه.",
+        links: [
+          {
+            ref: "Surah Al-Isra (17:82)",
+            ar: "وَنُنَزِّلُ مِنَ ٱلۡقُرۡءَانِ مَا هُوَ شِفَآءٞ وَرَحۡمَةٞ لِّلۡمُؤۡمِنِينَ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارٗا",
+            en: "And We send down of the Qur'an that which is healing and mercy for the believers, but it does not increase the wrongdoers except in loss.",
+            how: "Al-Isra says the same: healing and mercy for the believers, and only loss for the wrongdoers.",
+            howAr: "والإسراءُ تقول ذلك: ﴿وَنُنَزِّلُ مِنَ ٱلۡقُرۡءَانِ مَا هُوَ شِفَآءٞ وَرَحۡمَةٞ لِّلۡمُؤۡمِنِينَ﴾."
+          },
+          {
+            ref: "Surah Fussilat (41:43)",
+            ar: "مَّا يُقَالُ لَكَ إِلَّا مَا قَدۡ قِيلَ لِلرُّسُلِ مِن قَبۡلِكَۚ إِنَّ رَبَّكَ لَذُو مَغۡفِرَةٖ وَذُو عِقَابٍ أَلِيمٖ",
+            en: "Nothing is said to you, [O Muhammad], except what was already said to the messengers before you. Indeed, your Lord is a possessor of forgiveness and a possessor of painful penalty.",
+            how: "The verse before comforts the Prophet ﷺ: nothing is said to you except what was said to the messengers before you.",
+            howAr: "والآيةُ التي قبلها تسلّي النبيَّ ﷺ: ﴿مَّا يُقَالُ لَكَ إِلَّا مَا قَدۡ قِيلَ لِلرُّسُلِ مِن قَبۡلِكَۚ﴾."
+          }
+        ],
+        ref: "Surah Fussilat (41:44), read with Al-Isra (17:82)",
+        refAr: "سورة فصّلت، الآية ٤٤، مع سورة الإسراء ٨٢",
+        strength: "quran"
       }
     ]
   },
@@ -16163,6 +16352,33 @@ const TADABBUR = {
           }
         ],
         ref: "Surah Ad-Dukhan (44:29)",
+        strength: "quran"
+      },
+      {
+        n: 58,
+        ar: "فَإِنَّمَا يَسَّرۡنَٰهُ بِلِسَانِكَ لَعَلَّهُمۡ يَتَذَكَّرُونَ",
+        why: "So We have made it easy in your tongue, that they may remember. The Quran came in the language of the people it first addressed, so that it could be understood and remembered.\n\nAl-Qamar repeats the same promise four times: and We have certainly made the Quran easy for remembrance — so is there anyone who will remember? (54:17). Ease is the gift; remembering is what is asked in return.\n\nAnd the next verse closes the surah: so wait; indeed, they too are waiting (44:59).",
+        whyAr: "﴿فَإِنَّمَا يَسَّرۡنَٰهُ بِلِسَانِكَ لَعَلَّهُمۡ يَتَذَكَّرُونَ﴾. فقد نزل القرآنُ بلسان القوم الذين خاطبهم أوّلًا، ليُفهم ويُتذكَّر.\n\nوالقمرُ تكرّر الوعدَ نفسه أربعَ مرّات: ﴿وَلَقَدۡ يَسَّرۡنَا ٱلۡقُرۡءَانَ لِلذِّكۡرِ فَهَلۡ مِن مُّدَّكِرٖ﴾. فالتيسيرُ هو العطيّة، والتذكّرُ هو المطلوبُ مقابلها.\n\nوالآيةُ التالية تختم السورة: ﴿فَٱرۡتَقِبۡ إِنَّهُم مُّرۡتَقِبُونَ﴾.",
+        plain: "The Quran came in the language of the people it first addressed, so that it could be understood and remembered. Al-Qamar repeats the same promise four times — made easy for remembrance; is there anyone who will remember? (54:17). Ease is the gift; remembering is what is asked in return.",
+        plainAr: "نزل القرآنُ بلسان القوم الذين خاطبهم أوّلًا، ليُفهم ويُتذكَّر. والقمرُ تكرّر الوعدَ نفسه أربعَ مرّات، وتسأل: هل من متذكّر؟ فالتيسيرُ هو العطيّة، والتذكّرُ هو المطلوبُ مقابلها.",
+        links: [
+          {
+            ref: "Surah Al-Qamar (54:17)",
+            ar: "وَلَقَدۡ يَسَّرۡنَا ٱلۡقُرۡءَانَ لِلذِّكۡرِ فَهَلۡ مِن مُّدَّكِرٖ",
+            en: "And We have certainly made the Qur'an easy for remembrance, so is there any who will remember?",
+            how: "Al-Qamar repeats the same promise four times: We have made the Quran easy for remembrance — so is there anyone who will remember?",
+            howAr: "والقمرُ تكرّر الوعدَ نفسه أربعَ مرّات: ﴿وَلَقَدۡ يَسَّرۡنَا ٱلۡقُرۡءَانَ لِلذِّكۡرِ فَهَلۡ مِن مُّدَّكِرٖ﴾."
+          },
+          {
+            ref: "Surah Ad-Dukhan (44:59)",
+            ar: "فَٱرۡتَقِبۡ إِنَّهُم مُّرۡتَقِبُونَ",
+            en: "So watch, [O Muhammad]; indeed, they are watching [for your end].",
+            how: "The next verse closes the surah: so wait; indeed, they too are waiting.",
+            howAr: "والآيةُ التالية تختم السورة: ﴿فَٱرۡتَقِبۡ إِنَّهُم مُّرۡتَقِبُونَ﴾."
+          }
+        ],
+        ref: "Surah Ad-Dukhan (44:58), read with 44:59 and Al-Qamar (54:17)",
+        refAr: "سورة الدخان، الآية ٥٨، مع الآية ٥٩ وسورة القمر ١٧",
         strength: "quran"
       }
     ]

@@ -8302,6 +8302,10 @@ the home count 578 → 666, runs counted in full):**
     Home 818.
 31. 7:17, 38:76, 55:14, 38:72, 16:61, 14:44, 20:111, 70:5 (all already
     pointed at; Monday fill 7 December 2026; Quran only). Home 826.
+32. 7:202, 44:58, 41:44, 55:3, 56:58, 3:181, 61:13, 37:107 (all already
+    pointed at; Monday fill 7 December 2026; Quran only — 3:181 uses the
+    measured fact that only it and 58:1 open with 'Allah has heard').
+    Home 834.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
