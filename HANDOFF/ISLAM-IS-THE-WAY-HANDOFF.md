@@ -8398,6 +8398,10 @@ al-Bukhari 2738 and 2780, 10:22, 28:29, 2:239 with al-Bukhari 1000) — home
 Then Hajj 13→19 (22:36-37 with al-Bukhari 5565, 2:203 with Muslim 1141 —
 edition 2677, 2:128, 22:26, 48:27 with al-Bukhari 1727, 2:189 with
 al-Bukhari 1803) — home 961 verses in 34 areas. Script: life_hajj2.py there.
+Then Good character 14→19 (33:21 with al-Bukhari 3559, 9:128, 11:85, 3:76
+with Muslim 2553 — edition 6516, 3:17) — home 966 verses in 34 areas.
+Script: life_character2.py there. qscan does not read Life ITEMS; only
+build-life-pages.py --check catches typed Quran in them.
 
 ## The Monday fill task (scheduled 4 December 2026)
 
