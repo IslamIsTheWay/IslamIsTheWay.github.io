@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>IslamBasics</title>
+  <link rel="icon" type="image/png" href="/img/favicon.png" />
+  <meta name="theme-color" content="#1e7e45" />
+  <script>
+  /* GitHub Pages serves this page for every address that does not exist.
+     Almost every such address on this site is a good link that was damaged on
+     the way: a phone adds an invisible direction mark beside Arabic text
+     (U+200E, U+200F and their family), or a space, a full stop, a bracket, a
+     capital letter, or a slash after ".html". Clean the address, ask the server
+     whether the cleaned page exists, and go there. Only if nothing matches is
+     the "not found" message shown. Every link in this file is absolute ("/"),
+     because this page is served at whatever address was asked for. */
+  (function () {
+    var INVISIBLE = /[ ​-‏‪-‮⁠-⁩﻿\s]/g;
+    var TRAILING = /[.,;:!?)\]}"'»«،؛؟>]+$/;
+
+    function candidates(path) {
+      var raw = path;
+      try { raw = decodeURIComponent(path); } catch (e) {}
+      var clean = raw.replace(INVISIBLE, "").replace(TRAILING, "");
+      clean = clean.replace(/\.htm$/i, ".html").replace(/(\.html)\/+$/i, "$1");
+      if (clean.charAt(0) !== "/") clean = "/" + clean;
+      var list = [clean, clean.toLowerCase()];
+      var bare = clean.replace(/\/+$/, "");
+      if (bare && !/\.[a-z0-9]+$/i.test(bare)) {
+        list.push(bare + ".html", (bare + ".html").toLowerCase());
+      }
+      var seen = {}, out = [];
+      for (var i = 0; i < list.length; i++) {
+        var t = list[i];
+        if (!seen[t] && t !== path && t !== raw) { seen[t] = 1; out.push(t); }
+      }
+      return out;
+    }
+    window.__iitwCandidates = candidates;   /* for tests */
+
+    var list = candidates(location.pathname);
+    var rest = location.search + location.hash;
+    document.documentElement.className = list.length ? "checking" : "notfound";
+
+    function tryNext(i) {
+      if (i >= list.length) { document.documentElement.className = "notfound"; return; }
+      fetch(list[i], { method: "HEAD", cache: "no-store" }).then(function (r) {
+        if (r.ok) { location.replace(list[i] + rest); } else { tryNext(i + 1); }
+      }, function () { tryNext(i + 1); });
+    }
+    if (list.length) { tryNext(0); }
+  })();
+  </script>
+  <style>
+    :root { --green: #1e7e45; --ink: #1d2b22; --muted: #5b6b61; --card: #ffffff; --bg: #f4f8f5; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e8efe9; --muted: #a9b8ad; --card: #18231c; --bg: #0f1712; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+           background: var(--bg); color: var(--ink);
+           font-family: -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", Tahoma, sans-serif; padding: 16px; }
+    main { width: 100%; max-width: 460px; background: var(--card); border-radius: 18px; padding: 28px 22px;
+           box-shadow: 0 6px 28px rgba(0, 0, 0, .08); text-align: center; }
+    img { width: 64px; height: 64px; }
+    h1 { font-size: 1.25rem; margin: 14px 0 6px; }
+    p { color: var(--muted); line-height: 1.6; margin: 0 0 14px; }
+    .msg + .msg { border-top: 1px solid rgba(127, 127, 127, .25); margin-top: 18px; padding-top: 18px; }
+    .btn { display: inline-block; margin: 4px; padding: 11px 18px; border-radius: 999px; text-decoration: none;
+           background: var(--green); color: #fff; font-weight: 600; }
+    .btn.alt { background: transparent; color: var(--green); border: 2px solid var(--green); }
+    [dir="rtl"] { font-family: "Noto Sans Arabic", Tahoma, "Segoe UI", sans-serif; }
+    .wait { display: none; }
+    .checking .msg { display: none; }
+    .checking .wait { display: block; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="/img/logo-emblem.png" alt="" />
+    <p class="wait">Opening the page…<br><span dir="rtl" lang="ar">جارٍ فتح الصفحة…</span></p>
+    <section class="msg" lang="en" dir="ltr">
+      <h1>This page could not be found</h1>
+      <p>The link may have been cut or changed when it was copied.</p>
+      <a class="btn" href="/">Go to the home page</a>
+      <a class="btn alt" href="/quran.html">Open the Quran</a>
+    </section>
+    <section class="msg" lang="ar" dir="rtl">
+      <h1>لم نجد هذه الصفحة</h1>
+      <p>ربّما تغيّر الرابط أو انقطع حين نُسخ.</p>
+      <a class="btn" href="/">الذهاب إلى الصفحة الرئيسية</a>
+      <a class="btn alt" href="/quran.html">فتح القرآن الكريم</a>
+    </section>
+  </main>
+</body>
+</html>
