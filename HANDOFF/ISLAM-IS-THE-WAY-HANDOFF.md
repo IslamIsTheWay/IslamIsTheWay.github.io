@@ -8332,6 +8332,9 @@ the home count 578 → 666, runs counted in full):**
 39. 61:14, 36:81, 23:103, 3:62, 14:42, 9:126, 40:46, 2:279 (all already
     pointed at; Monday fill 7 December 2026; 40:46 cites Ibn Kathir on the
     punishment of the barzakh. Return link added in 36:82). Home 890.
+40. 2:280, 3:52, 7:188, 2:169, 17:18, 9:38, 7:29, 8:21 (all already
+    pointed at; Monday fill 7 December 2026, local evening; Quran only.
+    Return link added in 2:168). Home 898.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
