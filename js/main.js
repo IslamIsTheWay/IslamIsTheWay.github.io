@@ -1108,8 +1108,12 @@ document.addEventListener("DOMContentLoaded", () => {
   const nav = document.querySelector("nav.main-nav");
 
   if (toggle && nav) {
+    // aria-expanded drives the button's "Menu" / "Close" word and its X
+    // (css: "The menu button on a phone").
+    toggle.setAttribute("aria-expanded", "false");
     toggle.addEventListener("click", () => {
-      nav.classList.toggle("open");
+      const open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
     });
   }
 

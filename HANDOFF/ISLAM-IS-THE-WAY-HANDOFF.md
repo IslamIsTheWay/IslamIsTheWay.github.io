@@ -8379,3 +8379,18 @@ truly missing page shows a bilingual message with Home and Quran buttons.
 Its links are absolute ("/…") because it is served at whatever address was
 asked for. Checked live in Edge: nine damaged links all landed on the right
 page. The cleanest link to share is https://islamistheway.github.io/ .
+
+## The menu button on a phone (7 December 2026)
+
+The owner: on the phone the menu "doesn't catch the eye — you have to search
+to see it". It was three thin dark-green lines with no background (nearly
+invisible on the dark theme) and no word saying it was a menu. It is now a
+filled green pill with "Menu" / "القائمة" beside the lines; while the menu is
+open the lines become an X and the word "Close" / "إغلاق" (main.js sets
+aria-expanded on .nav-toggle; css "The menu button on a phone"). The word is
+CSS content keyed on html.lang-ar, so every page — the generated verse and
+Life pages too — gets it with no markup change. Below 350px the word drops
+and the pill stays. Measured: no sideways scroll at 320, 360 and 375 in both
+languages; tools/phonecheck.py --check 0 problems (after also giving
+.vp-linkpage, "Read its explanation →", 6px padding — it was 27px tall);
+header_* functests pass.

@@ -3020,6 +3020,63 @@ html.lang-ar .en-only { display: none !important; }
   }
 }
 
+/* ============ The menu button on a phone (7 December 2026) ============
+   The owner: on the phone the menu "doesn't catch the eye — you have to
+   search to see it". It was three thin dark-green lines with no background,
+   which nearly vanished on the dark theme, and nothing said it was a menu.
+   Now it is a filled green pill with the word on it — "Menu" / "القائمة" —
+   and while the menu is open the lines become an X and the word "Close" /
+   "إغلاق". The word comes from CSS, so every page (the generated verse and
+   Life pages too) gets it without new markup; the button keeps its
+   aria-label, and main.js keeps aria-expanded in step with the menu. */
+@media (max-width: 1100px) {
+  .nav-toggle {
+    display: grid;
+    grid-template-columns: 18px auto;
+    grid-template-rows: repeat(3, 2px);
+    column-gap: 7px;
+    row-gap: 4px;
+    align-content: center;
+    align-items: center;
+    padding: 9px 13px;
+    border-radius: 999px;
+    background: var(--green-fill, #1e7e45);
+    border: 1px solid rgba(255, 255, 255, .2);
+    box-shadow: 0 3px 10px rgba(30, 126, 69, .35);
+    flex-shrink: 0;
+  }
+  .nav-toggle span {
+    grid-column: 1;
+    width: 18px;
+    height: 2px;
+    border-radius: 2px;
+    background: #fff;
+    transition: transform .2s ease, opacity .2s ease;
+  }
+  .nav-toggle::before {
+    content: "Menu";
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    color: #fff;
+    font-weight: 600;
+    font-size: .86rem;
+    line-height: 1;
+    white-space: nowrap;
+  }
+  html.lang-ar .nav-toggle::before { content: "القائمة"; }
+  .nav-toggle[aria-expanded="true"]::before { content: "Close"; }
+  html.lang-ar .nav-toggle[aria-expanded="true"]::before { content: "إغلاق"; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+  .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+}
+/* The narrowest phones keep the green pill but drop the word, so the
+   header never runs off the side. */
+@media (max-width: 349px) {
+  .nav-toggle { grid-template-columns: 18px; padding: 9px 11px; }
+  .nav-toggle::before { display: none; }
+}
+
 /* ============ Site-wide feedback (injected on every page) ============ */
 .fb-section {
   background: var(--green-pale);
@@ -8416,7 +8473,8 @@ body[data-long-page]:not(.cv-off) > section[id] {
 .vp-lead { color: var(--text-muted); line-height: 1.85; margin-bottom: 24px; }
 .vp-linkpage {
   display: inline-block;
-  margin-top: 10px;
+  margin-top: 4px;
+  padding: 6px 0;     /* 27px tall was below a thumb's 36 (tools/phonecheck.py) */
   font-weight: 700;
   color: var(--green-dark);
 }
