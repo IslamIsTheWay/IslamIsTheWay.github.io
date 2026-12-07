@@ -2864,6 +2864,60 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:74), read with 2:72-73, Al-Hashr (59:21) and Al-Hadid (57:16)",
         refAr: "سورة البقرة، الآية ٧٤، مع الآيتين ٧٢–٧٣ وسورة الحشر ٢١ وسورة الحديد ١٦",
         strength: "quran"
+      },
+      {
+        n: 276,
+        ar: "يَمۡحَقُ ٱللَّهُ ٱلرِّبَوٰاْ وَيُرۡبِي ٱلصَّدَقَٰتِۗ وَٱللَّهُ لَا يُحِبُّ كُلَّ كَفَّارٍ أَثِيمٍ",
+        why: "Allah destroys interest and gives increase for charity. And Allah does not love every sinning disbeliever. The two are set side by side because they move in opposite directions: interest looks like growth and is wiped out; charity looks like loss and is multiplied.\n\nThe Prophet ﷺ described the growth of charity: whoever gives charity equal to a date from good earnings — and Allah accepts only what is good — Allah accepts it with His right hand, then raises it for its owner as one of you raises his foal, until it becomes like a mountain (al-Bukhari 1410, from Abu Hurayrah).\n\nAr-Rum says the same from the other side: what you give in interest to increase in people's wealth does not increase with Allah, but what you give in charity, seeking Allah's face — those are the ones multiplied (30:39).",
+        whyAr: "﴿يَمۡحَقُ ٱللَّهُ ٱلرِّبَوٰاْ وَيُرۡبِي ٱلصَّدَقَٰتِۗ وَٱللَّهُ لَا يُحِبُّ كُلَّ كَفَّارٍ أَثِيمٍ﴾. جُمع الاثنان معًا لأنّهما يسيران في اتّجاهين متعاكسين: الربا يبدو نماءً وهو يُمحق، والصدقةُ تبدو نقصًا وهي تُضاعف.\n\nووصف النبيّ ﷺ نماءَ الصدقة: من تصدّق بما يعادل تمرةً من كسبٍ طيّب، ولا يقبل الله إلا الطيّب، «وَإِنَّ اللَّهَ يَتَقَبَّلُهَا بِيَمِينِهِ، ثُمَّ يُرَبِّيهَا لِصَاحِبِهِ كَمَا يُرَبِّي أَحَدُكُمْ فَلُوَّهُ حَتَّى تَكُونَ مِثْلَ الْجَبَلِ» (البخاري ١٤١٠، عن أبي هريرة رضي الله عنه).\n\nوالرومُ تذكر المعنى نفسه من الجهة الأخرى: ﴿وَمَآ ءَاتَيۡتُم مِّن رِّبٗا لِّيَرۡبُوَاْ فِيٓ أَمۡوَٰلِ ٱلنَّاسِ فَلَا يَرۡبُواْ عِندَ ٱللَّهِۖ﴾.",
+        plain: "Interest looks like growth and is wiped out; charity looks like loss and is multiplied. A date given from good earnings, the Prophet ﷺ said, Allah takes with His right hand and raises until it is like a mountain (al-Bukhari 1410).",
+        plainAr: "الربا يبدو نماءً وهو يُمحق، والصدقةُ تبدو نقصًا وهي تُضاعف. فالتمرةُ من كسبٍ طيّب يتقبّلها الله بيمينه ويربّيها حتى تصير مثل الجبل، كما قال النبيّ ﷺ (البخاري ١٤١٠).",
+        links: [
+          {
+            ref: "Surah Ar-Rum (30:39)",
+            ar: "وَمَآ ءَاتَيۡتُم مِّن رِّبٗا لِّيَرۡبُوَاْ فِيٓ أَمۡوَٰلِ ٱلنَّاسِ فَلَا يَرۡبُواْ عِندَ ٱللَّهِۖ وَمَآ ءَاتَيۡتُم مِّن زَكَوٰةٖ تُرِيدُونَ وَجۡهَ ٱللَّهِ فَأُوْلَٰٓئِكَ هُمُ ٱلۡمُضۡعِفُونَ",
+            en: "And whatever you give for interest to increase within the wealth of people will not increase with Allah. But what you give in zakah, desiring the countenance of Allah - those are the multipliers.",
+            how: "Ar-Rum says it from the other side: interest given to grow in people's wealth does not grow with Allah; charity given for His face is multiplied.",
+            howAr: "والرومُ تذكر المعنى من الجهة الأخرى: ﴿وَمَآ ءَاتَيۡتُم مِّن زَكَوٰةٖ تُرِيدُونَ وَجۡهَ ٱللَّهِ فَأُوْلَٰٓئِكَ هُمُ ٱلۡمُضۡعِفُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:278)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَذَرُواْ مَا بَقِيَ مِنَ ٱلرِّبَوٰٓاْ إِن كُنتُم مُّؤۡمِنِينَ",
+            en: "O you who have believed, fear Allah and give up what remains [due to you] of interest, if you should be believers.",
+            how: "Two verses later comes the command: fear Allah and give up what remains of interest, if you are believers.",
+            howAr: "وبعد آيتين يأتي الأمر: ﴿ٱتَّقُواْ ٱللَّهَ وَذَرُواْ مَا بَقِيَ مِنَ ٱلرِّبَوٰٓاْ إِن كُنتُم مُّؤۡمِنِينَ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:276), read with Ar-Rum (30:39); charity raised like a mountain: Sahih al-Bukhari 1410, from Abu Hurayrah",
+        refAr: "سورة البقرة، الآية ٢٧٦، مع سورة الروم ٣٩؛ وتربيةُ الصدقة حتى تكون مثل الجبل: صحيح البخاري ١٤١٠، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 128,
+        ar: "رَبَّنَا وَٱجۡعَلۡنَا مُسۡلِمَيۡنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةٗ مُّسۡلِمَةٗ لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبۡ عَلَيۡنَآۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+        why: "Our Lord, and make us Muslims to You, and from our descendants a Muslim nation to You, and show us our rites, and accept our repentance; indeed You are the Accepting of repentance, the Merciful. Ibrahim and Isma'il say this while raising the foundations of the House, after asking: our Lord, accept from us (2:127).\n\nTwo prophets, building Allah's House with their own hands, ask to be made Muslims — they do not count their work as enough — and they ask it for their descendants after them. And they end by asking for repentance, at the height of a good deed.\n\nThe prayer was answered: Al-Hajj tells this ummah that it is the religion of your father Ibrahim, and He named you Muslims (22:78).",
+        whyAr: "﴿رَبَّنَا وَٱجۡعَلۡنَا مُسۡلِمَيۡنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةٗ مُّسۡلِمَةٗ لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبۡ عَلَيۡنَآۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ﴾. يقولها إبراهيمُ وإسماعيل وهما يرفعان قواعدَ البيت، بعد أن سألا: ﴿رَبَّنَا تَقَبَّلۡ مِنَّآۖ﴾.\n\nنبيّان يبنيان بيتَ الله بأيديهما، ويسألان أن يجعلهما مسلمَين، فلا يعدّان عملهما كافيًا، ويسألان ذلك لذرّيّتهما بعدهما. ويختمان بطلب التوبة، وهما في قمّة عملٍ صالح.\n\nوقد أُجيب الدعاء: فسورةُ الحجّ تقول لهذه الأمّة: ﴿مِّلَّةَ أَبِيكُمۡ إِبۡرَٰهِيمَۚ هُوَ سَمَّىٰكُمُ ٱلۡمُسۡلِمِينَ﴾.",
+        plain: "Two prophets, building Allah's House with their own hands, ask to be made Muslims — not counting their work as enough — and ask the same for their descendants, then ask for repentance at the height of a good deed. The prayer was answered: this ummah is 'named Muslims' in the religion of Ibrahim (22:78).",
+        plainAr: "نبيّان يبنيان بيتَ الله بأيديهما، ويسألان أن يكونا مسلمَين، فلا يعدّان عملهما كافيًا، ويسألان ذلك لذرّيّتهما، ثم يطلبان التوبةَ في قمّة عملٍ صالح. وقد أُجيب الدعاء: فهذه الأمّةُ سُمّيت المسلمين على ملّة إبراهيم.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:127)",
+            ar: "وَإِذۡ يَرۡفَعُ إِبۡرَٰهِـۧمُ ٱلۡقَوَاعِدَ مِنَ ٱلۡبَيۡتِ وَإِسۡمَٰعِيلُ رَبَّنَا تَقَبَّلۡ مِنَّآۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلۡعَلِيمُ",
+            en: "And [mention] when Abraham was raising the foundations of the House and [with him] Ishmael, [saying], \"Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing.",
+            how: "The verse before shows them at work: raising the foundations of the House, and asking: our Lord, accept from us.",
+            howAr: "والآيةُ التي قبلها تُريهما وهما يعملان: ﴿وَإِذۡ يَرۡفَعُ إِبۡرَٰهِـۧمُ ٱلۡقَوَاعِدَ مِنَ ٱلۡبَيۡتِ وَإِسۡمَٰعِيلُ رَبَّنَا تَقَبَّلۡ مِنَّآۖ﴾."
+          },
+          {
+            ref: "Surah Al-Hajj (22:78)",
+            ar: "وَجَٰهِدُواْ فِي ٱللَّهِ حَقَّ جِهَادِهِۦۚ هُوَ ٱجۡتَبَىٰكُمۡ وَمَا جَعَلَ عَلَيۡكُمۡ فِي ٱلدِّينِ مِنۡ حَرَجٖۚ مِّلَّةَ أَبِيكُمۡ إِبۡرَٰهِيمَۚ هُوَ سَمَّىٰكُمُ ٱلۡمُسۡلِمِينَ مِن قَبۡلُ وَفِي هَٰذَا لِيَكُونَ ٱلرَّسُولُ شَهِيدًا عَلَيۡكُمۡ وَتَكُونُواْ شُهَدَآءَ عَلَى ٱلنَّاسِۚ فَأَقِيمُواْ ٱلصَّلَوٰةَ وَءَاتُواْ ٱلزَّكَوٰةَ وَٱعۡتَصِمُواْ بِٱللَّهِ هُوَ مَوۡلَىٰكُمۡۖ فَنِعۡمَ ٱلۡمَوۡلَىٰ وَنِعۡمَ ٱلنَّصِيرُ",
+            en: "And strive for Allah with the striving due to Him. He has chosen you and has not placed upon you in the religion any difficulty. [It is] the religion of your father, Abraham. Allah named you \"Muslims\" before [in former scriptures] and in this [revelation] that the Messenger may be a witness over you and you may be witnesses over the people. So establish prayer and give zakah and hold fast to Allah. He is your protector; and excellent is the protector, and excellent is the helper.",
+            how: "Al-Hajj shows the prayer answered: the religion of your father Ibrahim; He named you Muslims.",
+            howAr: "والحجُّ تُريك الدعاءَ مجابًا: ﴿مِّلَّةَ أَبِيكُمۡ إِبۡرَٰهِيمَۚ هُوَ سَمَّىٰكُمُ ٱلۡمُسۡلِمِينَ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:128), read with 2:127 and Al-Hajj (22:78)",
+        refAr: "سورة البقرة، الآية ١٢٨، مع الآية ١٢٧ وسورة الحجّ ٧٨",
+        strength: "quran"
       }
     ]
   },
@@ -3138,6 +3192,33 @@ const TADABBUR = {
         ref: "Surah Al-Kahf (18:104), read with 18:103 and 18:105; Sa'd's answer: Sahih al-Bukhari 4728, from Mus'ab ibn Sa'd; 'Ali's view and the general meaning: Tafsir Ibn Kathir on 18:103-104",
         refAr: "سورة الكهف، الآية ١٠٤، مع الآيتين ١٠٣ و١٠٥؛ وجوابُ سعد: صحيح البخاري ٤٧٢٨، عن مصعب بن سعد. وقولُ عليّ وعمومُ الآية: تفسير ابن كثير عند الآيتين",
         strength: "ikhtilaf"
+      },
+      {
+        n: 103,
+        ar: "قُلۡ هَلۡ نُنَبِّئُكُم بِٱلۡأَخۡسَرِينَ أَعۡمَٰلًا",
+        why: "Say: shall We tell you who are the greatest losers in their deeds? The verse is a question, and the answer comes in the next one: those whose effort is lost in this worldly life, while they think they are doing well (18:104).\n\nThe loss is not in doing nothing: these people worked hard. The loss is in working hard on the wrong path while feeling sure of it. Az-Zukhruf shows how a person reaches that state: whoever turns away from the remembrance of the Most Merciful, a devil is assigned to him (43:36), and they think they are rightly guided (43:37).\n\nSo the question asks every reader to check not only how much he does, but where it leads.",
+        whyAr: "﴿قُلۡ هَلۡ نُنَبِّئُكُم بِٱلۡأَخۡسَرِينَ أَعۡمَٰلًا﴾. الآيةُ سؤال، والجوابُ في الآية التالية: ﴿ٱلَّذِينَ ضَلَّ سَعۡيُهُمۡ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَهُمۡ يَحۡسَبُونَ أَنَّهُمۡ يُحۡسِنُونَ صُنۡعًا﴾.\n\nفالخسارةُ ليست في ترك العمل: هؤلاء عملوا واجتهدوا. بل في الاجتهاد على الطريق الخطأ مع الثقة به. والزخرفُ تُريك كيف يصل الإنسانُ إلى ذلك: ﴿وَمَن يَعۡشُ عَن ذِكۡرِ ٱلرَّحۡمَٰنِ نُقَيِّضۡ لَهُۥ شَيۡطَٰنٗا﴾، ثم: ﴿وَيَحۡسَبُونَ أَنَّهُم مُّهۡتَدُونَ﴾.\n\nفالسؤالُ يطلب من كلّ قارئ أن ينظر لا في مقدار عمله فقط، بل في الجهة التي يقوده إليها.",
+        plain: "The greatest losers are not the idle: they worked hard on the wrong path while sure they were doing well (18:104). Az-Zukhruf shows how one gets there: turning away from Allah's remembrance, until a devil walks beside him and he thinks he is guided (43:36-37). Check not only how much you do, but where it leads.",
+        plainAr: "أخسرُ الناس ليسوا الكسالى، بل من اجتهدوا على الطريق الخطأ وهم واثقون أنّهم يحسنون. والزخرفُ تُريك كيف يصل المرءُ إلى ذلك: يُعرض عن تذكّر ربّه حتى يرافقه شيطان، فيظنّ نفسه مهتديًا. فانظر لا في مقدار عملك فقط، بل في الجهة التي يقودك إليها.",
+        links: [
+          {
+            ref: "Surah Al-Kahf (18:104)",
+            ar: "ٱلَّذِينَ ضَلَّ سَعۡيُهُمۡ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَهُمۡ يَحۡسَبُونَ أَنَّهُمۡ يُحۡسِنُونَ صُنۡعًا",
+            en: "[They are] those whose effort is lost in worldly life, while they think that they are doing well in work.\"",
+            how: "The next verse is the answer: those whose effort is lost in this life, while they think they are doing well.",
+            howAr: "والآيةُ التالية هي الجواب: ﴿ٱلَّذِينَ ضَلَّ سَعۡيُهُمۡ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَهُمۡ يَحۡسَبُونَ أَنَّهُمۡ يُحۡسِنُونَ صُنۡعًا﴾."
+          },
+          {
+            ref: "Surah Az-Zukhruf (43:36)",
+            ar: "وَمَن يَعۡشُ عَن ذِكۡرِ ٱلرَّحۡمَٰنِ نُقَيِّضۡ لَهُۥ شَيۡطَٰنٗا فَهُوَ لَهُۥ قَرِينٞ",
+            en: "And whoever is blinded from remembrance of the Most Merciful - We appoint for him a devil, and he is to him a companion.",
+            how: "Az-Zukhruf shows how one reaches that state: turning away from the remembrance of the Most Merciful, until a devil is his companion.",
+            howAr: "والزخرفُ تُريك كيف يصل المرءُ إلى ذلك: ﴿وَمَن يَعۡشُ عَن ذِكۡرِ ٱلرَّحۡمَٰنِ نُقَيِّضۡ لَهُۥ شَيۡطَٰنٗا فَهُوَ لَهُۥ قَرِينٞ﴾."
+          }
+        ],
+        ref: "Surah Al-Kahf (18:103), read with 18:104 and Az-Zukhruf (43:36-37)",
+        refAr: "سورة الكهف، الآية ١٠٣، مع الآية ١٠٤ وسورة الزخرف ٣٦–٣٧",
+        strength: "quran"
       }
     ]
   },
@@ -9052,6 +9133,33 @@ const TADABBUR = {
         ref: "Surah Al-A'raf (7:206), read with 7:11-12 and 7:205; Satan weeping at the prostration: Sahih Muslim 81, from Abu Hurayrah",
         refAr: "سورة الأعراف، الآية ٢٠٦، مع الآيات ١١–١٢ و٢٠٥؛ وبكاءُ الشيطان عند السجدة: صحيح مسلم ٨١، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 180,
+        ar: "وَلِلَّهِ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰ فَٱدۡعُوهُ بِهَاۖ وَذَرُواْ ٱلَّذِينَ يُلۡحِدُونَ فِيٓ أَسۡمَٰٓئِهِۦۚ سَيُجۡزَوۡنَ مَا كَانُواْ يَعۡمَلُونَ",
+        why: "And to Allah belong the most beautiful names, so call on Him by them, and leave those who deviate concerning His names; they will be repaid for what they used to do. The verse gives two commands: use His names in your prayers, and keep away from those who twist them.\n\nThe Prophet ﷺ said: Allah has ninety-nine names, one hundred less one; whoever learns and keeps them enters Paradise (al-Bukhari 2736, from Abu Hurayrah).\n\nIbn Kathir reports from Mujahid what the twisting was: the idolaters made the name of their idol al-Lat from the name Allah, and al-'Uzza from al-'Aziz.",
+        whyAr: "﴿وَلِلَّهِ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰ فَٱدۡعُوهُ بِهَاۖ وَذَرُواْ ٱلَّذِينَ يُلۡحِدُونَ فِيٓ أَسۡمَٰٓئِهِۦۚ سَيُجۡزَوۡنَ مَا كَانُواْ يَعۡمَلُونَ﴾. الآيةُ أمران: ادعُ اللهَ بأسمائه في دعائك، وابتعد عمّن يحرّفها.\n\nوقال النبيّ ﷺ: «إِنَّ لِلَّهِ تِسْعَةً وَتِسْعِينَ اسْمَا مِائَةً إِلاَّ وَاحِدًا مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ» (البخاري ٢٧٣٦، عن أبي هريرة رضي الله عنه).\n\nونقل ابنُ كثير عن مجاهد ما كان ذلك التحريف: اشتقّ المشركون اسمَ صنمهم اللاتَ من اسم الله، والعُزّى من العزيز.",
+        plain: "Two commands: call on Allah by His most beautiful names, and keep away from those who twist them — the idolaters made al-Lat from 'Allah' and al-'Uzza from 'al-'Aziz' (Mujahid, in Ibn Kathir). Allah has ninety-nine names; whoever learns and keeps them enters Paradise (al-Bukhari 2736).",
+        plainAr: "أمران: ادعُ الله بأسمائه الحسنى، وابتعد عمّن يحرّفها، فقد اشتقّ المشركون اللاتَ من اسم الله، والعُزّى من العزيز (مجاهد، عند ابن كثير). ولله تسعةٌ وتسعون اسمًا، من أحصاها دخل الجنّة (البخاري ٢٧٣٦).",
+        links: [
+          {
+            ref: "Surah Al-Hashr (59:22)",
+            ar: "هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ",
+            en: "He is Allah, other than whom there is no deity, Knower of the unseen and the witnessed. He is the Entirely Merciful, the Especially Merciful.",
+            how: "Al-Hashr lists many of these names together: He is Allah, other than whom there is no god, Knower of the unseen and the seen.",
+            howAr: "والحشرُ تجمع كثيرًا من هذه الأسماء: ﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ﴾."
+          },
+          {
+            ref: "Surah Al-Hashr (59:24)",
+            ar: "هُوَ ٱللَّهُ ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+            en: "He is Allah, the Creator, the Inventor, the Fashioner; to Him belong the best names. Whatever is in the heavens and earth is exalting Him. And He is the Exalted in Might, the Wise.",
+            how: "And it closes the list with the same words: to Him belong the most beautiful names.",
+            howAr: "وتختم القائمةَ بالكلمات نفسها: ﴿لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ﴾."
+          }
+        ],
+        ref: "Surah Al-A'raf (7:180); ninety-nine names: Sahih al-Bukhari 2736, from Abu Hurayrah; al-Lat and al-'Uzza: Tafsir Ibn Kathir on 7:180, from Mujahid",
+        refAr: "سورة الأعراف، الآية ١٨٠؛ والأسماءُ التسعة والتسعون: صحيح البخاري ٢٧٣٦، عن أبي هريرة رضي الله عنه. واللاتُ والعُزّى: تفسير ابن كثير عند الآية ١٨٠، عن مجاهد",
+        strength: "hadith"
       }
     ]
   },
@@ -10931,6 +11039,40 @@ const TADABBUR = {
         ref: "Surah Al-Hashr (59:22), read with 59:21 and 59:24; the ninety-nine names: Sahih al-Bukhari 7392, from Abu Hurayrah",
         refAr: "سورة الحشر، الآية ٢٢، مع الآيتين ٢١ و٢٤؛ والأسماءُ التسعة والتسعون: صحيح البخاري ٧٣٩٢، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 24,
+        ar: "هُوَ ٱللَّهُ ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+        why: "He is Allah, the Creator, the Inventor, the Fashioner; to Him belong the most beautiful names. Whatever is in the heavens and the earth glorifies Him, and He is the Almighty, the Wise. Three names describe three stages of making: He decrees a thing, brings it into being, and gives it its form.\n\nThe verse closes the surah, and its last words return to its first: whatever is in the heavens and whatever is on the earth glorifies Allah (59:1). Al-Hashr opens and closes with the same glorification.\n\nAl-A'raf turns the names into a command: to Allah belong the most beautiful names, so call on Him by them (7:180).",
+        whyAr: "﴿هُوَ ٱللَّهُ ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾. ثلاثةُ أسماء تصف ثلاثَ مراحل في الصنع: يقدّر الشيء، ثم يوجده، ثم يعطيه صورته.\n\nوالآيةُ تختم السورة، وآخرُ كلماتها يعود إلى أوّلها: ﴿سَبَّحَ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ﴾. فالحشرُ تبدأ بالتسبيح نفسه وتنتهي به.\n\nوالأعرافُ تجعل الأسماءَ أمرًا: ﴿وَلِلَّهِ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰ فَٱدۡعُوهُ بِهَاۖ﴾.",
+        plain: "The Creator, the Inventor, the Fashioner: He decrees a thing, brings it into being, and gives it its form. The verse closes Al-Hashr with the glorification it opened with (59:1), and Al-A'raf turns the names into a command: call on Him by them (7:180).",
+        plainAr: "ثلاثةُ أسماء: الخالق، ثم البارئ، ثم المصوّر. فهو يقدّر الشيء، ثم يوجده، ثم يعطيه صورته. والآيةُ تختم سورةَ الحشر بالتسبيح الذي بدأت به، والأعرافُ تأمرك أن تدعوه بأسمائه.",
+        links: [
+          {
+            ref: "Surah Al-Hashr (59:22)",
+            ar: "هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ",
+            en: "He is Allah, other than whom there is no deity, Knower of the unseen and the witnessed. He is the Entirely Merciful, the Especially Merciful.",
+            how: "The list of names begins two verses before: He is Allah, other than whom there is no god.",
+            howAr: "وقائمةُ الأسماء تبدأ قبلها بآيتين: ﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:180)",
+            ar: "وَلِلَّهِ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰ فَٱدۡعُوهُ بِهَاۖ وَذَرُواْ ٱلَّذِينَ يُلۡحِدُونَ فِيٓ أَسۡمَٰٓئِهِۦۚ سَيُجۡزَوۡنَ مَا كَانُواْ يَعۡمَلُونَ",
+            en: "And to Allah belong the best names, so invoke Him by them. And leave [the company of] those who practice deviation concerning His names. They will be recompensed for what they have been doing.",
+            how: "Al-A'raf turns the names into a command: call on Him by them.",
+            howAr: "والأعرافُ تجعل الأسماءَ أمرًا: ﴿وَلِلَّهِ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰ فَٱدۡعُوهُ بِهَاۖ﴾."
+          },
+          {
+            ref: "Surah Al-Hashr (59:1)",
+            ar: "سَبَّحَ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+            en: "Whatever is in the heavens and whatever is on the earth exalts Allah, and He is the Exalted in Might, the Wise.",
+            how: "The first verse of the surah opens with the same glorification this one closes with.",
+            howAr: "وأوّلُ آيةٍ في السورة تبدأ بالتسبيح الذي تُختم به هذه: ﴿سَبَّحَ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Hashr (59:24), read with 59:1 and Al-A'raf (7:180)",
+        refAr: "سورة الحشر، الآية ٢٤، مع الآية ١ وسورة الأعراف ١٨٠",
+        strength: "quran"
       }
     ]
   },
@@ -11299,6 +11441,13 @@ const TADABBUR = {
             en: "But when they saw a transaction or a diversion, [O Muhammad], they rushed to it and left you standing. Say, \"What is with Allah is better than diversion and than a transaction, and Allah is the best of providers.\"",
             how: "Two verses later the surah records the day it happened: when they saw trade or amusement they rushed to it and left you standing. Jabir said a caravan arrived on a Friday while they were with the Prophet ﷺ, and everyone left except twelve men (al-Bukhari 4899).",
             howAr: "وبعد آيتين تسجّل السورةُ اليومَ الذي وقع فيه ذلك: ﴿وَإِذَا رَأَوۡاْ تِجَٰرَةً أَوۡ لَهۡوًا ٱنفَضُّوٓاْ إِلَيۡهَا وَتَرَكُوكَ قَآئِمٗاۚ﴾. قال جابرٌ إنّ قافلةً أقبلت يومَ الجمعة وهم مع النبيّ ﷺ، فلم يبقَ معه إلا اثنا عشر رجلًا (البخاري ٤٨٩٩)."
+          },
+          {
+            ref: "Surah Al-Jumu'ah (62:10)",
+            ar: "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُواْ فِي ٱلۡأَرۡضِ وَٱبۡتَغُواْ مِن فَضۡلِ ٱللَّهِ وَٱذۡكُرُواْ ٱللَّهَ كَثِيرٗا لَّعَلَّكُمۡ تُفۡلِحُونَ",
+            en: "And when the prayer has been concluded, disperse within the land and seek from the bounty of Allah, and remember Allah often that you may succeed.",
+            how: "The next verse is the other half of the rule: when the prayer is finished, disperse in the land and seek the bounty of Allah.",
+            howAr: "والآيةُ التالية هي النصفُ الآخر من القاعدة: ﴿فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُواْ فِي ٱلۡأَرۡضِ وَٱبۡتَغُواْ مِن فَضۡلِ ٱللَّهِ﴾."
           }
         ],
         ref: "Surah Al-Jumu'ah (62:9)",
@@ -11330,6 +11479,33 @@ const TADABBUR = {
         ref: "Surah Al-Jumu'ah (62:11), read with 62:9-10; the caravan: Sahih al-Bukhari 936, from Jabir ibn 'Abdullah",
         refAr: "سورة الجمعة، الآية ١١، مع الآيتين ٩–١٠؛ والقافلة: صحيح البخاري ٩٣٦، عن جابر بن عبد الله رضي الله عنهما",
         strength: "hadith"
+      },
+      {
+        n: 10,
+        ar: "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُواْ فِي ٱلۡأَرۡضِ وَٱبۡتَغُواْ مِن فَضۡلِ ٱللَّهِ وَٱذۡكُرُواْ ٱللَّهَ كَثِيرٗا لَّعَلَّكُمۡ تُفۡلِحُونَ",
+        why: "And when the prayer is finished, disperse in the land and seek from the bounty of Allah, and remember Allah much so that you may succeed. The verse before had commanded: when the call to prayer is made on Friday, hasten to the remembrance of Allah and leave trade (62:9).\n\nSo trade is left for the prayer, and then the prayer sends you back to it. Islam does not ask the believer to choose between his work and his Lord; it gives each its time. And even at work, the command to remember Allah much remains.\n\nThe next verse blames the opposite: those who saw a trade caravan or some amusement and rushed to it, leaving the Prophet ﷺ standing (62:11).",
+        whyAr: "﴿فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُواْ فِي ٱلۡأَرۡضِ وَٱبۡتَغُواْ مِن فَضۡلِ ٱللَّهِ وَٱذۡكُرُواْ ٱللَّهَ كَثِيرٗا لَّعَلَّكُمۡ تُفۡلِحُونَ﴾. والآيةُ التي قبلها أمرت: ﴿إِذَا نُودِيَ لِلصَّلَوٰةِ مِن يَوۡمِ ٱلۡجُمُعَةِ فَٱسۡعَوۡاْ إِلَىٰ ذِكۡرِ ٱللَّهِ وَذَرُواْ ٱلۡبَيۡعَۚ﴾.\n\nفالتجارةُ تُترك للصلاة، ثم الصلاةُ تعيدك إليها. فالإسلامُ لا يطلب من المؤمن أن يختار بين عمله وربّه، بل يعطي كلًّا منهما وقته. وحتى في العمل يبقى الأمرُ بكثرة الذكر.\n\nوالآيةُ التالية تذمّ العكس: من رأوا قافلةً قادمة أو شيئًا يلهيهم فخرجوا إليها، وتركوا النبيّ ﷺ قائمًا.",
+        plain: "Trade is left for the Friday prayer (62:9), and then the prayer sends you back to it: go out and seek Allah's bounty — while still remembering Him much. Work and worship each get their time; the next verse blames those who left the Prophet ﷺ standing for a caravan (62:11).",
+        plainAr: "تُترك التجارةُ لصلاة الجمعة، ثم تعيدك الصلاةُ إليها: اخرج واطلب رزقَ الله، مع كثرة ذكره. فللعمل وقتُه وللعبادة وقتُها، والآيةُ التالية تذمّ من تركوا النبيّ ﷺ قائمًا من أجل قافلة.",
+        links: [
+          {
+            ref: "Surah Al-Jumu'ah (62:9)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِذَا نُودِيَ لِلصَّلَوٰةِ مِن يَوۡمِ ٱلۡجُمُعَةِ فَٱسۡعَوۡاْ إِلَىٰ ذِكۡرِ ٱللَّهِ وَذَرُواْ ٱلۡبَيۡعَۚ ذَٰلِكُمۡ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ",
+            en: "O you who have believed, when [the adhan] is called for the prayer on the day of Jumu'ah [Friday], then proceed to the remembrance of Allah and leave trade. That is better for you, if you only knew.",
+            how: "The verse before is the other half of the rule: when the call to Friday prayer is made, hasten to the remembrance of Allah and leave trade.",
+            howAr: "والآيةُ التي قبلها هي النصفُ الآخر من القاعدة: ﴿فَٱسۡعَوۡاْ إِلَىٰ ذِكۡرِ ٱللَّهِ وَذَرُواْ ٱلۡبَيۡعَۚ﴾."
+          },
+          {
+            ref: "Surah Al-Jumu'ah (62:11)",
+            ar: "وَإِذَا رَأَوۡاْ تِجَٰرَةً أَوۡ لَهۡوًا ٱنفَضُّوٓاْ إِلَيۡهَا وَتَرَكُوكَ قَآئِمٗاۚ قُلۡ مَا عِندَ ٱللَّهِ خَيۡرٞ مِّنَ ٱللَّهۡوِ وَمِنَ ٱلتِّجَٰرَةِۚ وَٱللَّهُ خَيۡرُ ٱلرَّٰزِقِينَ",
+            en: "But when they saw a transaction or a diversion, [O Muhammad], they rushed to it and left you standing. Say, \"What is with Allah is better than diversion and than a transaction, and Allah is the best of providers.\"",
+            how: "The next verse blames the opposite: rushing to a caravan or amusement and leaving the Prophet ﷺ standing.",
+            howAr: "والآيةُ التالية تذمّ العكس: ﴿وَإِذَا رَأَوۡاْ تِجَٰرَةً أَوۡ لَهۡوًا ٱنفَضُّوٓاْ إِلَيۡهَا وَتَرَكُوكَ قَآئِمٗاۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Jumu'ah (62:10), read with 62:9 and 62:11",
+        refAr: "سورة الجمعة، الآية ١٠، مع الآيتين ٩ و١١",
+        strength: "quran"
       }
     ]
   },
@@ -11817,6 +11993,33 @@ const TADABBUR = {
         ref: "Surah At-Tahrim (66:12), read with 66:10-11 and Al 'Imran (3:37); the lesson of the four women and 'betrayal in faith': Tafsir Ibn Kathir on 66:10-12; the women who reached perfection: Sahih al-Bukhari 3411, from Abu Musa",
         refAr: "سورة التحريم، الآية ١٢، مع الآيتين ١٠–١١ وسورة آل عمران ٣٧؛ ودرسُ النساء الأربع وأنّ الخيانة في الدين: تفسير ابن كثير عند الآيات. والكُمَّلُ من النساء: صحيح البخاري ٣٤١١، عن أبي موسى رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 10,
+        ar: "ضَرَبَ ٱللَّهُ مَثَلٗا لِّلَّذِينَ كَفَرُواْ ٱمۡرَأَتَ نُوحٖ وَٱمۡرَأَتَ لُوطٖۖ كَانَتَا تَحۡتَ عَبۡدَيۡنِ مِنۡ عِبَادِنَا صَٰلِحَيۡنِ فَخَانَتَاهُمَا فَلَمۡ يُغۡنِيَا عَنۡهُمَا مِنَ ٱللَّهِ شَيۡـٔٗا وَقِيلَ ٱدۡخُلَا ٱلنَّارَ مَعَ ٱلدَّٰخِلِينَ",
+        why: "Allah sets forth an example for those who disbelieve: the wife of Nuh and the wife of Lut. They were under two of Our righteous servants, but they betrayed them, so their husbands could not help them at all against Allah, and it was said: enter the Fire with those who enter.\n\nIbn Kathir reports from Ibn Abbas that their betrayal was not in chastity but in religion: Nuh's wife told people that her husband was mad, and Lut's wife told the people of the town about his guests.\n\nThe next two verses give the opposite examples: the wife of Pharaoh, married to the worst of men, and Maryam (66:11-12). Being close to a prophet saved no one, and being married to a tyrant harmed no one: each soul is judged by its own faith.",
+        whyAr: "﴿ضَرَبَ ٱللَّهُ مَثَلٗا لِّلَّذِينَ كَفَرُواْ ٱمۡرَأَتَ نُوحٖ وَٱمۡرَأَتَ لُوطٖۖ كَانَتَا تَحۡتَ عَبۡدَيۡنِ مِنۡ عِبَادِنَا صَٰلِحَيۡنِ فَخَانَتَاهُمَا فَلَمۡ يُغۡنِيَا عَنۡهُمَا مِنَ ٱللَّهِ شَيۡـٔٗا وَقِيلَ ٱدۡخُلَا ٱلنَّارَ مَعَ ٱلدَّٰخِلِينَ﴾.\n\nنقل ابنُ كثير عن ابن عبّاس أنّ خيانتهما لم تكن في العِرض، بل في الدين: فامرأةُ نوح كانت تقول للناس إنّ زوجها مجنون، وامرأةُ لوط كانت تدلّ قومَها على ضيوفه.\n\nوالآيتان التاليتان تضربان المثلَ المقابل: امرأةَ فرعون، وهي زوجةُ أسوأ الناس، ومريمَ ابنةَ عمران. فالقربُ من نبيٍّ لم ينجِّ أحدًا، والزواجُ من طاغيةٍ لم يضرّ أحدًا: كلُّ نفسٍ تُحاسب بإيمانها هي.",
+        plain: "Two women married to prophets, yet their husbands could not help them, because they betrayed them in religion, not in chastity (Ibn Abbas, in Ibn Kathir). The next verses give the opposite: Pharaoh's wife and Maryam. Each soul is judged by its own faith, not by whom it is married to.",
+        plainAr: "امرأتان تحت نبيّين، ولم ينفعهما زوجاهما، لأنّهما خانتاهما في الدين لا في العِرض (ابن عبّاس، عند ابن كثير). والآياتُ التالية تضرب المثلَ المقابل: امرأةَ فرعون ومريم. فكلُّ نفسٍ تُحاسب بإيمانها، لا بمن تزوّجت.",
+        links: [
+          {
+            ref: "Surah At-Tahrim (66:11)",
+            ar: "وَضَرَبَ ٱللَّهُ مَثَلٗا لِّلَّذِينَ ءَامَنُواْ ٱمۡرَأَتَ فِرۡعَوۡنَ إِذۡ قَالَتۡ رَبِّ ٱبۡنِ لِي عِندَكَ بَيۡتٗا فِي ٱلۡجَنَّةِ وَنَجِّنِي مِن فِرۡعَوۡنَ وَعَمَلِهِۦ وَنَجِّنِي مِنَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ",
+            en: "And Allah presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\"",
+            how: "The next verse gives the opposite example: the wife of Pharaoh, who asked for a house near Allah in Paradise.",
+            howAr: "والآيةُ التالية تضرب المثلَ المقابل: ﴿وَضَرَبَ ٱللَّهُ مَثَلٗا لِّلَّذِينَ ءَامَنُواْ ٱمۡرَأَتَ فِرۡعَوۡنَ﴾."
+          },
+          {
+            ref: "Surah At-Tahrim (66:12)",
+            ar: "وَمَرۡيَمَ ٱبۡنَتَ عِمۡرَٰنَ ٱلَّتِيٓ أَحۡصَنَتۡ فَرۡجَهَا فَنَفَخۡنَا فِيهِ مِن رُّوحِنَا وَصَدَّقَتۡ بِكَلِمَٰتِ رَبِّهَا وَكُتُبِهِۦ وَكَانَتۡ مِنَ ٱلۡقَٰنِتِينَ",
+            en: "And [the example of] Mary, the daughter of 'Imran, who guarded her chastity, so We blew into [her garment] through Our angel, and she believed in the words of her Lord and His scriptures and was of the devoutly obedient.",
+            how: "And then Maryam, who believed in the words of her Lord and His Books, and was among the devoutly obedient.",
+            howAr: "ثم مريم: ﴿وَصَدَّقَتۡ بِكَلِمَٰتِ رَبِّهَا وَكُتُبِهِۦ وَكَانَتۡ مِنَ ٱلۡقَٰنِتِينَ﴾."
+          }
+        ],
+        ref: "Surah At-Tahrim (66:10), read with 66:11-12; the betrayal was in religion: Tafsir Ibn Kathir on 66:10, from Ibn Abbas",
+        refAr: "سورة التحريم، الآية ١٠، مع الآيتين ١١ و١٢؛ والخيانةُ في الدين: تفسير ابن كثير عند الآية ١٠، عن ابن عبّاس رضي الله عنهما",
+        strength: "tafsir"
       }
     ]
   },
@@ -16230,6 +16433,40 @@ const TADABBUR = {
         ref: "Surah Ibrahim (14:25), read with 14:24 and 14:26; the date-palm: Sahih al-Bukhari 4698, from Ibn Umar",
         refAr: "سورة إبراهيم، الآية ٢٥، مع الآيتين ٢٤ و٢٦؛ والنخلة: صحيح البخاري ٤٦٩٨، عن ابن عمر رضي الله عنهما",
         strength: "hadith"
+      },
+      {
+        n: 26,
+        ar: "وَمَثَلُ كَلِمَةٍ خَبِيثَةٖ كَشَجَرَةٍ خَبِيثَةٍ ٱجۡتُثَّتۡ مِن فَوۡقِ ٱلۡأَرۡضِ مَا لَهَا مِن قَرَارٖ",
+        why: "And the example of a bad word is like a bad tree, uprooted from the surface of the earth, with no stability. It is the other half of the parable two verses before: a good word like a good tree, its root firm and its branches in the sky, giving its fruit at every time (14:24-25).\n\nIbn Kathir reports from Ibn Abbas that the bad word is associating partners with Allah. The good tree has a root, so it stands and gives; the bad tree has none, so it does not last and gives nothing.\n\nThe next verse says what the root does for the believer: Allah keeps the believers firm with the firm word, in this life and in the Hereafter (14:27).",
+        whyAr: "﴿وَمَثَلُ كَلِمَةٍ خَبِيثَةٖ كَشَجَرَةٍ خَبِيثَةٍ ٱجۡتُثَّتۡ مِن فَوۡقِ ٱلۡأَرۡضِ مَا لَهَا مِن قَرَارٖ﴾. وهي النصفُ الثاني من المثل الذي قبلها بآيتين: الكلمةُ الطيّبة مثلُ شجرةٍ جذورُها راسخة وأغصانُها عالية، تعطي ثمرَها في كلّ وقت.\n\nونقل ابنُ كثير عن ابن عبّاس أنّ الكلمةَ الخبيثة هي الشرك. فالشجرةُ الطيّبة لها أصل، فتثبت وتعطي، والخبيثةُ لا أصلَ لها، فلا تبقى ولا تعطي شيئًا.\n\nوالآيةُ التالية تذكر ما يفعله الأصلُ للمؤمن: ﴿يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ بِٱلۡقَوۡلِ ٱلثَّابِتِ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَفِي ٱلۡأٓخِرَةِۖ﴾.",
+        plain: "The other half of the parable: a good word is a tree with a firm root that gives fruit at every time (14:24-25); a bad word — associating partners with Allah, said Ibn Abbas — is a tree pulled out of the ground, with nothing to hold it. One stands and gives; the other neither lasts nor gives.",
+        plainAr: "هذا النصفُ الثاني من المثل: الكلمةُ الطيّبة شجرةٌ أصلُها ثابت تعطي ثمرَها في كلّ وقت، والكلمةُ الخبيثة، وهي الشرك كما قال ابن عبّاس، شجرةٌ مقلوعة لا شيء يمسكها. فالأولى تثبت وتعطي، والثانية تزول ولا تنفع.",
+        links: [
+          {
+            ref: "Surah Ibrahim (14:24)",
+            ar: "أَلَمۡ تَرَ كَيۡفَ ضَرَبَ ٱللَّهُ مَثَلٗا كَلِمَةٗ طَيِّبَةٗ كَشَجَرَةٖ طَيِّبَةٍ أَصۡلُهَا ثَابِتٞ وَفَرۡعُهَا فِي ٱلسَّمَآءِ",
+            en: "Have you not considered how Allah presents an example, [making] a good word like a good tree, whose root is firmly fixed and its branches [high] in the sky?",
+            how: "Two verses before is the first half of the parable: a good word like a good tree, its root firm and its branches in the sky.",
+            howAr: "وقبلها بآيتين النصفُ الأوّل من المثل: ﴿كَلِمَةٗ طَيِّبَةٗ كَشَجَرَةٖ طَيِّبَةٍ أَصۡلُهَا ثَابِتٞ وَفَرۡعُهَا فِي ٱلسَّمَآءِ﴾."
+          },
+          {
+            ref: "Surah Ibrahim (14:25)",
+            ar: "تُؤۡتِيٓ أُكُلَهَا كُلَّ حِينِۭ بِإِذۡنِ رَبِّهَاۗ وَيَضۡرِبُ ٱللَّهُ ٱلۡأَمۡثَالَ لِلنَّاسِ لَعَلَّهُمۡ يَتَذَكَّرُونَ",
+            en: "It produces its fruit all the time, by permission of its Lord. And Allah presents examples for the people that perhaps they will be reminded.",
+            how: "And what the good tree gives that the bad one cannot: its fruit at every time, by the permission of its Lord.",
+            howAr: "وما تعطيه الطيّبةُ ولا تعطيه الخبيثة: ﴿تُؤۡتِيٓ أُكُلَهَا كُلَّ حِينِۭ بِإِذۡنِ رَبِّهَاۗ﴾."
+          },
+          {
+            ref: "Surah Ibrahim (14:27)",
+            ar: "يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ بِٱلۡقَوۡلِ ٱلثَّابِتِ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَفِي ٱلۡأٓخِرَةِۖ وَيُضِلُّ ٱللَّهُ ٱلظَّٰلِمِينَۚ وَيَفۡعَلُ ٱللَّهُ مَا يَشَآءُ",
+            en: "Allah keeps firm those who believe, with the firm word, in worldly life and in the Hereafter. And Allah sends astray the wrongdoers. And Allah does what He wills.",
+            how: "The next verse says what the firm root does: Allah keeps the believers firm with the firm word.",
+            howAr: "والآيةُ التالية تذكر ما يفعله الأصلُ الثابت: ﴿يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ بِٱلۡقَوۡلِ ٱلثَّابِتِ﴾."
+          }
+        ],
+        ref: "Surah Ibrahim (14:26), read with 14:24-27; the bad word: Tafsir Ibn Kathir on 14:26, from Ibn Abbas",
+        refAr: "سورة إبراهيم، الآية ٢٦، مع الآيات ٢٤–٢٧؛ والكلمةُ الخبيثة: تفسير ابن كثير عند الآية ٢٦، عن ابن عبّاس رضي الله عنهما",
+        strength: "tafsir"
       }
     ]
   },

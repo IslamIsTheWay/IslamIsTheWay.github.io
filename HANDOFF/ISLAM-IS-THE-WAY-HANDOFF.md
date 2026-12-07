@@ -8278,6 +8278,11 @@ the home count 578 → 666, runs counted in full):**
     pointed at; Monday fill 7 December 2026; al-Bukhari 26, 4928, 4974;
     Muslim 2842 (edition 7164). Return links added in 16:120, 19:4, 2:124,
     15:9). Home 778.
+26. 66:10, 14:26, 18:103, 2:276, 7:180, 59:24, 62:10, 2:128 (all already
+    pointed at; Monday fill 7 December 2026, run by hand after the 17:30
+    run stopped at 92% weekly; al-Bukhari 1410, 2736; Ibn Kathir from Ibn
+    Abbas on 66:10 and 14:26, from Mujahid on 7:180. Return link added in
+    62:9). Home 786.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
