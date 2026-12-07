@@ -4480,6 +4480,33 @@ const TADABBUR = {
         ref: "Surah Al-Anbiya (21:33), read with 21:32 and Ya-Sin (36:40)",
         refAr: "سورة الأنبياء، الآية ٣٣، مع الآية ٣٢ وسورة يس ٤٠",
         strength: "quran"
+      },
+      {
+        n: 80,
+        ar: "وَعَلَّمۡنَٰهُ صَنۡعَةَ لَبُوسٖ لَّكُمۡ لِتُحۡصِنَكُم مِّنۢ بَأۡسِكُمۡۖ فَهَلۡ أَنتُمۡ شَٰكِرُونَ",
+        why: "And We taught him the making of coats of armour for you, to protect you from your battles. So will you be grateful? It is said of Dawud, whom Allah gave knowledge and judgement (21:79).\n\nA prophet is taught a craft, and the craft is for the people: armour that protects them. Saba' describes the same gift: We made iron soft for him — make full coats of mail, and measure the links (34:10-11).\n\nAnd the verse ends with a question to everyone who wears protection: will you be grateful?",
+        whyAr: "﴿وَعَلَّمۡنَٰهُ صَنۡعَةَ لَبُوسٖ لَّكُمۡ لِتُحۡصِنَكُم مِّنۢ بَأۡسِكُمۡۖ فَهَلۡ أَنتُمۡ شَٰكِرُونَ﴾. يُقال ذلك عن داود الذي آتاه الله حكمًا وعلمًا.\n\nنبيٌّ يُعلَّم صنعة، والصنعةُ للناس: دروعٌ تحميهم. وسبأُ تذكر العطيّةَ نفسها: ﴿وَأَلَنَّا لَهُ ٱلۡحَدِيدَ﴾، ثم: ﴿أَنِ ٱعۡمَلۡ سَٰبِغَٰتٖ وَقَدِّرۡ فِي ٱلسَّرۡدِۖ﴾.\n\nوتُختم الآيةُ بسؤالٍ لكلّ من يلبس ما يحميه: أتشكرون هذه النعمة؟",
+        plain: "A prophet is taught a craft, and the craft serves the people: armour to protect them in battle. Saba' describes the same gift: iron made soft for Dawud, to make full coats of mail (34:10-11). And the verse ends with a question for everyone who wears protection: will you be grateful?",
+        plainAr: "نبيٌّ يُعلَّم صنعة، والصنعةُ تخدم الناس: دروعٌ تحميهم في القتال. وسبأُ تذكر العطيّةَ نفسها: حديدٌ ليّنٌ لداود يصنع منه الدروع. وتُختم الآيةُ بسؤالٍ لكلّ من يلبس ما يحميه: هل تشكرون؟",
+        links: [
+          {
+            ref: "Surah Saba (34:10)",
+            ar: "۞ وَلَقَدۡ ءَاتَيۡنَا دَاوُۥدَ مِنَّا فَضۡلٗاۖ يَٰجِبَالُ أَوِّبِي مَعَهُۥ وَٱلطَّيۡرَۖ وَأَلَنَّا لَهُ ٱلۡحَدِيدَ",
+            en: "And We certainly gave David from Us bounty. [We said], \"O mountains, repeat [Our] praises with him, and the birds [as well].\" And We made pliable for him iron,",
+            how: "Saba' describes the same gift: We made iron soft for him.",
+            howAr: "وسبأُ تذكر العطيّةَ نفسها: ﴿وَأَلَنَّا لَهُ ٱلۡحَدِيدَ﴾."
+          },
+          {
+            ref: "Surah Al-Anbiya (21:79)",
+            ar: "فَفَهَّمۡنَٰهَا سُلَيۡمَٰنَۚ وَكُلًّا ءَاتَيۡنَا حُكۡمٗا وَعِلۡمٗاۚ وَسَخَّرۡنَا مَعَ دَاوُۥدَ ٱلۡجِبَالَ يُسَبِّحۡنَ وَٱلطَّيۡرَۚ وَكُنَّا فَٰعِلِينَ",
+            en: "And We gave understanding of the case to Solomon, and to each [of them] We gave judgement and knowledge. And We subjected the mountains to exalt [Us], along with David and [also] the birds. And We were doing [that].",
+            how: "The verse before: to each We gave judgement and knowledge, and with Dawud the mountains glorified.",
+            howAr: "والآيةُ التي قبلها: ﴿وَكُلًّا ءَاتَيۡنَا حُكۡمٗا وَعِلۡمٗاۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Anbiya (21:80), read with 21:79 and Saba' (34:10-11)",
+        refAr: "سورة الأنبياء، الآية ٨٠، مع الآية ٧٩ وسورة سبأ ١٠–١١",
+        strength: "quran"
       }
     ]
   },
@@ -10651,6 +10678,26 @@ const TADABBUR = {
         ref: "Surah Al-A'raf (7:28), read with 7:29",
         refAr: "سورة الأعراف، الآية ٢٨، مع الآية ٢٩",
         strength: "quran"
+      },
+      {
+        n: 203,
+        ar: "وَإِذَا لَمۡ تَأۡتِهِم بِـَٔايَةٖ قَالُواْ لَوۡلَا ٱجۡتَبَيۡتَهَاۚ قُلۡ إِنَّمَآ أَتَّبِعُ مَا يُوحَىٰٓ إِلَيَّ مِن رَّبِّيۚ هَٰذَا بَصَآئِرُ مِن رَّبِّكُمۡ وَهُدٗى وَرَحۡمَةٞ لِّقَوۡمٖ يُؤۡمِنُونَ",
+        why: "And when you do not bring them a sign, they say: why have you not made one up? Say: I only follow what is revealed to me from my Lord. This is insight from your Lord, and guidance and mercy for a people who believe.\n\nThey accused the Prophet ﷺ of composing the signs himself, and demanded one on their terms. His answer: he does not choose what comes; he only follows what is revealed.\n\nAnd the Quran itself is named the sign they asked for: insight, guidance and mercy. The next verse says how to receive it: when it is recited, listen and be silent (7:204).",
+        whyAr: "﴿وَإِذَا لَمۡ تَأۡتِهِم بِـَٔايَةٖ قَالُواْ لَوۡلَا ٱجۡتَبَيۡتَهَاۚ قُلۡ إِنَّمَآ أَتَّبِعُ مَا يُوحَىٰٓ إِلَيَّ مِن رَّبِّيۚ هَٰذَا بَصَآئِرُ مِن رَّبِّكُمۡ وَهُدٗى وَرَحۡمَةٞ لِّقَوۡمٖ يُؤۡمِنُونَ﴾.\n\nاتّهموا النبيّ ﷺ بأنّه يصنع الآياتِ بنفسه، وطلبوا آيةً على هواهم. وجوابُه: هو لا يختار ما يأتي، بل يتّبع ما يُوحى إليه فقط.\n\nوالقرآنُ نفسه هو الآيةُ التي طلبوها: بصائرُ وهدى ورحمة. والآيةُ التالية تذكر كيف يُستقبل: ﴿وَإِذَا قُرِئَ ٱلۡقُرۡءَانُ فَٱسۡتَمِعُواْ لَهُۥ وَأَنصِتُواْ﴾.",
+        plain: "They accused the Prophet ﷺ of composing the signs himself and demanded one on their terms. His answer: he does not choose what comes; he follows what is revealed. And the Quran itself is the sign — insight, guidance and mercy. The next verse says how to receive it: listen and be silent (7:204).",
+        plainAr: "اتّهموا النبيّ ﷺ بأنّه يصنع الآيات، وطلبوا آيةً على هواهم. فأجاب بأنّه لا يختار ما يأتي، بل يتّبع الوحي. والقرآنُ نفسه هو الآية: بصائرُ وهدى ورحمة. والآيةُ التالية تذكر كيف يُستقبل: بالاستماع والإنصات.",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:202)",
+            ar: "وَإِخۡوَٰنُهُمۡ يَمُدُّونَهُمۡ فِي ٱلۡغَيِّ ثُمَّ لَا يُقۡصِرُونَ",
+            en: "But their brothers - the devils increase them in error; then they do not stop short.",
+            how: "The verse before describes the same people: their brothers draw them further into error.",
+            howAr: "والآيةُ التي قبلها تصف القومَ أنفسهم: ﴿وَإِخۡوَٰنُهُمۡ يَمُدُّونَهُمۡ فِي ٱلۡغَيِّ ثُمَّ لَا يُقۡصِرُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-A'raf (7:203), read with 7:202 and 7:204",
+        refAr: "سورة الأعراف، الآية ٢٠٣، مع الآيتين ٢٠٢ و٢٠٤",
+        strength: "quran"
       }
     ]
   },
@@ -13145,6 +13192,26 @@ const TADABBUR = {
         ref: "Surah Al-Hashr (59:1), read with 59:2 and 59:24",
         refAr: "سورة الحشر، الآية ١، مع الآيتين ٢ و٢٤",
         strength: "quran"
+      },
+      {
+        n: 2,
+        ar: "هُوَ ٱلَّذِيٓ أَخۡرَجَ ٱلَّذِينَ كَفَرُواْ مِنۡ أَهۡلِ ٱلۡكِتَٰبِ مِن دِيَٰرِهِمۡ لِأَوَّلِ ٱلۡحَشۡرِۚ مَا ظَنَنتُمۡ أَن يَخۡرُجُواْۖ وَظَنُّوٓاْ أَنَّهُم مَّانِعَتُهُمۡ حُصُونُهُم مِّنَ ٱللَّهِ فَأَتَىٰهُمُ ٱللَّهُ مِنۡ حَيۡثُ لَمۡ يَحۡتَسِبُواْۖ وَقَذَفَ فِي قُلُوبِهِمُ ٱلرُّعۡبَۚ يُخۡرِبُونَ بُيُوتَهُم بِأَيۡدِيهِمۡ وَأَيۡدِي ٱلۡمُؤۡمِنِينَ فَٱعۡتَبِرُواْ يَٰٓأُوْلِي ٱلۡأَبۡصَٰرِ",
+        why: "It is He who expelled those who disbelieved among the People of the Book from their homes at the first gathering. You did not think they would leave, and they thought their fortresses would protect them from Allah; but Allah came upon them from where they did not expect, and cast terror into their hearts. They destroyed their houses with their own hands and the hands of the believers. So take a lesson, O you who have eyes.\n\nThe commentators say this was the tribe of Banu an-Nadir in Madinah. Ibn Abbas, asked about Surat al-Hashr, said: «سُورَةُ الْحَشْرِ قَالَ قُلْ سُورَةُ النَّضِيرِ» (al-Bukhari 4883, from Sa'id ibn Jubayr).\n\nThe verse turns on expectation: no one expected them to leave, and they trusted their walls. The lesson asked for is for 'those who have eyes': security is not in fortresses.",
+        whyAr: "﴿هُوَ ٱلَّذِيٓ أَخۡرَجَ ٱلَّذِينَ كَفَرُواْ مِنۡ أَهۡلِ ٱلۡكِتَٰبِ مِن دِيَٰرِهِمۡ لِأَوَّلِ ٱلۡحَشۡرِۚ مَا ظَنَنتُمۡ أَن يَخۡرُجُواْۖ وَظَنُّوٓاْ أَنَّهُم مَّانِعَتُهُمۡ حُصُونُهُم مِّنَ ٱللَّهِ فَأَتَىٰهُمُ ٱللَّهُ مِنۡ حَيۡثُ لَمۡ يَحۡتَسِبُواْۖ وَقَذَفَ فِي قُلُوبِهِمُ ٱلرُّعۡبَۚ يُخۡرِبُونَ بُيُوتَهُم بِأَيۡدِيهِمۡ وَأَيۡدِي ٱلۡمُؤۡمِنِينَ فَٱعۡتَبِرُواْ يَٰٓأُوْلِي ٱلۡأَبۡصَٰرِ﴾.\n\nقال المفسّرون إنّهم بنو النضير في المدينة. وسأل سعيدُ بن جبير ابنَ عبّاس عن سورة الحشر، فقال: «سُورَةُ الْحَشْرِ قَالَ قُلْ سُورَةُ النَّضِيرِ» (البخاري ٤٨٨٣).\n\nوالآيةُ تدور على التوقّع: لم يتوقّع أحدٌ خروجهم، ووثقوا بأسوارهم. والعبرةُ المطلوبة لأصحاب البصائر: الأمانُ ليس في الحصون.",
+        plain: "The commentators say it was Banu an-Nadir of Madinah; Ibn Abbas called this surah 'Surat an-Nadir' (al-Bukhari 4883). No one expected them to leave, and they trusted their fortresses — then Allah came from where they did not expect. The lesson for those who have eyes: security is not in walls.",
+        plainAr: "قال المفسّرون إنّهم بنو النضير في المدينة، وسمّى ابنُ عبّاس السورةَ سورةَ النضير (البخاري ٤٨٨٣). لم يتوقّع أحدٌ خروجهم، ووثقوا بحصونهم، فأتاهم ما لم يحسبوا له حسابًا. والعبرةُ: الأمانُ ليس في الأسوار.",
+        links: [
+          {
+            ref: "Surah Al-Hashr (59:1)",
+            ar: "سَبَّحَ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+            en: "Whatever is in the heavens and whatever is on the earth exalts Allah, and He is the Exalted in Might, the Wise.",
+            how: "The verse before frames the story: whatever is in the heavens and the earth glorifies Allah, the Almighty, the Wise.",
+            howAr: "والآيةُ التي قبلها تضع الإطار: ﴿سَبَّحَ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾."
+          }
+        ],
+        ref: "Surah Al-Hashr (59:2), read with 59:1; 'Surat an-Nadir': Sahih al-Bukhari 4883, from Ibn Abbas",
+        refAr: "سورة الحشر، الآية ٢، مع الآية ١؛ وسورةُ النضير: صحيح البخاري ٤٨٨٣، عن ابن عبّاس",
+        strength: "hadith"
       }
     ]
   },
@@ -14492,6 +14559,33 @@ const TADABBUR = {
         }
         ],
         ref: "Surah Al-Haqqah (69:30)",
+        strength: "quran"
+      },
+      {
+        n: 51,
+        ar: "وَإِنَّهُۥ لَحَقُّ ٱلۡيَقِينِ",
+        why: "And indeed, it is the certain truth. Al-Haqqah ends its defence of the Quran with these words: it is the word of a noble messenger, not the word of a poet or a soothsayer (69:40-42), a revelation from the Lord of the worlds (69:43).\n\nAl-Waqi'ah ends with almost the same words: indeed, this is the certain truth (56:95). Both surahs close their description of the end with certainty.\n\nAnd both then give the same command: so glorify the name of your Lord, the Most Great (69:52; 56:96).",
+        whyAr: "﴿وَإِنَّهُۥ لَحَقُّ ٱلۡيَقِينِ﴾. تختم الحاقّةُ دفاعها عن القرآن بهذه الكلمات، بعد أن قالت إنّه قولُ رسولٍ كريم، لا قولُ شاعرٍ ولا كاهن، بل وحيٌ أنزله الله.\n\nوالواقعةُ تُختم بكلماتٍ قريبة جدًّا: ﴿إِنَّ هَٰذَا لَهُوَ حَقُّ ٱلۡيَقِينِ﴾. فالسورتان تختمان وصفَ النهاية باليقين.\n\nثم تأمر السورتان بالأمر نفسه: ﴿فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ﴾.",
+        plain: "Al-Haqqah ends its defence of the Quran — the word of a noble messenger, not a poet or soothsayer, a revelation from the Lord of the worlds (69:40-43) — with certainty. Al-Waqi'ah ends with almost the same words (56:95), and both then command: glorify the name of your Lord, the Most Great (69:52; 56:96).",
+        plainAr: "تختم الحاقّةُ دفاعها عن القرآن، وأنّه قولُ رسولٍ كريم لا شاعرٍ ولا كاهن، باليقين. والواقعةُ تُختم بكلماتٍ قريبة جدًّا، ثم تأمر السورتان بالأمر نفسه: تنزيهُ اسم الربّ العظيم.",
+        links: [
+          {
+            ref: "Surah Al-Waqi'ah (56:95)",
+            ar: "إِنَّ هَٰذَا لَهُوَ حَقُّ ٱلۡيَقِينِ",
+            en: "Indeed, this is the true certainty,",
+            how: "Al-Waqi'ah ends with almost the same words: indeed, this is the certain truth.",
+            howAr: "والواقعةُ تُختم بكلماتٍ قريبة جدًّا: ﴿إِنَّ هَٰذَا لَهُوَ حَقُّ ٱلۡيَقِينِ﴾."
+          },
+          {
+            ref: "Surah Al-Haqqah (69:52)",
+            ar: "فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ",
+            en: "So exalt the name of your Lord, the Most Great.",
+            how: "The next verse gives the command: so glorify the name of your Lord, the Most Great.",
+            howAr: "والآيةُ التالية تذكر الأمر: ﴿فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ﴾."
+          }
+        ],
+        ref: "Surah Al-Haqqah (69:51), read with 69:40-52 and Al-Waqi'ah (56:95-96)",
+        refAr: "سورة الحاقّة، الآية ٥١، مع الآيات ٤٠–٥٢ وسورة الواقعة ٩٥–٩٦",
         strength: "quran"
       }
     ]
@@ -16598,6 +16692,33 @@ const TADABBUR = {
         ref: "Surah Ya-Sin (36:81), read with 36:80-82 and Ghafir (40:57)",
         refAr: "سورة يس، الآية ٨١، مع الآيات ٨٠–٨٢ وسورة غافر ٥٧",
         strength: "quran"
+      },
+      {
+        n: 40,
+        ar: "لَا ٱلشَّمۡسُ يَنۢبَغِي لَهَآ أَن تُدۡرِكَ ٱلۡقَمَرَ وَلَا ٱلَّيۡلُ سَابِقُ ٱلنَّهَارِۚ وَكُلّٞ فِي فَلَكٖ يَسۡبَحُونَ",
+        why: "It is not for the sun to overtake the moon, nor does the night outstrip the day; each, in an orbit, is swimming. It closes Ya-Sin's description of the night peeled from the day (36:37), the sun running to its resting place (36:38), and the moon with its phases (36:39).\n\nEach body keeps its own path; none catches up with another. The order is held so exactly that people plan their days and their worship by it.\n\nAl-Anbiya uses the same closing words: each swimming in an orbit (21:33).",
+        whyAr: "﴿لَا ٱلشَّمۡسُ يَنۢبَغِي لَهَآ أَن تُدۡرِكَ ٱلۡقَمَرَ وَلَا ٱلَّيۡلُ سَابِقُ ٱلنَّهَارِۚ وَكُلّٞ فِي فَلَكٖ يَسۡبَحُونَ﴾. وهي تختم وصفَ يس لليل يُسلخ منه النهار، والشمسِ في مسيرها المحدّد، والقمرِ بمنازله.\n\nفكلُّ جرمٍ يلزم طريقه، ولا يلحق أحدُها بالآخر. والنظامُ محفوظٌ بدقّةٍ يرتّب الناسُ بها أيّامهم وعباداتهم.\n\nوالأنبياءُ تستعمل الكلماتِ نفسها في الختام: ﴿كُلّٞ فِي فَلَكٖ يَسۡبَحُونَ﴾.",
+        plain: "It closes Ya-Sin's description of night, sun and moon (36:37-39): each body keeps its own path, and none catches up with another. The order is held so exactly that people plan their days and worship by it. Al-Anbiya closes with the same words (21:33).",
+        plainAr: "تختم وصفَ يس لليل والشمس والقمر: كلُّ جرمٍ يلزم طريقه، ولا يلحق أحدُها بالآخر. والنظامُ محفوظٌ بدقّةٍ يرتّب الناسُ بها أيّامهم وعباداتهم. والأنبياءُ تُختم بالكلمات نفسها.",
+        links: [
+          {
+            ref: "Surah Al-Anbiya (21:33)",
+            ar: "وَهُوَ ٱلَّذِي خَلَقَ ٱلَّيۡلَ وَٱلنَّهَارَ وَٱلشَّمۡسَ وَٱلۡقَمَرَۖ كُلّٞ فِي فَلَكٖ يَسۡبَحُونَ",
+            en: "And it is He who created the night and the day and the sun and the moon; all [heavenly bodies] in an orbit are swimming.",
+            how: "Al-Anbiya uses the same closing words: each swimming in an orbit.",
+            howAr: "والأنبياءُ تستعمل الكلماتِ نفسها: ﴿كُلّٞ فِي فَلَكٖ يَسۡبَحُونَ﴾."
+          },
+          {
+            ref: "Surah Ya-Sin (36:39)",
+            ar: "وَٱلۡقَمَرَ قَدَّرۡنَٰهُ مَنَازِلَ حَتَّىٰ عَادَ كَٱلۡعُرۡجُونِ ٱلۡقَدِيمِ",
+            en: "And the moon - We have determined for it phases, until it returns [appearing] like the old date stalk.",
+            how: "The verse before: the moon, We have determined for it phases until it returns like an old date stalk.",
+            howAr: "والآيةُ التي قبلها: ﴿وَٱلۡقَمَرَ قَدَّرۡنَٰهُ مَنَازِلَ حَتَّىٰ عَادَ كَٱلۡعُرۡجُونِ ٱلۡقَدِيمِ﴾."
+          }
+        ],
+        ref: "Surah Ya-Sin (36:40), read with 36:37-39 and Al-Anbiya (21:33)",
+        refAr: "سورة يس، الآية ٤٠، مع الآيات ٣٧–٣٩ وسورة الأنبياء ٣٣",
+        strength: "quran"
       }
     ]
   },
@@ -16840,6 +16961,33 @@ const TADABBUR = {
         ],
         ref: "Surah As-Saffat (37:107), read with 37:102-109",
         refAr: "سورة الصافّات، الآية ١٠٧، مع الآيات ١٠٢–١٠٩",
+        strength: "quran"
+      },
+      {
+        n: 147,
+        ar: "وَأَرۡسَلۡنَٰهُ إِلَىٰ مِاْئَةِ أَلۡفٍ أَوۡ يَزِيدُونَ",
+        why: "And We sent him to a hundred thousand or more. It is said of Yunus, after he was cast out from the belly of the whale onto open land, ill, and a gourd plant was grown over him (37:145-146).\n\nThe next verse gives the outcome: they believed, so We gave them enjoyment for a time (37:148). Yunus had left them in anger; when he returned, a whole people believed.\n\nYunus (10:98) makes the same point: no town believed so that its faith benefited it except the people of Yunus — when they believed, We removed from them the punishment of disgrace.",
+        whyAr: "﴿وَأَرۡسَلۡنَٰهُ إِلَىٰ مِاْئَةِ أَلۡفٍ أَوۡ يَزِيدُونَ﴾. يُقال ذلك عن يونس بعد أن نُبذ من بطن الحوت إلى أرضٍ خالية وهو سقيم، ونبتت فوقه نبتةٌ تظلّله.\n\nوالآيةُ التالية تذكر النتيجة: ﴿فَـَٔامَنُواْ فَمَتَّعۡنَٰهُمۡ إِلَىٰ حِينٖ﴾. فقد خرج يونسُ عنهم غاضبًا، وحين عاد آمن قومٌ كامل.\n\nوسورةُ يونس تذكر المعنى نفسه: ﴿إِلَّا قَوۡمَ يُونُسَ لَمَّآ ءَامَنُواْ كَشَفۡنَا عَنۡهُمۡ عَذَابَ ٱلۡخِزۡيِ﴾.",
+        plain: "Said of Yunus after he was cast from the whale onto open land and recovered (37:145-146): he was sent back to a hundred thousand or more, and they believed (37:148). He had left them in anger; when he returned, a whole people believed — the only town whose faith turned the punishment away (10:98).",
+        plainAr: "يُقال عن يونس بعد أن نُبذ من الحوت إلى العراء وتعافى: أُرسل إلى أكثر من مئة ألف إنسان، فآمنوا. خرج عنهم غاضبًا، وحين عاد آمن قومٌ كامل، وهم القومُ الوحيدون الذين رفع إيمانُهم العذاب.",
+        links: [
+          {
+            ref: "Surah Yunus (10:98)",
+            ar: "فَلَوۡلَا كَانَتۡ قَرۡيَةٌ ءَامَنَتۡ فَنَفَعَهَآ إِيمَٰنُهَآ إِلَّا قَوۡمَ يُونُسَ لَمَّآ ءَامَنُواْ كَشَفۡنَا عَنۡهُمۡ عَذَابَ ٱلۡخِزۡيِ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَمَتَّعۡنَٰهُمۡ إِلَىٰ حِينٖ",
+            en: "Then has there not been a [single] city that believed so its faith benefited it except the people of Jonah? When they believed, We removed from them the punishment of disgrace in worldly life and gave them enjoyment for a time.",
+            how: "Yunus makes the same point: except the people of Yunus — when they believed, We removed from them the punishment of disgrace.",
+            howAr: "وسورةُ يونس تذكر المعنى نفسه: ﴿إِلَّا قَوۡمَ يُونُسَ لَمَّآ ءَامَنُواْ كَشَفۡنَا عَنۡهُمۡ عَذَابَ ٱلۡخِزۡيِ﴾."
+          },
+          {
+            ref: "Surah As-Saffat (37:148)",
+            ar: "فَـَٔامَنُواْ فَمَتَّعۡنَٰهُمۡ إِلَىٰ حِينٖ",
+            en: "And they believed, so We gave them enjoyment [of life] for a time.",
+            how: "The next verse gives the outcome: they believed, so We gave them enjoyment for a time.",
+            howAr: "والآيةُ التالية تذكر النتيجة: ﴿فَـَٔامَنُواْ فَمَتَّعۡنَٰهُمۡ إِلَىٰ حِينٖ﴾."
+          }
+        ],
+        ref: "Surah As-Saffat (37:147), read with 37:145-148 and Yunus (10:98)",
+        refAr: "سورة الصافّات، الآية ١٤٧، مع الآيات ١٤٥–١٤٨ وسورة يونس ٩٨",
         strength: "quran"
       }
     ]
@@ -20250,6 +20398,33 @@ const TADABBUR = {
         ref: "Surah An-Nahl (16:15), read with 16:16",
         refAr: "سورة النحل، الآية ١٥، مع الآية ١٦",
         strength: "quran"
+      },
+      {
+        n: 62,
+        ar: "وَيَجۡعَلُونَ لِلَّهِ مَا يَكۡرَهُونَۚ وَتَصِفُ أَلۡسِنَتُهُمُ ٱلۡكَذِبَ أَنَّ لَهُمُ ٱلۡحُسۡنَىٰۚ لَا جَرَمَ أَنَّ لَهُمُ ٱلنَّارَ وَأَنَّهُم مُّفۡرَطُونَ",
+        why: "And they attribute to Allah what they themselves dislike, and their tongues assert the lie that the best is for them. No doubt, for them is the Fire, and they will be hastened into it.\n\nThe verses before describe what they disliked: when one of them was given news of a daughter, his face darkened (16:58). Yet they assigned daughters to Allah — the angels — while claiming the best for themselves.\n\nThe verse before had said Allah delays the wrongdoers to an appointed term (16:61); this is one of the wrongs being delayed.",
+        whyAr: "﴿وَيَجۡعَلُونَ لِلَّهِ مَا يَكۡرَهُونَۚ وَتَصِفُ أَلۡسِنَتُهُمُ ٱلۡكَذِبَ أَنَّ لَهُمُ ٱلۡحُسۡنَىٰۚ لَا جَرَمَ أَنَّ لَهُمُ ٱلنَّارَ وَأَنَّهُم مُّفۡرَطُونَ﴾.\n\nوالآياتُ قبلها تذكر ما كانوا يكرهون: ﴿وَإِذَا بُشِّرَ أَحَدُهُم بِٱلۡأُنثَىٰ ظَلَّ وَجۡهُهُۥ مُسۡوَدّٗا﴾. ومع ذلك نسبوا البناتِ إلى الله، فجعلوا الملائكةَ إناثًا، وادّعوا الأفضلَ لأنفسهم.\n\nوالآيةُ التي قبلها ذكرت أنّ الله يؤخّر الظالمين إلى أجل، وهذا من الظلم الذي يُؤخَّر.",
+        plain: "They disliked daughters for themselves — a man's face darkened at the news of one (16:58) — yet assigned daughters to Allah by calling the angels female, while claiming the best for themselves. The verse before said Allah delays the wrongdoers (16:61); this is one of the wrongs being delayed.",
+        plainAr: "كرهوا البناتِ لأنفسهم، فكان وجهُ أحدهم يسودّ إذا بُشّر بأنثى، ثم نسبوا البناتِ إلى الله بجعل الملائكة إناثًا، وادّعوا الأفضلَ لأنفسهم. والآيةُ التي قبلها ذكرت إمهالَ الظالمين، وهذا من الظلم المؤخَّر.",
+        links: [
+          {
+            ref: "Surah An-Nahl (16:61)",
+            ar: "وَلَوۡ يُؤَاخِذُ ٱللَّهُ ٱلنَّاسَ بِظُلۡمِهِم مَّا تَرَكَ عَلَيۡهَا مِن دَآبَّةٖ وَلَٰكِن يُؤَخِّرُهُمۡ إِلَىٰٓ أَجَلٖ مُّسَمّٗىۖ فَإِذَا جَآءَ أَجَلُهُمۡ لَا يَسۡتَـٔۡخِرُونَ سَاعَةٗ وَلَا يَسۡتَقۡدِمُونَ",
+            en: "And if Allah were to impose blame on the people for their wrongdoing, He would not have left upon the earth any creature, but He defers them for a specified term. And when their term has come, they will not remain behind an hour, nor will they precede [it].",
+            how: "The verse before: if Allah were to seize people for their wrongdoing, He would not leave a creature on the earth.",
+            howAr: "والآيةُ التي قبلها: ﴿وَلَوۡ يُؤَاخِذُ ٱللَّهُ ٱلنَّاسَ بِظُلۡمِهِم مَّا تَرَكَ عَلَيۡهَا مِن دَآبَّةٖ﴾."
+          },
+          {
+            ref: "Surah An-Nahl (16:58)",
+            ar: "وَإِذَا بُشِّرَ أَحَدُهُم بِٱلۡأُنثَىٰ ظَلَّ وَجۡهُهُۥ مُسۡوَدّٗا وَهُوَ كَظِيمٞ",
+            en: "And when one of them is informed of [the birth of] a female, his face becomes dark, and he suppresses grief.",
+            how: "The verses before describe what they disliked: when given news of a daughter, his face darkened.",
+            howAr: "والآياتُ قبلها تذكر ما كانوا يكرهون: ﴿وَإِذَا بُشِّرَ أَحَدُهُم بِٱلۡأُنثَىٰ ظَلَّ وَجۡهُهُۥ مُسۡوَدّٗا﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:62), read with 16:57-61",
+        refAr: "سورة النحل، الآية ٦٢، مع الآيات ٥٧–٦١",
+        strength: "quran"
       }
     ]
   },
@@ -20644,6 +20819,26 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Isra (17:19), read with 17:18",
         refAr: "سورة الإسراء، الآية ١٩، مع الآية ١٨",
+        strength: "quran"
+      },
+      {
+        n: 106,
+        ar: "وَقُرۡءَانٗا فَرَقۡنَٰهُ لِتَقۡرَأَهُۥ عَلَى ٱلنَّاسِ عَلَىٰ مُكۡثٖ وَنَزَّلۡنَٰهُ تَنزِيلٗا",
+        why: "And it is a Quran which We have divided, that you might recite it to the people at intervals, and We have sent it down in stages. The Quran came over twenty-three years, not all at once.\n\nAl-Furqan gives the objection and the reason: the disbelievers said, why was the Quran not sent down to him all at once? Thus — that We may strengthen your heart by it (25:32).\n\nRevealed in parts, each passage came with its event, was learned, memorised and lived before the next. The way it came down is part of how it was taught.",
+        whyAr: "﴿وَقُرۡءَانٗا فَرَقۡنَٰهُ لِتَقۡرَأَهُۥ عَلَى ٱلنَّاسِ عَلَىٰ مُكۡثٖ وَنَزَّلۡنَٰهُ تَنزِيلٗا﴾. فالقرآنُ نزل على مدى ثلاثٍ وعشرين سنة، لا دفعةً واحدة.\n\nوالفرقانُ تذكر الاعتراضَ والسبب: ﴿لَوۡلَا نُزِّلَ عَلَيۡهِ ٱلۡقُرۡءَانُ جُمۡلَةٗ وَٰحِدَةٗۚ كَذَٰلِكَ لِنُثَبِّتَ بِهِۦ فُؤَادَكَۖ﴾.\n\nفكلُّ مقطعٍ نزل مع حدثه، فتُعلّم وحُفظ وعُمل به قبل الذي بعده. فطريقةُ نزوله جزءٌ من طريقة تعليمه.",
+        plain: "The Quran came over twenty-three years, not all at once. Al-Furqan gives the objection and the reason: to strengthen the Prophet's ﷺ heart by it (25:32). Each passage came with its event, and was learned, memorised and lived before the next — the way it came down is part of how it was taught.",
+        plainAr: "نزل القرآنُ على مدى ثلاثٍ وعشرين سنة، لا دفعةً واحدة. والفرقانُ تذكر الاعتراضَ والسبب: تثبيتُ قلب النبيّ ﷺ. فكلُّ مقطعٍ نزل مع حدثه، فتُعلّم وحُفظ وعُمل به قبل الذي بعده، فطريقةُ نزوله جزءٌ من تعليمه.",
+        links: [
+          {
+            ref: "Surah Al-Furqan (25:32)",
+            ar: "وَقَالَ ٱلَّذِينَ كَفَرُواْ لَوۡلَا نُزِّلَ عَلَيۡهِ ٱلۡقُرۡءَانُ جُمۡلَةٗ وَٰحِدَةٗۚ كَذَٰلِكَ لِنُثَبِّتَ بِهِۦ فُؤَادَكَۖ وَرَتَّلۡنَٰهُ تَرۡتِيلٗا",
+            en: "And those who disbelieve say, \"Why was the Qur'an not revealed to him all at once?\" Thus [it is] that We may strengthen thereby your heart. And We have spaced it distinctly.",
+            how: "Al-Furqan gives the objection and the reason: that We may strengthen your heart by it.",
+            howAr: "والفرقانُ تذكر الاعتراضَ والسبب: ﴿كَذَٰلِكَ لِنُثَبِّتَ بِهِۦ فُؤَادَكَۖ وَرَتَّلۡنَٰهُ تَرۡتِيلٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Isra (17:106), read with Al-Furqan (25:32)",
+        refAr: "سورة الإسراء، الآية ١٠٦، مع سورة الفرقان ٣٢",
         strength: "quran"
       }
     ]

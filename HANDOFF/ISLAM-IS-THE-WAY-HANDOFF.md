@@ -8343,6 +8343,9 @@ the home count 578 → 666, runs counted in full):**
     pointed at; Monday fill 7 December 2026; Quran only). Home 914.
 43. 2:207, 39:68, 14:28, 9:42, 23:105, 40:47, 57:24, 32:4 (all already
     pointed at; Monday fill 7 December 2026; Quran only). Home 922.
+44. 7:203, 16:62, 59:2, 36:40, 17:106, 21:80, 37:147, 69:51 (all already
+    pointed at; Monday fill 7 December 2026; al-Bukhari 4883 — Ibn Abbas
+    calls al-Hashr 'Surat an-Nadir'). Home 930.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
