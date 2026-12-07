@@ -962,6 +962,13 @@ const TADABBUR = {
             en: "And remember your Lord within yourself in humility and in fear without being apparent in speech - in the mornings and the evenings. And do not be among the heedless.",
             how: "Al-Baqarah says He is near; Al-A'raf gives the remembrance that fits a Lord who is near: within yourself, humbly, below loud speech.",
             howAr: "البقرةُ تقول إنه قريب، والأعرافُ تذكر الذكرَ الذي يليق بربٍّ قريب: ﴿وَٱذۡكُر رَّبَّكَ فِي نَفۡسِكَ تَضَرُّعٗا وَخِيفَةٗ وَدُونَ ٱلۡجَهۡرِ مِنَ ٱلۡقَوۡلِ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:55)",
+            ar: "ٱدۡعُواْ رَبَّكُمۡ تَضَرُّعٗا وَخُفۡيَةًۚ إِنَّهُۥ لَا يُحِبُّ ٱلۡمُعۡتَدِينَ",
+            en: "Call upon your Lord in humility and privately; indeed, He does not like transgressors.",
+            how: "Al-A'raf gives the manner that suits a Lord who is near: call on your Lord humbly and in secret.",
+            howAr: "والأعرافُ تذكر الأدبَ الذي يليق بربٍّ قريب: ﴿ٱدۡعُواْ رَبَّكُمۡ تَضَرُّعٗا وَخُفۡيَةًۚ﴾."
           }
         ]
       },
@@ -2962,6 +2969,33 @@ const TADABBUR = {
         ref: "Surah Al-Kahf (18:65), read with 18:66 and 18:82; Musa and 'the most learned': Sahih al-Bukhari 122, from Ubayy ibn Ka'b",
         refAr: "سورة الكهف، الآية ٦٥، مع الآيتين ٦٦ و٨٢؛ وقولُ موسى «أنا أعلم»: صحيح البخاري ١٢٢، عن أبيّ بن كعب رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 1,
+        ar: "ٱلۡحَمۡدُ لِلَّهِ ٱلَّذِيٓ أَنزَلَ عَلَىٰ عَبۡدِهِ ٱلۡكِتَٰبَ وَلَمۡ يَجۡعَل لَّهُۥ عِوَجَاۜ",
+        why: "Praise be to Allah, who sent down the Book to His servant and placed no crookedness in it. Five surahs open with al-hamdu lillah: Al-Fatihah (1:2), Al-An'am (6:1), Al-Kahf, Saba' (34:1) and Fatir (35:1). Al-An'am praises Him for creating the heavens and the earth; Al-Kahf praises Him for sending down the Book — so revelation is counted as a blessing beside creation.\n\nIbn Kathir: Allah praises Himself at the opening of matters and at their close, and here He praises Himself for sending down the Quran to His Messenger ﷺ — the greatest blessing He has given the people of the earth, by which He brought them out of darkness into light. And 'no crookedness': nothing twisted or contradictory in it; the next verse calls it qayyim, straight (18:2).\n\nThe Prophet ﷺ said: whoever memorises ten verses from the beginning of Surah al-Kahf is protected from the Dajjal (Muslim 809, from Abu ad-Darda').",
+        whyAr: "﴿ٱلۡحَمۡدُ لِلَّهِ ٱلَّذِيٓ أَنزَلَ عَلَىٰ عَبۡدِهِ ٱلۡكِتَٰبَ وَلَمۡ يَجۡعَل لَّهُۥ عِوَجَاۜ﴾. خمسُ سورٍ تُفتتح بالحمد: الفاتحة والأنعام والكهف وسبأ وفاطر. فالأنعامُ تحمده على الخلق: السماواتِ والأرض، والكهفُ تحمده على إنزال الكتاب، فالوحيُ نعمةٌ تُعدّ مع نعمة الخلق.\n\nقال ابنُ كثير: يحمد الله نفسَه عند فواتح الأمور وخواتمها. وهنا يحمد نفسَه على إنزال القرآن على رسوله ﷺ، وهو أعظمُ نعمةٍ أنعم بها على أهل الأرض، أخرجهم بها من الظلام إلى الهدى. و﴿وَلَمۡ يَجۡعَل لَّهُۥ عِوَجَاۜ﴾: لا اعوجاجَ فيه ولا تناقض، والآيةُ التالية تصفه بأنّه ﴿قَيِّمٗا﴾.\n\nوقال النبيّ ﷺ: «مَنْ حَفِظَ عَشْرَ آيَاتٍ مِنْ أَوَّلِ سُورَةِ الْكَهْفِ عُصِمَ مِنَ الدَّجَّالِ» (مسلم ٨٠٩، عن أبي الدرداء رضي الله عنه).",
+        plain: "Five surahs open with praise of Allah: Al-An'am praises Him for creation, Al-Kahf for sending down the Book with no crookedness in it — the greatest of His blessings, said Ibn Kathir. And the Prophet ﷺ said whoever memorises its first ten verses is protected from the Dajjal (Muslim 809).",
+        plainAr: "خمسُ سورٍ تُفتتح بحمد الله: الأنعامُ تحمده على الخلق، والكهفُ على إنزال الكتاب مستقيمًا بلا اعوجاج، وهو أعظمُ نعمه كما قال ابنُ كثير. وقال النبيّ ﷺ إنّ من حفظ عشرَ آياتٍ من أوّلها عُصم من الدجّال (مسلم ٨٠٩).",
+        links: [
+          {
+            ref: "Surah Al-Fatihah (1:2)",
+            ar: "ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ",
+            en: "[All] praise is [due] to Allah, Lord of the worlds -",
+            how: "Al-Fatihah opens the whole Book with the same praise: praise be to Allah, Lord of the worlds.",
+            howAr: "والفاتحةُ تفتتح الكتابَ كلَّه بالحمد نفسه: ﴿ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ﴾."
+          },
+          {
+            ref: "Surah Al-An'am (6:1)",
+            ar: "ٱلۡحَمۡدُ لِلَّهِ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ وَجَعَلَ ٱلظُّلُمَٰتِ وَٱلنُّورَۖ ثُمَّ ٱلَّذِينَ كَفَرُواْ بِرَبِّهِمۡ يَعۡدِلُونَ",
+            en: "[All] praise is [due] to Allah, who created the heavens and the earth and made the darkness and the light. Then those who disbelieve equate [others] with their Lord.",
+            how: "Al-An'am opens with the same praise for another gift: He created the heavens and the earth, and made darkness and light.",
+            howAr: "والأنعامُ تفتتح بالحمد نفسه على عطيّةٍ أخرى: ﴿ٱلۡحَمۡدُ لِلَّهِ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ وَجَعَلَ ٱلظُّلُمَٰتِ وَٱلنُّورَۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Kahf (18:1), read with 18:2, Al-Fatihah (1:2) and Al-An'am (6:1); the greatest blessing: Tafsir Ibn Kathir on 18:1; the first ten verses: Sahih Muslim 809, from Abu ad-Darda'",
+        refAr: "سورة الكهف، الآية ١، مع الآية ٢ وسورة الفاتحة ٢ وسورة الأنعام ١؛ وأعظمُ النعم: تفسير ابن كثير عند الآية. والعشرُ الأوائل: صحيح مسلم ٨٠٩، عن أبي الدرداء رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -4469,6 +4503,40 @@ const TADABBUR = {
         ref: "Surah Al-Qasas (28:16), read with 28:15, 28:17, Al-A'raf (7:23) and Al-Anbiya' (21:87); Abu Bakr's prayer: Sahih al-Bukhari 834, from Abu Bakr as-Siddiq",
         refAr: "سورة القصص، الآية ١٦، مع الآيتين ١٥ و١٧ وسورة الأعراف ٢٣ وسورة الأنبياء ٨٧. ودعاءُ أبي بكر: صحيح البخاري ٨٣٤، عن أبي بكر الصدّيق رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 9,
+        ar: "وَقَالَتِ ٱمۡرَأَتُ فِرۡعَوۡنَ قُرَّتُ عَيۡنٖ لِّي وَلَكَۖ لَا تَقۡتُلُوهُ عَسَىٰٓ أَن يَنفَعَنَآ أَوۡ نَتَّخِذَهُۥ وَلَدٗا وَهُمۡ لَا يَشۡعُرُونَ",
+        why: "And Pharaoh's wife said: a comfort of the eye for me and for you; do not kill him — perhaps he will benefit us, or we will take him as a son. And they did not perceive. The baby came to the palace in a chest on the river, in the years Pharaoh was slaughtering the sons of the Children of Israel (28:4). One sentence from her stood between the child and the knife.\n\nIbn Kathir on 'and they did not perceive': they did not know what Allah intended by having them pick him up — the wisdom that would come of it. The child they saved would be the end of Pharaoh's rule.\n\nTa-Ha gives the reason her heart opened: I cast upon you love from Me (20:39). And she did not stay an onlooker: At-Tahrim records her prayer — my Lord, build for me a house with You in Paradise, and save me from Pharaoh and his deeds (66:11). The Prophet ﷺ said: many men reached perfection, and of women none reached it except Asiyah, Pharaoh's wife, and Maryam daughter of 'Imran (al-Bukhari 3411, from Abu Musa).",
+        whyAr: "﴿وَقَالَتِ ٱمۡرَأَتُ فِرۡعَوۡنَ قُرَّتُ عَيۡنٖ لِّي وَلَكَۖ لَا تَقۡتُلُوهُ عَسَىٰٓ أَن يَنفَعَنَآ أَوۡ نَتَّخِذَهُۥ وَلَدٗا وَهُمۡ لَا يَشۡعُرُونَ﴾. جاء الرضيعُ إلى القصر في صندوقٍ على النهر، في السنين التي كان فرعونُ يقتل فيها مواليدَ بني إسرائيل الذكور. فوقفت جملةٌ واحدة منها بين الطفل والسكّين.\n\nوقال ابنُ كثير في ﴿وَهُمۡ لَا يَشۡعُرُونَ﴾: لم يدروا ما أراد الله بالتقاطهم إيّاه من الحكمة. فالطفلُ الذي أنقذوه سيكون نهايةَ ملك فرعون.\n\nوطه تذكر لماذا انفتح قلبُها: ﴿وَأَلۡقَيۡتُ عَلَيۡكَ مَحَبَّةٗ مِّنِّي﴾. ولم تبقَ متفرّجة: فالتحريمُ تذكر دعاءَها: ﴿رَبِّ ٱبۡنِ لِي عِندَكَ بَيۡتٗا فِي ٱلۡجَنَّةِ وَنَجِّنِي مِن فِرۡعَوۡنَ وَعَمَلِهِۦ﴾. وقال النبيّ ﷺ: «كَمَلَ مِنَ الرِّجَالِ كَثِيرٌ، وَلَمْ يَكْمُلْ مِنَ النِّسَاءِ إِلاَّ آسِيَةُ امْرَأَةُ فِرْعَوْنَ، وَمَرْيَمُ بِنْتُ عِمْرَانَ» (البخاري ٣٤١١، عن أبي موسى رضي الله عنه).",
+        plain: "One sentence from Pharaoh's wife stood between the baby Musa and the knife — and they did not perceive, said Ibn Kathir, what Allah intended by it: the child they saved would end Pharaoh's rule. The Prophet ﷺ named her, Asiyah, among the few women who reached perfection (al-Bukhari 3411).",
+        plainAr: "وقفت جملةٌ واحدة من امرأة فرعون بين موسى الرضيع والسكّين، ولم يدروا، كما قال ابنُ كثير، ما أراد الله بذلك: فالطفلُ الذي أنقذوه سيُنهي ملكَ فرعون. وذكرها النبيّ ﷺ، آسيةَ، في النساء القليلات اللاتي بلغن الكمال (البخاري ٣٤١١).",
+        links: [
+          {
+            ref: "Surah Ta-Ha (20:39)",
+            ar: "أَنِ ٱقۡذِفِيهِ فِي ٱلتَّابُوتِ فَٱقۡذِفِيهِ فِي ٱلۡيَمِّ فَلۡيُلۡقِهِ ٱلۡيَمُّ بِٱلسَّاحِلِ يَأۡخُذۡهُ عَدُوّٞ لِّي وَعَدُوّٞ لَّهُۥۚ وَأَلۡقَيۡتُ عَلَيۡكَ مَحَبَّةٗ مِّنِّي وَلِتُصۡنَعَ عَلَىٰ عَيۡنِيٓ",
+            en: "[Saying], 'Cast him into the chest and cast it into the river, and the river will throw it onto the bank; there will take him an enemy to Me and an enemy to him.' And I bestowed upon you love from Me that you would be brought up under My eye.",
+            how: "Ta-Ha gives the reason her heart opened to the baby: I cast upon you love from Me.",
+            howAr: "طه تذكر لماذا انفتح قلبُها للرضيع: ﴿وَأَلۡقَيۡتُ عَلَيۡكَ مَحَبَّةٗ مِّنِّي﴾."
+          },
+          {
+            ref: "Surah At-Tahrim (66:11)",
+            ar: "وَضَرَبَ ٱللَّهُ مَثَلٗا لِّلَّذِينَ ءَامَنُواْ ٱمۡرَأَتَ فِرۡعَوۡنَ إِذۡ قَالَتۡ رَبِّ ٱبۡنِ لِي عِندَكَ بَيۡتٗا فِي ٱلۡجَنَّةِ وَنَجِّنِي مِن فِرۡعَوۡنَ وَعَمَلِهِۦ وَنَجِّنِي مِنَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ",
+            en: "And Allah presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\"",
+            how: "At-Tahrim gives her own prayer later: my Lord, build for me a house with You in Paradise, and save me from Pharaoh and his deeds.",
+            howAr: "والتحريمُ تذكر دعاءَها هي بعد ذلك: ﴿رَبِّ ٱبۡنِ لِي عِندَكَ بَيۡتٗا فِي ٱلۡجَنَّةِ وَنَجِّنِي مِن فِرۡعَوۡنَ وَعَمَلِهِۦ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:37)",
+            ar: "فَتَقَبَّلَهَا رَبُّهَا بِقَبُولٍ حَسَنٖ وَأَنۢبَتَهَا نَبَاتًا حَسَنٗا وَكَفَّلَهَا زَكَرِيَّاۖ كُلَّمَا دَخَلَ عَلَيۡهَا زَكَرِيَّا ٱلۡمِحۡرَابَ وَجَدَ عِندَهَا رِزۡقٗاۖ قَالَ يَٰمَرۡيَمُ أَنَّىٰ لَكِ هَٰذَاۖ قَالَتۡ هُوَ مِنۡ عِندِ ٱللَّهِۖ إِنَّ ٱللَّهَ يَرۡزُقُ مَن يَشَآءُ بِغَيۡرِ حِسَابٍ",
+            en: "So her Lord accepted her with good acceptance and caused her to grow in a good manner and put her in the care of Zechariah. Every time Zechariah entered upon her in the prayer chamber, he found with her provision. He said, \"O Mary, from where is this [coming] to you?\" She said, \"It is from Allah. Indeed, Allah provides for whom He wills without account.\"",
+            how: "Al 'Imran gives Maryam, the other woman named with her among the perfect: whenever Zakariyya entered upon her, he found provision with her.",
+            howAr: "وآلُ عمران تذكر مريمَ، المرأةَ الأخرى التي ذُكرت معها في الكُمَّل: ﴿كُلَّمَا دَخَلَ عَلَيۡهَا زَكَرِيَّا ٱلۡمِحۡرَابَ وَجَدَ عِندَهَا رِزۡقٗاۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Qasas (28:9), read with 28:4, Ta-Ha (20:39) and At-Tahrim (66:11); 'they did not perceive': Tafsir Ibn Kathir on 28:9; Asiyah among the perfect: Sahih al-Bukhari 3411, from Abu Musa",
+        refAr: "سورة القصص، الآية ٩، مع الآية ٤ وسورة طه ٣٩ وسورة التحريم ١١؛ وأنّهم لم يدروا: تفسير ابن كثير عند الآية. وآسيةُ في الكُمَّل: صحيح البخاري ٣٤١١، عن أبي موسى رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -5639,6 +5707,40 @@ const TADABBUR = {
         ref: "Surah Al 'Imran (3:27), read with 3:26 and 3:37; life out of death: Tafsir Ibn Kathir on 3:27",
         refAr: "سورة آل عمران، الآية ٢٧، مع الآيتين ٢٦ و٣٧؛ ومعنى إخراج الحياة من الموت: تفسير ابن كثير عند الآية",
         strength: "tafsir"
+      },
+      {
+        n: 37,
+        ar: "فَتَقَبَّلَهَا رَبُّهَا بِقَبُولٍ حَسَنٖ وَأَنۢبَتَهَا نَبَاتًا حَسَنٗا وَكَفَّلَهَا زَكَرِيَّاۖ كُلَّمَا دَخَلَ عَلَيۡهَا زَكَرِيَّا ٱلۡمِحۡرَابَ وَجَدَ عِندَهَا رِزۡقٗاۖ قَالَ يَٰمَرۡيَمُ أَنَّىٰ لَكِ هَٰذَاۖ قَالَتۡ هُوَ مِنۡ عِندِ ٱللَّهِۖ إِنَّ ٱللَّهَ يَرۡزُقُ مَن يَشَآءُ بِغَيۡرِ حِسَابٍ",
+        why: "So her Lord accepted her with a good acceptance, made her grow in a good way, and placed her in Zakariyya's care. Whenever Zakariyya entered the prayer-chamber to see her, he found provision with her. He said: Maryam, where does this come to you from? She said: it is from Allah; Allah provides for whom He wills without measure. Her mother had vowed the child in her womb to Allah's service, and then delivered a girl (3:35-36); this verse answers her worry: her Lord accepted her, and with a good acceptance.\n\nIbn Kathir reports from Mujahid, Sa'id ibn Jubayr, Qatadah and others that Zakariyya found summer fruit with her in winter, and winter fruit in summer. And the very next verse begins: there and then Zakariyya called on his Lord (3:38). An old man with a barren wife was moved to ask for a child the moment he saw provision reach her with no visible cause.\n\nThe Prophet ﷺ said: the best of its women is Maryam daughter of 'Imran, and the best of its women is Khadijah (al-Bukhari 3432, from 'Ali). And he named her with Asiyah, the wife of Pharaoh, as the women who reached perfection (al-Bukhari 3411).",
+        whyAr: "﴿فَتَقَبَّلَهَا رَبُّهَا بِقَبُولٍ حَسَنٖ وَأَنۢبَتَهَا نَبَاتًا حَسَنٗا وَكَفَّلَهَا زَكَرِيَّاۖ كُلَّمَا دَخَلَ عَلَيۡهَا زَكَرِيَّا ٱلۡمِحۡرَابَ وَجَدَ عِندَهَا رِزۡقٗاۖ قَالَ يَٰمَرۡيَمُ أَنَّىٰ لَكِ هَٰذَاۖ قَالَتۡ هُوَ مِنۡ عِندِ ٱللَّهِۖ إِنَّ ٱللَّهَ يَرۡزُقُ مَن يَشَآءُ بِغَيۡرِ حِسَابٍ﴾. كانت أمُّها قد نذرت ما في بطنها لخدمة بيت الله، ثم وضعتها أنثى، فجاءت هذه الآيةُ تُطمئنها: ﴿فَتَقَبَّلَهَا رَبُّهَا بِقَبُولٍ حَسَنٖ﴾.\n\nونقل ابنُ كثير عن مجاهد وسعيد بن جبير وقتادة وغيرهم أنّ زكريّا كان يجد عندها فاكهةَ الصيف في الشتاء، وفاكهةَ الشتاء في الصيف. والآيةُ التالية تبدأ: ﴿هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥۖ﴾. فالشيخُ الكبير الذي امرأتُه عاقر حرّكه إلى طلب الولد أنّه رأى الرزقَ يأتيها بلا سببٍ ظاهر.\n\nوقال النبيّ ﷺ: «خَيْرُ نِسَائِهَا مَرْيَمُ ابْنَةُ عِمْرَانَ، وَخَيْرُ نِسَائِهَا خَدِيجَةُ» (البخاري ٣٤٣٢، عن عليّ رضي الله عنه). وذكرها مع آسية امرأة فرعون في النساء اللاتي بلغن الكمال (البخاري ٣٤١١).",
+        plain: "Her mother had vowed her to Allah's service, and Allah accepted her with a good acceptance. Zakariyya found fruit out of season with her (Ibn Kathir, from Mujahid and others), and she told him it came from Allah — which moved him, old as he was, to pray for a child (3:38).",
+        plainAr: "نذرتها أمُّها لخدمة بيت الله، فتقبّلها الله قبولًا حسنًا. وكان زكريّا يجد عندها فاكهةً في غير موسمها، فتخبره أنّ الله أعطاها إيّاها. فحرّكه ذلك، وهو شيخٌ كبير، إلى أن يدعو ربَّه بالولد.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:38)",
+            ar: "هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥۖ قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ",
+            en: "At that, Zechariah called upon his Lord, saying, \"My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication.\"",
+            how: "The next verse is the prayer this sight set off: there and then Zakariyya called on his Lord for good offspring.",
+            howAr: "والآيةُ التالية هي الدعاءُ الذي أثاره هذا المشهد: ﴿هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥۖ قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:27)",
+            ar: "تُولِجُ ٱلَّيۡلَ فِي ٱلنَّهَارِ وَتُولِجُ ٱلنَّهَارَ فِي ٱلَّيۡلِۖ وَتُخۡرِجُ ٱلۡحَيَّ مِنَ ٱلۡمَيِّتِ وَتُخۡرِجُ ٱلۡمَيِّتَ مِنَ ٱلۡحَيِّۖ وَتَرۡزُقُ مَن تَشَآءُ بِغَيۡرِ حِسَابٖ",
+            en: "You cause the night to enter the day, and You cause the day to enter the night; and You bring the living out of the dead, and You bring the dead out of the living. And You give provision to whom You will without account.\"",
+            how: "Her words end the way 3:27 ends: Allah provides for whom He wills without measure.",
+            howAr: "وكلماتُها تنتهي بما انتهت به الآيةُ ٢٧: ﴿وَتَرۡزُقُ مَن تَشَآءُ بِغَيۡرِ حِسَابٖ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:9)",
+            ar: "وَقَالَتِ ٱمۡرَأَتُ فِرۡعَوۡنَ قُرَّتُ عَيۡنٖ لِّي وَلَكَۖ لَا تَقۡتُلُوهُ عَسَىٰٓ أَن يَنفَعَنَآ أَوۡ نَتَّخِذَهُۥ وَلَدٗا وَهُمۡ لَا يَشۡعُرُونَ",
+            en: "And the wife of Pharaoh said, \"[He will be] a comfort of the eye for me and for you. Do not kill him; perhaps he may benefit us, or we may adopt him as a son.\" And they perceived not.",
+            how: "Al-Qasas gives the other woman the Prophet ﷺ named with her among the perfect: Pharaoh's wife, who took in the baby Musa.",
+            howAr: "والقصصُ تذكر المرأةَ الأخرى التي ذكرها النبيّ ﷺ معها في الكُمَّل: امرأةَ فرعون، التي آوت موسى رضيعًا."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:37), read with 3:35-36 and 3:38; fruit out of season: Mujahid and others, in Tafsir Ibn Kathir on 3:37; 'the best of its women': Sahih al-Bukhari 3432, from 'Ali; Maryam and Asiyah: Sahih al-Bukhari 3411, from Abu Musa",
+        refAr: "سورة آل عمران، الآية ٣٧، مع الآيات ٣٥–٣٦ و٣٨؛ وفاكهةُ غير الموسم: مجاهد وغيره، في تفسير ابن كثير عند الآية. وخيرُ نسائها: صحيح البخاري ٣٤٣٢، عن عليّ رضي الله عنه؛ ومريمُ وآسية: صحيح البخاري ٣٤١١، عن أبي موسى رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -7294,6 +7396,13 @@ const TADABBUR = {
             en: "Repel [evil] by that [deed] which is better",
             how: "Al-A'raf tells you to turn away from the ignorant. Fussilat goes further: do not merely withdraw — answer with what is better, and watch the enemy become a close friend.",
             howAr: "الأعرافُ تأمر بالإعراض عن الجاهلين. وفصّلت تزيد: لا تكتفِ بالانصراف، بل ادفع بالأحسن، فإذا العدوُّ وليٌّ حميم."
+          },
+          {
+            ref: "Surah Al-A'raf (7:200)",
+            ar: "وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ فَٱسۡتَعِذۡ بِٱللَّهِۚ إِنَّهُۥ سَمِيعٌ عَلِيمٌ",
+            en: "And if an evil suggestion comes to you from Satan, then seek refuge in Allah. Indeed, He is Hearing and Knowing.",
+            how: "The next verse gives the cure for the anger the ignorant provoke: if a prod from Satan prods you, seek refuge in Allah.",
+            howAr: "والآيةُ التالية تذكر دواءَ الغضب الذي يثيره الجاهلون: ﴿وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ فَٱسۡتَعِذۡ بِٱللَّهِۚ﴾."
           }
         ],
         plain: "In plain words: take what people give easily, ask of them what is known to be good, and when someone is being ignorant, walk away rather than win.",
@@ -7873,6 +7982,74 @@ const TADABBUR = {
         ref: "Surah Al-A'raf (7:56), read with 7:55, Ar-Rum (30:41) and As-Sajdah (32:16); 'near' in the masculine: Tafsir al-Qurtubi on 7:56",
         refAr: "سورة الأعراف، الآية ٥٦، مع الآية ٥٥ وسورة الروم ٤١ وسورة السجدة ١٦؛ وتذكيرُ «قريب»: تفسير القرطبيّ عند الآية",
         strength: "tafsir"
+      },
+      {
+        n: 55,
+        ar: "ٱدۡعُواْ رَبَّكُمۡ تَضَرُّعٗا وَخُفۡيَةًۚ إِنَّهُۥ لَا يُحِبُّ ٱلۡمُعۡتَدِينَ",
+        why: "Call on your Lord humbly and in secret; He does not love those who transgress. Its first four words give two manners of prayer: humility (tadarru'), and secrecy (khufyah) — a call between the servant and his Lord.\n\nThe Companions were with the Prophet ﷺ, and whenever they came over a valley they said la ilaha illa Allah and Allahu akbar with raised voices. He said: O people, go easy on yourselves; you are not calling one who is deaf or absent — He is with you; He is All-Hearing, near (al-Bukhari 2992, from Abu Musa al-Ash'ari). Al-Baqarah says the same: I am near; I answer the call of the caller when he calls on Me (2:186). And Maryam's surah opens on Zakariyya's prayer made this way: he called on his Lord with a call in secret (19:3).\n\nThe next verse adds the other pair: call on Him in fear and in hope (7:56).",
+        whyAr: "﴿ٱدۡعُواْ رَبَّكُمۡ تَضَرُّعٗا وَخُفۡيَةًۚ إِنَّهُۥ لَا يُحِبُّ ٱلۡمُعۡتَدِينَ﴾. ففي كلماتها الأربع الأولى أدبان للدعاء: التضرّع، والخفية، دعاءٌ بين العبد وربّه.\n\nوكان الصحابةُ مع النبيّ ﷺ، فإذا أشرفوا على وادٍ هلّلوا وكبّروا ورفعوا أصواتهم، فقال ﷺ: «يَا أَيُّهَا النَّاسُ، ارْبَعُوا عَلَى أَنْفُسِكُمْ، فَإِنَّكُمْ لاَ تَدْعُونَ أَصَمَّ وَلاَ غَائِبًا، إِنَّهُ مَعَكُمْ، إِنَّهُ سَمِيعٌ قَرِيبٌ» (البخاري ٢٩٩٢، عن أبي موسى الأشعريّ رضي الله عنه). والبقرةُ تقول الشيءَ نفسه: ﴿فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ﴾. وسورةُ مريم تبدأ بدعاء زكريّا على هذه الصفة: ﴿إِذۡ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيّٗا﴾.\n\nوالآيةُ التالية تضيف زوجًا آخر: ﴿وَٱدۡعُوهُ خَوۡفٗا وَطَمَعًاۚ﴾.",
+        plain: "Two manners of prayer: humbly, and in secret. When the Companions raised their voices in dhikr, the Prophet ﷺ said: you are not calling one who is deaf or absent — He is with you, All-Hearing, near (al-Bukhari 2992).",
+        plainAr: "أدبان للدعاء: التضرّعُ والإخفاء. وحين رفع الصحابةُ أصواتَهم بالذكر قال لهم النبيّ ﷺ إنّهم لا يدعون أصمَّ ولا غائبًا، فهو معهم، يسمعهم وهو قريبٌ منهم (البخاري ٢٩٩٢).",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:56)",
+            ar: "وَلَا تُفۡسِدُواْ فِي ٱلۡأَرۡضِ بَعۡدَ إِصۡلَٰحِهَا وَٱدۡعُوهُ خَوۡفٗا وَطَمَعًاۚ إِنَّ رَحۡمَتَ ٱللَّهِ قَرِيبٞ مِّنَ ٱلۡمُحۡسِنِينَ",
+            en: "And cause not corruption upon the earth after its reformation. And invoke Him in fear and aspiration. Indeed, the mercy of Allah is near to the doers of good.",
+            how: "The next verse adds the other pair: call on Him in fear and in hope.",
+            howAr: "والآيةُ التالية تضيف زوجًا آخر: ﴿وَٱدۡعُوهُ خَوۡفٗا وَطَمَعًاۚ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:186)",
+            ar: "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ فَلۡيَسۡتَجِيبُواْ لِي وَلۡيُؤۡمِنُواْ بِي لَعَلَّهُمۡ يَرۡشُدُونَ",
+            en: "And when My servants ask you, [O Muhammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me. So let them respond to Me [by obedience] and believe in Me that they may be [rightly] guided.",
+            how: "Al-Baqarah gives the reason a quiet call is enough: I am near; I answer the call of the caller when he calls on Me.",
+            howAr: "والبقرةُ تذكر لماذا يكفي الدعاءُ الخفيّ: ﴿فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ﴾."
+          },
+          {
+            ref: "Surah Maryam (19:3)",
+            ar: "إِذۡ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيّٗا",
+            en: "When he called to his Lord a private supplication.",
+            how: "Maryam opens on a prayer made this way: Zakariyya called on his Lord with a call in secret.",
+            howAr: "ومريمُ تبدأ بدعاءٍ على هذه الصفة: ﴿إِذۡ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيّٗا﴾."
+          }
+        ],
+        ref: "Surah Al-A'raf (7:55), read with 7:56, Al-Baqarah (2:186) and Maryam (19:3); 'not deaf or absent': Sahih al-Bukhari 2992, from Abu Musa al-Ash'ari",
+        refAr: "سورة الأعراف، الآية ٥٥، مع الآية ٥٦ وسورة البقرة ١٨٦ وسورة مريم ٣؛ ولا تدعون أصمّ ولا غائبًا: صحيح البخاري ٢٩٩٢، عن أبي موسى الأشعريّ رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 200,
+        ar: "وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ فَٱسۡتَعِذۡ بِٱللَّهِۚ إِنَّهُۥ سَمِيعٌ عَلِيمٌ",
+        why: "And if a prod from Satan prods you, seek refuge in Allah; He is All-Hearing, All-Knowing. The verse before commands: take what is easily given, command what is right, and turn away from the ignorant (7:199). Ibn Kathir explains the prod here as Satan stirring a person to anger; its cure is to seek refuge in Allah.\n\nSulayman ibn Surad saw it happen: two men were abusing each other near the Prophet ﷺ, and one of them went red in the face, his neck veins swollen. The Prophet ﷺ said: I know a word which, if he said it, would take away what he feels — if he said: I seek refuge in Allah from Satan (al-Bukhari 3282).\n\nAnd the next verse shows the people of taqwa when it happens: they remember, and at once they see clearly (7:201). Fussilat repeats the command right after the command to answer evil with good (41:36).",
+        whyAr: "﴿وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ فَٱسۡتَعِذۡ بِٱللَّهِۚ إِنَّهُۥ سَمِيعٌ عَلِيمٌ﴾. والآيةُ التي قبلها تأمر: ﴿خُذِ ٱلۡعَفۡوَ وَأۡمُرۡ بِٱلۡعُرۡفِ وَأَعۡرِضۡ عَنِ ٱلۡجَٰهِلِينَ﴾. وفسّر ابنُ كثير النزغَ هنا بأن يحمل الشيطانُ المرءَ على الغضب، فدواؤه الاستعاذةُ بالله.\n\nورأى سليمانُ بن صُرَد ذلك يحدث: كان رجلان يتسابّان عند النبيّ ﷺ، فاحمرّ وجهُ أحدهما وانتفخت عروقُ عنقه، فقال النبيّ ﷺ: «إِنِّي لأَعْلَمُ كَلِمَةً لَوْ قَالَهَا ذَهَبَ عَنْهُ مَا يَجِدُ، لَوْ قَالَ أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ» (البخاري ٣٢٨٢).\n\nوالآيةُ التالية تُريك أهلَ التقوى حين يقع ذلك: ﴿تَذَكَّرُواْ فَإِذَا هُم مُّبۡصِرُونَ﴾. وفصّلت تعيد الأمرَ نفسه بعد الأمر بمقابلة الإساءة بالإحسان: ﴿فَٱسۡتَعِذۡ بِٱللَّهِۖ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ﴾.",
+        plain: "Anger is where Satan's prod comes in, and the cure is a word. Two men were abusing each other, one of them red in the face, and the Prophet ﷺ said: if he said 'I seek refuge in Allah from Satan', what he feels would leave him (al-Bukhari 3282).",
+        plainAr: "الغضبُ مدخلُ نزغ الشيطان، والدواءُ كلمة. تسابّ رجلان، واحمرّ وجهُ أحدهما، فقال النبيّ ﷺ: لو قال كلمةَ الاستعاذة لذهب عنه ما يجده (البخاري ٣٢٨٢).",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:201)",
+            ar: "إِنَّ ٱلَّذِينَ ٱتَّقَوۡاْ إِذَا مَسَّهُمۡ طَٰٓئِفٞ مِّنَ ٱلشَّيۡطَٰنِ تَذَكَّرُواْ فَإِذَا هُم مُّبۡصِرُونَ",
+            en: "Indeed, those who fear Allah - when an impulse touches them from Satan, they remember [Him] and at once they have insight.",
+            how: "The next verse shows the people of taqwa when the prod comes: they remember, and at once they see clearly.",
+            howAr: "والآيةُ التالية تُريك أهلَ التقوى حين يأتي النزغ: ﴿إِنَّ ٱلَّذِينَ ٱتَّقَوۡاْ إِذَا مَسَّهُمۡ طَٰٓئِفٞ مِّنَ ٱلشَّيۡطَٰنِ تَذَكَّرُواْ فَإِذَا هُم مُّبۡصِرُونَ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:199)",
+            ar: "خُذِ ٱلۡعَفۡوَ وَأۡمُرۡ بِٱلۡعُرۡفِ وَأَعۡرِضۡ عَنِ ٱلۡجَٰهِلِينَ",
+            en: "Take what is given freely, enjoin what is good, and turn away from the ignorant.",
+            how: "The verse before is the command that invites the prod: turn away from the ignorant.",
+            howAr: "والآيةُ التي قبلها هي الأمرُ الذي يأتي النزغُ عنده: ﴿خُذِ ٱلۡعَفۡوَ وَأۡمُرۡ بِٱلۡعُرۡفِ وَأَعۡرِضۡ عَنِ ٱلۡجَٰهِلِينَ﴾."
+          },
+          {
+            ref: "Surah Fussilat (41:36)",
+            ar: "وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ فَٱسۡتَعِذۡ بِٱللَّهِۖ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ",
+            en: "And if there comes to you from Satan an evil suggestion, then seek refuge in Allah. Indeed, He is the Hearing, the Knowing.",
+            how: "Fussilat repeats the command after 'answer evil with good': seek refuge in Allah — He is the All-Hearing, the All-Knowing.",
+            howAr: "وفصّلت تعيد الأمرَ بعد مقابلة الإساءة بالإحسان: ﴿فَٱسۡتَعِذۡ بِٱللَّهِۖ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ﴾."
+          }
+        ],
+        ref: "Surah Al-A'raf (7:200), read with 7:199, 7:201 and Fussilat (41:36); the prod as anger: Tafsir Ibn Kathir on 7:200; the two men: Sahih al-Bukhari 3282, from Sulayman ibn Surad",
+        refAr: "سورة الأعراف، الآية ٢٠٠، مع الآيتين ١٩٩ و٢٠١ وسورة فصّلت ٣٦؛ والنزغُ غضبًا: تفسير ابن كثير عند الآية. والرجلان: صحيح البخاري ٣٢٨٢، عن سليمان بن صُرَد رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -8599,6 +8776,33 @@ const TADABBUR = {
         ],
         ref: "Surah At-Tawbah (9:118), read with 9:117 and 9:119; Ka'b ibn Malik's fiftieth morning: Sahih al-Bukhari 4418; 'no refuge from You except in You': Sahih al-Bukhari 247, from al-Bara' ibn 'Azib",
         refAr: "سورة التوبة، الآية ١١٨، مع الآيتين ١١٧ و١١٩. وصباحُ كعب بن مالك الخمسون: صحيح البخاري ٤٤١٨؛ ولا ملجأ منك إلا إليك: صحيح البخاري ٢٤٧، عن البراء بن عازب رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 71,
+        ar: "وَٱلۡمُؤۡمِنُونَ وَٱلۡمُؤۡمِنَٰتُ بَعۡضُهُمۡ أَوۡلِيَآءُ بَعۡضٖۚ يَأۡمُرُونَ بِٱلۡمَعۡرُوفِ وَيَنۡهَوۡنَ عَنِ ٱلۡمُنكَرِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤۡتُونَ ٱلزَّكَوٰةَ وَيُطِيعُونَ ٱللَّهَ وَرَسُولَهُۥٓۚ أُوْلَٰٓئِكَ سَيَرۡحَمُهُمُ ٱللَّهُۗ إِنَّ ٱللَّهَ عَزِيزٌ حَكِيمٞ",
+        why: "The believing men and the believing women are allies of one another: they command what is right and forbid what is wrong, establish the prayer, give zakah, and obey Allah and His Messenger. These — Allah will have mercy on them; Allah is Mighty, Wise. A few verses earlier the hypocrites are described: the hypocrite men and women are of one kind — they command what is wrong and forbid what is right (9:67). It is the same picture turned inside out; the hypocrites only resemble one another, while the believers are allies who stand by each other.\n\nThe duty of commanding the right is given to the women as well as the men, in one sentence. And the Prophet ﷺ described the bond: you see the believers, in their mercy, love and kindness to one another, like one body — when one limb complains, the rest of the body joins it with sleeplessness and fever (al-Bukhari 6011, from an-Nu'man ibn Bashir). And: the believer to the believer is like a building, each part holding up the other — and he laced his fingers together (al-Bukhari 481, from Abu Musa).",
+        whyAr: "﴿وَٱلۡمُؤۡمِنُونَ وَٱلۡمُؤۡمِنَٰتُ بَعۡضُهُمۡ أَوۡلِيَآءُ بَعۡضٖۚ يَأۡمُرُونَ بِٱلۡمَعۡرُوفِ وَيَنۡهَوۡنَ عَنِ ٱلۡمُنكَرِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤۡتُونَ ٱلزَّكَوٰةَ وَيُطِيعُونَ ٱللَّهَ وَرَسُولَهُۥٓۚ أُوْلَٰٓئِكَ سَيَرۡحَمُهُمُ ٱللَّهُۗ إِنَّ ٱللَّهَ عَزِيزٌ حَكِيمٞ﴾. وقبلها بآياتٍ وُصف المنافقون: ﴿ٱلۡمُنَٰفِقُونَ وَٱلۡمُنَٰفِقَٰتُ بَعۡضُهُم مِّنۢ بَعۡضٖۚ يَأۡمُرُونَ بِٱلۡمُنكَرِ وَيَنۡهَوۡنَ عَنِ ٱلۡمَعۡرُوفِ﴾. فالصورةُ نفسها مقلوبة: المنافقون يجمعهم الشبهُ فقط، أمّا المؤمنون فكلٌّ منهم وليٌّ لأخيه، يقف معه وينصره.\n\nوواجبُ الأمر بالمعروف أُعطي للنساء كما أُعطي للرجال، في جملةٍ واحدة. ووصف النبيّ ﷺ هذه الرابطة: «تَرَى الْمُؤْمِنِينَ فِي تَرَاحُمِهِمْ وَتَوَادِّهِمْ وَتَعَاطُفِهِمْ كَمَثَلِ الْجَسَدِ إِذَا اشْتَكَى عُضْوًا تَدَاعَى لَهُ سَائِرُ جَسَدِهِ بِالسَّهَرِ وَالْحُمَّى» (البخاري ٦٠١١، عن النعمان بن بشير). وقال: «إِنَّ الْمُؤْمِنَ لِلْمُؤْمِنِ كَالْبُنْيَانِ، يَشُدُّ بَعْضُهُ بَعْضًا»، وشبّك أصابعه (البخاري ٤٨١، عن أبي موسى رضي الله عنه).",
+        plain: "Believing men and women are allies of one another — the hypocrites of 9:67 are the same picture turned inside out. Men and women are both given the duty to command what is right. The Prophet ﷺ said the believers are like one body: when one limb aches, the whole body stays awake with it (al-Bukhari 6011).",
+        plainAr: "المؤمنون والمؤمنات يتولّى كلٌّ منهم أخاه، والمنافقون في الآية ٦٧ هم الصورةُ نفسها مقلوبة. وواجبُ الأمر بالمعروف أُعطي للرجال والنساء معًا. وقال النبيّ ﷺ إنّ المؤمنين كالجسد الواحد: إذا اشتكى منه عضوٌ سهر له سائرُ الجسد (البخاري ٦٠١١).",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:104)",
+            ar: "وَلۡتَكُن مِّنكُمۡ أُمَّةٞ يَدۡعُونَ إِلَى ٱلۡخَيۡرِ وَيَأۡمُرُونَ بِٱلۡمَعۡرُوفِ وَيَنۡهَوۡنَ عَنِ ٱلۡمُنكَرِۚ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+            en: "And let there be [arising] from you a nation inviting to [all that is] good, enjoining what is right and forbidding what is wrong, and those will be the successful.",
+            how: "Al 'Imran asks for a group among you that calls to good, commands what is right and forbids what is wrong.",
+            howAr: "وآلُ عمران تطلب أن تكون منكم جماعةٌ تقوم بهذا: ﴿وَلۡتَكُن مِّنكُمۡ أُمَّةٞ يَدۡعُونَ إِلَى ٱلۡخَيۡرِ وَيَأۡمُرُونَ بِٱلۡمَعۡرُوفِ وَيَنۡهَوۡنَ عَنِ ٱلۡمُنكَرِۚ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:67)",
+            ar: "ٱلۡمُنَٰفِقُونَ وَٱلۡمُنَٰفِقَٰتُ بَعۡضُهُم مِّنۢ بَعۡضٖۚ يَأۡمُرُونَ بِٱلۡمُنكَرِ وَيَنۡهَوۡنَ عَنِ ٱلۡمَعۡرُوفِ وَيَقۡبِضُونَ أَيۡدِيَهُمۡۚ نَسُواْ ٱللَّهَ فَنَسِيَهُمۡۚ إِنَّ ٱلۡمُنَٰفِقِينَ هُمُ ٱلۡفَٰسِقُونَ",
+            en: "The hypocrite men and hypocrite women are of one another. They enjoin what is wrong and forbid what is right and close their hands. They have forgotten Allah, so He has forgotten them [accordingly]. Indeed, the hypocrites - it is they who are the defiantly disobedient.",
+            how: "A few verses earlier, the same picture turned inside out: the hypocrites command what is wrong and forbid what is right.",
+            howAr: "وقبلها بآياتٍ الصورةُ نفسها مقلوبة: ﴿يَأۡمُرُونَ بِٱلۡمُنكَرِ وَيَنۡهَوۡنَ عَنِ ٱلۡمَعۡرُوفِ﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:71), read with 9:67; one body: Sahih al-Bukhari 6011, from an-Nu'man ibn Bashir; the building: Sahih al-Bukhari 481, from Abu Musa",
+        refAr: "سورة التوبة، الآية ٧١، مع الآية ٦٧؛ والجسدُ الواحد: صحيح البخاري ٦٠١١، عن النعمان بن بشير رضي الله عنهما؛ والبنيان: صحيح البخاري ٤٨١، عن أبي موسى رضي الله عنه",
         strength: "hadith"
       }
     ]
@@ -14286,6 +14490,53 @@ const TADABBUR = {
         ref: "Surah Ibrahim (14:35), read with 14:36-37, Al-Baqarah (2:126) and Al-Anbiya' (21:58)",
         refAr: "سورة إبراهيم، الآية ٣٥، مع الآيتين ٣٦–٣٧ وسورة البقرة ١٢٦ وسورة الأنبياء ٥٨",
         strength: "tafsir"
+      },
+      {
+        n: 37,
+        ar: "رَّبَّنَآ إِنِّيٓ أَسۡكَنتُ مِن ذُرِّيَّتِي بِوَادٍ غَيۡرِ ذِي زَرۡعٍ عِندَ بَيۡتِكَ ٱلۡمُحَرَّمِ رَبَّنَا لِيُقِيمُواْ ٱلصَّلَوٰةَ فَٱجۡعَلۡ أَفۡـِٔدَةٗ مِّنَ ٱلنَّاسِ تَهۡوِيٓ إِلَيۡهِمۡ وَٱرۡزُقۡهُم مِّنَ ٱلثَّمَرَٰتِ لَعَلَّهُمۡ يَشۡكُرُونَ",
+        why: "Our Lord, I have settled some of my offspring in a valley without crops, by Your Sacred House — our Lord, so that they may establish the prayer. So make the hearts of some people incline to them, and provide them with fruits, so that they may be grateful.\n\nIbn Abbas told the story (al-Bukhari 3364): Ibrahim brought Hajar, nursing her son Isma'il, to Makkah, where there was no one and no water. He left them a bag of dates and a skin of water, and turned to go. She followed him and asked: was it Allah who commanded you to do this? He said: yes. She said: then He will not let us be lost. And when he reached the pass where they could no longer see him, he turned his face towards the House, raised his hands, and prayed with these words.\n\nThe prayer asks first for the prayer — so that they may establish it — and only then for hearts and fruits. Ibn Kathir reports from Ibn Abbas and Mujahid: had he said 'the hearts of the people', all people would have crowded to it; he said 'some people'. Millions come every year, and fruit from every land reaches a valley that grows none.",
+        whyAr: "﴿رَّبَّنَآ إِنِّيٓ أَسۡكَنتُ مِن ذُرِّيَّتِي بِوَادٍ غَيۡرِ ذِي زَرۡعٍ عِندَ بَيۡتِكَ ٱلۡمُحَرَّمِ رَبَّنَا لِيُقِيمُواْ ٱلصَّلَوٰةَ فَٱجۡعَلۡ أَفۡـِٔدَةٗ مِّنَ ٱلنَّاسِ تَهۡوِيٓ إِلَيۡهِمۡ وَٱرۡزُقۡهُم مِّنَ ٱلثَّمَرَٰتِ لَعَلَّهُمۡ يَشۡكُرُونَ﴾.\n\nوحكى ابنُ عبّاس القصّة (البخاري ٣٣٦٤): جاء إبراهيمُ بهاجر وابنها إسماعيل، وهي ترضعه، إلى مكّة، وليس بها أحدٌ ولا ماء. فترك عندهما جرابًا فيه تمر وسقاءً فيه ماء، ثم ولّى. فتبعته، «آللَّهُ الَّذِي أَمَرَكَ بِهَذَا قَالَ نَعَمْ‏.‏ قَالَتْ إِذًا لاَ يُضَيِّعُنَا». ثم «حَتَّى إِذَا كَانَ عِنْدَ الثَّنِيَّةِ حَيْثُ لاَ يَرَوْنَهُ اسْتَقْبَلَ بِوَجْهِهِ الْبَيْتَ، ثُمَّ دَعَا بِهَؤُلاَءِ الْكَلِمَاتِ وَرَفَعَ يَدَيْهِ».\n\nوالدعاءُ يبدأ بالصلاة: ﴿رَبَّنَا لِيُقِيمُواْ ٱلصَّلَوٰةَ﴾، ثم يسأل القلوبَ والثمار. ونقل ابنُ كثير عن ابن عبّاس ومجاهد: لو قال أفئدةَ الناس كلّهم لازدحم عليه الخلقُ جميعًا، لكنّه قال: ﴿أَفۡـِٔدَةٗ مِّنَ ٱلنَّاسِ﴾. فالملايينُ تأتيه كلَّ عام، وثمارُ كلّ بلدٍ تصل إلى وادٍ لا يُنبت شيئًا.",
+        plain: "Ibrahim left Hajar and baby Isma'il in a valley with no water and no one; she asked: did Allah command this? — then He will not let us be lost (al-Bukhari 3364). Out of their sight he prayed: first that they establish the prayer, then for hearts to incline to them and fruits to reach them.",
+        plainAr: "ترك إبراهيمُ هاجرَ وإسماعيلَ الرضيع في وادٍ لا ماء فيه ولا أحد، فسألته: أالله أمرك بهذا؟ وحين قال نعم، قالت: فلن يضيّعنا (البخاري ٣٣٦٤). وحين غاب عن أعينهم دعا لهم بإقامة الصلاة أوّلًا، ثم بأن تميل إليهم القلوب وتصلهم الثمار.",
+        links: [
+          {
+            ref: "Surah Ibrahim (14:35)",
+            ar: "وَإِذۡ قَالَ إِبۡرَٰهِيمُ رَبِّ ٱجۡعَلۡ هَٰذَا ٱلۡبَلَدَ ءَامِنٗا وَٱجۡنُبۡنِي وَبَنِيَّ أَن نَّعۡبُدَ ٱلۡأَصۡنَامَ",
+            en: "And [mention, O Muhammad], when Abraham said, \"My Lord, make this city [Makkah] secure and keep me and my sons away from worshipping idols.",
+            how: "Earlier in the same prayer: my Lord, make this land secure, and keep me and my sons away from worshipping idols.",
+            howAr: "وفي أوّل الدعاء نفسه: ﴿رَبِّ ٱجۡعَلۡ هَٰذَا ٱلۡبَلَدَ ءَامِنٗا وَٱجۡنُبۡنِي وَبَنِيَّ أَن نَّعۡبُدَ ٱلۡأَصۡنَامَ﴾."
+          }
+        ],
+        ref: "Surah Ibrahim (14:37), read with 14:35; Hajar and the pass: Sahih al-Bukhari 3364, from Ibn Abbas; 'some people': Ibn Abbas and Mujahid, in Tafsir Ibn Kathir on 14:37",
+        refAr: "سورة إبراهيم، الآية ٣٧، مع الآية ٣٥؛ وهاجرُ والثنيّة: صحيح البخاري ٣٣٦٤، عن ابن عبّاس رضي الله عنهما. وقلوبٌ من الناس: ابن عبّاس ومجاهد، في تفسير ابن كثير عند الآية",
+        strength: "hadith"
+      },
+      {
+        n: 25,
+        ar: "تُؤۡتِيٓ أُكُلَهَا كُلَّ حِينِۭ بِإِذۡنِ رَبِّهَاۗ وَيَضۡرِبُ ٱللَّهُ ٱلۡأَمۡثَالَ لِلنَّاسِ لَعَلَّهُمۡ يَتَذَكَّرُونَ",
+        why: "It gives its fruit at every season, by its Lord's permission; and Allah strikes parables for people so that they may remember. The verse before set the picture: a good word is like a good tree, its root firm and its branches in the sky (14:24). This verse adds what the tree gives, and when: not once, but at every season.\n\nIbn Umar said: we were with the Prophet ﷺ and he said: tell me of a tree that resembles the Muslim man, whose leaves do not fall… and which gives its fruit at every season. Ibn Umar thought it was the date-palm, but seeing Abu Bakr and 'Umar silent, he did not speak. Then the Prophet ﷺ said: it is the date-palm (al-Bukhari 4698, in the tafsir of this surah).\n\nAnd the next verse gives the opposite: a bad word is like a bad tree, uprooted from the surface of the earth, with no firmness (14:26).",
+        whyAr: "﴿تُؤۡتِيٓ أُكُلَهَا كُلَّ حِينِۭ بِإِذۡنِ رَبِّهَاۗ وَيَضۡرِبُ ٱللَّهُ ٱلۡأَمۡثَالَ لِلنَّاسِ لَعَلَّهُمۡ يَتَذَكَّرُونَ﴾. والآيةُ التي قبلها رسمت الصورة: ﴿كَلِمَةٗ طَيِّبَةٗ كَشَجَرَةٖ طَيِّبَةٍ أَصۡلُهَا ثَابِتٞ وَفَرۡعُهَا فِي ٱلسَّمَآءِ﴾. وهذه الآيةُ تزيد ما تعطيه الشجرة، ومتى: لا مرّةً واحدة، بل ﴿كُلَّ حِينِۭ﴾.\n\nوقال ابنُ عمر: كنّا مع النبيّ ﷺ فقال: «أَخْبِرُونِي بِشَجَرَةٍ تُشْبِهُ أَوْ كَالرَّجُلِ الْمُسْلِمِ لاَ يَتَحَاتُّ وَرَقُهَا». فوقع في نفس ابن عمر أنّها النخلة، ورأى أبا بكر وعمر لا يتكلّمان فسكت. ثم قال ﷺ: «هِيَ النَّخْلَةُ» (البخاري ٤٦٩٨، في تفسير هذه السورة).\n\nوالآيةُ التالية تذكر الضدّ: ﴿وَمَثَلُ كَلِمَةٍ خَبِيثَةٖ كَشَجَرَةٍ خَبِيثَةٍ ٱجۡتُثَّتۡ مِن فَوۡقِ ٱلۡأَرۡضِ مَا لَهَا مِن قَرَارٖ﴾.",
+        plain: "The good word is a good tree (14:24) — and this verse adds that it gives its fruit at every season. The Prophet ﷺ asked his Companions for a tree like the Muslim, whose leaves do not fall and which gives its fruit at every season: it is the date-palm (al-Bukhari 4698).",
+        plainAr: "الكلمةُ الطيّبة مثلُها مثلُ الشجرة الطيّبة، وهذه الآيةُ تزيد أنّها تعطي ثمرها في كلّ موسم. وسأل النبيّ ﷺ أصحابه عن شجرةٍ تشبه المسلم، لا يسقط ورقها وتعطي ثمرها دائمًا، ثم قال: هي النخلة (البخاري ٤٦٩٨).",
+        links: [
+          {
+            ref: "Surah Ibrahim (14:24)",
+            ar: "أَلَمۡ تَرَ كَيۡفَ ضَرَبَ ٱللَّهُ مَثَلٗا كَلِمَةٗ طَيِّبَةٗ كَشَجَرَةٖ طَيِّبَةٍ أَصۡلُهَا ثَابِتٞ وَفَرۡعُهَا فِي ٱلسَّمَآءِ",
+            en: "Have you not considered how Allah presents an example, [making] a good word like a good tree, whose root is firmly fixed and its branches [high] in the sky?",
+            how: "The verse before sets the picture: a good word is like a good tree, its root firm and its branches in the sky.",
+            howAr: "والآيةُ التي قبلها ترسم الصورة: ﴿كَلِمَةٗ طَيِّبَةٗ كَشَجَرَةٖ طَيِّبَةٍ أَصۡلُهَا ثَابِتٞ وَفَرۡعُهَا فِي ٱلسَّمَآءِ﴾."
+          },
+          {
+            ref: "Surah Ibrahim (14:26)",
+            ar: "وَمَثَلُ كَلِمَةٍ خَبِيثَةٖ كَشَجَرَةٍ خَبِيثَةٍ ٱجۡتُثَّتۡ مِن فَوۡقِ ٱلۡأَرۡضِ مَا لَهَا مِن قَرَارٖ",
+            en: "And the example of a bad word is like a bad tree, uprooted from the surface of the earth, not having any stability.",
+            how: "The next verse gives the opposite: a bad word is like a bad tree, uprooted, with no firmness.",
+            howAr: "والآيةُ التالية تذكر الضدّ: ﴿وَمَثَلُ كَلِمَةٍ خَبِيثَةٖ كَشَجَرَةٍ خَبِيثَةٍ ٱجۡتُثَّتۡ مِن فَوۡقِ ٱلۡأَرۡضِ مَا لَهَا مِن قَرَارٖ﴾."
+          }
+        ],
+        ref: "Surah Ibrahim (14:25), read with 14:24 and 14:26; the date-palm: Sahih al-Bukhari 4698, from Ibn Umar",
+        refAr: "سورة إبراهيم، الآية ٢٥، مع الآيتين ٢٤ و٢٦؛ والنخلة: صحيح البخاري ٤٦٩٨، عن ابن عمر رضي الله عنهما",
+        strength: "hadith"
       }
     ]
   },
