@@ -8233,6 +8233,11 @@ the home count 578 → 666, runs counted in full):**
     Return links added in 2:186 and 7:199). Home 714 explained.
     qscan.py and longsent.py take a module name: run them from
     C:\Users\User\iitw-monday-sets with PYTHONPATH set to that folder.
+18. 5:87, 16:18, 12:83, 6:60, 11:87, 16:120, 7:16, 4:142 (all already
+    pointed at; Monday fill 7 December 2026; al-Bukhari 5063, 3358, 6312,
+    657. Return links added in 14:34, 29:45, 12:86, 12:87). Home 722.
+    4615 (Ibn Mas'ud on 5:87) was left out on purpose: it mentions the
+    temporary marriage later forbidden, which would need its own note.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

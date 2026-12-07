@@ -4619,6 +4619,13 @@ const TADABBUR = {
             en: "Indeed, I am Allah. There is no deity except Me, so worship Me and establish prayer for My remembrance.",
             how: "Al-'Ankabut says the remembrance of Allah is greater; Ta-Ha had given that as the very reason prayer was commanded: establish prayer for My remembrance.",
             howAr: "العنكبوتُ تقول إنّ ذكر الله أكبر، وكانت سورةُ طه قد جعلته سببَ الأمر بالصلاة: ﴿وَأَقِمِ ٱلصَّلَوٰةَ لِذِكۡرِيٓ﴾."
+          },
+          {
+            ref: "Surah Hud (11:87)",
+            ar: "قَالُواْ يَٰشُعَيۡبُ أَصَلَوٰتُكَ تَأۡمُرُكَ أَن نَّتۡرُكَ مَا يَعۡبُدُ ءَابَآؤُنَآ أَوۡ أَن نَّفۡعَلَ فِيٓ أَمۡوَٰلِنَا مَا نَشَٰٓؤُاْۖ إِنَّكَ لَأَنتَ ٱلۡحَلِيمُ ٱلرَّشِيدُ",
+            en: "They said, \"O Shu'ayb, does your prayer command you that we should leave what our fathers worship or not do with our wealth what we please? Indeed, you are the forbearing, the discerning!\"",
+            how: "Hud gives the mockery that admitted this without meaning to: does your prayer command you that we leave what our fathers worshipped?",
+            howAr: "وهودٌ تذكر سخريةً أقرّت بهذا من غير قصد: ﴿يَٰشُعَيۡبُ أَصَلَوٰتُكَ تَأۡمُرُكَ أَن نَّتۡرُكَ مَا يَعۡبُدُ ءَابَآؤُنَآ﴾."
           }
         ]
       },
@@ -6350,6 +6357,26 @@ const TADABBUR = {
         ref: "Surah An-Nisa (4:136), read with Al-Baqarah (2:4, 2:285); 'believe' said to believers: Tafsir Ibn Kathir on 4:136",
         refAr: "سورة النساء، الآية ١٣٦، مع سورة البقرة ٤ و٢٨٥؛ وأمرُ المؤمنين بالإيمان: تفسير ابن كثير عند الآية",
         strength: "tafsir"
+      },
+      {
+        n: 142,
+        ar: "إِنَّ ٱلۡمُنَٰفِقِينَ يُخَٰدِعُونَ ٱللَّهَ وَهُوَ خَٰدِعُهُمۡ وَإِذَا قَامُوٓاْ إِلَى ٱلصَّلَوٰةِ قَامُواْ كُسَالَىٰ يُرَآءُونَ ٱلنَّاسَ وَلَا يَذۡكُرُونَ ٱللَّهَ إِلَّا قَلِيلٗا",
+        why: "The hypocrites seek to deceive Allah, but He is the one who outwits them. When they stand for the prayer they stand lazily, showing off to people, and they remember Allah only a little. Three marks in one verse, and all of them about the prayer: the laziness in standing for it, the eye on the people watching, and the little remembrance inside it.\n\nThe Prophet ﷺ named the prayers that test it most: no prayer is heavier on the hypocrites than Fajr and 'Isha'; if they knew what is in them, they would come to them even crawling (al-Bukhari 657, from Abu Hurayrah). Those are the two prayers in the dark, when no one is watching.\n\nAl-Ma'un gives the same picture as a warning to anyone who prays: woe to those who pray, who are heedless of their prayer, who only show off (107:4-6).",
+        whyAr: "﴿إِنَّ ٱلۡمُنَٰفِقِينَ يُخَٰدِعُونَ ٱللَّهَ وَهُوَ خَٰدِعُهُمۡ وَإِذَا قَامُوٓاْ إِلَى ٱلصَّلَوٰةِ قَامُواْ كُسَالَىٰ يُرَآءُونَ ٱلنَّاسَ وَلَا يَذۡكُرُونَ ٱللَّهَ إِلَّا قَلِيلٗا﴾. ثلاثُ علاماتٍ في آيةٍ واحدة، وكلُّها عن الصلاة: الكسلُ في القيام إليها، والعينُ على الناس الذين يرونهم، وقلّةُ الذكر فيها.\n\nوذكر النبيّ ﷺ الصلاتين اللتين تكشفان ذلك أكثر: «لَيْسَ صَلاَةٌ أَثْقَلَ عَلَى الْمُنَافِقِينَ مِنَ الْفَجْرِ وَالْعِشَاءِ، وَلَوْ يَعْلَمُونَ مَا فِيهِمَا لأَتَوْهُمَا وَلَوْ حَبْوًا» (البخاري ٦٥٧، عن أبي هريرة رضي الله عنه). وهما صلاتا الظلام، حين لا يراك أحد.\n\nوالماعونُ تذكر الصورةَ نفسها تحذيرًا لكلّ مصلٍّ: ﴿فَوَيۡلٞ لِّلۡمُصَلِّينَ﴾.",
+        plain: "Three marks of the hypocrite, all about the prayer: standing for it lazily, showing off to people, and remembering Allah little in it. The Prophet ﷺ said Fajr and 'Isha' are the heaviest prayers on the hypocrites — the two prayers in the dark, when no one is watching (al-Bukhari 657).",
+        plainAr: "ثلاثُ علاماتٍ للمنافق، كلُّها عن الصلاة: القيامُ إليها بكسل، والرياءُ أمام الناس، وقلّةُ ذكر الله فيها. وقال النبيّ ﷺ إنّ الفجرَ والعشاءَ أثقلُ الصلوات على المنافقين، وهما صلاتا الظلام حين لا يراك أحد (البخاري ٦٥٧).",
+        links: [
+          {
+            ref: "Surah Al-Ma'un (107:4)",
+            ar: "فَوَيۡلٞ لِّلۡمُصَلِّينَ",
+            en: "So woe to those who pray",
+            how: "Al-Ma'un gives the same picture as a warning to anyone who prays: woe to those who pray, who are heedless of their prayer.",
+            howAr: "والماعونُ تذكر الصورةَ نفسها تحذيرًا لكلّ مصلٍّ: ﴿فَوَيۡلٞ لِّلۡمُصَلِّينَ﴾."
+          }
+        ],
+        ref: "Surah An-Nisa' (4:142), read with Al-Ma'un (107:4-6); the heaviest prayers: Sahih al-Bukhari 657, from Abu Hurayrah",
+        refAr: "سورة النساء، الآية ١٤٢، مع سورة الماعون ٤–٦؛ وأثقلُ الصلوات: صحيح البخاري ٦٥٧، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -6742,6 +6769,26 @@ const TADABBUR = {
         ref: "Surah Al-Ma'idah (5:28), read with 5:27 and 5:29; the first son of Adam's share: Sahih al-Bukhari 3335, from Ibn Mas'ud",
         refAr: "سورة المائدة، الآية ٢٨، مع الآيتين ٢٧ و٢٩؛ ونصيبُ ابن آدم الأوّل: صحيح البخاري ٣٣٣٥، عن ابن مسعود رضي الله عنه",
         strength: "tafsir"
+      },
+      {
+        n: 87,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُحَرِّمُواْ طَيِّبَٰتِ مَآ أَحَلَّ ٱللَّهُ لَكُمۡ وَلَا تَعۡتَدُوٓاْۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلۡمُعۡتَدِينَ",
+        why: "O you who believe, do not forbid the good things Allah has made lawful for you, and do not transgress; Allah does not love those who transgress. The verse closes a door that looks like piety: making the lawful forbidden on yourself in the name of devotion.\n\nAnas told of three men who came to the houses of the Prophet's ﷺ wives to ask about his worship, and found it little for themselves. One said: I will pray all night, always. Another: I will fast every day and never break it. The third: I will keep away from women and never marry. The Prophet ﷺ came and said: by Allah, I am the one among you who fears Allah most and is most mindful of Him — yet I fast and I break my fast, I pray and I sleep, and I marry women; whoever turns away from my way is not of me (al-Bukhari 5063).\n\nAl-A'raf asks the same question from the other side: who has forbidden the adornment of Allah which He brought out for His servants, and the good things of provision? (7:32).",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُحَرِّمُواْ طَيِّبَٰتِ مَآ أَحَلَّ ٱللَّهُ لَكُمۡ وَلَا تَعۡتَدُوٓاْۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلۡمُعۡتَدِينَ﴾. فالآيةُ تُغلق بابًا يشبه التقوى: أن يحرّم المرءُ على نفسه الحلالَ باسم العبادة.\n\nوحكى أنسٌ أنّ ثلاثة رجال جاؤوا إلى بيوت أزواج النبيّ ﷺ يسألون عن عبادته، فكأنّهم استقلّوها. فقال أحدهم: أصلّي الليلَ أبدًا، وقال الثاني: أصوم الدهرَ ولا أفطر، وقال الثالث: أعتزل النساءَ فلا أتزوّج. فجاء النبيّ ﷺ فقال: «أَمَا وَاللَّهِ إِنِّي لأَخْشَاكُمْ لِلَّهِ وَأَتْقَاكُمْ لَهُ، لَكِنِّي أَصُومُ وَأُفْطِرُ، وَأُصَلِّي وَأَرْقُدُ وَأَتَزَوَّجُ النِّسَاءَ، فَمَنْ رَغِبَ عَنْ سُنَّتِي فَلَيْسَ مِنِّي» (البخاري ٥٠٦٣).\n\nوالأعرافُ تسأل السؤالَ نفسه من الجهة الأخرى: ﴿قُلۡ مَنۡ حَرَّمَ زِينَةَ ٱللَّهِ ٱلَّتِيٓ أَخۡرَجَ لِعِبَادِهِۦ وَٱلطَّيِّبَٰتِ مِنَ ٱلرِّزۡقِۚ﴾.",
+        plain: "Forbidding yourself what Allah made lawful, in the name of devotion, is a transgression. Three men vowed to pray all night, fast forever and never marry; the Prophet ﷺ said: I fear Allah most of you — yet I fast and eat, pray and sleep, and marry; whoever turns from my way is not of me (al-Bukhari 5063).",
+        plainAr: "أن يمنع المرءُ نفسَه الحلالَ باسم العبادة تعدٍّ. نذر ثلاثةُ رجال أن يقوموا الليلَ كلَّه، ويصوموا الدهرَ، ولا يتزوّجوا. فقال النبيّ ﷺ: أنا أخشاكم لله، ومع ذلك أصوم وأفطر، وأصلّي وأنام، وأتزوّج، فمن رغب عن سنّتي فليس منّي (البخاري ٥٠٦٣).",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:32)",
+            ar: "قُلۡ مَنۡ حَرَّمَ زِينَةَ ٱللَّهِ ٱلَّتِيٓ أَخۡرَجَ لِعِبَادِهِۦ وَٱلطَّيِّبَٰتِ مِنَ ٱلرِّزۡقِۚ قُلۡ هِيَ لِلَّذِينَ ءَامَنُواْ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا خَالِصَةٗ يَوۡمَ ٱلۡقِيَٰمَةِۗ كَذَٰلِكَ نُفَصِّلُ ٱلۡأٓيَٰتِ لِقَوۡمٖ يَعۡلَمُونَ",
+            en: "Say, \"Who has forbidden the adornment of Allah which He has produced for His servants and the good [lawful] things of provision?\" Say, \"They are for those who believe during the worldly life [but] exclusively for them on the Day of Resurrection.\" Thus do We detail the verses for a people who know.",
+            how: "Al-A'raf asks the same from the other side: who has forbidden the adornment of Allah and the good things of provision?",
+            howAr: "والأعرافُ تسأل السؤالَ نفسه من الجهة الأخرى: ﴿قُلۡ مَنۡ حَرَّمَ زِينَةَ ٱللَّهِ ٱلَّتِيٓ أَخۡرَجَ لِعِبَادِهِۦ وَٱلطَّيِّبَٰتِ مِنَ ٱلرِّزۡقِۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Ma'idah (5:87), read with Al-A'raf (7:32); the three men: Sahih al-Bukhari 5063, from Anas ibn Malik",
+        refAr: "سورة المائدة، الآية ٨٧، مع سورة الأعراف ٣٢؛ والرجالُ الثلاثة: صحيح البخاري ٥٠٦٣، عن أنس بن مالك رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -7336,6 +7383,26 @@ const TADABBUR = {
         ref: "Surah Al-An'am (6:103), read with Al-Qiyamah (75:22-23) and Al-A'raf (7:143); 'as you see this moon': Sahih al-Bukhari 554, from Jarir ibn 'Abdullah; 'A'ishah: Sahih al-Bukhari 4855; Ibn Abbas: Sahih Muslim 176",
         refAr: "سورة الأنعام، الآية ١٠٣، مع سورة القيامة ٢٢–٢٣ وسورة الأعراف ١٤٣. وكما ترون هذا القمر: صحيح البخاري ٥٥٤، عن جرير بن عبد الله رضي الله عنه. وقولُ عائشة: صحيح البخاري ٤٨٥٥؛ وقولُ ابن عبّاس: صحيح مسلم ١٧٦",
         strength: "ikhtilaf"
+      },
+      {
+        n: 60,
+        ar: "وَهُوَ ٱلَّذِي يَتَوَفَّىٰكُم بِٱلَّيۡلِ وَيَعۡلَمُ مَا جَرَحۡتُم بِٱلنَّهَارِ ثُمَّ يَبۡعَثُكُمۡ فِيهِ لِيُقۡضَىٰٓ أَجَلٞ مُّسَمّٗىۖ ثُمَّ إِلَيۡهِ مَرۡجِعُكُمۡ ثُمَّ يُنَبِّئُكُم بِمَا كُنتُمۡ تَعۡمَلُونَ",
+        why: "It is He who takes your souls by night and knows what you have earned by day; then He raises you up in it, so that a set term is fulfilled; then to Him is your return, and He will tell you what you used to do. Every night is a small rehearsal: the soul is taken, the day's deeds are known, and you are returned to finish a term already written.\n\nAz-Zumar gives the same picture with both deaths side by side: Allah takes the souls at their death, and those that have not died in their sleep; He keeps the ones whose death He has decreed and sends the others back for a set term (39:42).\n\nSo the Prophet ﷺ began and ended his days with it. Hudhayfah said: when he went to bed he would say: in Your name I die and I live; and when he woke: praise be to Allah, who gave us life after He had made us die, and to Him is the rising (al-Bukhari 6312).",
+        whyAr: "﴿وَهُوَ ٱلَّذِي يَتَوَفَّىٰكُم بِٱلَّيۡلِ وَيَعۡلَمُ مَا جَرَحۡتُم بِٱلنَّهَارِ ثُمَّ يَبۡعَثُكُمۡ فِيهِ لِيُقۡضَىٰٓ أَجَلٞ مُّسَمّٗىۖ ثُمَّ إِلَيۡهِ مَرۡجِعُكُمۡ ثُمَّ يُنَبِّئُكُم بِمَا كُنتُمۡ تَعۡمَلُونَ﴾. فكلُّ ليلةٍ صورةٌ صغيرة: تُقبض النفسُ، ويُعلم عملُ النهار، ثم تُردّ لتُكمل أجلًا مكتوبًا.\n\nوالزمرُ تذكر الصورةَ نفسها والوفاتين جنبًا إلى جنب: ﴿ٱللَّهُ يَتَوَفَّى ٱلۡأَنفُسَ حِينَ مَوۡتِهَا وَٱلَّتِي لَمۡ تَمُتۡ فِي مَنَامِهَاۖ﴾.\n\nولذلك كان النبيّ ﷺ يبدأ يومه ويختمه بها. قال حذيفة: كان ﷺ إذا أوى إلى فراشه قال: «بِاسْمِكَ أَمُوتُ وَأَحْيَا»، وإذا قام قال: «الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ» (البخاري ٦٣١٢).",
+        plain: "Every night Allah takes the soul, knows the day's deeds, and sends it back to finish a term already written. So the Prophet ﷺ said at bedtime: in Your name I die and I live; and on waking: praise be to Allah, who gave us life after He made us die (al-Bukhari 6312).",
+        plainAr: "كلَّ ليلة يقبض الله النفس، ويعلم عملَ النهار، ثم يردّها لتُكمل أجلًا مكتوبًا. ولذلك كان النبيّ ﷺ يقول عند النوم: «بِاسْمِكَ أَمُوتُ وَأَحْيَا»، وعند الاستيقاظ يحمد الله الذي أحياه بعد أن أماته (البخاري ٦٣١٢).",
+        links: [
+          {
+            ref: "Surah Az-Zumar (39:42)",
+            ar: "ٱللَّهُ يَتَوَفَّى ٱلۡأَنفُسَ حِينَ مَوۡتِهَا وَٱلَّتِي لَمۡ تَمُتۡ فِي مَنَامِهَاۖ فَيُمۡسِكُ ٱلَّتِي قَضَىٰ عَلَيۡهَا ٱلۡمَوۡتَ وَيُرۡسِلُ ٱلۡأُخۡرَىٰٓ إِلَىٰٓ أَجَلٖ مُّسَمًّىۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّقَوۡمٖ يَتَفَكَّرُونَ",
+            en: "Allah takes the souls at the time of their death, and those that do not die [He takes] during their sleep. Then He keeps those for which He has decreed death and releases the others for a specified term. Indeed in that are signs for a people who give thought.",
+            how: "Az-Zumar gives both deaths side by side: Allah takes the souls at their death, and those that have not died, in their sleep.",
+            howAr: "والزمرُ تذكر الوفاتين جنبًا إلى جنب: ﴿ٱللَّهُ يَتَوَفَّى ٱلۡأَنفُسَ حِينَ مَوۡتِهَا وَٱلَّتِي لَمۡ تَمُتۡ فِي مَنَامِهَاۖ﴾."
+          }
+        ],
+        ref: "Surah Al-An'am (6:60), read with Az-Zumar (39:42); sleeping and waking: Sahih al-Bukhari 6312, from Hudhayfah",
+        refAr: "سورة الأنعام، الآية ٦٠، مع سورة الزمر ٤٢؛ وذكرُ النوم والاستيقاظ: صحيح البخاري ٦٣١٢، عن حذيفة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -8050,6 +8117,33 @@ const TADABBUR = {
         ref: "Surah Al-A'raf (7:200), read with 7:199, 7:201 and Fussilat (41:36); the prod as anger: Tafsir Ibn Kathir on 7:200; the two men: Sahih al-Bukhari 3282, from Sulayman ibn Surad",
         refAr: "سورة الأعراف، الآية ٢٠٠، مع الآيتين ١٩٩ و٢٠١ وسورة فصّلت ٣٦؛ والنزغُ غضبًا: تفسير ابن كثير عند الآية. والرجلان: صحيح البخاري ٣٢٨٢، عن سليمان بن صُرَد رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 16,
+        ar: "قَالَ فَبِمَآ أَغۡوَيۡتَنِي لَأَقۡعُدَنَّ لَهُمۡ صِرَٰطَكَ ٱلۡمُسۡتَقِيمَ",
+        why: "He said: because You have led me astray, I will lie in wait for them on Your straight path. Iblis blames Allah for his own fall. A few verses later Adam and Hawwa' fall too, and they say: our Lord, we have wronged ourselves (7:23). The two answers to sin stand in the same surah: one blames his Lord, the other blames himself and asks forgiveness.\n\nAnd he does not wait at the roads of evil — he waits on the straight path, where the people are going. The next verse gives his plan: then I will come at them from in front and from behind, from their right and from their left, and You will not find most of them grateful (7:17). Ibn Kathir reports from Ibn Abbas: he did not say 'from above them', because the mercy comes down from above.\n\nSo no direction is safe except the one he could not name.",
+        whyAr: "﴿قَالَ فَبِمَآ أَغۡوَيۡتَنِي لَأَقۡعُدَنَّ لَهُمۡ صِرَٰطَكَ ٱلۡمُسۡتَقِيمَ﴾. فإبليسُ يُلقي سببَ سقوطه على ربّه. وبعد آياتٍ يقع آدمُ وحوّاءُ في الخطأ أيضًا، فيقولان: ﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا﴾. فالجوابان عن الذنب في السورة نفسها: أحدُهما يلوم ربَّه، والآخرُ يلوم نفسَه ويطلب المغفرة.\n\nوهو لا ينتظر على طرق الشرّ، بل على الصراط المستقيم، حيث يمشي الناس. والآيةُ التالية تذكر خطّته: ﴿ثُمَّ لَأٓتِيَنَّهُم مِّنۢ بَيۡنِ أَيۡدِيهِمۡ وَمِنۡ خَلۡفِهِمۡ وَعَنۡ أَيۡمَٰنِهِمۡ وَعَن شَمَآئِلِهِمۡۖ وَلَا تَجِدُ أَكۡثَرَهُمۡ شَٰكِرِينَ﴾. ونقل ابنُ كثير عن ابن عبّاس أنّه لم يقل: من فوقهم، لأنّ الرحمة تنزل من فوقهم.\n\nفلا جهةَ آمنةٌ إلا الجهةُ التي لم يستطع أن يذكرها.",
+        plain: "Iblis blamed Allah for his fall; Adam and Hawwa' blamed themselves and asked forgiveness (7:23) — two answers to sin in one surah. And he waits not on the roads of evil but on the straight path, coming from every side — except from above, said Ibn Abbas, because mercy comes down from above.",
+        plainAr: "ألقى إبليسُ سببَ سقوطه على ربّه، أمّا آدمُ وحوّاءُ فلاما نفسيهما وطلبا المغفرة: جوابان عن الذنب في سورةٍ واحدة. وهو ينتظر على الصراط المستقيم لا على طرق الشرّ، ويأتي من كلّ جهة إلا من فوق، كما قال ابنُ عبّاس، لأنّ الرحمة تنزل من فوق.",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:23)",
+            ar: "قَالَا رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ",
+            en: "They said, \"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.\"",
+            how: "The other answer to sin, in the same surah: our Lord, we have wronged ourselves.",
+            howAr: "والجوابُ الآخرُ عن الذنب، في السورة نفسها: ﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:17)",
+            ar: "ثُمَّ لَأٓتِيَنَّهُم مِّنۢ بَيۡنِ أَيۡدِيهِمۡ وَمِنۡ خَلۡفِهِمۡ وَعَنۡ أَيۡمَٰنِهِمۡ وَعَن شَمَآئِلِهِمۡۖ وَلَا تَجِدُ أَكۡثَرَهُمۡ شَٰكِرِينَ",
+            en: "Then I will come to them from before them and from behind them and on their right and on their left, and You will not find most of them grateful [to You].\"",
+            how: "The next verse gives his plan: I will come at them from in front and from behind, from their right and from their left.",
+            howAr: "والآيةُ التالية تذكر خطّته: ﴿ثُمَّ لَأٓتِيَنَّهُم مِّنۢ بَيۡنِ أَيۡدِيهِمۡ وَمِنۡ خَلۡفِهِمۡ وَعَنۡ أَيۡمَٰنِهِمۡ وَعَن شَمَآئِلِهِمۡۖ وَلَا تَجِدُ أَكۡثَرَهُمۡ شَٰكِرِينَ﴾."
+          }
+        ],
+        ref: "Surah Al-A'raf (7:16), read with 7:17 and 7:23; 'not from above': Ibn Abbas, in Tafsir Ibn Kathir on 7:17",
+        refAr: "سورة الأعراف، الآية ١٦، مع الآيتين ١٧ و٢٣؛ ولم يقل من فوقهم: ابن عبّاس، في تفسير ابن كثير عند الآية ١٧",
+        strength: "tafsir"
       }
     ]
   },
@@ -11134,6 +11228,33 @@ const TADABBUR = {
         ref: "Surah Hud (11:88), read with 11:87 and At-Taghabun (64:16)",
         refAr: "سورة هود، الآية ٨٨، مع الآية ٨٧ وسورة التغابن ١٦",
         strength: "quran"
+      },
+      {
+        n: 87,
+        ar: "قَالُواْ يَٰشُعَيۡبُ أَصَلَوٰتُكَ تَأۡمُرُكَ أَن نَّتۡرُكَ مَا يَعۡبُدُ ءَابَآؤُنَآ أَوۡ أَن نَّفۡعَلَ فِيٓ أَمۡوَٰلِنَا مَا نَشَٰٓؤُاْۖ إِنَّكَ لَأَنتَ ٱلۡحَلِيمُ ٱلرَّشِيدُ",
+        why: "They said: Shu'ayb, does your prayer command you that we abandon what our fathers worshipped, or that we stop doing with our wealth whatever we please? You are indeed the forbearing, the right-minded! Two objections in one breath: our fathers' religion, and our own money. Shu'ayb's people had been told to give full measure and weight (11:84-85), and they heard it as an attack on their freedom.\n\nTheir question is mockery, but it says something true without meaning to: prayer does reach into how a person trades. Al-'Ankabut says: the prayer forbids indecency and wrongdoing (29:45). And the last words, 'the forbearing, the right-minded', were said in scorn — Ibn Kathir reports from Ibn Abbas and others that the enemies of Allah said it mocking him.\n\nHis answer, in the next verse, is calm: I do not want to do what I forbid you; I want only reform, as much as I can (11:88).",
+        whyAr: "﴿قَالُواْ يَٰشُعَيۡبُ أَصَلَوٰتُكَ تَأۡمُرُكَ أَن نَّتۡرُكَ مَا يَعۡبُدُ ءَابَآؤُنَآ أَوۡ أَن نَّفۡعَلَ فِيٓ أَمۡوَٰلِنَا مَا نَشَٰٓؤُاْۖ إِنَّكَ لَأَنتَ ٱلۡحَلِيمُ ٱلرَّشِيدُ﴾. اعتراضان في نفَسٍ واحد: دينُ الآباء، والمالُ الخاص. فقد أُمر قومُ شعيب بإيفاء الكيل والميزان، فسمعوه هجومًا على حرّيّتهم.\n\nوسؤالُهم سخرية، لكنّه يقول حقًّا من غير قصد: فالصلاةُ تصل فعلًا إلى طريقة المرء في البيع والشراء. والعنكبوتُ تقول: ﴿إِنَّ ٱلصَّلَوٰةَ تَنۡهَىٰ عَنِ ٱلۡفَحۡشَآءِ وَٱلۡمُنكَرِۗ﴾. وآخرُ كلامهم قالوه سخريةً: نقل ابنُ كثير عن ابن عبّاس وغيره أنّ أعداء الله قالوا ذلك استهزاءً به.\n\nوجوابُه في الآية التالية هادئ: ﴿وَمَآ أُرِيدُ أَنۡ أُخَالِفَكُمۡ إِلَىٰ مَآ أَنۡهَىٰكُمۡ عَنۡهُۚ إِنۡ أُرِيدُ إِلَّا ٱلۡإِصۡلَٰحَ مَا ٱسۡتَطَعۡتُۚ﴾.",
+        plain: "Shu'ayb's people mocked him: does your prayer tell you how we may spend our own money? They meant it as scorn — Ibn Kathir reports from Ibn Abbas that 'the forbearing, the right-minded' was said mocking him — but the question says something true: prayer does reach into how a person trades (29:45).",
+        plainAr: "سخر قومُ شعيب منه: أصلاتُك تحدّد لنا كيف ننفق مالنا؟ قالوها استهزاءً، كما نقل ابنُ كثير عن ابن عبّاس، لكنّ سؤالهم يقول حقًّا: فالصلاةُ تصل فعلًا إلى طريقة المرء في البيع والشراء.",
+        links: [
+          {
+            ref: "Surah Hud (11:88)",
+            ar: "قَالَ يَٰقَوۡمِ أَرَءَيۡتُمۡ إِن كُنتُ عَلَىٰ بَيِّنَةٖ مِّن رَّبِّي وَرَزَقَنِي مِنۡهُ رِزۡقًا حَسَنٗاۚ وَمَآ أُرِيدُ أَنۡ أُخَالِفَكُمۡ إِلَىٰ مَآ أَنۡهَىٰكُمۡ عَنۡهُۚ إِنۡ أُرِيدُ إِلَّا ٱلۡإِصۡلَٰحَ مَا ٱسۡتَطَعۡتُۚ وَمَا تَوۡفِيقِيٓ إِلَّا بِٱللَّهِۚ عَلَيۡهِ تَوَكَّلۡتُ وَإِلَيۡهِ أُنِيبُ",
+            en: "He said, \"O my people, have you considered: if I am upon clear evidence from my Lord and He has provided me with a good provision from Him...? And I do not intend to differ from you in that which I have forbidden you; I only intend reform as much as I am able. And my success is not but through Allah. Upon him I have relied, and to Him I return.",
+            how: "The next verse is his calm answer: I do not want to do what I forbid you; I want only reform, as much as I can.",
+            howAr: "والآيةُ التالية جوابُه الهادئ: ﴿وَمَآ أُرِيدُ أَنۡ أُخَالِفَكُمۡ إِلَىٰ مَآ أَنۡهَىٰكُمۡ عَنۡهُۚ إِنۡ أُرِيدُ إِلَّا ٱلۡإِصۡلَٰحَ مَا ٱسۡتَطَعۡتُۚ﴾."
+          },
+          {
+            ref: "Surah Al-Ankabut (29:45)",
+            ar: "ٱتۡلُ مَآ أُوحِيَ إِلَيۡكَ مِنَ ٱلۡكِتَٰبِ وَأَقِمِ ٱلصَّلَوٰةَۖ إِنَّ ٱلصَّلَوٰةَ تَنۡهَىٰ عَنِ ٱلۡفَحۡشَآءِ وَٱلۡمُنكَرِۗ وَلَذِكۡرُ ٱللَّهِ أَكۡبَرُۗ وَٱللَّهُ يَعۡلَمُ مَا تَصۡنَعُونَ",
+            en: "Recite, [O Muhammad], what has been revealed to you of the Book and establish prayer. Indeed, prayer prohibits immorality and wrongdoing, and the remembrance of Allah is greater. And Allah knows that which you do.",
+            how: "Al-'Ankabut confirms what their mockery let slip: the prayer forbids indecency and wrongdoing.",
+            howAr: "والعنكبوتُ تؤكّد ما أفلت من سخريتهم: ﴿إِنَّ ٱلصَّلَوٰةَ تَنۡهَىٰ عَنِ ٱلۡفَحۡشَآءِ وَٱلۡمُنكَرِۗ﴾."
+          }
+        ],
+        ref: "Surah Hud (11:87), read with 11:84-85, 11:88 and Al-'Ankabut (29:45); said in mockery: Ibn Abbas and others, in Tafsir Ibn Kathir on 11:87",
+        refAr: "سورة هود، الآية ٨٧، مع الآيات ٨٤–٨٥ و٨٨ وسورة العنكبوت ٤٥؛ وأنّه قيل استهزاءً: ابن عبّاس وغيره، في تفسير ابن كثير عند الآية",
+        strength: "tafsir"
       }
     ]
   },
@@ -11192,6 +11313,13 @@ const TADABBUR = {
             en: "He said, \"I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know.",
             how: "This verse forbids despair; the verse before shows the heart it came from — a man who complained to no one but Allah.",
             howAr: "هذه الآيةُ تنهى عن اليأس، والتي قبلها تُريك القلبَ الذي صدرت عنه — رجلٌ لم يشكُ إلى أحدٍ غير الله: ﴿إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ﴾."
+          },
+          {
+            ref: "Surah Yusuf (12:83)",
+            ar: "قَالَ بَلۡ سَوَّلَتۡ لَكُمۡ أَنفُسُكُمۡ أَمۡرٗاۖ فَصَبۡرٞ جَمِيلٌۖ عَسَى ٱللَّهُ أَن يَأۡتِيَنِي بِهِمۡ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡعَلِيمُ ٱلۡحَكِيمُ",
+            en: "[Jacob] said, \"Rather, your souls have enticed you to something, so patience is most fitting. Perhaps Allah will bring them to me all together. Indeed it is He who is the Knowing, the Wise.\"",
+            how: "A few verses earlier he had already said it: perhaps Allah will bring them all back to me.",
+            howAr: "وقبلها بآياتٍ قالها: ﴿عَسَى ٱللَّهُ أَن يَأۡتِيَنِي بِهِمۡ جَمِيعًاۚ﴾."
           }
         ],
         ref: "Surah Yusuf (12:87) · Al-Mufradat, Ar-Raghib al-Isfahani, entry r-w-h",
@@ -11290,6 +11418,13 @@ const TADABBUR = {
             en: "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor.",
             how: "Two verses before, the grief this complaint carries: his eyes turned white from sorrow, and he held it in.",
             howAr: "وقبل آيتين الحزنُ الذي تحمله هذه الشكوى: ﴿وَٱبۡيَضَّتۡ عَيۡنَاهُ مِنَ ٱلۡحُزۡنِ فَهُوَ كَظِيمٞ﴾."
+          },
+          {
+            ref: "Surah Yusuf (12:83)",
+            ar: "قَالَ بَلۡ سَوَّلَتۡ لَكُمۡ أَنفُسُكُمۡ أَمۡرٗاۖ فَصَبۡرٞ جَمِيلٌۖ عَسَى ٱللَّهُ أَن يَأۡتِيَنِي بِهِمۡ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡعَلِيمُ ٱلۡحَكِيمُ",
+            en: "[Jacob] said, \"Rather, your souls have enticed you to something, so patience is most fitting. Perhaps Allah will bring them to me all together. Indeed it is He who is the Knowing, the Wise.\"",
+            how: "His hope a few verses earlier: so, beautiful patience — perhaps Allah will bring them all back to me.",
+            howAr: "ورجاؤه قبلها بآيات: ﴿فَصَبۡرٞ جَمِيلٌۖ عَسَى ٱللَّهُ أَن يَأۡتِيَنِي بِهِمۡ جَمِيعًاۚ﴾."
           }
         ],
         ref: "Surah Yusuf (12:86), read with 12:18, 12:83-84 and 12:87; bathth: Lisan al-Arab, b-th-th",
@@ -11367,6 +11502,40 @@ const TADABBUR = {
         ref: "Surah Yusuf (12:84), read with 12:86 and Al 'Imran (3:134); 'the eye sheds tears': Sahih al-Bukhari 1303, from Anas ibn Malik",
         refAr: "سورة يوسف، الآية ٨٤، مع الآية ٨٦ وسورة آل عمران ١٣٤؛ وإنّ العين تدمع: صحيح البخاري ١٣٠٣، عن أنس بن مالك رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 83,
+        ar: "قَالَ بَلۡ سَوَّلَتۡ لَكُمۡ أَنفُسُكُمۡ أَمۡرٗاۖ فَصَبۡرٞ جَمِيلٌۖ عَسَى ٱللَّهُ أَن يَأۡتِيَنِي بِهِمۡ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡعَلِيمُ ٱلۡحَكِيمُ",
+        why: "He said: no — your souls have made something seem fine to you; so, beautiful patience. Perhaps Allah will bring them all back to me; He is the All-Knowing, the All-Wise. Ya'qub says these words for the second time. The first was over Yusuf's bloodied shirt (12:18); now Binyamin is held in Egypt, and the eldest brother has stayed behind with him.\n\nThe same words, but something has grown: the first time he only asked for help against what they described; now, with more loss, he hopes for more — 'them all'. Ibn Kathir: he meant Yusuf, Binyamin, and the eldest who stayed in Egypt.\n\nAnd this hope did not stay silent: a few verses later he tells them: go and search for Yusuf and his brother, and do not despair of Allah's mercy (12:87). His complaint went to Allah alone: I complain of my grief and sorrow only to Allah (12:86).",
+        whyAr: "﴿قَالَ بَلۡ سَوَّلَتۡ لَكُمۡ أَنفُسُكُمۡ أَمۡرٗاۖ فَصَبۡرٞ جَمِيلٌۖ عَسَى ٱللَّهُ أَن يَأۡتِيَنِي بِهِمۡ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡعَلِيمُ ٱلۡحَكِيمُ﴾. يقول يعقوبُ هذه الكلمات للمرّة الثانية: الأولى كانت على قميص يوسف وعليه الدم، والآن يُحتجز بنيامين في مصر، ويبقى معه الأخُ الأكبر.\n\nالكلماتُ نفسها، لكنّ شيئًا نما: في المرّة الأولى طلب العونَ على ما وصفوا، والآن، مع خسارةٍ أكبر، يرجو أكثر: ﴿عَسَى ٱللَّهُ أَن يَأۡتِيَنِي بِهِمۡ جَمِيعًاۚ﴾. قال ابنُ كثير: أراد يوسفَ وبنيامين والأخَ الأكبر الذي بقي في مصر.\n\nولم يبقَ هذا الرجاءُ صامتًا: فبعد آياتٍ يقول لهم: ﴿ٱذۡهَبُواْ فَتَحَسَّسُواْ مِن يُوسُفَ وَأَخِيهِ وَلَا تَاْيۡـَٔسُواْ مِن رَّوۡحِ ٱللَّهِۖ﴾. وشكواه كانت إلى الله وحده: ﴿إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ﴾.",
+        plain: "Ya'qub says 'beautiful patience' a second time — first over Yusuf's shirt (12:18), now as Binyamin is kept in Egypt. The loss is greater, and so is the hope: perhaps Allah will bring them all back — Yusuf, Binyamin and the eldest, said Ibn Kathir.",
+        plainAr: "يقول يعقوبُ كلمةَ الصبر الجميل للمرّة الثانية: الأولى على قميص يوسف، والآن وبنيامين محتجزٌ في مصر. الخسارةُ أكبر، والرجاءُ أكبر: أن يردّهم الله إليه كلَّهم، يوسفَ وبنيامين والأخَ الأكبر، كما قال ابنُ كثير.",
+        links: [
+          {
+            ref: "Surah Yusuf (12:18)",
+            ar: "وَجَآءُو عَلَىٰ قَمِيصِهِۦ بِدَمٖ كَذِبٖۚ قَالَ بَلۡ سَوَّلَتۡ لَكُمۡ أَنفُسُكُمۡ أَمۡرٗاۖ فَصَبۡرٞ جَمِيلٞۖ وَٱللَّهُ ٱلۡمُسۡتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+            en: "And they brought upon his shirt false blood. [Jacob] said, \"Rather, your souls have enticed you to something, so patience is most fitting. And Allah is the one sought for help against that which you describe.\"",
+            how: "The first time he said it, over Yusuf's shirt: no — your souls have made something seem fine to you; so, beautiful patience.",
+            howAr: "المرّةُ الأولى التي قالها، على قميص يوسف: ﴿بَلۡ سَوَّلَتۡ لَكُمۡ أَنفُسُكُمۡ أَمۡرٗاۖ فَصَبۡرٞ جَمِيلٞۖ وَٱللَّهُ ٱلۡمُسۡتَعَانُ عَلَىٰ مَا تَصِفُونَ﴾."
+          },
+          {
+            ref: "Surah Yusuf (12:87)",
+            ar: "يَٰبَنِيَّ ٱذۡهَبُواْ فَتَحَسَّسُواْ مِن يُوسُفَ وَأَخِيهِ وَلَا تَاْيۡـَٔسُواْ مِن رَّوۡحِ ٱللَّهِۖ إِنَّهُۥ لَا يَاْيۡـَٔسُ مِن رَّوۡحِ ٱللَّهِ إِلَّا ٱلۡقَوۡمُ ٱلۡكَٰفِرُونَ",
+            en: "O my sons, go and find out about Joseph and his brother and despair not of relief from Allah. Indeed, no one despairs of relief from Allah except the disbelieving people.\"",
+            how: "A few verses later the hope becomes an errand: go and search for Yusuf and his brother, and do not despair of Allah's mercy.",
+            howAr: "وبعد آياتٍ يصير الرجاءُ مهمّة: ﴿ٱذۡهَبُواْ فَتَحَسَّسُواْ مِن يُوسُفَ وَأَخِيهِ وَلَا تَاْيۡـَٔسُواْ مِن رَّوۡحِ ٱللَّهِۖ﴾."
+          },
+          {
+            ref: "Surah Yusuf (12:86)",
+            ar: "قَالَ إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ وَأَعۡلَمُ مِنَ ٱللَّهِ مَا لَا تَعۡلَمُونَ",
+            en: "He said, \"I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know.",
+            how: "His complaint went to Allah alone: I complain of my grief and sorrow only to Allah.",
+            howAr: "وشكواه إلى الله وحده: ﴿إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ﴾."
+          }
+        ],
+        ref: "Surah Yusuf (12:83), read with 12:18, 12:86 and 12:87; 'them all': Tafsir Ibn Kathir on 12:83",
+        refAr: "سورة يوسف، الآية ٨٣، مع الآيات ١٨ و٨٦ و٨٧؛ ومعنى جميعهم: تفسير ابن كثير عند الآية",
+        strength: "tafsir"
       }
     ]
   },
@@ -14420,6 +14589,13 @@ const TADABBUR = {
             en: "So which of the favors of your Lord would you deny?",
             how: "Surah Ibrahim says the favours cannot be counted; Ar-Rahman counts some of them anyway, one at a time, and after each asks: so which of the favours of your Lord will you deny?",
             howAr: "سورةُ إبراهيم تقول إنّ النعم لا تُحصى، وسورةُ الرحمن تعدّ بعضها واحدةً واحدة، وتسأل بعد كلّ واحدة: ﴿فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ﴾؟"
+          },
+          {
+            ref: "Surah An-Nahl (16:18)",
+            ar: "وَإِن تَعُدُّواْ نِعۡمَةَ ٱللَّهِ لَا تُحۡصُوهَآۗ إِنَّ ٱللَّهَ لَغَفُورٞ رَّحِيمٞ",
+            en: "And if you should count the favors of Allah, you could not enumerate them. Indeed, Allah is Forgiving and Merciful.",
+            how: "An-Nahl has the same sentence with the other ending: Allah is Forgiving, Merciful.",
+            howAr: "والنحلُ فيها الجملةُ نفسها بالختام الآخر: ﴿إِنَّ ٱللَّهَ لَغَفُورٞ رَّحِيمٞ﴾."
           }
         ]
       },
@@ -14878,6 +15054,60 @@ const TADABBUR = {
         ref: "Surah An-Nahl (16:17), read with 16:5-18, As-Saffat (37:96) and Al-Hajj (22:73)",
         refAr: "سورة النحل، الآية ١٧، مع الآيات ٥–١٨ وسورة الصافّات ٩٦ وسورة الحجّ ٧٣",
         strength: "quran"
+      },
+      {
+        n: 18,
+        ar: "وَإِن تَعُدُّواْ نِعۡمَةَ ٱللَّهِ لَا تُحۡصُوهَآۗ إِنَّ ٱللَّهَ لَغَفُورٞ رَّحِيمٞ",
+        why: "And if you tried to count Allah's blessings, you could not number them; Allah is Forgiving, Merciful. The same sentence appears in Surah Ibrahim with a different ending: there it closes on man — man is most unjust, most ungrateful (14:34); here it closes on Allah — He is Forgiving, Merciful.\n\nIbn Kathir: had He demanded thanks for every one of His blessings, you would have been unable to give it — so He overlooks, and forgives. The two endings face each other: one describes what man does with the blessings, the other what Allah does with man's shortfall.\n\nThe verse before asks: is He who creates like one who does not create? Will you not remember? (16:17). The blessings are the evidence; the count that cannot be finished is part of the argument.",
+        whyAr: "﴿وَإِن تَعُدُّواْ نِعۡمَةَ ٱللَّهِ لَا تُحۡصُوهَآۗ إِنَّ ٱللَّهَ لَغَفُورٞ رَّحِيمٞ﴾. والجملةُ نفسها في سورة إبراهيم بختامٍ آخر: هناك تُختم بالإنسان: ﴿إِنَّ ٱلۡإِنسَٰنَ لَظَلُومٞ كَفَّارٞ﴾، وهنا تُختم بالله: ﴿إِنَّ ٱللَّهَ لَغَفُورٞ رَّحِيمٞ﴾.\n\nقال ابنُ كثير: لو طالبكم بشكر جميع نعمه لعجزتم عن ذلك، فهو يتجاوز ويغفر. فالختامان متقابلان: أحدُهما يصف ما يصنع الإنسانُ بالنعم، والآخرُ ما يصنع الله بتقصير الإنسان.\n\nوالآيةُ التي قبلها تسأل: ﴿أَفَمَن يَخۡلُقُ كَمَن لَّا يَخۡلُقُۚ أَفَلَا تَذَكَّرُونَ﴾. فالنعمُ هي الدليل، والعدُّ الذي لا ينتهي جزءٌ من الحجّة.",
+        plain: "The same sentence ends two ways: in Ibrahim, man is most unjust, most ungrateful (14:34); here, Allah is Forgiving, Merciful. Ibn Kathir: had He demanded thanks for every blessing you would have failed — so He overlooks and forgives.",
+        plainAr: "الجملةُ نفسها تُختم بطريقتين: في سورة إبراهيم بظلم الإنسان وكفرانه، وهنا بمغفرة الله ورحمته. قال ابنُ كثير: لو طالبكم بشكر كلّ نعمة لعجزتم، فهو يتجاوز ويغفر.",
+        links: [
+          {
+            ref: "Surah An-Nahl (16:17)",
+            ar: "أَفَمَن يَخۡلُقُ كَمَن لَّا يَخۡلُقُۚ أَفَلَا تَذَكَّرُونَ",
+            en: "Then is He who creates like one who does not create? So will you not be reminded?",
+            how: "The verse before asks the question these blessings answer: is He who creates like one who does not create?",
+            howAr: "والآيةُ التي قبلها تسأل السؤالَ الذي تجيب عنه هذه النعم: ﴿أَفَمَن يَخۡلُقُ كَمَن لَّا يَخۡلُقُۚ أَفَلَا تَذَكَّرُونَ﴾."
+          },
+          {
+            ref: "Surah Ibrahim (14:34)",
+            ar: "وَءَاتَىٰكُم مِّن كُلِّ مَا سَأَلۡتُمُوهُۚ وَإِن تَعُدُّواْ نِعۡمَتَ ٱللَّهِ لَا تُحۡصُوهَآۗ إِنَّ ٱلۡإِنسَٰنَ لَظَلُومٞ كَفَّارٞ",
+            en: "And He gave you from all you asked of Him. And if you should count the favor of Allah, you could not enumerate them. Indeed, mankind is [generally] most unjust and ungrateful.",
+            how: "Ibrahim has the same sentence with the other ending: man is most unjust, most ungrateful.",
+            howAr: "وإبراهيمُ فيها الجملةُ نفسها بالختام الآخر: ﴿إِنَّ ٱلۡإِنسَٰنَ لَظَلُومٞ كَفَّارٞ﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:18), read with 16:17 and Ibrahim (14:34); thanks no one could give: Tafsir Ibn Kathir on 16:18",
+        refAr: "سورة النحل، الآية ١٨، مع الآية ١٧ وسورة إبراهيم ٣٤؛ والعجزُ عن شكر كلّ نعمة: تفسير ابن كثير عند الآية",
+        strength: "tafsir"
+      },
+      {
+        n: 120,
+        ar: "إِنَّ إِبۡرَٰهِيمَ كَانَ أُمَّةٗ قَانِتٗا لِّلَّهِ حَنِيفٗا وَلَمۡ يَكُ مِنَ ٱلۡمُشۡرِكِينَ",
+        why: "Ibrahim was an ummah, devoutly obedient to Allah, upright, and he was not of those who associate partners with Allah. A whole community is the word used for one man. The commentators gave two meanings, and Ibn Kathir reports both: Ibn Mas'ud said the ummah is the teacher of good, the one followed in it; and Mujahid said he was a believer alone, while all the people were disbelievers.\n\nBoth are seen in his life. When a tyrant asked about Sarah, Ibrahim told her: there is no believer on the face of the earth but me and you (al-Bukhari 3358, from Abu Hurayrah). And when Allah tested him and he fulfilled the test, Allah said: I will make you a leader for the people (2:124).\n\nThe verses after give his thankfulness and Allah's choice of him (16:121), and then the command to the Prophet ﷺ: follow the way of Ibrahim, the upright (16:123).",
+        whyAr: "﴿إِنَّ إِبۡرَٰهِيمَ كَانَ أُمَّةٗ قَانِتٗا لِّلَّهِ حَنِيفٗا وَلَمۡ يَكُ مِنَ ٱلۡمُشۡرِكِينَ﴾. كلمةُ الجماعة كلِّها تُطلق على رجلٍ واحد. وذكر ابنُ كثير للمفسّرين فيها معنيين: قال ابنُ مسعود: الأمّةُ معلّمُ الخير الذي يُقتدى به فيه، وقال مجاهد: كان مؤمنًا وحده والناسُ كلّهم كفّار.\n\nوكلاهما ظاهرٌ في حياته. فحين سأل جبّارٌ عن سارة قال لها إبراهيم: «لَيْسَ عَلَى وَجْهِ الأَرْضِ مُؤْمِنٌ غَيْرِي وَغَيْرُكِ» (البخاري ٣٣٥٨، عن أبي هريرة رضي الله عنه). وحين ابتلاه الله فأتمّ الابتلاء، قال له: ﴿إِنِّي جَاعِلُكَ لِلنَّاسِ إِمَامٗاۖ﴾.\n\nوالآياتُ بعدها تذكر شكرَه واجتباءَ الله له، ثم أمرَ النبيّ ﷺ: ﴿أَنِ ٱتَّبِعۡ مِلَّةَ إِبۡرَٰهِيمَ حَنِيفٗاۖ﴾.",
+        plain: "One man is called an ummah, a whole community. Ibn Mas'ud: the teacher of good whom others follow. Mujahid: a believer alone when all the people disbelieved — and Ibrahim told Sarah there was no believer on the face of the earth but the two of them (al-Bukhari 3358).",
+        plainAr: "رجلٌ واحد يُسمّى أمّة. قال ابنُ مسعود: معلّمُ الخير الذي يُقتدى به، وقال مجاهد: مؤمنٌ وحده والناسُ كلّهم كفّار. وقد قال إبراهيمُ لسارة إنّه ليس على الأرض مؤمنٌ غيرهما (البخاري ٣٣٥٨).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:124)",
+            ar: "۞ وَإِذِ ٱبۡتَلَىٰٓ إِبۡرَٰهِـۧمَ رَبُّهُۥ بِكَلِمَٰتٖ فَأَتَمَّهُنَّۖ قَالَ إِنِّي جَاعِلُكَ لِلنَّاسِ إِمَامٗاۖ قَالَ وَمِن ذُرِّيَّتِيۖ قَالَ لَا يَنَالُ عَهۡدِي ٱلظَّٰلِمِينَ",
+            en: "And [mention, O Muhammad], when Abraham was tried by his Lord with commands and he fulfilled them. [Allah] said, \"Indeed, I will make you a leader for the people.\" [Abraham] said, \"And of my descendants?\" [Allah] said, \"My covenant does not include the wrongdoers.\"",
+            how: "Al-Baqarah gives the test he passed and the result: I will make you a leader for the people.",
+            howAr: "والبقرةُ تذكر الابتلاءَ الذي اجتازه ونتيجته: ﴿إِنِّي جَاعِلُكَ لِلنَّاسِ إِمَامٗاۖ﴾."
+          },
+          {
+            ref: "Surah An-Nahl (16:123)",
+            ar: "ثُمَّ أَوۡحَيۡنَآ إِلَيۡكَ أَنِ ٱتَّبِعۡ مِلَّةَ إِبۡرَٰهِيمَ حَنِيفٗاۖ وَمَا كَانَ مِنَ ٱلۡمُشۡرِكِينَ",
+            en: "Then We revealed to you, [O Muhammad], to follow the religion of Abraham, inclining toward truth; and he was not of those who associate with Allah.",
+            how: "Three verses later the Prophet ﷺ is commanded to follow the way of Ibrahim, the upright.",
+            howAr: "وبعد ثلاث آياتٍ يُؤمر النبيّ ﷺ: ﴿أَنِ ٱتَّبِعۡ مِلَّةَ إِبۡرَٰهِيمَ حَنِيفٗاۖ﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:120), read with 16:121-123 and Al-Baqarah (2:124); the two meanings of ummah: Ibn Mas'ud and Mujahid, in Tafsir Ibn Kathir on 16:120; 'no believer but me and you': Sahih al-Bukhari 3358, from Abu Hurayrah",
+        refAr: "سورة النحل، الآية ١٢٠، مع الآيات ١٢١–١٢٣ وسورة البقرة ١٢٤؛ ومعنيا الأمّة: ابن مسعود ومجاهد، في تفسير ابن كثير عند الآية. وليس على الأرض مؤمنٌ غيري وغيرك: صحيح البخاري ٣٣٥٨، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
