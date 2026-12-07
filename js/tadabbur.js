@@ -3398,6 +3398,33 @@ const TADABBUR = {
         ref: "Surah Maryam (19:3), read with 19:4-7 and Al-A'raf (7:55)",
         refAr: "سورة مريم، الآية ٣، مع الآيات ٤–٧ وسورة الأعراف ٥٥",
         strength: "quran"
+      },
+      {
+        n: 67,
+        ar: "أَوَلَا يَذۡكُرُ ٱلۡإِنسَٰنُ أَنَّا خَلَقۡنَٰهُ مِن قَبۡلُ وَلَمۡ يَكُ شَيۡـٔٗا",
+        why: "Does man not remember that We created him before, when he was nothing? It answers the man in the verse before who asks: when I have died, will I really be brought out alive? (19:66).\n\nThe answer is the same one the Quran gives again and again: your own beginning. You were once nothing at all; being brought back from dust is easier than being made from nothing.\n\nAt-Tur asks the question from the other side: or were they created by nothing, or are they the creators? (52:35).",
+        whyAr: "﴿أَوَلَا يَذۡكُرُ ٱلۡإِنسَٰنُ أَنَّا خَلَقۡنَٰهُ مِن قَبۡلُ وَلَمۡ يَكُ شَيۡـٔٗا﴾. وهي جوابُ الرجل في الآية التي قبلها: ﴿وَيَقُولُ ٱلۡإِنسَٰنُ أَءِذَا مَا مِتُّ لَسَوۡفَ أُخۡرَجُ حَيًّا﴾.\n\nوالجوابُ هو الذي يكرّره القرآنُ مرّةً بعد مرّة: بدايتُك أنت. فقد كنتَ يومًا لا شيء، وإعادتُك من التراب أهونُ من خلقك من العدم.\n\nوالطورُ تسأل السؤالَ من الجهة الأخرى: ﴿أَمۡ خُلِقُواْ مِنۡ غَيۡرِ شَيۡءٍ أَمۡ هُمُ ٱلۡخَٰلِقُونَ﴾.",
+        plain: "The answer to 'when I have died, will I be brought out alive?' (19:66) is your own beginning: you were once nothing at all, and being brought back from dust is easier than being made from nothing. At-Tur asks it from the other side: were they created by nothing? (52:35).",
+        plainAr: "جوابُ من يسأل هل يُبعث بعد موته هو بدايتُه هو: فقد كان يومًا لا شيء، وإعادتُه من التراب أهونُ من خلقه من العدم. والطورُ تسأل السؤالَ من الجهة الأخرى: هل خُلقوا بلا خالق؟",
+        links: [
+          {
+            ref: "Surah At-Tur (52:35)",
+            ar: "أَمۡ خُلِقُواْ مِنۡ غَيۡرِ شَيۡءٍ أَمۡ هُمُ ٱلۡخَٰلِقُونَ",
+            en: "Or were they created by nothing, or were they the creators [of themselves]?",
+            how: "At-Tur asks the question from the other side: or were they created by nothing, or are they the creators?",
+            howAr: "والطورُ تسأل السؤالَ من الجهة الأخرى: ﴿أَمۡ خُلِقُواْ مِنۡ غَيۡرِ شَيۡءٍ أَمۡ هُمُ ٱلۡخَٰلِقُونَ﴾."
+          },
+          {
+            ref: "Surah Maryam (19:66)",
+            ar: "وَيَقُولُ ٱلۡإِنسَٰنُ أَءِذَا مَا مِتُّ لَسَوۡفَ أُخۡرَجُ حَيًّا",
+            en: "And the disbeliever says, \"When I have died, am I going to be brought forth alive?\"",
+            how: "The verse before is the question it answers: when I have died, will I really be brought out alive?",
+            howAr: "والآيةُ التي قبلها هي السؤالُ الذي تجيب عنه: ﴿وَيَقُولُ ٱلۡإِنسَٰنُ أَءِذَا مَا مِتُّ لَسَوۡفَ أُخۡرَجُ حَيًّا﴾."
+          }
+        ],
+        ref: "Surah Maryam (19:67), read with 19:66 and At-Tur (52:35)",
+        refAr: "سورة مريم، الآية ٦٧، مع الآية ٦٦ وسورة الطور ٣٥",
+        strength: "quran"
       }
     ]
   },
@@ -4048,6 +4075,33 @@ const TADABBUR = {
         ref: "Surah Al-Anbiya' (21:25), read with An-Nahl (16:36) and Ta-Ha (20:14); 'their religion is one': Sahih al-Bukhari 3443, from Abu Hurayrah",
         refAr: "سورة الأنبياء، الآية ٢٥، مع سورة النحل ٣٦ وسورة طه ١٤؛ ودينُهم واحد: صحيح البخاري ٣٤٤٣، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 32,
+        ar: "وَجَعَلۡنَا ٱلسَّمَآءَ سَقۡفٗا مَّحۡفُوظٗاۖ وَهُمۡ عَنۡ ءَايَٰتِهَا مُعۡرِضُونَ",
+        why: "And We made the sky a protected ceiling, yet they turn away from its signs. The sky is described by what it does for those beneath it: it is a roof, and it is guarded.\n\nAl-Baqarah gives the same pair in its first call to worship: He made the earth a bed for you and the sky a structure (2:22). The surrounding verses in Al-Anbiya list other signs: the heavens and earth once joined and then parted (21:30), and the night, the day, the sun and the moon, each swimming in an orbit (21:33).\n\nThe verse's complaint is not that people lack signs, but that they turn away from the signs over their heads.",
+        whyAr: "﴿وَجَعَلۡنَا ٱلسَّمَآءَ سَقۡفٗا مَّحۡفُوظٗاۖ وَهُمۡ عَنۡ ءَايَٰتِهَا مُعۡرِضُونَ﴾. فالسماءُ توصف بما تفعله لمن تحتها: هي سقف، وهي محفوظة.\n\nوالبقرةُ تذكر الزوجَ نفسه في أوّل نداءٍ بالعبادة: ﴿ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ فِرَٰشٗا وَٱلسَّمَآءَ بِنَآءٗ﴾. والآياتُ حولها في الأنبياء تذكر آياتٍ أخرى، منها: ﴿وَهُوَ ٱلَّذِي خَلَقَ ٱلَّيۡلَ وَٱلنَّهَارَ وَٱلشَّمۡسَ وَٱلۡقَمَرَۖ كُلّٞ فِي فَلَكٖ يَسۡبَحُونَ﴾.\n\nفشكوى الآية ليست أنّ الناس بلا آيات، بل أنّهم يُعرضون عن الآيات التي فوق رؤوسهم.",
+        plain: "The sky is described by what it does for those beneath it: a roof, and a guarded one — the same pair as Al-Baqarah's first call to worship (2:22). The complaint is not that people lack signs, but that they turn away from the signs over their heads.",
+        plainAr: "توصف السماءُ بما تفعله لمن تحتها: سقفٌ، ومحفوظ، وهو الزوجُ نفسه في أوّل نداءٍ بالعبادة في البقرة. فالشكوى ليست أنّ الناس بلا آيات، بل أنّهم يُعرضون عن الآيات التي فوق رؤوسهم.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:22)",
+            ar: "ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ فِرَٰشٗا وَٱلسَّمَآءَ بِنَآءٗ وَأَنزَلَ مِنَ ٱلسَّمَآءِ مَآءٗ فَأَخۡرَجَ بِهِۦ مِنَ ٱلثَّمَرَٰتِ رِزۡقٗا لَّكُمۡۖ فَلَا تَجۡعَلُواْ لِلَّهِ أَندَادٗا وَأَنتُمۡ تَعۡلَمُونَ",
+            en: "[He] who made for you the earth a bed [spread out] and the sky a ceiling and sent down from the sky, rain and brought forth thereby fruits as provision for you. So do not attribute to Allah equals while you know [that there is nothing similar to Him].",
+            how: "Al-Baqarah gives the same pair in its first call to worship: the earth a bed, and the sky a structure.",
+            howAr: "والبقرةُ تذكر الزوجَ نفسه في أوّل نداءٍ بالعبادة: ﴿ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ فِرَٰشٗا وَٱلسَّمَآءَ بِنَآءٗ﴾."
+          },
+          {
+            ref: "Surah Al-Anbiya (21:33)",
+            ar: "وَهُوَ ٱلَّذِي خَلَقَ ٱلَّيۡلَ وَٱلنَّهَارَ وَٱلشَّمۡسَ وَٱلۡقَمَرَۖ كُلّٞ فِي فَلَكٖ يَسۡبَحُونَ",
+            en: "And it is He who created the night and the day and the sun and the moon; all [heavenly bodies] in an orbit are swimming.",
+            how: "The next verse lists more signs above them: the night and the day, the sun and the moon, each swimming in an orbit.",
+            howAr: "والآيةُ التالية تذكر آياتٍ أخرى فوقهم: ﴿كُلّٞ فِي فَلَكٖ يَسۡبَحُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Anbiya (21:32), read with 21:30-33 and Al-Baqarah (2:22)",
+        refAr: "سورة الأنبياء، الآية ٣٢، مع الآيات ٣٠–٣٣ وسورة البقرة ٢٢",
+        strength: "quran"
       }
     ]
   },
@@ -5738,6 +5792,13 @@ const TADABBUR = {
             en: "Have they not traveled through the land and observed how was the end of those before them? They were more numerous than themselves and greater in strength and in impression on the land, but they were not availed by what they used to earn.",
             how: "Ghafir asks the same question and adds the detail: they were more numerous than them, stronger, and left more traces in the land — and what they earned did not help them.",
             howAr: "غافرٌ تسأل السؤالَ نفسه وتزيد: ﴿كَانُوٓاْ أَكۡثَرَ مِنۡهُمۡ وَأَشَدَّ قُوَّةٗ وَءَاثَارٗا فِي ٱلۡأَرۡضِ﴾."
+          },
+          {
+            ref: "Surah Ar-Rum (30:8)",
+            ar: "أَوَلَمۡ يَتَفَكَّرُواْ فِيٓ أَنفُسِهِمۗ مَّا خَلَقَ ٱللَّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَآ إِلَّا بِٱلۡحَقِّ وَأَجَلٖ مُّسَمّٗىۗ وَإِنَّ كَثِيرٗا مِّنَ ٱلنَّاسِ بِلِقَآيِٕ رَبِّهِمۡ لَكَٰفِرُونَ",
+            en: "Do they not contemplate within themselves? Allah has not created the heavens and the earth and what is between them except in truth and for a specified term. And indeed, many of the people, in [the matter of] the meeting with their Lord, are disbelievers.",
+            how: "The verse before gives the first two places to look: inside yourselves, and at the heavens and the earth.",
+            howAr: "والآيةُ التي قبلها تذكر الموضعين الأوّلين للنظر: ﴿أَوَلَمۡ يَتَفَكَّرُواْ فِيٓ أَنفُسِهِمۗ﴾."
           }
         ]
       },
@@ -5891,6 +5952,33 @@ const TADABBUR = {
         ],
         ref: "Surah Ar-Rum (30:48), read with 30:49-50 and Al-Baqarah (2:164)",
         refAr: "سورة الروم، الآية ٤٨، مع الآيتين ٤٩ و٥٠ وسورة البقرة ١٦٤",
+        strength: "quran"
+      },
+      {
+        n: 8,
+        ar: "أَوَلَمۡ يَتَفَكَّرُواْ فِيٓ أَنفُسِهِمۗ مَّا خَلَقَ ٱللَّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَآ إِلَّا بِٱلۡحَقِّ وَأَجَلٖ مُّسَمّٗىۗ وَإِنَّ كَثِيرٗا مِّنَ ٱلنَّاسِ بِلِقَآيِٕ رَبِّهِمۡ لَكَٰفِرُونَ",
+        why: "Do they not reflect within themselves? Allah did not create the heavens and the earth and what is between them except in truth and for an appointed term. But many people deny the meeting with their Lord.\n\nThe verse gives two places to look: inside yourself, and at the heavens and the earth — and two things to find there: they were made with purpose, and they have an end. Adh-Dhariyat asks the same: and in yourselves — do you not see? (51:21).\n\nThe next verse turns to a third place: travel through the land and see the end of those before them, who were stronger and built more (30:9).",
+        whyAr: "﴿أَوَلَمۡ يَتَفَكَّرُواْ فِيٓ أَنفُسِهِمۗ مَّا خَلَقَ ٱللَّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَآ إِلَّا بِٱلۡحَقِّ وَأَجَلٖ مُّسَمّٗىۗ وَإِنَّ كَثِيرٗا مِّنَ ٱلنَّاسِ بِلِقَآيِٕ رَبِّهِمۡ لَكَٰفِرُونَ﴾.\n\nفالآيةُ تذكر موضعين للنظر: داخلَ نفسك، والكونَ من حولك. وشيئين تجدهما فيه: أنّه خُلق لغاية، وأنّ له نهاية. والذارياتُ تسأل السؤالَ نفسه: ﴿وَفِيٓ أَنفُسِكُمۡۚ أَفَلَا تُبۡصِرُونَ﴾.\n\nوالآيةُ التالية تنتقل إلى موضعٍ ثالث: السيرِ في الأرض والنظرِ في مصير من كانوا قبلهم، وكانوا أشدَّ قوّةً وأكثرَ عمرانًا.",
+        plain: "Two places to look — inside yourself and at the heavens and the earth — and two things to find: they were made with purpose, and they have an end. Adh-Dhariyat asks the same (51:21), and the next verse adds a third place: the ruins of stronger nations before (30:9).",
+        plainAr: "موضعان للنظر: داخلُ نفسك، والكونُ من حولك. وشيئان تجدهما: أنّه خُلق لغاية، وأنّ له نهاية. والذارياتُ تسأل السؤالَ نفسه، والآيةُ التالية تضيف موضعًا ثالثًا: آثارَ أممٍ كانت أقوى.",
+        links: [
+          {
+            ref: "Surah Adh-Dhariyat (51:21)",
+            ar: "وَفِيٓ أَنفُسِكُمۡۚ أَفَلَا تُبۡصِرُونَ",
+            en: "And in yourselves. Then will you not see?",
+            how: "Adh-Dhariyat asks the same question: and in yourselves — do you not see?",
+            howAr: "والذارياتُ تسأل السؤالَ نفسه: ﴿وَفِيٓ أَنفُسِكُمۡۚ أَفَلَا تُبۡصِرُونَ﴾."
+          },
+          {
+            ref: "Surah Ar-Rum (30:9)",
+            ar: "أَوَلَمۡ يَسِيرُواْ فِي ٱلۡأَرۡضِ فَيَنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبۡلِهِمۡۚ كَانُوٓاْ أَشَدَّ مِنۡهُمۡ قُوَّةٗ وَأَثَارُواْ ٱلۡأَرۡضَ وَعَمَرُوهَآ أَكۡثَرَ مِمَّا عَمَرُوهَا وَجَآءَتۡهُمۡ رُسُلُهُم بِٱلۡبَيِّنَٰتِۖ فَمَا كَانَ ٱللَّهُ لِيَظۡلِمَهُمۡ وَلَٰكِن كَانُوٓاْ أَنفُسَهُمۡ يَظۡلِمُونَ",
+            en: "Have they not traveled through the earth and observed how was the end of those before them? They were greater than them in power, and they plowed the earth and built it up more than they have built it up, and their messengers came to them with clear evidences. And Allah would not ever have wronged them, but they were wronging themselves.",
+            how: "The next verse turns to a third place to look: travel through the land and see the end of those before them.",
+            howAr: "والآيةُ التالية تنتقل إلى موضعٍ ثالث: ﴿أَوَلَمۡ يَسِيرُواْ فِي ٱلۡأَرۡضِ فَيَنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبۡلِهِمۡۚ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rum (30:8), read with 30:9 and Adh-Dhariyat (51:21)",
+        refAr: "سورة الروم، الآية ٨، مع الآية ٩ وسورة الذاريات ٢١",
         strength: "quran"
       }
     ]
@@ -11066,6 +11154,33 @@ const TADABBUR = {
         ref: "Surah Al-Hadid (57:21), read with 57:20 and Al 'Imran (3:133); the poor Emigrants: Sahih Muslim 595, from Abu Hurayrah",
         refAr: "سورة الحديد، الآية ٢١، مع الآية ٢٠ وسورة آل عمران ١٣٣؛ وفقراءُ المهاجرين: صحيح مسلم ٥٩٥، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 25,
+        ar: "لَقَدۡ أَرۡسَلۡنَا رُسُلَنَا بِٱلۡبَيِّنَٰتِ وَأَنزَلۡنَا مَعَهُمُ ٱلۡكِتَٰبَ وَٱلۡمِيزَانَ لِيَقُومَ ٱلنَّاسُ بِٱلۡقِسۡطِۖ وَأَنزَلۡنَا ٱلۡحَدِيدَ فِيهِ بَأۡسٞ شَدِيدٞ وَمَنَٰفِعُ لِلنَّاسِ وَلِيَعۡلَمَ ٱللَّهُ مَن يَنصُرُهُۥ وَرُسُلَهُۥ بِٱلۡغَيۡبِۚ إِنَّ ٱللَّهَ قَوِيٌّ عَزِيزٞ",
+        why: "We sent Our messengers with clear proofs, and sent down with them the Book and the Balance, so that people may uphold justice. And We sent down iron, in which is great strength and benefits for people, and so that Allah may make known who helps Him and His messengers, unseen.\n\nThe verse names three things sent for one purpose: the Book that guides, the Balance that measures fairly, and iron — strength — to protect justice when words are refused. Iron is said to be 'sent down', like the Book.\n\nSaba' shows iron in a prophet's hand: We made iron soft for Dawud, to make full coats of mail (34:10-11).",
+        whyAr: "﴿لَقَدۡ أَرۡسَلۡنَا رُسُلَنَا بِٱلۡبَيِّنَٰتِ وَأَنزَلۡنَا مَعَهُمُ ٱلۡكِتَٰبَ وَٱلۡمِيزَانَ لِيَقُومَ ٱلنَّاسُ بِٱلۡقِسۡطِۖ وَأَنزَلۡنَا ٱلۡحَدِيدَ فِيهِ بَأۡسٞ شَدِيدٞ وَمَنَٰفِعُ لِلنَّاسِ وَلِيَعۡلَمَ ٱللَّهُ مَن يَنصُرُهُۥ وَرُسُلَهُۥ بِٱلۡغَيۡبِۚ إِنَّ ٱللَّهَ قَوِيٌّ عَزِيزٞ﴾.\n\nفالآيةُ تذكر ثلاثةَ أشياء أُرسلت لغايةٍ واحدة: الكتابَ الذي يهدي، والميزانَ الذي يقيس بالعدل، والحديدَ، أي القوّة، يحمي العدلَ حين يُرفض الكلام. والحديدُ وُصف بالإنزال، كما وُصف به الكتاب.\n\nوسبأُ تُريك الحديدَ في يد نبيّ: ﴿وَأَلَنَّا لَهُ ٱلۡحَدِيدَ﴾.",
+        plain: "Three things sent for one purpose — that people uphold justice: the Book that guides, the Balance that measures fairly, and iron, strength to protect justice when words are refused. Saba' shows iron in a prophet's hand: made soft for Dawud (34:10).",
+        plainAr: "ثلاثةُ أشياء أُرسلت لغايةٍ واحدة، هي أن يقوم الناسُ بالعدل: الكتابُ الذي يهدي، والميزانُ الذي يقيس بالعدل، والحديدُ، أي القوّة التي تحمي العدلَ حين يُرفض الكلام. وسبأُ تُريك الحديدَ ليّنًا في يد داود.",
+        links: [
+          {
+            ref: "Surah Saba (34:10)",
+            ar: "۞ وَلَقَدۡ ءَاتَيۡنَا دَاوُۥدَ مِنَّا فَضۡلٗاۖ يَٰجِبَالُ أَوِّبِي مَعَهُۥ وَٱلطَّيۡرَۖ وَأَلَنَّا لَهُ ٱلۡحَدِيدَ",
+            en: "And We certainly gave David from Us bounty. [We said], \"O mountains, repeat [Our] praises with him, and the birds [as well].\" And We made pliable for him iron,",
+            how: "Saba' shows iron in a prophet's hand: We made iron soft for Dawud.",
+            howAr: "وسبأُ تُريك الحديدَ في يد نبيّ: ﴿وَأَلَنَّا لَهُ ٱلۡحَدِيدَ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:24)",
+            ar: "ٱلَّذِينَ يَبۡخَلُونَ وَيَأۡمُرُونَ ٱلنَّاسَ بِٱلۡبُخۡلِۗ وَمَن يَتَوَلَّ فَإِنَّ ٱللَّهَ هُوَ ٱلۡغَنِيُّ ٱلۡحَمِيدُ",
+            en: "[Those] who are stingy and enjoin upon people stinginess. And whoever turns away - then indeed, Allah is the Free of need, the Praiseworthy.",
+            how: "The verse before describes the opposite of helping: those who are stingy and order people to be stingy.",
+            howAr: "والآيةُ التي قبلها تصف العكس: ﴿ٱلَّذِينَ يَبۡخَلُونَ وَيَأۡمُرُونَ ٱلنَّاسَ بِٱلۡبُخۡلِۗ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:25), read with Saba' (34:10-11)",
+        refAr: "سورة الحديد، الآية ٢٥، مع سورة سبأ ١٠–١١",
+        strength: "quran"
       }
     ]
   },
@@ -14398,6 +14513,13 @@ const TADABBUR = {
             en: "Is one who is devoutly obedient during periods of the night, prostrating and standing [in prayer], fearing the Hereafter and hoping for the mercy of his Lord, [like one who does not]? Say, \"Are those who know equal to those who do not know?\" Only they will remember [who are] people of understanding.",
             how: "Fatir says only those with knowledge truly fear Allah; Az-Zumar shows what that looks like: a man devout through the night — and asks, are those who know equal to those who do not?",
             howAr: "فاطرٌ تقول إنّ أهلَ العلم هم الذين يخشون الله، والزمرُ تُريك صورةَ ذلك: رجلٌ قانتٌ آناءَ الليل، ثم تسأل: ﴿هَلۡ يَسۡتَوِي ٱلَّذِينَ يَعۡلَمُونَ وَٱلَّذِينَ لَا يَعۡلَمُونَۗ﴾؟"
+          },
+          {
+            ref: "Surah Fatir (35:27)",
+            ar: "أَلَمۡ تَرَ أَنَّ ٱللَّهَ أَنزَلَ مِنَ ٱلسَّمَآءِ مَآءٗ فَأَخۡرَجۡنَا بِهِۦ ثَمَرَٰتٖ مُّخۡتَلِفًا أَلۡوَٰنُهَاۚ وَمِنَ ٱلۡجِبَالِ جُدَدُۢ بِيضٞ وَحُمۡرٞ مُّخۡتَلِفٌ أَلۡوَٰنُهَا وَغَرَابِيبُ سُودٞ",
+            en: "Do you not see that Allah sends down rain from the sky, and We produce thereby fruits of varying colors? And in the mountains are tracts, white and red of varying shades and [some] extremely black.",
+            how: "The verse before is the lesson's material: one water from the sky, and fruits and mountain streaks of many colours.",
+            howAr: "والآيةُ التي قبلها مادّةُ هذا الدرس: ﴿فَأَخۡرَجۡنَا بِهِۦ ثَمَرَٰتٖ مُّخۡتَلِفًا أَلۡوَٰنُهَاۚ﴾."
           }
         ],
         ref: "Surah Fatir (35:28), read with 35:27",
@@ -14525,6 +14647,33 @@ const TADABBUR = {
         ],
         ref: "Surah Fatir (35:18), read with Al-An'am (6:164) and 'Abasa (80:34-36)",
         refAr: "سورة فاطر، الآية ١٨، مع سورة الأنعام ١٦٤ وسورة عبس ٣٤–٣٦",
+        strength: "quran"
+      },
+      {
+        n: 27,
+        ar: "أَلَمۡ تَرَ أَنَّ ٱللَّهَ أَنزَلَ مِنَ ٱلسَّمَآءِ مَآءٗ فَأَخۡرَجۡنَا بِهِۦ ثَمَرَٰتٖ مُّخۡتَلِفًا أَلۡوَٰنُهَاۚ وَمِنَ ٱلۡجِبَالِ جُدَدُۢ بِيضٞ وَحُمۡرٞ مُّخۡتَلِفٌ أَلۡوَٰنُهَا وَغَرَابِيبُ سُودٞ",
+        why: "Do you not see that Allah sends down water from the sky, and We bring out with it fruits of different colours? And in the mountains are streaks white and red, of different colours, and others intensely black. One water, and from it many colours; one kind of rock, and in it many streaks.\n\nAr-Ra'd makes the same point with the same water: neighbouring plots, watered with one water, and We make some better than others in taste (13:4).\n\nThe next verse completes the thought: people, creatures and cattle are of different colours too — and only those who have knowledge truly fear Allah (35:28). The colours are a lesson for those who look and learn.",
+        whyAr: "﴿أَلَمۡ تَرَ أَنَّ ٱللَّهَ أَنزَلَ مِنَ ٱلسَّمَآءِ مَآءٗ فَأَخۡرَجۡنَا بِهِۦ ثَمَرَٰتٖ مُّخۡتَلِفًا أَلۡوَٰنُهَاۚ وَمِنَ ٱلۡجِبَالِ جُدَدُۢ بِيضٞ وَحُمۡرٞ مُّخۡتَلِفٌ أَلۡوَٰنُهَا وَغَرَابِيبُ سُودٞ﴾. ماءٌ واحد يخرج منه ألوانٌ كثيرة، وصخرٌ يجري فيه خطوطٌ شتّى.\n\nوالرعدُ تذكر المعنى نفسه بالماء نفسه: ﴿يُسۡقَىٰ بِمَآءٖ وَٰحِدٖ وَنُفَضِّلُ بَعۡضَهَا عَلَىٰ بَعۡضٖ فِي ٱلۡأُكُلِۚ﴾.\n\nوالآيةُ التالية تُكمل الفكرة: البشرُ وسائرُ الحيوان تتنوّع ألوانُهم كذلك، ثم: ﴿إِنَّمَا يَخۡشَى ٱللَّهَ مِنۡ عِبَادِهِ ٱلۡعُلَمَٰٓؤُاْۗ﴾. فالألوانُ درسٌ لمن ينظر ويتعلّم.",
+        plain: "One water, and from it fruits of many colours; one mountain, and in it white, red and deep black streaks. Ar-Ra'd says the same of one water and many tastes (13:4), and the next verse draws the lesson: it is those with knowledge who truly fear Allah (35:28).",
+        plainAr: "ماءٌ واحد تخرج منه ثمارٌ بألوانٍ كثيرة، وجبلٌ واحد فيه خطوطٌ بيضاءُ وحمراءُ وسوداءُ شديدة. والرعدُ تذكر الماءَ الواحد والطعومَ المختلفة، والآيةُ التالية تستخرج الدرس: العلماءُ هم الذين يخشون الله حقًّا.",
+        links: [
+          {
+            ref: "Surah Ar-Ra'd (13:4)",
+            ar: "وَفِي ٱلۡأَرۡضِ قِطَعٞ مُّتَجَٰوِرَٰتٞ وَجَنَّٰتٞ مِّنۡ أَعۡنَٰبٖ وَزَرۡعٞ وَنَخِيلٞ صِنۡوَانٞ وَغَيۡرُ صِنۡوَانٖ يُسۡقَىٰ بِمَآءٖ وَٰحِدٖ وَنُفَضِّلُ بَعۡضَهَا عَلَىٰ بَعۡضٖ فِي ٱلۡأُكُلِۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّقَوۡمٖ يَعۡقِلُونَ",
+            en: "And within the land are neighboring plots and gardens of grapevines and crops and palm trees, [growing] several from a root or otherwise, watered with one water; but We make some of them exceed others in [quality of] fruit. Indeed in that are signs for a people who reason.",
+            how: "Ar-Ra'd makes the same point: plots watered with one water, yet different in taste.",
+            howAr: "والرعدُ تذكر المعنى نفسه: ﴿يُسۡقَىٰ بِمَآءٖ وَٰحِدٖ وَنُفَضِّلُ بَعۡضَهَا عَلَىٰ بَعۡضٖ فِي ٱلۡأُكُلِۚ﴾."
+          },
+          {
+            ref: "Surah Fatir (35:28)",
+            ar: "وَمِنَ ٱلنَّاسِ وَٱلدَّوَآبِّ وَٱلۡأَنۡعَٰمِ مُخۡتَلِفٌ أَلۡوَٰنُهُۥ كَذَٰلِكَۗ إِنَّمَا يَخۡشَى ٱللَّهَ مِنۡ عِبَادِهِ ٱلۡعُلَمَٰٓؤُاْۗ إِنَّ ٱللَّهَ عَزِيزٌ غَفُورٌ",
+            en: "And among people and moving creatures and grazing livestock are various colors similarly. Only those fear Allah, from among His servants, who have knowledge. Indeed, Allah is Exalted in Might and Forgiving.",
+            how: "The next verse completes the thought: only those who have knowledge among His servants truly fear Allah.",
+            howAr: "والآيةُ التالية تُكمل الفكرة: ﴿إِنَّمَا يَخۡشَى ٱللَّهَ مِنۡ عِبَادِهِ ٱلۡعُلَمَٰٓؤُاْۗ﴾."
+          }
+        ],
+        ref: "Surah Fatir (35:27), read with 35:28 and Ar-Ra'd (13:4)",
+        refAr: "سورة فاطر، الآية ٢٧، مع الآية ٢٨ وسورة الرعد ٤",
         strength: "quran"
       }
     ]
@@ -16111,6 +16260,33 @@ const TADABBUR = {
         ref: "Surah Muhammad (47:38), read with At-Tawbah (9:39) and Fatir (35:15-16)",
         refAr: "سورة محمّد، الآية ٣٨، مع سورة التوبة ٣٩ وسورة فاطر ١٥–١٦",
         strength: "quran"
+      },
+      {
+        n: 35,
+        ar: "فَلَا تَهِنُواْ وَتَدۡعُوٓاْ إِلَى ٱلسَّلۡمِ وَأَنتُمُ ٱلۡأَعۡلَوۡنَ وَٱللَّهُ مَعَكُمۡ وَلَن يَتِرَكُمۡ أَعۡمَٰلَكُمۡ",
+        why: "So do not weaken and call for peace while you are the uppermost; Allah is with you, and He will never deprive you of the reward of your deeds. The verse forbids one kind of peace: the peace asked for out of weakness, by those who are in fact stronger.\n\nAl 'Imran gives the same command after Uhud: do not weaken and do not grieve, for you will be uppermost if you are believers (3:139). Both verses tie being uppermost to faith and to Allah being with them.\n\nThis does not cancel Al-Anfal's command: if they incline to peace, incline to it too (8:61). The difference is who is asking, and why.",
+        whyAr: "﴿فَلَا تَهِنُواْ وَتَدۡعُوٓاْ إِلَى ٱلسَّلۡمِ وَأَنتُمُ ٱلۡأَعۡلَوۡنَ وَٱللَّهُ مَعَكُمۡ وَلَن يَتِرَكُمۡ أَعۡمَٰلَكُمۡ﴾. فالآيةُ تنهى عن نوعٍ واحد من السلم: السلمِ الذي يُطلب ضعفًا، ممّن هم في الحقيقة أقوى.\n\nوآلُ عمران تذكر الأمرَ نفسه بعد أحد: ﴿وَلَا تَهِنُواْ وَلَا تَحۡزَنُواْ وَأَنتُمُ ٱلۡأَعۡلَوۡنَ إِن كُنتُم مُّؤۡمِنِينَ﴾. والآيتان تربطان العلوَّ بالإيمان وبمعيّة الله.\n\nوهذا لا يُلغي أمرَ الأنفال: ﴿وَإِن جَنَحُواْ لِلسَّلۡمِ فَٱجۡنَحۡ لَهَا﴾. فالفرقُ في من يطلب السلم، ولماذا.",
+        plain: "The verse forbids one kind of peace: the one asked for out of weakness by those who are in fact stronger, with Allah on their side. Al 'Imran says the same after Uhud (3:139). It does not cancel Al-Anfal's 'if they incline to peace, incline to it' (8:61); the difference is who asks, and why.",
+        plainAr: "الآيةُ تنهى عن نوعٍ واحد من السلم: الذي يُطلب ضعفًا ممّن هم في الحقيقة أقوى والله معهم. وآلُ عمران تقول ذلك بعد أحد. وهذا لا يُلغي أمرَ الأنفال بقبول السلم إذا مالوا إليه، فالفرقُ في من يطلب، ولماذا.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:139)",
+            ar: "وَلَا تَهِنُواْ وَلَا تَحۡزَنُواْ وَأَنتُمُ ٱلۡأَعۡلَوۡنَ إِن كُنتُم مُّؤۡمِنِينَ",
+            en: "So do not weaken and do not grieve, and you will be superior if you are [true] believers.",
+            how: "Al 'Imran gives the same command after Uhud: do not weaken and do not grieve; you will be uppermost if you are believers.",
+            howAr: "وآلُ عمران تذكر الأمرَ نفسه بعد أحد: ﴿وَلَا تَهِنُواْ وَلَا تَحۡزَنُواْ وَأَنتُمُ ٱلۡأَعۡلَوۡنَ إِن كُنتُم مُّؤۡمِنِينَ﴾."
+          },
+          {
+            ref: "Surah Muhammad (47:36)",
+            ar: "إِنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞۚ وَإِن تُؤۡمِنُواْ وَتَتَّقُواْ يُؤۡتِكُمۡ أُجُورَكُمۡ وَلَا يَسۡـَٔلۡكُمۡ أَمۡوَٰلَكُمۡ",
+            en: "[This] worldly life is only amusement and diversion. And if you believe and fear Allah, He will give you your rewards and not ask you for your properties.",
+            how: "The next verse puts it in proportion: the life of this world is only play and amusement.",
+            howAr: "والآيةُ التالية تضع الأمرَ في حجمه: ﴿إِنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞۚ﴾."
+          }
+        ],
+        ref: "Surah Muhammad (47:35), read with Al 'Imran (3:139) and Al-Anfal (8:61)",
+        refAr: "سورة محمّد، الآية ٣٥، مع سورة آل عمران ١٣٩ وسورة الأنفال ٦١",
+        strength: "quran"
       }
     ]
   },
@@ -17244,6 +17420,33 @@ const TADABBUR = {
         ref: "Surah Al-Hijr (15:88), read with 15:87 and Ta-Ha (20:131); content with the Quran: Tafsir Ibn Kathir on 15:88; 'look at those below you': Sahih Muslim 2963, from Abu Hurayrah",
         refAr: "سورة الحجر، الآية ٨٨، مع الآية ٨٧ وسورة طه ١٣١؛ والاستغناءُ بالقرآن: تفسير ابن كثير عند الآية. وانظروا إلى من هو أسفل منكم: صحيح مسلم ٢٩٦٣، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 87,
+        ar: "وَلَقَدۡ ءَاتَيۡنَٰكَ سَبۡعٗا مِّنَ ٱلۡمَثَانِي وَٱلۡقُرۡءَانَ ٱلۡعَظِيمَ",
+        why: "And We have certainly given you seven of the oft-repeated, and the Great Quran. The Prophet ﷺ explained the seven to Abu Sa'id ibn al-Mu'alla: al-Fatihah, the greatest surah in the Quran: 'it is the seven oft-repeated, and the Great Quran that I was given' (al-Bukhari 4474).\n\nThe seven verses a Muslim repeats in every unit of every prayer are named here as a gift on their own. And the next verse follows from it: having been given this, do not look longingly at what We have given others to enjoy (15:88).\n\nSo the verse measures wealth differently: the one who has al-Fatihah has been given more than what others are given of this world.",
+        whyAr: "﴿وَلَقَدۡ ءَاتَيۡنَٰكَ سَبۡعٗا مِّنَ ٱلۡمَثَانِي وَٱلۡقُرۡءَانَ ٱلۡعَظِيمَ﴾. وفسّر النبيّ ﷺ السبعَ لأبي سعيد بن المعلّى، فذكر الفاتحة، أعظمَ سورةٍ في القرآن، وقال: «هِيَ السَّبْعُ الْمَثَانِي وَالْقُرْآنُ الْعَظِيمُ الَّذِي أُوتِيتُهُ» (البخاري ٤٤٧٤).\n\nفالآياتُ السبع التي يكرّرها المسلمُ في كلّ ركعةٍ من كلّ صلاة سُمّيت هنا عطيّةً مستقلّة. والآيةُ التالية تبني على ذلك: ﴿لَا تَمُدَّنَّ عَيۡنَيۡكَ إِلَىٰ مَا مَتَّعۡنَا بِهِۦٓ أَزۡوَٰجٗا مِّنۡهُمۡ﴾.\n\nفالآيةُ تقيس الغنى بميزانٍ آخر: من أُعطي الفاتحة فقد أُعطي أكثرَ ممّا يُعطاه غيرُه من الدنيا.",
+        plain: "The seven oft-repeated are al-Fatihah, the greatest surah, which a Muslim repeats in every unit of prayer — 'the seven oft-repeated and the Great Quran that I was given' (al-Bukhari 4474). Having been given this, do not look longingly at what others enjoy (15:88).",
+        plainAr: "السبعُ المثاني هي الفاتحة، أعظمُ سورة، يكرّرها المسلمُ في كلّ ركعة، كما قال النبيّ ﷺ (البخاري ٤٤٧٤). ومن أُعطي هذا فلا ينظر بحسرةٍ إلى ما يتمتّع به غيرُه.",
+        links: [
+          {
+            ref: "Surah Al-Hijr (15:88)",
+            ar: "لَا تَمُدَّنَّ عَيۡنَيۡكَ إِلَىٰ مَا مَتَّعۡنَا بِهِۦٓ أَزۡوَٰجٗا مِّنۡهُمۡ وَلَا تَحۡزَنۡ عَلَيۡهِمۡ وَٱخۡفِضۡ جَنَاحَكَ لِلۡمُؤۡمِنِينَ",
+            en: "Do not extend your eyes toward that by which We have given enjoyment to [certain] categories of the disbelievers, and do not grieve over them. And lower your wing to the believers",
+            how: "The next verse follows from it: do not look longingly at what We have given others to enjoy.",
+            howAr: "والآيةُ التالية تبني على ذلك: ﴿لَا تَمُدَّنَّ عَيۡنَيۡكَ إِلَىٰ مَا مَتَّعۡنَا بِهِۦٓ أَزۡوَٰجٗا مِّنۡهُمۡ﴾."
+          },
+          {
+            ref: "Surah Al-Hijr (15:86)",
+            ar: "إِنَّ رَبَّكَ هُوَ ٱلۡخَلَّٰقُ ٱلۡعَلِيمُ",
+            en: "Indeed, your Lord - He is the Knowing Creator.",
+            how: "The verse before names the Giver: your Lord is the Creator, the All-Knowing.",
+            howAr: "والآيةُ التي قبلها تذكر المعطي: ﴿إِنَّ رَبَّكَ هُوَ ٱلۡخَلَّٰقُ ٱلۡعَلِيمُ﴾."
+          }
+        ],
+        ref: "Surah Al-Hijr (15:87), read with 15:88; al-Fatihah is the seven oft-repeated: Sahih al-Bukhari 4474, from Abu Sa'id ibn al-Mu'alla",
+        refAr: "سورة الحجر، الآية ٨٧، مع الآية ٨٨؛ والفاتحةُ هي السبع المثاني: صحيح البخاري ٤٤٧٤، عن أبي سعيد بن المعلّى رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -17516,6 +17719,33 @@ const TADABBUR = {
         ],
         ref: "Surah An-Nahl (16:16), read with 16:15 and Al-An'am (6:97)",
         refAr: "سورة النحل، الآية ١٦، مع الآية ١٥ وسورة الأنعام ٩٧",
+        strength: "quran"
+      },
+      {
+        n: 123,
+        ar: "ثُمَّ أَوۡحَيۡنَآ إِلَيۡكَ أَنِ ٱتَّبِعۡ مِلَّةَ إِبۡرَٰهِيمَ حَنِيفٗاۖ وَمَا كَانَ مِنَ ٱلۡمُشۡرِكِينَ",
+        why: "Then We revealed to you: follow the religion of Ibrahim, upright, and he was not of those who associate partners with Allah. It comes after three verses praising Ibrahim: an ummah, devoutly obedient to Allah, upright (16:120), grateful for His favours, chosen and guided (16:121), given good in this world and among the righteous in the Hereafter (16:122).\n\nThe word 'then' marks the point of all that praise: the Prophet ﷺ himself is told to follow Ibrahim's way. The final message does not start a new religion; it returns to the oldest one.\n\nAnd the last words repeat what Al 'Imran and An-Nahl both say of him: he was not of those who associate partners with Allah (3:67; 16:120).",
+        whyAr: "﴿ثُمَّ أَوۡحَيۡنَآ إِلَيۡكَ أَنِ ٱتَّبِعۡ مِلَّةَ إِبۡرَٰهِيمَ حَنِيفٗاۖ وَمَا كَانَ مِنَ ٱلۡمُشۡرِكِينَ﴾. وتأتي بعد ثلاث آياتٍ في مدح إبراهيم: ﴿إِنَّ إِبۡرَٰهِيمَ كَانَ أُمَّةٗ قَانِتٗا لِّلَّهِ حَنِيفٗا﴾، ثم شكرُه للنعم، واختيارُ ربّه له وهدايتُه، وجزاؤه الحسن في الدارين.\n\nفكلمةُ ثمّ تُظهر غايةَ ذلك المدح كلّه: النبيّ ﷺ نفسه يُؤمر باتّباع طريقة إبراهيم. فالرسالةُ الأخيرة لا تبدأ دينًا جديدًا، بل تعود إلى أقدم دين.\n\nوآخرُ الكلمات يكرّر ما قيل عنه في النحل وآل عمران: أنّه بريءٌ من الشرك.",
+        plain: "After three verses of praise for Ibrahim (16:120-122) comes their point: the Prophet ﷺ himself is told to follow Ibrahim's way. The final message does not start a new religion; it returns to the oldest one — and he was never of those who associate partners with Allah.",
+        plainAr: "بعد ثلاث آياتٍ في مدح إبراهيم تأتي غايتُها: النبيّ ﷺ نفسه يُؤمر باتّباع طريقته. فالرسالةُ الأخيرة لا تبدأ دينًا جديدًا، بل تعود إلى أقدم دين، وإبراهيمُ بريءٌ من الشرك كلّه.",
+        links: [
+          {
+            ref: "Surah An-Nahl (16:120)",
+            ar: "إِنَّ إِبۡرَٰهِيمَ كَانَ أُمَّةٗ قَانِتٗا لِّلَّهِ حَنِيفٗا وَلَمۡ يَكُ مِنَ ٱلۡمُشۡرِكِينَ",
+            en: "Indeed, Abraham was a [comprehensive] leader, devoutly obedient to Allah, inclining toward truth, and he was not of those who associate others with Allah.",
+            how: "The praise it follows: Ibrahim was an ummah, devoutly obedient to Allah, upright.",
+            howAr: "والمدحُ الذي تأتي بعده: ﴿إِنَّ إِبۡرَٰهِيمَ كَانَ أُمَّةٗ قَانِتٗا لِّلَّهِ حَنِيفٗا﴾."
+          },
+          {
+            ref: "Surah An-Nahl (16:124)",
+            ar: "إِنَّمَا جُعِلَ ٱلسَّبۡتُ عَلَى ٱلَّذِينَ ٱخۡتَلَفُواْ فِيهِۚ وَإِنَّ رَبَّكَ لَيَحۡكُمُ بَيۡنَهُمۡ يَوۡمَ ٱلۡقِيَٰمَةِ فِيمَا كَانُواْ فِيهِ يَخۡتَلِفُونَ",
+            en: "The sabbath was only appointed for those who differed over it. And indeed, your Lord will judge between them on the Day of Resurrection concerning that over which they used to differ.",
+            how: "The next verse turns to the Sabbath: it was made only for those who differed over it.",
+            howAr: "والآيةُ التالية تنتقل إلى السبت: ﴿إِنَّمَا جُعِلَ ٱلسَّبۡتُ عَلَى ٱلَّذِينَ ٱخۡتَلَفُواْ فِيهِۚ﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:123), read with 16:120-122",
+        refAr: "سورة النحل، الآية ١٢٣، مع الآيات ١٢٠–١٢٢",
         strength: "quran"
       }
     ]

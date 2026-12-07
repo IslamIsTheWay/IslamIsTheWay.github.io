@@ -8296,6 +8296,10 @@ the home count 578 → 666, runs counted in full):**
 29. 2:170, 8:22, 28:13, 28:81, 4:76, 41:36, 36:79, 49:2 (all already
     pointed at; Monday fill 7 December 2026; al-Bukhari 4846 — Thabit ibn
     Qays). Home 810.
+30. 57:25, 15:87, 21:32, 30:8, 35:27, 16:123, 47:35, 19:67 (all already
+    pointed at; Monday fill 7 December 2026; al-Bukhari 4474 — al-Fatihah
+    is the seven oft-repeated. Return links added in 35:28, 30:9).
+    Home 818.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
