@@ -2830,6 +2830,33 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:204), read with 2:205 and Al-Munafiqun (63:4); the fiercely argumentative: Sahih al-Bukhari 2457, from 'A'ishah",
         refAr: "سورة البقرة، الآية ٢٠٤، مع الآية ٢٠٥ وسورة المنافقون ٤؛ والألدُّ الخصم: صحيح البخاري ٢٤٥٧، عن عائشة رضي الله عنها",
         strength: "hadith"
+      },
+      {
+        n: 74,
+        ar: "ثُمَّ قَسَتۡ قُلُوبُكُم مِّنۢ بَعۡدِ ذَٰلِكَ فَهِيَ كَٱلۡحِجَارَةِ أَوۡ أَشَدُّ قَسۡوَةٗۚ وَإِنَّ مِنَ ٱلۡحِجَارَةِ لَمَا يَتَفَجَّرُ مِنۡهُ ٱلۡأَنۡهَٰرُۚ وَإِنَّ مِنۡهَا لَمَا يَشَّقَّقُ فَيَخۡرُجُ مِنۡهُ ٱلۡمَآءُۚ وَإِنَّ مِنۡهَا لَمَا يَهۡبِطُ مِنۡ خَشۡيَةِ ٱللَّهِۗ وَمَا ٱللَّهُ بِغَٰفِلٍ عَمَّا تَعۡمَلُونَ",
+        why: "Then your hearts hardened after that, so they are like stones, or even harder; for among stones are some from which rivers gush out, some that split so water comes out of them, and some that fall down in awe of Allah; and Allah is not unaware of what you do. 'After that' — after the Children of Israel had seen the slain man brought back to life (2:72-73) and, as the commentators report, name his killer — the hearts that saw it still hardened.\n\nThe verse ranks the heart below the stone. Stone yields three things: rivers, a trickle of water, and a fall in awe. A hard heart yields none of them.\n\nAl-Hashr gives the same picture from the mountain's side: had We sent this Quran down on a mountain, you would have seen it humbled and split apart in awe of Allah (59:21). And Al-Hadid warns the believers: let them not be like those given the Book before, whose hearts hardened over the long time (57:16).",
+        whyAr: "﴿ثُمَّ قَسَتۡ قُلُوبُكُم مِّنۢ بَعۡدِ ذَٰلِكَ فَهِيَ كَٱلۡحِجَارَةِ أَوۡ أَشَدُّ قَسۡوَةٗۚ وَإِنَّ مِنَ ٱلۡحِجَارَةِ لَمَا يَتَفَجَّرُ مِنۡهُ ٱلۡأَنۡهَٰرُۚ وَإِنَّ مِنۡهَا لَمَا يَشَّقَّقُ فَيَخۡرُجُ مِنۡهُ ٱلۡمَآءُۚ وَإِنَّ مِنۡهَا لَمَا يَهۡبِطُ مِنۡ خَشۡيَةِ ٱللَّهِۗ وَمَا ٱللَّهُ بِغَٰفِلٍ عَمَّا تَعۡمَلُونَ﴾. و﴿مِّنۢ بَعۡدِ ذَٰلِكَ﴾: أي بعد أن رأى بنو إسرائيل القتيلَ يُحيا، ويسمّي قاتلَه كما ذكر المفسّرون، قست القلوبُ التي رأت ذلك.\n\nفالآيةُ تجعل القلبَ دون الحجر. فالحجرُ يُخرج ثلاثة أشياء: أنهارًا، وماءً قليلًا، وسقوطًا من الخشية. والقلبُ القاسي لا يُخرج شيئًا منها.\n\nوالحشرُ تذكر الصورةَ نفسها من جهة الجبل: ﴿لَوۡ أَنزَلۡنَا هَٰذَا ٱلۡقُرۡءَانَ عَلَىٰ جَبَلٖ لَّرَأَيۡتَهُۥ خَٰشِعٗا مُّتَصَدِّعٗا مِّنۡ خَشۡيَةِ ٱللَّهِۚ﴾. والحديدُ تحذّر المؤمنين: ﴿وَلَا يَكُونُواْ كَٱلَّذِينَ أُوتُواْ ٱلۡكِتَٰبَ مِن قَبۡلُ فَطَالَ عَلَيۡهِمُ ٱلۡأَمَدُ فَقَسَتۡ قُلُوبُهُمۡۖ﴾.",
+        plain: "The verse ranks the hard heart below the stone: stone yields rivers, a trickle of water, and a fall in awe of Allah — a hard heart yields none of them. And these hearts hardened after seeing a dead man brought back to life (2:72-73).",
+        plainAr: "تجعل الآيةُ القلبَ القاسي دون الحجر: فالحجرُ تتفجّر منه الأنهار، ويخرج منه الماء، ويهوي خوفًا من ربّه، والقلبُ القاسي لا يُخرج شيئًا من ذلك. وقد قست هذه القلوبُ بعد أن رأت ميّتًا يُحيا.",
+        links: [
+          {
+            ref: "Surah Al-Hashr (59:21)",
+            ar: "لَوۡ أَنزَلۡنَا هَٰذَا ٱلۡقُرۡءَانَ عَلَىٰ جَبَلٖ لَّرَأَيۡتَهُۥ خَٰشِعٗا مُّتَصَدِّعٗا مِّنۡ خَشۡيَةِ ٱللَّهِۚ وَتِلۡكَ ٱلۡأَمۡثَٰلُ نَضۡرِبُهَا لِلنَّاسِ لَعَلَّهُمۡ يَتَفَكَّرُونَ",
+            en: "If We had sent down this Qur'an upon a mountain, you would have seen it humbled and coming apart from fear of Allah. And these examples We present to the people that perhaps they will give thought.",
+            how: "Al-Hashr gives the mountain that would split in awe of the Quran.",
+            howAr: "والحشرُ تذكر الجبلَ الذي يتصدّع من خشية القرآن: ﴿لَّرَأَيۡتَهُۥ خَٰشِعٗا مُّتَصَدِّعٗا مِّنۡ خَشۡيَةِ ٱللَّهِۚ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:16)",
+            ar: "۞ أَلَمۡ يَأۡنِ لِلَّذِينَ ءَامَنُوٓاْ أَن تَخۡشَعَ قُلُوبُهُمۡ لِذِكۡرِ ٱللَّهِ وَمَا نَزَلَ مِنَ ٱلۡحَقِّ وَلَا يَكُونُواْ كَٱلَّذِينَ أُوتُواْ ٱلۡكِتَٰبَ مِن قَبۡلُ فَطَالَ عَلَيۡهِمُ ٱلۡأَمَدُ فَقَسَتۡ قُلُوبُهُمۡۖ وَكَثِيرٞ مِّنۡهُمۡ فَٰسِقُونَ",
+            en: "Has the time not come for those who have believed that their hearts should become humbly submissive at the remembrance of Allah and what has come down of the truth? And let them not be like those who were given the Scripture before, and a long period passed over them, so their hearts hardened; and many of them are defiantly disobedient.",
+            how: "Al-Hadid warns the believers against the same: those whose hearts hardened over the long time.",
+            howAr: "والحديدُ تحذّر المؤمنين من الشيء نفسه: ﴿فَطَالَ عَلَيۡهِمُ ٱلۡأَمَدُ فَقَسَتۡ قُلُوبُهُمۡۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:74), read with 2:72-73, Al-Hashr (59:21) and Al-Hadid (57:16)",
+        refAr: "سورة البقرة، الآية ٧٤، مع الآيتين ٧٢–٧٣ وسورة الحشر ٢١ وسورة الحديد ١٦",
+        strength: "quran"
       }
     ]
   },
@@ -3077,6 +3104,33 @@ const TADABBUR = {
         ref: "Surah Al-Kahf (18:66), read with 18:65 and Ta-Ha (20:114); 'who is the most knowledgeable': Sahih al-Bukhari 122, from Ubayy ibn Ka'b",
         refAr: "سورة الكهف، الآية ٦٦، مع الآية ٦٥ وسورة طه ١١٤؛ وأيُّ الناس أعلم: صحيح البخاري ١٢٢، عن أُبيّ بن كعب رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 104,
+        ar: "ٱلَّذِينَ ضَلَّ سَعۡيُهُمۡ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَهُمۡ يَحۡسَبُونَ أَنَّهُمۡ يُحۡسِنُونَ صُنۡعًا",
+        why: "Those whose effort is lost in the life of this world, while they think they are doing good work. The verse before asks: shall We tell you who are the greatest losers in their deeds? (18:103). This is the answer: not those who know they are wrong, but those who are sure they are right.\n\nWho are they? Mus'ab ibn Sa'd asked his father Sa'd ibn Abi Waqqas: are they the Haruriyyah? He said: no, they are the Jews and the Christians (al-Bukhari 4728). Ibn Kathir reports that 'Ali counted the people of Harura' among them, and says the verse is general, for everyone who worships Allah in a way He has not approved, thinking himself right.\n\nThe next verse names the root: they disbelieved in the signs of their Lord and in meeting Him, so their deeds came to nothing (18:105).",
+        whyAr: "﴿ٱلَّذِينَ ضَلَّ سَعۡيُهُمۡ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَهُمۡ يَحۡسَبُونَ أَنَّهُمۡ يُحۡسِنُونَ صُنۡعًا﴾. والآيةُ التي قبلها تسأل: ﴿قُلۡ هَلۡ نُنَبِّئُكُم بِٱلۡأَخۡسَرِينَ أَعۡمَٰلًا﴾. وهذا الجواب: ليسوا من يعرفون أنّهم مخطئون، بل من يوقنون أنّهم مصيبون.\n\nومن هم؟ سأل مصعبُ بن سعد أباه سعدَ بن أبي وقّاص: «هُمُ الْحَرُورِيَّةُ قَالَ لاَ، هُمُ الْيَهُودُ وَالنَّصَارَى» (البخاري ٤٧٢٨). ونقل ابنُ كثير أنّ عليًّا عدّ منهم أهلَ حروراء، وقال إنّ الآية عامّة في كلّ من عبد الله على طريقةٍ غير مرضيّة وهو يظنّ أنّه مصيب.\n\nوالآيةُ التالية تذكر الأصل: ﴿أُوْلَٰٓئِكَ ٱلَّذِينَ كَفَرُواْ بِـَٔايَٰتِ رَبِّهِمۡ وَلِقَآئِهِۦ فَحَبِطَتۡ أَعۡمَٰلُهُمۡ﴾.",
+        plain: "The greatest losers are not those who know they are wrong but those sure they are right while their effort is lost. Sa'd ibn Abi Waqqas said the verse meant the Jews and Christians (al-Bukhari 4728); Ibn Kathir reports 'Ali included the Haruriyyah, and holds it general for anyone who worships Allah in a way He has not approved, thinking himself right.",
+        plainAr: "أخسرُ الناس أعمالًا ليسوا من يعرفون خطأهم، بل من يوقنون أنّهم مصيبون وجهدُهم ضائع. قال سعدُ بن أبي وقّاص: هم اليهود والنصارى (البخاري ٤٧٢٨). ونقل ابنُ كثير أنّ عليًّا أدخل فيهم الحروريّة، ورأى الآيةَ عامّةً في كلّ من عبد الله بغير ما شرع وهو يظنّ أنّه مصيب.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:11)",
+            ar: "وَإِذَا قِيلَ لَهُمۡ لَا تُفۡسِدُواْ فِي ٱلۡأَرۡضِ قَالُوٓاْ إِنَّمَا نَحۡنُ مُصۡلِحُونَ",
+            en: "And when it is said to them, \"Do not cause corruption on the earth,\" they say, \"We are but reformers.\"",
+            how: "Al-Baqarah describes the same certainty: when told not to cause corruption, they say: we are only putting things right.",
+            howAr: "والبقرةُ تصف اليقينَ الخاطئ نفسه: ﴿وَإِذَا قِيلَ لَهُمۡ لَا تُفۡسِدُواْ فِي ٱلۡأَرۡضِ قَالُوٓاْ إِنَّمَا نَحۡنُ مُصۡلِحُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Kahf (18:103)",
+            ar: "قُلۡ هَلۡ نُنَبِّئُكُم بِٱلۡأَخۡسَرِينَ أَعۡمَٰلًا",
+            en: "Say, [O Muhammad], \"Shall we [believers] inform you of the greatest losers as to [their] deeds?",
+            how: "The verse before is the question this answers: shall We tell you who are the greatest losers in their deeds?",
+            howAr: "والآيةُ التي قبلها هي السؤالُ الذي تجيب عنه: ﴿قُلۡ هَلۡ نُنَبِّئُكُم بِٱلۡأَخۡسَرِينَ أَعۡمَٰلًا﴾."
+          }
+        ],
+        ref: "Surah Al-Kahf (18:104), read with 18:103 and 18:105; Sa'd's answer: Sahih al-Bukhari 4728, from Mus'ab ibn Sa'd; 'Ali's view and the general meaning: Tafsir Ibn Kathir on 18:103-104",
+        refAr: "سورة الكهف، الآية ١٠٤، مع الآيتين ١٠٣ و١٠٥؛ وجوابُ سعد: صحيح البخاري ٤٧٢٨، عن مصعب بن سعد. وقولُ عليّ وعمومُ الآية: تفسير ابن كثير عند الآيتين",
+        strength: "ikhtilaf"
       }
     ]
   },
@@ -3462,6 +3516,40 @@ const TADABBUR = {
         ],
         ref: "Surah Ta-Ha (20:45), read with 20:43-46 and At-Tawbah (9:40)",
         refAr: "سورة طه، الآية ٤٥، مع الآيات ٤٣–٤٦ وسورة التوبة ٤٠",
+        strength: "quran"
+      },
+      {
+        n: 121,
+        ar: "فَأَكَلَا مِنۡهَا فَبَدَتۡ لَهُمَا سَوۡءَٰتُهُمَا وَطَفِقَا يَخۡصِفَانِ عَلَيۡهِمَا مِن وَرَقِ ٱلۡجَنَّةِۚ وَعَصَىٰٓ ءَادَمُ رَبَّهُۥ فَغَوَىٰ",
+        why: "So the two of them ate from it, and their nakedness became visible to them, and they began to cover themselves with leaves of the Garden; and Adam disobeyed his Lord, and went astray. The verse names the slip plainly — and the very next verse turns: then his Lord chose him, turned to him in mercy, and guided him (20:122).\n\nAl-Baqarah gives what happened between the two verses: then Adam received words from his Lord, and He turned to him in mercy (2:37). And Al-A'raf gives those words: our Lord, we have wronged ourselves; if You do not forgive us and have mercy on us, we will surely be among the losers (7:23).\n\nSo the story of the first sin is also the story of the first repentance — and of a Lord who chose the one who repented.",
+        whyAr: "﴿فَأَكَلَا مِنۡهَا فَبَدَتۡ لَهُمَا سَوۡءَٰتُهُمَا وَطَفِقَا يَخۡصِفَانِ عَلَيۡهِمَا مِن وَرَقِ ٱلۡجَنَّةِۚ وَعَصَىٰٓ ءَادَمُ رَبَّهُۥ فَغَوَىٰ﴾. فالآيةُ تسمّي الزلّة صراحة، والآيةُ التالية مباشرةً تنعطف: ﴿ثُمَّ ٱجۡتَبَٰهُ رَبُّهُۥ فَتَابَ عَلَيۡهِ وَهَدَىٰ﴾.\n\nوالبقرةُ تذكر ما كان بين الآيتين: ﴿فَتَلَقَّىٰٓ ءَادَمُ مِن رَّبِّهِۦ كَلِمَٰتٖ فَتَابَ عَلَيۡهِۚ﴾. والأعرافُ تذكر تلك الكلمات: ﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ﴾.\n\nفقصّةُ أوّل ذنبٍ هي أيضًا قصّةُ أوّل توبة، وقصّةُ ربٍّ اصطفى من تاب.",
+        plain: "The verse names Adam's slip plainly — and the next verse turns at once: then his Lord chose him, turned to him, and guided him (20:122). Between them came the words he received (2:37): our Lord, we have wronged ourselves (7:23). The first sin is also the first repentance.",
+        plainAr: "تسمّي الآيةُ زلّةَ آدم صراحة، والآيةُ التالية تنعطف في الحال: اختاره ربُّه، وقبل توبته، وهداه. وبينهما الكلماتُ التي تلقّاها، وفيها اعترافُه وزوجه بظلم نفسيهما. فأوّلُ ذنبٍ هو أيضًا أوّلُ توبة.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:37)",
+            ar: "فَتَلَقَّىٰٓ ءَادَمُ مِن رَّبِّهِۦ كَلِمَٰتٖ فَتَابَ عَلَيۡهِۚ إِنَّهُۥ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+            en: "Then Adam received from his Lord [some] words, and He accepted his repentance. Indeed, it is He who is the Accepting of repentance, the Merciful.",
+            how: "Al-Baqarah gives what came between: Adam received words from his Lord, and He turned to him in mercy.",
+            howAr: "والبقرةُ تذكر ما كان بينهما: ﴿فَتَلَقَّىٰٓ ءَادَمُ مِن رَّبِّهِۦ كَلِمَٰتٖ فَتَابَ عَلَيۡهِۚ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:23)",
+            ar: "قَالَا رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ",
+            en: "They said, \"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.\"",
+            how: "Al-A'raf gives those words: our Lord, we have wronged ourselves.",
+            howAr: "والأعرافُ تذكر تلك الكلمات: ﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا﴾."
+          },
+          {
+            ref: "Surah Ta-Ha (20:122)",
+            ar: "ثُمَّ ٱجۡتَبَٰهُ رَبُّهُۥ فَتَابَ عَلَيۡهِ وَهَدَىٰ",
+            en: "Then his Lord chose him and turned to him in forgiveness and guided [him].",
+            how: "The next verse turns at once: then his Lord chose him, turned to him in mercy, and guided him.",
+            howAr: "والآيةُ التالية تنعطف في الحال: ﴿ثُمَّ ٱجۡتَبَٰهُ رَبُّهُۥ فَتَابَ عَلَيۡهِ وَهَدَىٰ﴾."
+          }
+        ],
+        ref: "Surah Ta-Ha (20:121), read with 20:122, Al-Baqarah (2:37) and Al-A'raf (7:23)",
+        refAr: "سورة طه، الآية ١٢١، مع الآية ١٢٢ وسورة البقرة ٣٧ وسورة الأعراف ٢٣",
         strength: "quran"
       }
     ]
@@ -4705,6 +4793,33 @@ const TADABBUR = {
         ref: "Surah An-Naml (27:30), read with 27:29, 27:31 and Al-Fatihah (1:1); the letter to Heraclius: Sahih al-Bukhari 7, from Ibn Abbas, from Abu Sufyan",
         refAr: "سورة النمل، الآية ٣٠، مع الآيتين ٢٩ و٣١ وسورة الفاتحة ١؛ وكتابُ هرقل: صحيح البخاري ٧، عن ابن عبّاس عن أبي سفيان",
         strength: "hadith"
+      },
+      {
+        n: 40,
+        ar: "قَالَ ٱلَّذِي عِندَهُۥ عِلۡمٞ مِّنَ ٱلۡكِتَٰبِ أَنَا۠ ءَاتِيكَ بِهِۦ قَبۡلَ أَن يَرۡتَدَّ إِلَيۡكَ طَرۡفُكَۚ فَلَمَّا رَءَاهُ مُسۡتَقِرًّا عِندَهُۥ قَالَ هَٰذَا مِن فَضۡلِ رَبِّي لِيَبۡلُوَنِيٓ ءَأَشۡكُرُ أَمۡ أَكۡفُرُۖ وَمَن شَكَرَ فَإِنَّمَا يَشۡكُرُ لِنَفۡسِهِۦۖ وَمَن كَفَرَ فَإِنَّ رَبِّي غَنِيّٞ كَرِيمٞ",
+        why: "One who had knowledge of the Book said: I will bring it to you before your glance returns to you. And when Sulayman saw it set before him, he said: this is from the favour of my Lord, to test me whether I will be grateful or ungrateful; whoever is grateful is grateful for his own good, and whoever is ungrateful — my Lord is Free of need, Generous. The Queen's throne arrived from Saba' in the blink of an eye — and the first thing Sulayman did was name it a test.\n\nNot 'this is my power', but 'this is from the favour of my Lord'. Sulayman had prayed the same way earlier in the surah, smiling at the ant: my Lord, inspire me to be grateful for Your favour which You have bestowed on me and on my parents (27:19).\n\nAnd Ibrahim's surah gives the rule he was living by: if you are grateful, I will surely give you more (14:7).",
+        whyAr: "﴿قَالَ ٱلَّذِي عِندَهُۥ عِلۡمٞ مِّنَ ٱلۡكِتَٰبِ أَنَا۠ ءَاتِيكَ بِهِۦ قَبۡلَ أَن يَرۡتَدَّ إِلَيۡكَ طَرۡفُكَۚ فَلَمَّا رَءَاهُ مُسۡتَقِرًّا عِندَهُۥ قَالَ هَٰذَا مِن فَضۡلِ رَبِّي لِيَبۡلُوَنِيٓ ءَأَشۡكُرُ أَمۡ أَكۡفُرُۖ وَمَن شَكَرَ فَإِنَّمَا يَشۡكُرُ لِنَفۡسِهِۦۖ وَمَن كَفَرَ فَإِنَّ رَبِّي غَنِيّٞ كَرِيمٞ﴾. جاء عرشُ الملكة من سبأ في طرفة عين، وأوّلُ ما فعله سليمانُ أن سمّاه امتحانًا.\n\nلم يقل: هذه قدرتي، بل قال: ﴿هَٰذَا مِن فَضۡلِ رَبِّي﴾. وقد دعا سليمانُ بالطريقة نفسها في أوّل السورة، وهو يبتسم من قول النملة: ﴿رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ﴾.\n\nوسورةُ إبراهيم تذكر القاعدةَ التي كان يعيش بها: ﴿لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ﴾.",
+        plain: "A throne arrived from Saba' in the blink of an eye, and the first thing Sulayman said was: this is from the favour of my Lord, to test me — will I be grateful? Not 'my power', but 'my Lord's favour'; and the gratitude, he said, is for the grateful one's own good.",
+        plainAr: "جاء عرشٌ من سبأ في طرفة عين، وأوّلُ ما قاله سليمان إنّ ربّه أنعم عليه بذلك ليختبره: هل يشكر؟ لم ينسبه إلى قدرته، بل إلى فضل ربّه، وقال إنّ الشكر ينفع صاحبَه.",
+        links: [
+          {
+            ref: "Surah An-Naml (27:18)",
+            ar: "حَتَّىٰٓ إِذَآ أَتَوۡاْ عَلَىٰ وَادِ ٱلنَّمۡلِ قَالَتۡ نَمۡلَةٞ يَٰٓأَيُّهَا ٱلنَّمۡلُ ٱدۡخُلُواْ مَسَٰكِنَكُمۡ لَا يَحۡطِمَنَّكُمۡ سُلَيۡمَٰنُ وَجُنُودُهُۥ وَهُمۡ لَا يَشۡعُرُونَ",
+            en: "Until, when they came upon the valley of the ants, an ant said, \"O ants, enter your dwellings that you not be crushed by Solomon and his soldiers while they perceive not.\"",
+            how: "Earlier in the surah, at the ant's words, he prayed the same way: my Lord, inspire me to be grateful for Your favour.",
+            howAr: "وفي أوّل السورة، عند قول النملة، دعا بالطريقة نفسها: ﴿رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ﴾."
+          },
+          {
+            ref: "Surah Ibrahim (14:7)",
+            ar: "وَإِذۡ تَأَذَّنَ رَبُّكُمۡ لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ وَلَئِن كَفَرۡتُمۡ إِنَّ عَذَابِي لَشَدِيدٞ",
+            en: "And [remember] when your Lord proclaimed, 'If you are grateful, I will surely increase you [in favor]; but if you deny, indeed, My punishment is severe.' \"",
+            how: "Ibrahim's surah gives the rule: if you are grateful, I will surely give you more.",
+            howAr: "وسورةُ إبراهيم تذكر القاعدة: ﴿لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ﴾."
+          }
+        ],
+        ref: "Surah An-Naml (27:40), read with 27:19 and Ibrahim (14:7)",
+        refAr: "سورة النمل، الآية ٤٠، مع الآية ١٩ وسورة إبراهيم ٧",
+        strength: "quran"
       }
     ]
   },
@@ -5031,6 +5146,33 @@ const TADABBUR = {
         ref: "Surah Al-Qasas (28:78), read with 28:77 and 28:81; the two readings of 'knowledge I have': Tafsir Ibn Kathir on 28:78",
         refAr: "سورة القصص، الآية ٧٨، مع الآيتين ٧٧ و٨١؛ والقولان في معنى العلم: تفسير ابن كثير عند الآية",
         strength: "ikhtilaf"
+      },
+      {
+        n: 17,
+        ar: "قَالَ رَبِّ بِمَآ أَنۡعَمۡتَ عَلَيَّ فَلَنۡ أَكُونَ ظَهِيرٗا لِّلۡمُجۡرِمِينَ",
+        why: "He said: my Lord, because of the favour You have bestowed on me, I will never be a helper of the criminals. Musa had just struck a man who died of the blow, and prayed: my Lord, I have wronged myself, so forgive me — and He forgave him (28:16). This verse is what he did with the forgiveness: he turned it into a promise.\n\nThe promise is not 'I will never sin again', but something he could keep: never to stand on the side of wrongdoers. Gratitude for forgiveness becomes a line he will not cross.\n\nAnd the next day the test came: the same man of his people was fighting another and called on him for help again (28:18).",
+        whyAr: "﴿قَالَ رَبِّ بِمَآ أَنۡعَمۡتَ عَلَيَّ فَلَنۡ أَكُونَ ظَهِيرٗا لِّلۡمُجۡرِمِينَ﴾. كان موسى قد ضرب رجلًا فمات من الضربة، فدعا: ﴿رَبِّ إِنِّي ظَلَمۡتُ نَفۡسِي فَٱغۡفِرۡ لِي فَغَفَرَ لَهُۥٓۚ﴾. وهذه الآيةُ ما صنعه بالمغفرة: جعلها عهدًا.\n\nوالعهدُ ليس أن لا يخطئ أبدًا، بل شيءٌ يستطيع الوفاءَ به: ألّا يقف في صفّ المجرمين. فصار الشكرُ على المغفرة حدًّا لا يتجاوزه.\n\nوفي اليوم التالي جاء الامتحان: الرجلُ نفسه من قومه يقاتل آخر، ويستنصره مرّةً أخرى.",
+        plain: "Forgiven for the blow that killed a man (28:16), Musa turned the forgiveness into a promise he could keep: never to stand on the side of the criminals. Gratitude became a line he would not cross — and the next day it was tested (28:18).",
+        plainAr: "بعد أن غُفر لموسى قتلُ الرجل خطأً، جعل المغفرةَ عهدًا يستطيع الوفاءَ به: ألّا يقف أبدًا في صفّ المجرمين. فصار الشكرُ حدًّا لا يتجاوزه، وفي اليوم التالي امتُحن به.",
+        links: [
+          {
+            ref: "Surah Al-Qasas (28:16)",
+            ar: "قَالَ رَبِّ إِنِّي ظَلَمۡتُ نَفۡسِي فَٱغۡفِرۡ لِي فَغَفَرَ لَهُۥٓۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ",
+            en: "He said, \"My Lord, indeed I have wronged myself, so forgive me,\" and He forgave him. Indeed, He is the Forgiving, the Merciful.",
+            how: "The verse before is the forgiveness this answers: my Lord, I have wronged myself, so forgive me — and He forgave him.",
+            howAr: "والآيةُ التي قبلها هي المغفرةُ التي يجيب عنها: ﴿رَبِّ إِنِّي ظَلَمۡتُ نَفۡسِي فَٱغۡفِرۡ لِي فَغَفَرَ لَهُۥٓۚ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:18)",
+            ar: "فَأَصۡبَحَ فِي ٱلۡمَدِينَةِ خَآئِفٗا يَتَرَقَّبُ فَإِذَا ٱلَّذِي ٱسۡتَنصَرَهُۥ بِٱلۡأَمۡسِ يَسۡتَصۡرِخُهُۥۚ قَالَ لَهُۥ مُوسَىٰٓ إِنَّكَ لَغَوِيّٞ مُّبِينٞ",
+            en: "And he became inside the city fearful and anticipating [exposure], when suddenly the one who sought his help the previous day cried out to him [once again]. Moses said to him, \"Indeed, you are an evident, [persistent] deviator.\"",
+            how: "The next day came the test: the man who had sought his help the day before called on him again.",
+            howAr: "وفي اليوم التالي جاء الامتحان: ﴿فَإِذَا ٱلَّذِي ٱسۡتَنصَرَهُۥ بِٱلۡأَمۡسِ يَسۡتَصۡرِخُهُۥۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Qasas (28:17), read with 28:15-18",
+        refAr: "سورة القصص، الآية ١٧، مع الآيات ١٥–١٨",
+        strength: "quran"
       }
     ]
   },
@@ -6615,6 +6757,13 @@ const TADABBUR = {
             en: "[This is] a blessed Book which We have revealed to you, [O Muhammad], that they might reflect upon its verses and that those of understanding would be reminded.",
             how: "An-Nisa challenges the reader to look for contradictions. Sad says that close reading is not a test for doubters only — it is the reason the Book was sent at all.",
             howAr: "النساءُ تتحدّى القارئ أن يبحث عن الاختلاف، وسورةُ ص تقول إنّ القراءة المتأنّية ليست امتحانًا للشاكّين وحدهم، بل هي غايةُ إنزال الكتاب: ﴿لِّيَدَّبَّرُوٓاْ ءَايَٰتِهِۦ﴾."
+          },
+          {
+            ref: "Surah Fussilat (41:42)",
+            ar: "لَّا يَأۡتِيهِ ٱلۡبَٰطِلُ مِنۢ بَيۡنِ يَدَيۡهِ وَلَا مِنۡ خَلۡفِهِۦۖ تَنزِيلٞ مِّنۡ حَكِيمٍ حَمِيدٖ",
+            en: "Falsehood cannot approach it from before it or from behind it; [it is] a revelation from a [Lord who is] Wise and Praiseworthy.",
+            how: "Fussilat gives the same from the other side: falsehood cannot come at it from before it or from behind it.",
+            howAr: "وفصّلتُ تذكر الشيءَ نفسه من الجهة الأخرى: ﴿لَّا يَأۡتِيهِ ٱلۡبَٰطِلُ مِنۢ بَيۡنِ يَدَيۡهِ وَلَا مِنۡ خَلۡفِهِۦۖ تَنزِيلٞ مِّنۡ حَكِيمٍ حَمِيدٖ﴾."
           }
         ]
       },
@@ -8463,6 +8612,13 @@ const TADABBUR = {
             en: "He said, \"My Lord, indeed I have wronged myself, so forgive me,\" and He forgave him. Indeed, He is the Forgiving, the Merciful.",
             how: "Musa, after the man he struck fell dead, says the same: my Lord, I have wronged myself, so forgive me — and He forgave him.",
             howAr: "وموسى بعد أن وكز الرجلَ فمات يقول الشيءَ نفسه: ﴿رَبِّ إِنِّي ظَلَمۡتُ نَفۡسِي فَٱغۡفِرۡ لِي فَغَفَرَ لَهُۥٓۚ﴾."
+          },
+          {
+            ref: "Surah Ta-Ha (20:121)",
+            ar: "فَأَكَلَا مِنۡهَا فَبَدَتۡ لَهُمَا سَوۡءَٰتُهُمَا وَطَفِقَا يَخۡصِفَانِ عَلَيۡهِمَا مِن وَرَقِ ٱلۡجَنَّةِۚ وَعَصَىٰٓ ءَادَمُ رَبَّهُۥ فَغَوَىٰ",
+            en: "And Adam and his wife ate of it, and their private parts became apparent to them, and they began to fasten over themselves from the leaves of Paradise. And Adam disobeyed his Lord and erred.",
+            how: "Ta-Ha names the slip these words repented of: they ate from it, and Adam disobeyed his Lord.",
+            howAr: "وطه تسمّي الزلّةَ التي تابا منها بهذه الكلمات: ﴿وَعَصَىٰٓ ءَادَمُ رَبَّهُۥ فَغَوَىٰ﴾."
           }
         ],
         ref: "Surah Al-A'raf (7:23), read with 7:16, 7:20-22, Al-Baqarah (2:37) and Al-Qasas (28:16); the words Adam received: Tafsir Ibn Kathir on 2:37",
@@ -9609,6 +9765,26 @@ const TADABBUR = {
         ref: "Surah At-Tawbah (9:50), read with 9:51-52; 'the two best things': Tafsir Ibn Kathir on 9:52; 'how wonderful is the believer's affair': Sahih Muslim 2999, from Suhayb",
         refAr: "سورة التوبة، الآية ٥٠، مع الآيتين ٥١–٥٢؛ والحسنيان: تفسير ابن كثير عند الآية ٥٢. وعجبًا لأمر المؤمن: صحيح مسلم ٢٩٩٩، عن صهيب رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 18,
+        ar: "إِنَّمَا يَعۡمُرُ مَسَٰجِدَ ٱللَّهِ مَنۡ ءَامَنَ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَلَمۡ يَخۡشَ إِلَّا ٱللَّهَۖ فَعَسَىٰٓ أُوْلَٰٓئِكَ أَن يَكُونُواْ مِنَ ٱلۡمُهۡتَدِينَ",
+        why: "The mosques of Allah are maintained only by whoever believes in Allah and the Last Day, establishes the prayer, gives zakah, and fears none but Allah; it is they who may be among the rightly guided. To 'maintain' a mosque here is both to build and look after it, and to fill it with worship. The verse before had said that those who associate partners with Allah have no right to it (9:17).\n\nThe qualities listed are the builder's, not the building's: faith, prayer, zakah, and fearing only Allah.\n\n'Uthman, when people objected to his rebuilding of the Prophet's Mosque, said: I heard the Prophet ﷺ say: whoever builds a mosque — seeking Allah's face by it — Allah builds for him the like of it in Paradise (al-Bukhari 450). And Al-Jinn says whose the mosques are: the mosques belong to Allah, so do not call on anyone along with Allah (72:18).",
+        whyAr: "﴿إِنَّمَا يَعۡمُرُ مَسَٰجِدَ ٱللَّهِ مَنۡ ءَامَنَ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَلَمۡ يَخۡشَ إِلَّا ٱللَّهَۖ فَعَسَىٰٓ أُوْلَٰٓئِكَ أَن يَكُونُواْ مِنَ ٱلۡمُهۡتَدِينَ﴾. وعمارةُ المسجد هنا تشمل بناءه ورعايته، وتشمل ملأه بالعبادة. والآيةُ التي قبلها نفت أن يكون للمشركين حقٌّ فيه.\n\nوالصفاتُ المذكورة صفاتُ من يعمره، لا صفاتُ البناء: الإيمان، والصلاة، والزكاة، وألّا يخاف إلا الله.\n\nوحين أكثر الناسُ الكلامَ على عثمان في بنائه مسجدَ الرسول ﷺ قال: سمعتُ النبيّ ﷺ يقول: «مَنْ بَنَى مَسْجِدًا»، «يَبْتَغِي بِهِ وَجْهَ اللَّهِ، بَنَى اللَّهُ لَهُ مِثْلَهُ فِي الْجَنَّةِ» (البخاري ٤٥٠). والجنُّ تذكر لمن المساجد: ﴿وَأَنَّ ٱلۡمَسَٰجِدَ لِلَّهِ فَلَا تَدۡعُواْ مَعَ ٱللَّهِ أَحَدٗا﴾.",
+        plain: "Maintaining Allah's mosques means building and caring for them, and filling them with worship — and the qualities the verse lists belong to the builder: faith, prayer, zakah, and fearing none but Allah. Whoever builds a mosque seeking Allah's face, Allah builds for him its like in Paradise (al-Bukhari 450).",
+        plainAr: "عمارةُ مساجد الله بناؤها ورعايتها وملؤها بالعبادة، والصفاتُ التي تذكرها الآية صفاتُ من يعمرها: الإيمان، والصلاة، والزكاة، وألّا يخاف إلا الله. ومن بنى مسجدًا يبتغي وجهَ الله بنى الله له مثله في الجنّة (البخاري ٤٥٠).",
+        links: [
+          {
+            ref: "Surah Al-Jinn (72:18)",
+            ar: "وَأَنَّ ٱلۡمَسَٰجِدَ لِلَّهِ فَلَا تَدۡعُواْ مَعَ ٱللَّهِ أَحَدٗا",
+            en: "And [He revealed] that the masjids are for Allah, so do not invoke with Allah anyone.",
+            how: "Al-Jinn says whose the mosques are: the mosques belong to Allah, so do not call on anyone along with Allah.",
+            howAr: "والجنُّ تذكر لمن المساجد: ﴿وَأَنَّ ٱلۡمَسَٰجِدَ لِلَّهِ فَلَا تَدۡعُواْ مَعَ ٱللَّهِ أَحَدٗا﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:18), read with 9:17 and Al-Jinn (72:18); building a mosque: Sahih al-Bukhari 450, from 'Uthman ibn 'Affan",
+        refAr: "سورة التوبة، الآية ١٨، مع الآية ١٧ وسورة الجنّ ١٨؛ وبناءُ المسجد: صحيح البخاري ٤٥٠، عن عثمان بن عفّان رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -10083,6 +10259,13 @@ const TADABBUR = {
             en: "Allah has sent down the best statement: a consistent Book wherein is reiteration. The skins shiver therefrom of those who fear their Lord; then their skins and their hearts relax at the remembrance of Allah. That is the guidance of Allah by which He guides whom He wills. And one whom Allah leaves astray - for him there is no guide.",
             how: "Al-Hadid asks believers whether it is not time their hearts humbled themselves at the remembrance of Allah, and warns of hearts that hardened over time. Az-Zumar shows the opposite course: skins that shiver, then hearts that soften at the same remembrance.",
             howAr: "الحديدُ تسأل المؤمنين: ﴿أَلَمۡ يَأۡنِ لِلَّذِينَ ءَامَنُوٓاْ أَن تَخۡشَعَ قُلُوبُهُمۡ لِذِكۡرِ ٱللَّهِ﴾، وتحذّر من قلوبٍ قست مع طول الزمن. والزمرُ تُريك الطريقَ المقابل: ﴿ثُمَّ تَلِينُ جُلُودُهُمۡ وَقُلُوبُهُمۡ إِلَىٰ ذِكۡرِ ٱللَّهِۚ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:74)",
+            ar: "ثُمَّ قَسَتۡ قُلُوبُكُم مِّنۢ بَعۡدِ ذَٰلِكَ فَهِيَ كَٱلۡحِجَارَةِ أَوۡ أَشَدُّ قَسۡوَةٗۚ وَإِنَّ مِنَ ٱلۡحِجَارَةِ لَمَا يَتَفَجَّرُ مِنۡهُ ٱلۡأَنۡهَٰرُۚ وَإِنَّ مِنۡهَا لَمَا يَشَّقَّقُ فَيَخۡرُجُ مِنۡهُ ٱلۡمَآءُۚ وَإِنَّ مِنۡهَا لَمَا يَهۡبِطُ مِنۡ خَشۡيَةِ ٱللَّهِۗ وَمَا ٱللَّهُ بِغَٰفِلٍ عَمَّا تَعۡمَلُونَ",
+            en: "Then your hearts became hardened after that, being like stones or even harder. For indeed, there are stones from which rivers burst forth, and there are some of them that split open and water comes out, and there are some of them that fall down for fear of Allah. And Allah is not unaware of what you do.",
+            how: "Al-Baqarah shows hearts that hardened even after a miracle: like stones, or even harder.",
+            howAr: "والبقرةُ تُريك قلوبًا قست حتى بعد المعجزة: ﴿ثُمَّ قَسَتۡ قُلُوبُكُم مِّنۢ بَعۡدِ ذَٰلِكَ فَهِيَ كَٱلۡحِجَارَةِ أَوۡ أَشَدُّ قَسۡوَةٗۚ﴾."
           }
         ],
         ref: "Surah Al-Hadid (57:16), read with 57:17 · Ibn Mas'ud's report: Sahih Muslim, Book of Tafsir",
@@ -12197,6 +12380,26 @@ const TADABBUR = {
         ref: "Surah Hud (11:87), read with 11:84-85, 11:88 and Al-'Ankabut (29:45); said in mockery: Ibn Abbas and others, in Tafsir Ibn Kathir on 11:87",
         refAr: "سورة هود، الآية ٨٧، مع الآيات ٨٤–٨٥ و٨٨ وسورة العنكبوت ٤٥؛ وأنّه قيل استهزاءً: ابن عبّاس وغيره، في تفسير ابن كثير عند الآية",
         strength: "tafsir"
+      },
+      {
+        n: 123,
+        ar: "وَلِلَّهِ غَيۡبُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَإِلَيۡهِ يُرۡجَعُ ٱلۡأَمۡرُ كُلُّهُۥ فَٱعۡبُدۡهُ وَتَوَكَّلۡ عَلَيۡهِۚ وَمَا رَبُّكَ بِغَٰفِلٍ عَمَّا تَعۡمَلُونَ",
+        why: "To Allah belongs the unseen of the heavens and the earth, and to Him the whole matter returns; so worship Him and rely on Him — your Lord is not unaware of what you do. The last verse of Surah Hud, after seven prophets' stories, closes with two commands: worship Him, and rely on Him.\n\nThe same pair is the heart of Al-Fatihah: You alone we worship, and You alone we ask for help (1:5). Worship is what you owe; reliance is what you lean on. And the reason for both is in the verse: the unseen is His, and every matter returns to Him.\n\nAnd the last words answer the worry that effort goes unseen: your Lord is not unaware of what you do.",
+        whyAr: "﴿وَلِلَّهِ غَيۡبُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَإِلَيۡهِ يُرۡجَعُ ٱلۡأَمۡرُ كُلُّهُۥ فَٱعۡبُدۡهُ وَتَوَكَّلۡ عَلَيۡهِۚ وَمَا رَبُّكَ بِغَٰفِلٍ عَمَّا تَعۡمَلُونَ﴾. فآخرُ آيةٍ في سورة هود، بعد قصص سبعة أنبياء، تُختم بأمرين: ﴿فَٱعۡبُدۡهُ وَتَوَكَّلۡ عَلَيۡهِۚ﴾.\n\nوالزوجُ نفسه هو قلبُ الفاتحة: ﴿إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ﴾. فالعبادةُ ما عليك، والتوكّلُ ما تستند إليه. وسببُ الاثنين في الآية نفسها: الغيبُ لله، وكلُّ أمرٍ يرجع إليه.\n\nوالكلماتُ الأخيرة تُجيب عن خوف أن يضيع الجهدُ دون أن يراه أحد: ﴿وَمَا رَبُّكَ بِغَٰفِلٍ عَمَّا تَعۡمَلُونَ﴾.",
+        plain: "Surah Hud ends, after seven prophets' stories, with two commands: worship Him, and rely on Him — the same pair as 'You alone we worship, and You alone we ask for help' (1:5). The reason is in the verse: the unseen is His, every matter returns to Him, and He is not unaware of what you do.",
+        plainAr: "تُختم سورةُ هود، بعد قصص سبعة أنبياء، بأمرين: العبادة والتوكّل، وهما الزوجُ نفسه الذي في الفاتحة. والسببُ في الآية: الغيبُ لله، وكلُّ أمرٍ يرجع إليه، وهو لا يغفل عن عملك.",
+        links: [
+          {
+            ref: "Surah Al-Fatihah (1:5)",
+            ar: "إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ",
+            en: "It is You we worship and You we ask for help.",
+            how: "Al-Fatihah holds the same pair at its heart: You alone we worship, and You alone we ask for help.",
+            howAr: "والفاتحةُ تحمل الزوجَ نفسه في قلبها: ﴿إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ﴾."
+          }
+        ],
+        ref: "Surah Hud (11:123), read with Al-Fatihah (1:5)",
+        refAr: "سورة هود، الآية ١٢٣، مع سورة الفاتحة ٥",
+        strength: "quran"
       }
     ]
   },
@@ -14364,6 +14567,33 @@ const TADABBUR = {
         ref: "Surah Fussilat (41:53), read with Adh-Dhariyat (51:20-21); the early reading: Tafsir at-Tabari on 41:53",
         refAr: "سورة فصّلت، الآية ٥٣، مع سورة الذاريات ٢٠–٢١؛ وقولُ المفسّرين الأوائل: تفسير الطبري عند الآية",
         strength: "tafsir"
+      },
+      {
+        n: 42,
+        ar: "لَّا يَأۡتِيهِ ٱلۡبَٰطِلُ مِنۢ بَيۡنِ يَدَيۡهِ وَلَا مِنۡ خَلۡفِهِۦۖ تَنزِيلٞ مِّنۡ حَكِيمٍ حَمِيدٖ",
+        why: "Falsehood cannot come at it from before it or from behind it — a revelation from One who is Wise, Praiseworthy. The verse before says: those who disbelieve in the Reminder when it came to them… and it is a mighty Book (41:41). Then it says why: no falsehood can reach it from any side.\n\nAl-Hijr gives the promise behind it: it is We who sent down the Reminder, and We are its Guardians (15:9). And An-Nisa' gives the test anyone can apply: had it been from other than Allah, they would have found much contradiction in it (4:82).\n\nAnd the source is named in two of His names: Wise in what He says, Praiseworthy in Himself.",
+        whyAr: "﴿لَّا يَأۡتِيهِ ٱلۡبَٰطِلُ مِنۢ بَيۡنِ يَدَيۡهِ وَلَا مِنۡ خَلۡفِهِۦۖ تَنزِيلٞ مِّنۡ حَكِيمٍ حَمِيدٖ﴾. والآيةُ التي قبلها تقول: ﴿إِنَّ ٱلَّذِينَ كَفَرُواْ بِٱلذِّكۡرِ لَمَّا جَآءَهُمۡۖ وَإِنَّهُۥ لَكِتَٰبٌ عَزِيزٞ﴾. ثم تذكر السبب: لا يصل إليه باطلٌ من أيّ جهة.\n\nوالحجرُ تذكر الوعدَ الذي وراء ذلك: ﴿إِنَّا نَحۡنُ نَزَّلۡنَا ٱلذِّكۡرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ﴾. والنساءُ تذكر الاختبارَ الذي يستطيعه كلُّ أحد: ﴿وَلَوۡ كَانَ مِنۡ عِندِ غَيۡرِ ٱللَّهِ لَوَجَدُواْ فِيهِ ٱخۡتِلَٰفٗا كَثِيرٗا﴾.\n\nوالمصدرُ مذكورٌ باسمين من أسمائه: حكيمٌ فيما يقول، وحميدٌ في ذاته.",
+        plain: "No falsehood can reach the Quran from any side — from before it or behind it. Al-Hijr gives the promise behind that (15:9: We are its Guardians), and An-Nisa' the test anyone can apply: had it been from other than Allah, there would be much contradiction in it (4:82).",
+        plainAr: "لا يصل إلى القرآن باطلٌ من أيّ جهة. والحجرُ تذكر الوعدَ الذي وراء ذلك: أنّ الله حافظه، والنساءُ تذكر الاختبارَ الذي يستطيعه كلُّ أحد: لو كان من غير الله لكثر فيه الاختلاف.",
+        links: [
+          {
+            ref: "Surah Al-Hijr (15:9)",
+            ar: "إِنَّا نَحۡنُ نَزَّلۡنَا ٱلذِّكۡرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ",
+            en: "Indeed, it is We who sent down the Qur'an and indeed, We will be its guardian.",
+            how: "Al-Hijr gives the promise behind it: it is We who sent down the Reminder, and We are its Guardians.",
+            howAr: "والحجرُ تذكر الوعدَ الذي وراءه: ﴿إِنَّا نَحۡنُ نَزَّلۡنَا ٱلذِّكۡرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:82)",
+            ar: "أَفَلَا يَتَدَبَّرُونَ ٱلۡقُرۡءَانَۚ وَلَوۡ كَانَ مِنۡ عِندِ غَيۡرِ ٱللَّهِ لَوَجَدُواْ فِيهِ ٱخۡتِلَٰفٗا كَثِيرٗا",
+            en: "Then do they not reflect upon the Qur'an? If it had been from [any] other than Allah, they would have found within it much contradiction.",
+            how: "An-Nisa' gives the test anyone can apply: had it been from other than Allah, they would have found much contradiction in it.",
+            howAr: "والنساءُ تذكر الاختبارَ الذي يستطيعه كلُّ أحد: ﴿وَلَوۡ كَانَ مِنۡ عِندِ غَيۡرِ ٱللَّهِ لَوَجَدُواْ فِيهِ ٱخۡتِلَٰفٗا كَثِيرٗا﴾."
+          }
+        ],
+        ref: "Surah Fussilat (41:42), read with 41:41, Al-Hijr (15:9) and An-Nisa' (4:82)",
+        refAr: "سورة فصّلت، الآية ٤٢، مع الآية ٤١ وسورة الحجر ٩ وسورة النساء ٨٢",
+        strength: "quran"
       }
     ]
   },
@@ -15647,6 +15877,13 @@ const TADABBUR = {
             en: "They made for him what he willed of elevated chambers, statues, bowls like reservoirs, and stationary kettles. [We said], \"Work, O family of David, in gratitude.\" And few of My servants are grateful.",
             how: "Ibrahim promises increase to the grateful; Saba says how few they are, and that gratitude is something you do: 'work, family of Dawud, in gratitude'.",
             howAr: "إبراهيمُ تعد الشاكرين بالزيادة، وسبأٌ تقول كم هم قليل، وإنّ الشكرَ عملٌ يُعمل: ﴿ٱعۡمَلُوٓاْ ءَالَ دَاوُۥدَ شُكۡرٗاۚ﴾."
+          },
+          {
+            ref: "Surah An-Naml (27:40)",
+            ar: "قَالَ ٱلَّذِي عِندَهُۥ عِلۡمٞ مِّنَ ٱلۡكِتَٰبِ أَنَا۠ ءَاتِيكَ بِهِۦ قَبۡلَ أَن يَرۡتَدَّ إِلَيۡكَ طَرۡفُكَۚ فَلَمَّا رَءَاهُ مُسۡتَقِرًّا عِندَهُۥ قَالَ هَٰذَا مِن فَضۡلِ رَبِّي لِيَبۡلُوَنِيٓ ءَأَشۡكُرُ أَمۡ أَكۡفُرُۖ وَمَن شَكَرَ فَإِنَّمَا يَشۡكُرُ لِنَفۡسِهِۦۖ وَمَن كَفَرَ فَإِنَّ رَبِّي غَنِيّٞ كَرِيمٞ",
+            en: "Said one who had knowledge from the Scripture, \"I will bring it to you before your glance returns to you.\" And when [Solomon] saw it placed before him, he said, \"This is from the favor of my Lord to test me whether I will be grateful or ungrateful. And whoever is grateful - his gratitude is only for [the benefit of] himself. And whoever is ungrateful - then indeed, my Lord is Free of need and Generous.\"",
+            how: "An-Naml shows a king living by this rule: this is from the favour of my Lord, to test me whether I will be grateful.",
+            howAr: "والنملُ تُريك ملكًا يعيش بهذه القاعدة: ﴿هَٰذَا مِن فَضۡلِ رَبِّي لِيَبۡلُوَنِيٓ ءَأَشۡكُرُ أَمۡ أَكۡفُرُۖ﴾."
           }
         ],
         ref: "Surah Ibrahim (14:7) · Al-Mufradat, Ar-Raghib al-Isfahani, entry a-dh-n",

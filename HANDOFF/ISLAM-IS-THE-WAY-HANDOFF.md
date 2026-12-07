@@ -8266,6 +8266,14 @@ the home count 578 → 666, runs counted in full):**
     qscan catches common Quran phrases in plain Arabic summaries every
     time ('ما بين السماء والأرض', 'صرف الله قلوبهم', 'أفلا يعلم من خلق') —
     describe the meaning instead of echoing the verse's wording.
+24. 9:18, 11:123, 2:74, 20:121, 18:104, 27:40, 28:17, 41:42 (all already
+    pointed at; Monday fill 7 December 2026; al-Bukhari 450, 4728. 18:104
+    is ikhtilaf: Sa'd said the Jews and Christians, 'Ali included the
+    Haruriyyah, Ibn Kathir holds it general. Return links added in 57:16,
+    14:7, 4:82, 7:23). Home 770.
+    Trap: a link to an EXPLAINED verse that is not one of the inbound
+    sources needs a RETURNS line too — check-counts reports it as ONE-WAY,
+    under a generic 'number no longer matches' footer.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
