@@ -8306,6 +8306,11 @@ the home count 578 → 666, runs counted in full):**
     pointed at; Monday fill 7 December 2026; Quran only — 3:181 uses the
     measured fact that only it and 58:1 open with 'Allah has heard').
     Home 834.
+33. 25:2, 7:187, 34:3, 32:5, 72:20, 76:25, 96:9, 89:6 (all already
+    pointed at; Monday fill 7 December 2026; Muslim 2797 — Abu Jahl,
+    cited by number, not quoted). 32:5 is read with 22:47 and 70:4 from the
+    Quran alone; an Ibn Abbas remark on the two days was left out because
+    its place in Ibn Kathir was not checked. Home 842.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

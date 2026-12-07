@@ -4959,6 +4959,33 @@ const TADABBUR = {
         ref: "Surah Al-Furqan (25:71), read with 25:68-70; repentance accepted: Tafsir Ibn Kathir on 25:71; Allah's joy at repentance: Sahih al-Bukhari 6309, from Anas",
         refAr: "سورة الفرقان، الآية ٧١، مع الآيات ٦٨–٧٠؛ وقبولُ التوبة: تفسير ابن كثير عند الآية. وفرحُ الله بالتوبة: صحيح البخاري ٦٣٠٩، عن أنس رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 2,
+        ar: "ٱلَّذِي لَهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَلَمۡ يَتَّخِذۡ وَلَدٗا وَلَمۡ يَكُن لَّهُۥ شَرِيكٞ فِي ٱلۡمُلۡكِ وَخَلَقَ كُلَّ شَيۡءٖ فَقَدَّرَهُۥ تَقۡدِيرٗا",
+        why: "He to whom belongs the dominion of the heavens and the earth, who has not taken a son, and has no partner in the dominion, and who created everything and determined it with precise measure. Four statements describe the One who sent down the Criterion (25:1).\n\nThe last is the widest: everything created, and everything measured. Al-Qamar says it in five words: indeed, We created everything with measure (54:49).\n\nAnd the next verse shows the contrast: yet they took besides Him gods that create nothing and are themselves created (25:3).",
+        whyAr: "﴿ٱلَّذِي لَهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَلَمۡ يَتَّخِذۡ وَلَدٗا وَلَمۡ يَكُن لَّهُۥ شَرِيكٞ فِي ٱلۡمُلۡكِ وَخَلَقَ كُلَّ شَيۡءٖ فَقَدَّرَهُۥ تَقۡدِيرٗا﴾. أربعُ صفاتٍ تصف مُنزِّلَ الكتاب الفارق بين الحقّ والباطل.\n\nوآخرُها أوسعُها: كلُّ شيءٍ مخلوق، وكلُّ شيءٍ مقدَّر. والقمرُ تقول ذلك في ثلاث كلمات: ﴿إِنَّا كُلَّ شَيۡءٍ خَلَقۡنَٰهُ بِقَدَرٖ﴾.\n\nوالآيةُ التالية تُريك المقابلة: ﴿وَٱتَّخَذُواْ مِن دُونِهِۦٓ ءَالِهَةٗ لَّا يَخۡلُقُونَ شَيۡـٔٗا وَهُمۡ يُخۡلَقُونَ﴾.",
+        plain: "Four statements about the One who sent down the Criterion (25:1): His is the dominion; He has no son; He has no partner; He created everything and measured it precisely — as Al-Qamar says, everything with measure (54:49). Yet people took gods who create nothing and are themselves created (25:3).",
+        plainAr: "أربعُ صفاتٍ لمن أنزل الفرقان: له الملك، ولا ولدَ له، ولا شريكَ له، وكلُّ مخلوقٍ عنده بمقدارٍ دقيق، كما تقول القمر. ومع ذلك اتّخذ الناسُ آلهةً عاجزةً عن الخلق، وهي نفسُها مخلوقة.",
+        links: [
+          {
+            ref: "Surah Al-Qamar (54:49)",
+            ar: "إِنَّا كُلَّ شَيۡءٍ خَلَقۡنَٰهُ بِقَدَرٖ",
+            en: "Indeed, all things We created with predestination.",
+            how: "Al-Qamar says it in five words: indeed, We created everything with measure.",
+            howAr: "والقمرُ تقول ذلك بإيجاز: ﴿إِنَّا كُلَّ شَيۡءٍ خَلَقۡنَٰهُ بِقَدَرٖ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:3)",
+            ar: "وَٱتَّخَذُواْ مِن دُونِهِۦٓ ءَالِهَةٗ لَّا يَخۡلُقُونَ شَيۡـٔٗا وَهُمۡ يُخۡلَقُونَ وَلَا يَمۡلِكُونَ لِأَنفُسِهِمۡ ضَرّٗا وَلَا نَفۡعٗا وَلَا يَمۡلِكُونَ مَوۡتٗا وَلَا حَيَوٰةٗ وَلَا نُشُورٗا",
+            en: "But they have taken besides Him gods which create nothing, while they are created, and possess not for themselves any harm or benefit and possess not [power to cause] death or life or resurrection.",
+            how: "The next verse shows the contrast: gods that create nothing and are themselves created.",
+            howAr: "والآيةُ التالية تُريك المقابلة: ﴿لَّا يَخۡلُقُونَ شَيۡـٔٗا وَهُمۡ يُخۡلَقُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Furqan (25:2), read with 25:1-3 and Al-Qamar (54:49)",
+        refAr: "سورة الفرقان، الآية ٢، مع الآيات ١–٣ وسورة القمر ٤٩",
+        strength: "quran"
       }
     ]
   },
@@ -9700,6 +9727,33 @@ const TADABBUR = {
         ref: "Surah Al-A'raf (7:202), read with 7:201",
         refAr: "سورة الأعراف، الآية ٢٠٢، مع الآية ٢٠١",
         strength: "quran"
+      },
+      {
+        n: 187,
+        ar: "يَسۡـَٔلُونَكَ عَنِ ٱلسَّاعَةِ أَيَّانَ مُرۡسَىٰهَاۖ قُلۡ إِنَّمَا عِلۡمُهَا عِندَ رَبِّيۖ لَا يُجَلِّيهَا لِوَقۡتِهَآ إِلَّا هُوَۚ ثَقُلَتۡ فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ لَا تَأۡتِيكُمۡ إِلَّا بَغۡتَةٗۗ يَسۡـَٔلُونَكَ كَأَنَّكَ حَفِيٌّ عَنۡهَاۖ قُلۡ إِنَّمَا عِلۡمُهَا عِندَ ٱللَّهِ وَلَٰكِنَّ أَكۡثَرَ ٱلنَّاسِ لَا يَعۡلَمُونَ",
+        why: "They ask you about the Hour: when is its arrival? Say: its knowledge is only with my Lord; none will reveal it at its time except Him. It weighs heavily on the heavens and the earth; it will not come to you except suddenly. They ask you as if you knew all about it. Say: its knowledge is only with Allah, but most people do not know.\n\nThe answer is given twice in one verse: only Allah knows. Even the Prophet ﷺ did not know its time. Luqman lists it first among the things whose knowledge is with Allah alone (31:34).\n\nAnd the next verse says the Prophet ﷺ had no power even over his own benefit or harm, except as Allah willed; had he known the unseen, he would have gathered much good (7:188).",
+        whyAr: "﴿يَسۡـَٔلُونَكَ عَنِ ٱلسَّاعَةِ أَيَّانَ مُرۡسَىٰهَاۖ قُلۡ إِنَّمَا عِلۡمُهَا عِندَ رَبِّيۖ لَا يُجَلِّيهَا لِوَقۡتِهَآ إِلَّا هُوَۚ ثَقُلَتۡ فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ لَا تَأۡتِيكُمۡ إِلَّا بَغۡتَةٗۗ يَسۡـَٔلُونَكَ كَأَنَّكَ حَفِيٌّ عَنۡهَاۖ قُلۡ إِنَّمَا عِلۡمُهَا عِندَ ٱللَّهِ وَلَٰكِنَّ أَكۡثَرَ ٱلنَّاسِ لَا يَعۡلَمُونَ﴾.\n\nفالجوابُ تكرّر مرّتين في آيةٍ واحدة: لا يعرف موعدَها سوى ربّك. فحتى النبيّ ﷺ لم يكن يعلم وقتها. ولقمانُ تذكرها أوّلًا في الخمس التي اختصّ الله بعلمها: ﴿إِنَّ ٱللَّهَ عِندَهُۥ عِلۡمُ ٱلسَّاعَةِ﴾.\n\nوالآيةُ التالية تقول إنّ النبيّ ﷺ لم يكن يقدر أن يجلب لنفسه خيرًا أو يدفع عنها أذًى إلا بمشيئة ربّه، ولو كان يعلم الغيبَ لاستكثر من الخير.",
+        plain: "The answer is given twice in one verse: only Allah knows when the Hour will come — not even the Prophet ﷺ knew. Luqman lists it first among the things Allah alone knows (31:34), and the next verse says the Prophet ﷺ did not know the unseen (7:188).",
+        plainAr: "الجوابُ تكرّر مرّتين في آيةٍ واحدة: لا يعلم وقتَ الساعة إلا الله، ولا النبيّ ﷺ نفسه. ولقمانُ تذكرها أوّلًا في الخمس التي اختصّ الله بعلمها، والآيةُ التالية تقول إنّ النبيّ ﷺ لم يكن يعلم الغيب.",
+        links: [
+          {
+            ref: "Surah Luqman (31:34)",
+            ar: "إِنَّ ٱللَّهَ عِندَهُۥ عِلۡمُ ٱلسَّاعَةِ وَيُنَزِّلُ ٱلۡغَيۡثَ وَيَعۡلَمُ مَا فِي ٱلۡأَرۡحَامِۖ وَمَا تَدۡرِي نَفۡسٞ مَّاذَا تَكۡسِبُ غَدٗاۖ وَمَا تَدۡرِي نَفۡسُۢ بِأَيِّ أَرۡضٖ تَمُوتُۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرُۢ",
+            en: "Indeed, Allah [alone] has knowledge of the Hour and sends down the rain and knows what is in the wombs. And no soul perceives what it will earn tomorrow, and no soul perceives in what land it will die. Indeed, Allah is Knowing and Acquainted.",
+            how: "Luqman lists it first among the things whose knowledge is with Allah alone: with Allah is the knowledge of the Hour.",
+            howAr: "ولقمانُ تذكرها أوّلًا: ﴿إِنَّ ٱللَّهَ عِندَهُۥ عِلۡمُ ٱلسَّاعَةِ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:188)",
+            ar: "قُل لَّآ أَمۡلِكُ لِنَفۡسِي نَفۡعٗا وَلَا ضَرًّا إِلَّا مَا شَآءَ ٱللَّهُۚ وَلَوۡ كُنتُ أَعۡلَمُ ٱلۡغَيۡبَ لَٱسۡتَكۡثَرۡتُ مِنَ ٱلۡخَيۡرِ وَمَا مَسَّنِيَ ٱلسُّوٓءُۚ إِنۡ أَنَا۠ إِلَّا نَذِيرٞ وَبَشِيرٞ لِّقَوۡمٖ يُؤۡمِنُونَ",
+            en: "Say, \"I hold not for myself [the power of] benefit or harm, except what Allah has willed. And if I knew the unseen, I could have acquired much wealth, and no harm would have touched me. I am not except a warner and a bringer of good tidings to a people who believe.\"",
+            how: "The next verse: had I known the unseen, I would have gathered much good.",
+            howAr: "والآيةُ التالية: ﴿وَلَوۡ كُنتُ أَعۡلَمُ ٱلۡغَيۡبَ لَٱسۡتَكۡثَرۡتُ مِنَ ٱلۡخَيۡرِ﴾."
+          }
+        ],
+        ref: "Surah Al-A'raf (7:187), read with 7:188 and Luqman (31:34)",
+        refAr: "سورة الأعراف، الآية ١٨٧، مع الآية ١٨٨ وسورة لقمان ٣٤",
+        strength: "quran"
       }
     ]
   },
@@ -14327,6 +14381,33 @@ const TADABBUR = {
         ],
         ref: "Surah As-Sajdah (32:15)",
         strength: "quran"
+      },
+      {
+        n: 5,
+        ar: "يُدَبِّرُ ٱلۡأَمۡرَ مِنَ ٱلسَّمَآءِ إِلَى ٱلۡأَرۡضِ ثُمَّ يَعۡرُجُ إِلَيۡهِ فِي يَوۡمٖ كَانَ مِقۡدَارُهُۥٓ أَلۡفَ سَنَةٖ مِّمَّا تَعُدُّونَ",
+        why: "He arranges the affair from the heaven to the earth; then it ascends to Him in a day whose measure is a thousand years of what you count. The verse describes Allah's command coming down and the affair rising back to Him.\n\nAl-Hajj uses the same measure: a day with your Lord is like a thousand years of what you count (22:47). And Al-Ma'arij gives another measure for another ascent: the angels and the Spirit ascend to Him in a day whose measure is fifty thousand years (70:4).\n\nThe lesson the verses share: time with Allah is not measured as people measure it, so His delay is not forgetfulness.",
+        whyAr: "﴿يُدَبِّرُ ٱلۡأَمۡرَ مِنَ ٱلسَّمَآءِ إِلَى ٱلۡأَرۡضِ ثُمَّ يَعۡرُجُ إِلَيۡهِ فِي يَوۡمٖ كَانَ مِقۡدَارُهُۥٓ أَلۡفَ سَنَةٖ مِّمَّا تَعُدُّونَ﴾. فالآيةُ تصف أمرَ الله ينزل، ثم يصعد إليه.\n\nوالحجُّ تذكر المقدارَ نفسه: ﴿وَإِنَّ يَوۡمًا عِندَ رَبِّكَ كَأَلۡفِ سَنَةٖ مِّمَّا تَعُدُّونَ﴾. والمعارجُ تذكر مقدارًا آخر لعروجٍ آخر: ﴿تَعۡرُجُ ٱلۡمَلَٰٓئِكَةُ وَٱلرُّوحُ إِلَيۡهِ فِي يَوۡمٖ كَانَ مِقۡدَارُهُۥ خَمۡسِينَ أَلۡفَ سَنَةٖ﴾.\n\nوالدرسُ الذي تشترك فيه الآيات: الزمنُ عند الله لا يُقاس كما يقيسه الناس، فتأخيرُه ليس نسيانًا.",
+        plain: "Allah's command comes down and the affair rises back to Him in a day like a thousand years of your counting — the same measure as Al-Hajj (22:47); Al-Ma'arij gives fifty thousand years for another ascent (70:4). Time with Allah is not measured as people measure it, so His delay is not forgetfulness.",
+        plainAr: "ينزل أمرُ الله ثم يرتفع إليه في مدّةٍ تعدل عشرةَ قرون من حساب البشر، وهو المقدارُ نفسه في سورة الحجّ، والمعارجُ تذكر مقدارًا أطول بكثير لعروجٍ آخر. فالزمنُ عند الله لا يُقاس كما يقيسه الناس، وتأخيرُه ليس نسيانًا.",
+        links: [
+          {
+            ref: "Surah Al-Ma'arij (70:4)",
+            ar: "تَعۡرُجُ ٱلۡمَلَٰٓئِكَةُ وَٱلرُّوحُ إِلَيۡهِ فِي يَوۡمٖ كَانَ مِقۡدَارُهُۥ خَمۡسِينَ أَلۡفَ سَنَةٖ",
+            en: "The angels and the Spirit will ascend to Him during a Day the extent of which is fifty thousand years.",
+            how: "Al-Ma'arij gives another measure for another ascent: a day whose measure is fifty thousand years.",
+            howAr: "والمعارجُ تذكر مقدارًا آخر لعروجٍ آخر: ﴿فِي يَوۡمٖ كَانَ مِقۡدَارُهُۥ خَمۡسِينَ أَلۡفَ سَنَةٖ﴾."
+          },
+          {
+            ref: "Surah As-Sajdah (32:4)",
+            ar: "ٱللَّهُ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَا فِي سِتَّةِ أَيَّامٖ ثُمَّ ٱسۡتَوَىٰ عَلَى ٱلۡعَرۡشِۖ مَا لَكُم مِّن دُونِهِۦ مِن وَلِيّٖ وَلَا شَفِيعٍۚ أَفَلَا تَتَذَكَّرُونَ",
+            en: "It is Allah who created the heavens and the earth and whatever is between them in six days; then He established Himself above the Throne. You have not besides Him any protector or any intercessor; so will you not be reminded?",
+            how: "The verse before names who arranges the affair: Allah, who created the heavens and the earth in six days, then rose over the Throne.",
+            howAr: "والآيةُ التي قبلها تذكر من يدبّر الأمر: ﴿ٱللَّهُ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَا فِي سِتَّةِ أَيَّامٖ ثُمَّ ٱسۡتَوَىٰ عَلَى ٱلۡعَرۡشِۖ﴾."
+          }
+        ],
+        ref: "Surah As-Sajdah (32:5), read with Al-Hajj (22:47) and Al-Ma'arij (70:4)",
+        refAr: "سورة السجدة، الآية ٥، مع سورة الحجّ ٤٧ وسورة المعارج ٤",
+        strength: "quran"
       }
     ]
   },
@@ -14718,6 +14799,33 @@ const TADABBUR = {
           }
         ],
         ref: "Surah Saba (34:46)",
+        strength: "quran"
+      },
+      {
+        n: 3,
+        ar: "وَقَالَ ٱلَّذِينَ كَفَرُواْ لَا تَأۡتِينَا ٱلسَّاعَةُۖ قُلۡ بَلَىٰ وَرَبِّي لَتَأۡتِيَنَّكُمۡ عَٰلِمِ ٱلۡغَيۡبِۖ لَا يَعۡزُبُ عَنۡهُ مِثۡقَالُ ذَرَّةٖ فِي ٱلسَّمَٰوَٰتِ وَلَا فِي ٱلۡأَرۡضِ وَلَآ أَصۡغَرُ مِن ذَٰلِكَ وَلَآ أَكۡبَرُ إِلَّا فِي كِتَٰبٖ مُّبِينٖ",
+        why: "Those who disbelieve say: the Hour will not come to us. Say: yes, by my Lord, it will surely come to you — the Knower of the unseen. Not an atom's weight escapes Him in the heavens or the earth, nor anything smaller than that or greater, except that it is in a clear record.\n\nThe answer to 'it will not come' is an oath, then a reason: the One who will bring the Hour knows every atom. The doubt of the deniers was often about scattered bodies; the answer is that nothing scattered is lost to Him.\n\nAl-An'am says the same of His knowledge: not a leaf falls but He knows it (6:59). And the next verse gives the purpose: that He may reward those who believe and do righteous deeds (34:4).",
+        whyAr: "﴿وَقَالَ ٱلَّذِينَ كَفَرُواْ لَا تَأۡتِينَا ٱلسَّاعَةُۖ قُلۡ بَلَىٰ وَرَبِّي لَتَأۡتِيَنَّكُمۡ عَٰلِمِ ٱلۡغَيۡبِۖ لَا يَعۡزُبُ عَنۡهُ مِثۡقَالُ ذَرَّةٖ فِي ٱلسَّمَٰوَٰتِ وَلَا فِي ٱلۡأَرۡضِ وَلَآ أَصۡغَرُ مِن ذَٰلِكَ وَلَآ أَكۡبَرُ إِلَّا فِي كِتَٰبٖ مُّبِينٖ﴾.\n\nفالجوابُ عن إنكارهم قسَمٌ ثم سبب: الذي يأتي بالساعة يعلم كلَّ ذرّة. وكان شكُّ المنكرين كثيرًا في الأجساد المتفرّقة، والجوابُ أنّ شيئًا ممّا تفرّق لا يضيع عنه.\n\nوالأنعامُ تقول ذلك عن علمه: ﴿وَمَا تَسۡقُطُ مِن وَرَقَةٍ إِلَّا يَعۡلَمُهَا﴾. والآيةُ التالية تذكر الغاية: ﴿لِّيَجۡزِيَ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِۚ﴾.",
+        plain: "The answer to 'the Hour will not come' is an oath, then a reason: the One who brings it knows every atom in the heavens and the earth. The deniers doubted that scattered bodies could return; nothing scattered is lost to Him — not a leaf falls but He knows it (6:59).",
+        plainAr: "جوابُ من أنكر الساعة قسَمٌ ثم سبب: الذي يأتي بها يعلم كلَّ ذرّة في الكون. وكان المنكرون يشكّون في عودة الأجساد المتفرّقة، وشيءٌ ممّا تفرّق لا يضيع عنه، كما تقول الأنعام عن الورقة الساقطة.",
+        links: [
+          {
+            ref: "Surah Al-An'am (6:59)",
+            ar: "۞ وَعِندَهُۥ مَفَاتِحُ ٱلۡغَيۡبِ لَا يَعۡلَمُهَآ إِلَّا هُوَۚ وَيَعۡلَمُ مَا فِي ٱلۡبَرِّ وَٱلۡبَحۡرِۚ وَمَا تَسۡقُطُ مِن وَرَقَةٍ إِلَّا يَعۡلَمُهَا وَلَا حَبَّةٖ فِي ظُلُمَٰتِ ٱلۡأَرۡضِ وَلَا رَطۡبٖ وَلَا يَابِسٍ إِلَّا فِي كِتَٰبٖ مُّبِينٖ",
+            en: "And with Him are the keys of the unseen; none knows them except Him. And He knows what is on the land and in the sea. Not a leaf falls but that He knows it. And no grain is there within the darknesses of the earth and no moist or dry [thing] but that it is [written] in a clear record.",
+            how: "Al-An'am says the same of His knowledge: not a leaf falls but He knows it.",
+            howAr: "والأنعامُ تقول ذلك عن علمه: ﴿وَمَا تَسۡقُطُ مِن وَرَقَةٍ إِلَّا يَعۡلَمُهَا﴾."
+          },
+          {
+            ref: "Surah Saba (34:4)",
+            ar: "لِّيَجۡزِيَ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِۚ أُوْلَٰٓئِكَ لَهُم مَّغۡفِرَةٞ وَرِزۡقٞ كَرِيمٞ",
+            en: "That He may reward those who believe and do righteous deeds. Those will have forgiveness and noble provision.",
+            how: "The next verse gives the purpose: that He may reward those who believe and do righteous deeds.",
+            howAr: "والآيةُ التالية تذكر الغاية: ﴿لِّيَجۡزِيَ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِۚ﴾."
+          }
+        ],
+        ref: "Surah Saba' (34:3), read with 34:4 and Al-An'am (6:59)",
+        refAr: "سورة سبأ، الآية ٣، مع الآية ٤ وسورة الأنعام ٥٩",
         strength: "quran"
       }
     ]
@@ -18674,6 +18782,33 @@ const TADABBUR = {
             howAr: "والنورُ تصف تلك المساجد: ﴿فِي بُيُوتٍ أَذِنَ ٱللَّهُ أَن تُرۡفَعَ وَيُذۡكَرَ فِيهَا ٱسۡمُهُۥ﴾."
           }
         ]
+      },
+      {
+        n: 20,
+        ar: "قُلۡ إِنَّمَآ أَدۡعُواْ رَبِّي وَلَآ أُشۡرِكُ بِهِۦٓ أَحَدٗا",
+        why: "Say: I only call upon my Lord, and I do not associate anyone with Him. It comes after the verse that says the mosques are for Allah, so do not call upon anyone along with Allah (72:18), and the scene of the Prophet ﷺ standing to call on Him while the jinn crowded around him (72:19).\n\nThe Prophet ﷺ is told to say plainly what he does: he calls on Allah alone. The next verses add what he cannot do: I do not possess for you any harm or guidance (72:21).\n\nSo the one who called people to pray to Allah alone did not claim any share of that for himself.",
+        whyAr: "﴿قُلۡ إِنَّمَآ أَدۡعُواْ رَبِّي وَلَآ أُشۡرِكُ بِهِۦٓ أَحَدٗا﴾. وتأتي بعد الآية: ﴿وَأَنَّ ٱلۡمَسَٰجِدَ لِلَّهِ فَلَا تَدۡعُواْ مَعَ ٱللَّهِ أَحَدٗا﴾، وبعد مشهد النبيّ ﷺ قائمًا يدعو ربَّه والجنُّ يتزاحمون حوله.\n\nفالنبيّ ﷺ يُؤمر أن يقول بوضوح ما يفعله: إنّه يدعو اللهَ وحده. والآيةُ التالية تذكر ما لا يقدر عليه: ﴿قُلۡ إِنِّي لَآ أَمۡلِكُ لَكُمۡ ضَرّٗا وَلَا رَشَدٗا﴾.\n\nفالذي دعا الناسَ إلى دعاء الله وحده لم يدّعِ لنفسه شيئًا من ذلك.",
+        plain: "After 'do not call upon anyone along with Allah' (72:18), the Prophet ﷺ is told to say plainly what he himself does: he calls on his Lord alone. The next verse adds that he holds no power over anyone's harm or guidance (72:21). He claimed no share of worship for himself.",
+        plainAr: "بعد النهي عن دعاء أحدٍ مع الله، يُؤمر النبيّ ﷺ أن يقول بوضوح ما يفعله هو: يدعو ربَّه وحده. والآيةُ التالية تضيف أنّه لا يملك لأحدٍ ضرًّا ولا هداية. فلم يدّعِ لنفسه شيئًا من العبادة.",
+        links: [
+          {
+            ref: "Surah Al-Jinn (72:18)",
+            ar: "وَأَنَّ ٱلۡمَسَٰجِدَ لِلَّهِ فَلَا تَدۡعُواْ مَعَ ٱللَّهِ أَحَدٗا",
+            en: "And [He revealed] that the masjids are for Allah, so do not invoke with Allah anyone.",
+            how: "Two verses before: the mosques are for Allah, so do not call upon anyone along with Allah.",
+            howAr: "وقبلها بآيتين: ﴿وَأَنَّ ٱلۡمَسَٰجِدَ لِلَّهِ فَلَا تَدۡعُواْ مَعَ ٱللَّهِ أَحَدٗا﴾."
+          },
+          {
+            ref: "Surah Al-Jinn (72:21)",
+            ar: "قُلۡ إِنِّي لَآ أَمۡلِكُ لَكُمۡ ضَرّٗا وَلَا رَشَدٗا",
+            en: "Say, \"Indeed, I do not possess for you [the power of] harm or right direction.\"",
+            how: "The next verse adds what he cannot do: I do not possess for you any harm or guidance.",
+            howAr: "والآيةُ التالية تذكر ما لا يقدر عليه: ﴿قُلۡ إِنِّي لَآ أَمۡلِكُ لَكُمۡ ضَرّٗا وَلَا رَشَدٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Jinn (72:20), read with 72:18-21",
+        refAr: "سورة الجنّ، الآية ٢٠، مع الآيات ١٨–٢١",
+        strength: "quran"
       }
     ]
   },
@@ -19036,6 +19171,33 @@ const TADABBUR = {
           }
         ],
         ref: "Surah Al-Insan (76:3)",
+        strength: "quran"
+      },
+      {
+        n: 25,
+        ar: "وَٱذۡكُرِ ٱسۡمَ رَبِّكَ بُكۡرَةٗ وَأَصِيلٗا",
+        why: "And remember the name of your Lord morning and evening. It comes after the command to be patient for your Lord's decision, and not to obey the sinner or the ungrateful among them (76:24).\n\nPatience is kept up by remembrance at the two ends of the day. The next verse adds the night: and part of the night, prostrate to Him, and glorify Him through a long night (76:26).\n\nAl-Muzzammil gives the same command: remember the name of your Lord, and devote yourself to Him completely (73:8).",
+        whyAr: "﴿وَٱذۡكُرِ ٱسۡمَ رَبِّكَ بُكۡرَةٗ وَأَصِيلٗا﴾. وتأتي بعد الأمر بالصبر لحكم الربّ، وألّا يُطاع الآثمُ ولا الكفور.\n\nفالصبرُ يُعين عليه الذكرُ في طرفي النهار. والآيةُ التالية تضيف الليل: ﴿وَمِنَ ٱلَّيۡلِ فَٱسۡجُدۡ لَهُۥ وَسَبِّحۡهُ لَيۡلٗا طَوِيلًا﴾.\n\nوالمزّمّلُ تذكر الأمرَ نفسه: ﴿وَٱذۡكُرِ ٱسۡمَ رَبِّكَ وَتَبَتَّلۡ إِلَيۡهِ تَبۡتِيلٗا﴾.",
+        plain: "Right after the command to be patient (76:24) comes remembrance at the two ends of the day — patience is kept up by it. The next verse adds the night, in prostration and long glorification (76:26). Al-Muzzammil gives the same command (73:8).",
+        plainAr: "بعد الأمر بالصبر يأتي الذكرُ في طرفي النهار، فهو الذي يُعين على الصبر. والآيةُ التالية تضيف الليل، سجودًا وتسبيحًا طويلًا. والمزّمّلُ تذكر الأمرَ نفسه.",
+        links: [
+          {
+            ref: "Surah Al-Muzzammil (73:8)",
+            ar: "وَٱذۡكُرِ ٱسۡمَ رَبِّكَ وَتَبَتَّلۡ إِلَيۡهِ تَبۡتِيلٗا",
+            en: "And remember the name of your Lord and devote yourself to Him with [complete] devotion.",
+            how: "Al-Muzzammil gives the same command: remember the name of your Lord, and devote yourself to Him completely.",
+            howAr: "والمزّمّلُ تذكر الأمرَ نفسه: ﴿وَٱذۡكُرِ ٱسۡمَ رَبِّكَ وَتَبَتَّلۡ إِلَيۡهِ تَبۡتِيلٗا﴾."
+          },
+          {
+            ref: "Surah Al-Insan (76:26)",
+            ar: "وَمِنَ ٱلَّيۡلِ فَٱسۡجُدۡ لَهُۥ وَسَبِّحۡهُ لَيۡلٗا طَوِيلًا",
+            en: "And during the night prostrate to Him and exalt Him a long [part of the] night.",
+            how: "The next verse adds the night: prostrate to Him and glorify Him through a long night.",
+            howAr: "والآيةُ التالية تضيف الليل: ﴿وَمِنَ ٱلَّيۡلِ فَٱسۡجُدۡ لَهُۥ وَسَبِّحۡهُ لَيۡلٗا طَوِيلًا﴾."
+          }
+        ],
+        ref: "Surah Al-Insan (76:25), read with 76:24-26 and Al-Muzzammil (73:8)",
+        refAr: "سورة الإنسان، الآية ٢٥، مع الآيات ٢٤–٢٦ وسورة المزّمّل ٨",
         strength: "quran"
       }
     ]
@@ -20031,6 +20193,33 @@ const TADABBUR = {
         ref: "Surah Al-Fajr (89:23), read with 89:24; Hell brought near: Sahih Muslim 2842, from 'Abdullah ibn Mas'ud; 'for my life': Tafsir Ibn Kathir on 89:24",
         refAr: "سورة الفجر، الآية ٢٣، مع الآية ٢٤؛ والإتيانُ بجهنّم: صحيح مسلم ٢٨٤٢، عن عبد الله بن مسعود رضي الله عنه. ومعنى حياتي: تفسير ابن كثير عند الآية ٢٤",
         strength: "hadith"
+      },
+      {
+        n: 6,
+        ar: "أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِعَادٍ",
+        why: "Have you not seen how your Lord dealt with 'Ad? It opens a short history of three nations: 'Ad of Iram, with lofty pillars, the like of which was never created in the land (89:7-8); Thamud, who carved the rocks in the valley (89:9); and Pharaoh, owner of the stakes (89:10).\n\nAll three were strong, and all three transgressed in the land and spread much corruption in it (89:11-12). So your Lord poured upon them a scourge of punishment (89:13).\n\nAr-Rum asks the same: have they not travelled through the land and seen the end of those before them? They were stronger than them, and built up the earth more (30:9).",
+        whyAr: "﴿أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِعَادٍ﴾. وهي أوّلُ تاريخٍ قصير لثلاث أمم: عادٌ أصحابُ الأعمدة العالية التي لم يُبنَ مثلُها، ثم ثمودُ الذين نحتوا الصخر بالوادي، ثم فرعونُ ذو الأوتاد.\n\nوكانت الثلاثُ قويّة، وطغت كلُّها في البلاد، وأكثرت فيها الفساد، فأنزل الله بها عذابًا شديدًا.\n\nوالرومُ تسأل السؤالَ نفسه: ﴿أَوَلَمۡ يَسِيرُواْ فِي ٱلۡأَرۡضِ فَيَنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبۡلِهِمۡۚ كَانُوٓاْ أَشَدَّ مِنۡهُمۡ قُوَّةٗ﴾.",
+        plain: "It opens a short history of three strong nations — 'Ad with its lofty pillars, Thamud who carved the rocks, and Pharaoh of the stakes (89:7-10). All three transgressed and spread corruption, and all three were struck down (89:11-13). Ar-Rum asks the same: see the end of those who were stronger (30:9).",
+        plainAr: "تفتح تاريخًا قصيرًا لثلاث أممٍ قويّة: عادٍ ذاتِ الأعمدة، وثمودَ الذين نحتوا الصخر، وفرعونَ صاحبِ الأوتاد. وطغت الثلاثُ وأفسدت، فأُهلكت كلُّها. والرومُ تسأل السؤالَ نفسه عمّن كانوا أقوى.",
+        links: [
+          {
+            ref: "Surah Ar-Rum (30:9)",
+            ar: "أَوَلَمۡ يَسِيرُواْ فِي ٱلۡأَرۡضِ فَيَنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبۡلِهِمۡۚ كَانُوٓاْ أَشَدَّ مِنۡهُمۡ قُوَّةٗ وَأَثَارُواْ ٱلۡأَرۡضَ وَعَمَرُوهَآ أَكۡثَرَ مِمَّا عَمَرُوهَا وَجَآءَتۡهُمۡ رُسُلُهُم بِٱلۡبَيِّنَٰتِۖ فَمَا كَانَ ٱللَّهُ لِيَظۡلِمَهُمۡ وَلَٰكِن كَانُوٓاْ أَنفُسَهُمۡ يَظۡلِمُونَ",
+            en: "Have they not traveled through the earth and observed how was the end of those before them? They were greater than them in power, and they plowed the earth and built it up more than they have built it up, and their messengers came to them with clear evidences. And Allah would not ever have wronged them, but they were wronging themselves.",
+            how: "Ar-Rum asks the same: have they not seen the end of those before them, who were stronger?",
+            howAr: "والرومُ تسأل السؤالَ نفسه: ﴿أَوَلَمۡ يَسِيرُواْ فِي ٱلۡأَرۡضِ فَيَنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبۡلِهِمۡۚ﴾."
+          },
+          {
+            ref: "Surah Al-Fajr (89:7)",
+            ar: "إِرَمَ ذَاتِ ٱلۡعِمَادِ",
+            en: "[With] Iram - who had lofty pillars,",
+            how: "The next verse names them: Iram, with lofty pillars.",
+            howAr: "والآيةُ التالية تسمّيهم: ﴿إِرَمَ ذَاتِ ٱلۡعِمَادِ﴾."
+          }
+        ],
+        ref: "Surah Al-Fajr (89:6), read with 89:7-13 and Ar-Rum (30:9)",
+        refAr: "سورة الفجر، الآية ٦، مع الآيات ٧–١٣ وسورة الروم ٩",
+        strength: "quran"
       }
     ]
   },
@@ -20886,6 +21075,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-'Alaq (96:14), read with 96:9-10 and 96:19; Abu Jahl and the prayer: Sahih Muslim 2797, from Abu Hurayrah",
         refAr: "سورة العلق، الآية ١٤، مع الآيتين ٩–١٠ والآية ١٩؛ وأبو جهل والصلاة: صحيح مسلم ٢٧٩٧، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 9,
+        ar: "أَرَءَيۡتَ ٱلَّذِي يَنۡهَىٰ",
+        why: "Have you seen the one who forbids — a servant when he prays? (96:9-10). The commentators say it was revealed about Abu Jahl, who threatened to step on the Prophet's ﷺ neck if he saw him prostrating at the Ka'bah; Muslim reports the story from Abu Hurayrah (Muslim 2797).\n\nThe surah does not name him; it describes him by what he did: he forbade a servant from praying. Then it asks: does he not know that Allah sees? (96:14).\n\nAnd the surah ends with the answer to all such threats: no! Do not obey him, but prostrate and draw near (96:19).",
+        whyAr: "﴿أَرَءَيۡتَ ٱلَّذِي يَنۡهَىٰ﴾. قال المفسّرون إنّها نزلت في أبي جهل، الذي توعّد أن يطأ رقبةَ النبيّ ﷺ إن رآه ساجدًا عند الكعبة، وروى مسلمٌ القصّةَ عن أبي هريرة رضي الله عنه (مسلم ٢٧٩٧).\n\nوالسورةُ لا تسمّيه، بل تصفه بفعله: نهى عبدًا عن الصلاة. ثم تسأل: ﴿أَلَمۡ يَعۡلَم بِأَنَّ ٱللَّهَ يَرَىٰ﴾.\n\nوتُختم السورةُ بالجواب عن كلّ تهديدٍ من هذا النوع: ﴿كـَلَّا لَا تُطِعۡهُ وَٱسۡجُدۡۤ وَٱقۡتَرِب۩﴾.",
+        plain: "Revealed about Abu Jahl, who threatened the Prophet ﷺ for prostrating at the Ka'bah (Muslim 2797). The surah describes him only by what he did — he forbade a servant from praying — and asks: does he not know that Allah sees? (96:14). Its last words answer every such threat: do not obey him; prostrate and draw near (96:19).",
+        plainAr: "نزلت في أبي جهل الذي توعّد النبيّ ﷺ لسجوده عند الكعبة (مسلم ٢٧٩٧). والسورةُ تصفه بفعله فقط: نهى عبدًا عن الصلاة، ثم تسأل: أغاب عنه أنّ ربّه مطّلعٌ عليه؟ وآخرُ كلماتها جوابٌ لكلّ تهديدٍ مثله: لا تطعه، واسجد، واقترب.",
+        links: [
+          {
+            ref: "Surah Al-Alaq (96:14)",
+            ar: "أَلَمۡ يَعۡلَم بِأَنَّ ٱللَّهَ يَرَىٰ",
+            en: "Does he not know that Allah sees?",
+            how: "The question the surah asks him: does he not know that Allah sees?",
+            howAr: "والسؤالُ الذي تطرحه السورةُ عليه: ﴿أَلَمۡ يَعۡلَم بِأَنَّ ٱللَّهَ يَرَىٰ﴾."
+          },
+          {
+            ref: "Surah Al-Alaq (96:10)",
+            ar: "عَبۡدًا إِذَا صَلَّىٰٓ",
+            en: "A servant when he prays?",
+            how: "The next verse completes the picture: a servant when he prays.",
+            howAr: "والآيةُ التالية تُكمل الصورة: ﴿عَبۡدًا إِذَا صَلَّىٰٓ﴾."
+          }
+        ],
+        ref: "Surah Al-'Alaq (96:9), read with 96:10-19; Abu Jahl's threat: Sahih Muslim 2797, from Abu Hurayrah",
+        refAr: "سورة العلق، الآية ٩، مع الآيات ١٠–١٩؛ وتهديدُ أبي جهل: صحيح مسلم ٢٧٩٧، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
       }
     ]
