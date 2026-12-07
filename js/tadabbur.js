@@ -3963,6 +3963,40 @@ const TADABBUR = {
         ref: "Surah Al-Mu'minun (23:61), read with 23:57-60 and Al 'Imran (3:133)",
         refAr: "سورة المؤمنون، الآية ٦١، مع الآيات ٥٧–٦٠ وسورة آل عمران ١٣٣",
         strength: "quran"
+      },
+      {
+        n: 99,
+        ar: "حَتَّىٰٓ إِذَا جَآءَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ رَبِّ ٱرۡجِعُونِ",
+        why: "Until, when death comes to one of them, he says: my Lord, send me back, so that I may do good in what I left behind. No — it is only a word he says; and behind them is a barrier until the Day they are raised (23:100). The request is for one thing only: to go back and do good. Not wealth, not family — deeds.\n\nAl-Munafiqun shows the same scene to the believers as a warning while there is still time: spend from what We have provided you before death comes to one of you and he says: my Lord, if only You would delay me a little while, so I could give charity and be among the righteous (63:10). And An-Nisa' gives the rule: repentance is not for the one who says 'now I repent' when death comes (4:18).\n\nThe answer is one word: kalla — no. And then the barrier, the barzakh, between this world and the Day of rising.",
+        whyAr: "﴿حَتَّىٰٓ إِذَا جَآءَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ رَبِّ ٱرۡجِعُونِ﴾ ﴿لَعَلِّيٓ أَعۡمَلُ صَٰلِحٗا فِيمَا تَرَكۡتُۚ﴾. فالطلبُ شيءٌ واحد: أن يرجع فيعمل صالحًا. لا مال، ولا أهل، بل عمل.\n\nوالمنافقون تعرض المشهدَ نفسه على المؤمنين تحذيرًا ما دام في الوقت متّسع: ﴿وَأَنفِقُواْ مِن مَّا رَزَقۡنَٰكُم مِّن قَبۡلِ أَن يَأۡتِيَ أَحَدَكُمُ ٱلۡمَوۡتُ فَيَقُولَ رَبِّ لَوۡلَآ أَخَّرۡتَنِيٓ إِلَىٰٓ أَجَلٖ قَرِيبٖ فَأَصَّدَّقَ وَأَكُن مِّنَ ٱلصَّٰلِحِينَ﴾. والنساءُ تذكر القاعدة: لا تُقبل توبةُ من ينتظر حتى يأتيه أجلُه.\n\nوالجوابُ كلمةٌ واحدة: ﴿كـَلَّآۚ﴾، ثم الحاجزُ بين الدنيا ويوم البعث: ﴿وَمِن وَرَآئِهِم بَرۡزَخٌ إِلَىٰ يَوۡمِ يُبۡعَثُونَ﴾.",
+        plain: "At death a person asks for one thing only — to go back and do good — and the answer is one word: no. Al-Munafiqun shows the same scene to the living while there is still time: spend before death comes and you ask for a little delay (63:10).",
+        plainAr: "عند الموت لا يطلب الإنسانُ إلا شيئًا واحدًا: أن يرجع فيعمل صالحًا، والجوابُ كلمةٌ واحدة: لا. والمنافقون تعرض المشهدَ نفسه على الأحياء ما دام في الوقت متّسع: أنفق قبل أن يأتيك الموتُ فتطلب مهلةً قصيرة.",
+        links: [
+          {
+            ref: "Surah Al-Munafiqun (63:10)",
+            ar: "وَأَنفِقُواْ مِن مَّا رَزَقۡنَٰكُم مِّن قَبۡلِ أَن يَأۡتِيَ أَحَدَكُمُ ٱلۡمَوۡتُ فَيَقُولَ رَبِّ لَوۡلَآ أَخَّرۡتَنِيٓ إِلَىٰٓ أَجَلٖ قَرِيبٖ فَأَصَّدَّقَ وَأَكُن مِّنَ ٱلصَّٰلِحِينَ",
+            en: "And spend [in the way of Allah] from what We have provided you before death approaches one of you and he says, \"My Lord, if only You would delay me for a brief term so I would give charity and be among the righteous.\"",
+            how: "Al-Munafiqun shows the same scene to the living: spend before death comes and you ask for a little delay.",
+            howAr: "والمنافقون تعرض المشهدَ نفسه على الأحياء: ﴿فَيَقُولَ رَبِّ لَوۡلَآ أَخَّرۡتَنِيٓ إِلَىٰٓ أَجَلٖ قَرِيبٖ فَأَصَّدَّقَ وَأَكُن مِّنَ ٱلصَّٰلِحِينَ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:18)",
+            ar: "وَلَيۡسَتِ ٱلتَّوۡبَةُ لِلَّذِينَ يَعۡمَلُونَ ٱلسَّيِّـَٔاتِ حَتَّىٰٓ إِذَا حَضَرَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ إِنِّي تُبۡتُ ٱلۡـَٰٔنَ وَلَا ٱلَّذِينَ يَمُوتُونَ وَهُمۡ كُفَّارٌۚ أُوْلَٰٓئِكَ أَعۡتَدۡنَا لَهُمۡ عَذَابًا أَلِيمٗا",
+            en: "But repentance is not [accepted] of those who [continue to] do evil deeds up until, when death comes to one of them, he says, \"Indeed, I have repented now,\" or of those who die while they are disbelievers. For them We have prepared a painful punishment.",
+            how: "An-Nisa' gives the rule: repentance is not for the one who says 'now I repent' when death comes to him.",
+            howAr: "والنساءُ تذكر القاعدة: ﴿حَتَّىٰٓ إِذَا حَضَرَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ إِنِّي تُبۡتُ ٱلۡـَٰٔنَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:100)",
+            ar: "لَعَلِّيٓ أَعۡمَلُ صَٰلِحٗا فِيمَا تَرَكۡتُۚ كـَلَّآۚ إِنَّهَا كَلِمَةٌ هُوَ قَآئِلُهَاۖ وَمِن وَرَآئِهِم بَرۡزَخٌ إِلَىٰ يَوۡمِ يُبۡعَثُونَ",
+            en: "That I might do righteousness in that which I left behind.\" No! It is only a word he is saying; and behind them is a barrier until the Day they are resurrected.",
+            how: "The next verse gives the answer: no — it is only a word he says; and behind them is a barrier until the Day they are raised.",
+            howAr: "والآيةُ التالية تذكر الجواب: ﴿كـَلَّآۚ إِنَّهَا كَلِمَةٌ هُوَ قَآئِلُهَاۖ وَمِن وَرَآئِهِم بَرۡزَخٌ إِلَىٰ يَوۡمِ يُبۡعَثُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:99), read with 23:100, Al-Munafiqun (63:10) and An-Nisa' (4:18)",
+        refAr: "سورة المؤمنون، الآية ٩٩، مع الآية ١٠٠ وسورة المنافقون ١٠ وسورة النساء ١٨",
+        strength: "quran"
       }
     ]
   },
@@ -4326,6 +4360,33 @@ const TADABBUR = {
         ],
         ref: "Surah Ash-Shu'ara (26:78-82)",
         strength: "quran"
+      },
+      {
+        n: 215,
+        ar: "وَٱخۡفِضۡ جَنَاحَكَ لِمَنِ ٱتَّبَعَكَ مِنَ ٱلۡمُؤۡمِنِينَ",
+        why: "And lower your wing to those of the believers who follow you. The verse before gave the command: warn your nearest kin (26:214). So the Prophet ﷺ stood and called the clans of Quraysh by name, then his uncle al-'Abbas, his aunt Safiyyah, and then his daughter: Fatimah daughter of Muhammad, ask me for whatever you wish of my wealth — I cannot avail you anything against Allah (al-Bukhari 4771, from Abu Hurayrah).\n\nThe two commands stand side by side: firmness in the warning, even to his own family; and gentleness — the lowered wing of a bird over its young — to whoever follows him.\n\nAl-Isra' uses the same image for parents: lower to them the wing of humility, out of mercy (17:24).",
+        whyAr: "﴿وَٱخۡفِضۡ جَنَاحَكَ لِمَنِ ٱتَّبَعَكَ مِنَ ٱلۡمُؤۡمِنِينَ﴾. والآيةُ التي قبلها أمرت: ﴿وَأَنذِرۡ عَشِيرَتَكَ ٱلۡأَقۡرَبِينَ﴾. فقام النبيّ ﷺ ينادي بطونَ قريش بأسمائها، ثم عمَّه العبّاس، وعمّته صفيّة، ثم ابنته: «يَا فَاطِمَةُ بِنْتَ مُحَمَّدٍ سَلِينِي مَا شِئْتِ مِنْ مَالِي، لاَ أُغْنِي عَنْكِ مِنَ اللَّهِ شَيْئًا» (البخاري ٤٧٧١، عن أبي هريرة رضي الله عنه).\n\nفالأمران جنبًا إلى جنب: حزمٌ في الإنذار، حتى مع أهله، ولينٌ لكلّ من اتّبعه، كما يخفض الطائرُ جناحه على صغاره.\n\nوالإسراءُ تستعمل الصورةَ نفسها مع الوالدين: ﴿وَٱخۡفِضۡ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحۡمَةِ﴾.",
+        plain: "Two commands side by side: warn even your own family — the Prophet ﷺ told his daughter Fatimah he could not avail her anything against Allah (al-Bukhari 4771) — and lower your wing, gently, to whoever follows you.",
+        plainAr: "أمران جنبًا إلى جنب: أنذر حتى أهلك، فقد قال النبيّ ﷺ لابنته فاطمة إنّه لا يُغني عنها من الله شيئًا (البخاري ٤٧٧١)، وكن ليّنًا رحيمًا بكلّ من اتّبعك.",
+        links: [
+          {
+            ref: "Surah Al-Isra (17:24)",
+            ar: "وَٱخۡفِضۡ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحۡمَةِ وَقُل رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرٗا",
+            en: "And lower to them the wing of humility out of mercy and say, \"My Lord, have mercy upon them as they brought me up [when I was] small.\"",
+            how: "Al-Isra' uses the same image for parents: lower to them the wing of humility, out of mercy.",
+            howAr: "والإسراءُ تستعمل الصورةَ نفسها مع الوالدين: ﴿وَٱخۡفِضۡ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحۡمَةِ﴾."
+          },
+          {
+            ref: "Surah Ash-Shu'ara (26:214)",
+            ar: "وَأَنذِرۡ عَشِيرَتَكَ ٱلۡأَقۡرَبِينَ",
+            en: "And warn, [O Muhammad], your closest kindred.",
+            how: "The verse before is the other command: warn your nearest kin.",
+            howAr: "والآيةُ التي قبلها هي الأمرُ الآخر: ﴿وَأَنذِرۡ عَشِيرَتَكَ ٱلۡأَقۡرَبِينَ﴾."
+          }
+        ],
+        ref: "Surah Ash-Shu'ara' (26:215), read with 26:214 and Al-Isra' (17:24); the warning to his family: Sahih al-Bukhari 4771, from Abu Hurayrah",
+        refAr: "سورة الشعراء، الآية ٢١٥، مع الآية ٢١٤ وسورة الإسراء ٢٤؛ وإنذارُ أهله: صحيح البخاري ٤٧٧١، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -4387,6 +4448,33 @@ const TADABBUR = {
         ],
         ref: "Surah An-Naml (27:18-19)",
         strength: "quran"
+      },
+      {
+        n: 30,
+        ar: "إِنَّهُۥ مِن سُلَيۡمَٰنَ وَإِنَّهُۥ بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+        why: "It is from Sulayman, and it is: In the name of Allah, the Most Merciful, the Especially Merciful. The Queen of Saba' read the letter to her chiefs and called it 'a noble letter' (27:29). It opened with the sender's name and then with Allah's name, and its whole message followed in one verse: do not exalt yourselves against me, and come to me in submission (27:31).\n\nThis is the only place in the Quran where 'In the name of Allah, the Most Merciful, the Especially Merciful' is part of a verse inside a surah. Al-Fatihah opens with the same words (1:1), and they stand at the head of every surah but one.\n\nA king's letter, short, opened with Allah's name: the Prophet ﷺ wrote to rulers the same way. His letter to Heraclius began: In the name of Allah, the Most Merciful, the Especially Merciful — from Muhammad, the servant of Allah and His Messenger, to Heraclius, the ruler of the Romans (al-Bukhari 7, from Ibn Abbas, from Abu Sufyan).",
+        whyAr: "﴿إِنَّهُۥ مِن سُلَيۡمَٰنَ وَإِنَّهُۥ بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ﴾. قرأت ملكةُ سبأ الكتابَ على قومها ووصفته بأنّه ﴿كِتَٰبٞ كَرِيمٌ﴾. بدأ باسم المرسل ثم باسم الله، ثم جاءت رسالتُه كلُّها في آيةٍ واحدة: ﴿أَلَّا تَعۡلُواْ عَلَيَّ وَأۡتُونِي مُسۡلِمِينَ﴾.\n\nوهذا الموضعُ الوحيد في القرآن الذي تكون فيه البسملةُ جزءًا من آيةٍ داخل سورة. وبها تُفتتح الفاتحة، وهي في رأس كلّ سورةٍ إلا واحدة.\n\nكتابُ ملكٍ قصيرٌ مفتتحٌ باسم الله، وهكذا كتب النبيّ ﷺ إلى الملوك. فكتابُه إلى هرقل يبدأ: «بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ‏.‏ مِنْ مُحَمَّدٍ عَبْدِ اللَّهِ وَرَسُولِهِ إِلَى هِرَقْلَ عَظِيمِ الرُّومِ» (البخاري ٧، عن ابن عبّاس عن أبي سفيان).",
+        plain: "Sulayman's letter opened with his name and then Allah's, and said everything in one more verse (27:31). It is the only place in the Quran where the basmalah is part of a verse inside a surah. The Prophet ﷺ began his letter to Heraclius the same way (al-Bukhari 7).",
+        plainAr: "بدأ كتابُ سليمان باسمه ثم باسم الله، وقال كلَّ شيءٍ في آيةٍ واحدة بعدها. وهو الموضعُ الوحيد في القرآن الذي تكون فيه البسملةُ جزءًا من آيةٍ داخل سورة. وبالطريقة نفسها بدأ النبيّ ﷺ كتابه إلى هرقل (البخاري ٧).",
+        links: [
+          {
+            ref: "Surah Al-Fatihah (1:1)",
+            ar: "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+            en: "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+            how: "Al-Fatihah opens the Book with the same words: In the name of Allah, the Most Merciful, the Especially Merciful.",
+            howAr: "والفاتحةُ تفتتح الكتابَ بالكلمات نفسها: ﴿بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ﴾."
+          },
+          {
+            ref: "Surah An-Naml (27:31)",
+            ar: "أَلَّا تَعۡلُواْ عَلَيَّ وَأۡتُونِي مُسۡلِمِينَ",
+            en: "Be not haughty with me but come to me in submission [as Muslims].' \"",
+            how: "The next verse is the letter's whole message: do not exalt yourselves against me, and come to me in submission.",
+            howAr: "والآيةُ التالية هي رسالةُ الكتاب كلُّها: ﴿أَلَّا تَعۡلُواْ عَلَيَّ وَأۡتُونِي مُسۡلِمِينَ﴾."
+          }
+        ],
+        ref: "Surah An-Naml (27:30), read with 27:29, 27:31 and Al-Fatihah (1:1); the letter to Heraclius: Sahih al-Bukhari 7, from Ibn Abbas, from Abu Sufyan",
+        refAr: "سورة النمل، الآية ٣٠، مع الآيتين ٢٩ و٣١ وسورة الفاتحة ١؛ وكتابُ هرقل: صحيح البخاري ٧، عن ابن عبّاس عن أبي سفيان",
+        strength: "hadith"
       }
     ]
   },
@@ -4686,6 +4774,33 @@ const TADABBUR = {
         ref: "Surah Al-Qasas (28:25), read with 28:24 and 28:26; her modesty: 'Umar ibn al-Khattab, in Tafsir Ibn Kathir on 28:25",
         refAr: "سورة القصص، الآية ٢٥، مع الآيتين ٢٤ و٢٦؛ وحياؤها: عمر بن الخطّاب، في تفسير ابن كثير عند الآية",
         strength: "tafsir"
+      },
+      {
+        n: 78,
+        ar: "قَالَ إِنَّمَآ أُوتِيتُهُۥ عَلَىٰ عِلۡمٍ عِندِيٓۚ أَوَلَمۡ يَعۡلَمۡ أَنَّ ٱللَّهَ قَدۡ أَهۡلَكَ مِن قَبۡلِهِۦ مِنَ ٱلۡقُرُونِ مَنۡ هُوَ أَشَدُّ مِنۡهُ قُوَّةٗ وَأَكۡثَرُ جَمۡعٗاۚ وَلَا يُسۡـَٔلُ عَن ذُنُوبِهِمُ ٱلۡمُجۡرِمُونَ",
+        why: "He said: I was given it only because of knowledge I have. Did he not know that Allah had destroyed before him generations stronger than him and greater in gathering? The criminals will not be asked about their sins. His people had just advised Qarun: do good as Allah has done good to you, and do not seek corruption in the land (28:77). This is his answer.\n\nIbn Kathir reports two readings of 'because of knowledge I have': that he earned it by his own skill, or that Allah gave it to him because He knew he deserved it. On either reading he credited himself, not his Lord.\n\nThe verse answers with history: stronger and richer men were destroyed before him. And three verses later: so We caused the earth to swallow him and his house (28:81).",
+        whyAr: "﴿قَالَ إِنَّمَآ أُوتِيتُهُۥ عَلَىٰ عِلۡمٍ عِندِيٓۚ أَوَلَمۡ يَعۡلَمۡ أَنَّ ٱللَّهَ قَدۡ أَهۡلَكَ مِن قَبۡلِهِۦ مِنَ ٱلۡقُرُونِ مَنۡ هُوَ أَشَدُّ مِنۡهُ قُوَّةٗ وَأَكۡثَرُ جَمۡعٗاۚ وَلَا يُسۡـَٔلُ عَن ذُنُوبِهِمُ ٱلۡمُجۡرِمُونَ﴾. وكان قومُه قد نصحوه للتوّ: ﴿وَأَحۡسِن كَمَآ أَحۡسَنَ ٱللَّهُ إِلَيۡكَۖ وَلَا تَبۡغِ ٱلۡفَسَادَ فِي ٱلۡأَرۡضِۖ﴾. وهذا جوابُه.\n\nوذكر ابنُ كثير في قوله ﴿عَلَىٰ عِلۡمٍ عِندِيٓۚ﴾ قولين: أنّه نال المالَ بمهارته في الكسب، أو أنّ الله أعطاه إيّاه لعلمه بأنّه أهلٌ له. وعلى القولين نسب الفضلَ إلى نفسه لا إلى ربّه.\n\nوالآيةُ تجيبه بالتاريخ: فقد أُهلك قبله من هو أقوى منه وأكثرُ جمعًا. وبعد ثلاث آيات: ﴿فَخَسَفۡنَا بِهِۦ وَبِدَارِهِ ٱلۡأَرۡضَ﴾.",
+        plain: "Told to do good as Allah had done good to him, Qarun answered: I earned it by my own knowledge. Ibn Kathir gives two readings — his own skill, or 'Allah knows I deserve it' — and on either he credited himself, not his Lord. The answer is history: stronger and richer men were destroyed before him.",
+        plainAr: "حين نُصح قارونُ أن يُحسن إلى الناس شكرًا لنعمة ربّه، قال إنّه نال المالَ بعلمه. وذكر ابنُ كثير قولين: بمهارته، أو لأنّ الله يعلم أنّه أهلٌ له، وعلى القولين نسب الفضلَ إلى نفسه لا إلى ربّه. والجوابُ من التاريخ: فقد أُهلك قبله من هو أقوى منه وأغنى.",
+        links: [
+          {
+            ref: "Surah Al-Qasas (28:77)",
+            ar: "وَٱبۡتَغِ فِيمَآ ءَاتَىٰكَ ٱللَّهُ ٱلدَّارَ ٱلۡأٓخِرَةَۖ وَلَا تَنسَ نَصِيبَكَ مِنَ ٱلدُّنۡيَاۖ وَأَحۡسِن كَمَآ أَحۡسَنَ ٱللَّهُ إِلَيۡكَۖ وَلَا تَبۡغِ ٱلۡفَسَادَ فِي ٱلۡأَرۡضِۖ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلۡمُفۡسِدِينَ",
+            en: "But seek, through that which Allah has given you, the home of the Hereafter; and [yet], do not forget your share of the world. And do good as Allah has done good to you. And desire not corruption in the land. Indeed, Allah does not like corrupters.\"",
+            how: "The verse before is the advice this answers: do good as Allah has done good to you.",
+            howAr: "والآيةُ التي قبلها هي النصيحةُ التي أجاب عنها: ﴿وَأَحۡسِن كَمَآ أَحۡسَنَ ٱللَّهُ إِلَيۡكَۖ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:81)",
+            ar: "فَخَسَفۡنَا بِهِۦ وَبِدَارِهِ ٱلۡأَرۡضَ فَمَا كَانَ لَهُۥ مِن فِئَةٖ يَنصُرُونَهُۥ مِن دُونِ ٱللَّهِ وَمَا كَانَ مِنَ ٱلۡمُنتَصِرِينَ",
+            en: "And We caused the earth to swallow him and his home. And there was for him no company to aid him other than Allah, nor was he of those who [could] defend themselves.",
+            how: "Three verses later comes the end: so We caused the earth to swallow him and his house.",
+            howAr: "وبعد ثلاث آياتٍ تأتي النهاية: ﴿فَخَسَفۡنَا بِهِۦ وَبِدَارِهِ ٱلۡأَرۡضَ﴾."
+          }
+        ],
+        ref: "Surah Al-Qasas (28:78), read with 28:77 and 28:81; the two readings of 'knowledge I have': Tafsir Ibn Kathir on 28:78",
+        refAr: "سورة القصص، الآية ٧٨، مع الآيتين ٧٧ و٨١؛ والقولان في معنى العلم: تفسير ابن كثير عند الآية",
+        strength: "ikhtilaf"
       }
     ]
   },
@@ -4966,6 +5081,33 @@ const TADABBUR = {
         ref: "Surah Ar-Rum (30:41), read with Ash-Shura (42:30), Fatir (35:45) and Al-A'raf (7:56)",
         refAr: "سورة الروم، الآية ٤١، مع سورة الشورى ٣٠، وسورة فاطر ٤٥، وسورة الأعراف ٥٦",
         strength: "quran"
+      },
+      {
+        n: 39,
+        ar: "وَمَآ ءَاتَيۡتُم مِّن رِّبٗا لِّيَرۡبُوَاْ فِيٓ أَمۡوَٰلِ ٱلنَّاسِ فَلَا يَرۡبُواْ عِندَ ٱللَّهِۖ وَمَآ ءَاتَيۡتُم مِّن زَكَوٰةٖ تُرِيدُونَ وَجۡهَ ٱللَّهِ فَأُوْلَٰٓئِكَ هُمُ ٱلۡمُضۡعِفُونَ",
+        why: "Whatever you give as riba, to increase in people's wealth, does not increase with Allah; and whatever you give as zakah, seeking Allah's face — those are the ones who multiply. The commentators differed over the riba meant here, and Ibn Kathir reports both views. Ibn Abbas, Mujahid and others said it is a gift given in the hope of getting back more than was given: permitted, but bringing no reward with Allah. Others took it as the interest forbidden in Al-Baqarah (2:275).\n\nOn either view the verse turns the arithmetic around: what is given to grow in people's hands does not grow with Allah, and what is given away seeking His face is what multiplies.\n\nAl-Baqarah says the same in a few words: Allah wipes out riba and makes charity grow (2:276).",
+        whyAr: "﴿وَمَآ ءَاتَيۡتُم مِّن رِّبٗا لِّيَرۡبُوَاْ فِيٓ أَمۡوَٰلِ ٱلنَّاسِ فَلَا يَرۡبُواْ عِندَ ٱللَّهِۖ وَمَآ ءَاتَيۡتُم مِّن زَكَوٰةٖ تُرِيدُونَ وَجۡهَ ٱللَّهِ فَأُوْلَٰٓئِكَ هُمُ ٱلۡمُضۡعِفُونَ﴾. واختلف المفسّرون في الربا هنا، وذكر ابنُ كثير القولين. فقال ابنُ عبّاس ومجاهد وغيرهما: هو العطيّةُ يعطيها الرجلُ يرجو أن يُردّ عليه أكثرُ منها، وهي جائزة لكن لا ثوابَ فيها عند الله. وحمله آخرون على الربا المحرّم الذي في سورة البقرة.\n\nوعلى القولين تقلب الآيةُ الحساب: فما يُعطى لينمو في أيدي الناس لا ينمو عند الله، وما يُبذل ابتغاءَ وجهه هو الذي يتضاعف.\n\nوالبقرةُ تقول الشيءَ نفسه بكلماتٍ قليلة: ﴿يَمۡحَقُ ٱللَّهُ ٱلرِّبَوٰاْ وَيُرۡبِي ٱلصَّدَقَٰتِۗ﴾.",
+        plain: "Two views, both in Ibn Kathir: the riba here is a gift given to get back more (Ibn Abbas, Mujahid) — allowed, but no reward with Allah — or the forbidden interest of Al-Baqarah. On either, the verse turns the arithmetic around: what is given to grow with people does not grow with Allah; what is given for His face multiplies.",
+        plainAr: "قولان ذكرهما ابنُ كثير: الربا هنا عطيّةٌ يُرجى ردُّ أكثرَ منها (ابن عبّاس ومجاهد)، جائزة لكن لا ثوابَ فيها، أو هو الربا المحرّم في البقرة. وعلى القولين تقلب الآيةُ الحساب: ما يُعطى لينمو عند الناس لا ينمو عند الله، وما يُبذل لوجهه يتضاعف.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:275)",
+            ar: "ٱلَّذِينَ يَأۡكُلُونَ ٱلرِّبَوٰاْ لَا يَقُومُونَ إِلَّا كَمَا يَقُومُ ٱلَّذِي يَتَخَبَّطُهُ ٱلشَّيۡطَٰنُ مِنَ ٱلۡمَسِّۚ ذَٰلِكَ بِأَنَّهُمۡ قَالُوٓاْ إِنَّمَا ٱلۡبَيۡعُ مِثۡلُ ٱلرِّبَوٰاْۗ وَأَحَلَّ ٱللَّهُ ٱلۡبَيۡعَ وَحَرَّمَ ٱلرِّبَوٰاْۚ فَمَن جَآءَهُۥ مَوۡعِظَةٞ مِّن رَّبِّهِۦ فَٱنتَهَىٰ فَلَهُۥ مَا سَلَفَ وَأَمۡرُهُۥٓ إِلَى ٱللَّهِۖ وَمَنۡ عَادَ فَأُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلنَّارِۖ هُمۡ فِيهَا خَٰلِدُونَ",
+            en: "Those who consume interest cannot stand [on the Day of Resurrection] except as one stands who is being beaten by Satan into insanity. That is because they say, \"Trade is [just] like interest.\" But Allah has permitted trade and has forbidden interest. So whoever has received an admonition from his Lord and desists may have what is past, and his affair rests with Allah. But whoever returns to [dealing in interest or usury] - those are the companions of the Fire; they will abide eternally therein.",
+            how: "Al-Baqarah gives the ruling on interest itself: Allah has permitted trade and forbidden riba.",
+            howAr: "والبقرةُ تذكر حكمَ الربا نفسه: ﴿وَأَحَلَّ ٱللَّهُ ٱلۡبَيۡعَ وَحَرَّمَ ٱلرِّبَوٰاْۚ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:276)",
+            ar: "يَمۡحَقُ ٱللَّهُ ٱلرِّبَوٰاْ وَيُرۡبِي ٱلصَّدَقَٰتِۗ وَٱللَّهُ لَا يُحِبُّ كُلَّ كَفَّارٍ أَثِيمٍ",
+            en: "Allah destroys interest and gives increase for charities. And Allah does not like every sinning disbeliever.",
+            how: "Al-Baqarah gives the same reversal: Allah wipes out riba and makes charity grow.",
+            howAr: "والبقرةُ تذكر الانقلابَ نفسه: ﴿يَمۡحَقُ ٱللَّهُ ٱلرِّبَوٰاْ وَيُرۡبِي ٱلصَّدَقَٰتِۗ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rum (30:39), read with Al-Baqarah (2:275-276); the two views of riba here: Tafsir Ibn Kathir on 30:39",
+        refAr: "سورة الروم، الآية ٣٩، مع سورة البقرة ٢٧٥–٢٧٦؛ والقولان في الربا هنا: تفسير ابن كثير عند الآية",
+        strength: "ikhtilaf"
       }
     ]
   },
@@ -6589,6 +6731,13 @@ const TADABBUR = {
             en: "And We took the Children of Israel across the sea, and Pharaoh and his soldiers pursued them in tyranny and enmity until, when drowning overtook him, he said, \"I believe that there is no deity except that in whom the Children of Israel believe, and I am of the Muslims.\"",
             how: "Yunus shows the closed door: Pharaoh believed only when drowning overtook him.",
             howAr: "ويونسُ تُريك البابَ المغلق: ﴿حَتَّىٰٓ إِذَآ أَدۡرَكَهُ ٱلۡغَرَقُ قَالَ ءَامَنتُ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:99)",
+            ar: "حَتَّىٰٓ إِذَا جَآءَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ رَبِّ ٱرۡجِعُونِ",
+            en: "[For such is the state of the disbelievers], until, when death comes to one of them, he says, \"My Lord, send me back",
+            how: "Al-Mu'minun gives the same moment: when death comes to one of them, he says: my Lord, send me back.",
+            howAr: "والمؤمنون تذكر اللحظةَ نفسها: ﴿حَتَّىٰٓ إِذَا جَآءَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ رَبِّ ٱرۡجِعُونِ﴾."
           }
         ],
         ref: "Surah An-Nisa' (4:18), read with 4:17 and Yunus (10:90-91); read together: Tafsir Ibn Kathir on 4:18; the sun from the west: Sahih Muslim 2703, from Abu Hurayrah",
@@ -10470,6 +10619,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Jumu'ah (62:9)",
         strength: "quran"
+      },
+      {
+        n: 11,
+        ar: "وَإِذَا رَأَوۡاْ تِجَٰرَةً أَوۡ لَهۡوًا ٱنفَضُّوٓاْ إِلَيۡهَا وَتَرَكُوكَ قَآئِمٗاۚ قُلۡ مَا عِندَ ٱللَّهِ خَيۡرٞ مِّنَ ٱللَّهۡوِ وَمِنَ ٱلتِّجَٰرَةِۚ وَٱللَّهُ خَيۡرُ ٱلرَّٰزِقِينَ",
+        why: "And when they saw trade or amusement, they broke away to it and left you standing. Say: what is with Allah is better than amusement and trade, and Allah is the best of providers. Jabir said: we were praying with the Prophet ﷺ when a caravan arrived carrying food; people turned to it, until only twelve men remained with the Prophet ﷺ — and this verse came down (al-Bukhari 936).\n\nThe surah had just said: when the call is made to the prayer on Friday, hasten to the remembrance of Allah and leave trade (62:9); and when the prayer is over, disperse in the land and seek Allah's bounty (62:10). Trade is not forbidden — it has its time.\n\nAnd the verse ends with the reason not to fear losing out: Allah is the best of providers.",
+        whyAr: "﴿وَإِذَا رَأَوۡاْ تِجَٰرَةً أَوۡ لَهۡوًا ٱنفَضُّوٓاْ إِلَيۡهَا وَتَرَكُوكَ قَآئِمٗاۚ قُلۡ مَا عِندَ ٱللَّهِ خَيۡرٞ مِّنَ ٱللَّهۡوِ وَمِنَ ٱلتِّجَٰرَةِۚ وَٱللَّهُ خَيۡرُ ٱلرَّٰزِقِينَ﴾. قال جابر: بينما نحن نصلّي مع النبيّ ﷺ أقبلت قافلةٌ تحمل طعامًا، فالتفتوا إليها، حتى لم يبقَ مع النبيّ ﷺ إلا اثنا عشر رجلًا، فنزلت هذه الآية (البخاري ٩٣٦).\n\nوقد قالت السورةُ قبلها: ﴿إِذَا نُودِيَ لِلصَّلَوٰةِ مِن يَوۡمِ ٱلۡجُمُعَةِ فَٱسۡعَوۡاْ إِلَىٰ ذِكۡرِ ٱللَّهِ وَذَرُواْ ٱلۡبَيۡعَۚ﴾، ثم: ﴿فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُواْ فِي ٱلۡأَرۡضِ وَٱبۡتَغُواْ مِن فَضۡلِ ٱللَّهِ﴾. فالتجارةُ ليست محرّمة، لكن لها وقتُها.\n\nوتُختم الآيةُ بما يُذهب خوفَ الفوات: ﴿وَٱللَّهُ خَيۡرُ ٱلرَّٰزِقِينَ﴾.",
+        plain: "A food caravan arrived during the Friday sermon and the people left until only twelve men remained (al-Bukhari 936). Trade is not forbidden — the next verse sends them out to seek Allah's bounty after the prayer (62:10) — but it has its time; and Allah is the best of providers.",
+        plainAr: "أقبلت قافلةُ طعامٍ أثناء خطبة الجمعة، فخرج الناسُ حتى لم يبقَ إلا اثنا عشر رجلًا (البخاري ٩٣٦). فالتجارةُ ليست محرّمة، والسورةُ نفسها تأمر بطلب الرزق بعد الصلاة، لكن لها وقتُها، والله خيرُ من يرزق.",
+        links: [
+          {
+            ref: "Surah Al-Jumu'ah (62:9)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِذَا نُودِيَ لِلصَّلَوٰةِ مِن يَوۡمِ ٱلۡجُمُعَةِ فَٱسۡعَوۡاْ إِلَىٰ ذِكۡرِ ٱللَّهِ وَذَرُواْ ٱلۡبَيۡعَۚ ذَٰلِكُمۡ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ",
+            en: "O you who have believed, when [the adhan] is called for the prayer on the day of Jumu'ah [Friday], then proceed to the remembrance of Allah and leave trade. That is better for you, if you only knew.",
+            how: "Two verses earlier is the command they broke: when the call is made to the prayer on Friday, hasten to the remembrance of Allah and leave trade.",
+            howAr: "وقبلها بآيتين الأمرُ الذي خالفوه: ﴿إِذَا نُودِيَ لِلصَّلَوٰةِ مِن يَوۡمِ ٱلۡجُمُعَةِ فَٱسۡعَوۡاْ إِلَىٰ ذِكۡرِ ٱللَّهِ وَذَرُواْ ٱلۡبَيۡعَۚ﴾."
+          },
+          {
+            ref: "Surah Al-Jumu'ah (62:10)",
+            ar: "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُواْ فِي ٱلۡأَرۡضِ وَٱبۡتَغُواْ مِن فَضۡلِ ٱللَّهِ وَٱذۡكُرُواْ ٱللَّهَ كَثِيرٗا لَّعَلَّكُمۡ تُفۡلِحُونَ",
+            en: "And when the prayer has been concluded, disperse within the land and seek from the bounty of Allah, and remember Allah often that you may succeed.",
+            how: "The verse before gives trade its time: when the prayer is over, disperse in the land and seek Allah's bounty.",
+            howAr: "والآيةُ التي قبلها تعطي التجارةَ وقتها: ﴿فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُواْ فِي ٱلۡأَرۡضِ وَٱبۡتَغُواْ مِن فَضۡلِ ٱللَّهِ﴾."
+          }
+        ],
+        ref: "Surah Al-Jumu'ah (62:11), read with 62:9-10; the caravan: Sahih al-Bukhari 936, from Jabir ibn 'Abdullah",
+        refAr: "سورة الجمعة، الآية ١١، مع الآيتين ٩–١٠؛ والقافلة: صحيح البخاري ٩٣٦، عن جابر بن عبد الله رضي الله عنهما",
+        strength: "hadith"
       }
     ]
   },
@@ -12991,6 +13167,33 @@ const TADABBUR = {
         ref: "Surah Fatir (35:10), read with 35:29 and Ibrahim (14:24); Ibn Abbas on the good word: Tafsir Ibn Kathir on 35:10",
         refAr: "سورة فاطر، الآية ١٠، مع الآية ٢٩ وسورة إبراهيم ٢٤؛ وقولُ ابن عبّاس في الكلم الطيّب: تفسير ابن كثير عند الآية",
         strength: "tafsir"
+      },
+      {
+        n: 18,
+        ar: "وَلَا تَزِرُ وَازِرَةٞ وِزۡرَ أُخۡرَىٰۚ وَإِن تَدۡعُ مُثۡقَلَةٌ إِلَىٰ حِمۡلِهَا لَا يُحۡمَلۡ مِنۡهُ شَيۡءٞ وَلَوۡ كَانَ ذَا قُرۡبَىٰٓۗ إِنَّمَا تُنذِرُ ٱلَّذِينَ يَخۡشَوۡنَ رَبَّهُم بِٱلۡغَيۡبِ وَأَقَامُواْ ٱلصَّلَوٰةَۚ وَمَن تَزَكَّىٰ فَإِنَّمَا يَتَزَكَّىٰ لِنَفۡسِهِۦۚ وَإِلَى ٱللَّهِ ٱلۡمَصِيرُ",
+        why: "No bearer of a burden will carry another's burden; and if one weighed down calls for help with its load, nothing of it will be carried, even by a near relative. You can only warn those who fear their Lord unseen and establish the prayer; whoever purifies himself does so for his own soul, and to Allah is the return. Al-An'am states the first sentence too (6:164); here it adds the picture of someone calling for help with his load and finding none — not even family.\n\n'Abasa describes the same day: the day a man flees from his brother, his mother and his father, his wife and his children (80:34-36).\n\nSo the verse turns to the one thing that does help: whoever purifies himself does so for his own soul.",
+        whyAr: "﴿وَلَا تَزِرُ وَازِرَةٞ وِزۡرَ أُخۡرَىٰۚ وَإِن تَدۡعُ مُثۡقَلَةٌ إِلَىٰ حِمۡلِهَا لَا يُحۡمَلۡ مِنۡهُ شَيۡءٞ وَلَوۡ كَانَ ذَا قُرۡبَىٰٓۗ إِنَّمَا تُنذِرُ ٱلَّذِينَ يَخۡشَوۡنَ رَبَّهُم بِٱلۡغَيۡبِ وَأَقَامُواْ ٱلصَّلَوٰةَۚ وَمَن تَزَكَّىٰ فَإِنَّمَا يَتَزَكَّىٰ لِنَفۡسِهِۦۚ وَإِلَى ٱللَّهِ ٱلۡمَصِيرُ﴾. والأنعامُ تذكر الجملةَ الأولى أيضًا، وهنا تزيد صورةَ من يستغيث بحمله فلا يجد من يحمل عنه شيئًا، ولا من أهله.\n\nوعبسُ تصف اليومَ نفسه: ﴿يَوۡمَ يَفِرُّ ٱلۡمَرۡءُ مِنۡ أَخِيهِ﴾.\n\nفتتّجه الآيةُ إلى الشيء الوحيد الذي ينفع: أن تزكّي نفسك: ﴿وَمَن تَزَكَّىٰ فَإِنَّمَا يَتَزَكَّىٰ لِنَفۡسِهِۦۚ﴾.",
+        plain: "No one carries another's burden — and here the verse adds the picture of someone calling for help with his load and finding none, not even family (80:34-36). So it turns to the one thing that helps: whoever purifies himself does so for his own soul.",
+        plainAr: "لا يحمل أحدٌ عن أحدٍ ذنبه، وهنا تزيد الآيةُ صورةَ من يستغيث بحمله فلا يجد من يحمل عنه، ولا من أهله. فتتّجه إلى الشيء الوحيد الذي ينفع: من زكّى نفسه فإنّما ينفع نفسه.",
+        links: [
+          {
+            ref: "Surah Al-An'am (6:164)",
+            ar: "قُلۡ أَغَيۡرَ ٱللَّهِ أَبۡغِي رَبّٗا وَهُوَ رَبُّ كُلِّ شَيۡءٖۚ وَلَا تَكۡسِبُ كُلُّ نَفۡسٍ إِلَّا عَلَيۡهَاۚ وَلَا تَزِرُ وَازِرَةٞ وِزۡرَ أُخۡرَىٰۚ ثُمَّ إِلَىٰ رَبِّكُم مَّرۡجِعُكُمۡ فَيُنَبِّئُكُم بِمَا كُنتُمۡ فِيهِ تَخۡتَلِفُونَ",
+            en: "Say, \"Is it other than Allah I should desire as a lord while He is the Lord of all things? And every soul earns not [blame] except against itself, and no bearer of burdens will bear the burden of another. Then to your Lord is your return, and He will inform you concerning that over which you used to differ.\"",
+            how: "Al-An'am states the first sentence too: no bearer of a burden will carry another's burden.",
+            howAr: "والأنعامُ تذكر الجملةَ الأولى أيضًا: ﴿وَلَا تَزِرُ وَازِرَةٞ وِزۡرَ أُخۡرَىٰۚ﴾."
+          },
+          {
+            ref: "Surah Abasa (80:34)",
+            ar: "يَوۡمَ يَفِرُّ ٱلۡمَرۡءُ مِنۡ أَخِيهِ",
+            en: "On the Day a man will flee from his brother",
+            how: "'Abasa describes the same day: the day a man flees from his brother.",
+            howAr: "وعبسُ تصف اليومَ نفسه: ﴿يَوۡمَ يَفِرُّ ٱلۡمَرۡءُ مِنۡ أَخِيهِ﴾."
+          }
+        ],
+        ref: "Surah Fatir (35:18), read with Al-An'am (6:164) and 'Abasa (80:34-36)",
+        refAr: "سورة فاطر، الآية ١٨، مع سورة الأنعام ١٦٤ وسورة عبس ٣٤–٣٦",
+        strength: "quran"
       }
     ]
   },
@@ -13051,6 +13254,33 @@ const TADABBUR = {
         ],
         ref: "Surah Ya-Sin (36:82), read with 36:78",
         strength: "quran"
+      },
+      {
+        n: 78,
+        ar: "وَضَرَبَ لَنَا مَثَلٗا وَنَسِيَ خَلۡقَهُۥۖ قَالَ مَن يُحۡيِ ٱلۡعِظَٰمَ وَهِيَ رَمِيمٞ",
+        why: "And he strikes a likeness for Us and forgets his own creation; he says: who will give life to bones when they have crumbled? Ibn Kathir reports that the man — Ubayy ibn Khalaf, or al-'As ibn Wa'il, in the commentators' two reports — came with a decayed bone, crumbled it in his hand, and asked this.\n\nThe verse answers before it even quotes him: he forgot his own creation. The next verse: say, He will give them life who produced them the first time (36:79). And the Prophet ﷺ reported Allah's words: the son of Adam denied Me, and he had no right to; his denial is his saying: He will not bring me back as He began me — and the first creation is no easier for Me than bringing him back (al-Bukhari 4974, from Abu Hurayrah).\n\nA few verses later: His command, when He wills a thing, is only to say to it 'Be', and it is (36:82).",
+        whyAr: "﴿وَضَرَبَ لَنَا مَثَلٗا وَنَسِيَ خَلۡقَهُۥۖ قَالَ مَن يُحۡيِ ٱلۡعِظَٰمَ وَهِيَ رَمِيمٞ﴾. ونقل ابنُ كثير أنّ الرجل، أُبيّ بن خلف أو العاص بن وائل على روايتين، جاء بعظمٍ بالٍ ففتّته بيده وسأل هذا السؤال.\n\nوالآيةُ تجيبه قبل أن تنقل كلامه: ﴿وَنَسِيَ خَلۡقَهُۥۖ﴾. والآيةُ التالية: ﴿قُلۡ يُحۡيِيهَا ٱلَّذِيٓ أَنشَأَهَآ أَوَّلَ مَرَّةٖۖ﴾. ونقل النبيّ ﷺ قولَ الله تعالى: «كَذَّبَنِي ابْنُ آدَمَ وَلَمْ يَكُنْ لَهُ ذَلِكَ، وَشَتَمَنِي وَلَمْ يَكُنْ لَهُ ذَلِكَ، فَأَمَّا تَكْذِيبُهُ إِيَّاىَ فَقَوْلُهُ لَنْ يُعِيدَنِي كَمَا بَدَأَنِي، وَلَيْسَ أَوَّلُ الْخَلْقِ بِأَهْوَنَ عَلَىَّ مِنْ إِعَادَتِهِ» (البخاري ٤٩٧٤، عن أبي هريرة رضي الله عنه).\n\nوبعد آياتٍ قليلة: ﴿إِنَّمَآ أَمۡرُهُۥٓ إِذَآ أَرَادَ شَيۡـًٔا أَن يَقُولَ لَهُۥ كُن فَيَكُونُ﴾.",
+        plain: "A man crumbled a decayed bone in his hand and asked who could give it life (Ibn Kathir). The verse answers before quoting him: he forgot his own creation. The One who made him the first time will make him again — and the first creation was no easier (al-Bukhari 4974).",
+        plainAr: "فتّت رجلٌ عظمًا باليًا بيده وسأل من يحييه (ابن كثير). والآيةُ تجيبه قبل أن تنقل كلامه: نسي كيف خُلق. فالذي أوجده أوّلَ مرّة يعيده، وليست البدايةُ بأهونَ عليه من الإعادة (البخاري ٤٩٧٤).",
+        links: [
+          {
+            ref: "Surah Ya-Sin (36:82)",
+            ar: "إِنَّمَآ أَمۡرُهُۥٓ إِذَآ أَرَادَ شَيۡـًٔا أَن يَقُولَ لَهُۥ كُن فَيَكُونُ",
+            en: "His command is only when He intends a thing that He says to it, \"Be,\" and it is.",
+            how: "A few verses later: His command, when He wills a thing, is only to say to it 'Be', and it is.",
+            howAr: "وبعد آياتٍ قليلة: ﴿إِنَّمَآ أَمۡرُهُۥٓ إِذَآ أَرَادَ شَيۡـًٔا أَن يَقُولَ لَهُۥ كُن فَيَكُونُ﴾."
+          },
+          {
+            ref: "Surah Ya-Sin (36:79)",
+            ar: "قُلۡ يُحۡيِيهَا ٱلَّذِيٓ أَنشَأَهَآ أَوَّلَ مَرَّةٖۖ وَهُوَ بِكُلِّ خَلۡقٍ عَلِيمٌ",
+            en: "Say, \"He will give them life who produced them the first time; and He is, of all creation, Knowing.\"",
+            how: "The next verse is the answer: He will give them life who produced them the first time.",
+            howAr: "والآيةُ التالية هي الجواب: ﴿قُلۡ يُحۡيِيهَا ٱلَّذِيٓ أَنشَأَهَآ أَوَّلَ مَرَّةٖۖ وَهُوَ بِكُلِّ خَلۡقٍ عَلِيمٌ﴾."
+          }
+        ],
+        ref: "Surah Ya-Sin (36:78), read with 36:79 and 36:82; the man with the bone: Tafsir Ibn Kathir on 36:78; 'the son of Adam denied Me': Sahih al-Bukhari 4974, from Abu Hurayrah",
+        refAr: "سورة يس، الآية ٧٨، مع الآيتين ٧٩ و٨٢؛ وصاحبُ العظم: تفسير ابن كثير عند الآية. وكذّبني ابنُ آدم: صحيح البخاري ٤٩٧٤، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -16656,6 +16886,13 @@ const TADABBUR = {
             en: "Close friends, that Day, will be enemies to each other, except for the righteous",
             how: "'Abasa shows the flight from family; Az-Zukhruf names the one tie that holds: close friends become enemies — except the God-fearing.",
             howAr: "عبسَ تُريك الفرارَ من الأهل، والزخرفُ تسمّي الرابطةَ الوحيدة التي تثبت: ﴿ٱلۡأَخِلَّآءُ يَوۡمَئِذِۭ بَعۡضُهُمۡ لِبَعۡضٍ عَدُوٌّ إِلَّا ٱلۡمُتَّقِينَ﴾."
+          },
+          {
+            ref: "Surah Fatir (35:18)",
+            ar: "وَلَا تَزِرُ وَازِرَةٞ وِزۡرَ أُخۡرَىٰۚ وَإِن تَدۡعُ مُثۡقَلَةٌ إِلَىٰ حِمۡلِهَا لَا يُحۡمَلۡ مِنۡهُ شَيۡءٞ وَلَوۡ كَانَ ذَا قُرۡبَىٰٓۗ إِنَّمَا تُنذِرُ ٱلَّذِينَ يَخۡشَوۡنَ رَبَّهُم بِٱلۡغَيۡبِ وَأَقَامُواْ ٱلصَّلَوٰةَۚ وَمَن تَزَكَّىٰ فَإِنَّمَا يَتَزَكَّىٰ لِنَفۡسِهِۦۚ وَإِلَى ٱللَّهِ ٱلۡمَصِيرُ",
+            en: "And no bearer of burdens will bear the burden of another. And if a heavily laden soul calls [another] to [carry some of] its load, nothing of it will be carried, even if he should be a close relative. You can only warn those who fear their Lord unseen and have established prayer. And whoever purifies himself only purifies himself for [the benefit of] his soul. And to Allah is the [final] destination.",
+            how: "Fatir gives the same day: one weighed down calls for help with its load, and nothing is carried, even by a near relative.",
+            howAr: "وفاطرُ تذكر اليومَ نفسه: ﴿وَإِن تَدۡعُ مُثۡقَلَةٌ إِلَىٰ حِمۡلِهَا لَا يُحۡمَلۡ مِنۡهُ شَيۡءٞ وَلَوۡ كَانَ ذَا قُرۡبَىٰٓۗ﴾."
           }
         ],
         ref: "Surah Abasa (80:34-37)",

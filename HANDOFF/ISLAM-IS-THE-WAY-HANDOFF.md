@@ -8248,6 +8248,12 @@ the home count 578 → 666, runs counted in full):**
     81 (edition 244 — the quote skips the narrator's aside on Abu
     Kurayb's wording), 2963 (edition 7430); al-Bukhari 6416. Return links
     added in 3:133, 7:12, 79:24). Home 738.
+21. 23:99, 28:78, 30:39, 36:78, 26:215, 27:30, 35:18, 62:11 (all already
+    pointed at; Monday fill 7 December 2026; al-Bukhari 4974, 4771, 7, 936.
+    28:78 and 30:39 are marked ikhtilaf: Ibn Kathir's two readings of
+    'knowledge I have', and of the riba there (a gift given to get more
+    back — Ibn Abbas, Mujahid — or forbidden interest). Return links added
+    in 4:18 and 80:34). Home 746.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
