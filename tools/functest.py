@@ -18,6 +18,12 @@ import os, sys, re, traceback
 from playwright.sync_api import sync_playwright
 
 BASE = os.environ.get("IITW_BASE", "http://localhost:8791/")
+if os.environ.get("IITW_SERVE_DIR"):
+    # Serve that folder from inside this process for this run only (see
+    # tools/selfserve.py) instead of needing a server started beforehand.
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from selfserve import serve
+    BASE = serve(os.environ["IITW_SERVE_DIR"])
 CHANNEL = None if os.environ.get("IITW_BROWSER") == "chromium" else "msedge"
 BLOCK = ("abacus.jasoncameron.dev", "countapi.mileshilliard.com", "everyayah.com", "cdn.islamic.network")
 

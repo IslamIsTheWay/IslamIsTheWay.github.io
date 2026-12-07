@@ -8352,3 +8352,30 @@ verify before the usage runs out.
 * Lock file C:\Users\User\.claude\iitw-monday.lock (stale after 4½ hours).
   Durable hadith cache: C:\Users\User\.claude\iitw-hadith-cache, copied into
   %TEMP%\iitw-hadith whenever that is missing.
+* **7 December 2026 — the first two Monday runs added nothing.** Both ran in
+  Auto mode, but the preview_start request for `islam-site-monday` was
+  declined (nobody at the computer to approve it), and no batch may go live
+  untested. Fix: **tools/selfserve.py** — with **IITW_SERVE_DIR=<folder>**,
+  tools/functest.py and tools/leakaudit.py serve that folder themselves on a
+  free localhost port for the length of the command. The task no longer
+  starts any server. (localhost, not 127.0.0.1: main.js registers the
+  service worker only on https or localhost.)
+* **leakaudit.py read only ONE page** until 7 December: it took
+  `sys.argv[2].split(",")`, so `leakaudit.py <base> a.html b.html` audited
+  a.html alone — every "leakaudit on two or three pages" before then checked
+  only the first. It now reads every argument; all 49 pages added 1–4
+  December were re-audited that day: only the language button, as expected.
+
+## 404.html — damaged links (7 December 2026)
+
+The owner shared the home link on WhatsApp and the other person got a 404.
+The site was up; the link had been damaged on the way. GitHub Pages answers
+with its bare 404 for ANY change to a path: an invisible direction mark
+(U+200E/U+200F — iPhones add them beside Arabic text), a trailing space or
+full stop, a capital letter, or a slash after ".html" — all were measured 404.
+**404.html** (served by Pages for every missing address) now strips those,
+asks the server (HEAD) whether the cleaned page exists, and opens it; only a
+truly missing page shows a bilingual message with Home and Quran buttons.
+Its links are absolute ("/…") because it is served at whatever address was
+asked for. Checked live in Edge: nine damaged links all landed on the right
+page. The cleanest link to share is https://islamistheway.github.io/ .

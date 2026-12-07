@@ -7,11 +7,21 @@ commonest bug, and the pages behind the staff login had never been looked at
 this way — the whole dashboard was English. Needs a local server and
 Playwright: python tools/leakaudit.py http://localhost:8791 staff.html
 A line that is Arabic but contains a brand name (GitHub, Gmail, Shorts) is
-reported too; read the output, do not count it."""
-import sys
+reported too; read the output, do not count it.
+
+Pages may be given comma-separated or as separate arguments — every one is
+audited. (Until 7 December 2026 only the first argument after the base was
+read, so "leakaudit.py <base> a.html b.html" silently audited a.html only.)
+With IITW_SERVE_DIR set, that folder is served from inside this process for
+this run (tools/selfserve.py) and the base argument is ignored."""
+import os, sys
 from playwright.sync_api import sync_playwright
 BASE = sys.argv[1] if len(sys.argv) > 1 else "http://localhost:8791"
-PAGES = sys.argv[2].split(",") if len(sys.argv) > 2 else ["index.html"]
+PAGES = [p for a in sys.argv[2:] for p in a.split(",") if p.strip()] or ["index.html"]
+if os.environ.get("IITW_SERVE_DIR"):
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from selfserve import serve
+    BASE = serve(os.environ["IITW_SERVE_DIR"]).rstrip("/")
 JS = """() => {
   const out = [];
   const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
