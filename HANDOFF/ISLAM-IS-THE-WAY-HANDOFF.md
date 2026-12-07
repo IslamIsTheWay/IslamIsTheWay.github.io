@@ -8227,6 +8227,12 @@ the home count 578 → 666, runs counted in full):**
     pointed at; al-Bukhari 3209, 3391, 6478, 5). Hurt section in Life
     went 14→19 (45:14, 42:41-42, 33:69 with al-Bukhari 3405, 13:22,
     23:96-98) — home 706 explained / 947 Life verses.
+17. 3:37, 18:1, 28:9, 7:55, 14:37, 9:71, 14:25, 7:200 (all already pointed
+    at; Monday fill 7 December 2026; al-Bukhari 3432, 3411, 2992, 3364,
+    6011, 481, 4698, 3282; Muslim 809 — edition 1883, arabicnumber 809.01.
+    Return links added in 2:186 and 7:199). Home 714 explained.
+    qscan.py and longsent.py take a module name: run them from
+    C:\Users\User\iitw-monday-sets with PYTHONPATH set to that folder.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
