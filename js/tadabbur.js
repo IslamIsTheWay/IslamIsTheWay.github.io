@@ -2945,6 +2945,33 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:205), read with 2:204 and 2:206",
         refAr: "سورة البقرة، الآية ٢٠٥، مع الآيتين ٢٠٤ و٢٠٦",
         strength: "quran"
+      },
+      {
+        n: 170,
+        ar: "وَإِذَا قِيلَ لَهُمُ ٱتَّبِعُواْ مَآ أَنزَلَ ٱللَّهُ قَالُواْ بَلۡ نَتَّبِعُ مَآ أَلۡفَيۡنَا عَلَيۡهِ ءَابَآءَنَآۚ أَوَلَوۡ كَانَ ءَابَآؤُهُمۡ لَا يَعۡقِلُونَ شَيۡـٔٗا وَلَا يَهۡتَدُونَ",
+        why: "And when it is said to them: follow what Allah has sent down, they say: rather, we will follow what we found our fathers doing. Even if their fathers understood nothing and were not guided? The verse does not blame respect for parents; it blames following them blindly against what Allah sent down.\n\nThe next verse gives the parable for those who will not listen: like a herdsman calling to animals that hear nothing but a call and a cry — deaf, dumb and blind, so they do not reason (2:171).\n\nThe test the verse sets is simple: was the way of the fathers based on knowledge and guidance? If not, its age is no argument for it.",
+        whyAr: "﴿وَإِذَا قِيلَ لَهُمُ ٱتَّبِعُواْ مَآ أَنزَلَ ٱللَّهُ قَالُواْ بَلۡ نَتَّبِعُ مَآ أَلۡفَيۡنَا عَلَيۡهِ ءَابَآءَنَآۚ أَوَلَوۡ كَانَ ءَابَآؤُهُمۡ لَا يَعۡقِلُونَ شَيۡـٔٗا وَلَا يَهۡتَدُونَ﴾. فالآيةُ لا تذمّ برَّ الآباء، بل تذمّ اتّباعهم بلا نظر، ولو خالفوا وحيَ ربّهم.\n\nوالآيةُ التالية تضرب المثلَ لمن لا يسمع: كراعٍ ينادي بهائمَ لا تسمع إلا صوتًا ونداءً، ثم: ﴿صُمُّۢ بُكۡمٌ عُمۡيٞ فَهُمۡ لَا يَعۡقِلُونَ﴾.\n\nوالميزانُ الذي تضعه الآيةُ بسيط: هل كان طريقُ الآباء عن علمٍ وهدى؟ وإلا فقِدَمُه ليس حجّةً له.",
+        plain: "The verse does not blame respect for parents; it blames following them blindly against what Allah sent down. Its test is simple: was the fathers' way based on knowledge and guidance? If not, its age is no argument for it. The next verse compares such people to animals that hear only a call (2:171).",
+        plainAr: "الآيةُ لا تذمّ برَّ الآباء، بل اتّباعَهم بلا نظر، ولو خالفوا وحيَ ربّهم. وميزانُها بسيط: هل كان طريقُ الآباء عن علمٍ وهدى؟ وإلا فقِدَمُه ليس حجّة. والآيةُ التالية تشبّه هؤلاء ببهائمَ لا تسمع إلا صوتًا.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:171)",
+            ar: "وَمَثَلُ ٱلَّذِينَ كَفَرُواْ كَمَثَلِ ٱلَّذِي يَنۡعِقُ بِمَا لَا يَسۡمَعُ إِلَّا دُعَآءٗ وَنِدَآءٗۚ صُمُّۢ بُكۡمٌ عُمۡيٞ فَهُمۡ لَا يَعۡقِلُونَ",
+            en: "The example of those who disbelieve is like that of one who shouts at what hears nothing but calls and cries cattle or sheep - deaf, dumb and blind, so they do not understand.",
+            how: "The next verse gives the parable for those who will not listen: deaf, dumb and blind, so they do not reason.",
+            howAr: "والآيةُ التالية تضرب المثلَ لمن لا يسمع: ﴿صُمُّۢ بُكۡمٌ عُمۡيٞ فَهُمۡ لَا يَعۡقِلُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:169)",
+            ar: "إِنَّمَا يَأۡمُرُكُم بِٱلسُّوٓءِ وَٱلۡفَحۡشَآءِ وَأَن تَقُولُواْ عَلَى ٱللَّهِ مَا لَا تَعۡلَمُونَ",
+            en: "He only orders you to evil and immorality and to say about Allah what you do not know.",
+            how: "The verse before names who calls to following without knowledge: he orders you to say about Allah what you do not know.",
+            howAr: "والآيةُ التي قبلها تذكر من يدعو إلى ذلك: ﴿وَأَن تَقُولُواْ عَلَى ٱللَّهِ مَا لَا تَعۡلَمُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:170), read with 2:171",
+        refAr: "سورة البقرة، الآية ١٧٠، مع الآية ١٧١",
+        strength: "quran"
       }
     ]
   },
@@ -5477,6 +5504,60 @@ const TADABBUR = {
         ref: "Surah Al-Qasas (28:26), read with 28:23-27",
         refAr: "سورة القصص، الآية ٢٦، مع الآيات ٢٣–٢٧",
         strength: "quran"
+      },
+      {
+        n: 13,
+        ar: "فَرَدَدۡنَٰهُ إِلَىٰٓ أُمِّهِۦ كَيۡ تَقَرَّ عَيۡنُهَا وَلَا تَحۡزَنَ وَلِتَعۡلَمَ أَنَّ وَعۡدَ ٱللَّهِ حَقّٞ وَلَٰكِنَّ أَكۡثَرَهُمۡ لَا يَعۡلَمُونَ",
+        why: "So We returned him to his mother, that her eye might be comforted and she not grieve, and that she might know that Allah's promise is true. But most of them do not know. This is the promise of 28:7 kept: do not fear and do not grieve; We will return him to you.\n\nAllah did it by a simple means: the baby refused every nurse (28:12), and his sister offered a household that would take care of him. The mother who had put her child into the river fed him again in her own house.\n\nThe verse gives three reasons: her comfort, an end to her grief, and the certainty that Allah's promise is true — the lesson she learned, and that most people never learn.",
+        whyAr: "﴿فَرَدَدۡنَٰهُ إِلَىٰٓ أُمِّهِۦ كَيۡ تَقَرَّ عَيۡنُهَا وَلَا تَحۡزَنَ وَلِتَعۡلَمَ أَنَّ وَعۡدَ ٱللَّهِ حَقّٞ وَلَٰكِنَّ أَكۡثَرَهُمۡ لَا يَعۡلَمُونَ﴾. وهذا وعدُ الآية السابعة قد تحقّق: ﴿وَلَا تَخَافِي وَلَا تَحۡزَنِيٓۖ إِنَّا رَآدُّوهُ إِلَيۡكِ﴾.\n\nوكان ذلك بسببٍ بسيط: رفض الرضيعُ كلَّ مرضعة، فاقترحت أختُه عليهم أسرةً ترعاه. فالأمُّ التي ألقت طفلها في النهر أرضعته من جديد في بيتها.\n\nوالآيةُ تذكر ثلاثةَ أسباب: أن تقرّ عينُها، وأن يزول حزنُها، وأن توقن بصدق ما وعدها به ربُّها. وهذا هو الدرسُ الذي تعلّمته، ولا يتعلّمه أكثرُ الناس.",
+        plain: "The promise of 28:7 was kept by a simple means: the baby refused every nurse, and his sister pointed them to his own mother (28:12). The mother who had put her child in the river fed him again at home — and learned with certainty that Allah's promise is true.",
+        plainAr: "تحقّق وعدُ الآية السابعة بسببٍ بسيط: رفض الرضيعُ كلَّ مرضعة، فدلّتهم أختُه على أمّه. فالأمُّ التي ألقت طفلها في النهر أرضعته من جديد في بيتها، وعلمت يقينًا أنّ ربّها يفي بما وعد.",
+        links: [
+          {
+            ref: "Surah Al-Qasas (28:7)",
+            ar: "وَأَوۡحَيۡنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنۡ أَرۡضِعِيهِۖ فَإِذَا خِفۡتِ عَلَيۡهِ فَأَلۡقِيهِ فِي ٱلۡيَمِّ وَلَا تَخَافِي وَلَا تَحۡزَنِيٓۖ إِنَّا رَآدُّوهُ إِلَيۡكِ وَجَاعِلُوهُ مِنَ ٱلۡمُرۡسَلِينَ",
+            en: "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\"",
+            how: "This is the promise of 28:7 kept: do not fear and do not grieve; We will return him to you.",
+            howAr: "وهذا وعدُ الآية السابعة قد تحقّق: ﴿وَلَا تَخَافِي وَلَا تَحۡزَنِيٓۖ إِنَّا رَآدُّوهُ إِلَيۡكِ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:12)",
+            ar: "۞ وَحَرَّمۡنَا عَلَيۡهِ ٱلۡمَرَاضِعَ مِن قَبۡلُ فَقَالَتۡ هَلۡ أَدُلُّكُمۡ عَلَىٰٓ أَهۡلِ بَيۡتٖ يَكۡفُلُونَهُۥ لَكُمۡ وَهُمۡ لَهُۥ نَٰصِحُونَ",
+            en: "And We had prevented from him [all] wet nurses before, so she said, \"Shall I direct you to a household that will be responsible for him for you while they are to him [for his upbringing] sincere?\"",
+            how: "The verse before gives the means: We had forbidden him all wet-nurses before.",
+            howAr: "والآيةُ التي قبلها تذكر السبب: ﴿وَحَرَّمۡنَا عَلَيۡهِ ٱلۡمَرَاضِعَ مِن قَبۡلُ﴾."
+          }
+        ],
+        ref: "Surah Al-Qasas (28:13), read with 28:7 and 28:12",
+        refAr: "سورة القصص، الآية ١٣، مع الآيتين ٧ و١٢",
+        strength: "quran"
+      },
+      {
+        n: 81,
+        ar: "فَخَسَفۡنَا بِهِۦ وَبِدَارِهِ ٱلۡأَرۡضَ فَمَا كَانَ لَهُۥ مِن فِئَةٖ يَنصُرُونَهُۥ مِن دُونِ ٱللَّهِ وَمَا كَانَ مِنَ ٱلۡمُنتَصِرِينَ",
+        why: "So We caused the earth to swallow him and his home. He had no company to help him against Allah, nor could he defend himself. This is the end of Qarun, who said of his wealth: I was only given it because of knowledge I have (28:78).\n\nThe next verse shows the change in the people who had wished for his wealth the day before: they said, ah, Allah extends provision to whom He wills; had Allah not been gracious to us, He would have made the earth swallow us too (28:82).\n\nThe wealth he thought he had earned by his own knowledge went down with him; neither it nor his supporters could help.",
+        whyAr: "﴿فَخَسَفۡنَا بِهِۦ وَبِدَارِهِ ٱلۡأَرۡضَ فَمَا كَانَ لَهُۥ مِن فِئَةٖ يَنصُرُونَهُۥ مِن دُونِ ٱللَّهِ وَمَا كَانَ مِنَ ٱلۡمُنتَصِرِينَ﴾. هذه نهايةُ قارون الذي قال عن ماله: ﴿إِنَّمَآ أُوتِيتُهُۥ عَلَىٰ عِلۡمٍ عِندِيٓۚ﴾.\n\nوالآيةُ التالية تُريك تغيّرَ الذين تمنّوا ماله بالأمس: صاروا يعترفون بأنّ الرزق بيد ربّهم يوسّعه على من أراد، ولولا فضلُه عليهم لأصابهم ما أصابه.\n\nفالمالُ الذي ظنّ أنّه كسبه بعلمه نزل معه، ولم ينفعه هو ولا أنصارُه.",
+        plain: "The end of Qarun, who claimed he earned his wealth by his own knowledge (28:78): the earth swallowed him and his house, and no supporter could help. The people who had envied him the day before now thanked Allah it was not them (28:82).",
+        plainAr: "هذه نهايةُ قارون الذي ادّعى أنّه كسب ماله بعلمه: ابتلعته الأرضُ هو وداره، ولم ينفعه أنصار. والذين حسدوه بالأمس صاروا يحمدون الله أنّهم لم يكونوا مكانه.",
+        links: [
+          {
+            ref: "Surah Al-Qasas (28:78)",
+            ar: "قَالَ إِنَّمَآ أُوتِيتُهُۥ عَلَىٰ عِلۡمٍ عِندِيٓۚ أَوَلَمۡ يَعۡلَمۡ أَنَّ ٱللَّهَ قَدۡ أَهۡلَكَ مِن قَبۡلِهِۦ مِنَ ٱلۡقُرُونِ مَنۡ هُوَ أَشَدُّ مِنۡهُ قُوَّةٗ وَأَكۡثَرُ جَمۡعٗاۚ وَلَا يُسۡـَٔلُ عَن ذُنُوبِهِمُ ٱلۡمُجۡرِمُونَ",
+            en: "He said, \"I was only given it because of knowledge I have.\" Did he not know that Allah had destroyed before him of generations those who were greater than him in power and greater in accumulation [of wealth]? But the criminals, about their sins, will not be asked.",
+            how: "His claim before the fall: I was only given it because of knowledge I have.",
+            howAr: "ودعواه قبل السقوط: ﴿إِنَّمَآ أُوتِيتُهُۥ عَلَىٰ عِلۡمٍ عِندِيٓۚ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:82)",
+            ar: "وَأَصۡبَحَ ٱلَّذِينَ تَمَنَّوۡاْ مَكَانَهُۥ بِٱلۡأَمۡسِ يَقُولُونَ وَيۡكَأَنَّ ٱللَّهَ يَبۡسُطُ ٱلرِّزۡقَ لِمَن يَشَآءُ مِنۡ عِبَادِهِۦ وَيَقۡدِرُۖ لَوۡلَآ أَن مَّنَّ ٱللَّهُ عَلَيۡنَا لَخَسَفَ بِنَاۖ وَيۡكَأَنَّهُۥ لَا يُفۡلِحُ ٱلۡكَٰفِرُونَ",
+            en: "And those who had wished for his position the previous day began to say, \"Oh, how Allah extends provision to whom He wills of His servants and restricts it! If not that Allah had conferred favor on us, He would have caused it to swallow us. Oh, how the disbelievers do not succeed!\"",
+            how: "The next verse shows those who envied him the day before, now saying: Allah extends provision to whom He wills.",
+            howAr: "والآيةُ التالية تُريك من حسدوه بالأمس: ﴿وَأَصۡبَحَ ٱلَّذِينَ تَمَنَّوۡاْ مَكَانَهُۥ بِٱلۡأَمۡسِ يَقُولُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Qasas (28:81), read with 28:78 and 28:82",
+        refAr: "سورة القصص، الآية ٨١، مع الآيتين ٧٨ و٨٢",
+        strength: "quran"
       }
     ]
   },
@@ -7541,6 +7622,33 @@ const TADABBUR = {
         ref: "Surah An-Nisa' (4:18), read with 4:17 and Yunus (10:90-91); read together: Tafsir Ibn Kathir on 4:18; the sun from the west: Sahih Muslim 2703, from Abu Hurayrah",
         refAr: "سورة النساء، الآية ١٨، مع الآية ١٧ وسورة يونس ٩٠–٩١؛ وقراءتُهما معًا: تفسير ابن كثير عند الآية. وطلوعُ الشمس من مغربها: صحيح مسلم ٢٧٠٣، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 76,
+        ar: "ٱلَّذِينَ ءَامَنُواْ يُقَٰتِلُونَ فِي سَبِيلِ ٱللَّهِۖ وَٱلَّذِينَ كَفَرُواْ يُقَٰتِلُونَ فِي سَبِيلِ ٱلطَّٰغُوتِ فَقَٰتِلُوٓاْ أَوۡلِيَآءَ ٱلشَّيۡطَٰنِۖ إِنَّ كَيۡدَ ٱلشَّيۡطَٰنِ كَانَ ضَعِيفًا",
+        why: "Those who believe fight in the way of Allah, and those who disbelieve fight in the way of false gods. So fight the allies of Satan; indeed, the plot of Satan has always been weak. The verse divides the two sides by whose way they fight in.\n\nIts last words are the comfort: Satan's plot is weak. Al 'Imran says the same at Uhud: that is only Satan who frightens you of his allies; so do not fear them, but fear Me, if you are believers (3:175).\n\nSatan's plot looks strong to those who fear it; the verse measures it against Allah, and calls it weak.",
+        whyAr: "﴿ٱلَّذِينَ ءَامَنُواْ يُقَٰتِلُونَ فِي سَبِيلِ ٱللَّهِۖ وَٱلَّذِينَ كَفَرُواْ يُقَٰتِلُونَ فِي سَبِيلِ ٱلطَّٰغُوتِ فَقَٰتِلُوٓاْ أَوۡلِيَآءَ ٱلشَّيۡطَٰنِۖ إِنَّ كَيۡدَ ٱلشَّيۡطَٰنِ كَانَ ضَعِيفًا﴾.\n\nوآخرُ كلماتها هي التطمين: كيدُ الشيطان ضعيف. وآلُ عمران تقول المعنى نفسه بعد أحد: ﴿إِنَّمَا ذَٰلِكُمُ ٱلشَّيۡطَٰنُ يُخَوِّفُ أَوۡلِيَآءَهُۥ فَلَا تَخَافُوهُمۡ وَخَافُونِ إِن كُنتُم مُّؤۡمِنِينَ﴾.\n\nفكيدُ الشيطان يبدو قويًّا لمن يخافه، والآيةُ تقيسه بالله فتصفه بالضعف.",
+        plain: "The two sides are divided by whose way they fight in — Allah's or the false gods'. And the comfort is in the last words: Satan's plot has always been weak. Al 'Imran says the same: Satan only frightens you of his allies — fear Me instead (3:175).",
+        plainAr: "الفريقان يتميّزان بطريق من يقاتلون فيه: طريق الله أو طريق الطاغوت. والتطمينُ في آخر الكلمات: مكرُ الشيطان واهنٌ على الدوام. وآلُ عمران تقول ذلك: الشيطانُ يخوّف من أوليائه فقط، فخافوا الله وحده.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:175)",
+            ar: "إِنَّمَا ذَٰلِكُمُ ٱلشَّيۡطَٰنُ يُخَوِّفُ أَوۡلِيَآءَهُۥ فَلَا تَخَافُوهُمۡ وَخَافُونِ إِن كُنتُم مُّؤۡمِنِينَ",
+            en: "That is only Satan who frightens [you] of his supporters. So fear them not, but fear Me, if you are [indeed] believers.",
+            how: "Al 'Imran gives the same comfort: that is only Satan who frightens you of his allies — so do not fear them, but fear Me.",
+            howAr: "وآلُ عمران تذكر التطمينَ نفسه: ﴿إِنَّمَا ذَٰلِكُمُ ٱلشَّيۡطَٰنُ يُخَوِّفُ أَوۡلِيَآءَهُۥ فَلَا تَخَافُوهُمۡ وَخَافُونِ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:75)",
+            ar: "وَمَا لَكُمۡ لَا تُقَٰتِلُونَ فِي سَبِيلِ ٱللَّهِ وَٱلۡمُسۡتَضۡعَفِينَ مِنَ ٱلرِّجَالِ وَٱلنِّسَآءِ وَٱلۡوِلۡدَٰنِ ٱلَّذِينَ يَقُولُونَ رَبَّنَآ أَخۡرِجۡنَا مِنۡ هَٰذِهِ ٱلۡقَرۡيَةِ ٱلظَّالِمِ أَهۡلُهَا وَٱجۡعَل لَّنَا مِن لَّدُنكَ وَلِيّٗا وَٱجۡعَل لَّنَا مِن لَّدُنكَ نَصِيرًا",
+            en: "And what is [the matter] with you that you fight not in the cause of Allah and [for] the oppressed among men, women, and children who say, \"Our Lord, take us out of this city of oppressive people and appoint for us from Yourself a protector and appoint for us from Yourself a helper?\"",
+            how: "The verse before gives the reason to fight: the weak men, women and children who cry, our Lord, take us out of this town of oppressors.",
+            howAr: "والآيةُ التي قبلها تذكر السبب: ﴿وَٱلۡمُسۡتَضۡعَفِينَ مِنَ ٱلرِّجَالِ وَٱلنِّسَآءِ وَٱلۡوِلۡدَٰنِ﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:76), read with Al 'Imran (3:175)",
+        refAr: "سورة النساء، الآية ٧٦، مع سورة آل عمران ١٧٥",
+        strength: "quran"
       }
     ]
   },
@@ -9660,6 +9768,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Anfal (8:62), read with 8:61 and 8:63",
         refAr: "سورة الأنفال، الآية ٦٢، مع الآيتين ٦١ و٦٣",
+        strength: "quran"
+      },
+      {
+        n: 22,
+        ar: "۞ إِنَّ شَرَّ ٱلدَّوَآبِّ عِندَ ٱللَّهِ ٱلصُّمُّ ٱلۡبُكۡمُ ٱلَّذِينَ لَا يَعۡقِلُونَ",
+        why: "Indeed, the worst of living creatures in the sight of Allah are the deaf and dumb who do not reason. The verse before warns: do not be like those who say 'we have heard' while they do not hear (8:21).\n\nThese people have ears and tongues; they are called deaf and dumb because they do not use them for what they were given for: to hear the truth and speak it. The fault is not in the senses, but in refusing to reason.\n\nAl-Baqarah uses the same three words for the blind followers: deaf, dumb and blind, so they do not reason (2:171).",
+        whyAr: "﴿۞ إِنَّ شَرَّ ٱلدَّوَآبِّ عِندَ ٱللَّهِ ٱلصُّمُّ ٱلۡبُكۡمُ ٱلَّذِينَ لَا يَعۡقِلُونَ﴾. والآيةُ التي قبلها تحذّر: ﴿وَلَا تَكُونُواْ كَٱلَّذِينَ قَالُواْ سَمِعۡنَا وَهُمۡ لَا يَسۡمَعُونَ﴾.\n\nفلهؤلاء آذانٌ وألسنة، وسُمّوا صمًّا بكمًا لأنّهم لا يستعملونها فيما خُلقت له: أن تسمع الحقَّ وتنطق به. فالعيبُ ليس في الحواسّ، بل في رفض التفكير.\n\nوالبقرةُ تستعمل الكلماتِ نفسها للمقلّدين: ﴿صُمُّۢ بُكۡمٌ عُمۡيٞ فَهُمۡ لَا يَعۡقِلُونَ﴾.",
+        plain: "They have ears and tongues; they are called deaf and dumb because they will not use them to hear the truth and speak it. The fault is not in the senses but in refusing to reason — like those who say 'we have heard' and do not hear (8:21).",
+        plainAr: "لهم آذانٌ وألسنة، وسُمّوا صمًّا بكمًا لأنّهم لا يستعملونها في سماع الحقّ والنطق به. فالعيبُ ليس في الحواسّ، بل في رفض التفكير، كالذين يقولون إنّهم سمعوا وهم لم يسمعوا.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:171)",
+            ar: "وَمَثَلُ ٱلَّذِينَ كَفَرُواْ كَمَثَلِ ٱلَّذِي يَنۡعِقُ بِمَا لَا يَسۡمَعُ إِلَّا دُعَآءٗ وَنِدَآءٗۚ صُمُّۢ بُكۡمٌ عُمۡيٞ فَهُمۡ لَا يَعۡقِلُونَ",
+            en: "The example of those who disbelieve is like that of one who shouts at what hears nothing but calls and cries cattle or sheep - deaf, dumb and blind, so they do not understand.",
+            how: "Al-Baqarah uses the same words for the blind followers: deaf, dumb and blind, so they do not reason.",
+            howAr: "والبقرةُ تستعمل الكلماتِ نفسها للمقلّدين: ﴿صُمُّۢ بُكۡمٌ عُمۡيٞ فَهُمۡ لَا يَعۡقِلُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:21)",
+            ar: "وَلَا تَكُونُواْ كَٱلَّذِينَ قَالُواْ سَمِعۡنَا وَهُمۡ لَا يَسۡمَعُونَ",
+            en: "And do not be like those who say, \"We have heard,\" while they do not hear.",
+            how: "The verse before gives the warning: do not be like those who say 'we have heard' while they do not hear.",
+            howAr: "والآيةُ التي قبلها تحذّر: ﴿وَلَا تَكُونُواْ كَٱلَّذِينَ قَالُواْ سَمِعۡنَا وَهُمۡ لَا يَسۡمَعُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Anfal (8:22), read with 8:21 and Al-Baqarah (2:171)",
+        refAr: "سورة الأنفال، الآية ٢٢، مع الآية ٢١ وسورة البقرة ١٧١",
         strength: "quran"
       }
     ]
@@ -14478,6 +14613,33 @@ const TADABBUR = {
         ref: "Surah Ya-Sin (36:78), read with 36:79 and 36:82; the man with the bone: Tafsir Ibn Kathir on 36:78; 'the son of Adam denied Me': Sahih al-Bukhari 4974, from Abu Hurayrah",
         refAr: "سورة يس، الآية ٧٨، مع الآيتين ٧٩ و٨٢؛ وصاحبُ العظم: تفسير ابن كثير عند الآية. وكذّبني ابنُ آدم: صحيح البخاري ٤٩٧٤، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 79,
+        ar: "قُلۡ يُحۡيِيهَا ٱلَّذِيٓ أَنشَأَهَآ أَوَّلَ مَرَّةٖۖ وَهُوَ بِكُلِّ خَلۡقٍ عَلِيمٌ",
+        why: "Say: He will give them life who produced them the first time; and He knows every creation. It answers the man in the verse before who struck a parable and forgot his own creation: who will give life to bones when they have crumbled? (36:78).\n\nThe answer is the man's own beginning: the One who made him from nothing can make him again. And He knows every creation — every scattered part of every body.\n\nThe next verse adds a sign from daily life: the One who made fire for you from the green tree (36:80). Life from dust is no stranger than fire from a green branch.",
+        whyAr: "﴿قُلۡ يُحۡيِيهَا ٱلَّذِيٓ أَنشَأَهَآ أَوَّلَ مَرَّةٖۖ وَهُوَ بِكُلِّ خَلۡقٍ عَلِيمٌ﴾. وهي جوابُ الرجل في الآية التي قبلها، الذي جادل بمثالٍ وغفل عن أصل خلقه: ﴿قَالَ مَن يُحۡيِ ٱلۡعِظَٰمَ وَهِيَ رَمِيمٞ﴾.\n\nفالجوابُ هو بدايةُ الرجل نفسه: من خلقه من لا شيء يقدر أن يعيده. وهو يعلم كلَّ خلق، أي كلَّ جزءٍ تفرّق من كلّ جسد.\n\nوالآيةُ التالية تضيف آيةً من الحياة اليوميّة: ﴿ٱلَّذِي جَعَلَ لَكُم مِّنَ ٱلشَّجَرِ ٱلۡأَخۡضَرِ نَارٗا﴾. فالحياةُ من التراب ليست أغربَ من النار من غصنٍ أخضر.",
+        plain: "The answer to 'who will give life to crumbled bones?' (36:78) is the man's own beginning: the One who made him from nothing can make him again, and He knows every scattered part. The next verse adds a sign from daily life: fire from the green tree (36:80).",
+        plainAr: "جوابُ من سأل عمّن يحيي العظامَ البالية هو بدايتُه هو: من خلقه من لا شيء يقدر أن يعيده، ويعلم كلَّ جزءٍ تفرّق. والآيةُ التالية تضيف آيةً من الحياة اليوميّة: اشتعالُ النار من الأغصان الخضراء.",
+        links: [
+          {
+            ref: "Surah Ya-Sin (36:78)",
+            ar: "وَضَرَبَ لَنَا مَثَلٗا وَنَسِيَ خَلۡقَهُۥۖ قَالَ مَن يُحۡيِ ٱلۡعِظَٰمَ وَهِيَ رَمِيمٞ",
+            en: "And he presents for Us an example and forgets his [own] creation. He says, \"Who will give life to bones while they are disintegrated?\"",
+            how: "The verse before is the question it answers: who will give life to bones when they have crumbled?",
+            howAr: "والآيةُ التي قبلها هي السؤالُ الذي تجيب عنه: ﴿قَالَ مَن يُحۡيِ ٱلۡعِظَٰمَ وَهِيَ رَمِيمٞ﴾."
+          },
+          {
+            ref: "Surah Ya-Sin (36:80)",
+            ar: "ٱلَّذِي جَعَلَ لَكُم مِّنَ ٱلشَّجَرِ ٱلۡأَخۡضَرِ نَارٗا فَإِذَآ أَنتُم مِّنۡهُ تُوقِدُونَ",
+            en: "[It is] He who made for you from the green tree, fire, and then from it you ignite.",
+            how: "The next verse adds a sign from daily life: He made fire for you from the green tree.",
+            howAr: "والآيةُ التالية تضيف آيةً من الحياة اليوميّة: ﴿ٱلَّذِي جَعَلَ لَكُم مِّنَ ٱلشَّجَرِ ٱلۡأَخۡضَرِ نَارٗا﴾."
+          }
+        ],
+        ref: "Surah Ya-Sin (36:79), read with 36:78 and 36:80",
+        refAr: "سورة يس، الآية ٧٩، مع الآيتين ٧٨ و٨٠",
+        strength: "quran"
       }
     ]
   },
@@ -15296,6 +15458,33 @@ const TADABBUR = {
         ],
         ref: "Surah Fussilat (41:42), read with 41:41, Al-Hijr (15:9) and An-Nisa' (4:82)",
         refAr: "سورة فصّلت، الآية ٤٢، مع الآية ٤١ وسورة الحجر ٩ وسورة النساء ٨٢",
+        strength: "quran"
+      },
+      {
+        n: 36,
+        ar: "وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ فَٱسۡتَعِذۡ بِٱللَّهِۖ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ",
+        why: "And if a prompting from Satan stirs you, seek refuge in Allah; indeed, He is the All-Hearing, the All-Knowing. It comes straight after the command to repel evil with what is better, so that an enemy becomes like a close friend (41:34), and: none is granted it except those who are patient (41:35).\n\nThe order matters: when someone wrongs you and you try to answer with good, Satan stirs anger to make you answer like for like. The cure is named: seek refuge in Allah.\n\nAl-A'raf gives the same command in almost the same words, also straight after a command to forgive (7:199-200).",
+        whyAr: "﴿وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ فَٱسۡتَعِذۡ بِٱللَّهِۖ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ﴾. وتأتي بعد الأمر بأن تردّ الإساءة بما هو أجمل، حتى يصير العدوُّ كالصديق الحميم، ثم: ﴿وَمَا يُلَقَّىٰهَآ إِلَّا ٱلَّذِينَ صَبَرُواْ﴾.\n\nوالترتيبُ مهمّ: حين يسيء إليك أحد وتحاول أن تردّ بالخير، يحرّك الشيطانُ الغضبَ لتردّ بالمثل. والعلاجُ مذكور: الاستعاذةُ بالله.\n\nوالأعرافُ تذكر الأمرَ نفسه بكلماتٍ قريبة جدًّا، وبعد أمرٍ بالعفو أيضًا: ﴿وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ فَٱسۡتَعِذۡ بِٱللَّهِۚ﴾.",
+        plain: "It comes right after the command to repel evil with what is better (41:34-35). When you try to answer harm with good, Satan stirs anger to make you answer like for like — and the cure is to seek refuge in Allah. Al-A'raf gives the same command after a command to forgive (7:199-200).",
+        plainAr: "تأتي بعد الأمر بدفع السيّئة بالأحسن. فحين تحاول أن تردّ الإساءة بالخير، يحرّك الشيطانُ الغضبَ لتردّ بالمثل، والعلاجُ الاستعاذةُ بالله. والأعرافُ تذكر الأمرَ نفسه بعد أمرٍ بالعفو.",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:200)",
+            ar: "وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ فَٱسۡتَعِذۡ بِٱللَّهِۚ إِنَّهُۥ سَمِيعٌ عَلِيمٌ",
+            en: "And if an evil suggestion comes to you from Satan, then seek refuge in Allah. Indeed, He is Hearing and Knowing.",
+            how: "Al-A'raf gives the same command in almost the same words, also straight after a command to forgive.",
+            howAr: "والأعرافُ تذكر الأمرَ نفسه بكلماتٍ قريبة جدًّا: ﴿وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ فَٱسۡتَعِذۡ بِٱللَّهِۚ﴾."
+          },
+          {
+            ref: "Surah Fussilat (41:35)",
+            ar: "وَمَا يُلَقَّىٰهَآ إِلَّا ٱلَّذِينَ صَبَرُواْ وَمَا يُلَقَّىٰهَآ إِلَّا ذُو حَظٍّ عَظِيمٖ",
+            en: "But none is granted it except those who are patient, and none is granted it except one having a great portion [of good].",
+            how: "The verse before says who can repel evil with good: none but those who are patient.",
+            howAr: "والآيةُ التي قبلها تذكر من يقدر على ذلك: ﴿وَمَا يُلَقَّىٰهَآ إِلَّا ٱلَّذِينَ صَبَرُواْ﴾."
+          }
+        ],
+        ref: "Surah Fussilat (41:36), read with 41:34-35 and Al-A'raf (7:199-200)",
+        refAr: "سورة فصّلت، الآية ٣٦، مع الآيتين ٣٤ و٣٥ وسورة الأعراف ١٩٩–٢٠٠",
         strength: "quran"
       }
     ]
@@ -16267,6 +16456,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Hujurat (49:3), read with 49:2 and Luqman (31:19); Abu Bakr and 'Umar: Sahih al-Bukhari 4845, from Ibn Abi Mulaykah and Ibn az-Zubayr; Thabit ibn Qays: Sahih al-Bukhari 4846, from Anas",
         refAr: "سورة الحجرات، الآية ٣، مع الآية ٢ وسورة لقمان ١٩؛ وأبو بكر وعمر: صحيح البخاري ٤٨٤٥، عن ابن أبي مليكة وابن الزبير. وثابتُ بن قيس: صحيح البخاري ٤٨٤٦، عن أنس رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 2,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَرۡفَعُوٓاْ أَصۡوَٰتَكُمۡ فَوۡقَ صَوۡتِ ٱلنَّبِيِّ وَلَا تَجۡهَرُواْ لَهُۥ بِٱلۡقَوۡلِ كَجَهۡرِ بَعۡضِكُمۡ لِبَعۡضٍ أَن تَحۡبَطَ أَعۡمَٰلُكُمۡ وَأَنتُمۡ لَا تَشۡعُرُونَ",
+        why: "O you who believe, do not raise your voices above the voice of the Prophet, nor speak loudly to him as you speak loudly to one another, lest your deeds become worthless while you do not perceive. A loud voice can cost a person his deeds without his noticing.\n\nThabit ibn Qays, who had a naturally loud voice, stayed home in grief after this verse came, thinking he was among the people of the Fire. The Prophet ﷺ sent word to him: 'you are not among the people of the Fire, but among the people of Paradise' (al-Bukhari 4846, from Anas).\n\nThe next verse praises the opposite: those who lower their voices in the presence of the Messenger of Allah — Allah has tested their hearts for taqwa (49:3).",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَرۡفَعُوٓاْ أَصۡوَٰتَكُمۡ فَوۡقَ صَوۡتِ ٱلنَّبِيِّ وَلَا تَجۡهَرُواْ لَهُۥ بِٱلۡقَوۡلِ كَجَهۡرِ بَعۡضِكُمۡ لِبَعۡضٍ أَن تَحۡبَطَ أَعۡمَٰلُكُمۡ وَأَنتُمۡ لَا تَشۡعُرُونَ﴾. فرفعُ الصوت قد يُذهب عملَ صاحبه وهو لا يشعر.\n\nوكان ثابتُ بن قيس جهيرَ الصوت بطبعه، فجلس في بيته حزينًا بعد نزولها، يظنّ أنّه من أهل النار. فأرسل إليه النبيّ ﷺ: «إِنَّكَ لَسْتَ مِنْ أَهْلِ النَّارِ، وَلَكِنَّكَ مِنْ أَهْلِ الْجَنَّةِ» (البخاري ٤٨٤٦، عن أنس رضي الله عنه).\n\nوالآيةُ التالية تمدح العكس: ﴿إِنَّ ٱلَّذِينَ يَغُضُّونَ أَصۡوَٰتَهُمۡ عِندَ رَسُولِ ٱللَّهِ أُوْلَٰٓئِكَ ٱلَّذِينَ ٱمۡتَحَنَ ٱللَّهُ قُلُوبَهُمۡ لِلتَّقۡوَىٰۚ﴾.",
+        plain: "A raised voice before the Prophet ﷺ could cost a person his deeds without his noticing. Thabit ibn Qays, loud by nature, stayed home in grief, thinking he was of the Fire — and the Prophet ﷺ sent word that he was of the people of Paradise (al-Bukhari 4846). The next verse praises those who lower their voices (49:3).",
+        plainAr: "رفعُ الصوت عند النبيّ ﷺ قد يُذهب العملَ وصاحبُه لا يشعر. وكان ثابتُ بن قيس جهيرَ الصوت، فجلس في بيته حزينًا يظنّ أنّه من أهل النار، فأخبره النبيّ ﷺ أنّه من أهل الجنّة (البخاري ٤٨٤٦). والآيةُ التالية تمدح من يخفضون أصواتهم.",
+        links: [
+          {
+            ref: "Surah Al-Hujurat (49:3)",
+            ar: "إِنَّ ٱلَّذِينَ يَغُضُّونَ أَصۡوَٰتَهُمۡ عِندَ رَسُولِ ٱللَّهِ أُوْلَٰٓئِكَ ٱلَّذِينَ ٱمۡتَحَنَ ٱللَّهُ قُلُوبَهُمۡ لِلتَّقۡوَىٰۚ لَهُم مَّغۡفِرَةٞ وَأَجۡرٌ عَظِيمٌ",
+            en: "Indeed, those who lower their voices before the Messenger of Allah - they are the ones whose hearts Allah has tested for righteousness. For them is forgiveness and great reward.",
+            how: "The next verse praises the opposite: those who lower their voices — Allah has tested their hearts for taqwa.",
+            howAr: "والآيةُ التالية تمدح العكس: ﴿إِنَّ ٱلَّذِينَ يَغُضُّونَ أَصۡوَٰتَهُمۡ عِندَ رَسُولِ ٱللَّهِ﴾."
+          },
+          {
+            ref: "Surah Al-Hujurat (49:1)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُقَدِّمُواْ بَيۡنَ يَدَيِ ٱللَّهِ وَرَسُولِهِۦۖ وَٱتَّقُواْ ٱللَّهَۚ إِنَّ ٱللَّهَ سَمِيعٌ عَلِيمٞ",
+            en: "O you who have believed, do not put [yourselves] before Allah and His Messenger but fear Allah. Indeed, Allah is Hearing and Knowing.",
+            how: "The verse before gives the first manner with the Messenger: do not put yourselves before Allah and His Messenger.",
+            howAr: "والآيةُ التي قبلها تذكر الأدبَ الأوّل مع الرسول: ﴿لَا تُقَدِّمُواْ بَيۡنَ يَدَيِ ٱللَّهِ وَرَسُولِهِۦۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Hujurat (49:2), read with 49:3; Thabit ibn Qays: Sahih al-Bukhari 4846, from Anas ibn Malik",
+        refAr: "سورة الحجرات، الآية ٢، مع الآية ٣؛ وثابتُ بن قيس: صحيح البخاري ٤٨٤٦، عن أنس بن مالك رضي الله عنه",
         strength: "hadith"
       }
     ]

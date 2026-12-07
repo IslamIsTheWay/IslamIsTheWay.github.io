@@ -8293,6 +8293,9 @@ the home count 578 → 666, runs counted in full):**
     pointed at; Monday fill 7 December 2026; al-Bukhari 4771). Home 802.
     Trap: hexact's end phrase is matched after NFD, so ئ becomes يي —
     'شيئا' must be written 'شييا' (and 'شئت' 'شيت').
+29. 2:170, 8:22, 28:13, 28:81, 4:76, 41:36, 36:79, 49:2 (all already
+    pointed at; Monday fill 7 December 2026; al-Bukhari 4846 — Thabit ibn
+    Qays). Home 810.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
