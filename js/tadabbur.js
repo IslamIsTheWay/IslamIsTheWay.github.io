@@ -5666,6 +5666,33 @@ const TADABBUR = {
         ref: "Surah Al-Qasas (28:81), read with 28:78 and 28:82",
         refAr: "سورة القصص، الآية ٨١، مع الآيتين ٧٨ و٨٢",
         strength: "quran"
+      },
+      {
+        n: 57,
+        ar: "وَقَالُوٓاْ إِن نَّتَّبِعِ ٱلۡهُدَىٰ مَعَكَ نُتَخَطَّفۡ مِنۡ أَرۡضِنَآۚ أَوَلَمۡ نُمَكِّن لَّهُمۡ حَرَمًا ءَامِنٗا يُجۡبَىٰٓ إِلَيۡهِ ثَمَرَٰتُ كُلِّ شَيۡءٖ رِّزۡقٗا مِّن لَّدُنَّا وَلَٰكِنَّ أَكۡثَرَهُمۡ لَا يَعۡلَمُونَ",
+        why: "And they said: if we follow the guidance with you, we will be snatched from our land. Have We not established for them a safe sanctuary, to which are brought fruits of all things as provision from Us? But most of them do not know.\n\nTheir excuse was fear: following the Prophet ﷺ would cost them their safety and trade. The answer points to what they already had: a safe sanctuary that Allah gave them while they were still idolaters, with provision brought from everywhere.\n\nIt is the answer to Ibrahim's prayer: my Lord, make this a secure city, and provide its people with fruits (2:126). The One who kept them safe in disbelief would not abandon them in faith.",
+        whyAr: "﴿وَقَالُوٓاْ إِن نَّتَّبِعِ ٱلۡهُدَىٰ مَعَكَ نُتَخَطَّفۡ مِنۡ أَرۡضِنَآۚ أَوَلَمۡ نُمَكِّن لَّهُمۡ حَرَمًا ءَامِنٗا يُجۡبَىٰٓ إِلَيۡهِ ثَمَرَٰتُ كُلِّ شَيۡءٖ رِّزۡقٗا مِّن لَّدُنَّا وَلَٰكِنَّ أَكۡثَرَهُمۡ لَا يَعۡلَمُونَ﴾.\n\nفعذرُهم كان الخوف: أنّ اتّباع النبيّ ﷺ يذهب بأمنهم وتجارتهم. والجوابُ يشير إلى ما عندهم أصلًا: حرمٌ آمن أعطاهم اللهُ إيّاه وهم مشركون، والرزقُ يُجلب إليه من البلاد البعيدة.\n\nوهو جوابُ دعاء إبراهيم: ﴿رَبِّ ٱجۡعَلۡ هَٰذَا بَلَدًا ءَامِنٗا وَٱرۡزُقۡ أَهۡلَهُۥ مِنَ ٱلثَّمَرَٰتِ﴾. فالذي حفظهم في كفرهم لن يتركهم في إيمانهم.",
+        plain: "Their excuse was fear: following the Prophet ﷺ would cost them their safety and trade. The answer points to what they already had — a safe sanctuary with provision from everywhere, the answer to Ibrahim's prayer (2:126). The One who kept them safe in disbelief would not abandon them in faith.",
+        plainAr: "كان عذرُهم الخوف: أنّ اتّباع النبيّ ﷺ يذهب بأمنهم وتجارتهم. والجوابُ يشير إلى ما عندهم: حرمٌ آمن يُجلب إليه الرزق، وهو جوابُ دعاء إبراهيم. فالذي حفظهم في كفرهم لن يتركهم في إيمانهم.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:126)",
+            ar: "وَإِذۡ قَالَ إِبۡرَٰهِـۧمُ رَبِّ ٱجۡعَلۡ هَٰذَا بَلَدًا ءَامِنٗا وَٱرۡزُقۡ أَهۡلَهُۥ مِنَ ٱلثَّمَرَٰتِ مَنۡ ءَامَنَ مِنۡهُم بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ قَالَ وَمَن كَفَرَ فَأُمَتِّعُهُۥ قَلِيلٗا ثُمَّ أَضۡطَرُّهُۥٓ إِلَىٰ عَذَابِ ٱلنَّارِۖ وَبِئۡسَ ٱلۡمَصِيرُ",
+            en: "And [mention] when Abraham said, \"My Lord, make this a secure city and provide its people with fruits - whoever of them believes in Allah and the Last Day.\" [Allah] said. \"And whoever disbelieves - I will grant him enjoyment for a little; then I will force him to the punishment of the Fire, and wretched is the destination.\"",
+            how: "It is the answer to Ibrahim's prayer: my Lord, make this a secure city, and provide its people with fruits.",
+            howAr: "وهو جوابُ دعاء إبراهيم: ﴿رَبِّ ٱجۡعَلۡ هَٰذَا بَلَدًا ءَامِنٗا وَٱرۡزُقۡ أَهۡلَهُۥ مِنَ ٱلثَّمَرَٰتِ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:58)",
+            ar: "وَكَمۡ أَهۡلَكۡنَا مِن قَرۡيَةِۭ بَطِرَتۡ مَعِيشَتَهَاۖ فَتِلۡكَ مَسَٰكِنُهُمۡ لَمۡ تُسۡكَن مِّنۢ بَعۡدِهِمۡ إِلَّا قَلِيلٗاۖ وَكُنَّا نَحۡنُ ٱلۡوَٰرِثِينَ",
+            en: "And how many a city have We destroyed that was insolent in its [way of] living, and those are their dwellings which have not been inhabited after them except briefly. And it is We who were the inheritors.",
+            how: "The next verse warns: how many towns We destroyed that were ungrateful for their livelihood.",
+            howAr: "والآيةُ التالية تحذّر: ﴿وَكَمۡ أَهۡلَكۡنَا مِن قَرۡيَةِۭ بَطِرَتۡ مَعِيشَتَهَاۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Qasas (28:57), read with Al-Baqarah (2:126)",
+        refAr: "سورة القصص، الآية ٥٧، مع سورة البقرة ١٢٦",
+        strength: "quran"
       }
     ]
   },
@@ -9832,6 +9859,13 @@ const TADABBUR = {
             en: "And they who give what they give while their hearts are fearful because they will be returning to their Lord -",
             how: "Al-Anfal says the believers' hearts tremble when Allah is mentioned; Al-Mu'minun shows them trembling even as they give — afraid that what they gave will not be accepted.",
             howAr: "الأنفالُ تقول إنّ قلوب المؤمنين تَوجل عند ذكر الله، والمؤمنونَ تُريها تَوجل حتى وهي تعطي، تخاف ألّا يُقبل ما أعطت: ﴿وَٱلَّذِينَ يُؤۡتُونَ مَآ ءَاتَواْ وَّقُلُوبُهُمۡ وَجِلَةٌ﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:3)",
+            ar: "ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ",
+            en: "The ones who establish prayer, and from what We have provided them, they spend.",
+            how: "The next verse adds the two outer qualities: those who establish prayer and spend from what We provided them.",
+            howAr: "والآيةُ التالية تضيف الصفتين في العمل: ﴿ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ﴾."
           }
         ],
         ref: "Surah Al-Anfal (8:2)",
@@ -10045,6 +10079,40 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Anfal (8:22), read with 8:21 and Al-Baqarah (2:171)",
         refAr: "سورة الأنفال، الآية ٢٢، مع الآية ٢١ وسورة البقرة ١٧١",
+        strength: "quran"
+      },
+      {
+        n: 3,
+        ar: "ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ",
+        why: "Those who establish prayer, and spend from what We have provided them. It continues the description of the believers begun in the verse before: those whose hearts tremble when Allah is mentioned, whose faith increases when His verses are recited, and who rely on their Lord (8:2).\n\nThree inner qualities, then two outer ones: prayer and spending. The next verse gives the verdict: those are the believers in truth (8:4).\n\nAl-Baqarah describes the God-fearing with the same pair at the opening of the Quran: they establish prayer, and spend from what We have provided them (2:3).",
+        whyAr: "﴿ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ﴾. وهي تُكمل وصفَ المؤمنين الذي بدأ في الآية التي قبلها: قلوبٌ تخاف عند ذكر ربّها، وإيمانٌ يزيد بسماع كلامه، واعتمادٌ عليه وحده.\n\nثلاثُ صفاتٍ في الداخل، ثم صفتان في الخارج: الصلاةُ والإنفاق. والآيةُ التالية تحكم: ﴿أُوْلَٰٓئِكَ هُمُ ٱلۡمُؤۡمِنُونَ حَقّٗاۚ﴾.\n\nوالبقرةُ تصف المتّقين بالصفتين نفسيهما في أوّل القرآن: ﴿وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ﴾.",
+        plain: "After three inner qualities — hearts that tremble, faith that grows, reliance on Allah (8:2) — come two outer ones: prayer and spending. The verdict follows: those are the believers in truth (8:4). Al-Baqarah describes the God-fearing with the same pair (2:3).",
+        plainAr: "بعد ثلاث صفاتٍ في القلب: الوجلُ، وزيادةُ الإيمان، والتوكّل، تأتي صفتان في العمل: الصلاةُ والإنفاق. ثم الحكم: هؤلاء أصحابُ الإيمان الصادق. والبقرةُ تصف المتّقين بالصفتين نفسيهما.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:3)",
+            ar: "ٱلَّذِينَ يُؤۡمِنُونَ بِٱلۡغَيۡبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ",
+            en: "Who believe in the unseen, establish prayer, and spend out of what We have provided for them,",
+            how: "Al-Baqarah describes the God-fearing with the same pair: they establish prayer and spend from what We provided them.",
+            howAr: "والبقرةُ تصف المتّقين بالصفتين نفسيهما: ﴿وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:2)",
+            ar: "إِنَّمَا ٱلۡمُؤۡمِنُونَ ٱلَّذِينَ إِذَا ذُكِرَ ٱللَّهُ وَجِلَتۡ قُلُوبُهُمۡ وَإِذَا تُلِيَتۡ عَلَيۡهِمۡ ءَايَٰتُهُۥ زَادَتۡهُمۡ إِيمَٰنٗا وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ",
+            en: "The believers are only those who, when Allah is mentioned, their hearts become fearful, and when His verses are recited to them, it increases them in faith; and upon their Lord they rely -",
+            how: "The verse before gives the three inner qualities: hearts that tremble, faith that increases, and reliance on their Lord.",
+            howAr: "والآيةُ التي قبلها تذكر الصفاتِ الثلاث في القلب: ﴿إِنَّمَا ٱلۡمُؤۡمِنُونَ ٱلَّذِينَ إِذَا ذُكِرَ ٱللَّهُ وَجِلَتۡ قُلُوبُهُمۡ﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:4)",
+            ar: "أُوْلَٰٓئِكَ هُمُ ٱلۡمُؤۡمِنُونَ حَقّٗاۚ لَّهُمۡ دَرَجَٰتٌ عِندَ رَبِّهِمۡ وَمَغۡفِرَةٞ وَرِزۡقٞ كَرِيمٞ",
+            en: "Those are the believers, truly. For them are degrees [of high position] with their Lord and forgiveness and noble provision.",
+            how: "The next verse gives the verdict: those are the believers in truth.",
+            howAr: "والآيةُ التالية تحكم: ﴿أُوْلَٰٓئِكَ هُمُ ٱلۡمُؤۡمِنُونَ حَقّٗاۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Anfal (8:3), read with 8:2-4 and Al-Baqarah (2:3)",
+        refAr: "سورة الأنفال، الآية ٣، مع الآيات ٢–٤ وسورة البقرة ٣",
         strength: "quran"
       }
     ]
@@ -10483,6 +10551,13 @@ const TADABBUR = {
             en: "No disaster strikes upon the earth or among yourselves except that it is in a register before We bring it into being - indeed that, for Allah, is easy - In order that you not despair over what has eluded you and not exult [in pride] over what He has given you. And Allah does not like everyone self-deluded and boastful -",
             how: "Al-Hadid says it is all in a Book before it happens — so that you do not despair over what you missed, nor exult over what you were given.",
             howAr: "الحديدُ تقول إنّ ذلك كلَّه في كتابٍ قبل وقوعه: ﴿لِّكَيۡلَا تَأۡسَوۡاْ عَلَىٰ مَا فَاتَكُمۡ وَلَا تَفۡرَحُواْ بِمَآ ءَاتَىٰكُمۡۗ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:52)",
+            ar: "قُلۡ هَلۡ تَرَبَّصُونَ بِنَآ إِلَّآ إِحۡدَى ٱلۡحُسۡنَيَيۡنِۖ وَنَحۡنُ نَتَرَبَّصُ بِكُمۡ أَن يُصِيبَكُمُ ٱللَّهُ بِعَذَابٖ مِّنۡ عِندِهِۦٓ أَوۡ بِأَيۡدِينَاۖ فَتَرَبَّصُوٓاْ إِنَّا مَعَكُم مُّتَرَبِّصُونَ",
+            en: "Say, \"Do you await for us except one of the two best things while we await for you that Allah will afflict you with punishment from Himself or at our hands? So wait; indeed we, along with you, are waiting.\"",
+            how: "The next verse builds on it: do you wait for anything for us except one of the two best things?",
+            howAr: "والآيةُ التالية تبني عليها: ﴿قُلۡ هَلۡ تَرَبَّصُونَ بِنَآ إِلَّآ إِحۡدَى ٱلۡحُسۡنَيَيۡنِۖ﴾."
           }
         ],
         ref: "Surah At-Tawbah (9:51), read with 9:50; all of the believer's affair is good: Sahih Muslim 2999, from Suhayb",
@@ -10662,6 +10737,60 @@ const TADABBUR = {
         ],
         ref: "Surah At-Tawbah (9:124), read with 9:125 and Al-Baqarah (2:10)",
         refAr: "سورة التوبة، الآية ١٢٤، مع الآية ١٢٥ وسورة البقرة ١٠",
+        strength: "quran"
+      },
+      {
+        n: 39,
+        ar: "إِلَّا تَنفِرُواْ يُعَذِّبۡكُمۡ عَذَابًا أَلِيمٗا وَيَسۡتَبۡدِلۡ قَوۡمًا غَيۡرَكُمۡ وَلَا تَضُرُّوهُ شَيۡـٔٗاۗ وَٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ",
+        why: "If you do not go forth, He will punish you with a painful punishment and replace you with another people, and you will not harm Him at all. And Allah is over all things competent. It was said when the call to the expedition of Tabuk came, in great heat and hardship.\n\nThe verse before asks: what is the matter with you, that when you are told to go forth in Allah's way, you cling heavily to the earth? (9:38). Then the warning: Allah's religion does not depend on any one people; if they hold back, He will bring others.\n\nMuhammad ends with the same warning: if you turn away, He will replace you with another people, and they will not be like you (47:38).",
+        whyAr: "﴿إِلَّا تَنفِرُواْ يُعَذِّبۡكُمۡ عَذَابًا أَلِيمٗا وَيَسۡتَبۡدِلۡ قَوۡمًا غَيۡرَكُمۡ وَلَا تَضُرُّوهُ شَيۡـٔٗاۗ وَٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ﴾. قيلت حين جاء النداءُ إلى غزوة تبوك، في حرٍّ شديدٍ ومشقّة.\n\nوالآيةُ التي قبلها تسأل: ﴿مَا لَكُمۡ إِذَا قِيلَ لَكُمُ ٱنفِرُواْ فِي سَبِيلِ ٱللَّهِ ٱثَّاقَلۡتُمۡ إِلَى ٱلۡأَرۡضِۚ﴾. ثم يأتي التحذير: دينُ الله لا يتوقّف على قومٍ بعينهم، فإن تخلّفوا جاء بغيرهم.\n\nوسورةُ محمّد تُختم بالتحذير نفسه: ﴿وَإِن تَتَوَلَّوۡاْ يَسۡتَبۡدِلۡ قَوۡمًا غَيۡرَكُمۡ ثُمَّ لَا يَكُونُوٓاْ أَمۡثَٰلَكُم﴾.",
+        plain: "Said at the call to Tabuk, in heat and hardship, after the question: why do you cling heavily to the earth? (9:38). Allah's religion does not depend on any one people; if they hold back, He will bring others — and they will not harm Him. Surah Muhammad ends with the same warning (47:38).",
+        plainAr: "قيلت عند النداء إلى تبوك في الحرّ والمشقّة، بعد السؤال: ما لكم تتثاقلون إلى الأرض؟ فدينُ الله لا يتوقّف على قومٍ بعينهم، فإن تخلّفوا جاء بغيرهم ولم يضرّوه شيئًا. وسورةُ محمّد تُختم بالتحذير نفسه.",
+        links: [
+          {
+            ref: "Surah Muhammad (47:38)",
+            ar: "هَٰٓأَنتُمۡ هَٰٓؤُلَآءِ تُدۡعَوۡنَ لِتُنفِقُواْ فِي سَبِيلِ ٱللَّهِ فَمِنكُم مَّن يَبۡخَلُۖ وَمَن يَبۡخَلۡ فَإِنَّمَا يَبۡخَلُ عَن نَّفۡسِهِۦۚ وَٱللَّهُ ٱلۡغَنِيُّ وَأَنتُمُ ٱلۡفُقَرَآءُۚ وَإِن تَتَوَلَّوۡاْ يَسۡتَبۡدِلۡ قَوۡمًا غَيۡرَكُمۡ ثُمَّ لَا يَكُونُوٓاْ أَمۡثَٰلَكُم",
+            en: "Here you are - those invited to spend in the cause of Allah - but among you are those who withhold [out of greed]. And whoever withholds only withholds [benefit] from himself; and Allah is the Free of need, while you are the needy. And if you turn away, He will replace you with another people; then they will not be the likes of you.",
+            how: "Surah Muhammad ends with the same warning: if you turn away, He will replace you with another people.",
+            howAr: "وسورةُ محمّد تُختم بالتحذير نفسه: ﴿وَإِن تَتَوَلَّوۡاْ يَسۡتَبۡدِلۡ قَوۡمًا غَيۡرَكُمۡ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:38)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ مَا لَكُمۡ إِذَا قِيلَ لَكُمُ ٱنفِرُواْ فِي سَبِيلِ ٱللَّهِ ٱثَّاقَلۡتُمۡ إِلَى ٱلۡأَرۡضِۚ أَرَضِيتُم بِٱلۡحَيَوٰةِ ٱلدُّنۡيَا مِنَ ٱلۡأٓخِرَةِۚ فَمَا مَتَٰعُ ٱلۡحَيَوٰةِ ٱلدُّنۡيَا فِي ٱلۡأٓخِرَةِ إِلَّا قَلِيلٌ",
+            en: "O you who have believed, what is [the matter] with you that, when you are told to go forth in the cause of Allah, you adhere heavily to the earth? Are you satisfied with the life of this world rather than the Hereafter? But what is the enjoyment of worldly life compared to the Hereafter except a [very] little.",
+            how: "The verse before asks: why, when told to go forth, do you cling heavily to the earth?",
+            howAr: "والآيةُ التي قبلها تسأل: ﴿مَا لَكُمۡ إِذَا قِيلَ لَكُمُ ٱنفِرُواْ فِي سَبِيلِ ٱللَّهِ ٱثَّاقَلۡتُمۡ إِلَى ٱلۡأَرۡضِۚ﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:39), read with 9:38 and Muhammad (47:38)",
+        refAr: "سورة التوبة، الآية ٣٩، مع الآية ٣٨ وسورة محمّد ٣٨",
+        strength: "quran"
+      },
+      {
+        n: 52,
+        ar: "قُلۡ هَلۡ تَرَبَّصُونَ بِنَآ إِلَّآ إِحۡدَى ٱلۡحُسۡنَيَيۡنِۖ وَنَحۡنُ نَتَرَبَّصُ بِكُمۡ أَن يُصِيبَكُمُ ٱللَّهُ بِعَذَابٖ مِّنۡ عِندِهِۦٓ أَوۡ بِأَيۡدِينَاۖ فَتَرَبَّصُوٓاْ إِنَّا مَعَكُم مُّتَرَبِّصُونَ",
+        why: "Say: do you wait for anything for us except one of the two best things? And we wait for you that Allah will strike you with punishment from Himself or at our hands. So wait; we are waiting with you.\n\nThe hypocrites hoped for harm to reach the believers (9:50). The verse turns their waiting around: for the believer, both outcomes are good — victory, or martyrdom.\n\nThe verse before gives the ground of that calm: nothing will befall us except what Allah has written for us; He is our Protector (9:51).",
+        whyAr: "﴿قُلۡ هَلۡ تَرَبَّصُونَ بِنَآ إِلَّآ إِحۡدَى ٱلۡحُسۡنَيَيۡنِۖ وَنَحۡنُ نَتَرَبَّصُ بِكُمۡ أَن يُصِيبَكُمُ ٱللَّهُ بِعَذَابٖ مِّنۡ عِندِهِۦٓ أَوۡ بِأَيۡدِينَاۖ فَتَرَبَّصُوٓاْ إِنَّا مَعَكُم مُّتَرَبِّصُونَ﴾.\n\nكان المنافقون يرجون أن يصيب المؤمنين سوء. فالآيةُ تقلب انتظارهم: فكلا الأمرين خيرٌ للمؤمن، النصرُ أو الشهادة.\n\nوالآيةُ التي قبلها تذكر أساسَ هذه الطمأنينة: ﴿قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوۡلَىٰنَاۚ﴾.",
+        plain: "The hypocrites hoped for harm to reach the believers (9:50). The verse turns their waiting around: for the believer both outcomes are good — victory or martyrdom. The ground of that calm is the verse before: nothing befalls us except what Allah has written (9:51).",
+        plainAr: "كان المنافقون يرجون أن يصيب المؤمنين سوء، فقلبت الآيةُ انتظارهم: كلا الأمرين خيرٌ للمؤمن، النصرُ أو الشهادة. وأساسُ هذه الطمأنينة الآيةُ التي قبلها: لا يقع على المؤمن إلا ما قدّره ربُّه.",
+        links: [
+          {
+            ref: "Surah At-Tawbah (9:50)",
+            ar: "إِن تُصِبۡكَ حَسَنَةٞ تَسُؤۡهُمۡۖ وَإِن تُصِبۡكَ مُصِيبَةٞ يَقُولُواْ قَدۡ أَخَذۡنَآ أَمۡرَنَا مِن قَبۡلُ وَيَتَوَلَّواْ وَّهُمۡ فَرِحُونَ",
+            en: "If good befalls you, it distresses them; but if disaster strikes you, they say, \"We took our matter [in hand] before,\" and turn away while they are rejoicing.",
+            how: "Two verses before is the waiting it answers: if good befalls you, it distresses them.",
+            howAr: "وقبلها بآيتين الانتظارُ الذي تجيب عنه: ﴿إِن تُصِبۡكَ حَسَنَةٞ تَسُؤۡهُمۡۖ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:51)",
+            ar: "قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوۡلَىٰنَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ",
+            en: "Say, \"Never will we be struck except by what Allah has decreed for us; He is our protector.\" And upon Allah let the believers rely.",
+            how: "The verse before gives the ground of that calm: nothing will befall us except what Allah has written for us.",
+            howAr: "والآيةُ التي قبلها تذكر أساسَ هذه الطمأنينة: ﴿قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:52), read with 9:50-51",
+        refAr: "سورة التوبة، الآية ٥٢، مع الآيتين ٥٠ و٥١",
         strength: "quran"
       }
     ]
@@ -14236,6 +14365,33 @@ const TADABBUR = {
         ref: "Surah Luqman (31:34); the five keys of the unseen: Sahih al-Bukhari 4627, from Ibn Umar; what is written in the womb: Sahih al-Bukhari 3208, from Ibn Mas'ud",
         refAr: "سورة لقمان، الآية ٣٤؛ ومفاتحُ الغيب الخمسة: صحيح البخاري ٤٦٢٧، عن ابن عمر رضي الله عنهما؛ وما يُكتب في الرحم: صحيح البخاري ٣٢٠٨، عن ابن مسعود رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 5,
+        ar: "أُوْلَٰٓئِكَ عَلَىٰ هُدٗى مِّن رَّبِّهِمۡۖ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+        why: "Those are upon guidance from their Lord, and it is those who are the successful. Luqman opens almost exactly as Al-Baqarah does: a description of the people who benefit from the Book, then this verdict.\n\nIn Luqman they are the doers of good, who establish prayer, give zakah, and are certain of the Hereafter (31:3-4). Al-Baqarah ends its description with the same words: those are upon guidance from their Lord, and it is those who are the successful (2:5).\n\nGuidance comes 'from their Lord': it is given, not invented. And success is named only after it.",
+        whyAr: "﴿أُوْلَٰٓئِكَ عَلَىٰ هُدٗى مِّن رَّبِّهِمۡۖ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ﴾. تبدأ لقمانُ تقريبًا كما تبدأ البقرة: وصفُ الذين ينتفعون بالكتاب، ثم هذا الحكم.\n\nوهم في لقمان المحسنون، الذين يقيمون الصلاة، ويؤتون الزكاة، ويوقنون بالآخرة. والبقرةُ تختم وصفها بالكلمات نفسها: ﴿أُوْلَٰٓئِكَ عَلَىٰ هُدٗى مِّن رَّبِّهِمۡۖ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ﴾.\n\nفالهدى من ربّهم: عطيّةٌ لا اختراع. والفلاحُ لا يُذكر إلا بعده.",
+        plain: "Luqman opens almost exactly as Al-Baqarah does: a description of those who benefit from the Book — doers of good who pray, give zakah and are certain of the Hereafter (31:3-4) — then the same verdict as 2:5. Guidance is given 'from their Lord', and success is named only after it.",
+        plainAr: "تبدأ لقمانُ تقريبًا كما تبدأ البقرة: وصفُ المحسنين الذين يصلّون ويزكّون ويوقنون بالآخرة، ثم الحكمُ نفسه الذي في البقرة. فالهدى عطيّةٌ من ربّهم، والفلاحُ لا يُذكر إلا بعده.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:5)",
+            ar: "أُوْلَٰٓئِكَ عَلَىٰ هُدٗى مِّن رَّبِّهِمۡۖ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+            en: "Those are upon [right] guidance from their Lord, and it is those who are the successful.",
+            how: "Al-Baqarah ends its description of the God-fearing with the same words.",
+            howAr: "والبقرةُ تختم وصفَ المتّقين بالكلمات نفسها: ﴿أُوْلَٰٓئِكَ عَلَىٰ هُدٗى مِّن رَّبِّهِمۡۖ﴾."
+          },
+          {
+            ref: "Surah Luqman (31:4)",
+            ar: "ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤۡتُونَ ٱلزَّكَوٰةَ وَهُم بِٱلۡأٓخِرَةِ هُمۡ يُوقِنُونَ",
+            en: "Who establish prayer and give zakah, and they, of the Hereafter, are certain [in faith].",
+            how: "The verse before describes them: those who establish prayer, give zakah, and are certain of the Hereafter.",
+            howAr: "والآيةُ التي قبلها تصفهم: ﴿ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤۡتُونَ ٱلزَّكَوٰةَ وَهُم بِٱلۡأٓخِرَةِ هُمۡ يُوقِنُونَ﴾."
+          }
+        ],
+        ref: "Surah Luqman (31:5), read with 31:3-4 and Al-Baqarah (2:5)",
+        refAr: "سورة لقمان، الآية ٥، مع الآيتين ٣ و٤ وسورة البقرة ٥",
+        strength: "quran"
       }
     ]
   },
@@ -15877,6 +16033,33 @@ const TADABBUR = {
         ref: "Surah Ghafir (40:8), read with 40:7 and At-Tur (52:21); 'and for you the same': Sahih Muslim 2732, from Abu ad-Darda'",
         refAr: "سورة غافر، الآية ٨، مع الآية ٧ وسورة الطور ٢١؛ وولك بمثل: صحيح مسلم ٢٧٣٢، عن أبي الدرداء رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 45,
+        ar: "فَوَقَىٰهُ ٱللَّهُ سَيِّـَٔاتِ مَا مَكَرُواْۖ وَحَاقَ بِـَٔالِ فِرۡعَوۡنَ سُوٓءُ ٱلۡعَذَابِ",
+        why: "So Allah protected him from the evils they plotted, and the worst punishment surrounded the people of Pharaoh. This is the end of the believing man of Pharaoh's family, who spoke for Musa and then said: I entrust my affair to Allah; indeed, Allah is Seeing of His servants (40:44).\n\nHe handed his affair to Allah, and Allah kept him safe from their plots — while the people of Pharaoh, who plotted, were themselves surrounded by punishment.\n\nThe next verse describes it: the Fire, to which they are exposed morning and evening (40:46).",
+        whyAr: "﴿فَوَقَىٰهُ ٱللَّهُ سَيِّـَٔاتِ مَا مَكَرُواْۖ وَحَاقَ بِـَٔالِ فِرۡعَوۡنَ سُوٓءُ ٱلۡعَذَابِ﴾. هذه نهايةُ مؤمن آل فرعون، الذي دافع عن موسى ثم قال: ﴿وَأُفَوِّضُ أَمۡرِيٓ إِلَى ٱللَّهِۚ إِنَّ ٱللَّهَ بَصِيرُۢ بِٱلۡعِبَادِ﴾.\n\nفوّض أمره إلى الله، فحفظه الله من مكرهم، وأحاط العذابُ بآل فرعون الذين مكروا.\n\nوالآيةُ التالية تصفه: ﴿ٱلنَّارُ يُعۡرَضُونَ عَلَيۡهَا غُدُوّٗا وَعَشِيّٗاۚ﴾.",
+        plain: "The believing man of Pharaoh's family spoke for Musa, then handed his affair to Allah (40:44). Allah kept him safe from their plots, while the people of Pharaoh, who did the plotting, were themselves surrounded by punishment — the Fire they are shown morning and evening (40:46).",
+        plainAr: "دافع مؤمنُ آل فرعون عن موسى، ثم فوّض أمره إلى الله. فحفظه الله من مكرهم، وأحاط العذابُ بآل فرعون الذين مكروا، وهم يُعرضون على النار صباحًا ومساءً.",
+        links: [
+          {
+            ref: "Surah Ghafir (40:44)",
+            ar: "فَسَتَذۡكُرُونَ مَآ أَقُولُ لَكُمۡۚ وَأُفَوِّضُ أَمۡرِيٓ إِلَى ٱللَّهِۚ إِنَّ ٱللَّهَ بَصِيرُۢ بِٱلۡعِبَادِ",
+            en: "And you will remember what I [now] say to you, and I entrust my affair to Allah. Indeed, Allah is Seeing of [His] servants.\"",
+            how: "The verse before is his last word: I entrust my affair to Allah.",
+            howAr: "والآيةُ التي قبلها آخرُ كلامه: ﴿وَأُفَوِّضُ أَمۡرِيٓ إِلَى ٱللَّهِۚ﴾."
+          },
+          {
+            ref: "Surah Ghafir (40:46)",
+            ar: "ٱلنَّارُ يُعۡرَضُونَ عَلَيۡهَا غُدُوّٗا وَعَشِيّٗاۚ وَيَوۡمَ تَقُومُ ٱلسَّاعَةُ أَدۡخِلُوٓاْ ءَالَ فِرۡعَوۡنَ أَشَدَّ ٱلۡعَذَابِ",
+            en: "The Fire, they are exposed to it morning and evening. And the Day the Hour appears [it will be said], \"Make the people of Pharaoh enter the severest punishment.\"",
+            how: "The next verse describes the punishment: the Fire, to which they are exposed morning and evening.",
+            howAr: "والآيةُ التالية تصف العذاب: ﴿ٱلنَّارُ يُعۡرَضُونَ عَلَيۡهَا غُدُوّٗا وَعَشِيّٗاۚ﴾."
+          }
+        ],
+        ref: "Surah Ghafir (40:45), read with 40:44 and 40:46",
+        refAr: "سورة غافر، الآية ٤٥، مع الآيتين ٤٤ و٤٦",
+        strength: "quran"
       }
     ]
   },
@@ -16379,6 +16562,33 @@ const TADABBUR = {
           }
         ],
         ref: "Surah Az-Zukhruf (43:36-37)",
+        strength: "quran"
+      },
+      {
+        n: 31,
+        ar: "وَقَالُواْ لَوۡلَا نُزِّلَ هَٰذَا ٱلۡقُرۡءَانُ عَلَىٰ رَجُلٖ مِّنَ ٱلۡقَرۡيَتَيۡنِ عَظِيمٍ",
+        why: "And they said: why was this Quran not sent down upon a great man from the two towns? They did not deny the message by its content, but by the status of the messenger: they wanted it given to a man of wealth and rank from Makkah or at-Ta'if, the two towns as the commentators explain them.\n\nThe next verse answers: is it they who distribute the mercy of your Lord? We distributed their livelihood among them in this world (43:32). They do not even share out their own provision; how could they choose who receives revelation?\n\nAl-An'am answers the same pride: Allah knows best where to place His message (6:124).",
+        whyAr: "﴿وَقَالُواْ لَوۡلَا نُزِّلَ هَٰذَا ٱلۡقُرۡءَانُ عَلَىٰ رَجُلٖ مِّنَ ٱلۡقَرۡيَتَيۡنِ عَظِيمٍ﴾. فلم ينكروا الرسالةَ بمضمونها، بل بمكانة الرسول: أرادوها لرجلٍ ذي مالٍ وجاه من مكّة أو الطائف، وهما القريتان كما فسّرهما المفسّرون.\n\nوالآيةُ التالية تجيب: ﴿أَهُمۡ يَقۡسِمُونَ رَحۡمَتَ رَبِّكَۚ نَحۡنُ قَسَمۡنَا بَيۡنَهُم مَّعِيشَتَهُمۡ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۚ﴾. فهم لا يقسمون رزقهم هم، فكيف يختارون من يُوحى إليه؟\n\nوالأنعامُ تجيب عن الكبر نفسه: ﴿ٱللَّهُ أَعۡلَمُ حَيۡثُ يَجۡعَلُ رِسَالَتَهُۥۗ﴾.",
+        plain: "They judged the message not by its content but by the status of the messenger: they wanted it for a man of wealth and rank from Makkah or at-Ta'if, the two towns as the commentators explain them. The answer: do they distribute your Lord's mercy? They do not even share out their own provision (43:32). Allah knows best where to place His message (6:124).",
+        plainAr: "حكموا على الرسالة لا بمضمونها، بل بمكانة الرسول، فأرادوها لرجلٍ ذي مالٍ وجاه. والجواب: هم لا يقسمون رزقهم، فكيف يقسمون رحمةَ الله؟ والله أعلم أين يضع رسالته.",
+        links: [
+          {
+            ref: "Surah Az-Zukhruf (43:32)",
+            ar: "أَهُمۡ يَقۡسِمُونَ رَحۡمَتَ رَبِّكَۚ نَحۡنُ قَسَمۡنَا بَيۡنَهُم مَّعِيشَتَهُمۡ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۚ وَرَفَعۡنَا بَعۡضَهُمۡ فَوۡقَ بَعۡضٖ دَرَجَٰتٖ لِّيَتَّخِذَ بَعۡضُهُم بَعۡضٗا سُخۡرِيّٗاۗ وَرَحۡمَتُ رَبِّكَ خَيۡرٞ مِّمَّا يَجۡمَعُونَ",
+            en: "Do they distribute the mercy of your Lord? It is We who have apportioned among them their livelihood in the life of this world and have raised some of them above others in degrees [of rank] that they may make use of one another for service. But the mercy of your Lord is better than whatever they accumulate.",
+            how: "The next verse answers: is it they who distribute the mercy of your Lord?",
+            howAr: "والآيةُ التالية تجيب: ﴿أَهُمۡ يَقۡسِمُونَ رَحۡمَتَ رَبِّكَۚ﴾."
+          },
+          {
+            ref: "Surah Al-An'am (6:124)",
+            ar: "وَإِذَا جَآءَتۡهُمۡ ءَايَةٞ قَالُواْ لَن نُّؤۡمِنَ حَتَّىٰ نُؤۡتَىٰ مِثۡلَ مَآ أُوتِيَ رُسُلُ ٱللَّهِۘ ٱللَّهُ أَعۡلَمُ حَيۡثُ يَجۡعَلُ رِسَالَتَهُۥۗ سَيُصِيبُ ٱلَّذِينَ أَجۡرَمُواْ صَغَارٌ عِندَ ٱللَّهِ وَعَذَابٞ شَدِيدُۢ بِمَا كَانُواْ يَمۡكُرُونَ",
+            en: "And when a sign comes to them, they say, \"Never will we believe until we are given like that which was given to the messengers of Allah.\" Allah is most knowing of where He places His message. There will afflict those who committed crimes debasement before Allah and severe punishment for what they used to conspire.",
+            how: "Al-An'am answers the same pride: Allah knows best where to place His message.",
+            howAr: "والأنعامُ تجيب عن الكبر نفسه: ﴿ٱللَّهُ أَعۡلَمُ حَيۡثُ يَجۡعَلُ رِسَالَتَهُۥۗ﴾."
+          }
+        ],
+        ref: "Surah Az-Zukhruf (43:31), read with 43:32 and Al-An'am (6:124)",
+        refAr: "سورة الزخرف، الآية ٣١، مع الآية ٣٢ وسورة الأنعام ١٢٤",
         strength: "quran"
       }
     ]
@@ -18704,6 +18914,33 @@ const TADABBUR = {
           }
         ],
         ref: "Surah Nuh (71:17)",
+        strength: "quran"
+      },
+      {
+        n: 19,
+        ar: "وَٱللَّهُ جَعَلَ لَكُمُ ٱلۡأَرۡضَ بِسَاطٗا",
+        why: "And Allah has made the earth for you a wide expanse. These are the words of Nuh to his people, near the end of his long call: he points them to the ground they walk on. The next verse gives its purpose: that you may travel along its broad roads (71:20).\n\nNuh's argument moves from the person to the sky to the earth: He created you in stages (71:14), made the moon a light and the sun a lamp (71:16), and caused you to grow from the earth like plants (71:17).\n\nAl-Baqarah makes the same point in its first call to worship: He made the earth a bed for you (2:22).",
+        whyAr: "﴿وَٱللَّهُ جَعَلَ لَكُمُ ٱلۡأَرۡضَ بِسَاطٗا﴾. هذه كلماتُ نوحٍ لقومه قرب نهاية دعوته الطويلة: يلفت أنظارهم إلى الأرض تحت أقدامهم. والآيةُ التالية تذكر الغاية: ﴿لِّتَسۡلُكُواْ مِنۡهَا سُبُلٗا فِجَاجٗا﴾.\n\nوحجّةُ نوح تبدأ بالإنسان، ثم ترتفع إلى الكون، ثم تعود إلى التربة: خلقكم أطوارًا، وجعل القمرَ نورًا والشمسَ سراجًا، وأنبتكم من الأرض كما ينبت الزرع.\n\nوالبقرةُ تذكر المعنى نفسه في أوّل نداءٍ بالعبادة: ﴿ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ فِرَٰشٗا﴾.",
+        plain: "Nuh, near the end of his long call, points his people to the ground they walk on: spread out for them, so they may travel its broad roads (71:20). His argument moves from the person to the sky to the earth. Al-Baqarah makes the same point in its first call to worship (2:22).",
+        plainAr: "يلفت نوحٌ قربَ نهاية دعوته الطويلة أنظارَ قومه إلى التربة تحت أقدامهم: بسطها الله لهم ليسلكوا طرقها الواسعة. وحجّتُه تبدأ بالإنسان، ثم ترتفع إلى الكون، ثم تعود إلى التربة. والبقرةُ تذكر المعنى نفسه في أوّل نداءٍ بالعبادة.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:22)",
+            ar: "ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ فِرَٰشٗا وَٱلسَّمَآءَ بِنَآءٗ وَأَنزَلَ مِنَ ٱلسَّمَآءِ مَآءٗ فَأَخۡرَجَ بِهِۦ مِنَ ٱلثَّمَرَٰتِ رِزۡقٗا لَّكُمۡۖ فَلَا تَجۡعَلُواْ لِلَّهِ أَندَادٗا وَأَنتُمۡ تَعۡلَمُونَ",
+            en: "[He] who made for you the earth a bed [spread out] and the sky a ceiling and sent down from the sky, rain and brought forth thereby fruits as provision for you. So do not attribute to Allah equals while you know [that there is nothing similar to Him].",
+            how: "Al-Baqarah makes the same point in its first call to worship: He made the earth a bed for you.",
+            howAr: "والبقرةُ تذكر المعنى نفسه: ﴿ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ فِرَٰشٗا﴾."
+          },
+          {
+            ref: "Surah Nuh (71:20)",
+            ar: "لِّتَسۡلُكُواْ مِنۡهَا سُبُلٗا فِجَاجٗا",
+            en: "That you may follow therein roads of passage.' \"",
+            how: "The next verse gives the purpose: that you may travel along its broad roads.",
+            howAr: "والآيةُ التالية تذكر الغاية: ﴿لِّتَسۡلُكُواْ مِنۡهَا سُبُلٗا فِجَاجٗا﴾."
+          }
+        ],
+        ref: "Surah Nuh (71:19), read with 71:14-20 and Al-Baqarah (2:22)",
+        refAr: "سورة نوح، الآية ١٩، مع الآيات ١٤–٢٠ وسورة البقرة ٢٢",
         strength: "quran"
       }
     ]

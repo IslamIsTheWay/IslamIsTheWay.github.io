@@ -8311,6 +8311,9 @@ the home count 578 → 666, runs counted in full):**
     cited by number, not quoted). 32:5 is read with 22:47 and 70:4 from the
     Quran alone; an Ibn Abbas remark on the two days was left out because
     its place in Ibn Kathir was not checked. Home 842.
+34. 71:19, 8:3, 31:5, 28:57, 9:39, 43:31, 40:45, 9:52 (all already
+    pointed at; Monday fill 7 December 2026; Quran only. Return links
+    added in 8:2, 9:51). Home 850.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
