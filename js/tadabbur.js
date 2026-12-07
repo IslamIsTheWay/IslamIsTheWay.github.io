@@ -2999,6 +2999,33 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:278), read with 2:276 and 2:279",
         refAr: "سورة البقرة، الآية ٢٧٨، مع الآيتين ٢٧٦ و٢٧٩",
         strength: "quran"
+      },
+      {
+        n: 127,
+        ar: "وَإِذۡ يَرۡفَعُ إِبۡرَٰهِـۧمُ ٱلۡقَوَاعِدَ مِنَ ٱلۡبَيۡتِ وَإِسۡمَٰعِيلُ رَبَّنَا تَقَبَّلۡ مِنَّآۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلۡعَلِيمُ",
+        why: "And when Ibrahim was raising the foundations of the House, and Isma'il: our Lord, accept from us; indeed, You are the All-Hearing, the All-Knowing. The verse shows them at work, and puts their prayer in the middle of the work.\n\nThey were building the House of Allah, by His command — and still they asked Him to accept it. They did not count the work as accepted because it was great; they asked.\n\nThe next verse continues the same prayer: our Lord, make us Muslims to You, and of our descendants a Muslim nation (2:128).",
+        whyAr: "﴿وَإِذۡ يَرۡفَعُ إِبۡرَٰهِـۧمُ ٱلۡقَوَاعِدَ مِنَ ٱلۡبَيۡتِ وَإِسۡمَٰعِيلُ رَبَّنَا تَقَبَّلۡ مِنَّآۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلۡعَلِيمُ﴾. فالآيةُ تُريهما وهما يعملان، وتضع دعاءهما في وسط العمل.\n\nكانا يبنيان بيتَ الله بأمره، ومع ذلك سألاه أن يتقبّله. فلم يعدّا العملَ مقبولًا لأنّه عظيم، بل سألا القبول.\n\nوالآيةُ التالية تُكمل الدعاءَ نفسه: ﴿رَبَّنَا وَٱجۡعَلۡنَا مُسۡلِمَيۡنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةٗ مُّسۡلِمَةٗ لَّكَ﴾.",
+        plain: "Ibrahim and Isma'il were building the House of Allah by His command — and still, in the middle of the work, they asked Him to accept it. They did not count the work as accepted because it was great; they asked. The prayer continues in the next verse (2:128).",
+        plainAr: "كان إبراهيمُ وإسماعيل يبنيان بيتَ الله بأمره، ومع ذلك سألاه في وسط العمل أن يتقبّله. فلم يعدّا العملَ مقبولًا لعِظَمه، بل سألا القبول. والدعاءُ يستمرّ في الآية التالية.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:128)",
+            ar: "رَبَّنَا وَٱجۡعَلۡنَا مُسۡلِمَيۡنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةٗ مُّسۡلِمَةٗ لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبۡ عَلَيۡنَآۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+            en: "Our Lord, and make us Muslims [in submission] to You and from our descendants a Muslim nation [in submission] to You. And show us our rites and accept our repentance. Indeed, You are the Accepting of repentance, the Merciful.",
+            how: "The next verse continues the same prayer: our Lord, make us Muslims to You, and of our descendants a Muslim nation.",
+            howAr: "والآيةُ التالية تُكمل الدعاءَ نفسه: ﴿رَبَّنَا وَٱجۡعَلۡنَا مُسۡلِمَيۡنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةٗ مُّسۡلِمَةٗ لَّكَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:129)",
+            ar: "رَبَّنَا وَٱبۡعَثۡ فِيهِمۡ رَسُولٗا مِّنۡهُمۡ يَتۡلُواْ عَلَيۡهِمۡ ءَايَٰتِكَ وَيُعَلِّمُهُمُ ٱلۡكِتَٰبَ وَٱلۡحِكۡمَةَ وَيُزَكِّيهِمۡۖ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+            en: "Our Lord, and send among them a messenger from themselves who will recite to them Your verses and teach them the Book and wisdom and purify them. Indeed, You are the Exalted in Might, the Wise.\"",
+            how: "And the prayer ends with a messenger for that nation: our Lord, send among them a messenger from themselves.",
+            howAr: "ويُختم الدعاءُ برسولٍ لتلك الأمّة: ﴿رَبَّنَا وَٱبۡعَثۡ فِيهِمۡ رَسُولٗا مِّنۡهُمۡ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:127), read with 2:128",
+        refAr: "سورة البقرة، الآية ١٢٧، مع الآية ١٢٨",
+        strength: "quran"
       }
     ]
   },
@@ -3869,6 +3896,33 @@ const TADABBUR = {
         ref: "Surah Ta-Ha (20:123), read with 20:122 and 20:124",
         refAr: "سورة طه، الآية ١٢٣، مع الآيتين ١٢٢ و١٢٤",
         strength: "quran"
+      },
+      {
+        n: 112,
+        ar: "وَمَن يَعۡمَلۡ مِنَ ٱلصَّٰلِحَٰتِ وَهُوَ مُؤۡمِنٞ فَلَا يَخَافُ ظُلۡمٗا وَلَا هَضۡمٗا",
+        why: "But whoever does righteous deeds while he is a believer — he will fear neither injustice nor any loss. On the Day when faces are humbled before the Ever-Living, the Sustainer, and whoever carries wrongdoing has failed (20:111), this is the other side.\n\nTwo conditions: righteous deeds, and faith with them. And two fears removed: injustice — being punished for what one did not do — and loss — having one's good deeds reduced.\n\nAn-Nahl gives the same pair of conditions with a promise in this life too: whoever does righteousness, male or female, while a believer, We will give him a good life (16:97).",
+        whyAr: "﴿وَمَن يَعۡمَلۡ مِنَ ٱلصَّٰلِحَٰتِ وَهُوَ مُؤۡمِنٞ فَلَا يَخَافُ ظُلۡمٗا وَلَا هَضۡمٗا﴾. ففي يوم الخضوع العامّ الذي يخيب فيه الظالمون، هذا هو الجانبُ الآخر.\n\nشرطان: العملُ الصالح، والإيمانُ معه. وخوفان يزولان: الظلمُ، أي أن يُحاسَب بذنبٍ ليس له، والهضمُ، أي أن يُنقص من حسناته.\n\nوالنحلُ تذكر الشرطين نفسيهما مع وعدٍ في الدنيا أيضًا: ﴿مَنۡ عَمِلَ صَٰلِحٗا مِّن ذَكَرٍ أَوۡ أُنثَىٰ وَهُوَ مُؤۡمِنٞ فَلَنُحۡيِيَنَّهُۥ حَيَوٰةٗ طَيِّبَةٗۖ﴾.",
+        plain: "Two conditions — righteous deeds, and faith with them — and two fears removed: injustice, being punished for what one did not do, and loss, having good deeds reduced. It is the other side of the Day of 20:111. An-Nahl gives the same conditions with a good life promised here too (16:97).",
+        plainAr: "شرطان: العملُ الصالح والإيمانُ معه، وخوفان يزولان: أن يُحاسَب بذنبٍ ليس له، وأن يُنقص من حسناته. وهذا الجانبُ الآخر من ذلك اليوم. والنحلُ تذكر الشرطين نفسيهما مع وعدٍ بحياةٍ طيّبة في الدنيا.",
+        links: [
+          {
+            ref: "Surah Ta-Ha (20:111)",
+            ar: "۞ وَعَنَتِ ٱلۡوُجُوهُ لِلۡحَيِّ ٱلۡقَيُّومِۖ وَقَدۡ خَابَ مَنۡ حَمَلَ ظُلۡمٗا",
+            en: "And [all] faces will be humbled before the Ever-Living, the Sustainer of existence. And he will have failed who carries injustice.",
+            how: "The verse before is the other side: faces humbled before the Ever-Living, and whoever carries wrongdoing has failed.",
+            howAr: "والآيةُ التي قبلها هي الجانبُ الآخر: ﴿وَعَنَتِ ٱلۡوُجُوهُ لِلۡحَيِّ ٱلۡقَيُّومِۖ وَقَدۡ خَابَ مَنۡ حَمَلَ ظُلۡمٗا﴾."
+          },
+          {
+            ref: "Surah Ta-Ha (20:113)",
+            ar: "وَكَذَٰلِكَ أَنزَلۡنَٰهُ قُرۡءَانًا عَرَبِيّٗا وَصَرَّفۡنَا فِيهِ مِنَ ٱلۡوَعِيدِ لَعَلَّهُمۡ يَتَّقُونَ أَوۡ يُحۡدِثُ لَهُمۡ ذِكۡرٗا",
+            en: "And thus We have sent it down as an Arabic Qur'an and have diversified therein the warnings that perhaps they will avoid [sin] or it would cause them remembrance.",
+            how: "The next verse says why the Quran warns in so many ways: that they may fear, or that it may bring them a reminder.",
+            howAr: "والآيةُ التالية تذكر لماذا تنوّع الإنذار: ﴿لَعَلَّهُمۡ يَتَّقُونَ أَوۡ يُحۡدِثُ لَهُمۡ ذِكۡرٗا﴾."
+          }
+        ],
+        ref: "Surah Ta-Ha (20:112), read with 20:111 and An-Nahl (16:97)",
+        refAr: "سورة طه، الآية ١١٢، مع الآية ١١١ وسورة النحل ٩٧",
+        strength: "quran"
       }
     ]
   },
@@ -4625,6 +4679,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Mu'minun (23:100), read with 23:99 and Al-Munafiqun (63:10-11)",
         refAr: "سورة المؤمنون، الآية ١٠٠، مع الآية ٩٩ وسورة المنافقون ١٠–١١",
+        strength: "quran"
+      },
+      {
+        n: 101,
+        ar: "فَإِذَا نُفِخَ فِي ٱلصُّورِ فَلَآ أَنسَابَ بَيۡنَهُمۡ يَوۡمَئِذٖ وَلَا يَتَسَآءَلُونَ",
+        why: "So when the Horn is blown, there will be no lineage among them that Day, nor will they ask about one another. The barrier (barzakh) of the verse before lasts until this moment (23:100).\n\nFamily ties that mattered so much in this world will count for nothing in the account. 'Abasa describes the same: the Day a man will flee from his brother, his mother and his father, his wife and his children (80:34-36).\n\nThe next verses say what will count instead: those whose scales are heavy will be the successful (23:102), and those whose scales are light will have lost themselves (23:103).",
+        whyAr: "﴿فَإِذَا نُفِخَ فِي ٱلصُّورِ فَلَآ أَنسَابَ بَيۡنَهُمۡ يَوۡمَئِذٖ وَلَا يَتَسَآءَلُونَ﴾. فالبرزخُ في الآية التي قبلها يستمرّ إلى هذه اللحظة.\n\nفالقرابةُ التي كانت تعني الكثير في الدنيا لا تُحسب في الحساب. وعبسُ تصف ذلك: ﴿يَوۡمَ يَفِرُّ ٱلۡمَرۡءُ مِنۡ أَخِيهِ﴾، ثم أمّه وأبيه وزوجته وبنيه.\n\nوالآيتان التاليتان تذكران ما يُحسب بدلًا منها: ﴿فَمَن ثَقُلَتۡ مَوَٰزِينُهُۥ فَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ﴾.",
+        plain: "When the Horn is blown, the barrier ends (23:100) and lineage counts for nothing: no one even asks about another. 'Abasa describes a man fleeing his own brother, parents, wife and children (80:34-36). What counts instead is the weight of one's scales (23:102-103).",
+        plainAr: "عند النفخة ينتهي البرزخ، ولا يُحسب النسب، ولا يسأل أحدٌ عن أحد. وعبسُ تصف رجلًا يفرّ من أخيه وأبويه وزوجته وبنيه. وما يُحسب بدلًا من ذلك هو ثقلُ الموازين.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:100)",
+            ar: "لَعَلِّيٓ أَعۡمَلُ صَٰلِحٗا فِيمَا تَرَكۡتُۚ كـَلَّآۚ إِنَّهَا كَلِمَةٌ هُوَ قَآئِلُهَاۖ وَمِن وَرَآئِهِم بَرۡزَخٌ إِلَىٰ يَوۡمِ يُبۡعَثُونَ",
+            en: "That I might do righteousness in that which I left behind.\" No! It is only a word he is saying; and behind them is a barrier until the Day they are resurrected.",
+            how: "The verse before is the barrier that lasts until this moment.",
+            howAr: "والآيةُ التي قبلها هي البرزخُ الذي يستمرّ إلى هذه اللحظة: ﴿وَمِن وَرَآئِهِم بَرۡزَخٌ إِلَىٰ يَوۡمِ يُبۡعَثُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:102)",
+            ar: "فَمَن ثَقُلَتۡ مَوَٰزِينُهُۥ فَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+            en: "And those whose scales are heavy [with good deeds] - it is they who are the successful.",
+            how: "The next verse says what counts instead: those whose scales are heavy will be the successful.",
+            howAr: "والآيةُ التالية تذكر ما يُحسب بدلًا من ذلك: ﴿فَمَن ثَقُلَتۡ مَوَٰزِينُهُۥ فَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:101), read with 23:100-103 and 'Abasa (80:34-36)",
+        refAr: "سورة المؤمنون، الآية ١٠١، مع الآيات ١٠٠–١٠٣ وسورة عبس ٣٤–٣٦",
         strength: "quran"
       }
     ]
@@ -10011,6 +10092,13 @@ const TADABBUR = {
             en: "“The believers should not all go out. So why does not a party from every group among them go out to gain understanding in the religion?”",
             how: "Preparation is commanded here; the surah after it restrains the same duty — not everyone marches, because a community also has to keep the people who understand why it is marching.",
             howAr: "أُمر بالإعداد هنا، وقيّدت السورةُ التي تليها الواجبَ نفسَه: لا ينفر الجميع، فإنّ الجماعة تحتاج أيضًا أن تُبقي من يفهم لماذا تنفر."
+          },
+          {
+            ref: "Surah Al-Anfal (8:61)",
+            ar: "۞ وَإِن جَنَحُواْ لِلسَّلۡمِ فَٱجۡنَحۡ لَهَا وَتَوَكَّلۡ عَلَى ٱللَّهِۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ",
+            en: "And if they incline to peace, then incline to it [also] and rely upon Allah. Indeed, it is He who is the Hearing, the Knowing.",
+            how: "The next verse completes it: if they incline to peace, incline to it too.",
+            howAr: "والآيةُ التالية تُكملها: ﴿وَإِن جَنَحُواْ لِلسَّلۡمِ فَٱجۡنَحۡ لَهَا﴾."
           }
         ]
       },
@@ -10309,6 +10397,40 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Anfal (8:3), read with 8:2-4 and Al-Baqarah (2:3)",
         refAr: "سورة الأنفال، الآية ٣، مع الآيات ٢–٤ وسورة البقرة ٣",
+        strength: "quran"
+      },
+      {
+        n: 61,
+        ar: "۞ وَإِن جَنَحُواْ لِلسَّلۡمِ فَٱجۡنَحۡ لَهَا وَتَوَكَّلۡ عَلَى ٱللَّهِۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ",
+        why: "And if they incline to peace, then incline to it too, and rely upon Allah; indeed, He is the All-Hearing, the All-Knowing. The verse comes straight after the command to prepare all the strength you can, to deter the enemy (8:60).\n\nStrength and peace are not opposites here: prepare strength, and when the other side inclines to peace, accept it. And the fear that the peace may be a trick is answered in the next verse: if they intend to deceive you, Allah is enough for you (8:62).\n\nSurah Muhammad forbids another kind of peace — one asked for out of weakness by those who are uppermost (47:35). The difference is who asks, and why.",
+        whyAr: "﴿۞ وَإِن جَنَحُواْ لِلسَّلۡمِ فَٱجۡنَحۡ لَهَا وَتَوَكَّلۡ عَلَى ٱللَّهِۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ﴾. وتأتي بعد الأمر بإعداد ما يُستطاع من قوّة لإرهاب العدوّ مباشرة.\n\nفالقوّةُ والسلم ليسا ضدّين هنا: أعِدّ القوّة، فإن مال الطرفُ الآخر إلى السلم فاقبله. والخوفُ من أن يكون السلمُ خدعة تجيب عنه الآيةُ التالية: ﴿وَإِن يُرِيدُوٓاْ أَن يَخۡدَعُوكَ فَإِنَّ حَسۡبَكَ ٱللَّهُۚ﴾.\n\nوسورةُ محمّد تنهى عن سلمٍ من نوعٍ آخر: سلمٍ يطلبه الأعلون ضعفًا. فالفرقُ في من يطلب، ولماذا.",
+        plain: "Strength and peace are not opposites: prepare strength (8:60), and when the other side inclines to peace, accept it and rely on Allah. If it is a trick, Allah is enough (8:62). Surah Muhammad forbids a different peace — one sought out of weakness by those who are uppermost (47:35).",
+        plainAr: "القوّةُ والسلم ليسا ضدّين: أعِدّ القوّة، فإن مال الطرفُ الآخر إلى السلم فاقبله واعتمد على ربّك، فإن كان خدعةً فالله يكفيك. وسورةُ محمّد تنهى عن سلمٍ آخر: يطلبه الأقوى ضعفًا.",
+        links: [
+          {
+            ref: "Surah Al-Anfal (8:62)",
+            ar: "وَإِن يُرِيدُوٓاْ أَن يَخۡدَعُوكَ فَإِنَّ حَسۡبَكَ ٱللَّهُۚ هُوَ ٱلَّذِيٓ أَيَّدَكَ بِنَصۡرِهِۦ وَبِٱلۡمُؤۡمِنِينَ",
+            en: "But if they intend to deceive you - then sufficient for you is Allah. It is He who supported you with His help and with the believers",
+            how: "The next verse answers the fear of a trick: if they intend to deceive you, Allah is enough for you.",
+            howAr: "والآيةُ التالية تجيب عن الخوف من الخدعة: ﴿وَإِن يُرِيدُوٓاْ أَن يَخۡدَعُوكَ فَإِنَّ حَسۡبَكَ ٱللَّهُۚ﴾."
+          },
+          {
+            ref: "Surah Muhammad (47:35)",
+            ar: "فَلَا تَهِنُواْ وَتَدۡعُوٓاْ إِلَى ٱلسَّلۡمِ وَأَنتُمُ ٱلۡأَعۡلَوۡنَ وَٱللَّهُ مَعَكُمۡ وَلَن يَتِرَكُمۡ أَعۡمَٰلَكُمۡ",
+            en: "So do not weaken and call for peace while you are superior; and Allah is with you and will never deprive you of [the reward of] your deeds.",
+            how: "Surah Muhammad forbids a different peace: do not weaken and call for peace while you are uppermost.",
+            howAr: "وسورةُ محمّد تنهى عن سلمٍ آخر: ﴿فَلَا تَهِنُواْ وَتَدۡعُوٓاْ إِلَى ٱلسَّلۡمِ وَأَنتُمُ ٱلۡأَعۡلَوۡنَ﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:60)",
+            ar: "وَأَعِدُّواْ لَهُم مَّا ٱسۡتَطَعۡتُم مِّن قُوَّةٖ وَمِن رِّبَاطِ ٱلۡخَيۡلِ تُرۡهِبُونَ بِهِۦ عَدُوَّ ٱللَّهِ وَعَدُوَّكُمۡ وَءَاخَرِينَ مِن دُونِهِمۡ لَا تَعۡلَمُونَهُمُ ٱللَّهُ يَعۡلَمُهُمۡۚ وَمَا تُنفِقُواْ مِن شَيۡءٖ فِي سَبِيلِ ٱللَّهِ يُوَفَّ إِلَيۡكُمۡ وَأَنتُمۡ لَا تُظۡلَمُونَ",
+            en: "And prepare against them whatever you are able of power and of steeds of war by which you may terrify the enemy of Allah and your enemy and others besides them whom you do not know [but] whom Allah knows. And whatever you spend in the cause of Allah will be fully repaid to you, and you will not be wronged.",
+            how: "The verse before is the strength it follows: prepare against them whatever strength you can.",
+            howAr: "والآيةُ التي قبلها هي القوّةُ التي تأتي بعدها: ﴿وَأَعِدُّواْ لَهُم مَّا ٱسۡتَطَعۡتُم مِّن قُوَّةٖ﴾."
+          }
+        ],
+        ref: "Surah Al-Anfal (8:61), read with 8:60, 8:62 and Muhammad (47:35)",
+        refAr: "سورة الأنفال، الآية ٦١، مع الآيتين ٦٠ و٦٢ وسورة محمّد ٣٥",
         strength: "quran"
       }
     ]
@@ -15573,6 +15695,33 @@ const TADABBUR = {
         ref: "Surah Ya-Sin (36:79), read with 36:78 and 36:80",
         refAr: "سورة يس، الآية ٧٩، مع الآيتين ٧٨ و٨٠",
         strength: "quran"
+      },
+      {
+        n: 80,
+        ar: "ٱلَّذِي جَعَلَ لَكُم مِّنَ ٱلشَّجَرِ ٱلۡأَخۡضَرِ نَارٗا فَإِذَآ أَنتُم مِّنۡهُ تُوقِدُونَ",
+        why: "He who made for you from the green tree fire, and then from it you kindle. It follows the answer to the man who asked who will give life to crumbled bones: He who produced them the first time (36:79).\n\nThe verse adds a sign from daily life: fire comes out of green wood, wet with sap. Two opposites — water and fire — in one branch; life from dust is no stranger.\n\nAnd the next verse widens the argument: is not He who created the heavens and the earth able to create the like of them? Yes (36:81).",
+        whyAr: "﴿ٱلَّذِي جَعَلَ لَكُم مِّنَ ٱلشَّجَرِ ٱلۡأَخۡضَرِ نَارٗا فَإِذَآ أَنتُم مِّنۡهُ تُوقِدُونَ﴾. وتأتي بعد الجواب عن سؤال الرجل عمّن يحيي العظامَ البالية: ﴿قُلۡ يُحۡيِيهَا ٱلَّذِيٓ أَنشَأَهَآ أَوَّلَ مَرَّةٖۖ﴾.\n\nفالآيةُ تضيف آيةً من الحياة اليوميّة: النارُ تخرج من خشبٍ أخضر مملوءٍ بالماء. ضدّان في غصنٍ واحد، فليست الحياةُ من التراب أغرب.\n\nوالآيةُ التالية توسّع الحجّة: ﴿أَوَلَيۡسَ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِقَٰدِرٍ عَلَىٰٓ أَن يَخۡلُقَ مِثۡلَهُمۚ﴾.",
+        plain: "After the answer 'He who made them the first time' (36:79) comes a sign from daily life: fire from green wood still wet with sap. Two opposites in one branch — so life from dust is no stranger. Then the argument widens: is not the Creator of the heavens and earth able to create their like? (36:81).",
+        plainAr: "بعد الجواب بأنّ من خلقها أوّل مرّة يحييها، تأتي آيةٌ من الحياة اليوميّة: نارٌ من خشبٍ أخضر مملوءٍ بالماء. ضدّان في غصنٍ واحد، فليست الحياةُ من التراب أغرب. ثم تتّسع الحجّة إلى خلق الكون.",
+        links: [
+          {
+            ref: "Surah Ya-Sin (36:79)",
+            ar: "قُلۡ يُحۡيِيهَا ٱلَّذِيٓ أَنشَأَهَآ أَوَّلَ مَرَّةٖۖ وَهُوَ بِكُلِّ خَلۡقٍ عَلِيمٌ",
+            en: "Say, \"He will give them life who produced them the first time; and He is, of all creation, Knowing.\"",
+            how: "The verse before is the answer it supports: He will give them life who produced them the first time.",
+            howAr: "والآيةُ التي قبلها هي الجوابُ الذي تؤيّده: ﴿قُلۡ يُحۡيِيهَا ٱلَّذِيٓ أَنشَأَهَآ أَوَّلَ مَرَّةٖۖ﴾."
+          },
+          {
+            ref: "Surah Ya-Sin (36:81)",
+            ar: "أَوَلَيۡسَ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِقَٰدِرٍ عَلَىٰٓ أَن يَخۡلُقَ مِثۡلَهُمۚ بَلَىٰ وَهُوَ ٱلۡخَلَّٰقُ ٱلۡعَلِيمُ",
+            en: "Is not He who created the heavens and the earth Able to create the likes of them? Yes, [it is so]; and He is the Knowing Creator.",
+            how: "The next verse widens the argument: is not He who created the heavens and the earth able to create their like?",
+            howAr: "والآيةُ التالية توسّع الحجّة: ﴿أَوَلَيۡسَ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِقَٰدِرٍ﴾."
+          }
+        ],
+        ref: "Surah Ya-Sin (36:80), read with 36:79 and 36:81",
+        refAr: "سورة يس، الآية ٨٠، مع الآيتين ٧٩ و٨١",
+        strength: "quran"
       }
     ]
   },
@@ -16435,6 +16584,13 @@ const TADABBUR = {
             en: "And who is better in speech than one who invites to Allah and does righteousness and says, \"Indeed, I am of the Muslims.\"",
             how: "This verse tells you how to answer hostility; the verse before names the person it is said to: the one whose speech is best — who calls to Allah, does good, and says I am of the Muslims.",
             howAr: "هذه الآيةُ تقول كيف تُقابَل العداوة، والآيةُ التي قبلها تسمّي من يُخاطَب بها: ﴿وَمَنۡ أَحۡسَنُ قَوۡلٗا مِّمَّن دَعَآ إِلَى ٱللَّهِ وَعَمِلَ صَٰلِحٗا وَقَالَ إِنَّنِي مِنَ ٱلۡمُسۡلِمِينَ﴾."
+          },
+          {
+            ref: "Surah Fussilat (41:35)",
+            ar: "وَمَا يُلَقَّىٰهَآ إِلَّا ٱلَّذِينَ صَبَرُواْ وَمَا يُلَقَّىٰهَآ إِلَّا ذُو حَظٍّ عَظِيمٖ",
+            en: "But none is granted it except those who are patient, and none is granted it except one having a great portion [of good].",
+            how: "The next verse says how hard this is: none is granted it except those who are patient.",
+            howAr: "والآيةُ التالية تذكر صعوبةَ ذلك: ﴿وَمَا يُلَقَّىٰهَآ إِلَّا ٱلَّذِينَ صَبَرُواْ﴾."
           }
         ],
         ref: "Surah Fussilat (41:34), read with 41:35",
@@ -16607,6 +16763,33 @@ const TADABBUR = {
         ],
         ref: "Surah Fussilat (41:44), read with Al-Isra (17:82)",
         refAr: "سورة فصّلت، الآية ٤٤، مع سورة الإسراء ٨٢",
+        strength: "quran"
+      },
+      {
+        n: 35,
+        ar: "وَمَا يُلَقَّىٰهَآ إِلَّا ٱلَّذِينَ صَبَرُواْ وَمَا يُلَقَّىٰهَآ إِلَّا ذُو حَظٍّ عَظِيمٖ",
+        why: "But none is granted it except those who are patient, and none is granted it except one with a great portion. 'It' is what the verse before commanded: repel evil with what is better, and the one between you and him is enmity will become like a close friend (41:34).\n\nAnswering harm with good is not easy, and the verse says so: it takes patience, and it is a great portion that not everyone is given.\n\nThe next verse gives the help for it: if a prompting from Satan stirs you, seek refuge in Allah (41:36).",
+        whyAr: "﴿وَمَا يُلَقَّىٰهَآ إِلَّا ٱلَّذِينَ صَبَرُواْ وَمَا يُلَقَّىٰهَآ إِلَّا ذُو حَظٍّ عَظِيمٖ﴾. والضميرُ يعود على ما أمرت به الآيةُ التي قبلها: ﴿ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ فَإِذَا ٱلَّذِي بَيۡنَكَ وَبَيۡنَهُۥ عَدَٰوَةٞ كَأَنَّهُۥ وَلِيٌّ حَمِيمٞ﴾.\n\nفمقابلةُ الأذى بالإحسان ليست سهلة، والآيةُ تقول ذلك صراحة: تحتاج صبرًا، وهي نصيبٌ كبير لا يُعطاه كلُّ أحد.\n\nوالآيةُ التالية تذكر العونَ عليها: ﴿وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ فَٱسۡتَعِذۡ بِٱللَّهِۖ﴾.",
+        plain: "Answering harm with good (41:34) is not easy, and the verse says so: it needs patience, and it is a great portion not everyone is given. The next verse gives the help for it: when Satan stirs anger, seek refuge in Allah (41:36).",
+        plainAr: "مقابلةُ الأذى بالإحسان ليست سهلة، والآيةُ تقول ذلك صراحة: تحتاج صبرًا، وهي نصيبٌ كبير لا يُعطاه كلُّ أحد. والآيةُ التالية تذكر العونَ عليها: الاستعاذةُ بالله حين يحرّك الشيطانُ الغضب.",
+        links: [
+          {
+            ref: "Surah Fussilat (41:34)",
+            ar: "وَلَا تَسۡتَوِي ٱلۡحَسَنَةُ وَلَا ٱلسَّيِّئَةُۚ ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ فَإِذَا ٱلَّذِي بَيۡنَكَ وَبَيۡنَهُۥ عَدَٰوَةٞ كَأَنَّهُۥ وَلِيٌّ حَمِيمٞ",
+            en: "And not equal are the good deed and the bad. Repel [evil] by that [deed] which is better; and thereupon the one whom between you and him is enmity [will become] as though he was a devoted friend.",
+            how: "The verse before is what 'it' refers to: repel evil with what is better, and the enemy becomes like a close friend.",
+            howAr: "والآيةُ التي قبلها هي ما يعود عليه الضمير: ﴿ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ﴾."
+          },
+          {
+            ref: "Surah Fussilat (41:36)",
+            ar: "وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ فَٱسۡتَعِذۡ بِٱللَّهِۖ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ",
+            en: "And if there comes to you from Satan an evil suggestion, then seek refuge in Allah. Indeed, He is the Hearing, the Knowing.",
+            how: "The next verse gives the help for it: if a prompting from Satan stirs you, seek refuge in Allah.",
+            howAr: "والآيةُ التالية تذكر العونَ عليها: ﴿وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ فَٱسۡتَعِذۡ بِٱللَّهِۖ﴾."
+          }
+        ],
+        ref: "Surah Fussilat (41:35), read with 41:34 and 41:36",
+        refAr: "سورة فصّلت، الآية ٣٥، مع الآيتين ٣٤ و٣٦",
         strength: "quran"
       }
     ]
@@ -17309,10 +17492,44 @@ const TADABBUR = {
             en: "[This] worldly life is only amusement and diversion. And if you believe and fear Allah, He will give you your rewards and not ask you for your properties.",
             how: "The next verse puts it in proportion: the life of this world is only play and amusement.",
             howAr: "والآيةُ التالية تضع الأمرَ في حجمه: ﴿إِنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞۚ﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:61)",
+            ar: "۞ وَإِن جَنَحُواْ لِلسَّلۡمِ فَٱجۡنَحۡ لَهَا وَتَوَكَّلۡ عَلَى ٱللَّهِۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ",
+            en: "And if they incline to peace, then incline to it [also] and rely upon Allah. Indeed, it is He who is the Hearing, the Knowing.",
+            how: "Al-Anfal gives the other case: if they incline to peace, incline to it too, and rely upon Allah.",
+            howAr: "والأنفالُ تذكر الحالةَ الأخرى: ﴿وَإِن جَنَحُواْ لِلسَّلۡمِ فَٱجۡنَحۡ لَهَا وَتَوَكَّلۡ عَلَى ٱللَّهِۚ﴾."
           }
         ],
         ref: "Surah Muhammad (47:35), read with Al 'Imran (3:139) and Al-Anfal (8:61)",
         refAr: "سورة محمّد، الآية ٣٥، مع سورة آل عمران ١٣٩ وسورة الأنفال ٦١",
+        strength: "quran"
+      },
+      {
+        n: 36,
+        ar: "إِنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞۚ وَإِن تُؤۡمِنُواْ وَتَتَّقُواْ يُؤۡتِكُمۡ أُجُورَكُمۡ وَلَا يَسۡـَٔلۡكُمۡ أَمۡوَٰلَكُمۡ",
+        why: "The life of this world is only play and amusement. And if you believe and fear Allah, He will give you your rewards, and He will not ask you for your wealth. It follows the command not to weaken and call for peace while being uppermost (47:35).\n\nThe verse puts this world in proportion: play and amusement next to what Allah gives. And it reassures: Allah does not ask you for all your wealth.\n\nThe next verse explains why: if He asked you for it and pressed you, you would withhold, and He would bring out your resentment (47:37). Al-Hadid gives the same picture of this world: play, amusement, adornment, boasting, and competition in wealth and children (57:20).",
+        whyAr: "﴿إِنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞۚ وَإِن تُؤۡمِنُواْ وَتَتَّقُواْ يُؤۡتِكُمۡ أُجُورَكُمۡ وَلَا يَسۡـَٔلۡكُمۡ أَمۡوَٰلَكُمۡ﴾. وتأتي بعد النهي عن الوهن والدعوة إلى السلم مع العلوّ.\n\nفالآيةُ تضع الدنيا في حجمها: لعبٌ ولهو أمام ما يعطيه الله. وتطمئن: الله لا يطلب منكم أموالكم كلَّها.\n\nوالآيةُ التالية تذكر السبب: ﴿إِن يَسۡـَٔلۡكُمُوهَا فَيُحۡفِكُمۡ تَبۡخَلُواْ وَيُخۡرِجۡ أَضۡغَٰنَكُمۡ﴾. والحديدُ ترسم الصورةَ نفسها للدنيا: ﴿ٱعۡلَمُوٓاْ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞ وَزِينَةٞ وَتَفَاخُرُۢ بَيۡنَكُمۡ﴾.",
+        plain: "This world is put in proportion: play and amusement next to what Allah gives. And a reassurance: He does not ask for all your wealth — because if He pressed you, you would hold back and resentment would come out (47:37). Al-Hadid paints the same picture of this world (57:20).",
+        plainAr: "تضع الآيةُ الدنيا في حجمها: لعبٌ ولهو أمام ما يعطيه الله. وتطمئن: لا يطلب منكم أموالكم كلَّها، لأنّه لو ألحّ عليكم لبخلتم وظهرت الأحقادُ المخبوءة. والحديدُ ترسم الصورةَ نفسها للدنيا.",
+        links: [
+          {
+            ref: "Surah Muhammad (47:35)",
+            ar: "فَلَا تَهِنُواْ وَتَدۡعُوٓاْ إِلَى ٱلسَّلۡمِ وَأَنتُمُ ٱلۡأَعۡلَوۡنَ وَٱللَّهُ مَعَكُمۡ وَلَن يَتِرَكُمۡ أَعۡمَٰلَكُمۡ",
+            en: "So do not weaken and call for peace while you are superior; and Allah is with you and will never deprive you of [the reward of] your deeds.",
+            how: "The verse before is the command it follows: do not weaken and call for peace while you are uppermost.",
+            howAr: "والآيةُ التي قبلها هي الأمرُ الذي تأتي بعده: ﴿فَلَا تَهِنُواْ وَتَدۡعُوٓاْ إِلَى ٱلسَّلۡمِ وَأَنتُمُ ٱلۡأَعۡلَوۡنَ﴾."
+          },
+          {
+            ref: "Surah Muhammad (47:37)",
+            ar: "إِن يَسۡـَٔلۡكُمُوهَا فَيُحۡفِكُمۡ تَبۡخَلُواْ وَيُخۡرِجۡ أَضۡغَٰنَكُمۡ",
+            en: "If He should ask you for them and press you, you would withhold, and He would expose your unwillingness.",
+            how: "The next verse explains why He does not ask for all your wealth: if He pressed you, you would withhold.",
+            howAr: "والآيةُ التالية تذكر السبب: ﴿إِن يَسۡـَٔلۡكُمُوهَا فَيُحۡفِكُمۡ تَبۡخَلُواْ﴾."
+          }
+        ],
+        ref: "Surah Muhammad (47:36), read with 47:35-37 and Al-Hadid (57:20)",
+        refAr: "سورة محمّد، الآية ٣٦، مع الآيات ٣٥–٣٧ وسورة الحديد ٢٠",
         strength: "quran"
       }
     ]
@@ -17687,6 +17904,33 @@ const TADABBUR = {
         ref: "Surah Al-Hujurat (49:2), read with 49:3; Thabit ibn Qays: Sahih al-Bukhari 4846, from Anas ibn Malik",
         refAr: "سورة الحجرات، الآية ٢، مع الآية ٣؛ وثابتُ بن قيس: صحيح البخاري ٤٨٤٦، عن أنس بن مالك رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 1,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُقَدِّمُواْ بَيۡنَ يَدَيِ ٱللَّهِ وَرَسُولِهِۦۖ وَٱتَّقُواْ ٱللَّهَۚ إِنَّ ٱللَّهَ سَمِيعٌ عَلِيمٞ",
+        why: "O you who believe, do not put yourselves before Allah and His Messenger, and fear Allah; indeed, Allah is All-Hearing, All-Knowing. Al-Hujurat opens with the first manner toward the Messenger ﷺ: do not go ahead of him — in speech, in judgement, or in deciding a matter before he has decided it.\n\nThe next verse adds the manner of the voice: do not raise your voices above the voice of the Prophet (49:2). Then the reward of those who lower their voices (49:3).\n\nThe surah's first lessons are about how to stand before Allah and His Messenger; its later lessons are about how to treat one another.",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُقَدِّمُواْ بَيۡنَ يَدَيِ ٱللَّهِ وَرَسُولِهِۦۖ وَٱتَّقُواْ ٱللَّهَۚ إِنَّ ٱللَّهَ سَمِيعٌ عَلِيمٞ﴾. تبدأ الحجراتُ بأوّل أدبٍ مع الرسول ﷺ: لا تسبقوه بقولٍ ولا حكمٍ ولا قرار.\n\nوالآيةُ التالية تضيف أدبَ الصوت: ﴿لَا تَرۡفَعُوٓاْ أَصۡوَٰتَكُمۡ فَوۡقَ صَوۡتِ ٱلنَّبِيِّ﴾. ثم جزاءَ الذين يخفضون أصواتهم.\n\nفأوّلُ دروس السورة في الأدب مع الله ورسوله، وما بعدها في معاملة الناس بعضهم بعضًا.",
+        plain: "Al-Hujurat opens with the first manner toward the Messenger ﷺ: do not go ahead of him in speech, judgement or decision. The next verse adds the manner of the voice (49:2). The surah's first lessons are about standing before Allah and His Messenger; its later ones about treating one another.",
+        plainAr: "تبدأ الحجراتُ بأوّل أدبٍ مع الرسول ﷺ: لا تسبقوه بقولٍ ولا حكمٍ ولا قرار. والآيةُ التالية تضيف أدبَ الصوت. فأوّلُ دروس السورة في الأدب مع الله ورسوله، وما بعدها في معاملة الناس.",
+        links: [
+          {
+            ref: "Surah Al-Hujurat (49:2)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَرۡفَعُوٓاْ أَصۡوَٰتَكُمۡ فَوۡقَ صَوۡتِ ٱلنَّبِيِّ وَلَا تَجۡهَرُواْ لَهُۥ بِٱلۡقَوۡلِ كَجَهۡرِ بَعۡضِكُمۡ لِبَعۡضٍ أَن تَحۡبَطَ أَعۡمَٰلُكُمۡ وَأَنتُمۡ لَا تَشۡعُرُونَ",
+            en: "O you who have believed, do not raise your voices above the voice of the Prophet or be loud to him in speech like the loudness of some of you to others, lest your deeds become worthless while you perceive not.",
+            how: "The next verse adds the manner of the voice: do not raise your voices above the voice of the Prophet.",
+            howAr: "والآيةُ التالية تضيف أدبَ الصوت: ﴿لَا تَرۡفَعُوٓاْ أَصۡوَٰتَكُمۡ فَوۡقَ صَوۡتِ ٱلنَّبِيِّ﴾."
+          },
+          {
+            ref: "Surah Al-Hujurat (49:4)",
+            ar: "إِنَّ ٱلَّذِينَ يُنَادُونَكَ مِن وَرَآءِ ٱلۡحُجُرَٰتِ أَكۡثَرُهُمۡ لَا يَعۡقِلُونَ",
+            en: "Indeed, those who call you, [O Muhammad], from behind the chambers - most of them do not use reason.",
+            how: "And later in the surah: those who call you from behind the private rooms — most of them do not reason.",
+            howAr: "ثم في السورة: ﴿إِنَّ ٱلَّذِينَ يُنَادُونَكَ مِن وَرَآءِ ٱلۡحُجُرَٰتِ أَكۡثَرُهُمۡ لَا يَعۡقِلُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Hujurat (49:1), read with 49:2-3",
+        refAr: "سورة الحجرات، الآية ١، مع الآيتين ٢ و٣",
+        strength: "quran"
       }
     ]
   },

@@ -8322,6 +8322,9 @@ the home count 578 → 666, runs counted in full):**
     pointed at; Monday fill 7 December 2026; al-Bukhari 1369 — the firm
     word in the grave. Return link added in 20:124). Home 866.
     qscan flags 'رضي الله عنهما' inside whyAr — name the narrator plainly.
+37. 2:127, 41:35, 20:112, 23:101, 36:80, 49:1, 8:61, 47:36 (all already
+    pointed at; Monday fill 7 December 2026; Quran only. Return links
+    added in 41:34, 47:35, 8:60). Home 874.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
