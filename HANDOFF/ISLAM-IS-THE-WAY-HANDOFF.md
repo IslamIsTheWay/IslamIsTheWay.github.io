@@ -8300,6 +8300,8 @@ the home count 578 → 666, runs counted in full):**
     pointed at; Monday fill 7 December 2026; al-Bukhari 4474 — al-Fatihah
     is the seven oft-repeated. Return links added in 35:28, 30:9).
     Home 818.
+31. 7:17, 38:76, 55:14, 38:72, 16:61, 14:44, 20:111, 70:5 (all already
+    pointed at; Monday fill 7 December 2026; Quran only). Home 826.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

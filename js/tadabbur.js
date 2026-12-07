@@ -3781,6 +3781,33 @@ const TADABBUR = {
         ref: "Surah Ta-Ha (20:122), read with 20:121, Al-Baqarah (2:37) and Al-A'raf (7:23)",
         refAr: "سورة طه، الآية ١٢٢، مع الآية ١٢١ وسورة البقرة ٣٧ وسورة الأعراف ٢٣",
         strength: "quran"
+      },
+      {
+        n: 111,
+        ar: "۞ وَعَنَتِ ٱلۡوُجُوهُ لِلۡحَيِّ ٱلۡقَيُّومِۖ وَقَدۡ خَابَ مَنۡ حَمَلَ ظُلۡمٗا",
+        why: "And faces will be humbled before the Ever-Living, the Sustainer, and he will have failed who carries wrongdoing. On the Day of Judgement every face is lowered before the One who lives and sustains all; no one is proud there.\n\nThe two names are the ones in Ayat al-Kursi: Allah — there is no god but Him, the Ever-Living, the Sustainer (2:255), and at the opening of Al 'Imran (3:2). Faces humble themselves before the One whose life has no end and on whom everything depends.\n\nThe next verse gives the other side: whoever does righteous deeds while a believer will fear neither injustice nor any loss (20:112).",
+        whyAr: "﴿۞ وَعَنَتِ ٱلۡوُجُوهُ لِلۡحَيِّ ٱلۡقَيُّومِۖ وَقَدۡ خَابَ مَنۡ حَمَلَ ظُلۡمٗا﴾. ففي يوم القيامة يخضع كلُّ وجهٍ للحيّ الذي يدبّر أمرَ الخلق كلّه، ولا يتكبّر أحد.\n\nوالاسمان هما اللذان في آية الكرسيّ وفي أوّل آل عمران: ﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُ﴾. فالوجوهُ تخضع لمن لا تنتهي حياتُه، ولمن يقوم به كلُّ شيء.\n\nوالآيةُ التالية تذكر الجهةَ الأخرى: ﴿وَمَن يَعۡمَلۡ مِنَ ٱلصَّٰلِحَٰتِ وَهُوَ مُؤۡمِنٞ فَلَا يَخَافُ ظُلۡمٗا وَلَا هَضۡمٗا﴾.",
+        plain: "On the Day of Judgement every face is lowered before the Ever-Living, the Sustainer — the two names of Ayat al-Kursi (2:255) and of Al 'Imran's opening (3:2) — and whoever carries wrongdoing has failed. The believer who did good fears neither injustice nor loss (20:112).",
+        plainAr: "في يوم القيامة يخضع كلُّ وجهٍ للحيّ القيّوم، وهما الاسمان في آية الكرسيّ وفي أوّل آل عمران، ويخسر من جاء محمّلًا بالظلم. أمّا المؤمنُ الذي عمل صالحًا فهو آمنٌ من أن يُبخس حقَّه.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:2)",
+            ar: "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُ",
+            en: "Allah - there is no deity except Him, the Ever-Living, the Sustainer of existence.",
+            how: "The two names are those at the opening of Al 'Imran: Allah — there is no god but Him, the Ever-Living, the Sustainer.",
+            howAr: "والاسمان هما اللذان في أوّل آل عمران: ﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُ﴾."
+          },
+          {
+            ref: "Surah Ta-Ha (20:112)",
+            ar: "وَمَن يَعۡمَلۡ مِنَ ٱلصَّٰلِحَٰتِ وَهُوَ مُؤۡمِنٞ فَلَا يَخَافُ ظُلۡمٗا وَلَا هَضۡمٗا",
+            en: "But he who does of righteous deeds while he is a believer - he will neither fear injustice nor deprivation.",
+            how: "The next verse gives the other side: whoever does righteous deeds while a believer will fear neither injustice nor loss.",
+            howAr: "والآيةُ التالية تذكر الجهةَ الأخرى: ﴿وَمَن يَعۡمَلۡ مِنَ ٱلصَّٰلِحَٰتِ وَهُوَ مُؤۡمِنٞ فَلَا يَخَافُ ظُلۡمٗا وَلَا هَضۡمٗا﴾."
+          }
+        ],
+        ref: "Surah Ta-Ha (20:111), read with 20:112, Al 'Imran (3:2) and Al-Baqarah (2:255)",
+        refAr: "سورة طه، الآية ١١١، مع الآية ١١٢ وسورة آل عمران ٢ وسورة البقرة ٢٥٥",
+        strength: "quran"
       }
     ]
   },
@@ -9592,6 +9619,33 @@ const TADABBUR = {
         ref: "Surah Al-A'raf (7:180); ninety-nine names: Sahih al-Bukhari 2736, from Abu Hurayrah; al-Lat and al-'Uzza: Tafsir Ibn Kathir on 7:180, from Mujahid",
         refAr: "سورة الأعراف، الآية ١٨٠؛ والأسماءُ التسعة والتسعون: صحيح البخاري ٢٧٣٦، عن أبي هريرة رضي الله عنه. واللاتُ والعُزّى: تفسير ابن كثير عند الآية ١٨٠، عن مجاهد",
         strength: "hadith"
+      },
+      {
+        n: 17,
+        ar: "ثُمَّ لَأٓتِيَنَّهُم مِّنۢ بَيۡنِ أَيۡدِيهِمۡ وَمِنۡ خَلۡفِهِمۡ وَعَنۡ أَيۡمَٰنِهِمۡ وَعَن شَمَآئِلِهِمۡۖ وَلَا تَجِدُ أَكۡثَرَهُمۡ شَٰكِرِينَ",
+        why: "Then I will come to them from before them and from behind them, and from their right and from their left, and You will not find most of them grateful. This is Iblis continuing his oath from the verse before: I will surely sit in wait for them on Your straight path (7:16).\n\nHe names four directions, and he names his goal: ingratitude. His whole plan is aimed at one thing — that people will not thank Allah.\n\nAnd the reply came in the next verse: get out of it, disgraced and expelled; whoever of them follows you, I will fill Hell with all of you (7:18). Al-Hijr adds the limit of his power: over My servants you will have no authority (15:42).",
+        whyAr: "﴿ثُمَّ لَأٓتِيَنَّهُم مِّنۢ بَيۡنِ أَيۡدِيهِمۡ وَمِنۡ خَلۡفِهِمۡ وَعَنۡ أَيۡمَٰنِهِمۡ وَعَن شَمَآئِلِهِمۡۖ وَلَا تَجِدُ أَكۡثَرَهُمۡ شَٰكِرِينَ﴾. هذا إبليسُ يُكمل قسَمه من الآية التي قبلها: ﴿لَأَقۡعُدَنَّ لَهُمۡ صِرَٰطَكَ ٱلۡمُسۡتَقِيمَ﴾.\n\nيذكر أربعَ جهات، ويذكر هدفه: أن لا يشكروا. فخطّتُه كلُّها تتّجه إلى أمرٍ واحد، أن يكفر الناسُ نعمةَ الله.\n\nوجاء الردُّ في الآية التالية: ﴿ٱخۡرُجۡ مِنۡهَا مَذۡءُومٗا مَّدۡحُورٗاۖ﴾. والحجرُ تذكر حدَّ قدرته: ﴿إِنَّ عِبَادِي لَيۡسَ لَكَ عَلَيۡهِمۡ سُلۡطَٰنٌ﴾.",
+        plain: "Iblis promises to come at people from all four sides — and names his goal: that most of them will not be grateful. His whole plan aims at ingratitude. The reply: get out, disgraced and expelled (7:18); and over Allah's true servants he has no authority (15:42).",
+        plainAr: "يتوعّد إبليسُ أن يأتي الناسَ من الجهات الأربع، ويذكر هدفه: ألّا يكون أكثرُهم شاكرين. فخطّتُه كلُّها تتّجه إلى الجحود. والردُّ: اخرج منها مذمومًا مطرودًا، ولا يملك قهرَ من أخلصوا لربّهم.",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:16)",
+            ar: "قَالَ فَبِمَآ أَغۡوَيۡتَنِي لَأَقۡعُدَنَّ لَهُمۡ صِرَٰطَكَ ٱلۡمُسۡتَقِيمَ",
+            en: "[Satan] said, \"Because You have put me in error, I will surely sit in wait for them on Your straight path.",
+            how: "The verse before is the start of his oath: I will surely sit in wait for them on Your straight path.",
+            howAr: "والآيةُ التي قبلها أوّلُ قسَمه: ﴿لَأَقۡعُدَنَّ لَهُمۡ صِرَٰطَكَ ٱلۡمُسۡتَقِيمَ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:18)",
+            ar: "قَالَ ٱخۡرُجۡ مِنۡهَا مَذۡءُومٗا مَّدۡحُورٗاۖ لَّمَن تَبِعَكَ مِنۡهُمۡ لَأَمۡلَأَنَّ جَهَنَّمَ مِنكُمۡ أَجۡمَعِينَ",
+            en: "[Allah] said, \"Get out of Paradise, reproached and expelled. Whoever follows you among them - I will surely fill Hell with you, all together.\"",
+            how: "The next verse is the reply: get out of it, disgraced and expelled.",
+            howAr: "والآيةُ التالية هي الردّ: ﴿ٱخۡرُجۡ مِنۡهَا مَذۡءُومٗا مَّدۡحُورٗاۖ﴾."
+          }
+        ],
+        ref: "Surah Al-A'raf (7:17), read with 7:16-18 and Al-Hijr (15:42)",
+        refAr: "سورة الأعراف، الآية ١٧، مع الآيات ١٦–١٨ وسورة الحجر ٤٢",
+        strength: "quran"
       }
     ]
   },
@@ -10831,6 +10885,33 @@ const TADABBUR = {
         }
         ],
         ref: "Surah Ar-Rahman (55:7-9)",
+        strength: "quran"
+      },
+      {
+        n: 14,
+        ar: "خَلَقَ ٱلۡإِنسَٰنَ مِن صَلۡصَٰلٖ كَٱلۡفَخَّارِ",
+        why: "He created man from dry clay like pottery. And the next verse: and He created the jinn from a smokeless flame of fire (55:15). Then comes the refrain: so which of the favours of your Lord would you deny? (55:16).\n\nAl-Hijr describes the same clay in more detail: from sounding clay, from altered black mud (15:26). Each passage names one stage of the same material.\n\nAr-Rahman puts man's humble origin among Allah's favours: being made at all, from clay, is a gift to be thanked for.",
+        whyAr: "﴿خَلَقَ ٱلۡإِنسَٰنَ مِن صَلۡصَٰلٖ كَٱلۡفَخَّارِ﴾. والآيةُ التالية: ﴿وَخَلَقَ ٱلۡجَآنَّ مِن مَّارِجٖ مِّن نَّارٖ﴾. ثم يأتي السؤالُ المتكرّر في السورة.\n\nوالحجرُ تصف الطينَ نفسه بتفصيلٍ أكثر: ﴿مِن صَلۡصَٰلٖ مِّنۡ حَمَإٖ مَّسۡنُونٖ﴾. فكلُّ موضعٍ يذكر مرحلةً من المادّة نفسها.\n\nوالرحمنُ تجعل أصلَ الإنسان المتواضع من النعم: فأن تُخلق أصلًا، ولو من طين، عطيّةٌ تستحقّ الشكر.",
+        plain: "Man from dry clay like pottery, and the jinn from smokeless fire (55:15) — then the refrain: which of your Lord's favours would you deny? Al-Hijr describes the same clay in more detail (15:26). Ar-Rahman counts man's humble origin among the favours to be thanked for.",
+        plainAr: "خُلق البشرُ من صلصالٍ جافّ يشبه الفخّار، والجانُّ من لهبٍ من نار، ثم السؤالُ المتكرّر عن النعم. والحجرُ تصف الطينَ نفسه بتفصيلٍ أكثر. فالرحمنُ تعدّ أصلَ الإنسان المتواضع من النعم التي تُشكر.",
+        links: [
+          {
+            ref: "Surah Al-Hijr (15:26)",
+            ar: "وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ مِن صَلۡصَٰلٖ مِّنۡ حَمَإٖ مَّسۡنُونٖ",
+            en: "And We did certainly create man out of clay from an altered black mud.",
+            how: "Al-Hijr describes the same clay in more detail: from sounding clay, from altered black mud.",
+            howAr: "والحجرُ تصف الطينَ نفسه بتفصيلٍ أكثر: ﴿وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ مِن صَلۡصَٰلٖ مِّنۡ حَمَإٖ مَّسۡنُونٖ﴾."
+          },
+          {
+            ref: "Surah Ar-Rahman (55:15)",
+            ar: "وَخَلَقَ ٱلۡجَآنَّ مِن مَّارِجٖ مِّن نَّارٖ",
+            en: "And He created the jinn from a smokeless flame of fire.",
+            how: "The next verse gives the other creation: the jinn from a smokeless flame of fire.",
+            howAr: "والآيةُ التالية تذكر الخلقَ الآخر: ﴿وَخَلَقَ ٱلۡجَآنَّ مِن مَّارِجٖ مِّن نَّارٖ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rahman (55:14), read with 55:15-16 and Al-Hijr (15:26)",
+        refAr: "سورة الرحمن، الآية ١٤، مع الآيتين ١٥ و١٦ وسورة الحجر ٢٦",
         strength: "quran"
       }
     ]
@@ -12952,6 +13033,33 @@ const TADABBUR = {
           }
         ],
         ref: "Surah Al-Ma'arij (70:22-23)",
+        strength: "quran"
+      },
+      {
+        n: 5,
+        ar: "فَٱصۡبِرۡ صَبۡرٗا جَمِيلًا",
+        why: "So be patient with a beautiful patience. It is said to the Prophet ﷺ after the disbelievers mocked the punishment and asked for it to come (70:1-2). His answer was not to be the anger they hoped for, but patience.\n\nYa'qub said the same words when his sons brought Yusuf's shirt with false blood on it: so beautiful patience (12:18), and again when a second son was lost (12:83). It is patience that keeps its complaint for Allah alone: I only complain of my grief and sorrow to Allah (12:86).\n\nThe next verses give the reason: they see it as far, and We see it as near (70:6-7).",
+        whyAr: "﴿فَٱصۡبِرۡ صَبۡرٗا جَمِيلًا﴾. قيلت للنبيّ ﷺ بعد أن سخر الكافرون من العذاب واستعجلوه. فلم يكن جوابُه الغضبَ الذي أرادوه، بل الصبر.\n\nوقالها يعقوبُ حين جاءه أبناؤه بقميص يوسف وعليه دمٌ كاذب: ﴿فَصَبۡرٞ جَمِيلٞۖ﴾، ثم قالها مرّةً ثانية حين فقد ابنًا آخر. وهو الصبرُ الذي يجعل الشكوى لله وحده: ﴿إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ﴾.\n\nوالآيتان التاليتان تذكران السبب: ﴿إِنَّهُمۡ يَرَوۡنَهُۥ بَعِيدٗا﴾، ﴿وَنَرَىٰهُ قَرِيبٗا﴾.",
+        plain: "Said to the Prophet ﷺ when the disbelievers mocked the punishment: the answer to mockery is not the anger they hoped for, but patience. Ya'qub said the same words over Yusuf (12:18) — the patience that keeps its complaint for Allah alone (12:86). They see the Day as far; Allah sees it as near (70:6-7).",
+        plainAr: "قيلت للنبيّ ﷺ حين سخر الكافرون من العذاب: فجوابُ السخرية ليس الغضبَ الذي يريدونه، بل الصبر. وقالها يعقوبُ في يوسف، وهو الصبرُ الذي يجعل الشكوى لله وحده. هم يرون اليومَ بعيدًا، والله يراه قريبًا.",
+        links: [
+          {
+            ref: "Surah Yusuf (12:18)",
+            ar: "وَجَآءُو عَلَىٰ قَمِيصِهِۦ بِدَمٖ كَذِبٖۚ قَالَ بَلۡ سَوَّلَتۡ لَكُمۡ أَنفُسُكُمۡ أَمۡرٗاۖ فَصَبۡرٞ جَمِيلٞۖ وَٱللَّهُ ٱلۡمُسۡتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+            en: "And they brought upon his shirt false blood. [Jacob] said, \"Rather, your souls have enticed you to something, so patience is most fitting. And Allah is the one sought for help against that which you describe.\"",
+            how: "Ya'qub said the same words when his sons brought Yusuf's shirt with false blood: so beautiful patience.",
+            howAr: "وقالها يعقوبُ حين جاءه أبناؤه بقميص يوسف: ﴿فَصَبۡرٞ جَمِيلٞۖ وَٱللَّهُ ٱلۡمُسۡتَعَانُ عَلَىٰ مَا تَصِفُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Ma'arij (70:6)",
+            ar: "إِنَّهُمۡ يَرَوۡنَهُۥ بَعِيدٗا",
+            en: "Indeed, they see it [as] distant,",
+            how: "The next verse gives the reason: they see it as far.",
+            howAr: "والآيةُ التالية تذكر السبب: ﴿إِنَّهُمۡ يَرَوۡنَهُۥ بَعِيدٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Ma'arij (70:5), read with 70:1-7 and Yusuf (12:18, 12:86)",
+        refAr: "سورة المعارج، الآية ٥، مع الآيات ١–٧ وسورة يوسف ١٨ و٨٦",
         strength: "quran"
       }
     ]
@@ -15087,6 +15195,60 @@ const TADABBUR = {
         ],
         ref: "Surah Sad (38:41-44)",
         strength: "quran"
+      },
+      {
+        n: 76,
+        ar: "قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ",
+        why: "He said: I am better than him; You created me from fire and created him from clay. This is Iblis's answer when asked what prevented him from prostrating to what Allah created with His own hands (38:75).\n\nThe first argument of pride was a comparison of materials. He looked at what Adam was made of, and not at who made him, or at the command.\n\nAl-A'raf gives the same answer in the same words (7:12). And the next verse gives the result: get out of it, for you are expelled (38:77).",
+        whyAr: "﴿قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ﴾. هذا جوابُ إبليس حين سُئل: ﴿مَا مَنَعَكَ أَن تَسۡجُدَ لِمَا خَلَقۡتُ بِيَدَيَّۖ﴾.\n\nفأوّلُ حجّةٍ للكِبر كانت مقارنةً بين الموادّ: نظر إلى مادّة آدم، ولم ينظر إلى من خلقه، ولا إلى الأمر.\n\nوالأعرافُ تذكر الجوابَ نفسه بالكلمات نفسها. والآيةُ التالية تذكر النتيجة: ﴿قَالَ فَٱخۡرُجۡ مِنۡهَا فَإِنَّكَ رَجِيمٞ﴾.",
+        plain: "The first argument of pride was a comparison of materials: fire against clay. Iblis looked at what Adam was made of, not at who made him or at the command (38:75). Al-A'raf gives the same words (7:12), and the result: get out, for you are expelled (38:77).",
+        plainAr: "أوّلُ حجّةٍ للكِبر كانت مقارنةً بين الموادّ: النارُ والطين. نظر إبليسُ إلى مادّة آدم، لا إلى من خلقه ولا إلى الأمر. والأعرافُ تذكر الكلماتِ نفسها، والنتيجةُ: الطردُ من الرحمة.",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:12)",
+            ar: "قَالَ مَا مَنَعَكَ أَلَّا تَسۡجُدَ إِذۡ أَمَرۡتُكَۖ قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ",
+            en: "[Allah] said, \"What prevented you from prostrating when I commanded you?\" [Satan] said, \"I am better than him. You created me from fire and created him from clay.\"",
+            how: "Al-A'raf gives the same answer in the same words.",
+            howAr: "والأعرافُ تذكر الجوابَ نفسه: ﴿قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ﴾."
+          },
+          {
+            ref: "Surah Sad (38:75)",
+            ar: "قَالَ يَٰٓإِبۡلِيسُ مَا مَنَعَكَ أَن تَسۡجُدَ لِمَا خَلَقۡتُ بِيَدَيَّۖ أَسۡتَكۡبَرۡتَ أَمۡ كُنتَ مِنَ ٱلۡعَالِينَ",
+            en: "[Allah] said, \"O Iblees, what prevented you from prostrating to that which I created with My hands? Were you arrogant [then], or were you [already] among the haughty?\"",
+            how: "The verse before is the question he answered: what prevented you from prostrating to what I created with My hands?",
+            howAr: "والآيةُ التي قبلها هي السؤال: ﴿مَا مَنَعَكَ أَن تَسۡجُدَ لِمَا خَلَقۡتُ بِيَدَيَّۖ﴾."
+          }
+        ],
+        ref: "Surah Sad (38:76), read with 38:75-77 and Al-A'raf (7:12)",
+        refAr: "سورة ص، الآية ٧٦، مع الآيات ٧٥–٧٧ وسورة الأعراف ١٢",
+        strength: "quran"
+      },
+      {
+        n: 72,
+        ar: "فَإِذَا سَوَّيۡتُهُۥ وَنَفَخۡتُ فِيهِ مِن رُّوحِي فَقَعُواْ لَهُۥ سَٰجِدِينَ",
+        why: "So when I have proportioned him and breathed into him of My spirit, then fall down to him in prostration. This is Allah's command to the angels before Adam was made: I am creating a human from clay (38:71).\n\nTwo things made Adam's honour: the shaping, and the breath of the spirit that Allah attributes to Himself as an honour. The clay alone was not what the angels bowed to.\n\nAl-Hijr gives the same command in the same words (15:29). The next verse gives the obedience: so the angels prostrated, all of them together (38:73) — except Iblis.",
+        whyAr: "﴿فَإِذَا سَوَّيۡتُهُۥ وَنَفَخۡتُ فِيهِ مِن رُّوحِي فَقَعُواْ لَهُۥ سَٰجِدِينَ﴾. هذا أمرُ الله للملائكة قبل خلق آدم: ﴿إِنِّي خَٰلِقُۢ بَشَرٗا مِّن طِينٖ﴾.\n\nفشرفُ آدم كان بأمرين: التسوية، ونفخِ الروح التي أضافها الله إلى نفسه تشريفًا. فلم يكن السجودُ للطين وحده.\n\nوالحجرُ تذكر الأمرَ نفسه بالكلمات نفسها. والآيةُ التالية تذكر الطاعة: ﴿فَسَجَدَ ٱلۡمَلَٰٓئِكَةُ كُلُّهُمۡ أَجۡمَعُونَ﴾، إلا إبليس.",
+        plain: "Adam's honour came from two things: the shaping, and the breath of the spirit that Allah attributes to Himself. The angels did not bow to clay alone. Al-Hijr gives the same command (15:29), and the angels all prostrated (38:73) — except Iblis.",
+        plainAr: "شرفُ آدم كان بأمرين: التسوية، ونفخِ الروح التي أضافها الله إلى نفسه. فلم يكن السجودُ للطين وحده. والحجرُ تذكر الأمرَ نفسه، وسجد الملائكةُ جميعًا إلا إبليس.",
+        links: [
+          {
+            ref: "Surah Al-Hijr (15:29)",
+            ar: "فَإِذَا سَوَّيۡتُهُۥ وَنَفَخۡتُ فِيهِ مِن رُّوحِي فَقَعُواْ لَهُۥ سَٰجِدِينَ",
+            en: "And when I have proportioned him and breathed into him of My [created] soul, then fall down to him in prostration.\"",
+            how: "Al-Hijr gives the same command in the same words.",
+            howAr: "والحجرُ تذكر الأمرَ نفسه: ﴿فَإِذَا سَوَّيۡتُهُۥ وَنَفَخۡتُ فِيهِ مِن رُّوحِي فَقَعُواْ لَهُۥ سَٰجِدِينَ﴾."
+          },
+          {
+            ref: "Surah Sad (38:73)",
+            ar: "فَسَجَدَ ٱلۡمَلَٰٓئِكَةُ كُلُّهُمۡ أَجۡمَعُونَ",
+            en: "So the angels prostrated - all of them entirely.",
+            how: "The next verse gives the obedience: so the angels prostrated, all of them together.",
+            howAr: "والآيةُ التالية تذكر الطاعة: ﴿فَسَجَدَ ٱلۡمَلَٰٓئِكَةُ كُلُّهُمۡ أَجۡمَعُونَ﴾."
+          }
+        ],
+        ref: "Surah Sad (38:72), read with 38:71-73 and Al-Hijr (15:29)",
+        refAr: "سورة ص، الآية ٧٢، مع الآيات ٧١–٧٣ وسورة الحجر ٢٩",
+        strength: "quran"
       }
     ]
   },
@@ -17203,6 +17365,33 @@ const TADABBUR = {
         ref: "Surah Ibrahim (14:26), read with 14:24-27; the bad word: Tafsir Ibn Kathir on 14:26, from Ibn Abbas",
         refAr: "سورة إبراهيم، الآية ٢٦، مع الآيات ٢٤–٢٧؛ والكلمةُ الخبيثة: تفسير ابن كثير عند الآية ٢٦، عن ابن عبّاس رضي الله عنهما",
         strength: "tafsir"
+      },
+      {
+        n: 44,
+        ar: "وَأَنذِرِ ٱلنَّاسَ يَوۡمَ يَأۡتِيهِمُ ٱلۡعَذَابُ فَيَقُولُ ٱلَّذِينَ ظَلَمُواْ رَبَّنَآ أَخِّرۡنَآ إِلَىٰٓ أَجَلٖ قَرِيبٖ نُّجِبۡ دَعۡوَتَكَ وَنَتَّبِعِ ٱلرُّسُلَۗ أَوَلَمۡ تَكُونُوٓاْ أَقۡسَمۡتُم مِّن قَبۡلُ مَا لَكُم مِّن زَوَالٖ",
+        why: "And warn the people of the Day when the punishment comes to them, and the wrongdoers will say: our Lord, delay us for a short term; we will answer Your call and follow the messengers. They will be told: did you not swear before that there would be no end for you?\n\nTheir request is only for a little more time — the same request of the dying man in Al-Munafiqun: my Lord, if only You would delay me for a short term, so I would give charity (63:10).\n\nThe verses before describe that Day: Allah only delays them for a Day when eyes will stare in horror (14:42), heads raised, hearts empty (14:43). The time asked for then is the time being given now.",
+        whyAr: "﴿وَأَنذِرِ ٱلنَّاسَ يَوۡمَ يَأۡتِيهِمُ ٱلۡعَذَابُ فَيَقُولُ ٱلَّذِينَ ظَلَمُواْ رَبَّنَآ أَخِّرۡنَآ إِلَىٰٓ أَجَلٖ قَرِيبٖ نُّجِبۡ دَعۡوَتَكَ وَنَتَّبِعِ ٱلرُّسُلَۗ أَوَلَمۡ تَكُونُوٓاْ أَقۡسَمۡتُم مِّن قَبۡلُ مَا لَكُم مِّن زَوَالٖ﴾.\n\nفطلبُهم ليس إلا مهلةً قليلة، وهو طلبُ المحتضر نفسه في المنافقون: ﴿رَبِّ لَوۡلَآ أَخَّرۡتَنِيٓ إِلَىٰٓ أَجَلٖ قَرِيبٖ فَأَصَّدَّقَ﴾.\n\nوالآياتُ قبلها تصف ذلك اليوم: ﴿إِنَّمَا يُؤَخِّرُهُمۡ لِيَوۡمٖ تَشۡخَصُ فِيهِ ٱلۡأَبۡصَٰرُ﴾. فالمهلةُ التي يطلبونها في ذلك اليوم هي المهلةُ المعطاةُ الآن.",
+        plain: "On that Day the wrongdoers ask only for a little more time — the same request as the dying man in Al-Munafiqun (63:10). And they are reminded of their old oath that they would never end. The time they ask for then is the time being given now.",
+        plainAr: "في ذلك اليوم لا يطلب الظالمون إلا مهلةً قليلة، كطلب المحتضر في سورة المنافقون. ويُذكَّرون بقسَمهم القديم أنّهم لن يزولوا. فالمهلةُ التي يطلبونها حينها هي المهلةُ المعطاةُ الآن.",
+        links: [
+          {
+            ref: "Surah Al-Munafiqun (63:10)",
+            ar: "وَأَنفِقُواْ مِن مَّا رَزَقۡنَٰكُم مِّن قَبۡلِ أَن يَأۡتِيَ أَحَدَكُمُ ٱلۡمَوۡتُ فَيَقُولَ رَبِّ لَوۡلَآ أَخَّرۡتَنِيٓ إِلَىٰٓ أَجَلٖ قَرِيبٖ فَأَصَّدَّقَ وَأَكُن مِّنَ ٱلصَّٰلِحِينَ",
+            en: "And spend [in the way of Allah] from what We have provided you before death approaches one of you and he says, \"My Lord, if only You would delay me for a brief term so I would give charity and be among the righteous.\"",
+            how: "Al-Munafiqun gives the same request at death: my Lord, if only You would delay me for a short term.",
+            howAr: "والمنافقون تذكر الطلبَ نفسه عند الموت: ﴿رَبِّ لَوۡلَآ أَخَّرۡتَنِيٓ إِلَىٰٓ أَجَلٖ قَرِيبٖ﴾."
+          },
+          {
+            ref: "Surah Ibrahim (14:42)",
+            ar: "وَلَا تَحۡسَبَنَّ ٱللَّهَ غَٰفِلًا عَمَّا يَعۡمَلُ ٱلظَّٰلِمُونَۚ إِنَّمَا يُؤَخِّرُهُمۡ لِيَوۡمٖ تَشۡخَصُ فِيهِ ٱلۡأَبۡصَٰرُ",
+            en: "And never think that Allah is unaware of what the wrongdoers do. He only delays them for a Day when eyes will stare [in horror].",
+            how: "Two verses before: Allah only delays them for a Day when eyes will stare in horror.",
+            howAr: "وقبلها بآيتين: ﴿إِنَّمَا يُؤَخِّرُهُمۡ لِيَوۡمٖ تَشۡخَصُ فِيهِ ٱلۡأَبۡصَٰرُ﴾."
+          }
+        ],
+        ref: "Surah Ibrahim (14:44), read with 14:42-43 and Al-Munafiqun (63:10)",
+        refAr: "سورة إبراهيم، الآية ٤٤، مع الآيتين ٤٢ و٤٣ وسورة المنافقون ١٠",
+        strength: "quran"
       }
     ]
   },
@@ -17746,6 +17935,33 @@ const TADABBUR = {
         ],
         ref: "Surah An-Nahl (16:123), read with 16:120-122",
         refAr: "سورة النحل، الآية ١٢٣، مع الآيات ١٢٠–١٢٢",
+        strength: "quran"
+      },
+      {
+        n: 61,
+        ar: "وَلَوۡ يُؤَاخِذُ ٱللَّهُ ٱلنَّاسَ بِظُلۡمِهِم مَّا تَرَكَ عَلَيۡهَا مِن دَآبَّةٖ وَلَٰكِن يُؤَخِّرُهُمۡ إِلَىٰٓ أَجَلٖ مُّسَمّٗىۖ فَإِذَا جَآءَ أَجَلُهُمۡ لَا يَسۡتَـٔۡخِرُونَ سَاعَةٗ وَلَا يَسۡتَقۡدِمُونَ",
+        why: "If Allah were to seize people for their wrongdoing, He would not leave on the earth a single creature. But He defers them to an appointed term; and when their term comes, they will not delay it an hour, nor bring it forward.\n\nThe verse explains why wrongdoing is not punished at once: not because it is unseen, but because Allah gives time. That time has an end that no one can move.\n\nFatir gives the same words and adds the end: when their term comes, then indeed Allah has always been Seeing of His servants (35:45).",
+        whyAr: "﴿وَلَوۡ يُؤَاخِذُ ٱللَّهُ ٱلنَّاسَ بِظُلۡمِهِم مَّا تَرَكَ عَلَيۡهَا مِن دَآبَّةٖ وَلَٰكِن يُؤَخِّرُهُمۡ إِلَىٰٓ أَجَلٖ مُّسَمّٗىۖ فَإِذَا جَآءَ أَجَلُهُمۡ لَا يَسۡتَـٔۡخِرُونَ سَاعَةٗ وَلَا يَسۡتَقۡدِمُونَ﴾.\n\nفالآيةُ تشرح لماذا لا يُعاقَب الظلمُ فورًا: لا لأنّه خفيّ، بل لأنّ الله يُمهل. ولهذا الإمهال نهايةٌ لا يقدر أحدٌ أن يحرّكها.\n\nوفاطرُ تذكر الكلماتِ نفسها وتضيف الختام: ﴿فَإِنَّ ٱللَّهَ كَانَ بِعِبَادِهِۦ بَصِيرَۢا﴾.",
+        plain: "Why wrongdoing is not punished at once: not because it goes unseen, but because Allah gives time. That time has an end no one can move by an hour. Fatir gives the same words and adds: Allah has always been Seeing of His servants (35:45).",
+        plainAr: "لماذا لا يُعاقَب الظلمُ فورًا؟ لا لأنّه خفيّ، بل لأنّ الله يُمهل. ولهذا الإمهال نهايةٌ لا تتقدّم ساعةً ولا تتأخّر. وفاطرُ تذكر الكلماتِ نفسها وتضيف أنّ ربّك يرى خلقه ويعلم أحوالهم.",
+        links: [
+          {
+            ref: "Surah Fatir (35:45)",
+            ar: "وَلَوۡ يُؤَاخِذُ ٱللَّهُ ٱلنَّاسَ بِمَا كَسَبُواْ مَا تَرَكَ عَلَىٰ ظَهۡرِهَا مِن دَآبَّةٖ وَلَٰكِن يُؤَخِّرُهُمۡ إِلَىٰٓ أَجَلٖ مُّسَمّٗىۖ فَإِذَا جَآءَ أَجَلُهُمۡ فَإِنَّ ٱللَّهَ كَانَ بِعِبَادِهِۦ بَصِيرَۢا",
+            en: "And if Allah were to impose blame on the people for what they have earned, He would not leave upon the earth any creature. But He defers them for a specified term. And when their time comes, then indeed Allah has ever been, of His servants, Seeing.",
+            how: "Fatir gives the same words and adds: Allah has always been Seeing of His servants.",
+            howAr: "وفاطرُ تذكر الكلماتِ نفسها وتضيف: ﴿فَإِنَّ ٱللَّهَ كَانَ بِعِبَادِهِۦ بَصِيرَۢا﴾."
+          },
+          {
+            ref: "Surah An-Nahl (16:62)",
+            ar: "وَيَجۡعَلُونَ لِلَّهِ مَا يَكۡرَهُونَۚ وَتَصِفُ أَلۡسِنَتُهُمُ ٱلۡكَذِبَ أَنَّ لَهُمُ ٱلۡحُسۡنَىٰۚ لَا جَرَمَ أَنَّ لَهُمُ ٱلنَّارَ وَأَنَّهُم مُّفۡرَطُونَ",
+            en: "And they attribute to Allah that which they dislike, and their tongues assert the lie that they will have the best [from Him]. Assuredly, they will have the Fire, and they will be [therein] neglected.",
+            how: "The next verse names one of their wrongs: they assign to Allah what they themselves dislike.",
+            howAr: "والآيةُ التالية تذكر بعضَ ظلمهم: ﴿وَيَجۡعَلُونَ لِلَّهِ مَا يَكۡرَهُونَۚ﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:61), read with Fatir (35:45)",
+        refAr: "سورة النحل، الآية ٦١، مع سورة فاطر ٤٥",
         strength: "quran"
       }
     ]
