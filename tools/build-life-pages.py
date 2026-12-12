@@ -580,7 +580,8 @@ def build():
         title = "%s — what the Quran says, and how to live it | %s" % (sec["title"], sec["titleAr"])
         files["life/%s.html" % sec["id"]] = bvp.page(
             title, desc_of(sec), SITE + "life/%s.html" % sec["id"], header, footer, head,
-            section_body(sec, prev, nxt, surahs, explained), stamp, "life/%s.html" % sec["id"])
+            section_body(sec, prev, nxt, surahs, explained), stamp, "life/%s.html" % sec["id"],
+            bvp.crumbs_ld([("The Quran in Your Life", SITE + "life.html"), (sec["title"], None)]))
     files["life.html"] = bvp.page(
         "%s — living by the Quran, day by day | %s" % (index["title"], index["titleAr"]),
         desc_of(index),

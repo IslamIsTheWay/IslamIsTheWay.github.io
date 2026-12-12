@@ -8524,3 +8524,38 @@ and the pill stays. Measured: no sideways scroll at 320, 360 and 375 in both
 languages; tools/phonecheck.py --check 0 problems (after also giving
 .vp-linkpage, "Read its explanation →", 6px padding — it was 27px tall);
 header_* functests pass.
+
+## Being found and shared (12 December 2026)
+
+The owner wants the site "official" (.com), found on Google, and an app.
+Done without any account:
+* **Share picture** img/share-card.jpg (1200×630, logo + "IslamBasics /
+  أساسيات الإسلام" + one line in each language; rendered from an HTML card
+  in headless Edge — remake it if the site's name changes). og:image (+
+  width/height/alt), twitter:image and twitter:card summary_large_image are
+  in the 14 public root pages and in verify.html's head, which every verse
+  and Life page copies (bvp.shell()). Before this, no page had a picture, so
+  a WhatsApp link showed bare text. angels.html has no title/description of
+  its own and was left out; staff/login/meeting/offline/404 are private.
+* **JSON-LD:** WebSite + Organization (name, alternateName, logo,
+  SearchAction → search.html?q=) in index.html; a BreadcrumbList on every
+  verse page (Quran Library › Surah › Verse) and Life section page
+  (`crumbs_ld()` in build-verse-pages.py; `page(..., ld=)`). 846 blocks
+  parsed clean. Google stopped showing the sitelinks search box in late
+  2024 — the WebSite block is for the site NAME and logo in results.
+* **Manifest:** explicit "id" ("./index.html", the id browsers already
+  derived, so installed copies stay the same app) and four screenshots in
+  img/screenshots/ (three phone 1080×1920, one wide) for the richer install
+  sheet and a future store listing.
+* **IndexNow** (Bing, DuckDuckGo, Yahoo, Yandex — not Google): the key file
+  `f80e96a5666dc877287fdf91c216a33f.txt` at the root; submit with a POST to
+  https://api.indexnow.org/indexnow {host, key, keyLocation, urlList} using
+  the sitemap's URLs. Resubmit after big batches and after a domain change.
+* **Still needs the owner:** Google Search Console (his Google account) and
+  buying the .com. **When the domain changes:** SITE in
+  build-verse-pages.py, every absolute https://islamistheway.github.io/ URL
+  (canonical, og:url, og:image, JSON-LD, sitemap.xml, robots.txt, 404.html
+  is relative already), a CNAME file, the IndexNow host, and the Search
+  Console property. Build the Android (Play) app only AFTER the domain is
+  final — a Trusted Web Activity is tied to its domain by
+  /.well-known/assetlinks.json.

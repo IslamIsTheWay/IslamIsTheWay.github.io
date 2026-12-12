@@ -1,6 +1,7 @@
 {
   "name": "IslamBasics — أساسيات الإسلام",
   "short_name": "IslamBasics",
+  "id": "./index.html",
   "description": "Read the Quran with 16 reciters and Mushaf pages, Sahih al-Bukhari and Sahih Muslim, the Sunnah in daily life, the stories of the Prophet ﷺ, and a daily reading commitment — in Arabic and English.",
   "start_url": "./index.html",
   "scope": "./",
@@ -10,30 +11,94 @@
   "theme_color": "#1e7e45",
   "lang": "ar",
   "dir": "auto",
-  "categories": ["education", "books", "lifestyle"],
+  "categories": [
+    "education",
+    "books",
+    "lifestyle"
+  ],
   "icons": [
-    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "img/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "img/screenshots/phone-home.jpg",
+      "sizes": "1080x1920",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Home — the Quran, Hadith and the Sunnah"
+    },
+    {
+      "src": "img/screenshots/phone-verse.jpg",
+      "sizes": "1080x1920",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "A verse explained simply, in Arabic"
+    },
+    {
+      "src": "img/screenshots/phone-life.jpg",
+      "sizes": "1080x1920",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "The Quran in your life"
+    },
+    {
+      "src": "img/screenshots/wide-home.jpg",
+      "sizes": "1920x1080",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "IslamBasics on a computer"
+    }
   ],
   "shortcuts": [
     {
       "name": "Today's reading — ورد اليوم",
       "short_name": "ورد اليوم",
       "url": "./quran.html#wird",
-      "icons": [{ "src": "img/icon-192.png", "sizes": "192x192" }]
+      "icons": [
+        {
+          "src": "img/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
     },
     {
       "name": "The Quran — المصحف",
       "short_name": "المصحف",
       "url": "./quran.html",
-      "icons": [{ "src": "img/icon-192.png", "sizes": "192x192" }]
+      "icons": [
+        {
+          "src": "img/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
     },
     {
       "name": "Ask about your situation — اسأل عن حالتك",
       "short_name": "التوجيه",
       "url": "./guidance.html",
-      "icons": [{ "src": "img/icon-192.png", "sizes": "192x192" }]
+      "icons": [
+        {
+          "src": "img/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
     }
   ]
 }

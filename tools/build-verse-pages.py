@@ -373,12 +373,26 @@ LISTEN = ('<div class="vp-listen" data-surah="%d" data-ayah="%d">'
           '<p class="vp-listen-msg" role="status" hidden></p></div>\n')
 
 
-def page(title, desc, url, header, footer, head, body, stamp, self_path):
+def crumbs_ld(trail):
+    """A schema.org BreadcrumbList for Google: trail is [(name, url), ...],
+    the last item (this page) with url None. Written into the page's head."""
+    items = []
+    for i, (name, url) in enumerate(trail, 1):
+        it = {"@type": "ListItem", "position": i, "name": name}
+        if url:
+            it["item"] = url
+        items.append(it)
+    data = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}
+    return ('  <script type="application/ld+json">%s</script>\n'
+            % json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
+
+
+def page(title, desc, url, header, footer, head, body, stamp, self_path, ld=""):
     foot = footer.replace('href="#feedback"', 'href="%s#feedback"' % self_path)
     scripts = "".join('  <script src="js/%s?v=%s"></script>\n' % (j, stamp) for j in SCRIPTS)
     out = (head.replace("@@TITLE@@", html.escape(title, quote=True))
                .replace("@@DESC@@", html.escape(desc, quote=True))
-               .replace("@@URL@@", url) +
+               .replace("@@URL@@", url) + ld +
            "</head>\n<body>\n" + header + "\n" + body + "\n" + foot + "\n" + scripts +
            "</body>\n</html>\n")
     return out
@@ -460,7 +474,10 @@ def build():
                  entry_html(sn, a, explained, meta),
                  life_block(life.get((sn, n)), n),
                  nav)
-            files[fname] = page(title, desc, url, header, footer, head, body, stamp, "verse/" + fname)
+            files[fname] = page(title, desc, url, header, footer, head, body, stamp, "verse/" + fname,
+                                crumbs_ld([("Quran Library", SITE + "quran.html"),
+                                           ("Surah " + meta["name"], SITE + "verse/index.html#s%d" % sn),
+                                           ("Verse %d" % n, None)]))
             links_here.append('<a href="verse/%d-%d.html">%s</a>' % (sn, n, ar_digits(n) if False else n))
         index_rows.append(
             '<div class="vp-index-surah" id="s%d"><h2><span class="en-only">%d. %s</span>'
