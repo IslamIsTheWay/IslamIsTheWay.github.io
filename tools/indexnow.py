@@ -1,0 +1,44 @@
+# -*- coding: utf-8 -*-
+"""Tell IndexNow — Bing (and through it DuckDuckGo and Yahoo), Yandex, Seznam,
+Naver — about every page in the LIVE sitemap. Google does not use IndexNow;
+for Google the sitemap goes through Search Console.
+
+    python tools/indexnow.py            submit every page in the sitemap
+    python tools/indexnow.py URL ...    submit only these pages
+
+The key is the 32-hex-digit .txt file at the site root (its name and its
+content are the key). Run it after deploying, never before: IndexNow fetches
+pages and the key file from the live site. The first submission for a new key
+can answer 403 "SiteVerificationNotCompleted" — wait a few minutes and run
+it again. After a domain change, HOST changes and the key file must be on the
+new domain."""
+import glob, io, json, os, re, sys, urllib.request, urllib.error
+
+sys.stdout.reconfigure(encoding="utf-8")
+REPO = os.environ.get("IITW_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+HOST = "islamistheway.github.io"
+
+keys = [os.path.basename(p)[:-4] for p in glob.glob(os.path.join(REPO, "*.txt"))
+        if re.fullmatch(r"[0-9a-f]{32}\.txt", os.path.basename(p))]
+if len(keys) != 1:
+    raise SystemExit("expected exactly one IndexNow key file at the root, found %d" % len(keys))
+KEY = keys[0]
+
+if len(sys.argv) > 1:
+    urls = sys.argv[1:]
+else:
+    sm = urllib.request.urlopen("https://%s/sitemap.xml" % HOST, timeout=60).read().decode("utf-8")
+    urls = re.findall(r"<loc>([^<]+)</loc>", sm)
+urls = [u for u in urls if u.startswith("https://%s/" % HOST)]
+print("pages to submit:", len(urls))
+
+body = json.dumps({"host": HOST, "key": KEY, "keyLocation": "https://%s/%s.txt" % (HOST, KEY),
+                   "urlList": urls[:10000]}).encode("utf-8")
+req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, method="POST",
+                             headers={"Content-Type": "application/json; charset=utf-8"})
+try:
+    with urllib.request.urlopen(req, timeout=60) as r:
+        print("IndexNow answered:", r.status, r.reason, "(200/202 = accepted)")
+except urllib.error.HTTPError as e:
+    print("IndexNow answered:", e.code, e.reason, e.read()[:300].decode("utf-8", "replace"))
+    sys.exit(1)

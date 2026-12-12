@@ -8548,9 +8548,11 @@ Done without any account:
   img/screenshots/ (three phone 1080×1920, one wide) for the richer install
   sheet and a future store listing.
 * **IndexNow** (Bing, DuckDuckGo, Yahoo, Yandex — not Google): the key file
-  `f80e96a5666dc877287fdf91c216a33f.txt` at the root; submit with a POST to
-  https://api.indexnow.org/indexnow {host, key, keyLocation, urlList} using
-  the sitemap's URLs. Resubmit after big batches and after a domain change.
+  `f80e96a5666dc877287fdf91c216a33f.txt` at the root; **python
+  tools/indexnow.py** submits every page in the live sitemap (or the URLs
+  given). First run, 12 December: 403 "SiteVerificationNotCompleted", then
+  200 OK for all 860 pages a few minutes later. Run it after big batches
+  (after the deploy) and after a domain change.
 * **Still needs the owner:** Google Search Console (his Google account) and
   buying the .com. **When the domain changes:** SITE in
   build-verse-pages.py, every absolute https://islamistheway.github.io/ URL
