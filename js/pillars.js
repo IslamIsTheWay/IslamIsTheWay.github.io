@@ -1,6 +1,6 @@
 /* ============================================================
    THE PILLARS — أركان الإسلام والإيمان
-   The most basic thing a site called IslamBasics can carry, and
+   The most basic thing a site called Live by the Quran can carry, and
    it was missing entirely until 27 August 2026.
 
    WHY IT IS WRITTEN THE WAY IT IS. The owner asked for this in

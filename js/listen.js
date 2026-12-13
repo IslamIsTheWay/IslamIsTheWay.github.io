@@ -1,5 +1,5 @@
 /* ============================================
-   IslamBasics — hear the verse, on a verse page and on the home page
+   Live by the Quran — hear the verse, on a verse page and on the home page
    ============================================
    Most readers now arrive on a verse page from a search — 53 of the first
    76 visits counted by the new counter (20-25 November 2026) — and the page

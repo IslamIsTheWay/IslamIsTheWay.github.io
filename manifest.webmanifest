@@ -1,6 +1,6 @@
 {
-  "name": "IslamBasics — أساسيات الإسلام",
-  "short_name": "IslamBasics",
+  "name": "Live by the Quran — عِش بالقرآن",
+  "short_name": "عِش بالقرآن",
   "id": "./index.html",
   "description": "Read the Quran with 16 reciters and Mushaf pages, Sahih al-Bukhari and Sahih Muslim, the Sunnah in daily life, the stories of the Prophet ﷺ, and a daily reading commitment — in Arabic and English.",
   "start_url": "./index.html",
@@ -63,7 +63,7 @@
       "sizes": "1920x1080",
       "type": "image/jpeg",
       "form_factor": "wide",
-      "label": "IslamBasics on a computer"
+      "label": "Live by the Quran on a computer"
     }
   ],
   "shortcuts": [

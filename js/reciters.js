@@ -1,5 +1,5 @@
 /* ============================================
-   IslamBasics — the reciters, ONE list for the whole site
+   Live by the Quran — the reciters, ONE list for the whole site
    ============================================
    The Quran reader (quran.js) and every verse page (verse/*.html, with
    listen.js) play the same recitations, chosen by the same setting. This

@@ -87,7 +87,7 @@
       ctx.textBaseline = "middle";
       ctx.direction = "ltr";
       ctx.font = "600 44px Poppins, Arial, sans-serif";
-      ctx.fillText("IslamBasics", W / 2, 75);
+      ctx.fillText("Live by the Quran", W / 2, 75);
 
       var maxW = W - 180;
       var FRAME_TOP = 226, FRAME_BOTTOM = H - 150 - 40;     // inside the gold frame

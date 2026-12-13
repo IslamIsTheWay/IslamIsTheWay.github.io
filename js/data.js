@@ -1,5 +1,5 @@
 /* ============================================
-   IslamBasics — Data
+   Live by the Quran — Data
    Surahs of the Quran, Prophets, and Companions
    ============================================ */
 

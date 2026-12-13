@@ -8580,7 +8580,26 @@ it reads too close to islamway.com (طريق الإسلام).
   that, https served GitHub's *.github.io certificate — a hostname
   mismatch, so the first minutes show a browser warning). IndexNow: 403
   "SiteVerificationNotCompleted" twice, then 200 OK for all 860 pages.
-* **Still open:** "Enforce HTTPS" in the repository's Pages settings (www and
-  http still forward to http:// until it is ticked); Google Search Console
-  (Domain property, TXT record in Cloudflare); the site's displayed name is
-  still "IslamBasics" until the owner decides.
+* **Done the same day, with the owner's yes, in his Edge:**
+  - GitHub → Settings → Pages → **Enforce HTTPS** ticked: http, www and the
+    old github.io address all end on https://livebythequran.com.
+  - **Google Search Console:** Domain property sc-domain:livebythequran.com,
+    verified by a TXT record (google-site-verification=…) added in
+    Cloudflare — chosen over Google's offer to connect to the Cloudflare
+    account, which would have given Google standing DNS access. **Do not
+    delete that TXT record** or the verification is lost. Sitemap
+    https://livebythequran.com/sitemap.xml submitted (860 pages found);
+    indexing requested for the home page.
+  - **Renamed** IslamBasics / أساسيات الإسلام → **Live by the Quran /
+    عِش بالقرآن** in every page, title, og:site_name, JSON-LD, the manifest
+    (name "Live by the Quran — عِش بالقرآن"; short_name and the iOS
+    home-screen title "عِش بالقرآن", because a 17-letter English label is
+    cut on the home screen), i18n.js, the share picture and the canvas band
+    of js/share.js. The longer English name ran the desktop bar 19px off the
+    side at 1101px: `.brand-name` is 20px between 1101 and 1240px. Measured
+    clean at 16 widths × 2 languages (scratchpad headerfit.py). Also fixed:
+    the home "Live by the Quran" tiles overflowed 9px at 320px since before
+    (plain `1fr` columns do not shrink below a word → minmax(0, 1fr)).
+* **Still possible:** an address on the new domain (contact@livebythequran.com
+  through Cloudflare Email Routing — the footers still show
+  contact@islamistheway.com, a domain the owner does not hold).

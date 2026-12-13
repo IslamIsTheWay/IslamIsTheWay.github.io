@@ -1,4 +1,4 @@
-# IslamBasics — read this before making changes
+# Live by the Quran (عِش بالقرآن, formerly IslamBasics) — read this before making changes
 
 Bilingual (Arabic/English) Islamic education website. Plain static HTML/CSS/JS —
 no build step, no framework, no server. Pushing to `main` publishes it.

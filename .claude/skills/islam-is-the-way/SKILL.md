@@ -237,7 +237,7 @@ A missing comma between objects silently breaks every page that loads the file.
 
 ## Traps that have already cost time — do not repeat them
 
-### The site is called IslamBasics — but the URLs are NOT
+### The site is called "Live by the Quran — عِش بالقرآن" (was IslamBasics until 13 Dec 2026)
 Renamed from "Islam Is The Way" on 15 August. The owner bought **livebythequran.com** on 13 December 2026 (Cloudflare; DNS
 records point at GitHub Pages; CNAME file in the repo), and every canonical,
 og:url, sitemap entry and SITE constant was moved to it that day. The old
