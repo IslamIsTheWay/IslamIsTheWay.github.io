@@ -238,12 +238,18 @@ A missing comma between objects silently breaks every page that loads the file.
 ## Traps that have already cost time — do not repeat them
 
 ### The site is called "Live by the Quran — عِش بالقرآن" (was IslamBasics until 13 Dec 2026)
-Renamed from "Islam Is The Way" on 15 August. The owner bought **livebythequran.com** on 13 December 2026 (Cloudflare; DNS
+Renamed from "Islam Is The Way" to IslamBasics on 15 August 2026, and to "Live
+by the Quran" on 13 December 2026 (English header name, 20px between 1101 and
+1240px so the bar fits; hidden at ≤430px, emblem only, as before; iOS
+home-screen title and manifest short_name are "عِش بالقرآن").
+The owner bought **livebythequran.com** on 13 December 2026 (Cloudflare; DNS
 records point at GitHub Pages; CNAME file in the repo), and every canonical,
 og:url, sitemap entry and SITE constant was moved to it that day. The old
 github.io address forwards. Never point canonicals at a domain that does not
 serve the site — that removes it from search results.
-`contact@islamistheway.com` is still in 13 footers on purpose — his call.
+`contact@islamistheway.com` left the live pages in `f396f26`; every contact
+route uses the owner's Gmail. Grep hits for it are in docs and
+`.claude/worktrees/` only.
 
 ### Multi-word Arabic queries: split them, then match each word WHOLE
 `runPersonSearch` kept the Arabic query whole, spaces included, and compared it

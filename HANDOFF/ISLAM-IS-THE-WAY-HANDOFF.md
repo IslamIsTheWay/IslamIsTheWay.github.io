@@ -8600,6 +8600,10 @@ it reads too close to islamway.com (طريق الإسلام).
     clean at 16 widths × 2 languages (scratchpad headerfit.py). Also fixed:
     the home "Live by the Quran" tiles overflowed 9px at 320px since before
     (plain `1fr` columns do not shrink below a word → minmax(0, 1fr)).
-* **Still possible:** an address on the new domain (contact@livebythequran.com
-  through Cloudflare Email Routing — the footers still show
-  contact@islamistheway.com, a domain the owner does not hold).
+* **Email:** nothing to fix. contact@islamistheway.com left the live pages in
+  `f396f26` (every contact route uses the owner's Gmail). Note that
+  islamistheway.com, NXDOMAIN when that section was written, has since been
+  registered by someone with Squarespace nameservers and no MX record, so it
+  still cannot receive mail; nothing on the site points there. A
+  contact@livebythequran.com through Cloudflare Email Routing remains possible
+  if the owner ever wants one (it is a settings change: ask first).
