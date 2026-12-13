@@ -3,4 +3,4 @@ Allow: /
 Disallow: /staff.html
 Disallow: /meeting.html
 
-Sitemap: https://islamistheway.github.io/sitemap.xml
+Sitemap: https://livebythequran.com/sitemap.xml

@@ -53,7 +53,7 @@ def local_target_exists(href):
         return True
     u = urlparse(href)
     if u.scheme in ("http", "https"):
-        if "islamistheway.github.io" not in u.netloc:
+        if not any(h in u.netloc for h in ("livebythequran.com", "islamistheway.github.io")):
             return True
         path = u.path.lstrip("/")
     elif u.scheme:
@@ -123,7 +123,7 @@ with sync_playwright() as p:
                     for href in set(d["links"]):
                         if not local_target_exists(href):
                             found.append("link to a missing file: " + href)
-                        elif href.startswith("http") and "islamistheway.github.io" not in href:
+                        elif href.startswith("http") and not any(h in href for h in ("livebythequran.com", "islamistheway.github.io")):
                             external.add(href)
                 if found:
                     problems += len(found)

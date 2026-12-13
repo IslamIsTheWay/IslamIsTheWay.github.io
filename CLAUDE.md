@@ -3,7 +3,7 @@
 Bilingual (Arabic/English) Islamic education website. Plain static HTML/CSS/JS —
 no build step, no framework, no server. Pushing to `main` publishes it.
 
-- **Live:** https://islamistheway.github.io/
+- **Live:** https://livebythequran.com/ (bought 13 Dec 2026; the old https://islamistheway.github.io/ forwards there)
 - **Repo:** `IslamIsTheWay/IslamIsTheWay.github.io`
 
 ## Full documentation

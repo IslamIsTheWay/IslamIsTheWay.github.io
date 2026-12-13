@@ -34,7 +34,7 @@ import io, json, os, re, sys, html
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(REPO, "verse")
-SITE = "https://islamistheway.github.io/"
+SITE = "https://livebythequran.com/"
 NL = "\n"
 
 

@@ -586,7 +586,10 @@ function iitwMayCount() {
        machine (localhost), a preview, or a file:// page was counting as a
        visitor — every test run of the site added its page loads to the
        numbers the owner reads in the staff panel. */
-    if (location.hostname !== "islamistheway.github.io") return false;
+    /* livebythequran.com since 13 December 2026; the old github.io address
+       now forwards there, and is kept in the list for the changeover. */
+    if (["livebythequran.com", "www.livebythequran.com", "islamistheway.github.io"]
+          .indexOf(location.hostname) < 0) return false;
     if (navigator.webdriver) return false;
     if (IITW_NOT_A_PERSON.test(navigator.userAgent || "")) return false;
     if (iitwSignedInStaff()) return false;

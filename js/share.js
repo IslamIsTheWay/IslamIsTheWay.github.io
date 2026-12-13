@@ -34,7 +34,7 @@
   "use strict";
 
   var W = 1080, H = 1350;
-  var SITE = "islamistheway.github.io";
+  var SITE = "livebythequran.com";
 
   function isArabicUI() {
     try { return localStorage.getItem("iitw-lang") === "ar"; }

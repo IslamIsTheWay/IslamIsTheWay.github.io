@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Which count requests does the site send, under its REAL address?
 
-main.js counts visits only on islamistheway.github.io, so no local test ever
+main.js counts visits only on livebythequran.com, so no local test ever
 sees a count request. This opens that address:
 
     python tools/countcheck.py local    the repo's files, served under the real
@@ -29,7 +29,7 @@ from playwright.sync_api import sync_playwright
 
 MODE = sys.argv[1] if len(sys.argv) > 1 else "local"
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://islamistheway.github.io/"
+SITE = "https://livebythequran.com/"
 NEW = "https://countapi.mileshilliard.com/api/v1/hit/iitw-islamistheway-2026-"
 COUNTERS = ("countapi.mileshilliard.com", "abacus.jasoncameron.dev")
 EXPECTED = ["page-faith", "page-index", "page-quran", "page-verse", "surah-1", "total"]

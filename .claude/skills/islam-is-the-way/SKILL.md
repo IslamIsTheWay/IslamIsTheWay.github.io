@@ -9,7 +9,7 @@ Bilingual (Arabic/English) Islamic education website. Plain static HTML/CSS/JS �
 **no build step, no framework, no server.** Pushing to `main` publishes it via
 GitHub Pages (live in 1–2 minutes).
 
-- **Live:** https://islamistheway.github.io/
+- **Live:** https://livebythequran.com/ (since 13 Dec 2026; https://islamistheway.github.io/ forwards there)
 - **Repo:** `IslamIsTheWay/IslamIsTheWay.github.io`
 - **Folder:** `C:\Users\User\islam-is-the-way-site`
 
@@ -60,7 +60,7 @@ The owner finds bugs by using the deployed page. After pushing, wait for the
 deploy and test the real URL:
 
 ```bash
-until curl -s "https://islamistheway.github.io/js/lives.js" | grep -q "new text"; do sleep 5; done; echo live
+until curl -s "https://livebythequran.com/js/lives.js" | grep -q "new text"; do sleep 5; done; echo live
 ```
 
 ### 5. Be honest about limits
@@ -238,10 +238,11 @@ A missing comma between objects silently breaks every page that loads the file.
 ## Traps that have already cost time — do not repeat them
 
 ### The site is called IslamBasics — but the URLs are NOT
-Renamed from "Islam Is The Way" on 15 August. **Every canonical, og:url and
-internal href still points at `islamistheway.github.io`** and must keep doing
-so until the owner actually buys a domain. Pointing canonicals at a domain that
-does not exist removes the site from search results.
+Renamed from "Islam Is The Way" on 15 August. The owner bought **livebythequran.com** on 13 December 2026 (Cloudflare; DNS
+records point at GitHub Pages; CNAME file in the repo), and every canonical,
+og:url, sitemap entry and SITE constant was moved to it that day. The old
+github.io address forwards. Never point canonicals at a domain that does not
+serve the site — that removes it from search results.
 `contact@islamistheway.com` is still in 13 footers on purpose — his call.
 
 ### Multi-word Arabic queries: split them, then match each word WHOLE

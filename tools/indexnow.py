@@ -16,7 +16,7 @@ import glob, io, json, os, re, sys, urllib.request, urllib.error
 
 sys.stdout.reconfigure(encoding="utf-8")
 REPO = os.environ.get("IITW_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-HOST = "islamistheway.github.io"
+HOST = "livebythequran.com"
 
 keys = [os.path.basename(p)[:-4] for p in glob.glob(os.path.join(REPO, "*.txt"))
         if re.fullmatch(r"[0-9a-f]{32}\.txt", os.path.basename(p))]
