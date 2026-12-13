@@ -8607,3 +8607,23 @@ it reads too close to islamway.com (طريق الإسلام).
   still cannot receive mail; nothing on the site points there. A
   contact@livebythequran.com through Cloudflare Email Routing remains possible
   if the owner ever wants one (it is a settings change: ask first).
+
+## The bar's five doors (13 December 2026)
+
+* The owner chose the bar: **Quran · Quran in Life · Golden Age · Judgement
+  Day · Hadith** (js/nav.js PRIMARY; the bar now follows PRIMARY's order, not
+  the order of the links in the HTML). He first named Search for the fifth
+  place; Hadith took it because the search button already opens search on
+  every page.
+* The site's own counts agreed (20 Nov - 13 Dec, 153 visits): Quran in Life
+  12 + 57 on its sections, Golden Age 12, both from behind More (the guide
+  was in no group and fell to the bottom of the panel); Sunnah 0 and Stories
+  4 while on the bar.
+* More: Read and learn (Prophets, Stories, Sunnah, Companions, Courses);
+  Check and find (Guidance, Verify, Search, Home).
+* main.js lights Quran on a verse page and Quran in Life on a life/ section.
+* css "The bar on a computer: ONE row": on a computer the bar's words are
+  pinned in px, so A+ can no longer push the row off the side (with the old
+  bar it did, up to 1280px wide); English is set tighter between 1101 and
+  1279px. Measured fitting at every width 1101-1920, both languages, all
+  four text sizes.

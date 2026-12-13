@@ -21,15 +21,35 @@
 (function () {
   "use strict";
 
-  /* The five doors people arrive for. Everything else goes behind "More",
-     in the order it is listed here, under the two headings. */
-  var PRIMARY = ["quran.html", "hadith.html", "sunnah.html", "stories.html", "guidance.html"];
+  /* The five doors on the bar, IN THIS ORDER — the bar follows this list,
+     not the order of the links in the page's HTML.
+     The owner's choice, 13 December 2026: the Quran, the Quran in Your
+     Life, the Golden Age first; then the Day of Judgement and the Hadith.
+     The site's own visit counts (20 Nov – 13 Dec, 153 visits) agreed: the
+     Quran in Your Life (12 visits to its main page + 57 to its sections)
+     and the Golden Age (12) were the most-read pages after the verses, from
+     behind "More" — the guide was not even in a group, it fell to the
+     bottom of the panel — while Sunnah (0) and Stories (4) held places on
+     the bar. Search is NOT a door: the 🔎 button beside the menu already
+     opens it on every page. Everything else goes behind "More", in the
+     order it is listed here, under the two headings. */
+  var PRIMARY = ["quran.html", "life.html", "golden.html", "judgement.html", "hadith.html"];
   var GROUPS = [
     { en: "Read and learn", ar: "اقرأ وتعلّم",
-      pages: ["prophets.html", "companions.html", "judgement.html", "golden.html", "courses.html"] },
+      pages: ["prophets.html", "stories.html", "sunnah.html", "companions.html", "courses.html"] },
     { en: "Check and find", ar: "تحقّق وابحث",
-      pages: ["verify.html", "search.html", "index.html"] }
+      pages: ["guidance.html", "verify.html", "search.html", "index.html"] }
   ];
+
+  /* Put the five in PRIMARY's order, just before `before`. */
+  function orderPrimary(nav, before) {
+    PRIMARY.forEach(function (file) {
+      var a = Array.prototype.filter.call(nav.children, function (x) {
+        return x.tagName === "A" && !x.classList.contains("nav-login") && fileOf(x) === file;
+      })[0];
+      if (a) nav.insertBefore(a, before);
+    });
+  }
 
   function fileOf(a) {
     var h = (a.getAttribute("href") || "").split("#")[0].split("?")[0];
@@ -37,6 +57,9 @@
   }
 
   function buildMore(nav) {
+    /* First the five, in order, gathered just before Login: once the rest
+       have gone into the panel, they are the bar, and "More" goes after them. */
+    orderPrimary(nav, nav.querySelector(".nav-login"));
     var links = Array.prototype.slice.call(nav.querySelectorAll("a"));
     var rest = links.filter(function (a) {
       return !a.classList.contains("nav-login") && PRIMARY.indexOf(fileOf(a)) < 0;

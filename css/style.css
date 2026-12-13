@@ -3070,12 +3070,44 @@ html.lang-ar .en-only { display: none !important; }
   .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
   .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
 }
-/* "Live by the Quran" (13 December 2026) is wider than "IslamBasics" was:
-   at 1101px — the narrowest width with the full menu bar — the English bar
-   ran 19px off the side. Between there and 1240px the name is set a little
-   smaller (24px → 20px), which leaves room to spare; Arabic was fine. */
-@media (min-width: 1101px) and (max-width: 1240px) {
-  .brand-name { font-size: 20px; }
+/* ===== The bar on a computer: ONE row, whatever the text size =====
+   (13 December 2026) The site became "Live by the Quran" and the five doors
+   on the bar became Quran · Quran in Life · Golden Age · Judgement Day ·
+   Hadith (js/nav.js) — in English about 140px wider than the old five.
+
+   1. THE WORDS ARE PINNED IN PX. A− / A+ (js/reading.js) scale the whole
+      site through <html>'s font size, and the bar's words scaled with it:
+      at the largest step the OLD bar already ran off the side on screens up
+      to 1280px wide, the new one up to 1440px. On a computer these are the
+      sizes they have at the normal text size, fixed. A+ still enlarges
+      everything that is read; the browser's own zoom (Ctrl +) still
+      enlarges all of it, and the bar folds into the Menu button as it would
+      on a narrower screen.
+   2. AT THE NORMAL SIZE the English row is too wide below ~1200px — 97px at
+      1101px, the narrowest width with the bar. Between 1101 and 1279px it is
+      set a little tighter, more so below 1200px. Arabic, whose words are
+      shorter, fits with room to spare and is left as it is.
+   Measured with every width from 1101 to 1920px, both languages, all four
+   text sizes (see the handoff, "The bar's five doors"). */
+@media (min-width: 1101px) {
+  .brand { font-size: 24px; }
+  nav.main-nav, .nav-more-btn { font-size: 16px; }
+  nav.main-nav a { font-size: 14.72px; }
+  .lang-toggle, .reading-btn { font-size: 13.6px; }
+  .reading-btn.reading-theme { font-size: 16px; }   /* the moon: both classes */
+  .nav-more-head { font-size: 11.84px; }
+  html[dir="rtl"] .nav-more-head { font-size: 13.6px; }
+}
+@media (min-width: 1101px) and (max-width: 1279px) {
+  html:not(.lang-ar) .nav-wrap { gap: 10px; }
+  html:not(.lang-ar) nav.main-nav { gap: 6px; }
+  html:not(.lang-ar) .brand-name { font-size: 19px; }
+}
+@media (min-width: 1101px) and (max-width: 1199px) {
+  html:not(.lang-ar) nav.main-nav { gap: 5px; }
+  html:not(.lang-ar) nav.main-nav a { font-size: 13.6px; }
+  html:not(.lang-ar) .reading-tools { gap: 3px; }
+  html:not(.lang-ar) .reading-btn { padding: 5px 7px; }
 }
 /* The narrowest phones keep the green pill but drop the word, so the
    header never runs off the side. */

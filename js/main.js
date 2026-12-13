@@ -1120,11 +1120,17 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Highlight active nav link based on current page
-  const current = window.location.pathname.split("/").pop() || "index.html";
+  // Highlight active nav link based on current page. A verse page belongs
+  // to the Quran and a section of the guide (life/<id>.html) to the Quran in
+  // Your Life — both on the bar since 13 December 2026 — so those light up
+  // there too. Links on those pages start with "../", hence the last part.
+  const path = window.location.pathname;
+  const current = path.indexOf("/verse/") >= 0 ? "quran.html"
+                : path.indexOf("/life/") >= 0 ? "life.html"
+                : (path.split("/").pop() || "index.html");
   document.querySelectorAll("nav.main-nav a").forEach(link => {
-    const href = link.getAttribute("href");
-    if (href === current) {
+    const file = (link.getAttribute("href") || "").split("#")[0].split("/").pop();
+    if (file === current) {
       link.classList.add("active");
     }
   });
