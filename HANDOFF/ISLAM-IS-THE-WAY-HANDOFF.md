@@ -8561,3 +8561,26 @@ Done without any account:
   Console property. Build the Android (Play) app only AFTER the domain is
   final — a Trusted Web Activity is tied to its domain by
   /.well-known/assetlinks.json.
+
+## livebythequran.com (13 December 2026)
+
+The owner bought **livebythequran.com** at Cloudflare Registrar (paid to
+13 December 2027, auto-renew). islambasics.com was not an option: it has
+been a live Islamic library since 2000. islamtheway.com was dropped because
+it reads too close to islamway.com (طريق الإسلام).
+* **Cloudflare DNS** (all "DNS only", grey cloud — GitHub must issue the
+  certificate itself): A @ 185.199.108–111.153, AAAA @
+  2606:50c0:8000–8003::153, CNAME www → islamistheway.github.io.
+* **Repo:** CNAME file; every canonical, og:url, og:image, JSON-LD, sitemap
+  entry and robots.txt line moved; SITE in build-verse-pages.py; the share
+  picture's watermark (js/share.js SITE); IndexNow HOST; visit counting in
+  main.js accepts the new host (and the old one during the changeover).
+* **Result:** islamistheway.github.io answers 301 → livebythequran.com; the
+  Let's Encrypt certificate arrived about 5 minutes after the push (before
+  that, https served GitHub's *.github.io certificate — a hostname
+  mismatch, so the first minutes show a browser warning). IndexNow: 403
+  "SiteVerificationNotCompleted" twice, then 200 OK for all 860 pages.
+* **Still open:** "Enforce HTTPS" in the repository's Pages settings (www and
+  http still forward to http:// until it is ticked); Google Search Console
+  (Domain property, TXT record in Cloudflare); the site's displayed name is
+  still "IslamBasics" until the owner decides.
