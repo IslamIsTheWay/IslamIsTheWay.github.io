@@ -603,6 +603,10 @@ function iitwMayCount() {
    it — kept as it was for the total and the pages, so a visit that began
    before this change does not count its pages a second time. */
 function iitwCountOnce(key, seen) {
+  /* The full record (below) keeps EVERY opening — the same surah opened
+     twice is two rows there — so it hears about the call before the
+     once-per-visit rule here. It applies its own who-counts rules. */
+  try { if (window.iitwCloudCount) window.iitwCloudCount(key); } catch (e) {}
   try {
     if (!iitwMayCount()) return;
     seen = seen || "iitw-c-" + key;
@@ -611,6 +615,323 @@ function iitwCountOnce(key, seen) {
     fetch(IITW_COUNTER.hit(key)).catch(() => {});
   } catch (e) {}
 }
+
+/* ---------- The full record — the owner's Supabase (15 December 2026) ----------
+   The counter above keeps one number per page. The owner asked for more:
+   "every information is captured and we know what's going on and what's
+   happening and what's being open". So every page also sends one short row
+   per thing a visitor does to the owner's Supabase project ("darak"; table
+   public.lbq_events — supabase/analytics.sql made it and explains it):
+     view     a page opened                (label: its title; ref: where from)
+     jump     opened at, or sent to, a part of the page (#…)
+     section  a part of the page reached on screen   (label: id · heading)
+     open     a fold opened by the reader  (label: what it says)
+     click    a button pressed             (label: what it says ‹where›)
+     choose   a choice made in a list      (a reciter, a filter…)
+     link     a link to another page of this site
+     out      a link to another site
+     search   words typed into one of the site's SEARCH boxes, after a pause
+     count    what the counter counts besides pages: a surah opened…
+     time     seconds the page was on screen, and how far down it was read
+     error    a script error in the visitor's browser — so it can be fixed
+   NOTHING PERSONAL. No name, no email, no IP address. Text typed anywhere
+   except a search box (ids ending in "Search", or type=search) is never
+   read — the site has sign-in, enrolment and payment fields, and none of
+   them is touched. A visit is a random code that dies with the tab;
+   came_back is one yes/no flag kept in the browser.
+   THE SAME RULES AS THE COUNTER (iitwMayCount): only the real site, no
+   robots, no test browsers, nothing from a device where staff are signed
+   in. One way round them, for CHECKING that it works: open any page with
+   ?lbq-test=1 — that tab's rows are sent marked test = true, and every
+   report in Supabase leaves them out.
+   The key is the PUBLISHABLE one: every visitor downloads it, by design.
+   The database lets it ADD rows to this one table and nothing else — it
+   cannot read one row back (tested 15 December 2026: insert 201; read,
+   change, delete and the reports all refused).
+   HOW THE ROWS TRAVEL. As plain text to the function lbq_add, with the key
+   in the address — a request a browser sends without asking the server
+   first. The first version put the key in a header, which makes the
+   browser ask first (a CORS check), and a page that is closing cannot
+   wait for that answer: "how long was this page read" was lost every time
+   a reader went on to another page. Plain text needs no check, so the
+   last row goes out with sendBeacon, the one way a closing page is sure
+   to be heard on an iPhone.
+   All of it sits in try/catch: if Supabase is down, no page notices. */
+const IITW_CLOUD = {
+  url: "https://uvuvbrxqrljnqazlaqxp.supabase.co/rest/v1/rpc/lbq_add" +
+       "?apikey=sb_publishable_d5k_5EPDr9IM810XwzuRvA_fRidJjfC"
+};
+(function () {
+  let test = false;
+  try {
+    if (/[?&]lbq-test=1(&|$)/.test(location.search)) sessionStorage.setItem("lbq-test", "1");
+    test = sessionStorage.getItem("lbq-test") === "1";
+  } catch (e) {}
+  if (!test && !iitwMayCount()) return;
+  try {
+    const clip = (s, n) => String(s == null ? "" : s).replace(/\s+/g, " ").trim().slice(0, n);
+    const rid = () => {
+      try {
+        const a = new Uint8Array(10); crypto.getRandomValues(a);
+        return Array.from(a, b => (b % 36).toString(36)).join("");
+      } catch (e) { return (Math.random().toString(36).slice(2) + Date.now().toString(36)).slice(0, 16); }
+    };
+
+    /* the visit, and whether this browser has been here before */
+    let visit = "", cameBack = null;
+    try {
+      visit = sessionStorage.getItem("lbq-visit") || "";
+      if (!visit) {
+        visit = rid();
+        sessionStorage.setItem("lbq-visit", visit);
+        let seen = null;
+        try { seen = localStorage.getItem("lbq-seen"); localStorage.setItem("lbq-seen", "1"); } catch (e) {}
+        sessionStorage.setItem("lbq-back", seen ? "1" : "0");
+      }
+      cameBack = sessionStorage.getItem("lbq-back") === "1";
+    } catch (e) { visit = visit || rid(); }
+
+    /* the device, in words a person can read in the reports */
+    const ua = navigator.userAgent || "";
+    const touchMac = /Macintosh/.test(ua) && navigator.maxTouchPoints > 1;
+    const os = /iPhone|iPod/.test(ua) ? "ios" : (/iPad/.test(ua) || touchMac) ? "ipados"
+             : /Android/.test(ua) ? "android" : /Windows/.test(ua) ? "windows"
+             : /Mac OS X/.test(ua) ? "mac" : /CrOS/.test(ua) ? "chromeos"
+             : /Linux/.test(ua) ? "linux" : "other";
+    const br = /FBAN|FBAV|FB_IAB|Instagram|Snapchat|TikTok|musical_ly|Line\/|WhatsApp/i.test(ua) ? "inapp"
+             : /SamsungBrowser/.test(ua) ? "samsung" : /EdgA?\/|EdgiOS/.test(ua) ? "edge"
+             : /OPR\/|Opera/.test(ua) ? "opera" : /CriOS|Chrome\//.test(ua) ? "chrome"
+             : /FxiOS|Firefox\//.test(ua) ? "firefox" : /Safari\//.test(ua) ? "safari" : "other";
+    let app = false;
+    try { app = !!(navigator.standalone || (window.matchMedia && matchMedia("(display-mode: standalone)").matches)); } catch (e) {}
+    const agent = os + "-" + br + (app ? "-app" : "");
+    const width = Math.round(window.innerWidth || 0);
+    const device = (os === "ipados" || (os === "android" && !/Mobile/.test(ua))) ? "tablet"
+                 : (os === "ios" || /Mobi|Android/.test(ua) || (width && width <= 700)) ? "phone" : "computer";
+    let tz = "", blang = "";
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+    try { blang = navigator.language || ""; } catch (e) {}
+    let ref = "";
+    try {
+      if (document.referrer) {
+        const r = new URL(document.referrer);
+        ref = r.hostname === location.hostname ? r.pathname + r.hash : r.hostname.replace(/^www\./, "");
+      }
+    } catch (e) {}
+
+    /* the rows, sent in small batches; at most 300 from one page, so a
+       runaway loop can never flood the table */
+    const queue = [];
+    let timer = 0, made = 0;
+    /* The page's language: i18n.js sets the class at DOMContentLoaded, after
+       this runs, so the first row reads the saved choice it is set from. */
+    const langNow = () => {
+      if (document.documentElement.classList.contains("lang-ar")) return "ar";
+      try { return localStorage.getItem("iitw-lang") === "ar" ? "ar" : "en"; } catch (e) { return "en"; }
+    };
+    function row(event, label, extra) {
+      if (made >= 300) return;
+      made++;
+      queue.push({
+        visit: visit, came_back: cameBack, event: event,
+        page: clip(location.pathname, 200) || "/",
+        label: label == null || label === "" ? null : clip(label, 300),
+        lang: langNow(),
+        device: device, agent: clip(agent, 40), width: width,
+        ref: event === "view" ? clip(ref, 200) : null,
+        tz: clip(tz, 60), blang: clip(blang, 20),
+        secs: extra && extra.secs != null ? extra.secs : null,
+        depth: extra && extra.depth != null ? extra.depth : null,
+        test: test
+      });
+      if (!timer) timer = setTimeout(flush, 2500);
+    }
+    function flush(leaving) {
+      clearTimeout(timer); timer = 0;
+      while (queue.length) {
+        const body = JSON.stringify(queue.splice(0, 40));   // the function takes 50 at most
+        try {
+          /* a string body is sent as text/plain — no CORS check needed */
+          if (leaving && navigator.sendBeacon && navigator.sendBeacon(IITW_CLOUD.url, body)) continue;
+          fetch(IITW_CLOUD.url, { method: "POST", body: body, keepalive: !!leaving }).catch(() => {});
+        } catch (e) {}
+      }
+    }
+    /* What a thing says, in ENGLISH whichever language it is read in, so
+       one button is one line in the reports (the row's lang column says
+       which language the reader had). Most of the site writes both
+       languages side by side, in .en-only and .ar-only. */
+    function textOf(el) {
+      try {
+        if (el.querySelector(".en-only")) {
+          const c = el.cloneNode(true);
+          c.querySelectorAll(".ar-only").forEach(x => x.remove());
+          const t = clip(c.textContent, 140);
+          if (t) return t;
+        }
+      } catch (e) {}
+      return clip(el.textContent, 140);
+    }
+    /* what to call a thing that was pressed, and where it sits */
+    function where(el) {
+      const h = el.parentElement && el.parentElement.closest("[id]");
+      return h && h !== document.body ? " ‹" + clip(h.id, 40) + "›" : "";
+    }
+    function nameOf(el) {
+      /* inside a form, a sign-in or an account box: the control's own id
+         only — its text could carry someone's name */
+      if (el.closest("form, #readerBox, .reader-box, .nav-login, [data-private]"))
+        return "(" + (el.id || el.tagName.toLowerCase()) + ")" + where(el);
+      const t = el.getAttribute("data-track") || el.getAttribute("aria-label") || "";
+      let txt = t || clip(textOf(el), 100);
+      if (!/[A-Za-z؀-ۿ0-9]/.test(txt)) txt = el.getAttribute("title") || el.id || txt || el.className;
+      return clip(txt, 100) + where(el);
+    }
+
+    /* 1. the page itself */
+    row("view", document.title);
+    if (location.hash.length > 1) row("jump", location.hash);
+    flush();
+
+    /* 2. which parts of the page come up on screen. Watched only once the
+       page has drawn itself: several pages build their parts at
+       DOMContentLoaded, after this file has run. */
+    const watchParts = () => {
+      try {
+        const seenPart = new Set();
+        const io = new IntersectionObserver(entries => {
+          entries.forEach(en => {
+            if (!en.isIntersecting) return;
+            const s = en.target;
+            if (seenPart.has(s.id)) return;
+            seenPart.add(s.id); io.unobserve(s);
+            const h = s.querySelector("h1, h2, h3, .section-title, summary");
+            row("section", s.id + (h ? " · " + clip(textOf(h), 80) : ""));
+          });
+        }, { rootMargin: "0px 0px -45% 0px" });
+        document.querySelectorAll("section[id], article.judge-card[id]").forEach(s => io.observe(s));
+      } catch (e) {}
+    };
+    if (document.readyState === "loading")
+      document.addEventListener("DOMContentLoaded", () => setTimeout(watchParts, 300));
+    else setTimeout(watchParts, 300);
+
+    /* 3. folds opened, buttons pressed, links followed */
+    document.addEventListener("click", e => {
+      try {
+        const t = e.target && e.target.closest ? e.target : null;
+        if (!t) return;
+        const sm = t.closest("summary");
+        if (sm) {
+          const d = sm.parentElement;
+          if (d && d.tagName === "DETAILS" && !d.open) row("open", clip(textOf(sm), 120) + where(d));
+          return;
+        }
+        const a = t.closest("a[href]");
+        if (a) {
+          const href = a.getAttribute("href") || "";
+          let u = null;
+          try { u = new URL(href, location.href); } catch (er) {}
+          if (!u || /^javascript:/i.test(href)) { row("click", nameOf(a)); return; }
+          if (u.hostname === location.hostname) {
+            if (u.pathname === location.pathname && u.hash) row("jump", u.hash + " ← " + nameOf(a));
+            else row("link", u.pathname + u.hash + " ← " + nameOf(a));
+          } else {
+            row("out", u.hostname.replace(/^www\./, "") + u.pathname + " ← " + nameOf(a));
+          }
+          /* the page may be about to leave: its time on screen goes now,
+             with the link — the moment a page closes is the one moment a
+             browser may drop what it sends */
+          reportTime(true);
+          flush(true);
+          return;
+        }
+        const b = t.closest("button, [role=button], [onclick], .adhkar-tab");
+        if (b) row("click", nameOf(b));
+      } catch (er) {}
+    }, true);
+    document.addEventListener("change", e => {
+      try {
+        const s = e.target;
+        if (!s || s.tagName !== "SELECT" || s.closest("form, [data-private]")) return;
+        const o = s.options[s.selectedIndex];
+        row("choose", (s.id || "list") + ": " + clip(o ? o.textContent : s.value, 100));
+      } catch (er) {}
+    }, true);
+
+    /* 4. searches — the site's own search boxes ONLY, after a pause */
+    const pause = new WeakMap();
+    document.addEventListener("input", e => {
+      try {
+        const el = e.target;
+        if (!el || el.tagName !== "INPUT") return;
+        const isSearch = (el.type || "").toLowerCase() === "search" || /search$/i.test(el.id || "") || el.id === "searchInput";
+        if (!isSearch || /pass|user|mail|phone|name|token|code|account|pay/i.test(el.id + " " + el.name)) return;
+        clearTimeout(pause.get(el));
+        pause.set(el, setTimeout(() => {
+          const v = clip(el.value, 120);
+          if (v.length < 2 || el.getAttribute("data-lbq-last") === v) return;
+          el.setAttribute("data-lbq-last", v);
+          row("search", (el.id || "search") + ": " + v);
+        }, 1800));
+      } catch (er) {}
+    }, true);
+
+    /* 5. surahs and the other things the counter counts */
+    window.iitwCloudCount = function (key) {
+      if (key === "total" || /^page-/.test(key)) return;   // the view row is that
+      row("count", key);
+    };
+
+    /* 6. time on screen, and how far down */
+    let shownAt = document.visibilityState === "visible" ? Date.now() : 0, deepest = 0, ticking = false;
+    const depthNow = () => {
+      const h = document.documentElement.scrollHeight || 0;
+      return h ? Math.min(100, Math.round((window.scrollY + window.innerHeight) / h * 100)) : 0;
+    };
+    window.addEventListener("scroll", () => {
+      if (ticking) return;
+      ticking = true;
+      setTimeout(() => { ticking = false; const d = depthNow(); if (d > deepest) deepest = d; }, 400);
+    }, { passive: true });
+    function reportTime(goOn) {
+      if (!shownAt) return;
+      const s = Math.round((Date.now() - shownAt) / 1000);
+      shownAt = goOn && document.visibilityState === "visible" ? Date.now() : 0;
+      if (s >= 1) row("time", null, { secs: Math.min(s, 86400), depth: Math.max(deepest, depthNow()) });
+    }
+    /* and every two minutes of reading, so a tab the phone closes on its
+       own loses two minutes at most */
+    setInterval(() => {
+      if (shownAt && Date.now() - shownAt >= 120000) reportTime(true);
+    }, 30000);
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "hidden") { reportTime(); flush(true); }
+      else shownAt = Date.now();
+    });
+    window.addEventListener("pagehide", () => { reportTime(); flush(true); });
+    /* a page brought back by the Back button is not loaded again — no
+       script runs — so its return is recorded here */
+    window.addEventListener("pageshow", e => {
+      if (!e.persisted) return;
+      shownAt = Date.now();
+      row("view", document.title + " (back)");
+    });
+
+    /* 7. errors in the visitor's browser — five per page at most */
+    let errs = 0;
+    window.addEventListener("error", e => {
+      if (errs++ >= 5) return;
+      const f = String(e.filename || "").split("/").pop().split("?")[0];
+      row("error", (e.message || "error") + (f ? " @ " + f + ":" + (e.lineno || 0) : ""));
+    });
+    window.addEventListener("unhandledrejection", e => {
+      if (errs++ >= 5) return;
+      const r = e.reason;
+      row("error", "promise: " + clip(r && r.message ? r.message : r, 200));
+    });
+  } catch (e) {}
+})();
 
 (function () {
   try {

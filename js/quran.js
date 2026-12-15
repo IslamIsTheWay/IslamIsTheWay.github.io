@@ -1446,18 +1446,21 @@ function iitwToggleTadabbur() {
   if (open && window.applyI18n) window.applyI18n();
 }
 
-/* The opening section on the page itself — why ponder at all,
-   built from TADABBUR_INTRO. Rendered above the surah grid so it
-   is read before any surah is opened. */
+/* The opening section on the page itself, built from TADABBUR_INTRO.
+   15 December 2026 — it is the FIRST thing under the page title again (the
+   owner: the explanation of the button was at the end of the page, where
+   nobody looking for a surah goes). So it is assembled SHORT-FIRST: how to
+   use the 🧠 Tadabbur button and where it is, the five questions, the
+   notice. The long part — why ponder at all, the verse that asks it, who it
+   was asking, the three other verses — is folded under one tap (<details>),
+   so the surah list stays near the top. Nothing in the text was removed. */
 function renderTadabburIntro() {
   const box = document.getElementById("tadabburIntro");
   if (!box || typeof TADABBUR_INTRO === "undefined") return;
   const d = TADABBUR_INTRO;
 
-  let h = '<div class="tad-intro">' +
-    '<h2 class="tad-intro-title"><span class="en-only">🧠 ' + d.title + '</span>' +
-      '<span class="ar-only" dir="rtl">🧠 ' + d.titleAr + '</span></h2>' +
-    '<p class="tad-intro-lead"><span class="en-only">' + d.lead + '</span>' +
+  /* the folded part, first the lead that opens it */
+  let h = '<p class="tad-intro-lead"><span class="en-only">' + d.lead + '</span>' +
       '<span class="ar-only" dir="rtl">' + d.leadAr + '</span></p>';
 
   h += '<div class="tad-verse-big">' +
@@ -1481,10 +1484,15 @@ function renderTadabburIntro() {
            '<span class="ar-only" dir="rtl">' + m.noteAr + '</span></div></div>';
   });
   h += '</div>';
+  const whyHtml = h;
 
-  h += '<div class="tad-method">' +
+  /* Open on a computer; on a phone the five questions are one tap away, so
+     the card stays about a screen tall and the surah list is not pushed
+     two more screens down. */
+  const wide = !(window.matchMedia && window.matchMedia("(max-width: 700px)").matches);
+  h = '<details class="tad-method tad-qs"' + (wide ? ' open' : '') + '><summary>' +
        '<h3><span class="en-only">' + d.methodTitle + '</span>' +
-         '<span class="ar-only" dir="rtl">' + d.methodTitleAr + '</span></h3>' +
+         '<span class="ar-only" dir="rtl">' + d.methodTitleAr + '</span></h3></summary>' +
        '<p><span class="en-only">' + d.methodLead + '</span>' +
          '<span class="ar-only" dir="rtl">' + d.methodLeadAr + '</span></p><ol>';
   (d.method || []).forEach(function (m) {
@@ -1493,7 +1501,8 @@ function renderTadabburIntro() {
          '<span class="en-only"> ' + m.d + '</span>' +
          '<span class="ar-only" dir="rtl"> ' + m.dAr + '</span></li>';
   });
-  h += '</ol></div>';
+  h += '</ol></details>';
+  const methodHtml = h;
 
   /* Which surahs are covered — derived from the data, so adding a
      surah to tadabbur.js is enough to list it here. */
@@ -1545,34 +1554,41 @@ function renderTadabburIntro() {
   if (!isFinite(fewest)) fewest = 0;
 
   const enWhere = allCovered
-    ? 'open any surah in the list above and press the <strong>🧠 Tadabbur</strong> button beside Stop. ' +
+    ? 'open any surah in the list below and press the <strong>🧠 Tadabbur</strong> button beside Stop. ' +
       '<strong>Every one of the ' + totalSurahs + ' surahs has it</strong> — ' + verseCount +
       ' verses explained, at least ' + fewest + ' in every surah. Inside each surah, a line names ' +
       'exactly which of its verses are written, and those numbers are buttons that take you ' +
       'straight there.'
-    : 'open any surah in the list above and press the <strong>🧠 Tadabbur</strong> button beside Stop. ' +
+    : 'open any surah in the list below and press the <strong>🧠 Tadabbur</strong> button beside Stop. ' +
       'It is written so far for ' + names.join(" · ") +
       ' — and the button only appears on a surah that has it.';
 
   const arWhere = allCovered
-    ? 'افتح أيّ سورةٍ من القائمة أعلاه واضغط زرّ <strong>🧠 تدبّر</strong> بجانب زرّ الإيقاف. ' +
+    ? 'افتح أيّ سورةٍ من القائمة أدناه واضغط زرّ <strong>🧠 تدبّر</strong> بجانب زرّ الإيقاف. ' +
       '<strong>وقد كُتب لكلّ سورةٍ من السور الـ' + toArabicDigits(totalSurahs) + '</strong> — ' +
       arCountAyah(verseCount) + ' مشروحة، وأقلُّ سورةٍ فيها ' + arCountAyah(fewest) +
       '. وفي كلّ سورةٍ سطرٌ يُبيّن أيّ آياتها كُتبت، وأرقامُه أزرارٌ تنقلك إليها.'
-    : 'افتح أيّ سورةٍ من القائمة أعلاه واضغط زرّ <strong>🧠 تدبّر</strong> بجانب زرّ الإيقاف. وقد كُتب إلى الآن لِ' +
+    : 'افتح أيّ سورةٍ من القائمة أدناه واضغط زرّ <strong>🧠 تدبّر</strong> بجانب زرّ الإيقاف. وقد كُتب إلى الآن لِ' +
       namesAr.join(" · ") + '، ولا يظهر الزرّ إلا على سورةٍ كُتب لها.';
 
-  h += '<div class="tad-covered">' +
-       '<div class="en-only"><strong>Where to find it:</strong> ' + enWhere +
+  const coveredHtml = '<div class="tad-covered">' +
+       '<div class="en-only"><strong>How to use it:</strong> ' + enWhere +
          ' The Quran is 6,236 verses and this is done verse by verse and word by word, so the depth keeps growing rather than arriving finished.</div>' +
-       '<div class="ar-only" dir="rtl"><strong>أين تجده:</strong> ' + arWhere +
+       '<div class="ar-only" dir="rtl"><strong>كيف تستعمله:</strong> ' + arWhere +
          ' والقرآن ستّة آلافٍ ومئتان وستٌّ وثلاثون آية، وهذا يُكتب آيةً آية وكلمةً كلمة، فالعمقُ ينمو ولا يأتي تامًّا.</div></div>';
 
-  h += '<div class="tad-notice"><span class="en-only">' + d.notice + '</span>' +
+  const noticeHtml = '<div class="tad-notice"><span class="en-only">' + d.notice + '</span>' +
        '<span class="ar-only" dir="rtl">' + d.noticeAr + '</span></div>';
 
-  h += '</div>';
-  box.innerHTML = h;
+  /* short first: the button, the questions, then "why" folded, then the notice */
+  box.innerHTML = '<div class="tad-intro tad-intro-top">' +
+    '<h2 class="tad-intro-title"><span class="en-only">🧠 Before you open a surah — how to read it here</span>' +
+      '<span class="ar-only" dir="rtl">🧠 قبل أن تفتح سورةً — كيف تقرؤها هنا</span></h2>' +
+    coveredHtml + methodHtml +
+    '<details class="tad-why"><summary><span class="en-only">' + d.title + ' The verse that asks it — and who it was asking</span>' +
+      '<span class="ar-only" dir="rtl">' + d.titleAr + ' الآيةُ التي تسأل — ولمن وُجِّه السؤال</span></summary>' +
+      whyHtml + '</details>' +
+    noticeHtml + '</div>';
 }
 
 document.addEventListener("DOMContentLoaded", () => {

@@ -4812,6 +4812,40 @@ html.lang-ar .rv-ar p {
   padding-top: 14px;
 }
 
+/* ---- The same box as the FIRST thing on quran.html (15 December 2026) ----
+   Short first: how to use the 🧠 button, the five questions (two columns on
+   a computer), the notice; "why ponder at all" is folded (<details>). */
+.tad-top { padding-top: 26px; padding-bottom: 6px; }
+.tad-intro-top { padding: 22px 26px; }
+.tad-intro-top .tad-intro-title { font-size: 1.35rem; margin-bottom: 12px; }
+.tad-intro-top .tad-method { margin: 4px 0 4px; }
+.tad-qs > summary { cursor: pointer; list-style: none; }
+.tad-qs > summary::-webkit-details-marker { display: none; }
+.tad-qs > summary h3 { display: inline; }
+.tad-qs > summary::after { content: " ▸"; color: var(--green); font-size: .9rem; }
+.tad-qs[open] > summary::after { content: " ▾"; }
+html[dir="rtl"] .tad-qs:not([open]) > summary::after { content: " ◂"; }
+.tad-qs > summary { margin-bottom: 4px; padding: 9px 0; min-height: 44px; box-sizing: border-box; }
+.tad-intro-top .tad-method li { margin-bottom: 6px; line-height: 1.75; }
+@media (min-width: 900px) {
+  .tad-intro-top .tad-method ol { columns: 2; column-gap: 36px; }
+  .tad-intro-top .tad-method li { break-inside: avoid; }
+}
+.tad-why { margin: 14px 0 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--green-pale); }
+.tad-why > summary { cursor: pointer; padding: 12px 16px; font-weight: 600; color: var(--green-dark); list-style: none; line-height: 1.6; }
+.tad-why > summary::-webkit-details-marker { display: none; }
+.tad-why > summary::before { content: "▸ "; }
+html[dir="rtl"] .tad-why > summary::before { content: "◂ "; }
+.tad-why[open] > summary::before { content: "▾ "; }
+.tad-why[open] > summary { border-bottom: 1px dashed var(--border); }
+.tad-why > :not(summary) { margin-inline: 16px; }
+.tad-why > .tad-intro-lead { margin-top: 14px; }
+.tad-top .tad-allpages { margin: 10px 0 0; }
+@media (max-width: 620px) {
+  .tad-intro-top { padding: 18px 16px; }
+  .tad-intro-top .tad-intro-title { font-size: 1.18rem; }
+}
+
 /* ---- Inside the surah reader ---- */
 .tad-surah {
   background: #f6f3fc;
