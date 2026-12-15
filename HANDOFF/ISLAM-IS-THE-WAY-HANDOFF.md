@@ -8728,3 +8728,45 @@ again?" sat between the angels and the closing.
 * On a phone, every page's "On this page" bar is ONE line you swipe along
   (golden.html: 61px instead of 317px). tools/phonecheck.py now exempts the
   contents of a deliberate horizontal scroller, not only the scroller.
+
+## English and Arabic must say the same thing (15 December 2026, evening)
+
+* The owner: "make sure that the Arabic is simple and easy to understand, and
+  the English is not different than the Arabic. So sometimes the English is
+  something and the Arabic doesn't mention it. Make sure that that doesn't
+  happen."
+* **tools/paritycheck.py** reads every English/Arabic pair: the fields of
+  js/*.js (k / kAr, en / ar), js/i18n.js, and en-only/ar-only pairs written
+  straight into the *.html pages. It flags: a number, year or verse reference
+  in one language and not the other; Arabic quoted in the English and never
+  translated; a text much shorter or longer than its partner; different
+  paragraph counts. `python tools/paritycheck.py` (pages and data),
+  `--tadabbur` (the Quran page, run on its own), `--check` (exit 1 on any
+  flag). Both runs are at **0 flags**: keep them there.
+* It knows the ways one number is legitimately written differently, each with
+  a test: CE beside AH years; numbers, ordinals and decades in Arabic words
+  (السابع عشر = 17th, تسعينيّات القرن التاسع عشر = 1890s, أربعة عشر قرنًا =
+  1400 years, ١١٧ ألف = 117,000, ربع العشر = 2.5%); "1872-76"; a verse
+  reference "39:6" against "آية الزمر (٦)" (surah named). A fully vowelled
+  Arabic text (a hadith) is not measured for length against its translation.
+  STRUCTURAL lists the pairs that differ by design, with the reason; "shape"
+  excuses length only, the numbers are still checked.
+* What it found and was fixed: six end-times hadiths English readers saw in
+  Arabic only (now translated); the dhikr-after-prayer hadith summarised in
+  English (now whole); Golden Age dates in Hijri only in Arabic (CE added);
+  verse numbers the Arabic left out; the hadith page intro.
+* The Quran page: 204 explanations cited other verses in English, "(63:10)",
+  and not in Arabic. The Arabic now cites them in the style it already used
+  for hadith: **(المنافقون ١٠)** — surah name and verse, Arabic digits; just
+  "(٢٠)" when the surah is named right before it. Placed at the end of the
+  matching sentence, or right after the phrase it belongs to. Five places
+  where the Arabic had dropped the content itself were completed (Ibrahim's
+  prayer 14:35, Makkah and at-Ta'if in 43:31, 50,000 years in 70:4, 28:56,
+  the heavens folded in 39:67).
+* Surah names misspelled site-wide (js/data.js SURAHS, which feeds
+  surah-names.js, the verse pages and the life pages): ابراهيم → **إبراهيم**,
+  الانسان → **الإنسان**, الإنفطار → **الانفطار**, الإنشقاق → **الانشقاق**
+  (the last two are hamzat wasl). Search is unaffected: it folds hamza.
+* **Rule for new content (the Monday fill too):** every "(s:v)" in an English
+  plain gets its "(سورة v)" in the Arabic plain; run paritycheck before
+  committing.
