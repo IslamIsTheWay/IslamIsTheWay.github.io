@@ -32,11 +32,11 @@
    ============================================================ */
 
 const SIGNS_INTRO = {
-  title: "Before the Day begins — how the world ends",
-  titleAr: "قبل أن يبدأ اليوم — كيف ينتهي العالم",
+  title: "The signs, in order — from the smaller ones to the last",
+  titleAr: "العلاماتُ بترتيبها — من الصغرى إلى آخرها",
 
-  lead: "Everything on the rest of this page happens after you die. This section is about what happens before any of it — to the world itself.",
-  leadAr: "كلُّ ما في بقيّة هذه الصفحة يقع بعد موتك. وهذا القسم فيما يقع قبل ذلك كلّه: ما يجري للعالم نفسه.",
+  lead: "Nobody has a timetable for them, and this section does not pretend to. What can be said is the broad shape: the smaller signs are spread across the centuries before — many of them are already behind us — and the ten great signs the Prophet ﷺ listed come at the end, with the last of them named.",
+  leadAr: "لا يملك أحدٌ جدولًا لمواعيدها، ولا يدّعي هذا القسمُ ذلك. والذي يُقال هو صورتُها العامّة: العلاماتُ الصغرى منثورةٌ في القرون التي قبلها — وكثيرٌ منها قد مضى — والعلاماتُ العشرُ الكبرى التي عدّها النبيُّ ﷺ تأتي في آخرها، وآخرُها منصوصٌ عليه.",
 
   /* Deliberately first. The commonest abuse of this subject is a
      date, and the Quran closes that door in two separate places. */
@@ -117,15 +117,6 @@ const SIGNS_INTRO = {
         strength: "hadith"
       },
       {
-        h: "AND WHY THEY ARE NUMBERED 1 TO 9 ON THIS PAGE",
-        hAr: "ولِمَ رُقّمت في هذه الصفحة من ١ إلى ٩",
-        en: "This needs saying plainly, because a numbered list looks like a claim and this one is not.\n\n**The numbers on the cards are a reading order, not a timetable.** They are there so a reader can refer to one (\"number four, the sun\") and find it again. They are NOT the sequence in which the events occur, and nobody on earth has that sequence.\n\n**What IS fixed by text:** the fire from Yemen is last, because the hadith says “and the last of that is a fire.” And the sun rising from its west is named as a first in its own narration — which the block above explains carefully, because of which first it means.\n\n**What is strongly indicated but not stated:** the Dajjal, Isa and Ya’juj run together as one connected episode, in that order, because the narrations put them in one another’s stories — Isa descends while the Dajjal is on the earth and kills him, and Ya’juj come out while Isa is still there. That is a linkage the texts make, not an order this page invented.\n\n**What nobody knows:** where the smoke, the beast and the three landslides fall against those. They are named in the same hadith with no order given, and every confident running order you have seen was somebody’s arrangement.\n\n**And one more thing that is not a detail.** The Trumpet is numbered 9 here for reading, but it is not one of the ten. The ten are signs BEFORE the Hour. The Trumpet is the Hour. It is on the same list on this page only so a reader is not left at the fire wondering what comes next.",
-        ar: "ويحسن التصريح بهذا، فإنّ القائمة المرقَّمة تبدو دعوى، وليست هذه كذلك.\n\n**فالأرقامُ على البطاقات ترتيبُ قراءةٍ لا جدولُ وقوع.** وُضعت ليُحيل القارئ إلى واحدةٍ منها («الرابعة: الشمس») فيجدها. وليست هي ترتيب وقوع الأحداث، ولا يملك ذلك الترتيبَ أحدٌ على وجه الأرض.\n\n**والثابتُ بالنصّ:** أنّ نار اليمن آخرها، لقوله: «وآخرُ ذلك نارٌ». وأنّ طلوع الشمس من مغربها سُمّي أوّلًا في روايته — وقد حرّر البابُ الذي قبله أيَّ أوّلٍ يُراد.\n\n**والذي تدلّ عليه القرائنُ ولم يُنصّ عليه:** أنّ الدجّال وعيسى ويأجوج متتابعةٌ في نسقٍ واحدٍ على هذا الترتيب، لأنّ الأخبار تُدخل بعضها في قصّة بعض — فينزل عيسى والدجّالُ في الأرض فيقتله، ويخرج يأجوج وعيسى بعدُ حاضر. وهذا ربطٌ صنعته النصوص لا رتّبته هذه الصفحة.\n\n**والذي لا يعلمه أحد:** أين يقع الدخانُ والدابّةُ والخسوفاتُ الثلاث من ذلك. فقد سُمّيت في الحديث نفسِه بلا ترتيب، وكلُّ ترتيبٍ واثقٍ رأيتَه فهو ترتيبُ رجل.\n\n**وأمرٌ أخيرٌ ليس تفصيلًا:** أنّ الصور رُقّم هنا تاسعًا للقراءة، وليس من العشر. فالعشرُ علاماتٌ **قبل** الساعة، والصورُ هو الساعة. وإنما أُلحق بالقائمة في هذه الصفحة حتى لا يقف القارئ عند النار لا يدري ما بعدها.",
-        ref: "Sahih Muslim, Book of Tribulations — Hudhayfah ibn Usayd, the hadith of the ten; Sahih Muslim, Book of Faith — the sun and the beast",
-        refAr: "صحيح مسلم، كتاب الفتن — عن حذيفة بن أسيد، حديثُ العشر؛ وصحيح مسلم، كتاب الإيمان — في الشمس والدابّة",
-        strength: "hadith"
-      },
-      {
         h: "“THE FIRST” is named too — but read carefully WHICH first it means",
         hAr: "و«الأُولى» مسمّاةٌ أيضًا — ولكن انظر أيَّ أوّلٍ يُقصد",
         en: "This is the block that misleads people, so read it slowly.\n\nAbdullah ibn Amr said he memorised a hadith from the Messenger of Allah ﷺ and never forgot it: “the first of the signs to appear is the rising of the sun from its west, and the coming out of the Beast upon the people in the forenoon — and whichever of the two comes before the other, the second follows it closely.”\n\nTaken on its own, that sentence sounds as though the sun rising from the west is the first of all ten — which would put the Dajjal, Isa and Gog and Magog AFTER it. That reading is wrong, and the next two blocks show why. Isa عليه السلام descends while repentance is still being accepted, and the sun rising from the west is the moment repentance stops. They cannot be in that order.\n\nWhat the hadith establishes is narrower and still important: the sun and the Beast are the opening pair of the FINAL phase, they arrive almost together, and he did not say which of the two leads — he said explicitly that it does not matter, because the other is right behind it.",
@@ -157,6 +148,15 @@ const SIGNS_INTRO = {
         strength: "tafsir"
       },
       {
+        h: "And a SECOND “first” — the first portent, in another hadith",
+        hAr: "و«أوّلٌ» ثانٍ — أوّلُ الأشراط في حديثٍ آخر",
+        en: "One more hadith names a “first”, and it is easy to set against the one above: the hadith of Abdullah ibn Salam, the scholar of the Jews of Madinah who put three questions to the Prophet ﷺ that he said only a prophet could answer.\n\nHis first question was: what is the first portent of the Hour? The Prophet ﷺ answered: a fire that will gather the people from the east to the west.\n\nNow the honest part. Compare that with the list of ten, where a fire coming out of Yemen driving people to their place of gathering is named as the LAST of them. The scholars discussed this, and the readings are: that they are the same fire, described as first of one series and last of another; or that “first portent” here means the first of the great signs in one respect while the Yemen fire is the last of them in another.\n\nWhat is certain is the text of both narrations. What is not settled is how exactly they line up, and this page does not pretend it is settled.",
+        ar: "وفي حديثٍ آخر «أوّلٌ» ثانٍ، يسهل أن يُعارَض به ما سبق: حديثُ عبد الله بن سلام — عالمِ يهود المدينة — حين سأل النبيَّ ﷺ ثلاثَ مسائل قال إنه لا يعلمهنّ إلا نبيّ.\n\nفكان سؤاله الأوّل: ما أوّل أشراط الساعة؟ فأجابه النبيُّ ﷺ: **نارٌ تحشر الناس من المشرق إلى المغرب**.\n\nوهذا موضع الإنصاف: قابِل ذلك بحديث العشر، وفيه أنّ نارًا تخرج من اليمن تطرد الناس إلى محشرهم هي **آخرها**. وقد تكلّم أهل العلم في ذلك، والأقوال: أنهما نارٌ واحدة وُصفت بأنها أوّل باعتبارٍ وآخر باعتبار؛ أو أنّ «أوّل الأشراط» هنا بمعنًى، ونار اليمن آخر الكبرى بمعنًى آخر.\n\nفالثابت نصُّ الحديثين، وأمّا وجه انتظامهما على التعيين فليس بمحسوم، ولا تدّعي هذه الصفحة حسمه.",
+        ref: "Sahih al-Bukhari 3329 (the first portent) · Sahih Muslim, Book of Tribulations (the fire from Yemen, the last)",
+        refAr: "صحيح البخاري ٣٣٢٩ (أوّل الأشراط) · صحيح مسلم، كتاب الفتن (نار اليمن، آخرها)",
+        strength: "hadith"
+      },
+      {
         h: "The chain in the middle IS established — Dajjal, then Isa, then Gog and Magog",
         hAr: "والسلسلةُ الوسطى ثابتة: الدجّال، ثم عيسى، ثم يأجوج ومأجوج",
         en: "Three of the ten are not loose items that could fall anywhere. They are one connected sequence, and they are narrated that way inside a single long hadith in Sahih Muslim — the hadith of an-Nawwas ibn Sam'an.\n\nThe Dajjal appears. Isa son of Maryam descends and it is he who kills him. And while Isa is still on the earth, Gog and Magog are released, and it is his supplication that ends them.\n\nSo you can say with confidence: the Dajjal comes before the descent of Isa, and the descent of Isa comes before Gog and Magog. That is not a guess about ordering — it is the order the events are narrated in, because each one causes the next.",
@@ -170,6 +170,15 @@ const SIGNS_INTRO = {
         en: "This is worth seeing, because it settles the question from the text rather than from an opinion.\n\nThe same hadith, from the same companion — Hudhayfah ibn Usayd — is narrated twice in Sahih Muslim, one narration after the other. And the two list the ten in DIFFERENT orders. One begins with the Smoke, the Dajjal and the Beast. The other begins with the three landslides and puts the Smoke fourth.\n\nThe two narrations also differ on the tenth item: one narrator gave it as the descent of Isa, and another as a wind that casts the people into the sea.\n\nIf the listing were a timetable, the same companion could not have narrated it in two sequences. It is a list of what will happen, not a schedule of when — which is exactly why nobody should be given a confident running order for all ten.",
         ar: "وهذا ممّا ينبغي أن يُرى، لأنه يحسم المسألة من النصّ لا من الرأي.\n\nفالحديثُ نفسه، عن الصحابيّ نفسه — حذيفة بن أسيد — مرويٌّ مرّتين في صحيح مسلم، إحداهما تلو الأخرى. والروايتان تسردان العشر بترتيبين **مختلفين**: إحداهما تبدأ بالدخان والدجّال والدابّة، والأخرى تبدأ بالخسوف الثلاثة وتجعل الدخان رابعًا.\n\nواختلفت الروايتان أيضًا في العاشرة: فجعلها أحد الرواة نزولَ عيسى، وجعلها الآخر ريحًا تُلقي الناس في البحر.\n\nفلو كان السردُ جدولَ مواعيد لما رواه الصحابيُّ الواحد على وجهين. فهي قائمةُ **ما سيقع** لا جدولُ **متى يقع** — ولهذا بعينه لا ينبغي أن يُعطى أحدٌ ترتيبًا واثقًا للعشر جميعًا.",
         ref: "Sahih Muslim, Book of Tribulations — the two narrations of Hudhayfah ibn Usayd, one after the other",
+        strength: "hadith"
+      },
+      {
+        h: "AND WHY THEY ARE NUMBERED 1 TO 8 ON THIS PAGE",
+        hAr: "ولِمَ رُقّمت في هذه الصفحة من ١ إلى ٨",
+        en: "This needs saying plainly, because a numbered list looks like a claim and this one is not.\n\n**The numbers on the cards are a reading order, not a timetable.** They are there so a reader can refer to one (\"number four, the sun\") and find it again. They are NOT the sequence in which the events occur, and nobody on earth has that sequence.\n\n**What IS fixed by text:** the fire from Yemen is last, because the hadith says “and the last of that is a fire.” And the sun rising from its west is named as a first in its own narration — which the block above explains carefully, because of which first it means.\n\n**What is strongly indicated but not stated:** the Dajjal, Isa and Ya’juj run together as one connected episode, in that order, because the narrations put them in one another’s stories — Isa descends while the Dajjal is on the earth and kills him, and Ya’juj come out while Isa is still there. That is a linkage the texts make, not an order this page invented.\n\n**What nobody knows:** where the smoke, the beast and the three landslides fall against those. They are named in the same hadith with no order given, and every confident running order you have seen was somebody’s arrangement.\n\n**And one more thing that is not a detail.** The Trumpet is not on this list, because it is not one of the ten. The ten are signs BEFORE the Hour; the Trumpet is the Hour. So the list stops at the fire, and the Trumpet opens Part 3 of this page — the Day itself.",
+        ar: "ويحسن التصريح بهذا، فإنّ القائمة المرقَّمة تبدو دعوى، وليست هذه كذلك.\n\n**فالأرقامُ على البطاقات ترتيبُ قراءةٍ لا جدولُ وقوع.** وُضعت ليُحيل القارئ إلى واحدةٍ منها («الرابعة: الشمس») فيجدها. وليست هي ترتيب وقوع الأحداث، ولا يملك ذلك الترتيبَ أحدٌ على وجه الأرض.\n\n**والثابتُ بالنصّ:** أنّ نار اليمن آخرها، لقوله: «وآخرُ ذلك نارٌ». وأنّ طلوع الشمس من مغربها سُمّي أوّلًا في روايته — وقد حرّر البابُ الذي قبله أيَّ أوّلٍ يُراد.\n\n**والذي تدلّ عليه القرائنُ ولم يُنصّ عليه:** أنّ الدجّال وعيسى ويأجوج متتابعةٌ في نسقٍ واحدٍ على هذا الترتيب، لأنّ الأخبار تُدخل بعضها في قصّة بعض — فينزل عيسى والدجّالُ في الأرض فيقتله، ويخرج يأجوج وعيسى بعدُ حاضر. وهذا ربطٌ صنعته النصوص لا رتّبته هذه الصفحة.\n\n**والذي لا يعلمه أحد:** أين يقع الدخانُ والدابّةُ والخسوفاتُ الثلاث من ذلك. فقد سُمّيت في الحديث نفسِه بلا ترتيب، وكلُّ ترتيبٍ واثقٍ رأيتَه فهو ترتيبُ رجل.\n\n**وأمرٌ أخيرٌ ليس تفصيلًا:** أنّ الصورَ ليس في هذه القائمة، لأنه ليس من العشر. فالعشرُ علاماتٌ **قبل** الساعة، والصورُ هو الساعة. ولذلك تقف القائمةُ عند النار، ويبدأ بالصور الجزءُ الثالث من هذه الصفحة — اليومُ نفسُه.",
+        ref: "Sahih Muslim, Book of Tribulations — Hudhayfah ibn Usayd, the hadith of the ten; Sahih Muslim, Book of Faith — the sun and the beast",
+        refAr: "صحيح مسلم، كتاب الفتن — عن حذيفة بن أسيد، حديثُ العشر؛ وصحيح مسلم، كتاب الإيمان — في الشمس والدابّة",
         strength: "hadith"
       },
       {
@@ -405,31 +414,6 @@ const MAJOR_SIGNS = [
         ref: "Sahih Muslim, Book of Tribulations — the hadith of the ten" }
     ],
     strength: "hadith"
-  },
-  {
-    id: "sg-sur",
-    order: 9,
-    name: "The Trumpet — where the signs end and the Day begins",
-    nameAr: "الصُّور — وهنا تنتهي الأشراط ويبدأ اليوم",
-    plain: "In plain words: the signs run out here and the Hour itself begins. Everything from this point on — the blast, the raising, the standing, and what follows — is what the fifteen stages at the top of this page describe.\n\nThe page tells your own journey first, from death onwards, and the end of the world second. In time, this is where the two meet: the last sign, and then the Day those stages describe.",
-    plainAr: "بكلامٍ بسيط: تنتهي الأشراط ها هنا وتبدأ الساعة نفسها. وكلُّ ما بعد هذا الموضع — النفخُ والبعثُ والموقفُ وما يتبعه — هو الذي تصفه المراحلُ الخمس عشرة في أعلى هذه الصفحة.\n\nفالصفحةُ تبدأ برحلتك أنت من الموت فما بعده، ثم تذكر نهاية الدنيا. وفي الزمن هنا يلتقي الأمران: آخرُ الأشراط، ثم اليومُ الذي تصفه تلك المراحل.",
-    lead: "The signs end and the Hour arrives. What happens after this is the fifteen stages at the top of this page.",
-    leadAr: "تنتهي العلامات وتقوم الساعة. وما بعد هذا هو المراحلُ الخمس عشرة في أعلى هذه الصفحة.",
-    points: [
-      { en: "“And the Trumpet will be blown, and whoever is in the heavens and whoever is on the earth will fall dead, except whom Allah wills. Then it will be blown again, and at once they will be standing, looking on.” One blast ends everything; the second raises it.",
-        ar: "﴿وَنُفِخَ فِي ٱلصُّورِ فَصَعِقَ مَن فِي ٱلسَّمَٰوَٰتِ وَمَن فِي ٱلۡأَرۡضِ إِلَّا مَن شَآءَ ٱللَّهُۖ ثُمَّ نُفِخَ فِيهِ أُخۡرَىٰ فَإِذَا هُمۡ قِيَامٞ يَنظُرُونَ﴾. نفخةٌ تُنهي كلّ شيء، وأخرى تُقيمه.",
-        ref: "Surah Az-Zumar (39:68)" },
-      { en: "“The day people will be like scattered moths, and the mountains like carded wool.”",
-        ar: "﴿يَوۡمَ يَكُونُ ٱلنَّاسُ كَٱلۡفَرَاشِ ٱلۡمَبۡثُوثِ • وَتَكُونُ ٱلۡجِبَالُ كَٱلۡعِهۡنِ ٱلۡمَنفُوشِ﴾",
-        ref: "Surah Al-Qari'ah (101:4-5)" },
-      { en: "The Quran gives it as two blasts with a gap between them: “And the Trumpet will be blown, and whoever is in the heavens and whoever is on the earth will fall dead, except whom Allah wills. Then it will be blown again, and at once they will be standing, looking on.” One blast ends everything; the second starts everything again.",
-        ar: "جعله القرآنُ نفختين بينهما مهلة: ﴿وَنُفِخَ فِي ٱلصُّورِ فَصَعِقَ مَن فِي ٱلسَّمَٰوَٰتِ وَمَن فِي ٱلۡأَرۡضِ إِلَّا مَن شَآءَ ٱللَّهُۖ ثُمَّ نُفِخَ فِيهِ أُخۡرَىٰ فَإِذَا هُمۡ قِيَامٞ يَنظُرُونَ﴾. فنفخةٌ تُنهي كلَّ شيء، وأخرى تُعيده كلَّه.",
-        ref: "Surah Az-Zumar (39:68)" },
-      { en: "And the one holding it is waiting. He ﷺ said the owner of the Trumpet has taken it up, bent his forehead, turned his ear, waiting to be told to blow — and told his companions to say “Allah is sufficient for us, and He is the best disposer of affairs.” The instrument is already at the mouth.",
-        ar: "وصاحبُه منتظِر. قال ﷺ: إنّ صاحب الصور قد التقمه وحنى جبهته وأصغى سمعه ينتظر أن يُؤمر فينفخ — وأمر أصحابه أن يقولوا: حسبنا الله ونعم الوكيل. فالآلةُ في الفم من قبل.",
-        ref: "Jami at-Tirmidhi, Book of the Description of the Day of Judgement — outside the two Sahihs, graded Strong" }
-    ],
-    strength: "quran"
   }
 ];
 
@@ -573,17 +557,8 @@ const THE_END = {
       ar: "ثم يُنزل الله مطرًا، فينبت الناس من الأرض كما ينبت النبات. والصورة في الأخبار زراعيّةٌ لا آليّة: بذرٌ يُوضع، ومطرٌ ينزل، وخَلقٌ يخرج.\n\nوالأرض التي يُجمعون عليها موصوفةٌ في صحيح البخاري بأنها أرضٌ بيضاء يعلوها حمرة كقُرصة النقيّ — قال الراوي: ليس فيها معلمٌ لأحد. فلا موضعَ يُقصد، ولا شيءَ يُعرَف.",
       verse: { ar: "", en: "“The people will be gathered on the Day of Resurrection on reddish-white land like a pure loaf of bread.” Sahl added: that land will have no landmark for anybody.", ref: "Sahih al-Bukhari 6521 — Sahl ibn Sa'd" },
       strength: "hadith"
-    },
-    {
-      h: "And what comes next — the fifteen stages at the top of this page",
-      hAr: "وما بعد ذلك — المراحلُ الخمس عشرة في أعلى الصفحة",
-      plain: "In plain words: the world has ended and the people are standing. What happens next — the standing, the intercession, the settling of rights, the Scales, the Bridge — is the fifteen stages at the top of this page.\n\nSo this section is not a separate topic. It is the chapter that comes before them: the end of the world first, then the Day those stages describe.",
-      plainAr: "بكلامٍ بسيط: انتهت الدنيا وقام الناس. وأمّا ما بعد ذلك — الموقفُ والشفاعةُ والقصاصُ والموازينُ والصراط — فهو المراحلُ الخمس عشرة في أعلى هذه الصفحة.\n\nفليس هذا القسمُ موضوعًا مستقلًّا، وإنما هو الفصلُ الذي يسبقها: نهايةُ الدنيا أوّلًا، ثم اليومُ الذي تصفه تلك المراحل.",
-      en: "Everyone is standing. What happens next — the sun drawing near, the sweat, the intercession, the records, the Scales, the Bridge, the settling of rights — is the fifteen stages above.",
-      more: { href: "#stages", up: true, en: "Back up to the fifteen stages", ar: "صعودًا إلى المراحل الخمس عشرة" },
-      ar: "وقد قام الناس. وأمّا ما بعد ذلك — دنوّ الشمس، والعرق، والشفاعة، والصحف، والميزان، والصراط، واقتصاص الحقوق — فهو المراحل الخمس عشرة المتقدّمة.",
-      strength: "note"
     }
+
   ]
 };
 
@@ -730,6 +705,15 @@ const MINOR_SIGNS = {
 /* ------------------------------------------------------------
    JUDGEMENT_DETAIL — the questions the page did not answer
    ------------------------------------------------------------
+   WHERE IT SHOWS (December 2026): each question now opens inside the
+   stage it belongs to on judgement.html (how long → the standing; the two
+   firsts → what you are asked; brought out of the Fire and the last man →
+   the Bridge). The questions that only retold a stage — the sun and the
+   sweat, the Bridge and its speeds, who crosses first, the first meal —
+   were removed: the journey steps under those stages give the same
+   hadiths in their own wording. "Which sign comes first" moved into the
+   signs section's "which comes first, and which comes last".
+
    How long the Day is · what you are asked FIRST (and the two
    different "firsts", which is the thing most people have never
    been told apart) · the sun and the sweat · the Bridge, what is
@@ -774,50 +758,6 @@ const JUDGEMENT_DETAIL = {
       strength: "hadith"
     },
     {
-      id: "jd-sun",
-      plain: "In plain words: it is hot, everyone is standing, and everyone is sweating — but not the same amount. Some are sweating to the ankles, some to the knees, some are drowning in it.\n\nThe difference is not body size or where you are standing. It is what you did. Picture a crowded place on the hottest day you have known, with no shade and no water, and you will have the idea.",
-      plainAr: "بكلامٍ بسيط: الحرّ شديد، والناس واقفون، وكلّهم يعرقون — لكن ليس بالقدر نفسه. منهم من يبلغ العرقُ كعبيه، ومنهم ركبتيه، ومنهم من يغرق فيه.\n\nوالفرق ليس في حجم الجسم ولا في موضع وقوفك، وإنما في عملك. تخيّل مكانًا مزدحمًا في أشدّ يومٍ حرًّا مرّ بك، بلا ظلٍّ ولا ماء، تقترب من الصورة.",
-      h: "The sun brought near, and the sweat",
-      hAr: "دنوّ الشمس، والعرق",
-      en: "The sun is brought near on that Day, and people sweat. The Prophet ﷺ said the sweat will reach up to the middle of the ears.\n\nAnd it is not the same for everyone. The narrations describe people differing in it according to their deeds — some to the ankles, some to the knees, some to the waist, and some whom the sweat bridles at the mouth. The same standing, and people are not in it equally.\n\nIt is at that point, in the same hadith, that people begin going from prophet to prophet asking for the standing to begin — which is the Great Intercession, stage 5 above.",
-      ar: "تُدنى الشمس في ذلك اليوم فيعرق الناس. قال النبيُّ ﷺ إنّ العرق يبلغ أنصاف الآذان.\n\nوليسوا فيه سواء. ففي الأخبار أنّ الناس يتفاوتون فيه بأعمالهم: فمنهم من يبلغ كعبيه، ومنهم من يبلغ ركبتيه، ومنهم من يبلغ حَقْوَيه، ومنهم من يُلجمه العرق إلجامًا. موقفٌ واحد، والناس فيه غير متساوين.\n\nوعند ذلك — في الحديث نفسه — يأخذ الناس يذهبون من نبيٍّ إلى نبيّ يسألون أن يُقضى بينهم، وهي الشفاعة العظمى، وهي المرحلة الخامسة المتقدّمة.",
-      refs: ["Sahih al-Bukhari 1474 and 1475 — Abdullah ibn Umar", "Sahih Muslim, Book of Paradise"],
-      strength: "hadith"
-    },
-    {
-      id: "jd-bridge",
-      plain: "In plain words: there is a crossing, and underneath it is the Fire itself — not a drop, not darkness, the Fire.\n\nThe surface is slippery. And there are hooks along it that reach out and catch people. The Prophet ﷺ compared them to the thorns of a desert tree his companions knew by sight, then said their real size is known only to Allah.\n\nThe part that matters: the hooks catch people ACCORDING TO WHAT THEY DID. They are not random and they do not catch everyone. Three things happen — some cross safely, some get scratched and are let through, some do not get across.",
-      plainAr: "بكلامٍ بسيط: هناك جسرٌ يُعبَر، وتحته النار نفسها — لا هُوّة ولا ظلام، بل النار.\n\nوسطحه زلق. وعليه كلاليب تمتدّ فتخطف الناس. شبّهها النبيّ ﷺ بشوك شجرةٍ صحراويّةٍ كان أصحابه يعرفونها بأعينهم، ثم قال إنّ حجمها الحقيقيّ لا يعلمه إلا الله.\n\nوالمهمّ في الأمر: أنّ هذه الكلاليب تخطف الناس **بحسب أعمالهم**. فهي لا تُصيب اعتباطًا ولا تُصيب الجميع. والذي يقع ثلاثة: ناجٍ يعبر سالمًا، ومخدوشٌ يُترك فيمرّ، ومن لا يعبر.",
-      h: "The Bridge — what is under it, and what reaches up for you",
-      hAr: "الصراط — ما تحته، وما يمتدّ إليك منه",
-      en: "The Bridge is laid across Hell. That is what is underneath: not a valley, not darkness — the Fire itself.\n\nThe Prophet ﷺ described the surface of it in one phrase: a place where feet slip. It is not level ground.\n\nAnd this answers the question directly — what reaches up to pull people off it. There are HOOKS on it, and he compared them to the thorns of the sa'dan, a thorny tree of Najd his companions knew by sight. He asked them: have you seen the thorns of the sa'dan? They said yes. He said: they are like them, except that how great they are in size is known to nobody but Allah. Another wording adds tongs and spits.\n\nThen the sentence that decides everything: these hooks snatch people ACCORDING TO THEIR DEEDS. They are not random and they are not indiscriminate. What a person carries across is what determines whether anything reaches him.\n\nAnd the outcomes are three, stated plainly: some pass and are saved, some are lacerated and then let go, and some are pushed into the Fire.",
-      ar: "يُضرب الصراط على جهنّم. فهذا ما تحته: ليس واديًا ولا ظلمة، بل النار نفسها.\n\nووصف النبيُّ ﷺ متنه بكلمة: «مَدْحَضةٌ مَزِلّة»، أي موضعٌ تزلّ فيه الأقدام. فليس بأرضٍ مستوية.\n\nوهذا جوابُ السؤال على وجهه: ما الذي يمتدّ إلى الناس فيخطفهم؟ عليه كلاليبُ شبّهها بشوك السَّعْدان، وهي شجرةٌ ذات شوكٍ بنجدٍ يعرفها أصحابه بأعينهم. فقال لهم: هل رأيتم شوك السعدان؟ قالوا: نعم. قال: فإنها مثلها، غير أنه لا يعلم قدرَ عِظَمها إلا الله. وفي لفظٍ آخر: خطاطيفُ وكلاليبُ وحسَكة.\n\nثم الجملة التي يدور عليها الأمر: أنّ هذه الكلاليب تخطف الناس **بأعمالهم**. فليست عشوائيّةً ولا تُصيب من غير تمييز، وإنما الذي يحمله المرء في عبوره هو الذي يُحدّد أيناله شيءٌ منها أم لا.\n\nوالمآلات ثلاثةٌ مذكورةٌ صريحًا: ناجٍ مُسلَّم، ومخدوشٌ مُرسَل، ومكدوسٌ في النار.",
-      refs: ["Sahih al-Bukhari 806 and 6573 — Abu Hurairah", "Sahih Muslim, Book of Faith"],
-      strength: "hadith"
-    },
-    {
-      id: "jd-speeds",
-      plain: "In plain words: everyone crosses the same bridge, but not at the same speed — and the speed comes from what you brought with you.\n\nThe fastest cross before you finish blinking. Then like lightning, then like wind, then like a bird, then like a good horse at full run. Then walking. Then some crawl.\n\nSo it is one road and one distance, and the difference is entirely in the person. Think of the same street with one man on a motorbike and another dragging himself along it.",
-      plainAr: "بكلامٍ بسيط: الجميع يعبرون الجسر نفسه، لكن ليس بالسرعة نفسها — والسرعة من الذي حملتَه معك.\n\nأسرعهم يعبر قبل أن تُتمّ رمشة عينك. ثم كالبرق، ثم كالريح، ثم كالطير، ثم كالفرس الجواد في أشدّ جريه. ثم مشيًا. ثم منهم من يزحف.\n\nفالطريق واحد والمسافة واحدة، والفرق كلّه في الشخص نفسه. تخيّل شارعًا واحدًا، فيه رجلٌ على درّاجةٍ ناريّة وآخر يجرّ نفسه فيه جرًّا.",
-      h: "How fast you cross — and it is by what you carried",
-      hAr: "سرعة العبور — وهي على قدر ما حملتَ",
-      en: "This is answered in Sahih Muslim in a single line, and the order is a descending scale:\n\n· in the twinkling of an eye\n· like lightning\n· like the wind\n· like a bird\n· like the finest horses and camels\n\nAnd then the ones who are not carried at all: those who go across scratched and released, and those who do not get across.\n\nThe scale is not arbitrary. The believers pass at the speed their deeds carry them, and the fastest of them cross before a person has finished blinking. In the same passage the Prophet ﷺ says that no one will plead more fiercely for anything than the believers will plead for their brothers left in the Fire, saying: our Lord, they used to fast with us, and pray, and make hajj.",
-      ar: "جاء جوابه في صحيح مسلم في سطرٍ واحد، والترتيب نازلٌ من الأعلى:\n\n· كطرْف العين\n· كالبرق\n· كالريح\n· كالطير\n· كأجاويد الخيل والرِّكاب\n\nثم الذين لا تحملهم أعمالهم: فناجٍ مخدوشٌ مُرسَل، ومكدوسٌ لا يعبر.\n\nوليس هذا التفاوت اعتباطًا: فالمؤمنون يمرّون على قدر ما تحملهم أعمالهم، وأسرعهم يقطعه قبل أن يُتمّ المرء طرفة عينه. وفي السياق نفسه يقول النبيُّ ﷺ إنه ليس أحدٌ أشدّ مناشدةً في الحقّ من المؤمنين لإخوانهم الذين بقوا في النار، يقولون: ربَّنا، كانوا يصومون معنا ويصلّون ويحجّون.",
-      refs: ["Sahih Muslim, Book of Faith"],
-      strength: "hadith"
-    },
-    {
-      id: "jd-first-across",
-      plain: "In plain words: our Prophet ﷺ goes first, and this ummah goes behind him.\n\nAnd on that bridge nobody is talking. Not one person — except the prophets, and all they are saying is two words, over and over: O Allah, keep them safe. That is what your prophet is doing while you cross.",
-      plainAr: "بكلامٍ بسيط: نبيّنا ﷺ يعبر أوّلًا، وهذه الأمّة خلفه.\n\nولا أحد يتكلّم على ذلك الجسر. ولا واحد — إلا الأنبياء، وكلُّ ما يقولونه كلمتان تتكرّران: اللهمّ سلِّم سلِّم. هذا ما يصنعه نبيُّك وأنت تعبر.",
-      h: "Who crosses first — and the only words spoken",
-      hAr: "من يعبر أوّلًا — والكلمة الوحيدة التي تُقال",
-      en: "He said it about himself plainly: “I shall be the first among the Messengers to cross it, with my followers.”\n\nSo this ummah goes first, behind him.\n\nAnd then a detail that says more than a page of description could. On that Bridge nobody speaks — nobody at all — except the Messengers. And what the Messengers say is not a sermon. It is two words, repeated: Allahumma sallim, sallim. O Allah, keep them safe, keep them safe.\n\nThat is what the prophets are doing while their nations cross.",
-      ar: "قاله عن نفسه صريحًا: «وأكون أوّل من يجوز من الرسل بأمّته».\n\nفهذه الأمّة تعبر أوّلًا، خلفه ﷺ.\n\nثم تفصيلٌ يقول ما لا تقوله صفحةٌ من الوصف: أنه لا يتكلّم على الصراط أحدٌ إطلاقًا إلا الرسل. وليس الذي يقولونه خطبةً، وإنما كلمتان تتردّدان: «اللهمّ سلِّم سلِّم».\n\nهذا هو صنيع الأنبياء وأممُهم تعبر.",
-      refs: ["Sahih al-Bukhari 806 — Abu Hurairah"],
-      strength: "hadith"
-    },
-    {
       id: "jd-out",
       plain: "In plain words: not everyone who falls stays there. People who believed in Allah alone are brought back out.\n\nAnd the way the angels recognise them is the mark of sujud — the place on the forehead that touched the ground. The Fire is not permitted to eat that one spot. Everything else of them burns; that mark stays, and it is what identifies them.\n\nThen water is poured over them and they grow back the way a seed grows after rain.",
       plainAr: "بكلامٍ بسيط: ليس كلُّ من سقط يبقى هناك. فالذين كانوا يعبدون الله وحده يُخرجون.\n\nوالذي تعرفهم به الملائكة أثرُ السجود — الموضع من الجبهة الذي لامس الأرض. فالنار لا يُؤذن لها في هذا الموضع وحده. يحترق منهم كلُّ شيءٍ سواه، ويبقى ذلك الأثر، وبه يُعرفون.\n\nثم يُصبّ عليهم ماء فينبتون كما تنبت الحبّة بعد المطر.",
@@ -838,28 +778,7 @@ const JUDGEMENT_DETAIL = {
       ar: "يختم الحديث برجلٍ يبقى بين الجنّة والنار، وحقُّ محاورته أن تُقرأ بتمامها لأجل خاتمتها.\n\nيسأل أن يُصرَف وجهه عن النار لا غير. فيقول الله: إن فعلتُ فلعلّك تسأل غير ذلك؟ فيُعطي العهد ألّا يسأل. فيُصرَف وجهه.\n\nثم يسأل أن يُدنى من باب الجنّة. فيقول الله: أليس قد أعطيتَ العهد؟ ويحك يا ابن آدم ما أغدرك! فيعاهد ثانيةً. فيُدنى.\n\nثم يرى ما فيها فيسكت ما شاء الله أن يسكت، ثم يسأل الدخول. فيُذكَّر بعهده مرّةً أخرى.\n\nثم الجملة التي سيق الحديث لأجلها: لا يزال يسأل حتى **يضحك الله** منه، فإذا ضحك منه أذن له بالدخول. ثم يُقال له: تمنَّ. فيتمنّى حتى تنقطع به الأماني، فيُقال: لك ذلك ومثله معه.\n\nوهذا **آخرُ** من يدخل، الذي في أسفل القائمة.",
       refs: ["Sahih al-Bukhari 6573 — Abu Hurairah"],
       strength: "hadith"
-    },
-    {
-      id: "jd-paradise",
-      plain: "In plain words: the first thing served in Paradise is a specific dish — the extra lobe of a fish's liver. Not a general description of a feast; a named thing.\n\nAnd what it is eaten with is the strange, beautiful part: the earth itself becomes one loaf of bread. The same ground everybody stood on all through that terrifying Day turns into the bread of the welcome meal.",
-      plainAr: "بكلامٍ بسيط: أوّل طعامٍ يُقدَّم في الجنّة شيءٌ معيَّن: زيادةُ كبد الحوت. ليس وصفًا عامًّا لمأدبة، بل شيءٌ مُسمًّى.\n\nوالعجيب الجميل هو ما يُؤكل به: الأرض نفسها تصير رغيفًا واحدًا. الأرض التي وقف عليها الناس ذلك اليوم المُخيف كلَّه تتحوّل إلى خبز طعام الاستقبال.",
-      h: "The moment you enter — what is served first",
-      hAr: "لحظة الدخول — وأوّل ما يُقدَّم",
-      en: "Abdullah ibn Salam, a scholar of the Jews of Madinah, came to the Prophet ﷺ when he arrived and put three questions to him that he said only a prophet could answer. One of them was: what is the first meal the people of Paradise will eat?\n\nThe answer: the extra lobe of the fish liver. Not a description of a banquet — a specific thing, named.\n\nAnd in another hadith, what it is eaten with: the earth itself, on that Day, becomes a single loaf, turned over in the Hand of the Most Merciful the way one of you turns his loaf over when travelling — as the welcome-meal for the people of Paradise.\n\nSo the ground everyone was standing on through the whole of that Day becomes the bread of the first meal. Nothing on this page connects more tightly than that: the place of terror becomes the food of arrival.",
-      ar: "جاء عبد الله بن سلام، وكان حَبرًا من أحبار يهود المدينة، إلى النبيّ ﷺ حين قدم، فسأله ثلاثًا قال لا يعلمهنّ إلا نبيّ. إحداهنّ: ما أوّل طعامٍ يأكله أهل الجنّة؟\n\nفكان الجواب: **زيادةُ كبد الحوت**. ليس وصفًا لمأدبة، بل شيءٌ معيَّنٌ مُسمًّى.\n\nوفي حديثٍ آخر بيانُ ما يُؤكل به: أنّ الأرض تكون يوم القيامة **خُبزةً واحدة**، يتكفّؤها الجبّار بيده كما يتكفّأ أحدكم خبزته في السفر، نُزُلًا لأهل الجنّة.\n\nفالأرض التي وقف عليها الناس ذلك اليوم كلَّه تصير خبز أوّل طعام. وليس في هذه الصفحة وصلٌ أشدّ من هذا: موضعُ الهول يصير طعامَ القدوم.",
-      refs: ["Sahih al-Bukhari 3329 — Anas", "Sahih al-Bukhari 6520 — Abu Sa'id al-Khudri"],
-      strength: "hadith"
-    },
-    {
-      id: "jd-first-sign",
-      plain: "In plain words: you asked which one comes first, and there is an honest answer and an honest complication.\n\nThe answer: a fire that drives people from east to west. The complication: another authentic report calls a fire from Yemen the LAST of the ten. Scholars said they may be the same fire, counted first in one sense and last in another.\n\nWhat you should take away: nobody can hand you a numbered timetable, and anybody who does is adding to what was said.",
-      plainAr: "بكلامٍ بسيط: سألتَ أيّها أوّلًا، وفي المسألة جوابٌ صريح وإشكالٌ صريح.\n\nالجواب: نارٌ تحشر الناس من المشرق إلى المغرب. والإشكال: أنّ حديثًا آخر صحيحًا يجعل نار اليمن **آخر** العشر. وقال أهل العلم قد تكونان نارًا واحدة، عُدّت أوّلًا باعتبارٍ وآخرًا باعتبار.\n\nوالذي تخرج به: أنّ أحدًا لا يستطيع أن يُعطيك جدولًا مرقّمًا، ومن فعل فقد زاد على ما قيل.",
-      h: "Which sign comes first",
-      hAr: "أيُّ العلامات أوّلًا",
-      en: "You asked which of them happens first, and there is an authentic answer — in the same hadith of Abdullah ibn Salam's three questions.\n\nHis first question was: what is the first portent of the Hour? The Prophet ﷺ answered: a fire that will gather the people from the east to the west.\n\nNow the honest part. Compare that with the list of ten, where a fire coming out of Yemen driving people to their place of gathering is named as the LAST of them. The scholars discussed this, and the readings are: that they are the same fire, described as first of one series and last of another; or that “first portent” here means the first of the great signs in one respect while the Yemen fire is the last of them in another.\n\nWhat is certain is the text of both narrations. What is not settled is how exactly they line up, and this page does not pretend it is settled.",
-      ar: "سألتَ أيُّها يقع أوّلًا، وفي المسألة جوابٌ ثابت، وهو في حديث عبد الله بن سلام نفسه.\n\nفكان سؤاله الأوّل: ما أوّل أشراط الساعة؟ فأجابه النبيُّ ﷺ: **نارٌ تحشر الناس من المشرق إلى المغرب**.\n\nوهذا موضع الإنصاف: قابِل ذلك بحديث العشر، وفيه أنّ نارًا تخرج من اليمن تطرد الناس إلى محشرهم هي **آخرها**. وقد تكلّم أهل العلم في ذلك، والأقوال: أنهما نارٌ واحدة وُصفت بأنها أوّل باعتبارٍ وآخر باعتبار؛ أو أنّ «أوّل الأشراط» هنا بمعنًى، ونار اليمن آخر الكبرى بمعنًى آخر.\n\nفالثابت نصُّ الحديثين، وأمّا وجه انتظامهما على التعيين فليس بمحسوم، ولا تدّعي هذه الصفحة حسمه.",
-      refs: ["Sahih al-Bukhari 3329", "Sahih Muslim, Book of Fitan"],
-      strength: "hadith"
     }
+
   ]
 };

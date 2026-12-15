@@ -2352,9 +2352,18 @@ document.addEventListener("DOMContentLoaded", () => {
      tens of thousands of pixels mid-glide — just go to the target, gliding if
      it is close (the stylesheet's "Anchors glide"), and jumping if it is more
      than two screens away, where a glide is a multi-second blur anyway. */
+  /* A target inside a closed <details> — a journey step inside a stage's
+     "Read it in full" on judgement.html — is opened first: a closed box has
+     nothing to land on, and Safari does not open it for a #link by itself. */
+  function reveal(el) {
+    for (let d = el.parentElement; d; d = d.parentElement)
+      if (d.tagName === "DETAILS" && !d.open) d.open = true;
+  }
+
   function land(arriving) {
     const el = target();
     if (!el) return;
+    reveal(el);
     const dist = Math.abs(el.getBoundingClientRect().top);
     const instant = arriving || dist > window.innerHeight * 2;
     if (dist > 8) go(el, instant);

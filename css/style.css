@@ -4196,6 +4196,19 @@ html.lang-ar .gold-overview { border-left: 1px solid var(--border); border-right
 .gold-search-wrap input:focus { border-color: var(--green); box-shadow: 0 0 0 4px var(--green-light); }
 
 .gold-list { display: grid; gap: 22px; }
+/* "Who Built It", All view: a heading where each field begins. */
+.gold-field-head {
+  display: flex; align-items: center; gap: 10px;
+  margin: 18px 0 -6px; padding-bottom: 8px;
+  border-bottom: 2px solid var(--gold);
+  color: var(--green-dark); font-size: 1.25rem;
+}
+.gold-list > .gold-field-head:first-child { margin-top: 0; }
+html.lang-ar .gold-field-head { font-family: 'Amiri', serif; font-size: 1.4rem; }
+.gold-field-n {
+  margin-inline-start: auto; min-width: 30px; padding: 2px 10px; border-radius: 999px;
+  background: var(--green-fill); color: #fff; font-size: .85rem; font-weight: 700; text-align: center;
+}
 .gold-card {
   background: var(--card);
   border: 1px solid var(--border);
@@ -5009,7 +5022,10 @@ html.lang-ar .page-toc a { font-family: 'Amiri', serif; font-size: 1.05rem; }
 }
 
 @media (max-width: 640px) {
-  .page-toc { padding: 10px; gap: 6px; }
+  /* Not sticky on a phone: with eight or nine chips it wraps to a third of
+     the screen or more, and it sat over the text the reader was reading. The
+     back-to-top button brings it back in one tap. */
+  .page-toc { position: static; padding: 10px; gap: 6px; }
   .page-toc a { padding: 5px 10px; font-size: .85rem; }
   .page-toc-label { width: 100%; margin-bottom: 2px; }
 }
@@ -7850,18 +7866,117 @@ html[dir="rtl"] .resume-go { transform: scaleX(-1); }
 }
 html.lang-ar .section-lead-switch { font-family: 'Amiri', serif; font-size: 1.12rem; }
 
-/* The one-line pointer above the surah list to the five questions below it. */
-.tad-pointer { margin: 0 0 14px; font-size: .95rem; }
-.tad-pointer a { color: var(--green-dark); text-decoration: none; border-bottom: 1px dashed var(--green); }
-.tad-pointer a:hover { color: var(--green); }
-html.lang-ar .tad-pointer { font-family: 'Amiri', serif; font-size: 1.1rem; }
-
 /* A short card that is treated in full somewhere else says so in one line
    instead of growing into a second copy: the Euphrates sign and map node on
    judgement.html (down to #treasure), and golden.html's gc-treasure card. */
 .more-link { margin: 12px 0 0; font-size: .95rem; }
 .more-link a { color: var(--green-dark); text-decoration: none; border-bottom: 1px dashed var(--green); }
 .more-link a:hover { color: var(--green); }
+
+/* ===== judgement.html: three parts, each thing told once (December 2026) =====
+   The page is told in the order it happens — 1 you, 2 the world, 3 the Day —
+   and each part opens with a numbered head. Each stage carries its own
+   narrations in a "Read it in full" fold, where three more sections used to
+   retell the same stages further down. */
+.j-part {
+  display: flex; gap: 16px; align-items: flex-start;
+  max-width: 900px; margin: 6px auto 28px;
+  padding: 18px 22px;
+  background: var(--green-deep);
+  color: #fff;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+.j-part-n {
+  flex-shrink: 0;
+  width: 46px; height: 46px; border-radius: 50%;
+  background: var(--gold); color: #1c1606;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.45rem; line-height: 1;
+}
+.j-part-text { min-width: 0; }
+.j-part-eyebrow {
+  font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--gold);
+}
+html.lang-ar .j-part-eyebrow { font-family: 'Amiri', serif; font-size: 1rem; letter-spacing: 0; text-transform: none; }
+.j-part-title { color: #fff; font-size: 1.45rem; line-height: 1.35; margin: 4px 0 6px; }
+.j-part-lead { color: #d8ece0; margin: 0; line-height: 1.75; font-size: .98rem; }
+.j-part-lead strong { color: #fff; }
+html.lang-ar .j-part-title { font-family: 'Amiri', serif; font-size: 1.7rem; line-height: 1.5; }
+html.lang-ar .j-part-lead { font-family: 'Amiri', serif; font-size: 1.15rem; line-height: 1.95; }
+.j-alias { display: block; height: 0; }
+#part-you, #part-world, #part-day, #grave, #endmap, #the-day, #treasure, #places, #rise,
+.j-alias, .judge-card, .jr-card { scroll-margin-top: 78px; }
+.page-toc a.toc-part { font-weight: 700; }
+
+.judge-step-world { border-style: dashed; background: var(--cream); }
+.judge-step-world .judge-step-num { background: transparent; font-size: 1.05rem; }
+
+/* "Read it in full": the summary lists what is inside, so it reads as an
+   invitation rather than a closed box. The whole summary is the tap target. */
+.judge-more {
+  margin-top: 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--cream);
+}
+.judge-more > summary {
+  display: block;
+  cursor: pointer; list-style: none;
+  padding: 12px 16px; min-height: 44px; box-sizing: border-box;
+}
+.judge-more > summary::-webkit-details-marker { display: none; }
+.jm-label { display: block; font-weight: 700; color: var(--green-dark); }
+.jm-label::after { content: " ▸"; color: var(--green); }
+html.lang-ar .jm-label::after { content: " ◂"; }
+.judge-more[open] .jm-label::after { content: " ▾"; }
+.jm-list { display: block; margin-top: 3px; font-size: .86rem; color: var(--text-muted); line-height: 1.6; }
+html.lang-ar .jm-label { font-family: 'Amiri', serif; font-size: 1.15rem; }
+html.lang-ar .jm-list { font-family: 'Amiri', serif; font-size: 1.02rem; line-height: 1.8; }
+.jm-body { padding: 0 14px 14px; }
+.jm-body .jr-card { box-shadow: none; margin: 12px 0 0; }
+.jm-body .tad-ayah { margin: 12px 0 0; }
+
+.judge-next {
+  display: inline-flex; align-items: center; min-height: 44px;
+  margin-top: 8px;
+  font-size: .92rem; font-weight: 600;
+  color: var(--green-dark);
+  text-decoration: underline dashed var(--green);
+  text-underline-offset: 4px;
+}
+.judge-next:hover { color: var(--green); }
+html.lang-ar .judge-next { font-family: 'Amiri', serif; font-size: 1.1rem; }
+
+/* One line pointing to a section whose home is another page. */
+section.j-pointer-wrap { padding: 28px 0; }
+.j-pointer {
+  display: flex; align-items: center; gap: 14px;
+  max-width: 900px; margin: 0 auto;
+  padding: 16px 20px; min-height: 44px; box-sizing: border-box;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-inline-start: 5px solid var(--gold);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  color: var(--text-dark); text-decoration: none;
+}
+.j-pointer:hover { border-color: var(--green); }
+.j-pointer-ico { font-size: 1.6rem; flex-shrink: 0; }
+.j-pointer-text { flex: 1; line-height: 1.7; }
+.j-pointer-text strong { display: block; color: var(--green-dark); font-size: 1.08rem; }
+.j-pointer-go { font-size: 1.3rem; color: var(--green); flex-shrink: 0; }
+html.lang-ar .j-pointer-text { font-family: 'Amiri', serif; font-size: 1.12rem; }
+
+@media (max-width: 620px) {
+  .j-part { padding: 14px 15px; gap: 12px; }
+  .j-part-n { width: 38px; height: 38px; font-size: 1.2rem; }
+  .j-part-title { font-size: 1.22rem; }
+  html.lang-ar .j-part-title { font-size: 1.45rem; }
+  .jm-body { padding: 0 8px 10px; }
+  .jm-body .jr-card { padding: 16px 14px; }
+}
 html.lang-ar .more-link { font-family: 'Amiri', serif; font-size: 1.1rem; }
 
 /* SUGGESTED READING on the home page — a door into a section deep inside a
@@ -8352,6 +8467,9 @@ body.search-open { overflow: hidden; }
      links carry no class of their own, which is what this selects; anything
      with a class keeps its own rule, which is more specific than this one. */
   a:not([class]) { padding-block: 7px; }
+  /* The bold "part" chips in a page's contents bar carry a class, so the rule
+     above skips them; they get the same height as the chips beside them. */
+  .page-toc a.toc-part { padding-block: 7px; }
 
   /* The "Try:" chips under the Sunnah search box. */
   .sunnah-examples button { padding-top: 9px; padding-bottom: 9px; }

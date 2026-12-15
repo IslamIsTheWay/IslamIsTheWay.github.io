@@ -54,13 +54,13 @@ AREAS = [
     dict(id="judgement", icon="⏳",
          paths=["judgement.html", "js/judgement.js", "js/judgement-closing.js", "js/signs.js", "js/angels.js", "js/grave.js", "js/endmap.js", "js/destination.js"],
          title="The Day of Judgement",
-         blurb="Fifteen stages in the order they happen: death and the soul, the grave and its questions, the Trumpet, the standing, the seven under the shade, the settling of what people owe each other, the Records, the Scales, the Bridge, and the gates. 64 referenced points and 54 passages of the Quran.",
+         blurb="Thirteen stages in three parts, in the order they happen: death and the soul, the grave and its questions; then how the world itself ends, sign by sign; then the Day — the Trumpet, the standing, the seven under the shade, the settling of what people owe each other, the Records, the Scales, the Bridge, and the gates.",
          href="judgement.html", cta="See the Stages"),
 ]
 
 AREAS += [
     dict(id="sunnah", icon="🌿", paths=["sunnah.html", "js/sunnah.js"],
-         title="199 Sunnah Practices",
+         title="196 Sunnah Practices",
          blurb="The Prophet's practice through an ordinary day — waking, eating, dressing, entering and leaving, sleeping — each with the hadith it comes from and its grading.",
          href="sunnah.html", cta="Browse the Sunnah"),
     dict(id="guidance", icon="🕌",

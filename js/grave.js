@@ -364,9 +364,9 @@ const GRAVE = {
           refAr: "سورة غافر (٤٠:٤٦)",
           strength: "The Quran",
           strengthAr: "القرآن الكريم",
-          link: "judgement.html#stages",
-          linkEn: "What comes after it, stage by stage →",
-          linkAr: "وما بعده، منزلةً منزلة ←",
+          link: "judgement.html#the-day",
+          linkEn: "What comes after it: the Day, stage by stage →",
+          linkAr: "وما بعده: اليوم، منزلةً منزلة ←",
           keys: ["is the grave worse than hell", "levels of punishment", "before the day of judgement", "lesser punishment", "what comes after the grave", "adhab al adna",
                  "هل عذاب القبر اشد", "مراتب العذاب", "قبل يوم القيامة", "العذاب الادنى", "ماذا بعد القبر", "اشد العذاب"]
         },

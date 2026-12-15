@@ -367,7 +367,7 @@ def hadith_highlights_search_and_books(ctx):
 def sunnah_categories_and_search(ctx):
     pg = open_page(ctx, "sunnah.html")
     total = pg.evaluate("document.querySelectorAll('#sunnahList .sunnah-card').length")
-    check(total == 199, "the Sunnah page shows %d practices, not 199" % total)
+    check(total == 196, "the Sunnah page shows %d practices, not 196" % total)
     chips = pg.evaluate("document.querySelectorAll('#catChips .chip').length")
     check(chips >= 10, "only %d category chips" % chips)
     pg.click("#catChips .chip >> nth=2")
@@ -375,7 +375,7 @@ def sunnah_categories_and_search(ctx):
     some = pg.evaluate("document.querySelectorAll('#sunnahList .sunnah-card').length")
     label = pg.inner_text("#catChips .chip >> nth=2")
     want = re.search(r"[(]([0-9]+)[)]", label)
-    check(0 < some < 199, "choosing a category did not narrow the list (%d)" % some)
+    check(0 < some < 196, "choosing a category did not narrow the list (%d)" % some)
     check(want and int(want.group(1)) == some, "the chip says %s but %d practices are shown" % (label.strip(), some))
     pg.click("#catChips .chip >> nth=0")
     pg.wait_for_timeout(400)
@@ -496,20 +496,47 @@ def golden_mountain_of_gold_card(ctx):
 # =============================================================== the Day of Judgement
 @scenario
 def judgement_stages_and_journey(ctx):
+    """One sequence, told once (December 2026): three parts in the order they
+    happen — you (stages 1-2, then the grave), the world (the map, the signs),
+    the Day (stages 3-13). The step-by-step journey, the Q&A and the scenes of
+    the end open INSIDE the stage they belong to; nothing retells them."""
     pg = open_page(ctx, "judgement.html")
-    n = pg.evaluate("document.querySelectorAll('.judge-card').length")
-    check(n == 15, "the Judgement page shows %d stages, not 15" % n)
-    tabs = pg.evaluate("document.querySelectorAll('#journeyTabs button').length")
-    check(tabs >= 3, "the journey has %d phase tabs" % tabs)
-    all_cards = pg.evaluate("document.querySelectorAll('.jr-card').length")
-    pg.click("#journeyTabs button >> nth=1")
-    pg.wait_for_timeout(500)
-    some = pg.evaluate("document.querySelectorAll('.jr-card').length")
-    check(0 < some <= all_cards, "choosing a phase left %d steps (of %d)" % (some, all_cards))
+    want = ["stages", "grave", "endmap", "signs", "treasure", "places", "the-day", "angels", "rise", "alone"]
+    ids = pg.evaluate("[...document.querySelectorAll('section[id]')].map(s => s.id)")
+    got = [i for i in ids if i in want]
+    check(got == want, "the sections are out of order: %s" % got)
+    nums = pg.evaluate("[...document.querySelectorAll('#judgeListA .judge-num, #judgeListB .judge-num')].map(e => +e.textContent)")
+    check(nums == list(range(1, 14)), "the stages are not numbered 1 to 13 in order: %s" % nums)
+    check(pg.evaluate("!document.getElementById('journeyTabs') && !document.getElementById('detailBox')"),
+          "the separate journey / detail sections are back")
+    steps, total = pg.evaluate("[document.querySelectorAll('.judge-more .jr-card').length, JOURNEY.length]")
+    check(steps == total, "%d of the %d journey steps sit inside the stages" % (steps, total))
+    asks, total = pg.evaluate("[document.querySelectorAll('.judge-more .tad-ayah[id^=\"jd-\"]').length, JUDGEMENT_DETAIL.sections.length]")
+    check(asks == total, "%d of the %d questions sit inside the stages" % (asks, total))
+    twice = pg.evaluate("(() => { const n = {}; document.querySelectorAll('.judge-card[id], .jr-card[id], .tad-ayah[id]').forEach(e => n[e.id] = (n[e.id] || 0) + 1); return Object.keys(n).filter(k => n[k] > 1); })()")
+    check(not twice, "shown twice on the page: %s" % twice)
+    scenes, total = pg.evaluate("[document.querySelectorAll('#j-trumpet .judge-more .tad-ayah').length, THE_END.stages.length]")
+    check(scenes == total, "the Trumpet carries %d of the %d scenes of the end" % (scenes, total))
+    # textContent, not innerText: this page skips laying out off-screen
+    # sections, and innerText of an unrendered section is empty — the check
+    # would pass without reading anything.
+    check(pg.evaluate("!/The end itself/.test(document.getElementById('signsBox').textContent)"),
+          "the signs section still retells the end")
+    first = pg.evaluate("[...document.querySelectorAll('#signsBox .tad-surah-head')].map(e => e.textContent)[0] || ''")
+    check("smaller signs" in first, "the smaller signs no longer come first in the signs section: %r" % first)
+    check(pg.evaluate("(() => { const c = document.querySelector('#aloneBox > .judge-card'); return !!c && c.id === 'j-alone' && !c.querySelector('.judge-num'); })()"),
+          "the closing does not open with the unnumbered 'stand alone' card")
+    pg.click("#j-bridge .judge-more > summary")
+    pg.wait_for_timeout(300)
+    check(pg.evaluate("document.querySelector('#j-bridge .judge-more').open"), "the Bridge's 'Read it in full' did not open")
     pg.evaluate("jumpToStage('j-scales')")
     pg.wait_for_timeout(1200)
     inview = pg.evaluate("(() => { const r = document.getElementById('j-scales').getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0; })()")
     check(inview, "jumping to the Scales did not bring that stage on screen")
+    pg.goto(BASE + "judgement.html#j-sirat", wait_until="networkidle")
+    pg.wait_for_timeout(1500)
+    landed = pg.evaluate("(() => { const e = document.getElementById('j-sirat'); const r = e.getBoundingClientRect(); return [e.closest('details').open, Math.round(r.top)]; })()")
+    check(landed[0] and -5 < landed[1] < 400, "a link to judgement.html#j-sirat did not open its fold and land on it: %s" % landed)
     return pg
 
 @scenario

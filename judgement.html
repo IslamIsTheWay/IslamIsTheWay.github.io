@@ -9,7 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612151124" />
+  <link rel="stylesheet" href="css/style.css?v=202612151624" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="canonical" href="https://livebythequran.com/judgement.html" />
   <!-- Social sharing. Title and description are taken from this
@@ -80,28 +80,31 @@
     <div class="page-hero ph-photo ph-judgement">
     <div class="container">
       <h1>The Day of Judgement</h1>
-      <p class="en-only">What happens from the moment you die: the soul, the grave and its questions, the Trumpet, the standing, the settling of what people owe each other, the Scales, the Records, the Bridge, and the gates.</p>
-      <p dir="rtl" style="font-family:'Amiri',serif;font-size:1.15rem;margin-top:10px;">ما يجري من لحظة الموت: الروح، والقبر وسؤاله، والنفخ في الصور، والموقف، والقصاص بين الناس، والموازين، والصحف، والصراط، والأبواب.</p>
+      <p class="en-only">Three parts, in the order they happen: what happens to you when you die and in the grave; how the world itself ends; and the Day — from the Trumpet to the gates.</p>
+      <p dir="rtl" style="font-family:'Amiri',serif;font-size:1.15rem;margin-top:10px;">ثلاثةُ أجزاءٍ بترتيب وقوعها: ما يجري لك عند الموت وفي القبر، ثمّ كيف تنتهي الدنيا نفسُها، ثمّ اليوم — من النفخ في الصور إلى الأبواب.</p>
     </div>
   </div>
 
   <section id="stages">
     <div class="container">
 
-      <!-- On-this-page navigation. Five major sections, dozens of cards;
-           without this the only way to reach the angels or the closing was
-           to scroll past everything above them. -->
+      <!-- On-this-page navigation, in page order. The page is three parts
+           told in the order they happen — you, the world, the Day — and the
+           chips follow that order exactly, so none of them jumps backwards.
+           (December 2026: the page used to give the fifteen stages, then
+           the same journey again step by step, then a third pass of
+           questions, then the end of the world — events from before the
+           Day after the Day itself. The owner asked for "0 to 100, not 1,
+           then 5, then 2".) -->
       <nav class="page-toc" aria-label="On this page">
         <span class="page-toc-label"><span class="en-only">On this page</span><span class="ar-only" dir="rtl">في هذه الصفحة</span></span>
-        <a href="#stages"><span class="en-only">The 15 stages</span><span class="ar-only" dir="rtl">المراحل الخمس عشرة</span></a>
+        <a href="#part-you" class="toc-part"><span class="en-only">🕯️ You: death and the grave</span><span class="ar-only" dir="rtl">🕯️ أنت: الموت والقبر</span></a>
         <a href="#grave"><span class="en-only">The grave, in full</span><span class="ar-only" dir="rtl">القبر كاملًا</span></a>
-        <a href="#journey"><span class="en-only">The whole journey, in detail</span><span class="ar-only" dir="rtl">الرحلة كاملةً بالتفصيل</span></a>
-        <a href="#detail"><span class="en-only">The details</span><span class="ar-only" dir="rtl">التفاصيل</span></a>
-        <a href="#endmap"><span class="en-only">The map, and where we are</span><span class="ar-only" dir="rtl">الخريطة وأين نحن</span></a>
-        <a href="#signs"><span class="en-only">How the world ends</span><span class="ar-only" dir="rtl">كيف تنتهي الدنيا</span></a>
+        <a href="#endmap" class="toc-part"><span class="en-only">🌍 The world: how it ends</span><span class="ar-only" dir="rtl">🌍 الدنيا: كيف تنتهي</span></a>
+        <a href="#signs"><span class="en-only">The signs, in order</span><span class="ar-only" dir="rtl">العلامات بترتيبها</span></a>
         <a href="#treasure"><span class="en-only">The mountain of gold — a closer look</span><span class="ar-only" dir="rtl">جبل الذهب — نظرةٌ أقرب</span></a>
         <a href="#places"><span class="en-only">The three places he asked about</span><span class="ar-only" dir="rtl">المواضع الثلاثة</span></a>
-        <a href="#rise"><span class="en-only">Will we rise again?</span><span class="ar-only" dir="rtl">هل نعود؟</span></a>
+        <a href="#the-day" class="toc-part"><span class="en-only">⚖️ The Day: from the Trumpet to the gates</span><span class="ar-only" dir="rtl">⚖️ اليوم: من النفخ في الصور إلى الأبواب</span></a>
         <a href="#angels"><span class="en-only">The angels</span><span class="ar-only" dir="rtl">الملائكة</span></a>
         <a href="#alone"><span class="en-only">Standing alone</span><span class="ar-only" dir="rtl">تقف وحدك</span></a>
       </nav>
@@ -111,55 +114,32 @@
         </span><br><span dir="rtl" style="font-family:'Amiri',serif;">طريقة التوثيق في هذه الصفحة: الآية تُذكر بسورتها ورقمها، والحديث في الصحيحين يُذكر برقمه. وما اشتُهر وهو <strong>خارج</strong> الصحيحين — كأسماء ملَكَي القبر، وأوصاف الصراط، وتسمية كل بابٍ — نُصرّح بذلك ولا نُقدّمه على أنه مقطوعٌ به. وهذه الصفحة ليست فتوى، ويُرجع لأهل العلم في الأحكام.</span>
       </div>
 
+      <!-- The thirteen stages at a glance, and a chip for Part 2 in the
+           place it falls. Filled by renderStages(). -->
       <div class="judge-nav" id="judgeNav"></div>
-      <div id="judgeList" class="judge-list"></div>
+
+      <span id="journey" class="j-alias" aria-hidden="true"></span>
+      <div class="j-part" id="part-you">
+        <div class="j-part-n" aria-hidden="true">🕯️</div>
+        <div class="j-part-text">
+          <div class="j-part-eyebrow"><span class="en-only">Part 1 of 3</span><span class="ar-only" dir="rtl">الجزءُ الأوّل من ثلاثة</span></div>
+          <h2 class="j-part-title"><span class="en-only">You: death and the grave</span><span class="ar-only" dir="rtl">أنت: الموت والقبر</span></h2>
+          <p class="j-part-lead"><span class="en-only">It starts with one person — you. What happens in the hour you die, and in the grave after it.</span><span class="ar-only" dir="rtl">يبدأ الأمرُ بإنسانٍ واحد — أنت: ما يجري ساعةَ موتك، ثمّ في قبرك بعدها.</span></p>
+        </div>
+      </div>
+      <div id="judgeListA" class="judge-list"></div>
     </div>
   </section>
 
-  <!-- ===== THE GRAVE, IN FULL =====
-       Rendered from js/grave.js, the SAME dataset guidance.html#grave uses.
-       The j-grave stage inside #stages above is the two-paragraph version;
-       this is the long one, and neither restates the other. One file, two
-       pages — which is how "never write the same words twice" is obeyed for
-       something the owner asked for on both. -->
+  <!-- ===== THE GRAVE, IN FULL — still Part 1 =====
+       Rendered from js/grave.js. The j-grave stage card just above is the
+       two-paragraph version and this is the long one, so the stage card has
+       no "Read it in full" fold of its own: this section IS its full
+       version. (The journey's step about the two angels was removed — it
+       told this section's hadith a second time.) -->
   <section class="pattern-bg" id="grave">
     <div class="container">
       <div id="jGraveBox"></div>
-    </div>
-  </section>
-
-  <!-- ===== الرحلة — the whole journey, step by step =====
-       The owner asked for this to be the detailed spine of the page: what
-       happens from the moment you die to the gate of Paradise, every stage
-       with its evidence AND a plain-words box, "so normal people can open
-       the page and understand without having to search". Rendered from
-       js/journey.js. -->
-
-  <section id="journey">
-    <div class="container">
-      <!-- BOTH of these must carry en-only / ar-only. Without it the English
-           shows in Arabic mode AND renders inside an RTL block, which throws
-           the full stop to the front of the line. Reported from the live
-           site. -->
-      <h2 class="section-title">
-        <span class="en-only">From your death to your final home — step by step</span>
-        <span class="ar-only" dir="rtl">من موتك إلى مستقرّك — خطوةً خطوة</span>
-      </h2>
-      <p class="section-sub en-only">What happens, in order, with the verse or the hadith for each stage — and every one explained in plain words underneath.</p>
-      <p class="section-sub ar-only" dir="rtl" style="font-family:'Amiri',serif;">ما يقع بترتيبه، ومع كلّ مرحلةٍ دليلها من القرآن أو السنّة، ثمّ شرحها بكلماتٍ بسيطة.</p>
-      <div class="divider"></div>
-      <div id="journeyTabs" class="adhkar-tabs"></div>
-      <div id="journeyBox"></div>
-    </div>
-  </section>
-
-  <!-- ===== The detail: how long, what is asked first, the crossing =====
-       Below the fifteen stages because it expands on them rather than
-       replacing them: the Bridge stage says a bridge is crossed, this
-       says what is under it, what reaches up, and how fast people go. -->
-  <section id="detail">
-    <div class="container">
-      <div id="detailBox"></div>
     </div>
   </section>
 
@@ -172,18 +152,25 @@
        sequence -- see the three rules at the top of js/endmap.js. -->
   <section id="endmap">
     <div class="container">
-      <p class="section-lead-switch"><span class="en-only">Everything above follows <strong>one person</strong>, from death to their final home. From here the page follows <strong>the world itself</strong>: the signs before the Hour, where we stand among them now, and how it ends.</span><span class="ar-only" dir="rtl">كلُّ ما سبق يتتبّع <strong>إنسانًا واحدًا</strong> من موته إلى مستقرّه. ومن هنا تتتبّع الصفحةُ <strong>الدنيا نفسها</strong>: العلاماتِ قبل الساعة، وأين نقف منها الآن، وكيف تنتهي.</span></p>
+      <div class="j-part" id="part-world">
+        <div class="j-part-n" aria-hidden="true">🌍</div>
+        <div class="j-part-text">
+          <div class="j-part-eyebrow"><span class="en-only">Part 2 of 3</span><span class="ar-only" dir="rtl">الجزءُ الثاني من ثلاثة</span></div>
+          <h2 class="j-part-title"><span class="en-only">The world: how it ends</span><span class="ar-only" dir="rtl">الدنيا: كيف تنتهي</span></h2>
+          <p class="j-part-lead"><span class="en-only">Everything above follows <strong>one person</strong> — you — from death into the grave. Meanwhile the world goes on, and it has an end too: the signs before the Hour, where we stand among them now, and the last of them.</span><span class="ar-only" dir="rtl">كلُّ ما سبق يتتبّع <strong>إنسانًا واحدًا</strong> — أنت — من موتك إلى قبرك. وفي أثناء ذلك تمضي الدنيا، ولها نهايةٌ هي الأخرى: العلاماتُ قبل الساعة، وأين نقف منها الآن، وآخرُها.</span></p>
+        </div>
+      </div>
       <div id="endMapBox"></div>
     </div>
   </section>
 
-  <!-- ===== How the world ends =====
-       NOTE: this comment used to claim the section was placed ABOVE the
-       fifteen stages. It is not, and has not been — it renders after them.
-       That is defensible: the stages open at "when you die", which happens
-       to a person before the Hour arrives, so a reader meets his own death
-       first and the end of the world second. Corrected rather than moved,
-       because the order on the page is the one that reads correctly. -->
+  <!-- ===== The signs, in order — Part 2 =====
+       Inside, in the order they come: the smaller signs (many already
+       past), then the ten in his own words, which comes first and last,
+       and the ten cards — ending at the fire, the last of them. The
+       Trumpet is NOT here: it is the Hour, not a sign, and it opens Part 3.
+       (It used to be card 9 here, and the smaller signs used to come AFTER
+       the ten — backwards.) -->
   <section class="pattern-bg" id="signs">
     <div class="container">
       <div id="signsBox"></div>
@@ -224,16 +211,24 @@
     </div>
   </section>
 
-  <!-- ===== Will we rise again? =====
-       Placed BEFORE "standing alone" on purpose: this page has just
-       walked a reader through the end of the world and the Day itself,
-       and the owner's point was that people finish that and lose hope.
-       The answer to "is it over for us" belongs before the closing, not
-       after it. Same data as golden.html — js/rise.js is the single
-       source, so the two pages cannot drift. -->
-  <section class="pattern-bg" id="rise">
+  <!-- ===== Part 3 — the Day =====
+       Stages 3 to 13, each carrying its own narrations in a "Read it in
+       full" fold: the journey steps (js/journey.js), the end-of-the-world
+       scenes (THE_END in js/signs.js) and the questions (JUDGEMENT_DETAIL)
+       that used to be three more sections retelling these same stages.
+       Filled by renderStages(). #detail is kept as an alias for old links. -->
+  <section id="the-day">
     <div class="container">
-      <div id="riseBox"></div>
+      <span id="detail" class="j-alias" aria-hidden="true"></span>
+      <div class="j-part" id="part-day">
+        <div class="j-part-n" aria-hidden="true">⚖️</div>
+        <div class="j-part-text">
+          <div class="j-part-eyebrow"><span class="en-only">Part 3 of 3</span><span class="ar-only" dir="rtl">الجزءُ الثالث من ثلاثة</span></div>
+          <h2 class="j-part-title"><span class="en-only">The Day: from the Trumpet to the gates</span><span class="ar-only" dir="rtl">اليوم: من النفخ في الصور إلى الأبواب</span></h2>
+          <p class="j-part-lead"><span class="en-only">The last sign has come. What follows is no longer a sign — it is the Hour itself, stage by stage, in the order it happens. Each stage gives what the Quran and the Sunnah say; open <strong>Read it in full</strong> under a stage for the complete narrations.</span><span class="ar-only" dir="rtl">جاءت آخرُ العلامات، وما بعدها ليس علامةً — بل هو الساعةُ نفسُها، مرحلةً مرحلةً على ترتيب وقوعها. في كلّ مرحلةٍ ما جاء في القرآن والسنّة، وافتح <strong>اقرأه كاملًا</strong> تحت المرحلة لتقرأ الروايات بتمامها.</span></p>
+        </div>
+      </div>
+      <div id="judgeListB" class="judge-list"></div>
     </div>
   </section>
 
@@ -248,10 +243,29 @@
       <p class="section-sub" style="margin-top:18px;">
         <span class="en-only">Every angel the Prophet ﷺ met or was shown on the night of the Isra and the Mi'raj, every angel named in the Quran, the ones around you every ordinary day — and the famous names that are not established at all. Each point carries its own reference.</span>
         <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">كلُّ ملَكٍ لقيه النبيُّ ﷺ أو أُريه ليلة الإسراء والمعراج، وكلُّ ملَكٍ سُمّي في القرآن، والذين معك في يومك المعتاد — والأسماء المشهورة التي لا تثبت أبدًا. ومع كلّ نقطةٍ مرجعها.</span>
-        <br><span dir="rtl" style="font-family:'Amiri',serif;font-size:1.05rem;">كلّ ملَكٍ لقيه النبي ﷺ أو أُريه ليلة الإسراء والمعراج، وكلّ ملَكٍ سُمّي في القرآن، ومن هم حولك في يومك — والأسماء المشهورة التي لا تثبت. وكلّ مسألةٍ بمرجعها.</span>
       </p>
       <div class="adhkar-tabs" id="angelTabs"></div>
       <div id="angelList" class="adhkar-list"></div>
+    </div>
+  </section>
+
+  <!-- ===== Will we rise again? — a pointer, not a copy =====
+       The full section lives on golden.html#rise (js/rise.js), with the
+       story of the rise and the fall; this page used to render all of it a
+       second time. Kept here as one line, before the closing, because the
+       owner's point stands: people finish the end of the world and the Day
+       and lose hope, and "is it over for us?" deserves an answer first. -->
+  <section id="rise" class="j-pointer-wrap">
+    <div class="container">
+      <a class="j-pointer" href="golden.html#rise">
+        <span class="j-pointer-ico" aria-hidden="true">🌅</span>
+        <span class="j-pointer-text">
+          <strong><span class="en-only">Will we rise again?</span><span class="ar-only" dir="rtl">هل نعود؟</span></strong>
+          <span class="en-only">What was actually promised to this ummah, from the Quran and the Sunnah — on the Golden Age page.</span>
+          <span class="ar-only" dir="rtl">ما الذي وُعدت به هذه الأمّة حقًّا، من القرآن والسنّة — في صفحة العصر الذهبي.</span>
+        </span>
+        <span class="j-pointer-go" aria-hidden="true"><span class="en-only">→</span><span class="ar-only">←</span></span>
+      </a>
     </div>
   </section>
 
@@ -261,7 +275,6 @@
       <h2><span class="en-only">“And every one of them will come to Him on the Day of Resurrection alone”</span>
         <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;"><span class="q-hafs">﴿وَكُلُّهُمۡ ءَاتِيهِ يَوۡمَ ٱلۡقِيَٰمَةِ فَرۡدًا﴾</span></span></h2>
       <p><span class="en-only">Surah Maryam (19:95)</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">سورة مريم (١٩:٩٥)</span></p>
-      <p style="direction:rtl;font-family:'Amiri',serif;font-size:1.12rem;margin-top:10px;">سورة مريم (١٩:٩٥)</p>
     </div>
   </div>
 
@@ -315,37 +328,29 @@
   </footer>
 
   
-  <script src="js/data.js?v=202612151124"></script>
-  <script src="js/angels.js?v=202612151124"></script>
-  <!-- The signs of the Hour and the end of the world. Loads before
-       judgement.js so the sections render above the fifteen stages,
-       which is the actual order events happen in. -->
-  <script src="js/signs.js?v=202612151124"></script>
-  <script src="js/endmap.js?v=202612151124"></script>
-  <script src="js/judgement.js?v=202612151124"></script>
-  <script src="js/cards.js?v=202612151124"></script>
-  <script src="js/grave.js?v=202612151124"></script>
-  <script src="js/places.js?v=202612151124"></script>
-  <script src="js/treasure.js?v=202612151124"></script>
+  <script src="js/data.js?v=202612151624"></script>
+  <script src="js/angels.js?v=202612151624"></script>
+  <!-- The signs of the Hour (Part 2) and THE_END, the Trumpet scenes that
+       open Part 3. -->
+  <script src="js/signs.js?v=202612151624"></script>
+  <script src="js/endmap.js?v=202612151624"></script>
+  <script src="js/judgement.js?v=202612151624"></script>
+  <script src="js/cards.js?v=202612151624"></script>
+  <script src="js/grave.js?v=202612151624"></script>
+  <script src="js/places.js?v=202612151624"></script>
+  <script src="js/treasure.js?v=202612151624"></script>
   <!-- The closing discussion: standing alone, and what to do about it. Its
        own file because it is prose rather than stage data. -->
-  <script src="js/judgement-closing.js?v=202612151124"></script>
-  <!-- Will we rise again? Shared with golden.html — one file, two pages,
-       and it carries its own renderer so the two cannot drift. -->
-  <script src="js/rise.js?v=202612151124"></script>
-  <script src="js/journey.js?v=202612151124"></script>
+  <script src="js/judgement-closing.js?v=202612151624"></script>
+  <script src="js/journey.js?v=202612151624"></script>
   <script>
-    /* ---------- الرحلة — the journey, phase by phase ----------
-       Same two-layer shape the owner asked for everywhere: the detail with
-       its evidence, then a plain-words box that repeats it in short listed
-       lines. The phase chips filter; "All" shows the whole sequence in
-       order, which is how it is meant to be read the first time. */
-    (function renderJourney() {
-      const host = document.getElementById("journeyBox");
-      const tabs = document.getElementById("journeyTabs");
-      if (!host || typeof JOURNEY === "undefined") return;
-
-      let phase = "all";
+    /* ---------- الرحلة — one journey step, as a card ----------
+       The steps (js/journey.js) no longer have a section of their own: each
+       opens inside the stage it belongs to ("Read it in full"), so the page
+       tells the sequence once. Same two layers as before — the detail with
+       its evidence, then a plain-words box in short listed lines. */
+    (function () {
+      if (typeof JOURNEY === "undefined") return;
 
       function plainBox(st) {
         if (!st.plain) return "";
@@ -382,10 +387,9 @@
           "<p>" + x.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>") + "</p>").join("");
       }
 
-      function card(st, n) {
+      window.jrCardHtml = function (st) {
         return `<article class="jr-card" id="${st.id}">
           <div class="jr-head">
-            <span class="jr-n">${n}</span>
             <span class="jr-ico">${st.icon}</span>
             <div>
               <h3 class="en-only">${st.title}</h3>
@@ -406,45 +410,7 @@
 
           ${plainBox(st)}
         </article>`;
-      }
-
-      function draw() {
-        const list = JOURNEY.filter(s => phase === "all" || s.phase === phase);
-        let html = "";
-        let n = 0;
-        JOURNEY_PHASES.forEach(ph => {
-          const inPh = list.filter(s => s.phase === ph.id);
-          if (!inPh.length) return;
-          html += `<div class="jr-phase">
-            <h3><span class="jr-phase-ico">${ph.icon}</span>
-              <span class="en-only">${ph.en}</span>
-              <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">${ph.ar}</span></h3>
-            <p class="en-only">${ph.leadEn}</p>
-            <p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">${ph.leadAr}</p>
-          </div>`;
-          html += inPh.map(s => card(s, ++n)).join("");
-        });
-        host.innerHTML = html;
-        if (window.applyI18n) window.applyI18n();
-      }
-
-      function drawTabs() {
-        tabs.innerHTML =
-          `<button type="button" class="adhkar-tab${phase === "all" ? " active" : ""}" data-ph="all">
-             <span class="en-only">The whole journey</span><span class="ar-only" dir="rtl">الرحلة كاملة</span></button>` +
-          JOURNEY_PHASES.map(p => `<button type="button" class="adhkar-tab${phase === p.id ? " active" : ""}" data-ph="${p.id}">
-             ${p.icon} <span class="en-only">${p.en}</span><span class="ar-only" dir="rtl">${p.ar}</span></button>`).join("");
-        tabs.querySelectorAll(".adhkar-tab").forEach(b => {
-          b.addEventListener("click", () => {
-            phase = b.getAttribute("data-ph");
-            drawTabs(); draw();
-          });
-        });
-        if (window.applyI18n) window.applyI18n();
-      }
-
-      drawTabs();
-      draw();
+      };
     })();
   </script>
   <script>
@@ -473,7 +439,7 @@
 
     /* ---------- The plain-language box ----------
        The signs section further down already had one (sgPlain), but the
-       fifteen stages, the angels and the closing sections did not — which
+       stages, the angels and the closing sections did not — which
        is the half of this page a reader hits first and the half that is
        hardest: the grave, the intercession, the Scales, the Bridge. This
        is deliberately duplicated rather than shared with sgPlain, because
@@ -518,12 +484,19 @@
       const host = document.getElementById("aloneBox");
       if (!host || typeof JUDGEMENT_CLOSING === "undefined") return;
       const c = JUDGEMENT_CLOSING;
+      /* The old fifteenth stage opens the closing: it is the same subject
+         (you stand alone), and as a numbered stage it sat two screens above
+         this section saying the same thing. jc-alone no longer quotes
+         80:34-37 itself, because this card gives the verse. */
+      const alone = typeof JUDGEMENT_STAGES !== "undefined" &&
+        JUDGEMENT_STAGES.find(x => x.id === "j-alone");
       host.innerHTML = `
         <h2 class="section-title">👤 <span class="en-only">${c.title}</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">${c.titleAr}</span></h2>
         <div class="gc-lead">
           <div class="en-only">${closingParas(c.lead)}</div>
           <div class="gold-body-ar" dir="rtl">${closingParas(c.leadAr)}</div>
         </div>
+        ${alone ? stageHtml(alone, 0) : ""}
         ${c.sections.map(s => `<article class="gc-card" id="${s.id}">
           <div class="gc-card-head">
             <span class="gc-icon">${s.icon}</span>
@@ -574,9 +547,12 @@
       </div>`;
     }
 
-    function stageHtml(s) {
+    /* n is the stage's place in the sequence (1-13), counted where it is
+       shown; 0 shows no number. `more` is the "Read it in full" fold and
+       the "Next" line, built by renderStages() in the last script. */
+    function stageHtml(s, n, more) {
       return `<article class="judge-card" id="${s.id}">
-        <div class="judge-num">${s.order}</div>
+        ${n ? `<div class="judge-num">${n}</div>` : ""}
         <h2 class="judge-title en-only">${s.title}</h2>
         <div class="judge-title-ar" dir="rtl">${s.titleAr}</div>
         <p class="judge-lead en-only">${s.lead}</p>
@@ -588,6 +564,7 @@
             <p class="en-only">${s.note}</p>
             <p dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${s.noteAr}</p>
           </div>` : ""}
+        ${more || ""}
       </article>`;
     }
 
@@ -599,14 +576,9 @@
       setTimeout(() => el.classList.remove("judge-flash"), 1600);
     }
 
-    document.getElementById("judgeNav").innerHTML = JUDGEMENT_STAGES.map(s =>
-      `<button type="button" class="judge-step" onclick="jumpToStage('${s.id}')">
-         <span class="judge-step-num">${s.order}</span>
-         <span class="judge-step-label"><span class="en-only">${s.title.split(" — ")[0]}</span><small dir="rtl">${s.titleAr.split(" — ")[0]}</small></span>
-       </button>`).join("");
-
-    document.getElementById("judgeList").innerHTML = JUDGEMENT_STAGES.map(stageHtml).join("");
-    if (window.applyI18n) setTimeout(window.applyI18n, 0);
+    /* The stage cards and their chips are drawn by renderStages() in the
+       last script block, at DOMContentLoaded: their folds use the card
+       shapes that block defines. */
 
     /* ---------- The angels, rendered on this page too ---------- */
     let angelGroup = "named";
@@ -673,12 +645,11 @@
       renderGrouped("jTreasureBox", typeof TREASURE !== "undefined" ? TREASURE : null, "⛰️");
     if (typeof renderGrouped === "function")
       renderGrouped("jPlacesBox", typeof PLACES !== "undefined" ? PLACES : null, "🗺️");
-    if (typeof iitwRenderRise === "function") iitwRenderRise("riseBox");
   </script>
   <script>
     /* ---------- The signs of the Hour, and the end of the world ----------
-       Rendered above the fifteen stages because that is the order it
-       happens in: the world ends, then the Day begins.
+       Part 2 of the page — after the reader's own death and grave (Part 1),
+       before the Day (Part 3) — because that is the order it happens in.
 
        Every block carries a badge saying what KIND of claim it is, and a
        `notEstablished` block where the popular version has run past the
@@ -903,6 +874,42 @@
         <div class="ar-only" dir="rtl">${sgParas(nk.ar)}</div>
         ${nk.verses.map(sgVerse).join("")}${sgBadge(nk.strength)}</div>`;
 
+      /* The smaller signs come first: they are spread across the centuries
+         before the ten, and many are already behind us. They used to
+         render AFTER the ten cards, which put the past after the end. */
+      if (typeof MINOR_SIGNS !== "undefined") {
+        h += `<div class="tad-surah" style="margin-bottom:22px;">
+          <div class="tad-surah-head">🕰️ <span class="en-only">${MINOR_SIGNS.title}</span>
+            <span class="ar-only" dir="rtl">${MINOR_SIGNS.titleAr}</span></div>
+          <p><span class="en-only">${MINOR_SIGNS.lead}</span>
+            <span class="ar-only" dir="rtl">${MINOR_SIGNS.leadAr}</span></p>
+          ${MINOR_SIGNS.items.map(i => `<div class="tad-word">
+            ${i.h ? `<div class="tad-word-head"><span class="en-only">${i.h}</span>
+              <span class="ar-only" dir="rtl">${i.hAr}</span></div>` : ""}
+            ${i.status ? `<div class="sg-status sg-${i.status}">
+              <span class="en-only">${SG_STATUS[i.status].en}</span>
+              <span class="ar-only" dir="rtl">${SG_STATUS[i.status].ar}</span></div>` : ""}
+            <div class="en-only">${sgParas(i.en)}</div>
+            <div class="ar-only" dir="rtl">${sgParas(i.ar)}</div>
+            ${i.quote ? `<div class="tad-verse-ar" dir="rtl" data-speak>${i.quote}</div>` : ""}
+            ${i.when ? `<div class="sg-when">
+              <div class="sg-when-label">🗓️ <span class="en-only">When — and how we date it</span>
+                <span class="ar-only" dir="rtl">متى — وبأيّ مستند نُؤرّخه</span></div>
+              <div class="en-only">${sgParas(i.when)}</div>
+              <div class="ar-only" dir="rtl">${sgParas(i.whenAr)}</div></div>` : ""}
+            ${i.refAr ? `<div class="tad-ref en-only">${i.ref}</div>
+              <div class="tad-ref ar-only" dir="rtl">${i.refAr}</div>`
+              : `<div class="tad-ref" dir="auto">${i.ref}</div>`}${sgBadge(i.strength)}
+            ${sgPlain(i.plain, i.plainAr)}
+            ${jMore(i.more)}
+            <!-- A minor sign may carry its own "what is NOT established" list.
+                 Only the whole block had one before, and the Mahdi entry needs
+                 its own: the number, the country and the date attached to him
+                 are the parts a reader most needs told apart from the text. -->
+            ${i.notEstablished ? sgNotEstablished(i.notEstablished, i.notEstablishedAr) : ""}</div>`).join("")}
+          ${sgNotEstablished(MINOR_SIGNS.notEstablished, MINOR_SIGNS.notEstablishedAr)}</div>`;
+      }
+
       /* The Prophet's own list of ten, in his wording. */
       h += `<div class="tad-surah" style="margin-bottom:22px;">
         <div class="tad-surah-head">📜 <span class="en-only">The ten, in his own words</span>
@@ -947,7 +954,9 @@
             <div class="en-only">${sgParas(b.en)}</div>
             <div class="ar-only" dir="rtl">${sgParas(b.ar)}</div>
             ${b.quote ? `<div class="tad-verse-ar" dir="rtl" data-speak>${b.quote}</div>` : ""}
-            ${b.ref ? `<div class="tad-ref" dir="auto">${b.ref}</div>` : ""}
+            ${b.refAr ? `<div class="tad-ref en-only">${b.ref}</div>
+              <div class="tad-ref ar-only" dir="rtl">${b.refAr}</div>`
+              : (b.ref ? `<div class="tad-ref" dir="auto">${b.ref}</div>` : "")}
             ${b.strength ? sgBadge(b.strength) : ""}</div>`).join("")}
           ${sgNotEstablished(od.notEstablished, od.notEstablishedAr)}
           ${sgPlain(od.plain, od.plainAr)}</div>`;
@@ -972,91 +981,129 @@
           ${sgBadge(s.strength)}</div>`;
       });
 
-      /* The smaller signs. */
-      if (typeof MINOR_SIGNS !== "undefined") {
-        h += `<div class="tad-surah" style="margin-top:22px;">
-          <div class="tad-surah-head">🕰️ <span class="en-only">${MINOR_SIGNS.title}</span>
-            <span class="ar-only" dir="rtl">${MINOR_SIGNS.titleAr}</span></div>
-          <p><span class="en-only">${MINOR_SIGNS.lead}</span>
-            <span class="ar-only" dir="rtl">${MINOR_SIGNS.leadAr}</span></p>
-          ${MINOR_SIGNS.items.map(i => `<div class="tad-word">
-            ${i.h ? `<div class="tad-word-head"><span class="en-only">${i.h}</span>
-              <span class="ar-only" dir="rtl">${i.hAr}</span></div>` : ""}
-            ${i.status ? `<div class="sg-status sg-${i.status}">
-              <span class="en-only">${SG_STATUS[i.status].en}</span>
-              <span class="ar-only" dir="rtl">${SG_STATUS[i.status].ar}</span></div>` : ""}
-            <div class="en-only">${sgParas(i.en)}</div>
-            <div class="ar-only" dir="rtl">${sgParas(i.ar)}</div>
-            ${i.quote ? `<div class="tad-verse-ar" dir="rtl" data-speak>${i.quote}</div>` : ""}
-            ${i.when ? `<div class="sg-when">
-              <div class="sg-when-label">🗓️ <span class="en-only">When — and how we date it</span>
-                <span class="ar-only" dir="rtl">متى — وبأيّ مستند نُؤرّخه</span></div>
-              <div class="en-only">${sgParas(i.when)}</div>
-              <div class="ar-only" dir="rtl">${sgParas(i.whenAr)}</div></div>` : ""}
-            ${i.refAr ? `<div class="tad-ref en-only">${i.ref}</div>
-              <div class="tad-ref ar-only" dir="rtl">${i.refAr}</div>`
-              : `<div class="tad-ref" dir="auto">${i.ref}</div>`}${sgBadge(i.strength)}
-            ${sgPlain(i.plain, i.plainAr)}
-            ${jMore(i.more)}
-            <!-- A minor sign may carry its own "what is NOT established" list.
-                 Only the whole block had one before, and the Mahdi entry needs
-                 its own: the number, the country and the date attached to him
-                 are the parts a reader most needs told apart from the text. -->
-            ${i.notEstablished ? sgNotEstablished(i.notEstablished, i.notEstablishedAr) : ""}</div>`).join("")}
-          ${sgNotEstablished(MINOR_SIGNS.notEstablished, MINOR_SIGNS.notEstablishedAr)}</div>`;
-      }
-
-      /* The end itself: the blasts, the collapse, the re-creation. */
-      if (typeof THE_END !== "undefined") {
-        h += `<h2 class="section-title" style="margin-top:34px;"><span class="en-only">${THE_END.title}</span>
-          <span class="ar-only" dir="rtl">${THE_END.titleAr}</span></h2>
-          <p class="section-sub"><span class="en-only">${THE_END.lead}</span>
-          <span class="ar-only" dir="rtl">${THE_END.leadAr}</span></p>`;
-        THE_END.stages.forEach(s => {
-          h += `<div class="tad-ayah" style="display:block;">
-            <div class="tad-ayah-head"><span class="en-only">${s.h}</span>
-              <span class="ar-only" dir="rtl">${s.hAr}</span></div>
-            <div class="en-only">${sgParas(s.en)}</div>
-            <div class="ar-only" dir="rtl">${sgParas(s.ar)}</div>
-            ${s.verse ? sgVerse(s.verse) : ""}
-            ${(s.verses || []).map(sgVerse).join("")}
-            ${sgNotEstablished(s.notEstablished, s.notEstablishedAr)}
-            ${sgPlain(s.plain, s.plainAr)}
-            ${sgBadge(s.strength)}
-            ${jMore(s.more)}</div>`;
-        });
-      }
-
       h += `<div class="tad-notice"><span class="en-only">${SIGNS_INTRO.notice}</span>
         <span class="ar-only" dir="rtl">${SIGNS_INTRO.noticeAr}</span></div>`;
 
       box.innerHTML = h;
     }
-    /* ---------- The detail sections ----------
-       Uses the same card shapes as the signs above so the page reads as
-       one voice. Every section carries its references as a list, because
-       several of them rest on more than one narration and a single `ref`
-       line would have hidden that. */
-    function renderJudgementDetail() {
-      const box = document.getElementById("detailBox");
-      if (!box || typeof JUDGEMENT_DETAIL === "undefined") return;
-      const d = JUDGEMENT_DETAIL;
-      let h = `<h2 class="section-title"><span class="en-only">${d.title}</span>
-        <span class="ar-only" dir="rtl">${d.titleAr}</span></h2>
-        <p class="section-sub"><span class="en-only">${d.lead}</span>
-        <span class="ar-only" dir="rtl">${d.leadAr}</span></p>`;
+    /* ---------- The card shapes used inside the stages ----------
+       A question from JUDGEMENT_DETAIL, and a scene from THE_END. Both used
+       to be sections of their own further down the page; they now open
+       inside the stage they belong to. */
+    function jdBlockHtml(s) {
+      return `<div class="tad-ayah" style="display:block;" id="${s.id}">
+        <div class="tad-ayah-head"><span class="en-only">${s.h}</span>
+          <span class="ar-only" dir="rtl">${s.hAr}</span></div>
+        <div class="en-only">${sgParas(s.en)}</div>
+        <div class="ar-only" dir="rtl">${sgParas(s.ar)}</div>
+        <div class="tad-ref" dir="auto">${(s.refs || []).join(" &nbsp;·&nbsp; ")}</div>
+        ${sgPlain(s.plain, s.plainAr)}
+        ${sgBadge(s.strength)}</div>`;
+    }
+    function endSceneHtml(s) {
+      return `<div class="tad-ayah" style="display:block;">
+        <div class="tad-ayah-head"><span class="en-only">${s.h}</span>
+          <span class="ar-only" dir="rtl">${s.hAr}</span></div>
+        <div class="en-only">${sgParas(s.en)}</div>
+        <div class="ar-only" dir="rtl">${sgParas(s.ar)}</div>
+        ${s.verse ? sgVerse(s.verse) : ""}
+        ${(s.verses || []).map(sgVerse).join("")}
+        ${sgNotEstablished(s.notEstablished, s.notEstablishedAr)}
+        ${sgPlain(s.plain, s.plainAr)}
+        ${sgBadge(s.strength)}
+        ${jMore(s.more)}</div>`;
+    }
 
-      d.sections.forEach(s => {
-        h += `<div class="tad-ayah" style="display:block;" id="${s.id}">
-          <div class="tad-ayah-head"><span class="en-only">${s.h}</span>
-            <span class="ar-only" dir="rtl">${s.hAr}</span></div>
-          <div class="en-only">${sgParas(s.en)}</div>
-          <div class="ar-only" dir="rtl">${sgParas(s.ar)}</div>
-          <div class="tad-ref" dir="auto">${(s.refs || []).join(" &nbsp;·&nbsp; ")}</div>
-          ${sgPlain(s.plain, s.plainAr)}
-          ${sgBadge(s.strength)}</div>`;
+    /* ===== The stages: one sequence, told once =====
+       Part 1 (you) holds stages 1-2 and Part 3 (the Day) holds 3-13; Part 2
+       (the world) sits between them in the HTML, because that is when it
+       happens. j-alone is not in the sequence: it opens the closing.
+
+       Under each stage, "Read it in full" holds what belongs to it and
+       nothing the page says anywhere else. Before adding an item here, check
+       the stage card above it and the sections around it do not already
+       say it — that repetition is what the owner asked to be removed. */
+    const STAGE_MORE = {
+      "j-death":     ["j-soul-taken", "j-ascent", "j-washing"],
+      "j-trumpet":   ["THE_END"],
+      "j-standing":  ["j-sun-sweat", "jd-length"],
+      "j-questions": ["jd-first"],
+      "j-rights":    ["j-najwa"],
+      "j-scales":    ["j-books-scales"],
+      "j-bridge":    ["j-hawd", "j-sirat", "j-qantarah", "jd-out", "jd-last-man"],
+      "j-gates":     ["j-paradise-entry", "j-jannah-life", "j-jannah-greatest"]
+    };
+    const PART_ONE = 2;   /* stages 1-2 are Part 1 */
+
+    function moreItems(id) {
+      const out = [];
+      (STAGE_MORE[id] || []).forEach(k => {
+        if (k === "THE_END") {
+          if (typeof THE_END !== "undefined")
+            THE_END.stages.forEach(s => out.push({ t: s.h, tAr: s.hAr, html: endSceneHtml(s) }));
+        } else if (k.indexOf("jd-") === 0) {
+          const q = typeof JUDGEMENT_DETAIL !== "undefined" && JUDGEMENT_DETAIL.sections.find(x => x.id === k);
+          if (q) out.push({ t: q.h, tAr: q.hAr, html: jdBlockHtml(q) });
+        } else {
+          const st = typeof JOURNEY !== "undefined" && JOURNEY.find(x => x.id === k);
+          if (st && window.jrCardHtml) out.push({ t: st.title, tAr: st.titleAr, html: window.jrCardHtml(st) });
+        }
       });
-      box.innerHTML = h;
+      return out;
+    }
+
+    /* The summary names what is inside, so a reader can see it is worth
+       opening — a closed box that only says "more" gets skipped. */
+    function moreHtml(id) {
+      const items = moreItems(id);
+      if (!items.length) return "";
+      const short = t => String(t).split(" — ")[0];
+      return `<details class="judge-more">
+        <summary>
+          <span class="jm-label"><span class="en-only">📖 Read it in full</span><span class="ar-only" dir="rtl">📖 اقرأه كاملًا</span></span>
+          <span class="jm-list en-only">${items.map(i => short(i.t)).join(" · ")}</span>
+          <span class="jm-list ar-only" dir="rtl">${items.map(i => short(i.tAr)).join(" · ")}</span>
+        </summary>
+        <div class="jm-body">${items.map(i => i.html).join("")}</div>
+      </details>`;
+    }
+
+    function nextHtml(nx) {
+      if (!nx) return "";
+      return `<a class="judge-next" href="#${nx.href}"><span class="en-only">Next: ${nx.en}</span>` +
+        `<span class="ar-only" dir="rtl">التالي: ${nx.ar}</span> <span aria-hidden="true">↓</span></a>`;
+    }
+
+    function renderStages() {
+      const listA = document.getElementById("judgeListA");
+      const listB = document.getElementById("judgeListB");
+      const nav = document.getElementById("judgeNav");
+      if (!listA || !listB || typeof JUDGEMENT_STAGES === "undefined") return;
+      const seq = JUDGEMENT_STAGES.filter(s => s.id !== "j-alone");
+      const short = t => String(t).split(" — ")[0];
+
+      function nextOf(i) {
+        if (i === PART_ONE - 1)
+          return { href: "grave", en: "the grave, in full", ar: "القبر كاملًا" };
+        if (i === seq.length - 1)
+          return { href: "angels", en: "the angels", ar: "الملائكة" };
+        const s = seq[i + 1];
+        return { href: s.id, en: (i + 2) + " · " + short(s.title), ar: (i + 2) + " · " + short(s.titleAr) };
+      }
+      const card = (s, i) => stageHtml(s, i + 1, moreHtml(s.id) + nextHtml(nextOf(i)));
+      listA.innerHTML = seq.slice(0, PART_ONE).map((s, i) => card(s, i)).join("");
+      listB.innerHTML = seq.slice(PART_ONE).map((s, i) => card(s, i + PART_ONE)).join("");
+
+      const chip = (s, i) => `<button type="button" class="judge-step" onclick="jumpToStage('${s.id}')">
+         <span class="judge-step-num">${i + 1}</span>
+         <span class="judge-step-label"><span class="en-only">${short(s.title)}</span><small dir="rtl">${short(s.titleAr)}</small></span>
+       </button>`;
+      const world = `<button type="button" class="judge-step judge-step-world" onclick="jumpToStage('endmap')">
+         <span class="judge-step-num" aria-hidden="true">🌍</span>
+         <span class="judge-step-label"><span class="en-only">Meanwhile: the world ends</span><small dir="rtl">وفي أثناء ذلك: نهاية الدنيا</small></span>
+       </button>`;
+      if (nav) nav.innerHTML = seq.slice(0, PART_ONE).map(chip).join("") + world +
+        seq.slice(PART_ONE).map((s, i) => chip(s, i + PART_ONE)).join("");
     }
 
     /* applyI18n MUST run after these. Both build their markup at
@@ -1065,19 +1112,19 @@
        ("Sahih al-Bukhari 3439" instead of "صحيح البخاري ٣٤٣٩"), because
        i18n.js never saw the nodes. */
     document.addEventListener("DOMContentLoaded", function () {
+      renderStages();
       renderEndMap();
-    renderSigns();
-      renderJudgementDetail();
+      renderSigns();
       if (window.applyI18n) window.applyI18n();
     });
   </script>
 
-  <script src="js/wordlens.js?v=202612151124"></script>
+  <script src="js/wordlens.js?v=202612151624"></script>
 
-  <script src="js/resume.js?v=202612151124"></script>
-  <script src="js/main.js?v=202612151124"></script>
-  <script src="js/reading.js?v=202612151124"></script>
-  <script src="js/nav.js?v=202612151124"></script>
-  <script src="js/i18n.js?v=202612151124"></script>
+  <script src="js/resume.js?v=202612151624"></script>
+  <script src="js/main.js?v=202612151624"></script>
+  <script src="js/reading.js?v=202612151624"></script>
+  <script src="js/nav.js?v=202612151624"></script>
+  <script src="js/i18n.js?v=202612151624"></script>
 </body>
 </html>

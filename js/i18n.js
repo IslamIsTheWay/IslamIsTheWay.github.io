@@ -65,13 +65,13 @@ const AR = {
   "Complete Sahih al-Bukhari and Sahih Muslim — 15,000+ hadith in Arabic and English, plus 43 chosen ones. Every grading names the scholar behind it.":
     "صحيح البخاري وصحيح مسلم كاملين — أكثر من 15,000 حديث بالعربية والإنجليزية، ومعها ثلاثة وأربعون حديثًا مختارًا. وكل درجةٍ مذكورٌ معها اسم من صحّحها.",
   "The Sunnah in Daily Life": "السنة في الحياة اليومية",
-  "199 practices of the Prophet ﷺ across 18 areas of the day — sleeping, eating, washing, travelling, entering the mosque — each with its source.":
-    "مئة وتسعٌ وتسعون سنة من هدي النبي ﷺ في ثمانية عشر بابًا من أبواب اليوم — النوم والطعام والطهارة والسفر ودخول المسجد — كلٌّ منها بمرجعها.",
+  "196 practices of the Prophet ﷺ across 18 areas of the day — sleeping, eating, washing, travelling, entering the mosque — each with its source.":
+    "مئة وستٌّ وتسعون سنة من هدي النبي ﷺ في ثمانية عشر بابًا من أبواب اليوم — النوم والطعام والطهارة والسفر ودخول المسجد — كلٌّ منها بمرجعها.",
   "Stories of the Prophet ﷺ": "قصص النبي ﷺ",
   "52 moments from his life, every one located in Sahih al-Bukhari or Sahih Muslim before it was written, with the classical words explained.":
     "اثنان وخمسون موقفًا من حياته ﷺ، كلُّ واحد وُجد في صحيح البخاري أو صحيح مسلم قبل كتابته، مع شرح الألفاظ القديمة الواردة فيه.",
-  "15 stages in the order they happen — from the moment of death to the gates — with 64 referenced points and 54 passages of the Quran.":
-    "خمس عشرة مرحلة بترتيب وقوعها — من لحظة الموت إلى الأبواب — مع أربعٍ وستين مسألة موثّقة، وأربعةٍ وخمسين موضعًا من القرآن الكريم.",
+  "13 stages in three parts, in the order they happen — your death and the grave, how the world ends, and the Day from the Trumpet to the gates. Every point carries its verse or hadith.":
+    "ثلاث عشرة مرحلةً في ثلاثة أجزاء، بترتيب وقوعها — موتُك وقبرُك، ثمّ كيف تنتهي الدنيا، ثمّ اليوم من النفخ في الصور إلى الأبواب. ومع كلّ مسألةٍ آيتُها أو حديثُها.",
   "The 29 Prophets named in the Quran, from Adam to Muhammad ﷺ — every one of them with a full life and the message he was sent with.":
     "الأنبياء التسعة والعشرون المذكورون في القرآن، من آدم إلى محمد ﷺ — لكل واحدٍ منهم سيرةٌ كاملة ورسالةٌ بُعث بها.",
   "Companions (Sahaba)": "الصحابة رضي الله عنهم",
@@ -275,8 +275,8 @@ const AR = {
   "57 stories, every one found in the text of Sahih al-Bukhari or Sahih Muslim before it was written here — none from memory. The classical Arabic words in each story are explained in plain modern Arabic and English, and the eight stories about the Dajjal are linked together as one series, each with its own plain-words box.":
     "سبعٌ وخمسون قصة، كلُّ واحدة وُجدت في نص صحيح البخاري أو صحيح مسلم قبل كتابتها هنا، وليس فيها شيء من الذاكرة. والألفاظ العربية القديمة في كل قصة مشروحة بالعربية المعاصرة وبالإنجليزية، وقصص الدجّال الثماني مرتبطٌ بعضها ببعض كسلسلة واحدة، ومع كلِّ واحدةٍ منها صندوقُ «بكلماتٍ بسيطة».",
   "Read the Stories": "اقرأ القصص",
-  "Fifteen stages in the order they happen: death and the soul, the grave and its questions, the Trumpet, the standing, the seven under the shade, the settling of what people owe each other, the Records, the Scales, the Bridge, and the gates. 64 referenced points and 54 passages of the Quran.":
-    "خمس عشرة مرحلة بترتيب وقوعها: الموت والروح، والقبر وسؤاله، والنفخ في الصور، والموقف، والسبعة الذين يُظلّهم الله، والقصاص بين الناس، والصحف، والموازين، والصراط، والأبواب. أربعٌ وستون مسألة موثّقة، وأربعةٌ وخمسون موضعًا من القرآن.",
+  "Thirteen stages in three parts, in the order they happen: death and the soul, the grave and its questions; then how the world itself ends, sign by sign; then the Day — the Trumpet, the standing, the seven under the shade, the settling of what people owe each other, the Records, the Scales, the Bridge, and the gates.":
+    "ثلاث عشرة مرحلةً في ثلاثة أجزاء بترتيب وقوعها: الموت والروح، والقبر وسؤاله؛ ثمّ كيف تنتهي الدنيا نفسُها، علامةً علامة؛ ثمّ اليوم — النفخ في الصور، والموقف، والسبعة الذين يُظلّهم الله، والقصاص بين الناس، والصحف، والموازين، والصراط، والأبواب.",
   "See the Stages": "اطّلع على المراحل",
   "The mountain of gold": "جبلُ الذهب",
   "What the Prophet ﷺ said about the Euphrates uncovering a mountain of gold; where it could be — the river itself, or the melting ice of the North; why the whole world would fight over it even knowing the hadith; and what we are told to do. The hadith is marked as certain, and every reading is marked as a reading.":
@@ -325,7 +325,7 @@ const AR = {
   "Search the stories — mercy, forgiveness, children, anger…": "ابحث: الرحمة، العفو، الأطفال، الغضب…",
   "Ask anything — e.g. what did the Prophet ﷺ do before sleeping?": "اسأل عن أيّ شيء — مثل: ماذا كان يفعل النبي ﷺ قبل النوم؟",
   "Paste the text here…": "الصق النص هنا…",
-  "199 Sunnah Practices": "مئة وتسعٌ وتسعون سنة",
+  "196 Sunnah Practices": "مئة وستٌّ وتسعون سنة",
   "How the Prophet ﷺ actually lived, across 18 areas of ordinary life — waking, wudu, prayer, food, dress, the mosque, travel, Friday, illness, hardship and the treatment of family, neighbours and animals. Ask a question in Arabic or English and the right practice is found for you.":
     "كيف عاش النبي ﷺ فعلاً، في ثمانية عشر بابًا من أبواب الحياة اليومية — الاستيقاظ والوضوء والصلاة والطعام واللباس والمسجد والسفر والجمعة والمرض والشدّة، ومعاملة الأهل والجيران والحيوان. اسأل بالعربية أو الإنجليزية ويُعرض لك ما يناسبك.",
   "Browse the Sunnah": "تصفّح السنن",
@@ -359,8 +359,8 @@ const AR = {
   "52 moments from the life of the Prophet ﷺ. Each was located in the text of Sahih al-Bukhari or Sahih Muslim before it was written here, and each carries the Arabic he spoke, the reference, the grading, and what the situation teaches — in both languages.":
     "اثنان وخمسون موقفًا من حياة النبي ﷺ. كلُّ موقف وُجد في نص صحيح البخاري أو صحيح مسلم قبل كتابته هنا، ومعه لفظه العربي ومرجعه ودرجته وما يُستفاد منه — باللغتين.",
   "What does the Day of Judgement page cover?": "ماذا تتناول صفحة يوم القيامة؟",
-  "Fifteen stages in the order they occur, from death to the gates, built on 54 passages of the Quran and hadith from the two Sahihs. Where a widely repeated detail sits outside them — the names of the angels of the grave, for instance — the page states that plainly instead of presenting it as settled.":
-    "خمس عشرة مرحلة بترتيب وقوعها، من الموت إلى الأبواب، مبنيّة على أربعةٍ وخمسين موضعًا من القرآن وأحاديث الصحيحين. وما اشتُهر من التفاصيل وهو خارجهما — كأسماء ملَكَي القبر مثلاً — تُصرّح الصفحة بذلك ولا تُقدّمه على أنه مقطوعٌ به.",
+  "Thirteen stages in three parts, in the order they happen — your death and the grave, how the world ends, and the Day from the Trumpet to the gates — built on the Quran and hadith from the two Sahihs. Where a widely repeated detail sits outside them — the names of the angels of the grave, for instance — the page states that plainly instead of presenting it as settled.":
+    "ثلاث عشرة مرحلةً في ثلاثة أجزاء بترتيب وقوعها — موتُك وقبرُك، ثمّ كيف تنتهي الدنيا، ثمّ اليوم من النفخ في الصور إلى الأبواب — مبنيّةٌ على القرآن وأحاديث الصحيحين. وما اشتُهر من التفاصيل وهو خارجهما — كأسماء ملَكَي القبر مثلاً — تُصرّح الصفحة بذلك ولا تُقدّمه على أنه مقطوعٌ به.",
   "How do I find something for my own situation?": "كيف أجد ما يناسب حالي؟",
   "On the Guidance page, describe what you are going through by typing or speaking, in Arabic or English. The site searches the Quranic themes, the Sunnah, the worship steps, the full Bukhari and Muslim collections, and the lives of the Prophets and Companions, and shows what relates to it with full references. It is not a fatwa — read each verse in its full surah and consult a qualified scholar.":
     "في صفحة التوجيه، اكتب ما تمرّ به أو قله بصوتك، بالعربية أو الإنجليزية. يبحث الموقع في المعاني القرآنية والسنن وخطوات العبادة وصحيحَي البخاري ومسلم كاملين وسِيَر الأنبياء والصحابة، ويعرض لك ما يتعلق بحالك مع مراجعه كاملة. وهذا ليس فتوى — اقرأ كل آية في سورتها كاملة وارجع إلى أهل العلم.",

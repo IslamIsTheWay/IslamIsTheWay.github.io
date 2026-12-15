@@ -8627,3 +8627,86 @@ it reads too close to islamway.com (طريق الإسلام).
   bar it did, up to 1280px wide); English is set tighter between 1101 and
   1279px. Measured fitting at every width 1101-1920, both languages, all
   four text sizes.
+
+# PART 51 — Everything in reading order, told once; and a full visitor record in Supabase
+
+The owner's request (15 December 2026), in short: the information on every
+page in the right place and the right order — "from 0 to 100, not 1, then 5,
+then 2" — nothing told twice, the explanation where a reader looks FIRST
+(not at the bottom, "where the phone number is"), and pages that make a
+reader want to keep reading instead of skipping. And, separately: connect
+Supabase so that everything visitors do is captured and can be analysed.
+
+## Supabase: what visitors do (15 December 2026, commit 8dfbb1e0)
+
+* Project: the owner's one Supabase project, "darak". Everything of ours is
+  named `lbq_` ("live by the quran"); nothing of Darak's is touched.
+* `supabase/analytics.sql` made it and explains every column. js/main.js
+  (the long comment above `const IITW_CLOUD`) sends the rows: view, jump,
+  section, open, click, choose, link, out, search, count, time, error.
+* **Reading it:** Supabase → Table Editor → schema **lbq_reports** → days,
+  pages, what_is_opened, searches, sources, devices, places, latest, errors,
+  size. The website's key cannot reach that schema at all.
+* Only the **publishable** key is in the site. The database lets it ADD rows
+  to lbq_events and nothing else (tested: insert 201; read, change, delete
+  and the reports all refused). Never put the service_role key anywhere.
+* **Not counted:** robots, test browsers, copies of the site opened anywhere
+  but livebythequran.com, and any device where a staff member is signed in
+  (iitwMayCount) — so the owner's own visits while signed in do not appear.
+* **To check it works:** open any page with `?lbq-test=1`. That tab's rows
+  are marked test = true, and every report leaves them out.
+* **Size:** the free plan holds 500 MB for the whole project;
+  `lbq_reports.size` shows how much this record uses.
+
+## The Quran page: what Tadabbur is, first (commit 8dfbb1e0)
+
+What the Tadabbur button does was explained at the BOTTOM of quran.html, and
+a reader looking for a surah never gets there. It now opens the page
+(section `.tad-top`, js/quran.js `renderTadabburIntro`), above the surahs.
+
+## The Judgement page: one sequence, told once
+
+**Before:** the same hadiths were told two and three times. Fifteen stage
+cards; then a fifteen-step "journey" retelling them; then a Q&A retelling
+both (the bankrupt man 74% the same words, the first to knock 65%); then
+"the end itself" telling the Trumpet a third time. The signs of the end came
+AFTER a section that had already started at the Trumpet, and "Will we rise
+again?" sat between the angels and the closing.
+
+**Now three parts, in the order they happen** (judgement.html, page-toc):
+
+1. **You** (#part-you) — stage 1, death; stage 2, the grave; then the grave
+   in full (#grave).
+2. **The world** (#part-world) — the map of the end (#endmap); the signs
+   (#signs): the smaller signs first, then the ten in his own words, then
+   "which comes first and which comes last", then the eight numbered cards;
+   the mountain of gold (#treasure); the three places (#places).
+3. **The Day** (#part-day, in #the-day) — stages 3 to 13, the Trumpet to the
+   gates. Then the angels; a one-line pointer to golden.html#rise (#rise);
+   and the closing, which now OPENS with the unnumbered card "Even your
+   mother will want her right" (j-alone) — the verse 80:34-37 is given there
+   once, and the closing's paraphrase of it was removed.
+
+* Every journey step, every Q&A answer and every scene of the end now sits
+  INSIDE the stage it belongs to, in a "📖 Read it in full" fold
+  (judgement.html script 3, `STAGE_MORE`). What only retold a stage was
+  DELETED, not hidden; the header notes of js/journey.js and js/signs.js
+  ("WHERE IT SHOWS") list what went where. The stage j-angels went (it was a
+  summary of the angels section); its one new point, "a driver and a
+  witness" (50:21), moved into j-questions.
+* `tools/functest.py` judgement_stages_and_journey fails if anything is
+  shown twice, if a step, answer or scene is not inside a fold, if the
+  stages are not numbered 1-13 in order, or if the sections leave this order.
+* **Old links still land:** #journey and #detail are aliases (`span.j-alias`)
+  at Part 1 and Part 3; #rise is the pointer. js/main.js now OPENS a closed
+  fold when a #link points inside it (`reveal()` in the long-page lander).
+* The home page, i18n.js and build-recent.py no longer say "15 stages … 64
+  referenced points … 54 passages". Those numbers were typed by hand and
+  could not be reproduced (check-counts.sh line 11 records the last time
+  one drifted); the texts now describe the three parts instead.
+* On a phone the "On this page" bar no longer sticks to the top: with nine
+  chips it covered a third of an iPhone screen, over the text being read.
+* **Trap:** in a test, read text with `textContent`, not `innerText`. This
+  page lets the browser skip laying out off-screen sections, and innerText
+  of a section not yet laid out is EMPTY — a "does not contain" check then
+  passes without reading anything.

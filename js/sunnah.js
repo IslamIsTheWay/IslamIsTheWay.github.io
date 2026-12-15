@@ -647,16 +647,6 @@ const SUNNAH = [
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
     keys: ["ruqyah","healing","sick","pain","fatihah","cure","الرقية","الشفاء","المرض","الألم","الفاتحة"]
   },
-  {
-    cat: "health",
-    title: "Illness wipes away sins",
-    titleAr: "المرض يكفّر الخطايا",
-    detail: "The Prophet ﷺ said that no Muslim is afflicted by harm, illness or even the prick of a thorn without Allah wiping away his sins by it — teaching patience and hope in trial.",
-    detailAr: "قال النبي ﷺ ما يصيب المسلم من نصب ولا وصب ولا هم ولا حزن ولا أذى، حتى الشوكة يُشاكها، إلا كفّر الله بها من خطاياه — تعليماً للصبر والرجاء.",
-    ref: "Sahih al-Bukhari, Hadith 5641; Sahih Muslim, Hadith 2573",
-    strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
-    keys: ["illness","sickness","sins","patience","reward","suffering","المرض","الخطايا","الصبر","الأجر","الألم"]
-  },
 
   /* ================= MERCY TO ANIMALS ================= */
   {
@@ -1374,7 +1364,8 @@ const SUNNAH = [
     detailAr: "قال النبي ﷺ: ما يصيب المسلم من نصب ولا وصب ولا هم ولا حزن ولا أذى، حتى الشوكة يُشاكها، إلا كفّر الله بها من خطاياه. فلا يذهب التعب سُدى.",
     ref: "Sahih al-Bukhari, Hadith 5641; Sahih Muslim, Hadith 2573",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
-    keys: ["hardship","tired","exhausted","grief","reward","trial","suffering","التعب","النصب","الحزن","الأجر","الابتلاء","الهم"]
+    keys: ["hardship","tired","exhausted","grief","reward","trial","suffering","illness","sickness","sins","patience","pain",
+           "التعب","النصب","الحزن","الأجر","الابتلاء","الهم","المرض","الخطايا","الصبر","الألم"]
   },
   {
     cat: "hardship",
@@ -1653,17 +1644,6 @@ const SUNNAH = [
     keys: ["dog","vessel","wash","seven","najis","impure","كلب","إناء","غسل","سبعًا","نجاسة","الطهارة"]
   },
   {
-    cat: "purity",
-    title: "Do not urinate into still water and then wash in it",
-    titleAr: "النهي عن البول في الماء الراكد",
-    detail: "The Prophet ﷺ forbade any of you to urinate into standing water that does not flow, and then to wash himself in it.",
-    detailAr: "نهى النبي ﷺ أن يبول أحدكم في الماء الدائم الذي لا يجري ثم يغتسل فيه.",
-    arabic: "لَا يَبُولَنَّ أَحَدُكُمْ فِي الْمَاءِ الدَّائِمِ الَّذِي لَا يَجْرِي، ثُمَّ يَغْتَسِلُ فِيهِ",
-    ref: "Sahih al-Bukhari, Book of Wudu, Hadith 239",
-    strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
-    keys: ["water","clean","pollute","urine","still water","hygiene","الماء","الراكد","الدائم","البول","النظافة","التلوث"]
-  },
-  {
     cat: "prayer",
     title: "If you become drowsy in prayer, go and sleep",
     titleAr: "إذا نعستَ في الصلاة فنَمْ",
@@ -1831,13 +1811,14 @@ const SUNNAH = [
   {
     cat: "manners",
     title: "Feed the hungry, visit the sick, free the captive",
-    titleAr: "أطعموا الجائع وعودوا المريض وفكُّوا العاني",
-    detail: "The Prophet ﷺ gave three instructions together: feed the hungry, visit the sick, and set free the one held captive.",
-    detailAr: "أمر النبي ﷺ بثلاثٍ مجتمعة: أطعِموا الجائع، وعودوا المريض، وفُكُّوا العاني — أي الأسير.",
+    titleAr: "أطعموا الجائع، وعودوا المريض، وفكّوا العاني",
+    detail: "Abu Musa al-Ash'ari رضي الله عنه reported the Prophet ﷺ saying: feed the hungry, visit the sick, and set free the captive. Three commands in one breath, and all three are about someone whose need you can see.",
+    detailAr: "عن أبي موسى الأشعري رضي الله عنه قال: قال رسول الله ﷺ: «أطعموا الجائع، وعودوا المريض، وفُكّوا العاني». ثلاثة أوامر في نفَسٍ واحد، وكلّها فيمن ترى حاجته بعينك.",
     arabic: "أَطْعِمُوا الْجَائِعَ، وَعُودُوا الْمَرِيضَ، وَفُكُّوا الْعَانِيَ",
-    ref: "Sahih al-Bukhari, Book of Food, Hadith 5373",
+    ref: "Sahih al-Bukhari, Book of Food, Hadith 5373, and Book of Patients, Hadith 5649",
+    refAr: "صحيح البخاري، كتاب الأطعمة، حديث ٥٣٧٣، وكتاب المرضى، حديث ٥٦٤٩",
     strength: "Sahih — Narrated by al-Bukhari",
-    keys: ["hungry","feed","sick","visit","captive","prisoner","charity","help","جائع","إطعام","المريض","العيادة","الأسير","العاني","الإحسان"]
+    keys: ["sick","illness","visit","hungry","feed","captive","prisoner","charity","help","المريض","العيادة","الجائع","الإطعام","إطعام","جائع","الأسير","العاني","الإحسان"]
   },
   {
     cat: "quran",
@@ -1912,19 +1893,8 @@ const SUNNAH = [
     keys: ["dress","clothes","shoes","sandals","right","right side","hair","comb","grooming","wudu","اللباس","النعل","التيمن","اليمين","الترجل","الشعر","الوضوء"]
   },
   {
-    cat: "health",
-    title: "Feed the hungry, visit the sick, free the captive",
-    titleAr: "أطعموا الجائع، وعودوا المريض، وفكّوا العاني",
-    detail: "Abu Musa al-Ash'ari رضي الله عنه reported the Prophet ﷺ saying: feed the hungry, visit the sick, and set free the captive. Three commands in one breath, and all three are about someone whose need you can see.",
-    detailAr: "عن أبي موسى الأشعري رضي الله عنه قال: قال رسول الله ﷺ: «أطعموا الجائع، وعودوا المريض، وفُكّوا العاني». ثلاثة أوامر في نفَسٍ واحد، وكلّها فيمن ترى حاجته بعينك.",
-    arabic: "أَطْعِمُوا الْجَائِعَ، وَعُودُوا الْمَرِيضَ، وَفُكُّوا الْعَانِيَ",
-    ref: "Sahih al-Bukhari, Book of Patients, Hadith 5649",
-    strength: "Sahih — Narrated by al-Bukhari",
-    keys: ["sick","illness","visit","hungry","feed","captive","prisoner","charity","المريض","العيادة","الجائع","الإطعام","الأسير","العاني"]
-  },
-  {
     cat: "manners",
-    title: "The six things owed to another Muslim",
+    title: "The seven he commanded: what you owe another Muslim",
     titleAr: "ما يجب للمسلم على أخيه",
     detail: "Al-Bara' ibn Azib رضي الله عنه said the Prophet ﷺ ordered them with seven and forbade them seven. Among what he ordered: visiting the sick, following the funeral, answering the one who invites you, helping the wronged, fulfilling the oath, returning the greeting, and answering the one who sneezes. Every one of them is a small act that only exists because someone else is there.",
     detailAr: "عن البراء بن عازب رضي الله عنه قال: أمرنا النبي ﷺ بسبع ونهانا عن سبع. فممّا أمر به: عيادة المريض، واتّباع الجنائز، وإجابة الداعي، ونصر المظلوم، وإبرار القسم، وردّ السلام، وتشميت العاطس. وكلّها أعمالٌ صغيرة لا توجد إلا لأنّ ثمّ إنسانًا آخر.",
@@ -2029,8 +1999,8 @@ const SUNNAH = [
     arabic: "لَا يَبُولَنَّ أَحَدُكُمْ فِي الْمَاءِ الدَّائِمِ الَّذِي لَا يَجْرِي ثُمَّ يَغْتَسِلُ فِيهِ",
     ref: "Sahih al-Bukhari, Hadith 239 (this wording); Sahih Muslim, Hadith 281 and 282", refAr: "صحيح البخاري، حديث ٢٣٩ (بهذا اللفظ)؛ صحيح مسلم، حديث ٢٨١ و٢٨٢",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
-    keys: ["water","clean","pollution","public","purity","hygiene","river","well",
-           "الماء","الراكد","الطهارة","النظافة","التلويث"]
+    keys: ["water","clean","pollution","pollute","urine","still water","public","purity","hygiene","river","well",
+           "الماء","الراكد","الدائم","البول","الطهارة","النظافة","التلويث","التلوث"]
   },
   {
     cat: "fasting",

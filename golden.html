@@ -18,7 +18,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612151124" />
+  <link rel="stylesheet" href="css/style.css?v=202612151624" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <!-- Installable as an app (PWA). The service worker is network-first and
        cannot cause a stale page — see the note at the top of sw.js. -->
@@ -94,12 +94,13 @@
         <a href="#timeline"><span class="en-only">Timeline</span><span class="ar-only" dir="rtl">التسلسل الزمنيّ</span></a>
         <a href="#why"><span class="en-only">Why it happened</span><span class="ar-only" dir="rtl">لماذا حدث</span></a>
         <a href="#figures"><span class="en-only">Who built it</span><span class="ar-only" dir="rtl">من بناه</span></a>
-        <a href="#taken"><span class="en-only">What was taken</span><span class="ar-only" dir="rtl">ما أُخذ منه</span></a>
         <a href="#lives"><span class="en-only">Their lives</span><span class="ar-only" dir="rtl">سِيَرهم</span></a>
+        <a href="#taken"><span class="en-only">What was taken</span><span class="ar-only" dir="rtl">ما أُخذ منه</span></a>
         <a href="#women"><span class="en-only">The women</span><span class="ar-only" dir="rtl">النساء</span></a>
         <a href="#mirror"><span class="en-only">Before you are dazzled</span><span class="ar-only" dir="rtl">قبل أن تنبهر</span></a>
         <a href="#closing"><span class="en-only">Why we fell</span><span class="ar-only" dir="rtl">لماذا سقطنا</span></a>
         <a href="#rise"><span class="en-only">Will we rise again?</span><span class="ar-only" dir="rtl">هل نعود؟</span></a>
+        <a href="#closing-end"><span class="en-only">So what do we do now?</span><span class="ar-only" dir="rtl">فماذا نفعل الآن؟</span></a>
       </nav>
 
       <div id="overviewBox"></div>
@@ -151,6 +152,7 @@
     </div>
   </section>
 
+  <!-- ===== Full lives — same shape as the prophets' full lives ===== -->
   <section id="lives">
     <div class="container">
       <div id="livesBox"></div>
@@ -164,12 +166,6 @@
     </div>
   </section>
 
-  <!-- ===== The closing discussion =====
-       Why we fell, what is pulling people down now, and how a person
-       actually turns around. Written to be honest without contempt: the
-       reader is far more likely to be a young Muslim who already feels
-       behind than someone who needs telling off. -->
-  <!-- ===== Full lives — same shape as the prophets' full lives ===== -->
   <!-- ===== How women were treated, with dates on both sides ===== -->
   <section class="pattern-bg" id="women">
     <div class="container">
@@ -184,6 +180,11 @@
     </div>
   </section>
 
+  <!-- ===== The closing discussion =====
+       Why we fell, what is pulling people down now, and how a person
+       actually turns around. Written to be honest without contempt: the
+       reader is far more likely to be a young Muslim who already feels
+       behind than someone who needs telling off. -->
   <section id="closing">
     <div class="container">
       <div id="closingBox"></div>
@@ -194,8 +195,8 @@
        AFTER the closing on this page, because the closing is about why we
        fell — so the honest order here is: here is what we built, here is
        how we lost it, and here is what was actually promised about coming
-       back. On judgement.html the same section sits earlier, before the
-       final "standing alone", because that page reaches despair sooner. -->
+       back. This is the section's only home: judgement.html points here in
+       one line (December 2026), so the promise is told once. -->
   <section class="pattern-bg" id="rise">
     <div class="container">
       <div id="riseBox"></div>
@@ -265,18 +266,18 @@
        translations from it, and without it every "Surah Al-Baqarah (2:170)"
        on this page renders half in Arabic and half in English. Every other
        content page already loads it, so it is almost always cached. -->
-  <script src="js/data.js?v=202612151124"></script>
-  <script src="js/golden.js?v=202612151124"></script>
+  <script src="js/data.js?v=202612151624"></script>
+  <script src="js/golden.js?v=202612151624"></script>
   <!-- The closing discussion. Its own file because it is long, and because
        it is prose rather than the data the rest of the page is built from. -->
   <!-- Full lives of the figures, and the women comparison. -->
-  <script src="js/golden-lives.js?v=202612151124"></script>
+  <script src="js/golden-lives.js?v=202612151624"></script>
   <!-- Before you are dazzled: both sides, honestly. -->
-  <script src="js/golden-mirror.js?v=202612151124"></script>
-  <script src="js/golden-closing.js?v=202612151124"></script>
+  <script src="js/golden-mirror.js?v=202612151624"></script>
+  <script src="js/golden-closing.js?v=202612151624"></script>
   <!-- Will we rise again? Shared with judgement.html — one file, two pages,
        and it carries its own renderer so the two cannot drift. -->
-  <script src="js/rise.js?v=202612151124"></script>
+  <script src="js/rise.js?v=202612151624"></script>
   <script>
     // Blank lines in the written text become real paragraphs, the same way
     // the stories page does it.
@@ -403,6 +404,36 @@
     }
 
     /* ---------- The figures ---------- */
+    /* "In plain words" is meant to say a card's point in ordinary words. On
+       many cards it had become the headline again, reworded — the same fact
+       twice, a few lines apart (az-Zahrawi's two hundred instruments, Taqi
+       ad-Din's steam spit, al-Idrisi's map, Ibn Battuta's 117,000 km). A
+       plain line whose words are mostly the headline's (60% or more, and not
+       much longer than it) is not printed — decided language by language. One
+       that explains stays: al-Kindi counting letters, the dot in 3.5, light
+       entering the eye. */
+    function restates(head, plain) {
+      const w = t => String(t || "").replace(/<[^>]*>/g, " ").toLowerCase()
+        .replace(/[\u064B-\u065F\u0670\u0640]/g, "")
+        .split(/[^\p{L}\p{N}]+/u).filter(x => x.length > 2);
+      const h = w(head), p = w(plain);
+      if (!p.length) return true;
+      const hs = new Set(h);
+      const share = p.filter(x => hs.has(x)).length / p.length;
+      return share >= 0.6 && p.length <= h.length * 1.3;
+    }
+    function plainBox(f) {
+      const en = !!f.plain && !restates(f.headline, f.plain);
+      const ar = !!f.plainAr && !restates(f.headlineAr, f.plainAr);
+      if (!en && !ar) return "";
+      return `<div class="tad-plain${en && ar ? "" : en ? " en-only" : " ar-only"}">
+          <div class="tad-plain-label">💬 <span class="en-only">In plain words</span>
+            <span class="ar-only" dir="rtl">بكلامٍ بسيط</span></div>
+          ${en ? `<div class="en-only">${paras(f.plain)}</div>` : ""}
+          ${ar ? `<div class="ar-only" dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${paras(f.plainAr)}</div>` : ""}
+        </div>`;
+    }
+
     function figureCard(f) {
       return `<article class="gold-card" id="${f.id}">
         <div class="gold-card-head">
@@ -435,13 +466,9 @@
              and the mathematics, and a reader who is not already interested in
              the history can lose the point in them. This says the point in one
              or two ordinary sentences. Same box the Judgement and Tadabbur
-             pages use, so one explanation style runs across the whole site. -->
-        ${f.plain ? `<div class="tad-plain">
-          <div class="tad-plain-label">💬 <span class="en-only">In plain words</span>
-            <span class="ar-only" dir="rtl">بكلامٍ بسيط</span></div>
-          <div class="en-only">${paras(f.plain)}</div>
-          <div class="ar-only" dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${paras(f.plainAr)}</div>
-        </div>` : ""}
+             pages use, so one explanation style runs across the whole site.
+             Printed only where it adds something: see restates(). -->
+        ${plainBox(f)}
 
         <!-- The heading is per-figure. "What he wrote" was printed on every
              card and is wrong on six: Mimar Sinan's entries under it are the
@@ -483,9 +510,30 @@
 
     let goldCat = "all";
 
+    /* IN ORDER. The figures were listed in the order they were written: the
+       first 28 grouped by field, then 13 added later from mathematics again
+       — so "All" ran maths … institutions, then maths again, and inside a
+       field the dates jumped (ar-Razi 865, Ibn Sina 980, az-Zahrawi 936).
+       Now: the fields in GOLDEN_FIELDS order, and inside each, oldest first
+       by the first year on the card ("9th century" counts as 850; "245 AH /
+       859 CE" as 859). A search still ranks by how well each card matches. */
+    function firstYear(f) {
+      const y = String(f.years || "");
+      const c = y.match(/(\d+)(?:st|nd|rd|th) century/);
+      if (c) return (+c[1] - 1) * 100 + 50;
+      const ce = y.match(/\/\s*(\d{3,4})\s*CE/);
+      if (ce) return +ce[1];
+      const n = y.match(/\d{3,4}/);
+      return n ? +n[0] : 9999;
+    }
+    const FIELD_RANK = {};
+    GOLDEN_FIELDS.forEach((c, i) => { FIELD_RANK[c.id] = i; });
+    const IN_ORDER = GOLDEN_FIGURES.slice().sort((a, b) =>
+      ((FIELD_RANK[a.cat] ?? 99) - (FIELD_RANK[b.cat] ?? 99)) || (firstYear(a) - firstYear(b)));
+
     function currentFigures() {
       const q = normalise(document.getElementById("goldSearch").value.trim());
-      let list = GOLDEN_FIGURES;
+      let list = IN_ORDER;
       if (!q && goldCat !== "all") list = list.filter(f => f.cat === goldCat);
       if (!q) return list;
       // A search looks across every field and ignores the category tab, so a
@@ -519,7 +567,21 @@
 
     function renderFigures() {
       const list = currentFigures();
-      document.getElementById("goldList").innerHTML = list.map(figureCard).join("");
+      const searching = !!document.getElementById("goldSearch").value.trim();
+      let html;
+      if (!searching && goldCat === "all") {
+        /* All of them: one heading per field, so the reader sees where one
+           subject ends and the next begins. */
+        html = GOLDEN_FIELDS.map(c => {
+          const group = list.filter(f => f.cat === c.id);
+          if (!group.length) return "";
+          return `<h3 class="gold-field-head">${c.icon} <span class="en-only">${c.en}</span><span class="ar-only" dir="rtl">${c.ar}</span>
+              <span class="gold-field-n">${group.length}</span></h3>` + group.map(figureCard).join("");
+        }).join("");
+      } else {
+        html = list.map(figureCard).join("");
+      }
+      document.getElementById("goldList").innerHTML = html;
       document.getElementById("goldEmpty").style.display = list.length ? "none" : "";
       if (window.applyI18n) window.applyI18n();
     }
@@ -887,12 +949,12 @@
     });
   </script>
 
-  <script src="js/wordlens.js?v=202612151124"></script>
+  <script src="js/wordlens.js?v=202612151624"></script>
 
-  <script src="js/resume.js?v=202612151124"></script>
-  <script src="js/main.js?v=202612151124"></script>
-  <script src="js/reading.js?v=202612151124"></script>
-  <script src="js/nav.js?v=202612151124"></script>
-  <script src="js/i18n.js?v=202612151124"></script>
+  <script src="js/resume.js?v=202612151624"></script>
+  <script src="js/main.js?v=202612151624"></script>
+  <script src="js/reading.js?v=202612151624"></script>
+  <script src="js/nav.js?v=202612151624"></script>
+  <script src="js/i18n.js?v=202612151624"></script>
 </body>
 </html>

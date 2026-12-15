@@ -34,30 +34,15 @@
    ORDER: the sequence follows the texts — death, the grave, the end of the
    world, the raising, the standing, the reckoning, the Bridge, and the two
    destinations.
-   ============================================================ */
 
-const JOURNEY_PHASES = [
-  { id: "death",   icon: "🕯️", en: "Death and the grave",
-    ar: "الموت والبرزخ",
-    leadEn: "From the moment the soul is taken to the last night before the world ends.",
-    leadAr: "من ساعة قبض الروح إلى آخر ليلةٍ قبل أن تنتهي الدنيا." },
-  { id: "end",     icon: "🌑", en: "The end of the world",
-    ar: "نهاية الدنيا",
-    leadEn: "The Trumpet, and everything that is alive dying at once.",
-    leadAr: "الصور، وموت كلِّ حيٍّ في وقتٍ واحد." },
-  { id: "rising",  icon: "🌱", en: "The raising and the standing",
-    ar: "البعث والموقف",
-    leadEn: "Coming out of the ground, and waiting — for some like fifty thousand years.",
-    leadAr: "الخروج من الأرض، والانتظار — يكون على بعضهم كخمسين ألف سنة." },
-  { id: "account", icon: "⚖️", en: "The reckoning",
-    ar: "الحساب",
-    leadEn: "The prayer first, then the book, then the scales, then a conversation with no interpreter.",
-    leadAr: "الصلاة أوّلًا، ثمّ الكتاب، ثمّ الميزان، ثمّ كلامٌ بلا ترجمان." },
-  { id: "end2",    icon: "🌉", en: "The Bridge and after it",
-    ar: "الصراط وما بعده",
-    leadEn: "Crossing over the Fire, the settling of debts, and the gate.",
-    leadAr: "العبور فوق النار، وقضاء المظالم، ثمّ الباب." }
-];
+   WHERE IT SHOWS (December 2026): no longer a separate section. Each step
+   opens under the stage it belongs to on judgement.html ("Read it in
+   full"), so the page tells the sequence once. Steps whose content the page
+   already told elsewhere were removed rather than repeated — the grave
+   section, the Trumpet scenes (THE_END in signs.js), the angels, the
+   intercession card and the "two firsts" question each carry their own.
+   Before adding a step, check the page does not already say it.
+   ============================================================ */
 
 const JOURNEY = [
 
@@ -234,236 +219,13 @@ const JOURNEY = [
   }
 },
 {
-  id: "j-two-angels",
-  phase: "death",
-  icon: "❓",
-  title: "The two angels, and the three questions",
-  titleAr: "الملكان، والأسئلة الثلاثة",
-  lead: "Everyone is asked. The questions are the same for everybody — and it is not a memory test.",
-  leadAr: "كلٌّ يُسأل، والأسئلة واحدةٌ على الجميع — وليست امتحان حفظ.",
-  body: [
-    { h: "The questioning",
-      hAr: "السؤال",
-      en: "The soul is returned to the body, and <strong>two angels come and sit him up</strong>. They ask him: <em>“Who is your Lord?”</em> He says: <em>“My Lord is Allah.”</em> They ask: <em>“What is your religion?”</em> He says: <em>“My religion is Islam.”</em> They ask: <em>“Who is this man who was sent among you?”</em> He says: <em>“He is the Messenger of Allah ﷺ.”</em> They ask how he knew, and he says: <em>“I read the Book of Allah, believed in it and accepted it as true.”</em>\n\nThen a caller calls from the sky: <em>“My servant has spoken the truth. So spread out for him from Paradise, clothe him from Paradise, and open a door for him to Paradise.”</em>\n\nThe other man, asked the same three questions, says to each one: <strong>“Hāh, hāh, I do not know.”</strong>",
-      ar: "فتُعاد روحه في جسده، <strong>فيأتيه ملكان فيُجلسانه</strong>، فيقولان له: مَن ربّك؟ فيقول: ربّي الله. فيقولان: ما دينك؟ فيقول: ديني الإسلام. فيقولان: ما هذا الرجل الذي بُعث فيكم؟ فيقول: هو رسول الله ﷺ. فيقولان: وما عِلمك؟ فيقول: قرأتُ كتاب الله فآمنتُ به وصدّقت.\n\nفينادي منادٍ من السماء: أن صدق عبدي، فأفرشوه من الجنّة، وألبسوه من الجنّة، وافتحوا له بابًا إلى الجنّة.\n\nوأمّا الآخر فيُسأل الثلاثة فيقول في كلٍّ منها: <strong>هاهْ هاهْ، لا أدري</strong>.",
-      ref: "The hadith of al-Bara ibn Azib — Musnad Ahmad 18534, Sunan Abu Dawud 4753; the questioning is also in Sahih al-Bukhari, Book of Funerals, Hadith 1338",
-      strength: "Sahih — authenticated by al-Albani; the questioning in the grave is agreed upon" },
-    { h: "Then the window is opened — and this is where the two roads separate completely",
-      hAr: "ثمّ يُفتح له الباب — وهنا يفترق الطريقان تمامًا",
-      en: "For the believer, a door is opened to Paradise, <strong>and its scent and its air come to him</strong>, and his grave is widened for him as far as he can see. He says: <em>“My Lord, bring the Hour, so that I may return to my family and my wealth.”</em>\n\nFor the other, a door is opened <strong>to the Fire</strong>, and its heat and its scorching air come to him, and his grave is <strong>narrowed upon him until his ribs interlock</strong>. He says: <em>“My Lord, do not bring the Hour.”</em>",
-      ar: "فأمّا المؤمن فيُفتح له بابٌ إلى الجنّة، <strong>فيأتيه من رَوحها وطِيبها</strong>، ويُفسح له في قبره مدَّ بصره، فيقول: ربِّ أقِمِ الساعة حتى أرجع إلى أهلي ومالي.\n\nوأمّا الآخر فيُفتح له بابٌ <strong>إلى النار</strong>، فيأتيه من حرّها وسَمومها، <strong>ويُضيَّق عليه قبره حتى تختلف أضلاعه</strong>، فيقول: ربِّ لا تُقِم الساعة.",
-      ref: "The same hadith of al-Bara ibn Azib",
-      strength: "Sahih — authenticated by al-Albani" }
-  ],
-  plain: {
-    lead: "Three questions, and everyone gets the same three. <strong>But you cannot revise for them</strong> — and the hadith says why.",
-    leadAr: "ثلاثة أسئلة، وهي هي للجميع. <strong>ولكن لا سبيل إلى الاستعداد لها بالحفظ</strong>، والحديث يبيّن السبب.",
-    groups: [
-      { head: "The three questions",
-        headAr: "الأسئلة الثلاثة",
-        points: [
-          { en: "<strong>Who is your Lord?</strong>",
-            ar: "<strong>مَن ربّك؟</strong>" },
-          { en: "<strong>What is your religion?</strong>",
-            ar: "<strong>ما دينك؟</strong>" },
-          { en: "<strong>Who is this man who was sent among you?</strong>",
-            ar: "<strong>ما هذا الرجل الذي بُعث فيكم؟</strong>" }
-        ] },
-      { head: "Why memorising the answers will not save anybody",
-        headAr: "لِمَ لا ينفع حفظُ الأجوبة",
-        points: [
-          { en: "The answers are three short sentences that <strong>any child could repeat</strong>. That is exactly the point.",
-            ar: "الأجوبة ثلاث كلماتٍ قصيرة <strong>يحفظها الصبيّ</strong>، وهذا هو المقصود بعينه." },
-          { en: "The one who fails does not give a wrong answer — he says <strong>“I do not know”</strong>. Not because he forgot, but because he never truly held it.",
-            ar: "والذي يخيب لا يأتي بجوابٍ خطأ، وإنّما يقول: <strong>لا أدري</strong> — لا لأنّه نسي، بل لأنّه لم يكن عنده أصلًا." },
-          { en: "So it is <strong>not a test of memory. It is a test of what you actually were</strong> — and it is answered by the life, not by the tongue.",
-            ar: "فليست <strong>امتحان حفظ، وإنّما امتحان حقيقةٍ كنتَ عليها</strong>، يُجاب عنها بالعمل لا باللسان." }
-        ] },
-      { head: "Then you are shown your seat — and that is what decides the answer to “when?”",
-        headAr: "ثمّ تُرى مقعدك — وبه يُعلَم جواب «متى؟»",
-        points: [
-          { en: "A door is opened to your place. The believer gets <strong>the scent and the breeze of Paradise</strong>, and the grave is widened as far as he can see.",
-            ar: "يُفتح بابٌ إلى مقعدك؛ فالمؤمن يأتيه <strong>رَوح الجنّة وطِيبها</strong>، ويُفسح له في قبره مدَّ بصره." },
-          { en: "The other gets <strong>the heat and the scorching wind of the Fire</strong>, and the grave <strong>squeezes him until his ribs interlock</strong>.",
-            ar: "والآخر يأتيه <strong>حرّ النار وسَمومها</strong>، <strong>ويُضيَّق عليه القبر حتى تختلف أضلاعه</strong> — أي <strong>تتداخل عظام صدره</strong> بعضها في بعضٍ من شدّة الضغط." },
-          { en: "And then each says the opposite thing. The first: <strong>“My Lord, bring the Hour.”</strong> The second: <strong>“My Lord, do not bring the Hour.”</strong>",
-            ar: "ثمّ يقول كلٌّ منهما ضدّ ما يقوله الآخر؛ فالأوّل: <strong>ربِّ أقِمِ الساعة</strong>، والثاني: <strong>ربِّ لا تُقِم الساعة</strong>." },
-          { en: "So <strong>whether you want that Day to hurry up is itself the result.</strong> You will already know which one you are.",
-            ar: "فـ<strong>تعجّلك لذلك اليوم أو كراهتك له هو النتيجة نفسها</strong>؛ إذ تكون قد علمتَ أيّهما أنت." }
-        ] }
-    ]
-  }
-}
-,
-{
-  id: "j-israfil",   /* was j-trumpet — the fifteen stages use that id for their own card */
-  phase: "end",
-  icon: "📯",
-  title: "Israfil and the Trumpet — the angel who has not blinked since the day he was given it",
-  titleAr: "إسرافيل والصور — الملك الذي ما طرف منذ وُكِّل به",
-  lead: "One angel, one horn, and the end of everything that lives.",
-  leadAr: "ملكٌ واحد، وقرنٌ واحد، ونهاية كلّ حيّ.",
-  body: [
-    { h: "The angel, waiting",
-      hAr: "الملك المنتظِر",
-      en: "The Prophet ﷺ said: <em>“How can I be at ease when the one with the Horn has put the Horn to his mouth, inclined his forehead and is listening, waiting to be commanded to blow?”</em> The Companions said: what shall we say? He said: <em>“Say: Allah is sufficient for us, and the best Disposer of affairs. Upon Allah we rely.”</em>",
-      ar: "قال النبيُّ ﷺ: «كيف أنعم وصاحب القرن قد التقم القرن وحنى جبهته وأصغى سمعه ينتظر أن يُؤمر فينفخ؟» قالوا: كيف نقول؟ قال: «قولوا: حسبنا الله ونعم الوكيل، على الله توكّلنا».",
-      ref: "Jami at-Tirmidhi, Hadith 2431 — from Abu Sa'id al-Khudri",
-      strength: "Strong — graded Strong by at-Tirmidhi and authenticated by al-Albani" },
-    { h: "The Horn itself",
-      hAr: "الصور نفسه",
-      en: "The Prophet ﷺ was asked what the Sur is, and said: <em>“A horn that is blown into.”</em> In another report, describing its size: <em>“By the One in whose hand is my soul, the circumference of its opening is like the breadth of the heavens and the earth.”</em>",
-      ar: "سُئل النبيُّ ﷺ عن الصور فقال: «قرنٌ يُنفخ فيه». وفي وصف عِظَمه: «والذي نفسي بيده، إنّ عِظَم دارته لكعَرض السماوات والأرض».",
-      ref: "Sunan Abu Dawud 4742 and Jami at-Tirmidhi 2430 (\"a horn that is blown into\"); the description of its size is in the sunan collections",
-      strength: "The first is Sahih (sound) — authenticated by al-Albani. The wording about its size is a supporting narration, weaker than the first" }
-  ],
-  plain: {
-    lead: "Three plain facts, before anything dramatic happens.",
-    leadAr: "ثلاث حقائق بيّنة قبل أن يقع شيء من الأهوال.",
-    groups: [
-      { points: [
-          { en: "<strong>الصُّور (the Sur)</strong> is a <strong>horn</strong> — the Prophet ﷺ was asked directly and answered in three words: a horn that is blown into.",
-            ar: "<strong>الصُّور</strong> هو <strong>قرن</strong>؛ سُئل النبيُّ ﷺ عنه فأجاب بثلاث كلمات: قرنٌ يُنفخ فيه." },
-          { en: "<strong>إسرافيل (Israfil)</strong> is the angel who holds it. He has it <strong>at his mouth already</strong>, head bent, listening — waiting only for the command.",
-            ar: "<strong>إسرافيل</strong> عليه السلام هو الموكَّل به، وقد <strong>التقمه</strong> وحنى جبهته وأصغى سمعه، لا ينتظر إلا الأمر." },
-          { en: "The Prophet ﷺ said this to explain <strong>why he could not be at ease</strong>. And when the Companions asked what to do about it, he did not give them a long programme — he gave them one sentence to say: <strong>حسبنا الله ونعم الوكيل</strong>.",
-            ar: "وإنّما قاله النبيُّ ﷺ بيانًا لِـ<strong>لِمَ لا يَنعَم</strong>. ولمّا سأله الصحابة ماذا يصنعون لم يأمرهم ببرنامجٍ طويل، بل بكلمةٍ واحدة: <strong>حسبنا الله ونعم الوكيل</strong>." }
-        ] }
-    ]
-  }
-},
-{
-  id: "j-blast-death",
-  phase: "end",
-  icon: "🌑",
-  title: "The blast — and everything that is alive dies at once",
-  titleAr: "النفخة — فيموت كلُّ حيٍّ في وقتٍ واحد",
-  lead: "The world does not wind down. It is stopped, in the middle of an ordinary afternoon.",
-  leadAr: "لا تنطفئ الدنيا شيئًا فشيئًا، وإنّما تُوقَف في وسط يومٍ عاديّ.",
-  body: [
-    { h: "It comes while people are in the middle of their business",
-      hAr: "تأتي والناس في شؤونهم",
-      en: "The Prophet ﷺ said: <em>“The Hour will come while two men have spread out a garment between them and they will neither complete the transaction nor fold it up. The Hour will come while a man is lifting the milk of his she-camel to his mouth and he will not drink it. The Hour will come while a man is plastering his water-trough and he will not water his animals from it. The Hour will come while one of you has lifted his morsel to his mouth and he will not eat it.”</em>",
-      ar: "قال النبيُّ ﷺ: «لتقومنّ الساعة وقد نشر الرجلان ثوبهما بينهما فلا يتبايعانه ولا يطويانه، ولتقومنّ الساعة وقد انصرف الرجل بلبن لِقحته فلا يطعمه، ولتقومنّ الساعة وهو يليط حوضه فلا يسقي فيه، ولتقومنّ الساعة وقد رفع أُكلته إلى فيه فلا يطعمها».",
-      ref: "Sahih al-Bukhari, Book of Afflictions, Hadith 7121; also narrated by Muslim",
-      strength: "Sahih — Agreed upon (al-Bukhari and Muslim)" },
-    { h: "What the Quran says happens to the world",
-      hAr: "ما ذكره القرآن ممّا يقع للكون",
-      en: "The Quran describes it in short, hammering verses. <strong>The mountains</strong> become <em>“like carded wool”</em> (101:5) and are <em>“set moving, so they become a mirage”</em> (78:20). <strong>The seas</strong> are <em>“made to burst forth”</em> (82:3) and <em>“set on fire”</em> (81:6). <strong>The sky</strong> is <em>“split apart, and becomes rose-coloured like oil”</em> (55:37), and <strong>the stars</strong> are <em>“scattered”</em> (82:2). <strong>The sun and the moon</strong>: the sun is <em>“wrapped up”</em> and the moon <em>“eclipsed”</em>, and the two are <em>“joined together”</em> (75:8–9).\n\nAnd the earth: <em>“When the earth is shaken with its earthquake, and the earth throws out its burdens, and man says: what is wrong with it?”</em> (99:1–3).",
-      ar: "وصفه القرآن بآياتٍ قصارٍ متتابعة. فـ<strong>الجبال</strong> ﴿كَٱلۡعِهۡنِ ٱلۡمَنفُوشِ﴾ [القارعة: ٥]، و﴿وَسُيِّرَتِ ٱلۡجِبَالُ فَكَانَتۡ سَرَابًا﴾ [النبأ: ٢٠]. و<strong>البحار</strong> ﴿وَإِذَا ٱلۡبِحَارُ فُجِّرَتۡ﴾ [الانفطار: ٣]، ﴿وَإِذَا ٱلۡبِحَارُ سُجِّرَتۡ﴾ [التكوير: ٦]. و<strong>السماء</strong> ﴿فَإِذَا ٱنشَقَّتِ ٱلسَّمَآءُ فَكَانَتۡ وَرۡدَةٗ كَٱلدِّهَانِ﴾ [الرحمن: ٣٧]، و<strong>النجوم</strong> ﴿وَإِذَا ٱلنُّجُومُ ٱنكَدَرَتۡ﴾ [التكوير: ٢]. و<strong>الشمس والقمر</strong>: ﴿وَخَسَفَ ٱلۡقَمَرُ • وَجُمِعَ ٱلشَّمۡسُ وَٱلۡقَمَرُ﴾ [القيامة: ٨–٩].\n\nوأمّا الأرض: ﴿إِذَا زُلۡزِلَتِ ٱلۡأَرۡضُ زِلۡزَالَهَا • وَأَخۡرَجَتِ ٱلۡأَرۡضُ أَثۡقَالَهَا • وَقَالَ ٱلۡإِنسَٰنُ مَا لَهَا﴾ [الزلزلة: ١–٣].",
-      ref: "Surah Al-Qari'ah 101:5; An-Naba 78:20; Al-Infitar 82:2–3; At-Takwir 81:6; Ar-Rahman 55:37; Al-Qiyamah 75:8–9; Az-Zalzalah 99:1–3",
-      strength: "Quran" },
-    { h: "And then no one is left",
-      hAr: "ثمّ لا يبقى أحد",
-      en: "<em>“And the Trumpet will be blown, and whoever is in the heavens and whoever is on the earth will fall dead — except whom Allah wills.”</em> (39:68)\n\nThen: <em>“To whom belongs the sovereignty this Day?”</em> — and there is no one left to answer, so the answer is given: <em>“To Allah, the One, the Subduer.”</em> (40:16)",
-      ar: "﴿وَنُفِخَ فِي ٱلصُّورِ فَصَعِقَ مَن فِي ٱلسَّمَٰوَٰتِ وَمَن فِي ٱلۡأَرۡضِ إِلَّا مَن شَآءَ ٱللَّهُۖ﴾ [الزمر: ٦٨].\n\nثمّ ﴿لِّمَنِ ٱلۡمُلۡكُ ٱلۡيَوۡمَۖ﴾ فلا يبقى مجيب، فيأتي الجواب: ﴿لِلَّهِ ٱلۡوَٰحِدِ ٱلۡقَهَّارِ﴾ [غافر: ١٦].",
-      ref: "Surah Az-Zumar 39:68; Surah Ghafir 40:16",
-      strength: "Quran" }
-  ],
-  plain: {
-    lead: "The most frightening detail is not the mountains or the seas. It is <strong>how ordinary the moment is when it starts</strong>.",
-    leadAr: "ليس أفزعَ ما فيه الجبالُ ولا البحار، وإنّما <strong>كم هي عاديّةٌ تلك اللحظة التي يبدأ فيها</strong>.",
-    groups: [
-      { head: "How it begins",
-        headAr: "كيف يبدأ",
-        points: [
-          { en: "Two men are haggling over a cloth — <strong>they never finish the sale</strong>.",
-            ar: "رجلان ينشران ثوبًا للبيع، <strong>فلا يتمّ البيع</strong>." },
-          { en: "A man is carrying milk to his mouth — <strong>he never drinks it</strong>.",
-            ar: "ورجلٌ يرفع لبنه إلى فيه، <strong>فلا يشربه</strong>." },
-          { en: "A man has lifted food to his mouth — <strong>he never eats it</strong>.",
-            ar: "ورجلٌ رفع لقمته إلى فيه، <strong>فلا يأكلها</strong>." },
-          { en: "So there is <strong>no warning at the end</strong>. The warnings all came earlier.",
-            ar: "فليس هناك <strong>إنذارٌ في آخر لحظة</strong>؛ فقد مضت النُّذُر كلّها قبل ذلك." }
-        ] },
-      { head: "What happens to the world (all of this is Quran)",
-        headAr: "ما يقع للكون (وكلّه قرآن)",
-        points: [
-          { en: "<strong>The mountains</strong> become like <em>carded wool</em> — fluffed-up wool that the wind carries — and move until they are a <em>mirage</em>.",
-            ar: "<strong>الجبال</strong> تصير <em>كالعِهن المنفوش</em> — أي الصوف المندوف تحمله الريح — وتُسيَّر حتى تكون <em>سرابًا</em>." },
-          { en: "<strong>The seas</strong> burst open, and are set on fire.",
-            ar: "و<strong>البحار</strong> تُفجَّر وتُسجَّر — أي تُوقَد نارًا." },
-          { en: "<strong>The sky</strong> splits and turns rose-red like molten oil; <strong>the stars</strong> scatter.",
-            ar: "و<strong>السماء</strong> تنشقّ فتكون وردةً كالدِّهان، و<strong>النجوم</strong> تنكدر." },
-          { en: "<strong>The sun is wrapped up, the moon eclipsed</strong>, and the two are joined together.",
-            ar: "و<strong>الشمس تُكوَّر، والقمر يُخسف</strong>، ويُجمعان." },
-          { en: "<strong>The earth</strong> is shaken and <strong>throws out everything inside it</strong> — and man asks: what is wrong with it?",
-            ar: "و<strong>الأرض</strong> تُزلزل و<strong>تُخرج ما في بطنها</strong>، فيقول الإنسان: ما لها؟" }
-        ] },
-      { head: "And then the sentence with no one left to answer it",
-        headAr: "ثمّ السؤال الذي لا مجيب له",
-        points: [
-          { en: "Everyone in the heavens and the earth <strong>falls dead</strong> — except whom Allah wills.",
-            ar: "يصعق ﴿<strong>مَن فِي ٱلسَّمَٰوَٰتِ وَمَن فِي ٱلۡأَرۡضِ</strong> إِلَّا مَن شَآءَ ٱللَّهُۖ﴾." },
-          { en: "Then the question is asked: <strong>“To whom belongs the sovereignty this Day?”</strong> — and <strong>nobody is alive to reply</strong>. So Allah answers Himself: <strong>“To Allah, the One, the Subduer.”</strong>",
-            ar: "ثمّ يُنادى: <strong>﴿لِّمَنِ ٱلۡمُلۡكُ ٱلۡيَوۡمَۖ﴾</strong> <strong>فلا يبقى حيٌّ يجيب</strong>، فيجيب سبحانه: <strong>﴿لِلَّهِ ٱلۡوَٰحِدِ ٱلۡقَهَّارِ﴾</strong>." }
-        ] }
-    ]
-  }
-},
-{
-  id: "j-tailbone",
-  phase: "rising",
-  icon: "🦴",
-  title: "The one bone that does not rot — and you are grown back from it",
-  titleAr: "العظم الذي لا يبلى — ومنه تُركَّب من جديد",
-  lead: "Everything of a body decays except one small bone at the base of the spine.",
-  leadAr: "يبلى كلُّ شيءٍ من البدن إلا عظمًا صغيرًا في أسفل الظهر.",
-  body: [
-    { h: "The bone",
-      hAr: "العظم",
-      en: "The Prophet ﷺ said: <em>“There is nothing of a human being that does not decay, except one bone — the tailbone (عَجْب الذَّنَب). From it the creation is assembled on the Day of Resurrection.”</em>",
-      ar: "قال النبيُّ ﷺ: «ليس من الإنسان شيءٌ إلا يبلى، إلا عظمًا واحدًا وهو عَجْب الذَّنَب، ومنه يُركَّب الخلق يوم القيامة».",
-      ref: "Sahih al-Bukhari, Book of Tafsir, Hadith 4935; also Sahih Muslim, Book of Tribulations, Hadith 2955 — from Abu Hurayrah",
-      strength: "Sahih — Agreed upon (al-Bukhari and Muslim)" },
-    { h: "Forty — and Abu Hurayrah refused to guess what kind",
-      hAr: "أربعون — وأبى أبو هريرة أن يظنّ",
-      en: "In the same hadith: <em>“Between the two blasts is forty.”</em> They said: <em>“Abu Hurayrah, forty days?”</em> He said: <em>“I refuse.”</em> <em>“Forty months?”</em> He said: <em>“I refuse.”</em> <em>“Forty years?”</em> He said: <em>“I refuse.”</em>\n\nThen Allah sends down water, <strong>and they grow as a plant grows</strong>.",
-      ar: "وفي الحديث نفسه: «ما بين النفختين أربعون». قالوا: يا أبا هريرة، أربعون يومًا؟ قال: أبيت. قالوا: أربعون شهرًا؟ قال: أبيت. قالوا: أربعون سنة؟ قال: أبيت.\n\nثمّ يُنزل الله من السماء ماءً <strong>فينبتون كما ينبت البقل</strong>.",
-      ref: "Sahih al-Bukhari, Hadith 4935; Sahih Muslim, Hadith 2955",
-      strength: "Sahih — Agreed upon (al-Bukhari and Muslim)" }
-  ],
-  plain: {
-    lead: "This is the answer to the oldest objection there is: <em>a body rots — so how is it brought back?</em>",
-    leadAr: "هذا جواب أقدم اعتراضٍ يُقال: <em>البدن يبلى، فكيف يُعاد؟</em>",
-    groups: [
-      { head: "The bone",
-        headAr: "العظم",
-        points: [
-          { en: "<strong>عَجْب الذَّنَب</strong> is the <strong>tailbone</strong> — the small bone at the very base of the spine, at the bottom of the back.",
-            ar: "<strong>عَجْب الذَّنَب</strong> هو <strong>العُصعُص</strong> — العظم الصغير في <strong>آخر أسفل الظهر</strong>، عند نهاية العمود الفقريّ (ما يسمّيه الناس عظمة آخر الظهر)." },
-          { en: "<strong>Everything else of the body decays.</strong> This one does not.",
-            ar: "<strong>ويبلى كلُّ ما سواه من البدن</strong>، وأمّا هو فلا يبلى." },
-          { en: "<strong>You are re-assembled from it</strong> — the way a whole plant comes out of one seed.",
-            ar: "و<strong>منه تُركَّب من جديد</strong>، كما يخرج النبات كلّه من بذرةٍ واحدة." }
-        ] },
-      { head: "The gap in between",
-        headAr: "المدّة بين النفختين",
-        points: [
-          { en: "Between the blast that kills and the blast that raises is <strong>“forty”</strong> — and the hadith <strong>does not say forty what</strong>.",
-            ar: "بين نفخة الصعق ونفخة البعث <strong>«أربعون»</strong>، و<strong>لم يبيّن الحديث أربعون ماذا</strong>." },
-          { en: "Abu Hurayrah رضي الله عنه was asked three times — days? months? years? — and <strong>said “I refuse” each time.</strong> He would not guess about something he had not been told.",
-            ar: "وسُئل أبو هريرة رضي الله عنه ثلاثًا: أيّامًا؟ شهورًا؟ سنين؟ <strong>فقال في كلّ مرّة: أبيت</strong>؛ أبى أن يظنّ فيما لم يُخبَر به." },
-          { en: "That refusal is worth copying. <strong>Where the text stops, we stop.</strong>",
-            ar: "وهذا الإباء يُقتدى به: <strong>حيث وقف النصّ نقف</strong>." }
-        ] },
-      { head: "Then the rain",
-        headAr: "ثمّ المطر",
-        points: [
-          { en: "Water is sent down, and people <strong>grow out of the ground like plants</strong> — the hadith's own comparison, not an image someone added.",
-            ar: "يُنزَّل الماء <strong>فينبت الناس من الأرض كما ينبت النبات</strong> — وهو تشبيه الحديث نفسه لا تشبيهٌ أُضيف." }
-        ] }
-    ]
-  }
-},
-{
   id: "j-sun-sweat",
   phase: "rising",
   icon: "☀️",
   title: "The standing — the sun brought near, and sweat to the measure of your deeds",
   titleAr: "الموقف — تدنو الشمس، ويكون العرق على قدر العمل",
-  lead: "How long it lasts, why it feels different to different people, and the sweat.",
-  leadAr: "كم يطول، ولِمَ يختلف إحساس الناس به، والعَرَق.",
+  lead: "Where everyone is standing, how near the sun comes, and the sweat — measured by what each person did.",
+  leadAr: "أين يقف الناس، وكم تدنو الشمس، والعَرَق — على قدر ما عمل كلُّ أحد.",
   body: [
     { h: "The sun, and the sweat",
       hAr: "الشمس والعرق",
@@ -471,24 +233,16 @@ const JOURNEY = [
       ar: "قال النبيُّ ﷺ: «تُدنى الشمس يوم القيامة من الخلق حتى تكون منهم كمقدار ميل». قال سُليم بن عامر: فوالله ما أدري ما يعني بالميل، أمسافة الأرض أم الميل الذي تُكتحل به العين.\n\n«فيكون الناس على قدر أعمالهم في العرق؛ فمنهم من يكون إلى كعبيه، ومنهم من يكون إلى ركبتيه، ومنهم من يكون إلى حَقْويه، ومنهم من يُلجمه العرق إلجامًا» — وأشار ﷺ بيده إلى فيه.",
       ref: "Sahih Muslim, Book of Paradise, Hadith 2864 — from al-Miqdad ibn al-Aswad",
       strength: "Sahih — Narrated by Muslim" },
-    { h: "Fifty thousand years — and how long it feels",
-      hAr: "خمسون ألف سنة — وكيف يُحسّ بها",
-      en: "Allah describes that Day as <em>“a Day the measure of which is fifty thousand years”</em> (70:4).\n\nAnd about how it is experienced, the Prophet ﷺ said of one who withheld the zakat of his wealth that he will be dealt with <em>“on a Day the measure of which is fifty thousand years, until it is judged between the servants.”</em>\n\nIn a hadith about that Day being <strong>made light for the believer</strong>: <em>“It will be made light for the believer, until it will be lighter upon him than an obligatory prayer that he used to pray in the world.”</em>",
-      ar: "وصف الله ذلك اليوم بأنّه ﴿فِي يَوۡمٖ كَانَ مِقۡدَارُهُۥ خَمۡسِينَ أَلۡفَ سَنَةٖ﴾ [المعارج: ٤].\n\nوقال النبيُّ ﷺ في مانع زكاة ماله إنّه يُقضى بينه وبين الخلق «في يومٍ كان مقداره خمسين ألف سنة، حتى يُقضى بين العباد».\n\nوجاء في تخفيفه على المؤمن: «إنّها لتُخفَّف على المؤمن حتى تكون أخفَّ عليه من صلاةٍ مكتوبةٍ يصلّيها في الدنيا».",
-      ref: "Surah Al-Ma'arij 70:4; Sahih Muslim, Book of Zakat, Hadith 987 (the fifty thousand years); the lightening upon the believer: Musnad Ahmad 11114 — from Abu Sa'id al-Khudri",
-      strength: "The verse is Quran; the Muslim hadith is Sahih. The report about it being made light is authenticated by al-Albani, and is outside the two Sahihs" }
   ],
   plain: {
-    lead: "The question everyone asks is <em>how long is it?</em> The texts answer that — and then answer a better question: <strong>how long will it feel?</strong>",
-    leadAr: "يسأل الناس: كم يطول؟ فتجيب النصوص، ثمّ تجيب عمّا هو أهمّ: <strong>كم يُحسّ بطوله؟</strong>",
+    lead: "Two things to picture: the ground everyone is standing on, and the sweat — which does <strong>not</strong> behave the way you expect. (How long the Day lasts is the next card.)",
+    leadAr: "أمران تتصوّرهما: الأرضُ التي يقف عليها الناس، والعَرَقُ — وهو <strong>لا</strong> يجري على ما تتوقّع. (وأمّا كم يطول اليوم ففي البطاقة التالية.)",
     groups: [
       { head: "Where you are standing",
         headAr: "أين تقف",
         points: [
           { en: "You are standing on <strong>open, flat ground</strong> with no hills, no trees and <strong>no shade of any kind</strong> — nothing to stand behind or under.",
             ar: "تقف في <strong>أرضٍ مستويةٍ مكشوفة</strong>، لا جبل فيها ولا شجر و<strong>لا ظلَّ إطلاقًا</strong>، ليس فيها ما تستتر به أو تستظلّ." },
-          { en: "You are <strong>barefoot, with nothing on you, and uncircumcised</strong> — created new, exactly as you were first made. Aishah رضي الله عنها asked whether men and women would look at one another, and he ﷺ said the matter is <strong>far too serious for that to occur to anyone</strong>.",
-            ar: "وتُبعث <strong>حافيًا عاريًا أغرل</strong> — و<strong>حافيًا</strong>: بلا نعل، و<strong>عاريًا</strong>: بلا ثوب، و<strong>أغرل</strong>: غير مختون، أي <strong>كما خُلقت أوّل مرّة تمامًا</strong>. وسألت عائشة رضي الله عنها: أينظر بعضنا إلى بعض؟ فقال ﷺ إنّ <strong>الأمر أشدّ من أن يُهِمَّهم ذلك</strong>." },
           { en: "The sun is brought down to <strong>about a mile away</strong>. The narrator himself said he did not know whether the Prophet ﷺ meant the distance or the little rod used to put kohl on the eye — <strong>and he admitted that rather than guess</strong>.",
             ar: "وتدنو الشمس حتى تكون <strong>كمقدار ميل</strong>. وقال الراوي نفسه إنّه لا يدري: أراد المسافة أم الميل الذي يُكتحل به؟ <strong>فصرّح بعدم علمه ولم يظنّ</strong>." },
           { en: "And everybody who ever lived is <strong>packed into that one place at the same time</strong> — every human being from Adam onwards, crowded together, with no room.",
@@ -512,79 +266,6 @@ const JOURNEY = [
           { en: "So two people stand <strong>side by side in the same heat</strong>, and one is dry to the ankle while the other is drowning in it. <strong>The difference between them is not the weather. It is what they brought.</strong>",
             ar: "فيقف اثنان <strong>جنبًا إلى جنبٍ في الحرّ نفسه</strong>، فهذا إلى كعبه وذاك يغرق فيه. <strong>وليس الفارق بينهما الجوّ، وإنّما ما قدّماه.</strong>" }
         ] },
-      { head: "How long",
-        headAr: "كم يطول",
-        points: [
-          { en: "The Quran calls it <strong>a Day whose measure is fifty thousand years</strong>.",
-            ar: "سمّاه القرآن <strong>يومًا مقداره خمسين ألف سنة</strong>." },
-          { en: "But it is <strong>not the same length for everybody's experience of it</strong>. For the believer it is made light — one narration says lighter than a single obligatory prayer he used to pray in this world.",
-            ar: "ولكنّه <strong>ليس سواءً في إحساس الناس به</strong>؛ فيُخفَّف على المؤمن حتى يكون — كما في روايةٍ — أخفَّ من صلاةٍ مكتوبةٍ كان يصلّيها في الدنيا." },
-          { en: "So <strong>the same Day is a lifetime to one person and a short wait to another</strong> — and what makes the difference is what he brought with him.",
-            ar: "فـ<strong>اليومُ الواحد يكون على أحدهم عمرًا وعلى الآخر انتظارًا يسيرًا</strong>، والفارق ما قدّمه." },
-          { en: "Put it plainly: <strong>the clock is the same for everyone; the experience is not.</strong> One person stands there for what feels like fifty thousand years of thirst and crowding. Another stands in the same place and it passes like the gap between two prayers.",
-            ar: "وبيانه: <strong>المدّة واحدةٌ على الجميع، والإحساس بها ليس واحدًا</strong>. فهذا يقف ما يُحسّه خمسين ألف سنةٍ من العطش والزحام، وذاك يقف في الموضع نفسه فتمرّ عليه كما بين صلاتين." },
-          { en: "And this is the answer to “how long will it take?” — <strong>the honest answer is that it depends on you</strong>. The length was fixed before you arrived; how heavy it feels was not.",
-            ar: "وهذا جواب: كم يطول؟ — <strong>والجواب الصادق أنّه يختلف بحسبك</strong>. فالمدّة قُدِّرت قبل أن تصل، وأمّا ثِقَلها عليك فلا." }
-        ] }
-    ]
-  }
-},
-{
-  id: "j-intercession",
-  phase: "rising",
-  icon: "🙏",
-  title: "The Great Intercession — the day people go from prophet to prophet and each one says “myself, myself”",
-  titleAr: "الشفاعة العظمى — يوم يذهب الناس من نبيٍّ إلى نبيٍّ فيقول كلٌّ: نفسي نفسي",
-  lead: "The standing goes on so long that people go looking for somebody to ask Allah to simply begin.",
-  leadAr: "يطول الموقف حتى يلتمس الناس من يسأل الله أن يبدأ الحساب.",
-  body: [
-    { h: "They go from one to the next",
-      hAr: "ينتقلون من واحدٍ إلى الذي يليه",
-      en: "The Prophet ﷺ described people gathering in their distress and saying: <em>“Do you not see what has reached you? Will you not look for someone to intercede for you with your Lord?”</em>\n\nThey go to <strong>Adam</strong> عليه السلام — the one Allah created with His hand and had the angels prostrate to. He says: <em>“My Lord is angry today with an anger the like of which He has never been angry before and never will be again… myself, myself. Go to someone else — go to Nuh.”</em>\n\nThey go to <strong>Nuh</strong>, the first messenger to the people of the earth. He says the same: <em>myself, myself — go to Ibrahim</em>. To <strong>Ibrahim</strong>, who says the same and sends them to <strong>Musa</strong>. To <strong>Musa</strong>, who sends them to <strong>Isa</strong>. And Isa عليه السلام says: <em>myself, myself — go to Muhammad ﷺ.</em>\n\nThey come to him ﷺ, and he says: <em>“I am for it, I am for it.”</em> He goes and <strong>falls in prostration beneath the Throne</strong>, and Allah opens upon him praises he had never known before. Then it is said: <em>“O Muhammad, raise your head. Ask, and you will be given. Intercede, and your intercession will be accepted.”</em>",
-      ar: "وصف النبيُّ ﷺ اجتماع الناس في كربهم فيقول بعضهم لبعض: ألا ترون ما بلغكم؟ ألا تنظرون من يشفع لكم إلى ربّكم؟\n\nفيأتون <strong>آدم</strong> عليه السلام، الذي خلقه الله بيده وأسجد له ملائكته، فيقول: إنّ ربّي غضب اليوم غضبًا لم يغضب قبله مثله ولن يغضب بعده مثله… نفسي نفسي، اذهبوا إلى غيري، اذهبوا إلى نوح.\n\nفيأتون <strong>نوحًا</strong> أوّل رسولٍ إلى أهل الأرض، فيقول مثلها: نفسي نفسي، ائتوا إبراهيم. فيأتون <strong>إبراهيم</strong> فيقول مثلها ويدلّهم على <strong>موسى</strong>، فيدلّهم موسى على <strong>عيسى</strong>، فيقول عيسى عليه السلام: نفسي نفسي، ائتوا محمّدًا ﷺ.\n\nفيأتونه ﷺ فيقول: «أنا لها، أنا لها»، فينطلق <strong>فيسجد تحت العرش</strong>، فيفتح الله عليه من محامده ما لم يفتحه على أحدٍ قبله، ثمّ يُقال: «يا محمّد، ارفع رأسك، سَل تُعطَه، واشفع تُشفَّع».",
-      ref: "Sahih al-Bukhari, Book of Tafsir, Hadith 4712; also Sahih Muslim, Book of Faith, Hadith 194 — from Abu Hurayrah and Anas ibn Malik",
-      strength: "Sahih — Agreed upon (al-Bukhari and Muslim)" }
-  ],
-  plain: {
-    lead: "This scene is often told as a story about rank. <strong>It is not.</strong> It is about how serious that Day is — serious enough that the greatest people who ever lived will not speak up.",
-    leadAr: "كثيرًا ما تُروى هذه القصّة على أنّها في المفاضلة، <strong>وليست كذلك</strong>؛ وإنّما هي في عِظَم ذلك اليوم، حتى إنّ أعظم من وطئ الأرض لا يتقدّم فيه بكلمة.",
-    groups: [
-      { head: "What people actually want",
-        headAr: "ما الذي يطلبه الناس",
-        points: [
-          { en: "They are not asking to be forgiven yet. They are asking for <strong>the judgement to simply START</strong> — the waiting has become worse than the verdict.",
-            ar: "لا يسألون المغفرة بعدُ، وإنّما يسألون أن <strong>يبدأ الحساب</strong>؛ فقد صار الانتظار أشدّ من الحكم." },
-          { en: "So they look for someone with enough standing to ask Allah on everyone's behalf.",
-            ar: "فيلتمسون من له عند الله منزلةٌ يسأله عن الناس جميعًا." }
-        ] },
-      { head: "Who they go to, in order",
-        headAr: "من يقصدون بالترتيب",
-        points: [
-          { en: "<strong>Adam</strong> — the father of everyone, whom Allah created with His hand.",
-            ar: "<strong>آدم</strong> عليه السلام، أبو البشر، الذي خلقه الله بيده." },
-          { en: "<strong>Nuh</strong> — the first messenger sent to the people of the earth.",
-            ar: "<strong>نوح</strong> عليه السلام، أوّل رسولٍ إلى أهل الأرض." },
-          { en: "<strong>Ibrahim</strong> — the friend of Allah.",
-            ar: "<strong>إبراهيم</strong> عليه السلام، خليل الله." },
-          { en: "<strong>Musa</strong> — the one Allah spoke to directly.",
-            ar: "<strong>موسى</strong> عليه السلام، كليم الله." },
-          { en: "<strong>Isa</strong> — and he too says: myself, myself.",
-            ar: "<strong>عيسى</strong> عليه السلام، ويقول أيضًا: نفسي نفسي." },
-          { en: "And <strong>every single one of them says the same sentence</strong>: <em>myself, myself — go to someone else.</em>",
-            ar: "و<strong>يقول كلُّ واحدٍ منهم الكلمة نفسها</strong>: <em>نفسي نفسي، اذهبوا إلى غيري</em>." }
-        ] },
-      { head: "And then",
-        headAr: "ثمّ ماذا",
-        points: [
-          { en: "They reach the Prophet Muhammad ﷺ, and he says: <strong>“I am for it.”</strong>",
-            ar: "فينتهون إلى النبيّ محمّدٍ ﷺ فيقول: <strong>«أنا لها»</strong>." },
-          { en: "He does not argue or negotiate. He <strong>goes and prostrates beneath the Throne</strong> and stays there praising Allah — with words he is given on the spot and had never known.",
-            ar: "فلا يجادل ولا يشترط، بل <strong>ينطلق فيسجد تحت العرش</strong>، ويظلّ يحمد الله بمحامد يُفتح بها عليه عندها لم يكن يعرفها." },
-          { en: "Then he is told: <strong>raise your head; ask and you will be given; intercede and it will be accepted.</strong>",
-            ar: "ثمّ يُقال له: <strong>ارفع رأسك، وسَل تُعطَه، واشفع تُشفَّع</strong>." },
-          { en: "<strong>This is the moment the reckoning begins.</strong> Everything after it on this page happens because of it.",
-            ar: "<strong>وعند هذا يبدأ الحساب</strong>، وكلُّ ما بعده في هذه الصفحة إنّما وقع بسببه." }
-        ] }
     ]
   }
 },
@@ -640,43 +321,6 @@ const JOURNEY = [
   }
 },
 {
-  id: "j-prayer-first",
-  phase: "account",
-  icon: "🕌",
-  title: "The prayer is looked at first — and if it fails, nothing after it is examined",
-  titleAr: "أوّل ما يُنظر فيه الصلاة — فإن فسدت لم يُنظر فيما بعدها",
-  lead: "The single most practical thing on this whole page.",
-  leadAr: "أنفع ما في هذه الصفحة كلّها عملًا.",
-  body: [
-    { h: "The order of the reckoning",
-      hAr: "ترتيب الحساب",
-      en: "The Prophet ﷺ said: <em>“The first thing the servant will be held to account for on the Day of Resurrection is his prayer. If it is sound, he has succeeded and prospered. And if it is corrupt, he has failed and lost.</em>\n\n<em>“And if anything of his obligatory prayer is deficient, the Lord عز وجل says: look — does My servant have any voluntary prayers? — and the deficiency in the obligatory is completed from them. Then the rest of his deeds are dealt with in that way.”</em>",
-      ar: "قال النبيُّ ﷺ: «إنّ أوّل ما يُحاسب به العبد يوم القيامة من عمله صلاتُه؛ فإن صلَحت فقد أفلح وأنجح، وإن فسدت فقد خاب وخسر.\n\nفإن انتقص من فريضته شيء قال الربّ عزّ وجلّ: انظروا هل لعبدي من تطوّع؟ فيُكمَّل بها ما انتقص من الفريضة. ثمّ يكون سائر عمله على ذلك».",
-      ref: "Jami at-Tirmidhi, Hadith 413; Sunan Abu Dawud 864; Sunan an-Nasa'i 465 — from Abu Hurayrah",
-      strength: "Sahih — authenticated by al-Albani; at-Tirmidhi graded it Strong" }
-  ],
-  plain: {
-    lead: "If you take one thing away from this page, take this one — because it is the thing you can act on <strong>tonight</strong>.",
-    leadAr: "إن لم تأخذ من هذه الصفحة إلا شيئًا واحدًا فخذ هذا، فإنّه ما تستطيع العمل به <strong>الليلة</strong>.",
-    groups: [
-      { points: [
-          { en: "<strong>The prayer is looked at before anything else.</strong>",
-            ar: "<strong>يُنظر في الصلاة قبل كلّ شيء</strong>." },
-          { en: "If it is <strong>sound</strong> — he has succeeded, and the rest of the deeds are then looked at.",
-            ar: "فإن <strong>صلَحت</strong> فقد أفلح، ثمّ يُنظر في سائر العمل." },
-          { en: "If it is <strong>corrupt</strong> — the hadith's words are <em>“he has failed and lost”</em>.",
-            ar: "وإن <strong>فسدت</strong> فلفظ الحديث: <em>«فقد خاب وخسر»</em>." },
-          { en: "<strong>And here is the mercy in it:</strong> if the obligatory prayers are found lacking, Allah says <em>look — does My servant have any voluntary prayers?</em> — and <strong>the shortfall is topped up from them</strong>.",
-            ar: "<strong>وهنا الرحمة فيه:</strong> إذا نقصت الفريضة قال الله: <em>انظروا هل لعبدي من تطوّع؟</em> <strong>فيُكمَّل النقص منها</strong>." },
-          { en: "Which means the two rak'ahs you pray before Dhuhr, or the sunnah after Maghrib, or the two on entering the mosque, are <strong>not extras</strong>. They are the <strong>repair fund for your obligatory prayers</strong>.",
-            ar: "ومعناه أنّ الركعتين قبل الظهر، وسنّة المغرب، وتحيّة المسجد، <strong>ليست فضولًا</strong>، وإنّما هي <strong>ما يُرمَّم به نقص فرائضك</strong>." },
-          { en: "And the hadith ends by saying <strong>the rest of the deeds are handled the same way</strong> — the same repair applies to zakat, to fasting, and to the others.",
-            ar: "وختم الحديث بأنّ <strong>سائر العمل على ذلك</strong>؛ فالترميم نفسه يجري في الزكاة والصيام وغيرهما." }
-        ] }
-    ]
-  }
-},
-{
   id: "j-books-scales",
   phase: "account",
   icon: "📜",
@@ -685,18 +329,6 @@ const JOURNEY = [
   lead: "You know the result from how the book arrives, not from what is written in it.",
   leadAr: "تعرف النتيجة من كيفيّة وصول الكتاب، لا ممّا فيه.",
   body: [
-    { h: "Right hand, or behind the back",
-      hAr: "باليمين، أو من وراء الظهر",
-      en: "<em>“Then as for he who is given his record in his right hand, he will be judged with an easy reckoning and return to his people in joy. But as for he who is given his record behind his back, he will call for destruction and enter a Blaze.”</em> (84:7–12)\n\nAnd of what is in it: <em>“And the record will be placed, and you will see the criminals fearful of what is in it, saying: what is this book that leaves nothing small or great except that it has enumerated it? And they will find what they did present before them, and your Lord does not wrong anyone.”</em> (18:49)",
-      ar: "﴿فَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ • فَسَوۡفَ يُحَاسَبُ حِسَابٗا يَسِيرٗا • وَيَنقَلِبُ إِلَىٰٓ أَهۡلِهِۦ مَسۡرُورٗا • وَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ وَرَآءَ ظَهۡرِهِۦ • فَسَوۡفَ يَدۡعُواْ ثُبُورٗا • وَيَصۡلَىٰ سَعِيرًا﴾ [الانشقاق: ٧–١٢].\n\nوفيما فيه: ﴿وَوُضِعَ ٱلۡكِتَٰبُ فَتَرَى ٱلۡمُجۡرِمِينَ مُشۡفِقِينَ مِمَّا فِيهِ وَيَقُولُونَ يَٰوَيۡلَتَنَا مَالِ هَٰذَا ٱلۡكِتَٰبِ لَا يُغَادِرُ صَغِيرَةٗ وَلَا كَبِيرَةً إِلَّآ أَحۡصَىٰهَاۚ وَوَجَدُواْ مَا عَمِلُواْ حَاضِرٗاۗ وَلَا يَظۡلِمُ رَبُّكَ أَحَدٗا﴾ [الكهف: ٤٩].",
-      ref: "Surah Al-Inshiqaq 84:7–12; Surah Al-Kahf 18:49",
-      strength: "Quran" },
-    { h: "The Scales, weighed to the atom",
-      hAr: "الموازين، ووزن مثقال الذرّة",
-      en: "<em>“And We place the scales of justice for the Day of Resurrection, so no soul will be treated unjustly at all. And if there is the weight of a mustard seed, We will bring it forth. And sufficient are We as accountant.”</em> (21:47)\n\n<em>“So whoever does an atom's weight of good will see it, and whoever does an atom's weight of evil will see it.”</em> (99:7–8)\n\nAnd the Prophet ﷺ said: <em>“Two words light on the tongue, heavy on the Scale, beloved to the Most Merciful: Subhan Allahi wa bihamdih, Subhan Allahi'l-Azim.”</em>",
-      ar: "﴿وَنَضَعُ ٱلۡمَوَٰزِينَ ٱلۡقِسۡطَ لِيَوۡمِ ٱلۡقِيَٰمَةِ فَلَا تُظۡلَمُ نَفۡسٞ شَيۡـٔٗاۖ وَإِن كَانَ مِثۡقَالَ حَبَّةٖ مِّنۡ خَرۡدَلٍ أَتَيۡنَا بِهَاۗ وَكَفَىٰ بِنَا حَٰسِبِينَ﴾ [الأنبياء: ٤٧].\n\n﴿فَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٍ خَيۡرٗا يَرَهُۥ • وَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٖ شَرّٗا يَرَهُۥ﴾ [الزلزلة: ٧–٨].\n\nوقال ﷺ: «كلمتان خفيفتان على اللسان، ثقيلتان في الميزان، حبيبتان إلى الرحمن: سبحان الله وبحمده، سبحان الله العظيم».",
-      ref: "Surah Al-Anbiya 21:47; Surah Az-Zalzalah 99:7–8; the hadith is Sahih al-Bukhari, Book of Invocations, Hadith 6406, and Sahih Muslim 2694",
-      strength: "The verses are Quran; the hadith is agreed upon (al-Bukhari and Muslim)" }
   ],
   plain: {
     lead: "Two separate things happen here and people mix them up: <strong>you are handed a record</strong>, and then <strong>your deeds are weighed</strong>.",
@@ -729,8 +361,6 @@ const JOURNEY = [
             ar: "والمقياسان معًا يقولان شيئًا واحدًا: <strong>ليس هناك مقدارٌ أصغر من أن يُحسَب</strong>، لا في الخير ولا في الشرّ." },
           { en: "So <strong>nothing is too small to count</strong> — which cuts both ways, and is meant to.",
             ar: "فـ<strong>لا شيء أصغر من أن يُحسب</strong>، وهذا في الجهتين معًا، وذلك مقصود." },
-          { en: "And weight is <strong>not the same as effort</strong>. He ﷺ named two short phrases as <strong>light on the tongue and heavy on the Scale</strong>: <em>Subhan Allahi wa bihamdih, Subhan Allahi'l-Azim</em>.",
-            ar: "وليس <strong>الثِّقَل بقدر المشقّة</strong>؛ فقد سمّى ﷺ كلمتين <strong>خفيفتين على اللسان ثقيلتين في الميزان</strong>: <em>سبحان الله وبحمده، سبحان الله العظيم</em>." }
         ] }
     ]
   }
@@ -866,12 +496,6 @@ const JOURNEY = [
       ar: "قال النبيُّ ﷺ: «يخلص المؤمنون من النار، فيُحبَسون على قنطرةٍ بين الجنّة والنار، فيُقتصّ لبعضهم من بعضٍ مظالم كانت بينهم في الدنيا، حتى إذا هُذّبوا ونُقّوا أُذن لهم بدخول الجنّة».",
       ref: "Sahih al-Bukhari, Book of Softening the Hearts, Hadith 6535, and Book of Oppressions, Hadith 2440 — from Abu Sa'id al-Khudri",
       strength: "Sahih — Narrated by al-Bukhari" },
-    { h: "The one who is bankrupt",
-      hAr: "المُفلِس",
-      en: "The Prophet ﷺ asked: <em>“Do you know who the bankrupt one is?”</em> They said: the one among us with no money and no property. He said:\n\n<em>“The bankrupt of my nation is the one who comes on the Day of Resurrection with prayer, fasting and zakat — and comes having insulted this one, slandered that one, consumed the wealth of this one, spilled the blood of that one and struck this one. So this one is given from his good deeds and that one is given from his good deeds. And if his good deeds run out before what he owes is settled, their sins are taken and thrown upon him, and then he is thrown into the Fire.”</em>",
-      ar: "قال النبيُّ ﷺ: «أتدرون ما المُفلِس؟» قالوا: المُفلِس فينا من لا درهم له ولا متاع. فقال:\n\n«إنّ المُفلِس من أمّتي من يأتي يوم القيامة بصلاةٍ وصيامٍ وزكاة، ويأتي وقد شتم هذا، وقذف هذا، وأكل مال هذا، وسفك دم هذا، وضرب هذا؛ فيُعطى هذا من حسناته وهذا من حسناته. فإن فنيت حسناته قبل أن يُقضى ما عليه أُخذ من خطاياهم فطُرحت عليه، ثمّ طُرح في النار».",
-      ref: "Sahih Muslim, Book of Virtue and Good Manners, Hadith 2581 — from Abu Hurayrah",
-      strength: "Sahih — Narrated by Muslim" }
   ],
   plain: {
     lead: "This is the part that should change how you treat people <strong>this week</strong>, and it is the one most people have never heard.",
@@ -889,22 +513,6 @@ const JOURNEY = [
           { en: "Only <strong>when they are cleaned and purified</strong> are they permitted to enter.",
             ar: "ولا يُؤذن لهم <strong>حتى يُهذَّبوا ويُنقَّوا</strong>." }
         ] },
-      { head: "And what it means to be bankrupt there",
-        headAr: "ومعنى الإفلاس هناك",
-        points: [
-          { en: "The Companions thought <em>bankrupt</em> meant having no money. He ﷺ told them it means something else entirely.",
-            ar: "ظنّ الصحابة أنّ <em>المُفلِس</em> من لا مال له، فبيّن ﷺ أنّه شيءٌ آخر بالكلّيّة." },
-          { en: "A man arrives <strong>with prayer, fasting and zakat</strong> — a genuinely religious man.",
-            ar: "يأتي الرجل <strong>بصلاةٍ وصيامٍ وزكاة</strong>، وهو رجلٌ ذو دين." },
-          { en: "But he also <strong>insulted someone, slandered someone, took someone's money, hit someone, spilled someone's blood</strong>.",
-            ar: "لكنّه أيضًا <strong>شتم فلانًا، وقذف فلانًا، وأكل مال فلان، وضرب فلانًا، وسفك دم فلان</strong>." },
-          { en: "So <strong>his good deeds are handed over to them</strong>, one claimant at a time.",
-            ar: "فـ<strong>تُدفع حسناته إليهم</strong> واحدًا بعد واحد." },
-          { en: "And if the good deeds <strong>run out before the debts do</strong>, <strong>their sins are taken and put on him</strong> — and then he is thrown into the Fire.",
-            ar: "فإن <strong>فنيت حسناته قبل أن تُقضى الديون</strong> <strong>أُخذ من خطاياهم فطُرحت عليه</strong>، ثمّ طُرح في النار." },
-          { en: "<strong>The lesson is immediate:</strong> worship does not cancel what you owe people. Forgive what is owed to you, and settle what you owe — while it still costs you nothing but an apology.",
-            ar: "<strong>والعبرة عاجلة:</strong> العبادة لا تُسقِط حقوق الناس. فسامِح فيما لك، وأدِّ ما عليك، ما دام الأمر لا يكلّفك إلا اعتذارًا." }
-        ] }
     ]
   }
 },
@@ -912,17 +520,11 @@ const JOURNEY = [
   id: "j-paradise-entry",
   phase: "end2",
   icon: "🚪",
-  title: "The gate is knocked on — and the first meal",
-  titleAr: "يُقرَع الباب — وأوّل الطعام",
-  lead: "Eight gates, who opens the first one, and what is served.",
-  leadAr: "ثمانية أبواب، ومن يُفتح له أوّلًا، وما يُقدَّم.",
+  title: "Eight gates — and the first meal",
+  titleAr: "ثمانية أبواب — وأوّل الطعام",
+  lead: "How many gates there are, who is called from which, and what is served first.",
+  leadAr: "كم بابًا، ومن يُدعى من أيّها، وما يُقدَّم أوّلًا.",
   body: [
-    { h: "The first to knock",
-      hAr: "أوّل من يقرع الباب",
-      en: "The Prophet ﷺ said: <em>“I will come to the gate of Paradise on the Day of Resurrection and ask for it to be opened. The keeper will say: who are you? I will say: Muhammad. He will say: I was commanded concerning you — not to open for anyone before you.”</em>",
-      ar: "قال النبيُّ ﷺ: «آتي باب الجنّة يوم القيامة فأستفتح، فيقول الخازن: من أنت؟ فأقول: محمّد. فيقول: بك أُمرت، لا أفتح لأحدٍ قبلك».",
-      ref: "Sahih Muslim, Book of Faith, Hadith 197 — from Anas ibn Malik",
-      strength: "Sahih — Narrated by Muslim" },
     { h: "Eight gates — and some are called from more than one",
       hAr: "ثمانية أبواب — ومنهم من يُدعى من أكثر من باب",
       en: "The Prophet ﷺ said: <em>“Whoever spends a pair of anything in the way of Allah will be called from the gates of Paradise: O servant of Allah, this is good. So whoever was of the people of prayer will be called from the gate of prayer; whoever was of the people of jihad, from the gate of jihad; whoever was of the people of fasting, from the gate of Ar-Rayyan; whoever was of the people of charity, from the gate of charity.”</em>\n\nAbu Bakr رضي الله عنه asked whether anyone would be called from all of them, and he ﷺ said yes — and that he hoped Abu Bakr would be one of them.\n\nAnd he ﷺ said: <em>“In Paradise there are eight gates, among them a gate called Ar-Rayyan, which none enters but those who fast.”</em>",
@@ -937,8 +539,8 @@ const JOURNEY = [
       strength: "Sahih — Agreed upon (al-Bukhari and Muslim)" }
   ],
   plain: {
-    lead: "Three details here that are often told wrongly — including a number.",
-    leadAr: "ثلاثة تفاصيل يُخطئ الناس في نقلها، ومنها عدد.",
+    lead: "Two details here that are often told wrongly — one of them a number.",
+    leadAr: "تفصيلان يُخطئ الناس في نقلهما، وأحدهما عدد.",
     groups: [
       { head: "The number of gates",
         headAr: "عدد الأبواب",
@@ -951,14 +553,6 @@ const JOURNEY = [
             ar: "والأبواب مسمّاةٌ بـ<strong>الأعمال</strong>: باب الصلاة، وباب الجهاد، وباب الصدقة، و<strong>الريّان</strong> الذي <strong>لا يدخله إلا الصائمون</strong>." },
           { en: "And some people are <strong>called from all of them</strong> — the Prophet ﷺ said he hoped Abu Bakr would be one of them.",
             ar: "ومنهم من <strong>يُدعى من الأبواب كلّها</strong>؛ ورجا النبيُّ ﷺ أن يكون أبو بكر منهم." }
-        ] },
-      { head: "Who goes in first",
-        headAr: "من يدخل أوّلًا",
-        points: [
-          { en: "The Prophet ﷺ knocks, and the gatekeeper asks who it is. He says: <strong>Muhammad</strong>.",
-            ar: "يستفتح النبيُّ ﷺ، فيقول الخازن: من أنت؟ فيقول: <strong>محمّد</strong>." },
-          { en: "The keeper answers: <strong>“I was commanded concerning you — not to open for anyone before you.”</strong>",
-            ar: "فيقول: <strong>«بك أُمرت، لا أفتح لأحدٍ قبلك»</strong>." }
         ] },
       { head: "The first meal",
         headAr: "أوّل الطعام",
