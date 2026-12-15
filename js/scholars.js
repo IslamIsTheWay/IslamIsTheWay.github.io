@@ -215,7 +215,7 @@ const FIQH_RULINGS = [
     ],
     evidence: [
       { en: "Whoever forgets a prayer, let him pray it when he remembers it — there is no expiation for it but that. (In Muslim's narration: \"whoever forgets a prayer or sleeps through it\".)",
-        ar: "مَنْ نَسِيَ صَلَاةً فَلْيُصَلِّ إِذَا ذَكَرَهَا، لَا كَفَّارَةَ لَهَا إِلَّا ذَلِكَ",
+        ar: "مَنْ نَسِيَ صَلَاةً فَلْيُصَلِّ إِذَا ذَكَرَهَا، لَا كَفَّارَةَ لَهَا إِلَّا ذَلِكَ (وفي رواية مسلم: «مَنْ نَسِيَ صَلَاةً أَوْ نَامَ عَنْهَا»)",
         ref: "Sahih al-Bukhari, Book of the Times of Prayer, Hadith 597 — Sahih, agreed upon", refAr: "صحيح البخاري، كتاب مواقيت الصلاة، حديث ٥٩٧ — صحيح، متفق عليه" }
     ],
     scholars: [
@@ -456,7 +456,7 @@ const FIQH_RULINGS = [
         work: "Majmu' Fatawa wa Rasa'il Ibn Uthaymeen", workAr: "«مجموع فتاوى ورسائل ابن عثيمين»" }
     ],
     difference: "The disagreement is real. Some scholars — Ibn Hazm most prominently, and a number of contemporaries — held instrumental music permissible, arguing over the chain of the Bukhari narration and over what the companion's explanation of Luqman 31:6 establishes. Weighing it honestly: the overwhelming majority of scholars across the four schools held it forbidden, and that is the stronger and better-supported position. But someone who follows the other view is following scholars, not following nothing.",
-    differenceAr: "والخلاف حقيقيّ. فذهب بعض أهل العلم — وأشهرهم ابن حزم، وجماعةٌ من المعاصرين — إلى الإباحة، ونازعوا في إسناد حديث البخاري وفي دلالة تفسير الصحابي لآية لقمان. والإنصاف: أن جمهور أهل العلم في المذاهب الأربعة على التحريم، وهو الأقوى دليلًا. ومن أخذ بالقول الآخر فقد قلّد أهل علمٍ لا هوًى مجردًا.",
+    differenceAr: "والخلاف حقيقيّ. فذهب بعض أهل العلم — وأشهرهم ابن حزم، وجماعةٌ من المعاصرين — إلى الإباحة، ونازعوا في إسناد حديث البخاري وفي دلالة تفسير الصحابي لآية لقمان (٦). والإنصاف: أن جمهور أهل العلم في المذاهب الأربعة على التحريم، وهو الأقوى دليلًا. ومن أخذ بالقول الآخر فقد قلّد أهل علمٍ لا هوًى مجردًا.",
     verify: "binbaz.org.sa and binothaimeen.net for the majority position; read Ibn Hazm's own argument if you want the other side in its own words.",
     verifyAr: "binbaz.org.sa و binothaimeen.net لقول الجمهور؛ ومن أراد القول الآخر بنصّه فليقرأ كلام ابن حزم.",
     keys: ["music", "songs", "singing", "instruments", "listen to music", "duff", "nasheed",

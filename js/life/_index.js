@@ -79,7 +79,7 @@
         en: "Ibn Mas'ud explained “its true recital” as: to make lawful what it makes lawful, forbid what it forbids, and read it as Allah revealed it.",
         ar: "فسّر ابن مسعود رضي الله عنه {q 2:121 4-5 حق} بأن يُحلّ حلاله، ويحرّم حرامه، ويقرأه كما أنزله الله.",
         src: "Tafsir at-Tabari and Tafsir Ibn Kathir on 2:121 — a companion's explanation",
-        srcAr: "تفسير الطبري وتفسير ابن كثير عند هذه الآية — تفسيرُ صحابيّ",
+        srcAr: "تفسير الطبري وتفسير ابن كثير عند آية البقرة ١٢١ — تفسيرُ صحابيّ",
         s: "athar" }] },
     { v: "62:5",
       say: "Allah gives an image for people who were given a Book and did not carry it in their lives: a donkey carrying books. The load is real; the benefit is none.",

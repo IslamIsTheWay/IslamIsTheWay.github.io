@@ -68,7 +68,7 @@ const REVIVAL = {
       bodyAr: "قال ابن عمر رضي الله عنهما: سمعت رسول الله ﷺ يقول: «إذا تبايعتم بالعِينة، وأخذتم أذناب البقر، ورضيتم بالزرع، وتركتم الجهاد، سلّط الله عليكم ذلًّا لا ينزعه حتى ترجعوا إلى دينكم».\n\n(والعِينة بيعٌ يُحتال به على الربا، فيبيع السلعة بثمنٍ مؤجَّل ثم يشتريها نقدًا بأقلّ منه. وليس المقصود الزرع ولا البقر في أنفسهما، وإنما قومٌ انصرفوا بالكلّية إلى دَعَتهم، والتمسوا في صمتٍ المخارج ممّا أُمروا به.)",
       arabic: "سَلَّطَ اللَّهُ عَلَيْكُمْ ذُلًّا لَا يَنْزِعُهُ حَتَّى تَرْجِعُوا إِلَى دِينِكُمْ",
       note: "The whole answer to \"how do we get out of this?\" is inside the hadith that describes the problem. He did not say the humiliation lifts when the enemy weakens, or when we are richer, or when someone else stops doing something to us. He said it lifts when we return to our religion — and not before.\n\nHonesty about the grading: al-Albani graded this Sahih, and so did Muhammad Muhyi ad-Din Abdul Hamid. Zubair Ali Zai graded it weak. So the scholars genuinely differ on this chain, and anyone quoting it should say so. Its meaning, however, is confirmed by verses whose authority nobody disputes — 13:11 and 8:53 below say exactly the same thing.",
-      noteAr: "وجواب سؤال «كيف نخرج من هذا؟» كلُّه داخل الحديث الذي وصف الداء. فلم يقل ﷺ إنّ الذلّ يُرفع إذا ضعف العدوّ، ولا إذا كثر المال، ولا إذا كفّ غيرنا عمّا يصنعه بنا. بل قال: «حتى ترجعوا إلى دينكم» — ولا قبل ذلك.\n\nوأمانةٌ في الدرجة: صحّحه الألباني، وصحّحه محمد محيي الدين عبد الحميد، وضعّفه زبير علي زئي. فالخلاف في هذا الإسناد خلافٌ حقيقيّ بين أهل العلم، ومن نقله فحقُّه أن يبيّن ذلك. وأما معناه فتشهد له آياتٌ لا ينازع أحدٌ في حجّيتها، وهما آيتا الرعد والأنفال الآتيتان، تقولان الشيء نفسه بعينه.",
+      noteAr: "وجواب سؤال «كيف نخرج من هذا؟» كلُّه داخل الحديث الذي وصف الداء. فلم يقل ﷺ إنّ الذلّ يُرفع إذا ضعف العدوّ، ولا إذا كثر المال، ولا إذا كفّ غيرنا عمّا يصنعه بنا. بل قال: «حتى ترجعوا إلى دينكم» — ولا قبل ذلك.\n\nوأمانةٌ في الدرجة: صحّحه الألباني، وصحّحه محمد محيي الدين عبد الحميد، وضعّفه زبير علي زئي. فالخلاف في هذا الإسناد خلافٌ حقيقيّ بين أهل العلم، ومن نقله فحقُّه أن يبيّن ذلك. وأما معناه فتشهد له آياتٌ لا ينازع أحدٌ في حجّيتها، وهما آيتا الرعد (١١) والأنفال (٥٣) الآتيتان، تقولان الشيء نفسه بعينه.",
       ref: "Sunan Abu Dawud, Book of Transactions (al-Buyu'), Hadith 3462 — narrated from Ibn Umar", refAr: "سنن أبي داود، كتاب البيوع، حديث ٣٤٦٢ — عن ابن عمر",
       strength: "Outside the two Sahihs — narrated by Abu Dawud; graded Sahih by al-Albani and by Muhammad Muhyi ad-Din Abdul Hamid, and graded weak by Zubair Ali Zai. The scholars differ.", strengthAr: "خارج الصحيحين — رواه أبو داود، وصحّحه الألباني ومحمد محيي الدين عبد الحميد، وضعّفه زبير علي زئي. والخلاف بين أهل العلم قائم.",
       strengthAr: "خارج الصحيحين — رواه أبو داود، وصحّحه الألباني ومحمد محيي الدين عبد الحميد، وضعّفه زبير علي زئي. والخلاف فيه ثابت."
@@ -138,7 +138,7 @@ const REVIVAL = {
   stepsTitle: "The way back — what one person can actually do",
   stepsTitleAr: "طريق الرجوع — ما يقدر عليه الواحد فعلًا",
   stepsIntro: "13:11 puts the change inside people. So the way back is not a plan for a government; it is a list of things a person can begin today, and none of them requires permission from anyone.",
-  stepsIntroAr: "آية الرعد تجعل التغيير في الأنفس، فليس طريق الرجوع خطّةً لحكومة، وإنما هو أمورٌ يبدؤها المرء اليوم، وليس فيها شيءٌ يحتاج إلى إذنٍ من أحد.",
+  stepsIntroAr: "آية الرعد (١١) تجعل التغيير في الأنفس، فليس طريق الرجوع خطّةً لحكومة، وإنما هو أمورٌ يبدؤها المرء اليوم، وليس فيها شيءٌ يحتاج إلى إذنٍ من أحد.",
   steps: [
     {
       id: "rv-prayer",
@@ -199,7 +199,7 @@ const REVIVAL = {
       short: "Not pretending there are no differences — refusing to turn every difference into a war.",
       shortAr: "ليس التظاهرَ بأن لا خلاف — بل الامتناعَ عن جعل كلّ خلافٍ حربًا.",
       body: "8:46 said the strength goes when the disputing starts, and this is the one on the list that costs the most pride to act on.\n\nIt does not mean pretending there are no differences. This site has a whole section where scholars are shown disagreeing, by name, with the weight of the evidence stated on each side — because that is how the scholars themselves handled it. What it means is refusing to make every difference a war, and refusing to treat a Muslim who differs on a secondary matter as an enemy.",
-      bodyAr: "قالت آية الأنفال إنّ القوّة تذهب إذا وقع التنازع، وهذه أثقلها على النفس وأشدّها على الكِبْر.\n\nوليس معناها التظاهر بأن لا خلاف. ففي هذا الموقع بابٌ كامل يُعرض فيه اختلاف العلماء بأسمائهم، مع بيان وجه الدليل عند كلّ فريق، لأنّ هذا صنيع أهل العلم أنفسهم. وإنما معناها ألّا يُجعل كلّ خلافٍ حربًا، وألّا يُعامَل المسلم المخالف في مسألةٍ فرعيّةٍ معاملة العدوّ.",
+      bodyAr: "قالت آية الأنفال (٤٦) إنّ القوّة تذهب إذا وقع التنازع، وهذه أثقلها على النفس وأشدّها على الكِبْر.\n\nوليس معناها التظاهر بأن لا خلاف. ففي هذا الموقع بابٌ كامل يُعرض فيه اختلاف العلماء بأسمائهم، مع بيان وجه الدليل عند كلّ فريق، لأنّ هذا صنيع أهل العلم أنفسهم. وإنما معناها ألّا يُجعل كلّ خلافٍ حربًا، وألّا يُعامَل المسلم المخالف في مسألةٍ فرعيّةٍ معاملة العدوّ.",
       evidence: [
         { en: "\"And hold firmly to the rope of Allah, all together, and do not become divided.\"",
           ar: "﴿وَٱعۡتَصِمُواْ بِحَبۡلِ ٱللَّهِ جَمِيعٗا وَلَا تَفَرَّقُواْۚ﴾",

@@ -288,7 +288,7 @@ const GRAVE = {
           extraRef: "Surah Ta-Ha (20:124)",
           extraRefAr: "سورة طه (٢٠:١٢٤)",
           note: "A number of the early scholars, among them Ibn Mas'ud and Abu Hurayrah, read \"a constricted life\" in 20:124 as the punishment of the grave specifically — because the verse then moves on to the Day of Resurrection as a separate thing after it. Others read it as a narrowed life in this world. Both readings are held; this is a tafsir difference and not a text, and it is marked as one.",
-          noteAr: "وذهب جماعةٌ من السلف، منهم ابنُ مسعود وأبو هريرة، إلى أنّ ﴿مَعِيشَةٗ ضَنكٗا﴾ في آية طه هي عذابُ القبر بعينه — لأنّ الآية انتقلت بعدها إلى يوم القيامة أمرًا آخر. وحملها آخرون على ضِيق العيش في الدنيا. والقولان محفوظان، وهذا خلافٌ في التفسير لا نصّ، وقد بُيِّن أنه كذلك.",
+          noteAr: "وذهب جماعةٌ من السلف، منهم ابنُ مسعود وأبو هريرة، إلى أنّ ﴿مَعِيشَةٗ ضَنكٗا﴾ في آية طه (١٢٤) هي عذابُ القبر بعينه — لأنّ الآية انتقلت بعدها إلى يوم القيامة أمرًا آخر. وحملها آخرون على ضِيق العيش في الدنيا. والقولان محفوظان، وهذا خلافٌ في التفسير لا نصّ، وقد بُيِّن أنه كذلك.",
           keys: ["grave squeezing", "grave gets tight", "ribs crushed", "pressure of the grave", "narrow grave", "constricted life", "does the grave squeeze you",
                  "ضمة القبر", "ضيق القبر", "تختلف اضلاعه", "يضيق عليه قبره", "معيشة ضنكا", "هل يضيق القبر"]
         },

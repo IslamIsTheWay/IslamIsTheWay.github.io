@@ -445,7 +445,7 @@ const PILLARS = {
       strength: "Sahih — narrated by al-Bukhari",
       strengthAr: "صحيح — رواه البخاري",
       note: "A sa' is about 2.5 to 3 kilograms of the food itself. Whether the value may be given in money instead is a long-standing disagreement between the schools; the text names food.",
-      noteAr: "والصاعُ نحوُ كيلوين ونصف إلى ثلاثة كيلوات من الطعام نفسه. وإخراجُ القيمة نقدًا مسألةُ خلافٍ قديمٍ بين المذاهب، والنصُّ إنما ذكر الطعام."
+      noteAr: "والصاعُ نحوُ ٢٫٥ إلى ٣ كيلوغرامات من الطعام نفسه. وإخراجُ القيمة نقدًا مسألةُ خلافٍ قديمٍ بين المذاهب، والنصُّ إنما ذكر الطعام."
     }
   },
 

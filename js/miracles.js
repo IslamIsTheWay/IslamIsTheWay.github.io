@@ -402,8 +402,8 @@ const MIRACLES = {
     when: "The nuclear pathway was set out in 1957 in the paper by Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle, known ever since as B2FH.",
     whenAr: "بُيّن المسارُ النوويُّ سنة ١٩٥٧م في بحث مارغريت بربدج وجيفري بربدج ووليم فاولر وفريد هويل، المعروف منذ ذلك الحين بـ«بي تربيع إف إتش».",
     grade: "partial",
-    caution: "A fit, not a proof — and the reason is 39:6, four words of the Quran that settle what أنزل can mean. The astrophysics is true and worth knowing. Building a proof on the verb is not safe.",
-    cautionAr: "موافقةٌ لا برهان — والسببُ آيةُ الزمر، وهي كلماتٌ من القرآن تحسم ما يحتمله لفظُ **أنزل**. والفيزياءُ صحيحةٌ جديرةٌ بأن تُعلم. وأمّا بناءُ برهانٍ على الفعل نفسه فليس بمأمون.",
+    caution: "A fit, not a proof — and the reason is 39:6, a few words of the Quran that settle what أنزل can mean. The astrophysics is true and worth knowing. Building a proof on the verb is not safe.",
+    cautionAr: "موافقةٌ لا برهان — والسببُ آيةُ الزمر (٦)، وهي كلماتٌ قليلةٌ من القرآن تحسم ما يحتمله لفظُ **أنزل**. والفيزياءُ صحيحةٌ جديرةٌ بأن تُعلم. وأمّا بناءُ برهانٍ على الفعل نفسه فليس بمأمون.",
     keys: ["iron","stars","supernova","nucleosynthesis","anzalna","B2FH",
            "الحديد","النجوم","المستعر","أنزلنا","التخليق النووي","الفلك"]
   }],

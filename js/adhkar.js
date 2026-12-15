@@ -224,7 +224,7 @@ const ADHKAR = [
     count: 100,
     countEn: "After every obligatory prayer",
     countAr: "بعد كل صلاة مكتوبة",
-    virtue: "The Prophet ﷺ said whoever does this after every prayer — that is ninety-nine — and completes the hundred with the words of tahlil, his sins are forgiven even if they were like the foam of the sea.",
+    virtue: "The Prophet ﷺ said: whoever glorifies Allah after every prayer thirty-three times, praises Him thirty-three times and declares His greatness thirty-three times — that is ninety-nine — and completes the hundred by saying “There is no god but Allah alone, with no partner; His is the dominion and His the praise, and He has power over all things”, his sins are forgiven even if they were like the foam of the sea.",
     virtueAr: "قال النبي ﷺ: من سبّح الله في دُبُر كل صلاة ثلاثًا وثلاثين، وحمد الله ثلاثًا وثلاثين، وكبّر الله ثلاثًا وثلاثين، فتلك تسعٌ وتسعون، وقال تمام المئة: لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير — غُفرت خطاياه وإن كانت مثل زَبَد البحر.",
     ref: "Sahih Muslim, Book of Mosques and Places of Prayer; and Sahih al-Bukhari, Book of Adhan, Hadith 843", refAr: "صحيح مسلم، كتاب المساجد ومواضع الصلاة؛ وصحيح البخاري، كتاب الأذان، حديث ٨٤٣",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
