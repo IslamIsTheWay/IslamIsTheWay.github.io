@@ -38,6 +38,12 @@ FIND = """() => {
     if (r.width < 1 || r.height < 1) return;
     if (r.right > vw + 2 || r.left < -2) {
       if (el.scrollWidth > el.clientWidth + 2 && s.overflowX !== 'visible') return; // a deliberate scroller
+      // ...and what is INSIDE one: the chips of a row you swipe along (the
+      // "On this page" bar on a phone) are meant to run past the edge.
+      for (let a = el.parentElement; a && a !== document.body; a = a.parentElement) {
+        const o = getComputedStyle(a).overflowX;
+        if ((o === 'auto' || o === 'scroll') && a.scrollWidth > a.clientWidth + 2) return;
+      }
       wide.push({ tag: el.tagName.toLowerCase(), cls: (el.className || '').toString().slice(0, 40),
                   left: Math.round(r.left), right: Math.round(r.right),
                   text: (el.innerText || '').trim().slice(0, 40) });

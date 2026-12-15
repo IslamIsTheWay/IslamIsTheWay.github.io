@@ -18,7 +18,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612151624" />
+  <link rel="stylesheet" href="css/style.css?v=202612151646" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <!-- Installable as an app (PWA). The service worker is network-first and
        cannot cause a stale page — see the note at the top of sw.js. -->
@@ -102,6 +102,17 @@
         <a href="#rise"><span class="en-only">Will we rise again?</span><span class="ar-only" dir="rtl">هل نعود؟</span></a>
         <a href="#closing-end"><span class="en-only">So what do we do now?</span><span class="ar-only" dir="rtl">فماذا نفعل الآن؟</span></a>
       </nav>
+
+      <!-- EVERY NAME, ONE TAP FROM THE TOP (owner, 15 December 2026). On a
+           phone "Who Built It" starts some twenty screens down, so a reader
+           who wanted Ibn Sina never got to him. One line until it is opened
+           ("not taking too much space"); opened, every card's name, grouped
+           by subject in the same order as the list below, each a link
+           straight to the card. Filled by renderGoldJump(). -->
+      <details class="gold-jump" id="goldJump">
+        <summary id="goldJumpSummary"></summary>
+        <div class="gold-jump-body" id="goldJumpBody"></div>
+      </details>
 
       <div id="overviewBox"></div>
     </div>
@@ -266,18 +277,18 @@
        translations from it, and without it every "Surah Al-Baqarah (2:170)"
        on this page renders half in Arabic and half in English. Every other
        content page already loads it, so it is almost always cached. -->
-  <script src="js/data.js?v=202612151624"></script>
-  <script src="js/golden.js?v=202612151624"></script>
+  <script src="js/data.js?v=202612151646"></script>
+  <script src="js/golden.js?v=202612151646"></script>
   <!-- The closing discussion. Its own file because it is long, and because
        it is prose rather than the data the rest of the page is built from. -->
   <!-- Full lives of the figures, and the women comparison. -->
-  <script src="js/golden-lives.js?v=202612151624"></script>
+  <script src="js/golden-lives.js?v=202612151646"></script>
   <!-- Before you are dazzled: both sides, honestly. -->
-  <script src="js/golden-mirror.js?v=202612151624"></script>
-  <script src="js/golden-closing.js?v=202612151624"></script>
+  <script src="js/golden-mirror.js?v=202612151646"></script>
+  <script src="js/golden-closing.js?v=202612151646"></script>
   <!-- Will we rise again? Shared with judgement.html — one file, two pages,
        and it carries its own renderer so the two cannot drift. -->
-  <script src="js/rise.js?v=202612151624"></script>
+  <script src="js/rise.js?v=202612151646"></script>
   <script>
     // Blank lines in the written text become real paragraphs, the same way
     // the stories page does it.
@@ -800,9 +811,73 @@
         </article>`;
     }
 
+    /* The names as people say them — "al-Khwarizmi", not "Muhammad ibn Musa
+       al-Khwarizmi" — so the opened panel is half as tall on a phone. The
+       card it leads to carries the full name. Keyed by the full English name;
+       a name not listed here is shown in full. */
+    const SHORT_NAMES = {
+      "Muhammad ibn Musa al-Khwarizmi": ["al-Khwarizmi", "الخوارزمي"],
+      "Abu Yusuf Yaqub al-Kindi": ["al-Kindi", "الكندي"],
+      "Jamshid al-Kashi": ["al-Kashi", "الكاشي"],
+      "Muhammad ibn Jabir al-Battani": ["al-Battani", "البتّاني"],
+      "Abu ar-Rayhan al-Biruni": ["al-Biruni", "البيروني"],
+      "Abu Ishaq az-Zarqali": ["az-Zarqali", "الزرقالي"],
+      "Nasir ad-Din at-Tusi": ["at-Tusi", "الطوسي"],
+      "Abu Bakr ar-Razi": ["ar-Razi", "الرازي"],
+      "Abu al-Qasim az-Zahrawi": ["az-Zahrawi", "الزهراوي"],
+      "Abu Marwan ibn Zuhr": ["Ibn Zuhr", "ابن زُهر"],
+      "Ibn al-Haytham": ["Ibn al-Haytham", "ابن الهيثم"],
+      "Abd ar-Rahman al-Khazini": ["al-Khazini", "الخازني"],
+      "Badi az-Zaman al-Jazari": ["al-Jazari", "الجزري"],
+      "The Banu Musa brothers": ["Banu Musa", "بنو موسى"],
+      "Abbas ibn Firnas": ["Ibn Firnas", "ابن فرناس"],
+      "Taqi ad-Din Muhammad ibn Ma'ruf": ["Taqi ad-Din", "تقيّ الدين"],
+      "Muhammad al-Idrisi": ["al-Idrisi", "الإدريسي"],
+      "Fatima al-Fihri and al-Qarawiyyin": ["Fatima al-Fihri", "فاطمة الفهرية"],
+      "The bimaristan — the hospital as we know it": ["The bimaristan", "البيمارستان"],
+      "Paper — and what it did": ["Paper", "الورق"],
+      "Abu al-Hasan al-Uqlidisi": ["al-Uqlidisi", "الإقليدسي"],
+      "Abd ar-Rahman as-Sufi": ["as-Sufi", "الصوفي"],
+      "Ahmad al-Farghani": ["al-Farghani", "الفرغاني"],
+      "Ibn Yunus": ["Ibn Yunus", "ابن يونس"],
+      "Kamal ad-Din al-Farisi": ["al-Farisi", "الفارسي"],
+      "Abu Nasr al-Farabi": ["al-Farabi", "الفارابي"],
+      "The Nizamiyya schools": ["The Nizamiyya", "المدارس النظاميّة"]
+    };
+
+    function renderGoldJump() {
+      const ar = n => String(n).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]);
+      document.getElementById("goldJumpSummary").innerHTML =
+        `<span class="en-only">👥 Go straight to a name — all ${IN_ORDER.length} in “Who Built It”, by subject</span>` +
+        `<span class="ar-only" dir="rtl">👥 اذهب مباشرةً إلى اسم — كلُّ الـ${ar(IN_ORDER.length)} في «من بناه»، حسب العلم</span>`;
+      const body = document.getElementById("goldJumpBody");
+      body.innerHTML = GOLDEN_FIELDS.map(c => {
+        const group = IN_ORDER.filter(f => f.cat === c.id);
+        if (!group.length) return "";
+        return `<div class="gold-jump-field">
+            <div class="gold-jump-label">${c.icon} <span class="en-only">${c.en}</span><span class="ar-only" dir="rtl">${c.ar}</span></div>
+            <ul class="gold-jump-names">${group.map(f => { const sh = SHORT_NAMES[f.name] || [f.name, f.nameAr];
+              return `<li><a class="gold-jump-a" href="#${f.id}"><span class="en-only">${sh[0]}</span><span class="ar-only" dir="rtl">${sh[1]}</span></a></li>`; }).join("")}</ul>
+          </div>`;
+      }).join("");
+      /* A name whose card is not drawn — a subject tab or a search is narrowing
+         the list — brings the full list back first, so the link always lands. */
+      body.addEventListener("click", e => {
+        const a = e.target.closest && e.target.closest("a.gold-jump-a");
+        if (!a) return;
+        if (!document.getElementById(a.getAttribute("href").slice(1))) {
+          goldCat = "all";
+          document.getElementById("goldSearch").value = "";
+          renderTabs();
+          renderFigures();
+        }
+      });
+    }
+
     renderOverview();
     renderTimeline();
     renderRoot();
+    renderGoldJump();
     renderTabs();
     renderFigures();
     renderTaken();
@@ -949,12 +1024,12 @@
     });
   </script>
 
-  <script src="js/wordlens.js?v=202612151624"></script>
+  <script src="js/wordlens.js?v=202612151646"></script>
 
-  <script src="js/resume.js?v=202612151624"></script>
-  <script src="js/main.js?v=202612151624"></script>
-  <script src="js/reading.js?v=202612151624"></script>
-  <script src="js/nav.js?v=202612151624"></script>
-  <script src="js/i18n.js?v=202612151624"></script>
+  <script src="js/resume.js?v=202612151646"></script>
+  <script src="js/main.js?v=202612151646"></script>
+  <script src="js/reading.js?v=202612151646"></script>
+  <script src="js/nav.js?v=202612151646"></script>
+  <script src="js/i18n.js?v=202612151646"></script>
 </body>
 </html>

@@ -8710,3 +8710,21 @@ again?" sat between the angels and the closing.
   page lets the browser skip laying out off-screen sections, and innerText
   of a section not yet laid out is EMPTY — a "does not contain" check then
   passes without reading anything.
+
+## Golden Age: every name one tap from the top (15 December 2026, later)
+
+* The owner: the page is very long; the scientists' names were not clickable
+  and their details sat far below, where nobody scrolls (on a phone "Who
+  Built It" starts about 20,000px down). He asked for short clickable
+  sections at the beginning, "making sure these click buttons aren't taking
+  too much space".
+* golden.html `#goldJump`, under the "On this page" bar: one line ("Go
+  straight to a name"). Opened, the 41 names by subject, in the list's own
+  order, using the names people say (`SHORT_NAMES`: al-Khwarizmi, not
+  Muhammad ibn Musa al-Khwarizmi; the card keeps the full name). Each is a
+  link to its card. If a subject tab or a search has filtered that card out,
+  tapping the name brings the full list back first. The card you land on gets
+  a gold ring (`.gold-card:target`).
+* On a phone, every page's "On this page" bar is ONE line you swipe along
+  (golden.html: 61px instead of 317px). tools/phonecheck.py now exempts the
+  contents of a deliberate horizontal scroller, not only the scroller.
