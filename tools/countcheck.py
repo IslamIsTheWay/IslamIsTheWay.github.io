@@ -68,6 +68,10 @@ def visit(br, ua, extra=""):
     for host in COUNTERS:
         ctx.route("**" + host + "**", counter)
     ctx.route("**everyayah.com**", lambda r: r.abort())
+    # The full record in Supabase (15 December 2026) would take this walk for
+    # a real visitor's: this browser is made to look like a person, under the
+    # real address. Nothing may reach the owner's database from here.
+    ctx.route("**supabase.co**", lambda r: r.abort())
     pg = ctx.new_page()
     pg.on("pageerror", lambda e: errs.append(str(e)[:150]))
     pg.goto(SITE + "index.html", wait_until="load")

@@ -3206,6 +3206,52 @@ html.lang-ar .en-only { display: none !important; }
 }
 .fb-admin-meta { font-size: .78rem; color: var(--text-muted); margin-bottom: 6px; }
 .fb-admin-msg { font-size: .95rem; line-height: 1.8; white-space: pre-wrap; margin: 0; }
+/* Visitors' messages from Supabase (17 December 2026) */
+.fb-admin-signin {
+  background: var(--green-pale);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin: 6px 0 16px;
+}
+.fb-admin-signin label { display: block; font-size: .9rem; line-height: 1.7; margin-bottom: 8px; }
+.fb-admin-signin-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.fb-admin-signin-row input {
+  flex: 1 1 220px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+}
+.fb-admin-signin-msg { margin: 8px 0 0; font-size: .86rem; font-weight: 600; color: #d9534f; }
+.fb-admin-signin-msg:empty { display: none; }
+.fb-admin-reply { font-size: .84rem; margin-bottom: 6px; color: var(--green-dark); }
+.fb-admin-del { margin-top: 10px; }
+.fb-admin-item.is-test { border-inline-start-color: #c9a227; }
+.fb-tag {
+  display: inline-block;
+  font-size: .72rem;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 1px 8px;
+  margin-inline-start: 6px;
+  background: #f1e6c8;
+  color: #5c4400;
+}
+.fb-tag-new { background: var(--green-fill); color: #fff; }
+.fb-tab-count {
+  display: inline-block;
+  min-width: 1.5em;
+  margin-inline-start: 6px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #c0392b;
+  color: #fff;
+  font-size: .75rem;
+  line-height: 1.6;
+  text-align: center;
+}
+.fb-admin-older { margin-top: 16px; font-size: .84rem; color: var(--text-muted); }
 .fb-admin-empty {
   background: var(--green-pale);
   border-radius: 10px;

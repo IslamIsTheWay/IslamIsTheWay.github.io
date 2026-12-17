@@ -9,7 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612171125" />
+  <link rel="stylesheet" href="css/style.css?v=202612171947" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <style>
     /* The dashboard is the owner's own page and it follows the theme like
@@ -129,7 +129,7 @@
         <button type="button" data-sec="videos">🎬 Videos</button>
         <button type="button" data-sec="payment">💳 Payment</button>
         <button type="button" data-sec="contact">📞 Contact</button>
-        <button type="button" data-sec="feedback">💬 Feedback</button>
+        <button type="button" data-sec="feedback">💬 Visitors' messages</button>
         <button type="button" data-sec="recitations" id="tabRecitations" style="display:none;">🎧 Recitations</button>
         <button type="button" data-sec="analytics" id="tabAnalytics" style="display:none;">📊 Analytics</button>
       </nav>
@@ -172,6 +172,7 @@
         <div class="stat-how">
           <p><span class="en-only"><strong>How to read them.</strong> A visit is one person opening the site, until they close it. Each visit counts <strong>once</strong> in the total, and <strong>once</strong> on each page it opens — reloading a page, or coming back to it in the same visit, adds nothing. So a visit that opens three pages adds 1 to the total and 1 to each of the three, which is why the pages added together come to more than the total.</span><span class="ar-only" dir="rtl"><strong>كيف تُقرأ.</strong> الزيارة: شخصٌ يفتح الموقع حتى يغلقه. تُحسب كلّ زيارةٍ <strong>مرّةً واحدة</strong> في المجموع، و<strong>مرّةً واحدة</strong> في كلّ صفحةٍ تفتحها — فإعادة تحميل الصفحة، أو الرجوع إليها في الزيارة نفسها، لا تزيد شيئًا. فالزيارة التي تفتح ثلاث صفحات تزيد المجموع واحدًا، وتزيد كلّ صفحةٍ منها واحدًا؛ ولذلك يكون مجموع الصفحات أكبر من مجموع الزيارات.</span></p>
           <p><span class="en-only"><strong>Not counted, since 28 November 2026:</strong> search engines and other robots that read the site by themselves, and any device signed in to this dashboard — so your own visits are left out. Clicks on the menu are no longer counted separately: they were the same visits as the pages they opened.</span><span class="ar-only" dir="rtl"><strong>لا يُحسب، منذ ٢٨ نوفمبر ٢٠٢٦:</strong> محرّكات البحث والبرامج الآليّة التي تقرأ الموقع وحدها، وأيّ جهازٍ مسجَّلٍ في هذه اللوحة — فزياراتك أنت لا تدخل في الأرقام. ولم تعُد ضغطات القائمة تُحسب وحدها، فقد كانت هي الزيارات نفسها التي فتحت تلك الصفحات.</span></p>
+          <p><span class="en-only"><strong>Nor the checks made while building the site:</strong> copies of the site opened on the builder's own computer are never counted; automated test browsers are not counted since 28 November 2026, and pages opened only to check them since 17 December 2026.</span><span class="ar-only" dir="rtl"><strong>ولا الفحوصُ التي تُجرى أثناء بناء الموقع:</strong> نُسَخُ الموقع المفتوحةُ على جهاز من يبنيه لا تُحسب أبدًا، ومتصفّحاتُ الاختبار الآليّة لا تُحسب منذ ٢٨ نوفمبر ٢٠٢٦، والصفحاتُ التي تُفتح للفحص وحده لا تُحسب منذ ١٧ ديسمبر ٢٠٢٦.</span></p>
         </div>
         <p id="statStatus" class="stat-status" role="status" hidden></p>
         <div>
@@ -322,34 +323,32 @@
       </div>
 
       <div class="staff-section" data-sec="feedback">
-      <!-- Feedback -->
+      <!-- Visitors' messages. Kept in Supabase since 17 December 2026
+           (supabase/messages.sql); only the main admin can read them. -->
       <div class="staff-panel">
-        <h3>💬 User Feedback</h3>
-        <p class="panel-sub">
-          Every page of the site now carries a feedback form. When a visitor sends one, two things happen:
-          it opens their mail app addressed to <strong>ammarwalidyounis@gmail.com</strong> — that is what delivers it to you —
-          and a copy is kept on <em>their own device</em>.
-        </p>
-        <div class="fb-admin-note">
-          <strong>Read this once.</strong> This website has no server. A page on GitHub Pages cannot receive
-          and store a message from someone else's phone — there is nowhere for it to be written.
-          So the list below shows only the messages sent <strong>from this device</strong>, which in practice
-          means the ones you sent yourself while testing. <strong>The real inbox is your email.</strong>
-          If you want every visitor's message collected in one place here instead, that needs either a small
-          backend or a free form service connected to your address — say the word and it can be wired up.
+        <h3><span class="en-only">💬 Visitors' messages</span><span class="ar-only" dir="rtl">💬 رسائل الزوّار</span></h3>
+        <p class="panel-sub"><span class="en-only">Every page of the site ends with a message form. Since 17 December 2026 each message is saved in your Supabase database (project "darak", table lbq_messages) the moment the visitor presses Send, and it appears here on any device you sign in from, newest first. A message you have not seen on this device yet is marked <strong>new</strong>, and the number on this tab counts them.</span><span class="ar-only" dir="rtl">في آخر كلّ صفحةٍ من الموقع نموذجُ رسالة. ومنذ ١٧ ديسمبر ٢٠٢٦ تُحفظ كلّ رسالةٍ في قاعدة بياناتك على Supabase (مشروع «darak»، جدول lbq_messages) لحظةَ يضغط الزائر «أرسل»، وتظهر هنا على أيّ جهازٍ تدخل منه، الأحدثُ أوّلًا. والرسالة التي لم ترها على هذا الجهاز بعدُ تُعلَّم بكلمة <strong>جديدة</strong>، والرقم على هذا التبويب يعدّها.</span></p>
+
+        <div id="fbAdminOnly" class="fb-admin-note" hidden><span class="en-only">Only the main admin account can read visitors' messages.</span><span class="ar-only" dir="rtl">لا يقرأ رسائلَ الزوّار إلّا حسابُ المدير الرئيسيّ.</span></div>
+
+        <form id="fbAdminSignin" class="fb-admin-signin" hidden onsubmit="fbAdminOpen(event)">
+          <label for="fbAdminPass"><span class="en-only">To open the messages on this device, type your staff password once more. (Signing in on the sign-in page does this by itself.)</span><span class="ar-only" dir="rtl">لتفتح الرسائل على هذا الجهاز، اكتب كلمة مرور الإدارة مرّةً أخرى. (والدخولُ من صفحة تسجيل الدخول يفعل هذا وحده.)</span></label>
+          <div class="fb-admin-signin-row">
+            <input type="password" id="fbAdminPass" autocomplete="current-password" required />
+            <button type="submit" class="btn btn-primary btn-small"><span class="en-only">🔓 Open the messages</span><span class="ar-only" dir="rtl">🔓 افتح الرسائل</span></button>
+          </div>
+          <p id="fbAdminSigninMsg" class="fb-admin-signin-msg" role="status"></p>
+        </form>
+
+        <div id="fbAdminActions" class="fb-admin-actions" hidden>
+          <button type="button" class="btn btn-outline btn-small" onclick="fbAdminRefresh()"><span class="en-only">↻ Refresh</span><span class="ar-only" dir="rtl">↻ تحديث</span></button>
+          <button type="button" class="btn btn-outline btn-small" onclick="fbAdminCopy()"><span class="en-only">📋 Copy all</span><span class="ar-only" dir="rtl">📋 انسخ الكلّ</span></button>
         </div>
 
-        <div class="fb-admin-actions">
-          <a class="btn btn-primary btn-small"
-             href="https://mail.google.com/mail/u/0/#search/%22Islam+Is+The+Way%22+Feedback"
-             target="_blank" rel="noopener">📧 Open the feedback in Gmail</a>
-          <button type="button" class="btn btn-outline btn-small" onclick="fbAdminRefresh()">↻ Refresh</button>
-          <button type="button" class="btn btn-outline btn-small" onclick="fbAdminCopy()">📋 Copy all</button>
-          <button type="button" class="btn btn-outline btn-small" onclick="fbAdminClear()">🗑 Clear this device</button>
-        </div>
-
-        <div id="fbAdminCount" class="fb-admin-count"></div>
+        <div id="fbAdminCount" class="fb-admin-count" role="status"></div>
         <div id="fbAdminList" class="fb-admin-list"></div>
+
+        <p class="fb-admin-older"><span class="en-only">Messages sent before 17 December 2026 went to your email: <a href="https://mail.google.com/mail/u/0/#search/subject%3AFeedback+(%22Live+by+the+Quran%22+OR+%22Islam+Is+The+Way%22+OR+IslamBasics)" target="_blank" rel="noopener">find them in Gmail</a>.</span><span class="ar-only" dir="rtl">الرسائل المُرسَلة قبل ١٧ ديسمبر ٢٠٢٦ وصلت إلى بريدك: <a href="https://mail.google.com/mail/u/0/#search/subject%3AFeedback+(%22Live+by+the+Quran%22+OR+%22Islam+Is+The+Way%22+OR+IslamBasics)" target="_blank" rel="noopener">ابحث عنها في Gmail</a>.</span></p>
       </div>
       </div>
 
@@ -493,12 +492,12 @@
        main.js first here: the dashboard uses its iitwParseVideo/iitwEsc helpers
        so the recitation preview matches exactly what the home page renders.
        Neither touches the DOM at load, so this order is safe. -->
-  <script src="js/data.js?v=202612171125"></script>
+  <script src="js/data.js?v=202612171947"></script>
   <!-- js/life-index.js: the areas of the Quran in Your Life, which the analytics
        panel adds up (written by tools/build-life-pages.py). -->
-  <script src="js/life-index.js?v=202612171125"></script>
-  <script src="js/wordlens.js?v=202612171125"></script>
-  <script src="js/main.js?v=202612171125"></script>
+  <script src="js/life-index.js?v=202612171947"></script>
+  <script src="js/wordlens.js?v=202612171947"></script>
+  <script src="js/main.js?v=202612171947"></script>
   <script>
     /* ---------- The dashboard speaks the reader's language too ----------
        js/i18n.js translates what is IN the page when it runs. Everything
@@ -2038,73 +2037,193 @@
       }
     }
 
-    /* ---------- Feedback panel ----------
-       Reads what iitwInjectFeedback() in main.js stored on this device. It is
-       deliberately honest about being device-local: see the note in the panel. */
-    function fbAdminRefresh() {
-      const list = document.getElementById("fbAdminList");
-      const count = document.getElementById("fbAdminCount");
-      if (!list) return;
-      const all = (typeof iitwFeedbackAll === "function") ? iitwFeedbackAll() : [];
+    /* ---------- Visitors' messages (17 December 2026) ----------
+       Read from the owner's Supabase (supabase/messages.sql) with the
+       reading key that the sign-in page asks for (iitwStaffMessagesOpen in
+       main.js). Without a key, or once it has run out, this panel asks for
+       the password itself; the database checks it, not this page.
+       EVERYTHING A VISITOR WROTE GOES ON THE PAGE AS TEXT (iitwEsc), never
+       as HTML: anyone on the internet can write a message, and this page
+       holds the GitHub token.
+       Its words are written in both languages at once (statTwo), so a
+       switch of language needs no redraw. */
+    let fbAll = null;                        // the last list read, newest first
+    const FB_SEEN = "lbq-msg-seen";          // the highest message number seen on this device
+    const fbSeenBefore = +(localStorage.getItem(FB_SEEN) || 0);   // as it was when this page opened
+    const FB_WHEN = { timeZone: "Africa/Cairo", day: "numeric", month: "long", year: "numeric", hour: "numeric", minute: "2-digit" };
+    const FB_DATE_EN = new Intl.DateTimeFormat("en-GB", FB_WHEN);
+    const FB_DATE_AR = new Intl.DateTimeFormat("ar-EG", FB_WHEN);
 
-      count.textContent = ar(
-        all.length === 1 ? "1 message stored on this device."
-                         : all.length + " messages stored on this device.",
-        all.length === 0 ? "لا رسائل محفوظة على هذا الجهاز."
-          : "على هذا الجهاز " + iitwArNum(all.length) + " " +
-            iitwPlural(all.length, "رسالة محفوظة", "رسالتان محفوظتان", "رسائل محفوظة") + ".");
+    function fbEl(id) { return document.getElementById(id); }
+    /* Postgres writes six figures after the second; older Safari reads three. */
+    function fbIso(s) { return String(s || "").replace(/(\.\d{3})\d+/, "$1"); }
 
-      if (!all.length) {
-        list.innerHTML = `<div class="fb-admin-empty">${ar(
-          "Nothing stored on this device yet. This is expected — visitors' messages reach you by <strong>email</strong>, not here. Use the Gmail button above.",
-          "لا شيء محفوظ على هذا الجهاز بعد، وهذا هو المتوقَّع — فرسائل الزوّار تصلك <strong>بالبريد</strong> لا هنا. استعمل زرّ Gmail أعلاه.")}
-        </div>`;
+    function fbAdminShowing() {
+      const s = document.querySelector('.staff-section[data-sec="feedback"]');
+      return !!(s && s.classList.contains("active"));
+    }
+
+    /* The number on the tab: messages not yet seen on this device. */
+    function fbAdminBadge() {
+      const tab = document.querySelector('#staffTabs button[data-sec="feedback"]');
+      if (!tab) return;
+      const seen = +(localStorage.getItem(FB_SEEN) || 0);
+      const n = fbAll ? fbAll.filter(m => m.id > seen).length : 0;
+      let b = tab.querySelector(".fb-tab-count");
+      if (!n) { if (b) b.remove(); return; }
+      if (!b) { b = document.createElement("span"); b.className = "fb-tab-count"; tab.appendChild(b); }
+      b.innerHTML = statTwo(String(n), iitwArNum(n));
+    }
+
+    function fbAdminMarkSeen() {
+      if (!fbAll || !fbAll.length || !fbAdminShowing()) return;
+      if (fbAll[0].id > +(localStorage.getItem(FB_SEEN) || 0)) localStorage.setItem(FB_SEEN, String(fbAll[0].id));
+      fbAdminBadge();
+    }
+
+    /* No key, or it has run out: ask for the password here. */
+    function fbAdminAsk(why) {
+      fbAll = null;
+      fbEl("fbAdminSignin").hidden = false;
+      fbEl("fbAdminActions").hidden = true;
+      fbEl("fbAdminCount").innerHTML = "";
+      fbEl("fbAdminList").innerHTML = "";
+      fbEl("fbAdminSigninMsg").innerHTML = why || "";
+      fbAdminBadge();
+    }
+
+    async function fbAdminOpen(e) {
+      if (e) e.preventDefault();
+      const pass = fbEl("fbAdminPass"), msg = fbEl("fbAdminSigninMsg");
+      if (!pass.value) return;
+      msg.innerHTML = statTwo("Checking…", "جارٍ التحقّق…");
+      const res = await iitwStaffMessagesOpen(STAFF_USER, pass.value);
+      pass.value = "";
+      if (res === "ok") { msg.innerHTML = ""; fbAdminRefresh(); return; }
+      msg.innerHTML = res === "wait"
+        ? statTwo("Too many wrong passwords in a short time. Wait 15 minutes, then try again.",
+                  "كلماتُ مرورٍ خاطئةٌ كثيرةٌ في وقتٍ قصير. انتظر ١٥ دقيقة، ثمّ حاول مرّةً أخرى.")
+        : res === "offline"
+          ? statTwo("Could not reach Supabase. Check the internet connection and try again.",
+                    "تعذّر الوصول إلى Supabase. تأكّد من اتصال الإنترنت وحاول مرّةً أخرى.")
+          : statTwo("That password is not right.", "كلمة المرور هذه غير صحيحة.");
+    }
+
+    async function fbAdminRefresh() {
+      if (!fbEl("fbAdminList")) return;
+      if (STAFF_USER !== ADMIN_USER) {          // a teacher's account: nothing to read here
+        fbEl("fbAdminOnly").hidden = false;
+        fbEl("fbAdminSignin").hidden = true;
+        fbEl("fbAdminActions").hidden = true;
         return;
       }
+      const k = iitwStaffMessagesKey();
+      if (!k || k.user !== STAFF_USER) { fbAdminAsk(); return; }
+      fbEl("fbAdminSignin").hidden = true;
+      fbEl("fbAdminActions").hidden = false;
+      if (!fbAll) fbEl("fbAdminCount").innerHTML = statTwo("Reading the messages…", "جارٍ قراءة الرسائل…");
+      let r = null;
+      try { r = await iitwCloudCall("lbq_staff_messages", k.key, 15000); }
+      catch (err) {
+        fbEl("fbAdminCount").innerHTML = statTwo(
+          "Could not reach Supabase just now. Check the internet connection, then press Refresh.",
+          "تعذّر الوصول إلى Supabase الآن. تأكّد من اتصال الإنترنت، ثمّ اضغط «تحديث».");
+        return;                                  // whatever was already listed stays
+      }
+      if (!r || !r.ok) {                         // the key ran out, or was closed
+        try { localStorage.removeItem(IITW_MSG_KEY); } catch (err) {}
+        fbAdminAsk(statTwo(
+          "The key that opens the messages has run out (12 hours without use). Type the password again.",
+          "انتهت صلاحيةُ المفتاح الذي يفتح الرسائل (١٢ ساعةً بلا استعمال). اكتب كلمة المرور مرّةً أخرى."));
+        return;
+      }
+      fbAll = Array.isArray(r.messages) ? r.messages : [];
+      fbAdminDraw();
+      fbAdminBadge();
+      fbAdminMarkSeen();
+    }
 
-      list.innerHTML = all.map(f => `
-        <article class="fb-admin-item">
+    /* A page address from a message is a link only if it is one of this
+       site's own pages: "//elsewhere" is another site. */
+    function fbPage(p) {
+      p = String(p || "");
+      return /^\/(?!\/)[A-Za-z0-9_\-\/.]*$/.test(p)
+        ? `<a href="${iitwEsc(p)}" target="_blank" rel="noopener" dir="ltr">${iitwEsc(p)}</a>`
+        : `<span dir="ltr">${iitwEsc(p)}</span>`;
+    }
+
+    function fbAdminDraw() {
+      const list = fbEl("fbAdminList"), count = fbEl("fbAdminCount");
+      if (!list || !fbAll) return;
+      const n = fbAll.length;
+      const fresh = fbAll.filter(m => m.id > fbSeenBefore).length;
+      if (!n) {
+        count.innerHTML = "";
+        list.innerHTML = `<div class="fb-admin-empty">${statTwo(
+          "No messages yet. When a visitor sends one, it appears here.",
+          "لا رسائل بعد. فإذا أرسل زائرٌ رسالةً ظهرت هنا.")}</div>`;
+        return;
+      }
+      count.innerHTML = statTwo(
+        n + (n === 1 ? " message" : " messages") + (fresh ? " — " + fresh + " new" : "") + ".",
+        iitwArNum(n) + " " + iitwPlural(n, "رسالة", "رسالتان", "رسائل") + (fresh ? " — الجديدُ منها: " + iitwArNum(fresh) : "") + ".");
+      list.innerHTML = fbAll.map(m => {
+        const when = new Date(fbIso(m.at));
+        return `<article class="fb-admin-item${m.test ? " is-test" : ""}" data-id="${+m.id}">
           <div class="fb-admin-meta">
-            <strong>${iitwEsc(f.name || ar("Anonymous", "بلا اسم"))}</strong>
-            <span>· ${iitwEsc(f.page || "")}</span>
-            <span>· ${new Date(f.at).toLocaleString()}</span>
+            <strong>${m.name ? `<bdi>${iitwEsc(m.name)}</bdi>` : statTwo("No name given", "بلا اسم")}</strong>
+            <span>· ${statTwo(iitwEsc(FB_DATE_EN.format(when)), iitwEsc(FB_DATE_AR.format(when)))}</span>
+            <span>· ${fbPage(m.page)}</span>
+            ${m.id > fbSeenBefore ? `<span class="fb-tag fb-tag-new">${statTwo("new", "جديدة")}</span>` : ""}
+            ${m.test ? `<span class="fb-tag">${statTwo("🧪 a test", "🧪 تجربة")}</span>` : ""}
           </div>
-          <p class="fb-admin-msg" dir="auto">${iitwEsc(f.msg || "")}</p>
-        </article>`).join("");
+          ${m.reply_to ? `<div class="fb-admin-reply">${statTwo("Reply to:", "للردّ:")} <bdi dir="ltr">${iitwEsc(m.reply_to)}</bdi></div>` : ""}
+          <p class="fb-admin-msg" dir="auto">${iitwEsc(m.message)}</p>
+          <button type="button" class="btn btn-outline btn-small fb-admin-del" onclick="fbAdminDelete(${+m.id})">${statTwo("🗑 Delete", "🗑 احذف")}</button>
+        </article>`;
+      }).join("");
+    }
+
+    async function fbAdminDelete(id) {
+      const k = iitwStaffMessagesKey();
+      if (!k) { fbAdminAsk(); return; }
+      if (!confirm(ar("Delete this message for good? It cannot be brought back.",
+                      "أتحذف هذه الرسالة نهائيًّا؟ لا يمكن استرجاعها."))) return;
+      let r = null;
+      try { r = await iitwCloudCall("lbq_staff_message_delete", { key: k.key, id: id }, 15000); } catch (err) {}
+      if (!r) { alert(ar("Could not reach Supabase. Nothing was deleted.", "تعذّر الوصول إلى Supabase. لم يُحذف شيء.")); return; }
+      if (!r.ok) { fbAdminRefresh(); return; }  // the key ran out: this asks again
+      fbAll = (fbAll || []).filter(m => m.id !== id);
+      fbAdminDraw();
+      fbAdminBadge();
     }
 
     function fbAdminCopy() {
-      const all = (typeof iitwFeedbackAll === "function") ? iitwFeedbackAll() : [];
-      if (!all.length) { alert(ar("There is nothing stored on this device to copy.",
-                                  "لا شيء على هذا الجهاز لنسخه.")); return; }
-      const text = all.map(f =>
-        "— " + (f.name || "Anonymous") + " · " + (f.page || "") + " · " +
-        new Date(f.at).toLocaleString() + "\n" + (f.msg || "")).join("\n\n");
+      if (!fbAll || !fbAll.length) { alert(ar("There are no messages to copy.", "لا رسائل لنسخها.")); return; }
+      const fmt = iitwIsAr() ? FB_DATE_AR : FB_DATE_EN;
+      const text = fbAll.map(m =>
+        "— " + (m.name || ar("No name given", "بلا اسم")) + (m.reply_to ? " · " + m.reply_to : "") +
+        " · " + (m.page || "") + " · " + fmt.format(new Date(fbIso(m.at))) + "\n" + m.message).join("\n\n");
       navigator.clipboard.writeText(text)
-        .then(() => alert(ar("Copied " + all.length + " message(s).",
-                             "نُسخت " + iitwArNum(all.length) + " " +
-                             iitwPlural(all.length, "رسالة", "رسالتان", "رسائل") + ".")))
+        .then(() => alert(ar("Copied " + fbAll.length + (fbAll.length === 1 ? " message." : " messages."),
+                             "نُسخت " + iitwArNum(fbAll.length) + " " +
+                             iitwPlural(fbAll.length, "رسالة", "رسالتان", "رسائل") + ".")))
         .catch(() => alert(ar("Could not copy automatically. Select the text and copy it by hand.",
                               "تعذّر النسخ تلقائيًّا. حدّد النصّ وانسخه بنفسك.")));
-    }
-
-    function fbAdminClear() {
-      if (!confirm(ar("Delete the feedback stored on THIS device?\n\nThis does not touch anything in your email — those messages are safe.",
-                      "أتحذف الرسائل المحفوظة على هذا الجهاز؟\n\nهذا لا يمسّ شيئًا في بريدك — تلك الرسائل في أمان."))) return;
-      try { localStorage.removeItem("iitw-feedback"); } catch (e) {}
-      fbAdminRefresh();
     }
 
     loadSavedToken();
     loadConfig();
     fbAdminRefresh();
+    /* Opening the messages tab marks what it lists as seen on this device. */
+    document.querySelector('#staffTabs button[data-sec="feedback"]').addEventListener("click", fbAdminMarkSeen);
 
     /* These three drew themselves before js/i18n.js had even run — it is the
        last script on the page — so in Arabic mode they came out English and
        stayed that way. Draw them again once everything has loaded. */
     window.addEventListener("load", () => {
       if (CFG_LOADED) renderLists();   // if not yet, loadConfig draws them when it is
-      fbAdminRefresh();
+      fbAdminDraw();
       reI18n();
     });
 
@@ -2114,12 +2233,12 @@
       if (e.target && e.target.id === "langToggle") {
         /* The numbers are redrawn from what was already read — a language
            switch used to ask the counting service for all of them again. */
-        setTimeout(() => { if (CFG_LOADED) renderLists(); fbAdminRefresh(); if (typeof IS_ADMIN !== "undefined" && IS_ADMIN && statShown) drawAnalytics(statShown); }, 30);
+        setTimeout(() => { if (CFG_LOADED) renderLists(); fbAdminDraw(); if (typeof IS_ADMIN !== "undefined" && IS_ADMIN && statShown) drawAnalytics(statShown); }, 30);
       }
     });
   </script>
-  <script src="js/reading.js?v=202612171125"></script>
-  <script src="js/nav.js?v=202612171125"></script>
-  <script src="js/i18n.js?v=202612171125"></script>
+  <script src="js/reading.js?v=202612171947"></script>
+  <script src="js/nav.js?v=202612171947"></script>
+  <script src="js/i18n.js?v=202612171947"></script>
 </body>
 </html>

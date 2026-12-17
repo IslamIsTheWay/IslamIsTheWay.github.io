@@ -38,7 +38,8 @@ LATIN = re.compile(r"[A-Za-z]{3,}")
 ARABIC_WORD = re.compile(r"[ء-ي][ء-يً-ْ]+")
 BRANDS = {"chrome", "edge", "safari", "firefox", "github", "gmail", "whatsapp", "youtube", "windows",
           "microsoft", "google", "iphone", "android", "zoom", "jitsi", "email", "http", "https", "www",
-          "com", "org", "net", "html", "pdf", "sms", "shorts", "instagram", "telegram", "facebook"}
+          "com", "org", "net", "html", "pdf", "sms", "shorts", "instagram", "telegram", "facebook",
+          "supabase"}   # the owner's database (17 December 2026), named in the staff page's Arabic
 
 def mixed(s):
     if "en-only" in s or "ar-only" in s or "ar('" in s:

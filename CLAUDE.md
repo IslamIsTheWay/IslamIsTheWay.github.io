@@ -116,6 +116,18 @@ browser) and devices signed in as staff are not counted. Surahs are counted
 once per visit (`iitwCountOnce("surah-N")`). After any change to the
 counting, run `python tools/countcheck.py local` (it must say OK: six counts
 as a person, none as Googlebot or as staff) — and `live` after deploying.
+A tab opened with `?lbq-test=1` is not counted either (17 December 2026):
+open the live site that way for any check made in a normal browser.
+
+## VISITORS' MESSAGES (supabase/messages.sql, js/main.js, staff.html) — HANDOFF PART 51
+
+Messages go to Supabase (`lbq_messages`), not to the visitor's mail app;
+the staff tab reads them with a key the DATABASE gives after checking the
+admin password itself. If the admin password in login.html is changed,
+change `lbq_private.staff` too (SQL in the header of messages.sql). Send a
+test message on the live site only from a tab opened with `?lbq-test=1`;
+functest blocks supabase.co. Everything a visitor wrote goes on the staff
+page through `iitwEsc`, never as HTML.
 
 ## FIX THE CLASS, NOT THE INSTANCE — he asked for this in these words
 

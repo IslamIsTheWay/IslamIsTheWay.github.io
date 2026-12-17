@@ -47,6 +47,13 @@ function iitwStaffLogout() {
     sessionStorage.removeItem("islamIsTheWayStaff");
     sessionStorage.removeItem("islamIsTheWayStaffUser");
   } catch (e) {}
+  /* The key that reads visitors' messages (IITW_MSG_KEY, below) stops
+     working too, on this device and in the database. */
+  try {
+    const k = JSON.parse(localStorage.getItem("lbq-staff-key") || "null");
+    localStorage.removeItem("lbq-staff-key");
+    if (k && k.key && navigator.sendBeacon) navigator.sendBeacon(IITW_CLOUD.rpc("lbq_staff_close"), k.key);
+  } catch (e) {}
 }
 
 /* ---------- Recommended recitations: one shared video parser ----------
@@ -590,6 +597,11 @@ function iitwMayCount() {
        now forwards there, and is kept in the list for the changeover. */
     if (["livebythequran.com", "www.livebythequran.com", "islamistheway.github.io"]
           .indexOf(location.hostname) < 0) return false;
+    /* A CHECK IS NOT A VISITOR. A tab opened with ?lbq-test=1 is someone
+       checking the real site; the owner asked (17 December 2026) whether
+       those checks are counted. The full record below keeps their rows,
+       marked test; the counter counts nothing. */
+    if (/[?&]lbq-test=1(&|$)/.test(location.search) || sessionStorage.getItem("lbq-test") === "1") return false;
     if (navigator.webdriver) return false;
     if (IITW_NOT_A_PERSON.test(navigator.userAgent || "")) return false;
     if (iitwSignedInStaff()) return false;
@@ -659,8 +671,49 @@ function iitwCountOnce(key, seen) {
    All of it sits in try/catch: if Supabase is down, no page notices. */
 const IITW_CLOUD = {
   url: "https://uvuvbrxqrljnqazlaqxp.supabase.co/rest/v1/rpc/lbq_add" +
-       "?apikey=sb_publishable_d5k_5EPDr9IM810XwzuRvA_fRidJjfC"
+       "?apikey=sb_publishable_d5k_5EPDr9IM810XwzuRvA_fRidJjfC",
+  /* the same address for another of our functions (supabase/messages.sql) */
+  rpc(fn) { return this.url.replace("/rpc/lbq_add?", "/rpc/" + fn + "?"); }
 };
+
+/* Call one of our Supabase functions and read its answer. The argument
+   goes as plain text, like the rows above, so the browser sends it without
+   asking the server first. Gives up after `ms`. */
+function iitwCloudCall(fn, arg, ms) {
+  const ctl = typeof AbortController === "function" ? new AbortController() : null;
+  const timer = ctl ? setTimeout(() => ctl.abort(), ms || 15000) : 0;
+  return fetch(IITW_CLOUD.rpc(fn), {
+    method: "POST",
+    body: typeof arg === "string" ? arg : JSON.stringify(arg),
+    signal: ctl ? ctl.signal : undefined
+  }).then(r => r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status)))
+    .finally(() => clearTimeout(timer));
+}
+
+/* ---------- Visitors' messages: the staff's reading key (17 December 2026) ----------
+   The messages are kept in Supabase (supabase/messages.sql), and only the
+   main admin may read them. The database checks the password itself, with
+   the same salt and hash as login.html, and answers with a key that works
+   until 12 hours after it was last used. The key is kept on this device. */
+const IITW_MSG_KEY = "lbq-staff-key";
+
+async function iitwStaffMessagesOpen(user, pass) {
+  try {
+    const r = await iitwCloudCall("lbq_staff_open", { user: user, pass: pass }, 8000);
+    if (r && r.ok && r.key) {
+      localStorage.setItem(IITW_MSG_KEY, JSON.stringify({ user: user, key: r.key }));
+      return "ok";
+    }
+    return r && r.wait ? "wait" : "refused";
+  } catch (e) { return "offline"; }
+}
+
+function iitwStaffMessagesKey() {
+  try {
+    const k = JSON.parse(localStorage.getItem(IITW_MSG_KEY) || "null");
+    return k && k.key ? k : null;
+  } catch (e) { return null; }
+}
 (function () {
   let test = false;
   try {
@@ -1978,69 +2031,86 @@ function escapeHtml(str) {
    now injected above the footer of every page from here, so there
    is one copy to maintain rather than fourteen.
 
-   Two things happen on submit:
-     1. the message is kept on the device (localStorage), so it is
-        never lost if the mail client fails to open, and so the
-        staff dashboard can show what was sent from this device;
-     2. the mail client opens, pre-filled, addressed to the site
-        owner — that is the part that actually delivers it.
+   WHERE A MESSAGE GOES (17 December 2026): straight into the
+   owner's Supabase (table lbq_messages, supabase/messages.sql)
+   the moment Send is pressed, and the staff page lists it on any
+   device he signs in from. The function answers with the new
+   row's number, and only that answer lets the form say
+   "received".
 
-   Being straight about the limit: a site with no server cannot
-   collect visitors' messages into one shared inbox by itself.
-   The mail step is what carries a message from a visitor's phone
-   to the owner. The dashboard list is per-device.
+   Before that day the form opened the visitor's mail app and kept
+   a copy on the visitor's own phone. A message reached the owner
+   only if the visitor pressed Send a second time, in the mail
+   app, and the staff page could list only what had been sent from
+   the device it was opened on. He saw that list empty and asked
+   how it could be called connected.
+
+   The mail app is now only the way round a failure: if Supabase
+   cannot be reached (no network, the service down, the flood
+   guard), the form opens it with the message ready, as before, so
+   nothing a visitor writes is lost. Nothing is kept on the device
+   any more: nothing reads it.
    ============================================================ */
 
-const IITW_FEEDBACK_KEY = "iitw-feedback";
 const IITW_FEEDBACK_TO = "ammarwalidyounis@gmail.com";
 
-function iitwFeedbackAll() {
-  try { return JSON.parse(localStorage.getItem(IITW_FEEDBACK_KEY) || "[]"); }
-  catch (e) { return []; }
-}
-
-function iitwFeedbackSave(entry) {
-  try {
-    const all = iitwFeedbackAll();
-    all.unshift(entry);
-    localStorage.setItem(IITW_FEEDBACK_KEY, JSON.stringify(all.slice(0, 200)));
-  } catch (e) { /* private mode — the mail step still works */ }
-}
-
-function iitwSendFeedback(e) {
+async function iitwSendFeedback(e) {
   if (e) e.preventDefault();
   const nameEl = document.getElementById("iitwFbName");
+  const replyEl = document.getElementById("iitwFbReply");
   const msgEl = document.getElementById("iitwFbMsg");
   const noteEl = document.getElementById("iitwFbNote");
   if (!msgEl) return;
 
   const name = (nameEl && nameEl.value.trim()) || "";
+  const reply = (replyEl && replyEl.value.trim()) || "";
   const body = msgEl.value.trim();
   if (!body) return;
 
-  const page = (location.pathname.split("/").pop() || "index.html");
-  iitwFeedbackSave({
-    id: "fb-" + Date.now(),
-    name: name,
-    msg: body,
-    page: page,
-    at: new Date().toISOString()
-  });
+  /* Both languages in the note itself: it is written after i18n.js has run. */
+  const two = (en, arT) => '<span class="en-only">' + en + '</span><span class="ar-only" dir="rtl">' + arT + '</span>';
+  const say = html => { if (noteEl) { noteEl.style.display = ""; noteEl.innerHTML = html; } };
+  const btn = msgEl.form ? msgEl.form.querySelector("button[type=submit]") : null;
+  if (btn) btn.disabled = true;
+  say(two("Sending…", "جارٍ الإرسال…"));
 
+  const page = location.pathname || "/";
+  let test = false;
+  try { test = /[?&]lbq-test=1(&|$)/.test(location.search) || sessionStorage.getItem("lbq-test") === "1"; } catch (err) {}
+  const ua = navigator.userAgent || "";
+  const device = (/iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) || (/Android/.test(ua) && !/Mobile/.test(ua))) ? "tablet"
+               : /Mobi|iPhone|iPod|Android/.test(ua) ? "phone" : "computer";
+
+  let saved = false;
+  try {
+    const r = await iitwCloudCall("lbq_message", {
+      name: name, reply_to: reply, message: body, page: page,
+      lang: document.documentElement.classList.contains("lang-ar") ? "ar" : "en",
+      device: device, test: test
+    }, 15000);
+    saved = !!(r && r.ok === true && r.id);
+  } catch (err) { saved = false; }
+  if (btn) btn.disabled = false;
+
+  if (saved) {
+    msgEl.value = "";
+    if (nameEl) nameEl.value = "";
+    if (replyEl) replyEl.value = "";
+    say(two("✓ Received, thank you. Your message is saved, and it will be read.",
+            "✓ وصلت رسالتك، جزاك الله خيرًا. حُفظت، وستُقرأ."));
+    return;
+  }
+
+  /* Supabase could not be reached: the mail app, as before, so nothing is
+     lost. The boxes keep what was typed, in case the mail app does not open. */
+  say(two("Our inbox could not be reached just now, so your mail app is opening with your message ready. Press Send there. If it does not open, write to <strong>" + IITW_FEEDBACK_TO + "</strong>.",
+          "تعذّر الوصول إلى صندوق الرسائل الآن، فسيُفتح تطبيق البريد ورسالتك فيه جاهزة؛ اضغط «إرسال» هناك. فإن لم يُفتح فراسلنا على <strong>" + IITW_FEEDBACK_TO + "</strong>."));
   const subject = "Live by the Quran — Feedback" + (name ? " from " + name : "") + " (" + page + ")";
-  const mailBody = body + "\n\n—\nSent from: " + page + "\n" + new Date().toLocaleString();
+  const mailBody = body + (reply ? "\n\nReply to: " + reply : "") +
+    "\n\n—\nSent from: " + page + "\n" + new Date().toLocaleString();
   window.location.href = "mailto:" + IITW_FEEDBACK_TO +
     "?subject=" + encodeURIComponent(subject) +
     "&body=" + encodeURIComponent(mailBody);
-
-  msgEl.value = "";
-  if (nameEl) nameEl.value = "";
-  if (noteEl) {
-    noteEl.style.display = "";
-    noteEl.innerHTML = 'Thank you — your message was saved and your mail app should now open. If it does not, write to <strong>' +
-      IITW_FEEDBACK_TO + '</strong> directly.' +
-      '<br><span dir="rtl" style="font-family:\'Amiri\',serif;">جزاك الله خيرًا — حُفظت رسالتك وسيُفتح تطبيق البريد. فإن لم يُفتح فراسلنا مباشرة على العنوان أعلاه.</span>';
-  }
 }
 
 function iitwInjectFeedback() {
@@ -2061,12 +2131,13 @@ function iitwInjectFeedback() {
       <h2 class="section-title">💬 Tell Us What You Think</h2>
       <div class="divider"></div>
       <p class="section-sub" style="margin-top:16px;">
-        Found a mistake in a reference, a word translated wrongly, or something that would make this site better? Tell us — every message is read.
-        <br><span dir="rtl" style="font-family:'Amiri',serif;font-size:1.05rem;">وجدتَ خطأً في مرجع، أو ترجمةً غير دقيقة، أو عندك فكرة تُحسّن الموقع؟ اكتب لنا — كل رسالة تُقرأ.</span>
+        <span class="en-only">Found a mistake in a reference, a word translated wrongly, or something that would make this site better? Tell us — every message is read.</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;font-size:1.05rem;">وجدتَ خطأً في مرجع، أو ترجمةً غير دقيقة، أو عندك فكرة تُحسّن الموقع؟ اكتب لنا — كل رسالة تُقرأ.</span>
       </p>
       <form class="fb-form" onsubmit="iitwSendFeedback(event)">
         <label for="iitwFbName">Your name (optional)</label>
         <input type="text" id="iitwFbName" autocomplete="name" />
+        <label for="iitwFbReply">If you want a reply: your email or phone (optional)</label>
+        <input type="text" id="iitwFbReply" autocomplete="email" dir="auto" />
         <label for="iitwFbMsg">Your message</label>
         <div class="fb-mic-wrap">
           <textarea id="iitwFbMsg" required dir="auto"

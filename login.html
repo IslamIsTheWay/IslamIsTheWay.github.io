@@ -9,7 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612171125" />
+  <link rel="stylesheet" href="css/style.css?v=202612171947" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <!-- The theme is stamped on <html> BEFORE anything is painted: without
        this the page flashes white and then turns dark, which reads as a
@@ -129,13 +129,16 @@
     </div>
   </footer>
 
-  <script src="js/data.js?v=202612171125"></script>
+  <script src="js/data.js?v=202612171947"></script>
   <script>
     /* THE PASSWORDS ARE NOT IN THIS FILE. They used to be, in plain text, in
        the source of a public page. What is kept is a salted SHA-256 of each
        one; the password typed is hashed the same way in the browser and the
        two hashes are compared. To set a new password, compute
        sha256(salt + ":" + password) with a fresh salt and replace the pair.
+       THE ADMIN PAIR IS ALSO IN SUPABASE (lbq_private.staff; see
+       supabase/messages.sql), where it guards visitors' messages: change
+       it there too, or the messages tab will refuse the new password.
        This page is a door, not a lock — publishing anything still needs the
        GitHub token — but a password must never be readable by a visitor. */
     const STAFF_ACCOUNTS = [
@@ -171,16 +174,25 @@
         // Kept in localStorage so leaving the dashboard and coming back does
         // not throw the staff member out and lose everything they typed.
         iitwStaffLogin(user);
+        /* Visitors' messages are kept in Supabase (17 December 2026), and the
+           database checks this same password again before anyone may read
+           them. Ask for the reading key now, while the password is in hand,
+           so the messages tab opens without asking twice. Only the main
+           admin reads messages. At most 8 seconds: the dashboard opens
+           either way, and its messages tab can ask for the password itself. */
+        if (user === "Islam.younis.2026" && typeof iitwStaffMessagesOpen === "function") {
+          await iitwStaffMessagesOpen(user, pass);
+        }
         setTimeout(() => { window.location.href = "staff.html"; }, 800);
       } else {
         say("Incorrect username or password. Please try again.", "اسم المستخدم أو كلمة المرور غير صحيحة. حاول مرّةً أخرى.", "error");
       }
     });
   </script>
-  <script src="js/wordlens.js?v=202612171125"></script>
-  <script src="js/main.js?v=202612171125"></script>
-  <script src="js/reading.js?v=202612171125"></script>
-  <script src="js/nav.js?v=202612171125"></script>
-  <script src="js/i18n.js?v=202612171125"></script>
+  <script src="js/wordlens.js?v=202612171947"></script>
+  <script src="js/main.js?v=202612171947"></script>
+  <script src="js/reading.js?v=202612171947"></script>
+  <script src="js/nav.js?v=202612171947"></script>
+  <script src="js/i18n.js?v=202612171947"></script>
 </body>
 </html>

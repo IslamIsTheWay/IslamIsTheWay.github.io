@@ -8804,3 +8804,58 @@ the end; "more interesting for him to continue reading").
   judge-next and does not opt in. To add a page, add the attribute.
 * CSS: `.judge-next` has a gap (the ↓ touched the word); `.pl-card` has
   scroll-margin-top, so a #card link no longer lands under the sticky header.
+
+## Visitors' messages in Supabase (17 December 2026)
+
+The owner sent a screenshot of the staff page's messages tab: "No messages
+saved on this device", under a note that said the site has no server. He
+asked how that could be called connected. He was right: only the visit
+record (lbq_events) went to Supabase. The message form still opened the
+visitor's mail app and kept a copy on the visitor's own phone, so a message
+reached him only if the visitor pressed Send a second time, and the staff
+list showed only what had been sent from the device it was opened on.
+
+* **supabase/messages.sql** (run 17 December in the "darak" project; Darak
+  has its own `messages`, `staff` and `staff_sessions` tables, which are not
+  ours): table `public.lbq_messages` (the website's key cannot touch it
+  directly at all), schema `lbq_private` (the staff check, reading keys,
+  wrong tries) and five functions, the only doors: `lbq_message`,
+  `lbq_staff_open`, `lbq_staff_messages`, `lbq_staff_message_delete`,
+  `lbq_staff_close`. Each takes plain text, like `lbq_add`, so a browser
+  sends it without a CORS check. Dashboard: lbq_reports → messages.
+* **The form** (js/main.js `iitwSendFeedback`): saves to Supabase, and only
+  the function's answer `{ok, id}` lets it say "Received". If Supabase
+  cannot be reached it opens the mail app with the message, the old way, so
+  nothing is lost. New optional field: an email or phone for a reply
+  (`iitwFbReply`); the mail app used to carry the visitor's address. Nothing
+  is kept on the visitor's device any more.
+* **Reading them**: login.html asks `lbq_staff_open` for a reading key
+  after its own password check (main admin only) and keeps it in
+  localStorage `lbq-staff-key`; sign-out closes it. The key works until 12
+  hours after it was last used. Without a key the staff tab asks for the
+  password itself, and the DATABASE checks it (same salt and hash as
+  login.html, copied into `lbq_private.staff`). 10 wrong passwords in 15
+  minutes, from anyone, rest the check for 15 minutes.
+* **IF THE ADMIN PASSWORD IS CHANGED in login.html**, change the pair in
+  `lbq_private.staff` too (the SQL is in the header of messages.sql), or the
+  messages tab refuses the new password.
+* **The staff tab** (staff.html, "Visitors' messages") puts every word a
+  visitor wrote on the page through `iitwEsc`, never as HTML: anyone can
+  write a message, and that page holds the GitHub token. A page address is
+  a link only if it is one of this site's own pages (`//elsewhere` is
+  another site). Unseen messages are marked "new" and counted on the tab
+  (localStorage `lbq-msg-seen`). A teacher's account is told that only the
+  main admin reads messages.
+* **Tests**: functest now blocks supabase.co for every scenario; the two
+  that need it (`feedback_reaches_the_inbox`,
+  `staff_messages_read_from_supabase`) put a stand-in in front. On the live
+  site, send test messages only from a tab opened with `?lbq-test=1` (the
+  row is marked test, and the staff tab labels it). For a live check of the
+  staff side, a key with `only_test = true` reads and deletes test rows
+  only; delete it afterwards.
+* **The visit counter** (the staff Statistics tab) no longer counts a tab
+  opened with `?lbq-test=1` either (`iitwMayCount`); the Supabase record
+  keeps those rows, marked test. The owner asked whether the checks made
+  while building the site are counted. The one check made in a normal
+  browser, Surah Al-Kahf opened in his Edge on 15 December, was not: the
+  counter has no surah-18 key at all.

@@ -25,7 +25,10 @@ if os.environ.get("IITW_SERVE_DIR"):
     from selfserve import serve
     BASE = serve(os.environ["IITW_SERVE_DIR"])
 CHANNEL = None if os.environ.get("IITW_BROWSER") == "chromium" else "msedge"
-BLOCK = ("abacus.jasoncameron.dev", "countapi.mileshilliard.com", "everyayah.com", "cdn.islamic.network")
+# supabase.co: nothing a test does may reach the owner's database. The
+# scenarios that need it put a stand-in in front (registered later, so it
+# answers first).
+BLOCK = ("abacus.jasoncameron.dev", "countapi.mileshilliard.com", "everyayah.com", "cdn.islamic.network", "supabase.co")
 
 SCENARIOS = []
 def scenario(fn):
@@ -623,21 +626,173 @@ def home_suggested_reading(ctx):
 
 
 @scenario
-def feedback_form_is_kept_and_mailed(ctx):
+def feedback_reaches_the_inbox(ctx):
+    """17 December 2026: a message goes straight into the owner's Supabase
+    (lbq_message), and only the function's answer lets the form say it was
+    received. A stand-in plays Supabase, so no test row is ever written.
+    When Supabase cannot be reached, the mail app is the way round, and the
+    message stays in the box."""
+    import json
+    got = []
+    def stand_in(route):
+        got.append(route.request.post_data or "")
+        route.fulfill(status=200, headers={"Access-Control-Allow-Origin": "*"},
+                      content_type="application/json", body='{"ok" : true, "id" : 41}')
+    ctx.route("**/rest/v1/rpc/lbq_message**", stand_in)
     pg = open_page(ctx, "hadith.html")
     check(pg.query_selector("#iitwFbMsg") is not None, "the feedback form is missing from the page")
     pg.fill("#iitwFbName", "Test reader")
+    pg.fill("#iitwFbReply", "reader@example.com")
     pg.fill("#iitwFbMsg", "Automated check of the feedback form - please ignore.")
-    went = []
-    pg.on("request", lambda r: went.append(r.url) if r.url.startswith("mailto:") else None)
-    try:
-        pg.click(".fb-form button[type=submit]", timeout=5000)
-    except Exception:
-        pass
-    pg.wait_for_timeout(800)
-    kept = pg.evaluate("(typeof iitwFeedbackAll === 'function' ? iitwFeedbackAll() : []).map(f => f.msg)")
-    check(any("Automated check" in m for m in kept), "a sent message was not kept on the device")
-    pg.evaluate("localStorage.removeItem('iitw-feedback')")
+    pg.click(".fb-form button[type=submit]")
+    pg.wait_for_timeout(1200)
+    check(len(got) == 1, "the message was not sent to Supabase once (%d calls)" % len(got))
+    sent = json.loads(got[0]) if got else {}
+    check(sent.get("message") == "Automated check of the feedback form - please ignore."
+          and sent.get("name") == "Test reader" and sent.get("reply_to") == "reader@example.com"
+          and sent.get("page") == "/hadith.html" and sent.get("test") is False,
+          "what was sent is not what was typed: %r" % sent)
+    check("Received" in pg.inner_text("#iitwFbNote"), "the form did not say the message was received")
+    check(pg.input_value("#iitwFbMsg") == "", "the message box was not emptied once the message was saved")
+    # Supabase out of reach: the mail app, and the words stay in the box
+    ctx.unroute("**/rest/v1/rpc/lbq_message**")
+    pg.fill("#iitwFbMsg", "Second automated check - please ignore.")
+    pg.click(".fb-form button[type=submit]")
+    pg.wait_for_timeout(1500)
+    check("mail app" in pg.inner_text("#iitwFbNote"), "with Supabase out of reach the form did not turn to the mail app")
+    check(pg.input_value("#iitwFbMsg") != "", "with Supabase out of reach the message box was emptied")
+    # the same in Arabic: the note is Arabic
+    ctx.route("**/rest/v1/rpc/lbq_message**", stand_in)
+    ar = open_page(ctx, "hadith.html", lang="ar")
+    ar.fill("#iitwFbMsg", "رسالة تجربة آلية")
+    ar.click(".fb-form button[type=submit]")
+    ar.wait_for_timeout(1200)
+    note = ar.inner_text("#iitwFbNote")
+    check("وصلت رسالتك" in note and "Received" not in note, "the Arabic page's note is not Arabic: " + note[:60])
+    ar.close()
+    return pg
+
+
+@scenario
+def login_opens_the_messages(ctx):
+    """17 December 2026: signing in as the main admin also asks the database
+    for the key that reads visitors' messages, so the messages tab opens
+    without asking again. The real password is never used here: login.html is
+    served with a stand-in pair for the admin, and Supabase is a stand-in."""
+    import json, hashlib
+    sent = []
+    def login_page(route):
+        html = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "login.html"), encoding="utf-8").read()
+        pair = 'salt: "t35t", hash: "%s"' % hashlib.sha256(b"t35t:a-test-password").hexdigest()
+        html, n = re.subn(r'(username: "Islam\.younis\.2026", )salt: "[^"]+", hash: "[^"]+"', r"\g<1>" + pair, html)
+        check(n == 1, "the admin's pair was not found in login.html")
+        route.fulfill(status=200, content_type="text/html; charset=utf-8", body=html)
+    def stand_in(route):
+        fn = route.request.url.split("/rpc/")[1].split("?")[0]
+        sent.append((fn, route.request.post_data or ""))
+        body = {"ok": True, "key": "z" * 48} if fn == "lbq_staff_open" else \
+               {"ok": True, "messages": [{"id": 9, "at": "2026-12-17T12:00:00+00:00", "name": "Reader", "reply_to": None,
+                                          "message": "Jazakum Allah khayran", "page": "/index.html", "lang": "en",
+                                          "device": "phone", "test": False}]}
+        route.fulfill(status=200, headers={"Access-Control-Allow-Origin": "*"}, content_type="application/json", body=json.dumps(body))
+    ctx.route("**/login.html*", login_page)
+    ctx.route("**/rest/v1/rpc/lbq_staff_**", stand_in)
+    pg = open_page(ctx, "login.html", extra="localStorage.removeItem('lbq-staff-key');localStorage.setItem('iitw-staff-tab','feedback');")
+    pg.fill("#staffUser", "Islam.younis.2026")
+    pg.fill("#staffPass", "a-test-password")
+    pg.click("#staffForm button[type=submit]")
+    pg.wait_for_url("**/staff.html*", timeout=15000)
+    pg.wait_for_timeout(1500)
+    opened = [json.loads(b) for f, b in sent if f == "lbq_staff_open"]
+    check(opened == [{"user": "Islam.younis.2026", "pass": "a-test-password"}], "signing in did not ask the database for the key: %r" % opened)
+    check(json.loads(pg.evaluate("localStorage.getItem('lbq-staff-key')") or "{}").get("key") == "z" * 48, "the reading key was not kept")
+    check(not pg.is_visible("#fbAdminSignin"), "the messages tab asked for the password again after signing in")
+    check("Jazakum Allah khayran" in pg.inner_text("#fbAdminList"), "the messages tab did not list the messages after signing in")
+    # signing out closes the key on this device
+    pg.click("#logoutLink")
+    pg.wait_for_url("**/login.html*", timeout=15000)
+    check(pg.evaluate("localStorage.getItem('lbq-staff-key')") is None, "signing out left the reading key on the device")
+    return pg
+
+
+@scenario
+def staff_messages_read_from_supabase(ctx):
+    """17 December 2026: the messages tab reads Supabase with the reading
+    key. Without one it asks for the password (the database checks it);
+    a visitor's words are shown as text, never run as HTML; a page address
+    from a message never links to another site; delete asks first."""
+    import json
+    calls = []
+    msgs = [
+        {"id": 7, "at": "2026-12-17T10:00:00.123456+00:00", "name": "<b>Ali</b>", "reply_to": "ali@example.com",
+         "message": "<img src=x onerror=\"window.__pwned=1\">Salam, a typo on the Quran page.",
+         "page": "/quran.html", "lang": "en", "device": "phone", "test": False},
+        {"id": 6, "at": "2026-12-16T09:00:00+00:00", "name": None, "reply_to": None,
+         "message": "رسالة تجربة", "page": "//evil.example/x", "lang": "ar", "device": "computer", "test": True},
+    ]
+    KEY = "k" * 48
+    def stand_in(route):
+        url, body = route.request.url, route.request.post_data or ""
+        fn = url.split("/rpc/")[1].split("?")[0]
+        calls.append((fn, body))
+        def ok(obj):
+            route.fulfill(status=200, headers={"Access-Control-Allow-Origin": "*"},
+                          content_type="application/json", body=json.dumps(obj))
+        if fn == "lbq_staff_open":
+            return ok({"ok": True, "key": KEY} if json.loads(body).get("pass") == "right-for-the-test" else {"ok": False})
+        if fn == "lbq_staff_messages":
+            return ok({"ok": True, "messages": msgs} if body == KEY else {"ok": False})
+        if fn == "lbq_staff_message_delete":
+            d = json.loads(body)
+            if d.get("key") != KEY:
+                return ok({"ok": False})
+            msgs[:] = [m for m in msgs if m["id"] != d.get("id")]
+            return ok({"ok": True, "deleted": 1})
+        return route.abort()
+    ctx.route("**/rest/v1/rpc/lbq_staff_**", stand_in)
+    pg = open_page(ctx, "staff.html", extra="localStorage.setItem('iitw-staff-session', JSON.stringify({user:'Islam.younis.2026', at:Date.now()}));"
+                   "localStorage.removeItem('lbq-staff-key');localStorage.removeItem('lbq-msg-seen');localStorage.setItem('iitw-staff-tab','feedback');")
+    pg.wait_for_timeout(500)
+    check(pg.is_visible("#fbAdminSignin"), "with no reading key the messages tab did not ask for the password")
+    pg.fill("#fbAdminPass", "wrong")
+    pg.click("#fbAdminSignin button[type=submit]")
+    pg.wait_for_timeout(700)
+    check("not right" in pg.inner_text("#fbAdminSigninMsg"), "a wrong password was not refused plainly")
+    pg.fill("#fbAdminPass", "right-for-the-test")
+    pg.click("#fbAdminSignin button[type=submit]")
+    pg.wait_for_timeout(1200)
+    check(not pg.is_visible("#fbAdminSignin"), "the right password did not open the messages")
+    check(len(pg.query_selector_all("#fbAdminList .fb-admin-item")) == 2, "the two messages are not both listed")
+    text = pg.inner_text("#fbAdminList")
+    check("<img src=x" in text and "<b>Ali</b>" in text, "a visitor's words were not shown as plain text")
+    check(not pg.evaluate("!!window.__pwned"), "a visitor's message ran as code on the staff page")
+    check(pg.evaluate("!document.querySelector('#fbAdminList a[href*=\"evil\"]')"), "a page address from a message links to another site")
+    check(pg.evaluate("!!document.querySelector('#fbAdminList a[href=\"/quran.html\"]')"), "the page a message came from is not a link")
+    check("a test" in pg.inner_text("#fbAdminList .fb-admin-item.is-test"), "a test message is not marked as one")
+    check(len(pg.query_selector_all("#fbAdminList .fb-tag-new")) == 2, "messages not seen before are not marked new")
+    check(pg.evaluate("localStorage.getItem('lbq-msg-seen')") == "7", "opening the tab did not mark the messages seen")
+    check(pg.query_selector("#staffTabs .fb-tab-count") is None, "the tab still counts messages that were just seen")
+    check("2026" in text and "Dec" in text, "a message's date is missing or unreadable: " + text[:80])
+    pg.on("dialog", lambda d: d.accept())
+    pg.click("#fbAdminList .fb-admin-item[data-id='7'] .fb-admin-del")
+    pg.wait_for_timeout(900)
+    check(len(pg.query_selector_all("#fbAdminList .fb-admin-item")) == 1, "a deleted message is still listed")
+    check(any(c[0] == "lbq_staff_message_delete" and json.loads(c[1]).get("id") == 7 for c in calls),
+          "the delete did not reach Supabase")
+    # Arabic: the panel's own words are Arabic
+    pg.click("#langToggle")
+    pg.wait_for_timeout(500)
+    shown = pg.evaluate("""(() => { const s = document.querySelector('.staff-section[data-sec="feedback"]');
+        const c = s.cloneNode(true); c.querySelectorAll('.fb-admin-msg, bdi').forEach(x => x.remove());
+        c.style.position = 'absolute'; document.body.appendChild(c); const t = c.innerText; c.remove(); return t; })()""")
+    # whole words: the table's name, lbq_messages, is the same in both languages
+    for w in (r"messages?", "Delete", "Refresh", "Copy", "Reply"):
+        check(not re.search(r"\b" + w + r"\b", shown), "English %r shows in the Arabic messages panel" % w)
+    # a teacher is told plainly that only the admin reads messages
+    t = open_page(ctx, "staff.html", extra="localStorage.setItem('iitw-staff-session', JSON.stringify({user:'Teacher.IITW.2026', at:Date.now()}));localStorage.setItem('iitw-staff-tab','feedback');")
+    t.wait_for_timeout(400)
+    check(t.is_visible("#fbAdminOnly") and not t.is_visible("#fbAdminSignin"), "a teacher's account was asked for the admin password")
+    t.close()
     return pg
 
 
