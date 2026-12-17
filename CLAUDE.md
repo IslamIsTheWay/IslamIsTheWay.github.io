@@ -98,6 +98,15 @@ then `qscan.py` (typed Quran in your own Arabic) and `longsent.py` before
 and i18n.js, Arabic noun included. A new entry makes every existing one-way
 link into it two-way; cite Muslim by the edition's `arabicnumber`.
 
+**English and Arabic say the same thing** (the owner, 15 December 2026:
+"sometimes the English is something and the Arabic doesn't mention it").
+Every verse the English cites, "(63:10)", the Arabic cites too, in the
+site's style: **(المنافقون ١٠)**, surah name and verse in Arabic digits, or
+just "(١٠)" right after the surah is named. Nothing said in one language may
+be missing from the other. Before committing, `python tools/paritycheck.py
+--tadabbur --check` and `python tools/paritycheck.py --check` must both
+report 0 flagged; fix the wording, never the checker.
+
 ## THE VISIT NUMBERS (staff.html analytics, js/main.js) — HANDOFF PART 48
 
 One number per page; the owner called two lists of the same visits
