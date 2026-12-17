@@ -505,7 +505,15 @@ def hub_body(index, sections, surahs, explained):
     h.append('<div class="lq-lead">%s%s</div>'
              % ('<div class="en-only">' + paras(index["lead"]) + '</div>',
                 '<div class="ar-only">' + paras(index["leadAr"], True) + '</div>'))
-    # the contents first, so a reader who came for one thing reaches it at once
+    # how to use these pages: first and short. The owner, 15 December 2026:
+    # the explanation belongs at the top, where it explains, not at the end
+    # of the page where nobody goes. It replaced the lead's second paragraph,
+    # which said the same thing.
+    h.append('<div class="lq-how"><h2>%s</h2>%s%s</div>'
+             % (two(esc(index["howTitle"]), esc(index["howTitleAr"])),
+                '<ol class="en-only">' + "".join("<li>%s</li>" % bold(x) for x in index["how"]) + "</ol>",
+                '<ol class="ar-only" dir="rtl">' + "".join("<li>%s</li>" % bold(x) for x in index["howAr"]) + "</ol>"))
+    # then the contents, so a reader who came for one thing reaches it at once
     h.append('<nav class="lq-parts" aria-label="Areas of life">')
     for part in index["parts"]:
         h.append('<div class="lq-part"><h2>%s</h2><div class="lq-grid">' % two(esc(part["title"]), esc(part["titleAr"])))
@@ -524,10 +532,6 @@ def hub_body(index, sections, surahs, explained):
     for it in index["why"]:
         h.append(card(it, surahs, explained, "why"))
     h.append("</div>")
-    h.append('<div class="lq-how"><h2>%s</h2>%s%s</div>'
-             % (two(esc(index["howTitle"]), esc(index["howTitleAr"])),
-                '<ol class="en-only">' + "".join("<li>%s</li>" % bold(x) for x in index["how"]) + "</ol>",
-                '<ol class="ar-only" dir="rtl">' + "".join("<li>%s</li>" % bold(x) for x in index["howAr"]) + "</ol>"))
     if index.get("listen"):
         L = index["listen"]
         h.append('<div class="lq-podcast"><div class="lq-label">🎧 %s</div>'

@@ -8,8 +8,8 @@
 (window.LIFE = window.LIFE || {})["_index"] = {
   title: "The Quran in Your Life",
   titleAr: "القرآن في حياتك",
-  lead: "The Quran was not sent to sit on a shelf, or to be recited only for its blessing. It was sent to be understood and lived: in how you speak to your children, earn and spend your money, treat your parents, answer someone who hurt you, and even in how nations deal with each other.\n\nHere every area of life has its own verses. For each one: the verse, what it says in plain words, how to live it, and simple examples from an ordinary day. Choose the part of your life you are in today, and start there.",
-  leadAr: "لم ينزل القرآن ليوضع على الرفّ، ولا ليُقرأ للبركة وحدها. نزل ليُفهم ويُعاش: في طريقة كلامك مع أولادك، وفي كسبك المال وإنفاقه، وفي معاملتك والديك، وفي ردّك على من آذاك، بل وفي تعامل الدول بعضها مع بعض.\n\nهنا لكلّ باب من أبواب الحياة آياتُه. ومع كلّ آية: نصّها، وماذا تقول بكلام بسيط، وكيف تعيشها، وأمثلة سهلة من يوم عادي. اختر الباب الذي تعيشه اليوم، وابدأ منه.",
+  lead: "The Quran was not sent to sit on a shelf, or to be recited only for its blessing. It was sent to be understood and lived: in how you speak to your children, earn and spend your money, treat your parents, answer someone who hurt you, and even in how nations deal with each other.",
+  leadAr: "لم ينزل القرآن ليوضع على الرفّ، ولا ليُقرأ للبركة وحدها. نزل ليُفهم ويُعاش: في طريقة كلامك مع أولادك، وفي كسبك المال وإنفاقه، وفي معاملتك والديك، وفي ردّك على من آذاك، بل وفي تعامل الدول بعضها مع بعض.",
 
   parts: [
     { title: "You and Allah", titleAr: "أنت والله",

@@ -2387,6 +2387,39 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 })();
 
+/* ---- "Next:" at the end of each section ----
+   The owner, 15 December 2026: a long page should carry the reader on to the
+   next part, not leave them to scroll to the bottom. Opt-in: a page's own
+   "On this page" menu carries data-next-links, and its links, in order, are
+   the sections. At the end of each one, a line names the next. Menu links to
+   something smaller than a section (a card inside one) are skipped, so it
+   goes section to section. judgement.html has its own (judge-next) and does
+   not opt in. The words come from the menu, so the two always match. */
+(function () {
+  const nav = document.querySelector("[data-next-links]");
+  if (!nav) return;
+  const seq = [];
+  nav.querySelectorAll('a[href^="#"]').forEach(a => {
+    const el = document.getElementById(a.getAttribute("href").slice(1));
+    if (el && el.tagName === "SECTION" && !seq.some(s => s.el === el)) seq.push({ el, a });
+  });
+  const text = (a, cls) => {
+    const s = a.querySelector("." + cls);
+    return s ? s.textContent.replace(/\s+/g, " ").trim() : "";
+  };
+  for (let i = 0; i + 1 < seq.length; i++) {
+    const nx = seq[i + 1], en = text(nx.a, "en-only"), ar = text(nx.a, "ar-only");
+    if (!en || !ar) continue;
+    const p = document.createElement("p");
+    p.className = "sec-next";
+    p.innerHTML = '<a class="judge-next" href="#' + nx.el.id + '"><span class="en-only"></span>' +
+      '<span class="ar-only" dir="rtl"></span> <span aria-hidden="true">↓</span></a>';
+    p.querySelector(".en-only").textContent = "Next: " + en;
+    p.querySelector(".ar-only").textContent = "التالي: " + ar;
+    (seq[i].el.querySelector(".container") || seq[i].el).appendChild(p);
+  }
+})();
+
 /* ---- The header reacts to being scrolled ----
    At the top of a page the bar sits nearly transparent so the hero photograph
    runs behind it; once the page moves it goes opaque and takes a shadow. It

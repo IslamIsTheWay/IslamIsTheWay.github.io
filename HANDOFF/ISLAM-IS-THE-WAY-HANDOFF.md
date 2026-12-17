@@ -8770,3 +8770,37 @@ again?" sat between the angels and the closing.
 * **Rule for new content (the Monday fill too):** every "(s:v)" in an English
   plain gets its "(سورة v)" in the Arabic plain; run paritycheck before
   committing.
+
+## Reading flow: each thing told once, how-to first, "Next:" lines (17 December 2026)
+
+The rest of the owner's 15 December request ("the same information in
+different places... I wouldn't prefer that"; explanations at the top, not
+the end; "more interesting for him to continue reading").
+
+* **Guidance no longer prints the grave or the end of time.** #grave
+  (renderGrouped of js/grave.js) and #endprep (END_MAP life/hold/closing) were
+  full second renderings of what judgement.html shows. They are one pointer
+  section now: #endprep, with a `.j-alias` #grave inside so old links land,
+  holding three `.j-pointer` cards -> judgement.html#grave, #endmap and
+  #treasure (the gold stays reachable from Guidance, as he asked). The jump
+  menu has one entry. This reverses the older "one file, two pages" choice for
+  the grave (see the note in js/grave.js): the 15 December rule is newer.
+* **The Guidance search still answers those questions.** GRAVE has
+  `searchPage: "judgement.html"`; `iitwHref()` in guidance.html turns a
+  same-page "#card" link whose card is not on the page into
+  "<searchPage>#card", so every gr- topic's button goes to
+  judgement.html#gr-*. The end-times answer links judgement.html#em-life
+  (judgement.html now gives em-life, em-hold and em-closing ids).
+  js/sitesearch.js: the grave and end-of-time entries point at judgement.html.
+* **Quran in Your Life:** "How to use these pages" opens the hub, right after
+  the first paragraph (tools/build-life-pages.py hub_body). The lead's second
+  paragraph was cut: the five steps say the same thing. Arabic steps are
+  numbered in Arabic digits.
+* **"Next:" at the end of each section** (js/main.js). A page opts in with
+  `data-next-links` on its own "On this page" menu: Guidance (.gd-jump) and the
+  Golden Age (.page-toc) do. The line is "Next: <the menu's label> ↓" /
+  "التالي: ..." and goes section to section; menu links to something smaller
+  than a <section> (a card) are skipped. judgement.html keeps its own
+  judge-next and does not opt in. To add a page, add the attribute.
+* CSS: `.judge-next` has a gap (the ↓ touched the word); `.pl-card` has
+  scroll-margin-top, so a #card link no longer lands under the sticky header.

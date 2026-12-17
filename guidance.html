@@ -9,7 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612152158" />
+  <link rel="stylesheet" href="css/style.css?v=202612171115" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="canonical" href="https://livebythequran.com/guidance.html" />
   <!-- Social sharing. Title and description are taken from this
@@ -89,7 +89,7 @@
        Added because the misunderstood section shipped, was 33 cards long, and
        the owner scrolled past it and asked where it was. A long page with no
        index is a page whose bottom half does not exist. -->
-  <nav class="gd-jump" aria-label="Sections of this page">
+  <nav class="gd-jump" aria-label="Sections of this page" data-next-links>
     <div class="container">
       <div class="gd-jump-head"><span class="en-only">On this page</span>
         <span class="ar-only" dir="rtl">في هذه الصفحة</span></div>
@@ -140,9 +140,8 @@
         <a href="#bidah">🛑 <span class="en-only">Adding to the religion</span>
           <span class="ar-only" dir="rtl">الزيادة في الدين</span></a>
         <span class="gd-jump-group"><span class="en-only">The end</span><span class="ar-only" dir="rtl">الآخرة</span></span>
-        <a href="#endprep"><span class="en-only">Preparing for the end of time</span><span class="ar-only" dir="rtl">الاستعداد لآخر الزمان</span></a>
-        <a href="#grave">⚰️ <span class="en-only">The grave — the first stop</span>
-          <span class="ar-only" dir="rtl">القبر — أوّلُ منزل</span></a>
+        <a href="#endprep">⚰️ <span class="en-only">The grave and the end of time</span>
+          <span class="ar-only" dir="rtl">القبر وآخر الزمان</span></a>
         <a href="#destination">⚖️ <span class="en-only">Paradise and the Fire — the levels of each</span>
           <span class="ar-only" dir="rtl">الجنّة والنار — درجاتُ كلٍّ منهما</span></a>
         <a href="#themes">🌿 <span class="en-only">The path to Paradise, and the warnings</span>
@@ -365,20 +364,45 @@
     </div>
   </section>
 
-  <!-- ===== Preparing for the end of time: the mindset half =====
-       The ordered chain of signs lives on judgement.html. What lives HERE
-       is what a person does with it: how life will actually feel, how to
-       hold yourself so you do not break, and the training question answered
-       plainly. Same data file, js/endmap.js, so the two cannot drift. -->
-  <section id="endprep">
+  <!-- ===== The grave, and the end of time: one home, on judgement.html =====
+       Both used to be printed here in full AND on judgement.html, from the
+       same data files: the same words twice on the site. The owner's rule
+       (15 Dec 2026) is that each thing is told once, in its place, and their
+       place is the Judgement page. These cards keep them one tap away; old
+       #endprep and #grave links land here. The search on this page still
+       answers grave and end-time questions and links there (iitwHref,
+       GRAVE.searchPage). -->
+  <section id="endprep" class="j-pointer-wrap">
     <div class="container">
-      <div id="endPrepBox"></div>
-    </div>
-  </section>
-
-  <section id="grave">
-    <div class="container">
-      <div id="graveBox"></div>
+      <span id="grave" class="j-alias" aria-hidden="true"></span>
+      <p class="j-pointer-lead"><span class="en-only">The grave and the end of time are on the Day of Judgement page, so that each is told once:</span><span class="ar-only" dir="rtl">القبرُ وآخرُ الزمان في صفحة يوم القيامة، ليُذكر كلٌّ منهما مرّةً واحدة:</span></p>
+      <a class="j-pointer" href="judgement.html#grave">
+        <span class="j-pointer-ico" aria-hidden="true">⚰️</span>
+        <span class="j-pointer-text">
+          <strong><span class="en-only">The grave — the first stop</span><span class="ar-only" dir="rtl">القبر — أوّلُ منزل</span></strong>
+          <span class="en-only">What happens after death, the three questions, and what protects you from its punishment.</span>
+          <span class="ar-only" dir="rtl">ما يكون بعد الموت، والأسئلةُ الثلاثة، وما يحميك من عذابه.</span>
+        </span>
+        <span class="j-pointer-go" aria-hidden="true"><span class="en-only">→</span><span class="ar-only">←</span></span>
+      </a>
+      <a class="j-pointer" href="judgement.html#endmap">
+        <span class="j-pointer-ico" aria-hidden="true">⏳</span>
+        <span class="j-pointer-text">
+          <strong><span class="en-only">The end of time — where we are, and how to stay steady</span><span class="ar-only" dir="rtl">آخرُ الزمان — أين نحن منه، وكيف نثبت</span></strong>
+          <span class="en-only">The signs in order, how life will feel, how to keep yourself steady, and whether we should train with swords and arrows.</span>
+          <span class="ar-only" dir="rtl">العلاماتُ مرتّبةً، وكيف يكون العيش، وكيف تثبت، وهل نتدرّب على السيف والسهم.</span>
+        </span>
+        <span class="j-pointer-go" aria-hidden="true"><span class="en-only">→</span><span class="ar-only">←</span></span>
+      </a>
+      <a class="j-pointer" href="judgement.html#treasure">
+        <span class="j-pointer-ico" aria-hidden="true">🪙</span>
+        <span class="j-pointer-text">
+          <strong><span class="en-only">The mountain of gold</span><span class="ar-only" dir="rtl">جبلُ الذهب</span></strong>
+          <span class="en-only">A sign that comes with an instruction for today: whoever is there must take nothing from it.</span>
+          <span class="ar-only" dir="rtl">علامةٌ معها أمرٌ لليوم: من حضره فلا يأخذ منه شيئًا.</span>
+        </span>
+        <span class="j-pointer-go" aria-hidden="true"><span class="en-only">→</span><span class="ar-only">←</span></span>
+      </a>
     </div>
   </section>
 
@@ -462,69 +486,69 @@
     </div>
   </footer>
 
-  <script src="js/data.js?v=202612152158"></script>
+  <script src="js/data.js?v=202612171115"></script>
   <!-- The verses behind "A path of good" / "A warning to reflect on", in the
        Mushaf's own text (cut from js/quran-text.js). -->
-  <script src="js/theme-verses.js?v=202612152158"></script>
+  <script src="js/theme-verses.js?v=202612171115"></script>
   <!-- The Sunnah belongs in guidance too: someone describing a situation needs
        the Quran, the hadith AND what the Prophet ﷺ actually did about it. -->
-  <script src="js/sunnah.js?v=202612152158"></script>
+  <script src="js/sunnah.js?v=202612171115"></script>
   <!-- The adhkar of the day: morning and evening, sleeping and waking,
        after the prayer, tasbih, and distress. -->
-  <script src="js/adhkar.js?v=202612152158"></script>
+  <script src="js/adhkar.js?v=202612171115"></script>
   <!-- The scholars' explanations. Guidance has to explain a situation, not
        only quote a text at it — "what counts as hijab" is answered here, not
        by a hadith of warning. Loaded before the page script uses it. -->
-  <script src="js/scholars.js?v=202612152158"></script>
+  <script src="js/scholars.js?v=202612171115"></script>
   <!-- Who wrote what, and which book to open. -->
-  <script src="js/scholars-books.js?v=202612152158"></script>
+  <script src="js/scholars-books.js?v=202612171115"></script>
   <!-- Why the ummah is in the state it is in, and the way back — from the
        Quran, from graded narrations, and from what the scholars said.
        Linked to from the end of the Golden Age page. -->
-  <script src="js/revival.js?v=202612152158"></script>
+  <script src="js/revival.js?v=202612171115"></script>
   <!-- Adding to the religion. Every hadith number in it was checked against
        the text of al-Bukhari first; anything from Muslim is cited by book
        and never by a number. Both scholarly positions on the Mawlid are in
        the file, with names, and so is what is NOT meant by the word. -->
-  <script src="js/bidah.js?v=202612152158"></script>
+  <script src="js/bidah.js?v=202612171115"></script>
   <!-- The five pillars, the six of faith, and the zakat arithmetic. The
        most basic thing this site can carry, and it was missing until now. -->
-  <script src="js/cards.js?v=202612152158"></script>
-  <script src="js/pillars.js?v=202612152158"></script>
-  <script src="js/basics.js?v=202612152158"></script>
-  <script src="js/morals.js?v=202612152158"></script>
-  <script src="js/marriage.js?v=202612152158"></script>
-  <script src="js/standard.js?v=202612152158"></script>
-  <script src="js/hearts.js?v=202612152158"></script>
-  <script src="js/inheritance.js?v=202612152158"></script>
-  <script src="js/sins.js?v=202612152158"></script>
-  <script src="js/prayer.js?v=202612152158"></script>
-  <script src="js/grave.js?v=202612152158"></script>
-  <script src="js/who.js?v=202612152158"></script>
-  <script src="js/destination.js?v=202612152158"></script>
+  <script src="js/cards.js?v=202612171115"></script>
+  <script src="js/pillars.js?v=202612171115"></script>
+  <script src="js/basics.js?v=202612171115"></script>
+  <script src="js/morals.js?v=202612171115"></script>
+  <script src="js/marriage.js?v=202612171115"></script>
+  <script src="js/standard.js?v=202612171115"></script>
+  <script src="js/hearts.js?v=202612171115"></script>
+  <script src="js/inheritance.js?v=202612171115"></script>
+  <script src="js/sins.js?v=202612171115"></script>
+  <script src="js/prayer.js?v=202612171115"></script>
+  <script src="js/grave.js?v=202612171115"></script>
+  <script src="js/who.js?v=202612171115"></script>
+  <script src="js/destination.js?v=202612171115"></script>
   <!-- The verses and words that get quoted at Muslims — the fighting verses,
        jihad, compulsion, the hijab, women, and the Khawarij. Every Quranic
        quotation in it was copied out of js/quran-text.js and every hadith
        number was checked against the collection. It labels the famous
        "greater jihad" narration as WEAK, which is the standard this site
        holds itself to even when the weak one would be more useful. -->
-  <script src="js/misunderstood.js?v=202612152158"></script>
-  <script src="js/endmap.js?v=202612152158"></script>
+  <script src="js/misunderstood.js?v=202612171115"></script>
+  <script src="js/endmap.js?v=202612171115"></script>
   <!-- Rendered on judgement.html#treasure; loaded here only so the search
        below can find it and send the reader there (TREASURE.searchPage). -->
-  <script src="js/treasure.js?v=202612152158"></script>
+  <script src="js/treasure.js?v=202612171115"></script>
   <!-- Plain-language explanations of the technical words the scholars use.
        Loaded before the page script, which calls iitwFindTerms while
        building every ruling card. -->
-  <script src="js/terms.js?v=202612152158"></script>
+  <script src="js/terms.js?v=202612171115"></script>
   <!-- Labelled diagrams for the rulings that are hard to hold in words.
        Drawn as inline SVG rather than fetched from the web: no copyright
        risk, nothing to go dead, no photograph of a real person, and a
        diagram shows the RULE where a photo would show only one outfit. -->
-  <script src="js/figures.js?v=202612152158"></script>
+  <script src="js/figures.js?v=202612171115"></script>
   <!-- The moment of meeting Allah, from js/signs.js. Same file the
        Judgement page uses, so the two can never drift apart. -->
-  <script src="js/signs.js?v=202612152158"></script>
+  <script src="js/signs.js?v=202612171115"></script>
   <script>
     /* ---------- Render the two theme columns (English + Arabic) ---------- */
     function themeCardHtml(t, isWarning) {
@@ -1777,8 +1801,8 @@
                 "start", "reach", "today", "enough", "change"] },
 
       /* ---------- THE GRAVE (js/grave.js) ----------
-         Rendered on this page AND on judgement.html from one dataset, so
-         these targets resolve on both. */
+         Rendered on judgement.html only, so it is told once. These topics
+         still answer here, and iitwHref sends their links to that page. */
       { id: "gr-t-what", need: 1, target: "#gr-what",
         must: ["البرزخ", "ماذا بعد الموت", "بعد الموت", "بين الموت والقيامة", "الحياة في القبر",
                "رب ارجعون", "هل الموت نهاية", "ماذا يحدث بعد الموت", "عالم البرزخ",
@@ -3179,11 +3203,12 @@
         [typeof HEARTS      !== "undefined" ? HEARTS      : null, "groups",   "#hearts"],
         [typeof SINS        !== "undefined" ? SINS        : null, "groups",   "#sins"],
         [typeof PRAYER      !== "undefined" ? PRAYER      : null, "groups",   "#prayer"],
-        [typeof GRAVE       !== "undefined" ? GRAVE       : null, "groups",   "#grave"],
+        [typeof GRAVE       !== "undefined" ? GRAVE       : null, "groups",   "judgement.html#grave"],
         [typeof WHO         !== "undefined" ? WHO         : null, "groups",   "#who"],
         [typeof DESTINATION !== "undefined" ? DESTINATION : null, "groups",   "#destination"],
-        /* The one set that lives on ANOTHER page. Its cards are searchable
-           here, and a hit links to judgement.html — D.searchPage says where. */
+        /* GRAVE (above) and TREASURE live on ANOTHER page. Their cards are
+           searchable here, and a hit links to judgement.html — D.searchPage
+           says where. */
         [typeof TREASURE    !== "undefined" ? TREASURE    : null, "groups",   "judgement.html#treasure"]
       ];
       named.forEach(([D, prop, sectionHref]) => {
@@ -3363,6 +3388,16 @@
       return null;
     }
 
+    /* A same-page link (#gr-what) to a card that is NOT on this page goes to
+       the page the card lives on. The grave is told once, on judgement.html,
+       but its topics still answer here, and without this their button would
+       point at nothing. D.searchPage says where a set lives. */
+    function iitwHref(href) {
+      if (!href || href.charAt(0) !== "#" || document.getElementById(href.slice(1))) return href;
+      const c = iitwAllCards().find(x => x.it.id === href.slice(1));
+      return c && c.page ? c.page + href : href;
+    }
+
     function iitwDirectAnswerHtml(o) {
       return `<div class="guidance-results-head">
           <h3><span class="en-only">The answer to what you asked</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">جواب ما سألت عنه</span></h3>
@@ -3376,7 +3411,7 @@
           <p class="gd-answer-main ar-only" dir="rtl">${o.answerAr}</p>
           ${o.bodyEn ? `<div class="gd-answer-more en-only">${o.bodyEn}</div>` : ""}
           ${o.bodyAr ? `<div class="gd-answer-more ar-only" dir="rtl">${o.bodyAr}</div>` : ""}
-          <a class="btn btn-primary btn-small gd-answer-link" href="${o.hrefTarget}">
+          <a class="btn btn-primary btn-small gd-answer-link" href="${iitwHref(o.hrefTarget)}">
             <span class="en-only">${o.linkEn}</span>
             <span class="ar-only" dir="rtl">${o.linkAr}</span>
           </a>
@@ -3476,10 +3511,10 @@
           headEn: M.title, headAr: M.titleAr,
           answerEn: first(M.lead), answerAr: first(M.leadAr),
           bodyEn: M.phases.map(p => p.num + ". " + p.title).join("<br>") +
-            '<br><br>On this page: <a href="#endprep">what a person does about it</a>. ' +
+            '<br><br>On the Day of Judgement page: <a href="judgement.html#em-life">how life will feel, and how to stay steady</a>. ' +
             'And one sign that comes with an instruction for today: <a href="judgement.html#treasure">the mountain of gold</a>.',
           bodyAr: M.phases.map(p => arNum(p.num) + ". " + p.titleAr).join("<br>") +
-            '<br><br>وفي هذه الصفحة: <a href="#endprep">ما يصنعه الإنسان تجاهه</a>. ' +
+            '<br><br>وفي صفحة يوم القيامة: <a href="judgement.html#em-life">كيف يكون العيش، وكيف تثبت</a>. ' +
             'وعلامةٌ معها أمرٌ لليوم: <a href="judgement.html#treasure">جبلُ الذهب</a>.',
           hrefTarget: "judgement.html#endmap",
           linkEn: "The whole map, and where we are on it — on the Day of Judgement page",
@@ -5000,7 +5035,6 @@
     renderGrouped("inheritanceBox", typeof INHERITANCE !== "undefined" ? INHERITANCE : null, "📜");
     renderGrouped("sinsBox",     typeof SINS     !== "undefined" ? SINS     : null, "⛔");
     renderGrouped("prayerBox",   typeof PRAYER   !== "undefined" ? PRAYER   : null, "🕌");
-    renderGrouped("graveBox",    typeof GRAVE    !== "undefined" ? GRAVE    : null, "⚰️");
     renderGrouped("whoBox",      typeof WHO      !== "undefined" ? WHO      : null, "☀️");
     renderGrouped("destinationBox", typeof DESTINATION !== "undefined" ? DESTINATION : null, "⚖️");
     renderBidah();
@@ -5192,106 +5226,6 @@
       }
     });
 
-    /* ===== The preparation half of the map (js/endmap.js) =====
-       The phases themselves are on the Judgement page. Repeating them here
-       would be the duplication this project keeps warning about, so this
-       renders only what a reader DOES with them, and points at the rest. */
-    function epParas(t) {
-      return String(t || "").split(/\n\s*\n/)
-        .map(p => `<p>${p.replace(/\n/g, " ")
-          .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")}</p>`).join("");
-    }
-    function epPair(en, ar, cls) {
-      return `<div class="${cls} en-only">${en}</div>` +
-             `<div class="${cls} ar-only" dir="rtl">${ar}</div>`;
-    }
-    function epSrc(s) {
-      if (!s || !s.ref) return "";
-      let h = `<div class="tad-ref en-only" dir="auto">${s.ref}</div>` +
-              `<div class="tad-ref ar-only" dir="rtl">${s.refAr}</div>`;
-      if (s.strength) {
-        h += `<div class="em-grade en-only">${s.strength}</div>` +
-             `<div class="em-grade ar-only" dir="rtl">${s.strengthAr}</div>`;
-      }
-      return h;
-    }
-    function epPoints(s) {
-      return s.points.map(function (pt) {
-        return `<li><span class="en-only">` +
-          pt.en.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>") +
-          `</span><span class="ar-only" dir="rtl">` +
-          pt.ar.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>") +
-          `</span></li>`;
-      }).join("");
-    }
-
-    function epPlain(en, ar) {
-      if (!en) return "";
-      return `<div class="em-plain">
-        <div class="em-plain-head">💬 <span class="en-only">In plain words</span>
-          <span class="ar-only" dir="rtl">بكلامٍ بسيط</span></div>
-        ${epPair(epParas(en), epParas(ar), "em-plain-b")}
-      </div>`;
-    }
-
-    function renderEndPrep() {
-      const box = document.getElementById("endPrepBox");
-      if (!box || typeof END_MAP === "undefined") return;
-      const M = END_MAP;
-      let h = "";
-
-      h += `<h2 class="section-title">
-        <span class="en-only">Preparing for the end of time — the part you can act on</span>
-        <span class="ar-only" dir="rtl">الاستعداد لآخر الزمان — وهو ما يسعك العمل به</span></h2>`;
-
-      h += `<div class="context-note">
-        <span class="en-only"><strong>The ordered chain of what happens, and where we are on it, is on the
-          <a href="judgement.html#endmap">Day of Judgement page</a>.</strong> It is not repeated here.
-          This section is the other half: not what will happen, but what a person does about it.</span>
-        <span class="ar-only" dir="rtl"><strong>وسلسلةُ ما يقع مرتّبةً، وأين نحن منها، في
-          <a href="judgement.html#endmap">صفحة يوم القيامة</a>.</strong> ولا تُعاد هنا.
-          وإنما هذا القسمُ هو الجزءُ الآخر: لا ما سيقع، بل ما يصنعه الإنسان تجاهه.</span>
-      </div>`;
-
-      /* One event on that chain comes with an instruction for now, and the
-         owner asked for it to be reachable from here. One paragraph and a
-         link: the full treatment is judgement.html#treasure (js/treasure.js). */
-      h += `<div class="context-note">
-        <span class="en-only"><strong>One sign comes with an instruction for today.</strong> He ﷺ said the
-          Euphrates will uncover a mountain of gold, that the world will fight over it until ninety-nine of
-          every hundred are dead — and that whoever is there must take nothing from it. Staying out of a war
-          like that is only possible for a people strong enough, together, that no one can drag them in.
-          <a href="judgement.html#treasure">The narrations, where it could be, why the whole world would go in,
-          and what we are told to do — on the Day of Judgement page</a>.</span>
-        <span class="ar-only" dir="rtl"><strong>علامةٌ واحدةٌ معها أمرٌ لليوم.</strong> أخبر ﷺ أنّ الفرات
-          سيحسر عن جبلٍ من ذهب، وأنّ العالم سيقتتل عليه حتى يُقتل من كلّ مئةٍ تسعةٌ وتسعون — وأنّ من حضره فلا
-          يأخذ منه شيئًا. والقعودُ عن حربٍ كهذه لا يقدر عليه إلا قومٌ بلغوا مجتمعين من القوّة ألّا يقدر أحدٌ
-          على جرّهم. <a href="judgement.html#treasure">الروايات، وأين قد يكون، ولماذا يدخل العالمُ كلُّه، وما
-          أُمرنا به — في صفحة يوم القيامة</a>.</span>
-      </div>`;
-
-      [M.life, M.hold].forEach(function (s, i) {
-        if (!s) return;
-        h += `<div class="${i === 0 ? "em-life" : "em-hold"}">
-          <h3 class="em-sec-t"><span class="en-only">${s.title}</span>
-            <span class="ar-only" dir="rtl">${s.titleAr}</span></h3>
-          ${epPlain(s.plain, s.plainAr)}
-          ${epPair(epParas(s.lead), epParas(s.leadAr), "em-sec-lead")}
-          <ul class="em-points">${epPoints(s)}</ul>${epSrc(s)}</div>`;
-      });
-
-      const c = M.closing;
-      h += `<div class="em-closing">
-        <h3 class="em-sec-t"><span class="en-only">${c.title}</span>
-          <span class="ar-only" dir="rtl">${c.titleAr}</span></h3>
-        ${epPlain(c.plain, c.plainAr)}
-        ${epPair(epParas(c.body), epParas(c.bodyAr), "em-closing-b")}
-        ${epSrc(c)}
-      </div>`;
-
-      box.innerHTML = h;
-    }
-
     function renderMisunderstood() {
       const host = document.getElementById("misunderstoodBox");
       if (!host || typeof MISUNDERSTOOD === "undefined") return;
@@ -5372,7 +5306,6 @@
       </div>`;
     }
 
-    renderEndPrep();
     renderMisunderstood();
 
     /* ================= The adhkar =================
@@ -5606,12 +5539,12 @@
     });
   </script>
 
-  <script src="js/wordlens.js?v=202612152158"></script>
+  <script src="js/wordlens.js?v=202612171115"></script>
 
-  <script src="js/resume.js?v=202612152158"></script>
-  <script src="js/main.js?v=202612152158"></script>
-  <script src="js/reading.js?v=202612152158"></script>
-  <script src="js/nav.js?v=202612152158"></script>
-  <script src="js/i18n.js?v=202612152158"></script>
+  <script src="js/resume.js?v=202612171115"></script>
+  <script src="js/main.js?v=202612171115"></script>
+  <script src="js/reading.js?v=202612171115"></script>
+  <script src="js/nav.js?v=202612171115"></script>
+  <script src="js/i18n.js?v=202612171115"></script>
 </body>
 </html>

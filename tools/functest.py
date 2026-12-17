@@ -683,7 +683,9 @@ def guidance_finds_the_mountain_of_gold(ctx):
                   "does passing gas break wudu", "when should i pray witr"):
         h = hits(query)
         check(not any("#tr-" in x for x in h), "%r was answered with the mountain of gold: %s" % (query, h))
-    check(pg.evaluate("!!document.querySelector('#endPrepBox a[href=\"judgement.html#treasure\"]')"),
+    # Guidance's end-of-time section is now a pointer to judgement.html
+    # (17 Dec 2026: each thing told once); it must still name the gold.
+    check(pg.evaluate("!!document.querySelector('#endprep a[href=\"judgement.html#treasure\"]')"),
           "the end-of-time section does not point to the mountain of gold")
     return pg
 

@@ -1,14 +1,19 @@
 /* ============================================================
    THE GRAVE — البرزخ: أوّلُ منزلٍ بعد الدنيا
-   Rendered on BOTH pages from this one file:
-     guidance.html#grave      renderGrouped("graveBox")
+   Rendered on ONE page from this file:
      judgement.html#grave     renderGrouped("jGraveBox")
+   guidance.html loads it only for its search, whose hits link to
+   judgement.html (searchPage below), and keeps a one-line pointer
+   at #grave.
 
    ONE FILE, TWO PAGES — AND THAT IS THE POINT. He asked for it
    on the Judgement page and on the Guidance page. His standing
    rule is not to write the same words twice, and the way to obey
    both is a shared dataset rendered in two places, not two
    copies that drift apart the first time one is corrected.
+   (15 Dec 2026: he then asked that nothing be told in two
+   places at all, so Guidance now points here instead of
+   printing it a second time.)
 
    WHAT HE ASKED FOR, and the shape follows it exactly:
 
@@ -67,6 +72,7 @@
 const GRAVE = {
   title: "The grave — the first stop, and it starts the moment they walk away",
   titleAr: "القبر — أوّلُ منزل، ويبدأ ساعةَ ينصرفون عنك",
+  searchPage: "judgement.html",
   intro: "Between dying and the Day of Judgement there is a place the Quran gives a name: al-barzakh, the barrier. It is not sleep and it is not storage. Two things happen there — a questioning, and then either an ease or a punishment — and both begin before the mourners have reached their cars. This section sets out both, from the texts, without softening either one.",
   introAr: "بين الموت ويوم القيامة موضعٌ سمّاه القرآنُ باسمه: البرزخ. وليس نومًا ولا مستودعًا. يقع فيه أمران: سؤال، ثم نعيمٌ أو عذاب. وكلاهما يبدأ قبل أن يبلغ المشيّعون سيّاراتِهم. وهذا القسم يبسط الأمرين من النصوص، لا يُهوّن واحدًا منهما.",
 
