@@ -19,7 +19,8 @@ As a search engine (Googlebot's name), and as a person signed in to the staff
 dashboard: no count at all.
 
 Every request to a counting service is CAUGHT AND STOPPED before it leaves
-the browser, so nothing is ever added to the owner's numbers. A driven
+the browser, so nothing is ever added to the owner's numbers; and nothing is
+sent to his Supabase record (NO_DB below says why a route is not enough). A driven
 browser says so (navigator.webdriver), and main.js does not count one; this
 tool hides that, and gives the browser an ordinary Edge name, to be counted
 as a person would be. Exit 1 if any of the three is wrong, or a page error
@@ -38,6 +39,18 @@ PERSON = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, 
 GOOGLEBOT = ("Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) "
              "Chrome/131.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)")
 NOT_DRIVEN = "Object.defineProperty(Navigator.prototype, 'webdriver', { get: () => false });"
+# The full record in Supabase (15 December 2026) would take this walk for a
+# real visitor's: the browser looks like a person, under the real address.
+# Blocking supabase.co with route() is NOT enough: the rows a page sends as
+# it closes go by sendBeacon, and on 17 December 2026 six of them slipped past
+# the route into the owner's record (pages left by goto, and the last page).
+# So the page's own sending is replaced before any page runs: nothing for
+# Supabase is ever made, let alone sent. The route stays as a second wall.
+NO_DB = ("(function(){var db=function(u){try{return String(u&&u.url?u.url:u).indexOf('supabase.co')>=0;}catch(e){return false;}};"
+         "var b=navigator.sendBeacon?navigator.sendBeacon.bind(navigator):null;"
+         "if(b)navigator.sendBeacon=function(u,d){return db(u)?true:b(u,d);};"
+         "var f=window.fetch.bind(window);"
+         "window.fetch=function(u,o){return db(u)?Promise.resolve(new Response(null,{status:204})):f(u,o);};})();")
 STAFF = "try{localStorage.setItem('iitw-staff-session', JSON.stringify({user:'someone', at:Date.now()}));}catch(e){}"
 
 
@@ -62,16 +75,13 @@ def visit(br, ua, extra=""):
         route.abort()
 
     ctx = br.new_context(service_workers="block", viewport={"width": 1280, "height": 900}, user_agent=ua)
-    ctx.add_init_script(NOT_DRIVEN + extra)
+    ctx.add_init_script(NOT_DRIVEN + NO_DB + extra)
     if MODE == "local":
         ctx.route(SITE + "**", local_files)
     for host in COUNTERS:
         ctx.route("**" + host + "**", counter)
     ctx.route("**everyayah.com**", lambda r: r.abort())
-    # The full record in Supabase (15 December 2026) would take this walk for
-    # a real visitor's: this browser is made to look like a person, under the
-    # real address. Nothing may reach the owner's database from here.
-    ctx.route("**supabase.co**", lambda r: r.abort())
+    ctx.route("**supabase.co**", lambda r: r.abort())  # second wall; see NO_DB
     pg = ctx.new_page()
     pg.on("pageerror", lambda e: errs.append(str(e)[:150]))
     pg.goto(SITE + "index.html", wait_until="load")

@@ -8859,3 +8859,11 @@ list showed only what had been sent from the device it was opened on.
   while building the site are counted. The one check made in a normal
   browser, Surah Al-Kahf opened in his Edge on 15 December, was not: the
   counter has no surah-18 key at all.
+* **A test browser that looks like a person sends real rows.** On 17
+  December countcheck.py (no webdriver flag, the real address) put one
+  fake visit into lbq_events although supabase.co was blocked with
+  `route()`: the rows a page sends as it closes go by sendBeacon, and six
+  slipped past. That visit (06oigg73…, this computer's timezone
+  Asia/Kuala_Lumpur) is now marked test. countcheck now replaces the page's
+  own sendBeacon and fetch for Supabase (`NO_DB`); rerun, it sent nothing.
+  Any new tool that hides webdriver on the real address must do the same.
