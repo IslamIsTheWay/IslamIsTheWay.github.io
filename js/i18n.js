@@ -65,8 +65,8 @@ const AR = {
   "Complete Sahih al-Bukhari and Sahih Muslim — 15,000+ hadith in Arabic and English, plus 43 chosen ones. Every grading names the scholar behind it.":
     "صحيح البخاري وصحيح مسلم كاملين — أكثر من 15,000 حديث بالعربية والإنجليزية، ومعها ثلاثة وأربعون حديثًا مختارًا. وكل درجةٍ مذكورٌ معها اسم من صحّحها.",
   "The Sunnah in Daily Life": "السنة في الحياة اليومية",
-  "196 practices of the Prophet ﷺ across 18 areas of the day — sleeping, eating, washing, travelling, entering the mosque — each with its source.":
-    "مئة وستٌّ وتسعون سنة من هدي النبي ﷺ في ثمانية عشر بابًا من أبواب اليوم — النوم والطعام والطهارة والسفر ودخول المسجد — كلٌّ منها بمرجعها.",
+  "185 practices of the Prophet ﷺ across 18 areas of the day — sleeping, eating, washing, travelling, entering the mosque — each with its source.":
+    "مئة وخمسٌ وثمانون سنة من هدي النبي ﷺ في ثمانية عشر بابًا من أبواب اليوم — النوم والطعام والطهارة والسفر ودخول المسجد — كلٌّ منها بمرجعها.",
   "Stories of the Prophet ﷺ": "قصص النبي ﷺ",
   "52 moments from his life, every one located in Sahih al-Bukhari or Sahih Muslim before it was written, with the classical words explained.":
     "اثنان وخمسون موقفًا من حياته ﷺ، كلُّ واحد وُجد في صحيح البخاري أو صحيح مسلم قبل كتابته، مع شرح الألفاظ القديمة الواردة فيه.",
@@ -316,7 +316,7 @@ const AR = {
   "Search the stories — mercy, forgiveness, children, anger…": "ابحث: الرحمة، العفو، الأطفال، الغضب…",
   "Ask anything — e.g. what did the Prophet ﷺ do before sleeping?": "اسأل عن أيّ شيء — مثل: ماذا كان يفعل النبي ﷺ قبل النوم؟",
   "Paste the text here…": "الصق النص هنا…",
-  "196 Sunnah Practices": "مئة وستٌّ وتسعون سنة",
+  "185 Sunnah Practices": "مئة وخمسٌ وثمانون سنة",
   "How the Prophet ﷺ actually lived, across 18 areas of ordinary life — waking, wudu, prayer, food, dress, the mosque, travel, Friday, illness, hardship and the treatment of family, neighbours and animals. Ask a question in Arabic or English and the right practice is found for you.":
     "كيف عاش النبي ﷺ فعلاً، في ثمانية عشر بابًا من أبواب الحياة اليومية — الاستيقاظ والوضوء والصلاة والطعام واللباس والمسجد والسفر والجمعة والمرض والشدّة، ومعاملة الأهل والجيران والحيوان. اسأل بالعربية أو الإنجليزية ويُعرض لك ما يناسبك.",
   "Browse the Sunnah": "تصفّح السنن",

@@ -8867,3 +8867,57 @@ list showed only what had been sent from the device it was opened on.
   Asia/Kuala_Lumpur) is now marked test. countcheck now replaces the page's
   own sendBeacon and fetch for Supabase (`NO_DB`); rerun, it sent nothing.
   Any new tool that hides webdriver on the real address must do the same.
+
+## Lists in reading order: Hadith Highlights, Sunnah (19 December 2026)
+
+The owner, again: "continue reading from like 1 to 100. Like in that
+hierarchical way". Two long lists still stood in the order their entries
+were added.
+
+* **Hadith page, Highlights** (commit f1902d1f4). The 55 chosen hadiths run
+  in ten chapters, from the heart outwards: the heart first; knowledge and
+  the Quran; mastering yourself; your tongue; your family; the people around
+  you; mercy and service; money and trade; lines not to cross; the account,
+  and the way back. `HADITH_CHAPTERS` in js/data.js lists each chapter's
+  hadiths BY EXACT TITLE; a hadith in no chapter is not lost, it shows under
+  "More" at the end (functest fails if "More" appears, so place new ones).
+  renderCurated() in hadith.html draws an "On this page" bar
+  (`data-next-links`) and the chapters.
+* **`iitwAddNextLines(nav)`** (js/main.js) is the old Next-line IIFE as a
+  named function, so a page that draws its sections after loading can call
+  it again; it removes the old line first. hadith.html calls it after each
+  redraw (on the first load main.js is not read yet and does it itself).
+* **Sunnah page.** js/sunnah.js is IN READING ORDER: SUNNAH_CATEGORIES runs
+  character; purity, prayer, mosque, remembrance, Quran, food, dress,
+  manners, animals, home, sleep (a day); Friday; fasting; travel, illness,
+  hardship, death. Each category has `leadEn`/`leadAr`, and its entries stand
+  in the order a reader meets them. The All view (unsearched) is drawn
+  chapter by chapter with a heading, the lead and a Next line; with one chip
+  chosen, the foot of the list has "Next: <following category>" (goCat).
+  A new practice goes INTO ITS CATEGORY'S BLOCK at its place, not at the end
+  of the file. The note at the top of js/sunnah.js says the same.
+* **One hadith, one card: 196 became 185.** Eleven cards taught a hadith
+  another card already taught: Aishah's right-side hadith three times
+  (al-Bukhari 168, 5854, 5926), the Friday bath three times, the cat (2365
+  and 3318), the hour on Friday, the two rak'ahs on entering the mosque,
+  keeping the Quran (Abu Musa and Ibn Umar), yawning, the lamp at night, the
+  cheerful face. The 15 December pass caught only cards citing the SAME
+  number; these cite one hadith at different places in al-Bukhari, so look
+  for the subject too. Each kept card carries both citations and both sets
+  of search words. The second funeral card had the first one's title; it is
+  "Ibn Umar's regret for the funerals he missed". The traveller's-dua card no
+  longer repeats the leader rule (it has its own card). The count changed in
+  index.html (card and stat), js/i18n.js (both strings), build-recent.py and
+  functest; check-counts.sh agrees.
+* **Two numberings of al-Bukhari disagree in the Book of Tahajjud.** The
+  dataset hadithcheck.py uses (fawazahmed0, by `hadithnumber`) has Istikharah
+  at 1166 (read there on 19 December) and the two rak'ahs on entering at
+  1167, and its 1162 is a hadith of Aishah; the numbering most sites use is
+  believed (from memory, NOT verified) to have Istikharah at 1162. The site
+  cites Istikharah as 1166 on one card and as 1162 on two others. Not
+  changed: settle it from a printed Fath al-Bari or dorar.net first. The merged
+  mosque card cites al-Bukhari 444 and Muslim 714 only.
+* sunnah.com refuses automated reads (403). Single hadiths can be read from
+  the dataset's per-hadith pages:
+  cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/<n>.json
+  (Muslim's per-hadith number there is NOT Abd al-Baqi's).

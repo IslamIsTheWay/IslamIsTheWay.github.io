@@ -392,7 +392,28 @@ def hadith_highlights_search_and_books(ctx):
 def sunnah_categories_and_search(ctx):
     pg = open_page(ctx, "sunnah.html")
     total = pg.evaluate("document.querySelectorAll('#sunnahList .sunnah-card').length")
-    check(total == 196, "the Sunnah page shows %d practices, not 196" % total)
+    check(total == 185, "the Sunnah page shows %d practices, not 185" % total)
+    # The All view reads in chapters (19 December 2026): one per category in
+    # the order of SUNNAH_CATEGORIES, every practice once and in its own
+    # chapter, and a Next line at the foot of each but the last.
+    chapters = """() => {
+      const secs = [...document.querySelectorAll('#sunnahList section.hl-chapter')];
+      const titles = [...document.querySelectorAll('#sunnahList .sunnah-card h3.en-only')].map(h => h.textContent.trim());
+      return { ids: secs.map(s => s.id),
+               want: SUNNAH_CATEGORIES.filter(c => SUNNAH.some(s => s.cat === c.id)).map(c => 'sn-' + c.id),
+               cards: titles.length, unique: new Set(titles).size, total: SUNNAH.length,
+               own: secs.every(s => s.querySelectorAll('.sunnah-card').length === SUNNAH.filter(x => 'sn-' + x.cat === s.id).length),
+               next: secs.map(s => s.querySelectorAll(':scope > p.sec-next').length) };
+    }"""
+
+    def chapters_ok(when):
+        g = pg.evaluate(chapters)
+        check(g["ids"] == g["want"], "%s: the chapters are %s, not %s" % (when, g["ids"], g["want"]))
+        check(g["cards"] == g["unique"] == g["total"],
+              "%s: %d cards, %d different, %d practices" % (when, g["cards"], g["unique"], g["total"]))
+        check(g["own"], "%s: a chapter holds practices of another category" % when)
+        check(g["next"] == [1] * (len(g["ids"]) - 1) + [0], "%s: Next lines per chapter %s" % (when, g["next"]))
+    chapters_ok("on load")
     chips = pg.evaluate("document.querySelectorAll('#catChips .chip').length")
     check(chips >= 10, "only %d category chips" % chips)
     pg.click("#catChips .chip >> nth=2")
@@ -400,10 +421,23 @@ def sunnah_categories_and_search(ctx):
     some = pg.evaluate("document.querySelectorAll('#sunnahList .sunnah-card').length")
     label = pg.inner_text("#catChips .chip >> nth=2")
     want = re.search(r"[(]([0-9]+)[)]", label)
-    check(0 < some < 196, "choosing a category did not narrow the list (%d)" % some)
+    check(0 < some < 185, "choosing a category did not narrow the list (%d)" % some)
     check(want and int(want.group(1)) == some, "the chip says %s but %d practices are shown" % (label.strip(), some))
+    # the foot of one category leads on to the next one
+    nxt = pg.locator("#sunnahList p.sec-next a")
+    check(nxt.count() == 1, "a chosen category has %d Next lines at its foot" % nxt.count())
+    if nxt.count() == 1:
+        nxt.click()
+        pg.wait_for_timeout(700)
+        active = pg.inner_text("#catChips .chip.active").strip()
+        label3 = pg.inner_text("#catChips .chip >> nth=3").strip()
+        check(active == label3, "Next did not open the following category: %s" % active)
+        n3 = re.search(r"[(]([0-9]+)[)]", label3)
+        shown = pg.evaluate("document.querySelectorAll('#sunnahList .sunnah-card').length")
+        check(n3 and int(n3.group(1)) == shown, "the next category shows %d practices; its chip says %s" % (shown, label3))
     pg.click("#catChips .chip >> nth=0")
     pg.wait_for_timeout(400)
+    chapters_ok("back on All")
     pg.fill("#sunnahSearch", "sleep")
     pg.wait_for_timeout(1200)
     top = pg.inner_text("#sunnahList .sunnah-card >> nth=0").lower()

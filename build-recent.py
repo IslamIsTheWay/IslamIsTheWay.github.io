@@ -60,7 +60,7 @@ AREAS = [
 
 AREAS += [
     dict(id="sunnah", icon="🌿", paths=["sunnah.html", "js/sunnah.js"],
-         title="196 Sunnah Practices",
+         title="185 Sunnah Practices",
          blurb="The Prophet's practice through an ordinary day — waking, eating, dressing, entering and leaving, sleeping — each with the hadith it comes from and its grading.",
          href="sunnah.html", cta="Browse the Sunnah"),
     dict(id="guidance", icon="🕌",

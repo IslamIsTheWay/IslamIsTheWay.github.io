@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612191747" />
+  <link rel="stylesheet" href="css/style.css?v=202612191809" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <!-- Social sharing. Title and description are taken from this
        page's own tags so they cannot drift from what it says. -->
@@ -160,8 +160,8 @@
        translations from it, and without it every "Surah Al-Baqarah (2:170)"
        on this page renders half in Arabic and half in English. Every other
        content page already loads it, so it is almost always cached. -->
-  <script src="js/data.js?v=202612191747"></script>
-  <script src="js/sunnah.js?v=202612191747"></script>
+  <script src="js/data.js?v=202612191809"></script>
+  <script src="js/sunnah.js?v=202612191809"></script>
   <script>
     const listEl = document.getElementById("sunnahList");
     const infoEl = document.getElementById("sunnahInfo");
@@ -386,8 +386,15 @@
           <span class="en-only">Nothing found for that yet. Try simpler words — for example: <em>sleep, wudu, eating, mosque, travel, sad, friday, fasting</em>.</span>
           <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">لم نجد نتيجة. جرّب كلمات أبسط — مثل: النوم، الوضوء، الطعام، المسجد، السفر، الحزن، الجمعة، الصيام.</span>${more}
         </div>`;
+      } else if (list === SUNNAH) {
+        /* The All view, not searched: chapter by chapter in the order of
+           SUNNAH_CATEGORIES (see the note at the top of js/sunnah.js), each
+           with its heading, its lead line and a Next line at its foot. It
+           was one grid in the order the entries were added: sleep, prayer,
+           purity, then prayer again four more times. */
+        listEl.innerHTML = groupedHtml();
       } else {
-        listEl.innerHTML = `<div class="sunnah-grid">${list.map(cardHtml).join("")}</div>`;
+        listEl.innerHTML = `<div class="sunnah-grid">${list.map(cardHtml).join("")}</div>` + nextCatHtml();
       }
       infoEl.style.display = note ? "block" : "none";
       infoEl.innerHTML = note || "";
@@ -396,6 +403,46 @@
 
     function currentList() {
       return activeCat === "all" ? SUNNAH : SUNNAH.filter(s => s.cat === activeCat);
+    }
+
+    const snTwo = (en, ar) => `<span class="en-only">${en}</span><span class="ar-only" dir="rtl">${ar}</span>`;
+    const snNextLine = (href, c, click) => `<p class="sec-next"><a class="judge-next" href="${href}"${click ? ` onclick="${click}"` : ""}>` +
+      `${snTwo("Next: " + c.en, "التالي: " + c.ar)} <span aria-hidden="true">↓</span></a></p>`;
+    /* the categories that have practices, in reading order */
+    function snCats() {
+      return SUNNAH_CATEGORIES.filter(c => SUNNAH.some(s => s.cat === c.id));
+    }
+
+    function groupedHtml() {
+      const groups = snCats().map(c => ({ c, items: SUNNAH.filter(s => s.cat === c.id) }));
+      // a practice whose category is missing from the list is not lost: it shows last
+      const known = new Set(SUNNAH_CATEGORIES.map(c => c.id));
+      const stray = SUNNAH.filter(s => !known.has(s.cat));
+      if (stray.length) groups.push({ c: { id: "more", en: "More", ar: "المزيد" }, items: stray });
+      return `<p class="hl-intro">${snTwo(
+          "First his character ﷺ; then a day by his practice, from waking to sleep; then the week, the year, and the turns of a life.",
+          "أوّلًا خُلُقه ﷺ؛ ثم يومٌ على هديه، من الاستيقاظ إلى النوم؛ ثم الأسبوعُ، والعامُ، وتقلّباتُ العمر.")}</p>` +
+        groups.map(({ c, items }, k) => `<section class="hl-chapter" id="sn-${c.id}">
+          <h2 class="hl-chapter-head">${snTwo(c.en, c.ar)}</h2>
+          ${c.leadEn ? `<p class="hl-chapter-lead">${snTwo(c.leadEn, c.leadAr)}</p>` : ""}
+          <div class="sunnah-grid">${items.map(cardHtml).join("")}</div>
+          ${groups[k + 1] ? snNextLine("#sn-" + groups[k + 1].c.id, groups[k + 1].c) : ""}
+        </section>`).join("");
+    }
+
+    /* One category chosen and nothing searched: the foot of the list leads
+       on to the next category, so reading by chips goes on as well. */
+    function nextCatHtml() {
+      if (activeCat === "all" || searchEl.value.trim()) return "";
+      const cats = snCats(), k = cats.findIndex(c => c.id === activeCat);
+      const nx = k >= 0 ? cats[k + 1] : null;
+      return nx ? snNextLine("#catChips", nx, `goCat('${nx.id}'); return false;`) : "";
+    }
+
+    function goCat(id) {
+      setCat(id);
+      const chips = document.getElementById("catChips");
+      window.scrollTo({ top: chips.getBoundingClientRect().top + window.scrollY - 90, behavior: "smooth" });
     }
 
     function runSearch() {
@@ -477,11 +524,11 @@
     buildChips();
     render(SUNNAH, "");
   </script>
-  <script src="js/wordlens.js?v=202612191747"></script>
-  <script src="js/resume.js?v=202612191747"></script>
-  <script src="js/main.js?v=202612191747"></script>
-  <script src="js/reading.js?v=202612191747"></script>
-  <script src="js/nav.js?v=202612191747"></script>
-  <script src="js/i18n.js?v=202612191747"></script>
+  <script src="js/wordlens.js?v=202612191809"></script>
+  <script src="js/resume.js?v=202612191809"></script>
+  <script src="js/main.js?v=202612191809"></script>
+  <script src="js/reading.js?v=202612191809"></script>
+  <script src="js/nav.js?v=202612191809"></script>
+  <script src="js/i18n.js?v=202612191809"></script>
 </body>
 </html>
