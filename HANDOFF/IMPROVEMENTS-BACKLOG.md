@@ -263,5 +263,10 @@ Photos are on hold except the ones he names (section 0).
 * 19 Dec 2026, later: he rejected the samples (section 0).
   * The repeated gallery photo was replaced by img/mosque-grand.jpg.
   * A tag check of all 866 pages found no unclosed or stray tags.
-  * The full functest and sitecheck runs are recorded in the commit that
-    shipped this.
+  * tools/functest.py, the whole suite: 47 passed, 0 failed.
+  * tools/sitecheck.py, every page in Arabic and English on a desktop and a
+    phone: 0 problems.
+  * The live gallery was checked on a phone in both languages: 8 tiles, no
+    errors.
+  * The one technical fault left is the old name on the app icons (section
+    3, item 1), waiting for his yes.
