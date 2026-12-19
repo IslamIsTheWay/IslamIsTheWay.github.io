@@ -8921,3 +8921,22 @@ were added.
   the dataset's per-hadith pages:
   cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/<n>.json
   (Muslim's per-hadith number there is NOT Abd al-Baqi's).
+
+## Pictures and improvements reviewed with Gemini (19 December 2026)
+
+The owner asked for the site's pictures and the site itself to be reviewed
+with Gemini, and for every point to be kept so that he never repeats them.
+The whole list is in **`HANDOFF/IMPROVEMENTS-BACKLOG.md`**: work from it and
+log progress there. In short:
+* The app icons (icon-192, icon-512, icon-maskable-512) still read
+  "IslamIsTheWay — Journey & Unite".
+* The home page shows one Blue Mosque photograph twice (mosque-blue-1 in the
+  gallery and mosque-night in a band).
+* Three files are each the background of 4–5 pages.
+* The gallery's pictures are 504×349 px.
+* Six files are unused.
+
+Gemini proposed a different background for each page and made samples for
+Hadith, Prophets, Quran and a new icon, in his Gemini chat "Website Audit &
+Redesign". Nothing was downloaded or changed on the site.
+`tools/picture-audit.py` repeats the audit.

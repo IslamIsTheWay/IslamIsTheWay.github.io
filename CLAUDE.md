@@ -13,6 +13,11 @@ every feature, the owner's rules, open work, credentials, and content templates.
 Read it before starting non-trivial work. (The same content is also split into
 seven numbered files in `HANDOFF/`.)
 
+**`HANDOFF/IMPROVEMENTS-BACKLOG.md`** (opened 19 Dec 2026) is the owner's list
+of picture repeats and site improvements, reviewed with Gemini. Read it whenever
+he asks to improve the site or its pictures. Work from it and log progress in
+it: he does not want to repeat these points.
+
 ## THE QURAN ON THIS SITE IS THE MADINAH MUSHAF'S OWN TEXT, IN ITS OWN FONT
 
 He asked for this in September 2026: the Quran looked to him like "Iranian

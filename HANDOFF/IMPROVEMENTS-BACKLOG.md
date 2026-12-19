@@ -1,0 +1,235 @@
+# Improvement backlog: the pictures and the site (opened 19 December 2026)
+
+**Read this whenever the owner asks to improve the site or its pictures, or to
+"continue" this work.** On 19 December 2026 he asked for the site's pictures
+and the site itself to be reviewed with Gemini, and for every point to be kept
+here, so that he never has to repeat them. Later instructions on pictures or
+improvements continue this one: work down this file, tick items off in the
+status log at the end, and add new points here, never in a second list.
+
+Nothing on the live site was changed by this review: usage was short that day,
+so it was recorded, not built.
+
+## 1. What he asked (19 December 2026)
+
+* Use **Gemini** for **this** site's pictures. Not for Darak: a real estate
+  listing's photos are the customer's own and cannot be changed.
+* Look at every picture: find the repeats, find what should be improved or
+  replaced, and ask Gemini what pictures it can generate to do it.
+* Find improvements for the website itself, and capture them.
+* Save all of it, remember it, and come back to it without being told again.
+
+How it was done: Gemini at gemini.google.com in his **Edge**, driven by the
+Claude extension, on his paid ("Plus") Google account. The chat is called
+**"Website Audit & Redesign"** in his Gemini history. It holds Gemini's full
+answer and four sample pictures (section 4). Nothing was downloaded from it.
+
+## 2. Rules every new picture must keep
+
+* No human face. No prophet, companion or angel shown in any form. No person
+  or animal as the subject. (The two Kaaba photographs show pilgrims far
+  below; that is fine and they stay.)
+* **No text, letters or calligraphy inside a picture.** Generators garble
+  Arabic, and the Quran is only ever shown as text in the KFGQPC Madinah
+  font, never as a picture of writing.
+* No symbol of another religion. Calm, dignified, realistic. Leave dark space
+  for white text: the page lays a dark overlay on every background.
+* A generated picture is **never captioned as a real, named place**. The
+  gallery's alt texts name real places ("Blue Mosque courtyard at night,
+  Istanbul", "The Prophet's Mosque in Madinah at night"); only a real
+  photograph of that place may keep such a caption.
+* Downloading a picture from Gemini into the site needs his OK each time.
+* Check every change on a phone, in English and in Arabic, before saying it
+  is done.
+
+## 3. The pictures today (audit of 19 December 2026)
+
+Run `python tools/picture-audit.py <folder>` to repeat this. It lists every
+picture, where it is used, exact and near-duplicates, and writes a numbered
+contact sheet (`site_pictures_sheet.jpg`) into the folder you give it.
+
+Each background has a full-size file and an 820px "-sm" file for phones.
+
+| Background (img/) | Used for |
+|---|---|
+| mosque-night-main | Hadith hero, Judgement hero, Judgement photo band, the verse banner (.ayah-banner, home and Guidance), the home contact band |
+| mosque-sunset | Prophets, Stories and Login heroes, the Stories photo band (and .ph-angels, a CSS rule no page uses) |
+| mosque-inside | Quran, Sunnah, Golden Age and Verify heroes |
+| mosque-morning | Home hero, Courses hero |
+| mosque-night | Companions hero, photo bands on the home and Golden Age pages |
+| mosque-beach | Guidance hero, photo bands on the home and Guidance pages |
+| mosque-side | Search hero |
+| (none) | Quran in Your Life (life.html) has no photograph |
+
+What is wrong, most important first:
+
+1. **The app icons still carry the old name.** `img/icon-192.png`,
+   `icon-512.png` and `icon-maskable-512.png` read "IslamIsTheWay — Journey &
+   Unite". They are:
+   * the home-screen icon when the site is installed on Android or a computer
+     (manifest.webmanifest);
+   * the picture on offline.html;
+   * the logo in index.html's structured data, which Google can show beside
+     the site in search results.
+
+   The iPhone icon is `logo-emblem.png`, which has no text, so it is fine.
+2. **One photograph is on the home page twice.** `mosque-blue-1.jpg` (gallery)
+   and `mosque-night.jpg` (photo band; also the Companions hero and the Golden
+   Age band) are the same Blue Mosque night shot, cropped differently.
+3. **One file behind many pages.** mosque-night-main is used in 5 places,
+   mosque-sunset in 4, mosque-inside on 4 pages. Going from page to page, a
+   reader keeps seeing the same background.
+4. **The same building again and again.** mosque-morning, mosque-night-main,
+   mosque-side and mosque-white-4 all look like the same white-domed mosque
+   (Gemini agreed). mosque-blue-1, -2 and -3 and mosque-night are one Istanbul
+   mosque.
+5. **The home gallery is low resolution.** Its 8 pictures are 504×349 px
+   (14–51 KB each), which looks soft on a phone screen.
+6. **Unused files:**
+   * logo-alt.png (333 KB) and logo-full.png (476 KB), both with the old name;
+   * mosque-blue-3, mosque-blue-5, mosque-white-2 and mosque-white-6.
+
+   No page loads them and sw.js does not cache them, so deleting them changes
+   nothing for visitors.
+
+Not a problem: no two files are byte-identical, and each "-sm" file matches
+its full-size file.
+
+## 4. Gemini's review, with a verdict on each point
+
+Gemini said it **could not open the live site**. Its site suggestions came
+only from the four app-store screenshots it was shown. Next time, give it
+phone screenshots of the actual pages.
+
+### 4a. Pictures
+
+Gemini's picture review:
+* It found the white-domed mosque cluster.
+* It got two things wrong:
+  * It counted mosque-night as the same white-domed mosque. It is the Istanbul
+    shot, and it is the same photo as mosque-blue-1, which Gemini missed.
+  * It called the Kaaba photos a breach of the no-people rule. The pilgrims
+    are distant, not the subject; the photos stay.
+* It also flagged:
+  * the low resolution of the gallery;
+  * square backgrounds (mosque-beach, mosque-night, mosque-sunset) that crop
+    hard on a wide screen;
+  * mosque-sunset as too "stock-dramatic" to sit behind Prophets, Stories
+    and Login.
+
+**One background per page, so no two pages share one.** Each prompt ends with
+this line:
+
+> photorealistic, calm and dignified, no people, no faces, no animals, no
+> text, letters, numbers or calligraphy, no symbols of other religions,
+> generous dark space for white text, 16:9, 1920x1080
+
+| Page | Picture | Replaces | Status |
+|---|---|---|---|
+| Home | An empty traditional courtyard of warm limestone at first light: arched colonnades round a still rectangular pool, thin mist, shadowed centre | mosque-morning | idea |
+| Quran | An empty carved walnut lectern (rehal) on a woven mat in a quiet stone hall, one soft diagonal beam of morning light with dust in it, deep shadowed background | mosque-inside | **sample made** |
+| Quran in Your Life | An old terraced olive grove above rolling hills at golden hour, a stone path curving into shade, dark lower third | (none now) | idea |
+| Hadith | A quiet historic library: tall arched windows, afternoon light on cedar shelves of plain bound volumes, no readable spines | mosque-night-main | **sample made**, but it looks like a European monastery library. Ask for Andalusian or Ottoman arches and geometric woodwork |
+| Sunnah | A plain terracotta water jug on a limestone ledge beside a carved wooden door, dappled leaf shadows on plaster, dark space on the left | mosque-inside | idea |
+| Stories | A vast desert valley between weathered sandstone cliffs at dusk, wind-rippled sand in amber and indigo, wide calm sky | mosque-sunset | idea |
+| Prophets | An ancient stone path climbing a misty mountain ridge at dawn, peaks fading into pale gold and slate blue | mosque-sunset | **sample made** (stone steps up a mountain; good) |
+| Companions | A date-palm oasis at late dusk, still water reflecting the fronds, deep cobalt sky with one faint star | mosque-night | idea |
+| Golden Age | An antique brass astrolabe (no readable engravings) on a dark marble sill before sunlit horseshoe arches and geometric stone lattice | mosque-inside | idea |
+| Guidance | A clean stone arched passage lit by one warm brass lantern, opening onto a calm deep-blue evening sky | mosque-beach | idea |
+| Judgement | A calm dark sea under a deep indigo twilight sky with silver clouds and faint stars; awe without fire imagery | mosque-night-main | idea |
+| Search | Sunlight through a wooden geometric mashrabiya screen, casting star-and-polygon shadows on a dark stone wall | mosque-side | idea |
+| Courses | An empty sunlit stone colonnade in a historic madrasa courtyard, arches receding into the distance | mosque-morning | idea |
+| Verify | Inlaid dark-green and cream marble geometric tilework meeting along a sharp edge, soft directional daylight | mosque-inside | idea |
+
+**The home gallery.** Drop mosque-blue-1, the repeat. Replace the 504×349
+files with sharper ones of at least 1200 px wide, either regenerated or the
+same pictures upscaled by Gemini.
+
+**The app icon.** Gemini's mark is a gold arch over an open book on deep
+emerald (#0E3B2E, gold #D8B979), with no letters.
+* The sample it made is clean, but its corners are white and rounded. It
+  needs a square export at 512 and 192 px, plus a padded maskable version.
+* The alternative needs no AI: rebuild the three icons from logo-emblem.png,
+  the header logo, which has no text.
+* Which mark to use is his choice.
+
+**The share card** (img/share-card.jpg) already says Live by the Quran / عِش
+بالقرآن. Gemini's idea is to darken the new home photo behind the mark and
+the two names, with one line: Verses, Hadith & Prophetic Stories, Explained
+Simply. Low priority.
+
+### 4b. The site: Gemini's ten points and the verdict on each
+
+1. **A darker, stronger home hero behind the headline.** Worth a look on his
+   phone. Keep his order: the daily box at the top, "Live by the Quran"
+   first under the verses, recitations last.
+2. **More line height and a larger size for Arabic verses.** Probably already
+   handled by the KFGQPC styling. Check on a phone before touching anything.
+3. **2–3 related links at the end of every verse and story page.** Partly
+   done: "Next:" lines on Guidance, Golden Age, Hadith, Sunnah and Judgement.
+   Check the verse and story pages.
+4. **WebP or AVIF images at exact sizes, and an end to the blurry gallery.**
+   Agree; see section 3.
+5. **Right-to-left polish.** Already in place (dir="rtl" and the language
+   toggle). Fix only specific leaks; tools/leakaudit finds them.
+6. **Separate Arabic and English addresses with hreflang tags.** Each page
+   has one address with a switch inside it, so this would be a large change.
+   **His decision.** Worth raising for Arabic search traffic.
+7. **A sources strip on every content page.** Verses and hadith are already
+   cited, with the Verify page behind them. At most, link Verify more
+   consistently. Low priority.
+8. **A sticky header on phones with search and the language switch.** Check
+   what the header already does on his iPhone first.
+9. **"Continue reading" or bookmarks** saved in the browser (no login). A new
+   feature: check it against what exists (recent.js, the daily box) and ask
+   him.
+10. **Remove the old branding everywhere.** Agree, top priority: section 3,
+    items 1 and 6.
+
+## 5. Also open, from earlier requests (so that everything is in one list)
+
+* **Companions page:** 65 people in no order. Group them:
+  1. the four caliphs;
+  2. the rest of the ten promised Paradise;
+  3. his family;
+  4. the Mothers of the Believers, in order of marriage;
+  5. the first Muslims of Makkah;
+  6. the Ansar;
+  7. later companions.
+
+  Verify every classification fact before writing. (This is the rest of his
+  15 December "from 0 to 100" request.)
+* **Stories and Prophets: possible repeats.**
+  * Stories has a sentence about the Dajjal repeated ("ويمر بالخربة...").
+  * Prophets shows 42:13 twice in #oneReligion, and 5:48 nearly twice.
+
+  Fix only real repeats. The Dajjal story stays first: that is his
+  instruction.
+* **The Istikharah hadith** is cited as Bukhari 1162 and 1166. The two
+  numbering systems disagree. Check against a printed edition before
+  changing either.
+
+## 6. The order to do it in, when there is usage
+
+1. **The app icons** (section 3, item 1). Small and visible, and no AI needed
+   if the emblem is reused. If the file names change, update sw.js. Check the
+   installed icon.
+2. **One background per page.** Start with the three most-used files.
+   1. Generate in the Gemini chat.
+   2. He approves each picture.
+   3. Download it (needs his OK).
+   4. Make a 1920px file and an 820px "-sm" file.
+   5. Swap them into the .hero, .page-hero.ph-*, .photo-band.pb-*,
+      .ayah-banner and .contact-band rules in css/style.css.
+   6. Run check-images.sh, then check on a phone.
+3. **The gallery:** drop the repeat and use sharper files.
+4. **Delete the unused files.**
+5. **Ask him:** separate Arabic addresses, "continue reading", the share card.
+
+## 7. Status log
+
+* 19 Dec 2026: the review was done.
+  * Gemini made sample pictures for Hadith, Prophets and Quran, and an icon,
+    in the chat "Website Audit & Redesign". Not downloaded; the site is
+    unchanged.
+  * tools/picture-audit.py was added.
