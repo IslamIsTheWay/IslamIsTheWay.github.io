@@ -10,8 +10,9 @@ numbered contact sheet, site_pictures_sheet.jpg, plus site_pictures_legend.txt,
 into the output folder, so the pictures can be judged side by side (or given
 to Gemini). Read-only on the repo. Needs Pillow.
 
-Different crops of one photograph are NOT caught by dHash (mosque-blue-1 and
-mosque-night are the same shot): look at the sheet as well.
+Different crops of one photograph are NOT caught by dHash: mosque-blue-1 (in
+the home gallery until 19 December 2026) and mosque-night were the same shot,
+and only the sheet showed it. Look at the sheet as well.
 """
 import os, re, sys, hashlib
 from collections import defaultdict

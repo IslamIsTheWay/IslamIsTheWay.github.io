@@ -7,8 +7,30 @@ here, so that he never has to repeat them. Later instructions on pictures or
 improvements continue this one: work down this file, tick items off in the
 status log at the end, and add new points here, never in a second list.
 
-Nothing on the live site was changed by this review: usage was short that day,
-so it was recorded, not built.
+Nothing on the live site was changed by the review itself: usage was short
+that day, so it was recorded, not built.
+
+## 0. HIS VERDICT ON THE PICTURES (19 December 2026, later the same day)
+
+He rejected Gemini's samples (a library, stone stairs on a mountain, a
+lectern hall, a new logo): "you have terrible taste and terrible choice of
+photos". The library looked to him like a church. So:
+
+* **Pictures on this site are mosques**: big, good-looking, photographed from
+  the outside. Not libraries, mountains, lecterns, oases, astrolabes or other
+  scenes.
+* **Rejected:** the page-by-page plan in section 4a and Gemini's new icon.
+  They are kept here only as a record. Do not propose them again.
+* **Photos are on hold** ("ignore them for now"), except the ones he names.
+  He named one: the repeated photo.
+* **Done the same day:** the repeated Blue Mosque photo in the home gallery
+  (mosque-blue-1.jpg, deleted) is now `img/mosque-grand.jpg`.
+  * It is a grand Ottoman-style mosque at golden hour, made in Gemini (chat
+    "Grand Mosque Photography"); 1008×698 px, 110 KB.
+  * Its alt text names no real place.
+  * The same chat also has a red-sandstone Mughal-style mosque and a
+    white-marble one. The white one was not used: that look is already on
+    the site four times.
 
 ## 1. What he asked (19 December 2026)
 
@@ -117,8 +139,8 @@ Gemini's picture review:
   * mosque-sunset as too "stock-dramatic" to sit behind Prophets, Stories
     and Login.
 
-**One background per page, so no two pages share one.** Each prompt ends with
-this line:
+**One background per page, so no two pages share one.** REJECTED by the owner
+(section 0): kept only as a record. Each prompt ended with this line:
 
 > photorealistic, calm and dignified, no people, no faces, no animals, no
 > text, letters, numbers or calligraphy, no symbols of other religions,
@@ -211,18 +233,23 @@ Simply. Low priority.
 
 ## 6. The order to do it in, when there is usage
 
-1. **The app icons** (section 3, item 1). Small and visible, and no AI needed
-   if the emblem is reused. If the file names change, update sw.js. Check the
+Photos are on hold except the ones he names (section 0).
+
+1. **The app icons** (section 3, item 1): **ask him first.** If he says yes,
+   rebuild them from logo-emblem.png, his current emblem, without the old
+   name. No new design. If the file names change, update sw.js. Check the
    installed icon.
-2. **One background per page.** Start with the three most-used files.
-   1. Generate in the Gemini chat.
-   2. He approves each picture.
-   3. Download it (needs his OK).
+2. **Backgrounds:** only if he asks. Use mosques he likes (section 0), never
+   topic scenes. For each:
+   1. Generate it in Gemini.
+   2. He approves the picture.
+   3. Download it.
    4. Make a 1920px file and an 820px "-sm" file.
    5. Swap them into the .hero, .page-hero.ph-*, .photo-band.pb-*,
       .ayah-banner and .contact-band rules in css/style.css.
    6. Run check-images.sh, then check on a phone.
-3. **The gallery:** drop the repeat and use sharper files.
+3. **The gallery:** the repeat was removed on 19 Dec. The other 504×349 files
+   can be made sharper if he asks.
 4. **Delete the unused files.**
 5. **Ask him:** separate Arabic addresses, "continue reading", the share card.
 
@@ -233,3 +260,8 @@ Simply. Low priority.
     in the chat "Website Audit & Redesign". Not downloaded; the site is
     unchanged.
   * tools/picture-audit.py was added.
+* 19 Dec 2026, later: he rejected the samples (section 0).
+  * The repeated gallery photo was replaced by img/mosque-grand.jpg.
+  * A tag check of all 866 pages found no unclosed or stray tags.
+  * The full functest and sitecheck runs are recorded in the commit that
+    shipped this.
