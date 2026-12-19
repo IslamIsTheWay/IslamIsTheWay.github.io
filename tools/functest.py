@@ -337,6 +337,22 @@ def hadith_highlights_search_and_books(ctx):
     pg.wait_for_timeout(800)
     n = pg.evaluate("document.querySelectorAll('#contentArea .hadith-card, #contentArea .full-hadith-card').length")
     check(n >= 10, "the Highlights show only %d hadith" % n)
+    # 19 December 2026: the Highlights in chapters, in the order HADITH_CHAPTERS
+    # (js/data.js) gives, every hadith once, a Next line at each chapter's end
+    def chapters():
+        return pg.evaluate("""() => {
+          const secs = [...document.querySelectorAll('#contentArea section.hl-chapter')];
+          const cards = [...document.querySelectorAll('#contentArea section.hl-chapter .hadith-card')];
+          const titles = cards.map(c => (c.querySelector('.en-only') || c).textContent.trim());
+          return { ids: secs.map(s => s.id), want: HADITH_CHAPTERS.map(c => c.id), n: cards.length,
+                   total: HADITHS.length, unique: new Set(titles).size, more: !!document.getElementById('hl-more'),
+                   next: secs.map(s => s.querySelectorAll(':scope > p.sec-next').length) };
+        }""")
+    r = chapters()
+    check(not r["more"], "a hadith is in no chapter (it shows under More): add it to HADITH_CHAPTERS in js/data.js")
+    check(r["ids"] == r["want"], "the chapters are not in the order HADITH_CHAPTERS gives: %s" % r["ids"])
+    check(r["n"] == r["total"] == r["unique"], "the chapters show %d cards (%d different) for %d hadiths" % (r["n"], r["unique"], r["total"]))
+    check(r["next"] == [1] * (len(r["ids"]) - 1) + [0], "the Next lines are wrong: %s" % r["next"])
     pg.fill("#hadithSearch", "intention")
     pg.wait_for_timeout(1200)
     txt = pg.inner_text("#contentArea").lower()
@@ -362,6 +378,12 @@ def hadith_highlights_search_and_books(ctx):
     pg.wait_for_timeout(700)
     after = pg.inner_text(".full-hadith-card >> nth=0")[:80]
     check(before != after, "page 2 of the Book of Prayer shows the same hadith as page 1")
+    # back to the Highlights: drawn again, with one Next line per chapter, not two
+    pg.click("#collectionTabs button[data-col='curated']")
+    pg.wait_for_timeout(600)
+    r = chapters()
+    check(r["n"] == r["total"] and r["next"] == [1] * (len(r["ids"]) - 1) + [0],
+          "back on the Highlights: %d cards, Next lines %s" % (r["n"], r["next"]))
     return pg
 
 

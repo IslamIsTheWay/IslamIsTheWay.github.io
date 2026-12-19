@@ -9,7 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612172004" />
+  <link rel="stylesheet" href="css/style.css?v=202612191747" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <style>
     .collection-tabs { display:flex; gap:12px; justify-content:center; margin-bottom:28px; flex-wrap:wrap; }
@@ -171,7 +171,7 @@
     </div>
   </footer>
 
-  <script src="js/data.js?v=202612172004"></script>
+  <script src="js/data.js?v=202612191747"></script>
   <script>
     const API_BASE = "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions";
     const contentArea = document.getElementById("contentArea");
@@ -215,14 +215,14 @@
       }, 400);
     });
 
-    function renderCurated() {
-      let html = '<div class="hadith-grid">';
-      /* The same bilingual markup the search results use. This view printed
-         the English title, topic and grading bare, so in Arabic mode every
-         one of the curated cards opened in English. */
-      HADITHS.forEach((h, i) => {
-        const isSahih = h.strength.startsWith("Sahih");
-        html += `<div class="hadith-card">
+    /* The Highlights, in chapters (19 December 2026): HADITH_CHAPTERS in
+       js/data.js gives the order and says why. Each chapter is a <section>
+       named in the "On this page" bar, so main.js puts a "Next:" line at the
+       end of each one, as on the Golden Age and Guidance pages. A hadith that
+       no chapter names still shows, in a last chapter, so none is ever lost. */
+    function hadithCard(h) {
+      const isSahih = h.strength.startsWith("Sahih");
+      return `<div class="hadith-card">
           ${h.title ? `<div style="font-weight:700;color:var(--green-dark);font-size:1.05rem;margin-bottom:8px;">
             <span class="en-only">${h.title}</span>
             <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">${h.titleAr || h.title}</span></div>` : ""}
@@ -232,9 +232,33 @@
           <p class="hadith-text en-only">"${h.text}" <button class="speak-btn" data-lang="en" style="border:none;background:none;cursor:pointer;font-size:1.1rem;" title="Listen in English">🔊</button></p>
           <div class="hadith-meta"><span class="en-only">Narrated by <strong>${h.narrator}</strong><br>${h.ref}</span><span class="ar-only" dir="rtl">${h.refAr || h.ref}</span></div>
         </div>`;
+    }
+    function renderCurated() {
+      const byTitle = new Map(HADITHS.map(h => [h.title, h]));
+      const used = new Set();
+      const chapters = [];
+      (typeof HADITH_CHAPTERS !== "undefined" ? HADITH_CHAPTERS : []).forEach(c => {
+        const list = c.titles.map(t => byTitle.get(t)).filter(h => h && !used.has(h));
+        list.forEach(h => used.add(h));
+        if (list.length) chapters.push({ c, list });
       });
-      html += '</div>';
+      const rest = HADITHS.filter(h => !used.has(h));
+      if (rest.length) chapters.push({ c: { id: "hl-more", en: "More", ar: "المزيد" }, list: rest });
+      const two = (en, ar) => `<span class="en-only">${en}</span><span class="ar-only" dir="rtl">${ar}</span>`;
+      let html = `<p class="hl-intro">${two("The hadiths chosen for this site, in order: from the heart outwards, to the account at the end.",
+        "الأحاديث المختارة في هذا الموقع، مرتّبةً: من القلب إلى ما حوله، وآخرُها الحساب.")}</p>
+        <nav class="page-toc hl-toc" aria-label="On this page" data-next-links>
+          <span class="page-toc-label">${two("On this page", "في هذه الصفحة")}</span>
+          ${chapters.map(({ c }) => `<a href="#${c.id}">${two(c.en, c.ar)}</a>`).join("")}
+        </nav>`;
+      html += chapters.map(({ c, list }) => `<section class="hl-chapter" id="${c.id}">
+          <h2 class="hl-chapter-head">${two(c.en, c.ar)}</h2>
+          ${c.leadEn ? `<p class="hl-chapter-lead">${two(c.leadEn, c.leadAr)}</p>` : ""}
+          <div class="hadith-grid">${list.map(hadithCard).join("")}</div>
+        </section>`).join("");
       contentArea.innerHTML = html;
+      // on the first load main.js is not read yet, and adds these lines itself
+      if (typeof iitwAddNextLines === "function") iitwAddNextLines(contentArea.querySelector("[data-next-links]"));
       if (window.applyI18n) window.applyI18n();
     }
 
@@ -598,8 +622,8 @@
        but WHICH — "mother" appears in one or two of these hadith and "love"
        in a dozen, so the rare word is the one carrying the question. That is
        the rarity model the Guidance and Verify pages already use, in its
-       cheapest possible form: the curated set is 43 entries, so it is counted
-       here directly. Everything that matched is still shown; only the ORDER
+       cheapest possible form: the curated set is small (55 entries in
+       December 2026), so it is counted here directly. Everything that matched is still shown; only the ORDER
        changes, and the entry the reader meant comes first. */
     let _rarity = null;
     function wordRarity(term) {
@@ -788,11 +812,11 @@
 
     renderCurated();
   </script>
-  <script src="js/wordlens.js?v=202612172004"></script>
-  <script src="js/resume.js?v=202612172004"></script>
-  <script src="js/main.js?v=202612172004"></script>
-  <script src="js/reading.js?v=202612172004"></script>
-  <script src="js/nav.js?v=202612172004"></script>
-  <script src="js/i18n.js?v=202612172004"></script>
+  <script src="js/wordlens.js?v=202612191747"></script>
+  <script src="js/resume.js?v=202612191747"></script>
+  <script src="js/main.js?v=202612191747"></script>
+  <script src="js/reading.js?v=202612191747"></script>
+  <script src="js/nav.js?v=202612191747"></script>
+  <script src="js/i18n.js?v=202612191747"></script>
 </body>
 </html>

@@ -2627,7 +2627,7 @@ const HADITHS = [
     text: "Truthfulness leads to righteousness, and righteousness leads to Paradise; a man keeps telling the truth until he is written with Allah as truthful. And lying leads to wickedness, and wickedness leads to the Fire; a man keeps lying until he is written with Allah as a liar.",
     narrator: "Abdullah ibn Mas'ud",
     ref: "Sahih al-Bukhari, Book of Good Manners, Hadith 6094",
-    topic: "Honesty in Trade",
+    topic: "Truthfulness",
     title: "Lying is a road, not a single act",
     titleAr: "الكذب طريقٌ لا فعلةً واحدة",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
@@ -2653,8 +2653,126 @@ const HADITH_TOPIC_AR = {
   "Neighbors": "الجيران", "Oppression": "الظلم", "Parents": "الوالدان",
   "Patience": "الصبر", "Quran": "القرآن", "Repentance & Character": "التوبة والخُلُق",
   "Self-Control": "ملك النفس", "Service": "نفع الناس", "Sincere Advice": "النصيحة",
-  "Sincerity": "الإخلاص", "Speech": "الكلام", "Time": "الوقت", "Worldliness": "الدنيا"
+  "Sincerity": "الإخلاص", "Speech": "الكلام", "Time": "الوقت", "Truthfulness": "الصدق", "Worldliness": "الدنيا"
 };
+
+/* The Highlights on hadith.html, in chapters (19 December 2026). The owner
+   asked for every page "from 0 to 100, not 1, then 5, then 2"; this list
+   printed the hadiths in the order they were added, so sincerity came at 1,
+   15 and 53 and honest trade at 32, 49, 52 and 55. Now from the heart
+   outwards: what you intend, what you learn, yourself, your tongue, your
+   family, the people around you, mercy, money, the lines not to cross, and
+   the account. Each hadith is named by its exact title, in reading order.
+   A NEW HADITH MUST BE ADDED TO A CHAPTER HERE: one no chapter names still
+   shows, in a last chapter "More", and tools/functest.py fails until it
+   is placed. */
+const HADITH_CHAPTERS = [
+  { id: "hl-heart", en: "The heart first", ar: "القلبُ أوّلًا",
+    leadEn: "Before any deed: why you do it, and what you believe.",
+    leadAr: "قبل أيّ عمل: لماذا تعمله، وبماذا تؤمن.",
+    titles: [
+      "Every deed depends on its intention (Niyyah)",
+      "Allah looks at your heart and deeds, not your looks or wealth",
+      "Going to a fortune teller \"just for fun\""
+    ] },
+  { id: "hl-knowledge", en: "Knowledge and the Quran", ar: "العلمُ والقرآن",
+    leadEn: "What you must learn, and where learning leads.",
+    leadAr: "ما يجب أن تتعلّمه، وإلى أين يقودك العلم.",
+    titles: [
+      "Seeking knowledge is a duty on every Muslim",
+      "Seeking knowledge is a path to Paradise",
+      "The best of you learns the Quran and teaches it"
+    ] },
+  { id: "hl-self", en: "Mastering yourself", ar: "أن تملكَ نفسك",
+    leadEn: "Anger, pride, wanting more, and time: the struggles inside you come before the ones with others.",
+    leadAr: "الغضبُ والكِبرُ والطمعُ والوقت: معاركُك مع نفسك قبل معاركك مع الناس.",
+    titles: [
+      "True strength is controlling yourself when angry",
+      "Do not become angry",
+      "What arrogance actually is — and what it is not",
+      "Modesty brings nothing but good",
+      "True richness is the contentment of the heart",
+      "Live in this world like a stranger or a traveller",
+      "Use five before five: youth, health, wealth, free time, life",
+      "Part of good Islam is leaving what does not concern you",
+      "Small, consistent deeds are the most beloved to Allah"
+    ] },
+  { id: "hl-tongue", en: "Your tongue", ar: "لسانُك",
+    leadEn: "What to say, what never to say, and how one lie leads to the next.",
+    leadAr: "ما تقوله، وما لا تقوله أبدًا، وكيف تجرّ الكذبةُ أختَها.",
+    titles: [
+      "Say something good or stay silent",
+      "A believer does not slander, curse, or speak obscenely",
+      "Guard your tongue and chastity, and earn Paradise",
+      "What backbiting is — and the answer to \"but it's true\"",
+      "Carrying tales between people",
+      "Lying is a road, not a single act"
+    ] },
+  { id: "hl-family", en: "Your family", ar: "أهلُك",
+    leadEn: "Your parents, your mother first; your spouse; and the family ties that must not be cut.",
+    leadAr: "والداك، وأمُّك أوّلًا؛ وزوجُك؛ وصلةُ الرحم التي لا تُقطَع.",
+    titles: [
+      "Your mother, then your mother, then your mother, then your father",
+      "Treating your wife and family well",
+      "Cutting off relatives and family ties"
+    ] },
+  { id: "hl-people", en: "The people around you", ar: "مَن حولَك",
+    leadEn: "Brothers, neighbours, friends, and the people who are hard to live with.",
+    leadAr: "إخوانُك وجيرانُك وأصحابُك، ومَن يصعُب العيشُ معهم.",
+    titles: [
+      "The best people are those with the best manners",
+      "Loving for your brother what you love for yourself",
+      "Wanting good for your neighbour",
+      "How to treat your neighbour",
+      "Choose your friends carefully — you follow their way",
+      "Mixing with people and bearing their harm with patience",
+      "Covering someone's fault instead of exposing it",
+      "Advising others sincerely, not exposing them"
+    ] },
+  { id: "hl-mercy", en: "Mercy and service", ar: "الرحمةُ ونفعُ الناس",
+    leadEn: "Small kindnesses he counted as charity, and the mercy that comes back to the merciful.",
+    leadAr: "معروفٌ صغيرٌ عدَّه صدقة، ورحمةٌ تعود على صاحبها.",
+    titles: [
+      "Smiling at others is an act of charity",
+      "Feeding people, and greeting those you do not know",
+      "Show mercy to those on earth and you will be shown mercy",
+      "Allah does not show mercy to those who show no mercy",
+      "Make matters easy, do not make them hard",
+      "Relieving a fellow believer's hardship",
+      "The best people are those who benefit others most"
+    ] },
+  { id: "hl-money", en: "Money and trade", ar: "المالُ والتجارة",
+    leadEn: "Selling, debts and bribes: where honest money ends and cheating begins.",
+    leadAr: "البيعُ والدَّينُ والرِّشوة: أين ينتهي الكسبُ الحلال ويبدأ الغِشّ.",
+    titles: [
+      "Cheating in business or selling",
+      "The wet grain under the dry",
+      "Holding goods back to make the price rise",
+      "Owing money and repaying debts",
+      "Bribery — both hands are named"
+    ] },
+  { id: "hl-lines", en: "Lines not to cross", ar: "حدودٌ لا تُتجاوَز",
+    leadEn: "The sins he named by name, beginning with the seven that destroy.",
+    leadAr: "ذنوبٌ سمّاها بأسمائها، أوّلُها السبعُ الموبِقات.",
+    titles: [
+      "The seven destroyers, listed by name",
+      "Wronging or oppressing another person",
+      "The day he named his own daughter",
+      "Not harming people with your tongue or hand",
+      "No harming, and no answering harm with harm",
+      "False testimony — and the moment he sat up",
+      "Alcohol, drugs and every intoxicant",
+      "Men imitating women, and women imitating men",
+      "Tattoos, eyebrows, and altering the creation"
+    ] },
+  { id: "hl-account", en: "The account, and the way back", ar: "الحسابُ، وطريقُ العودة",
+    leadEn: "What every person will be asked about, and the good deed that wipes out the bad.",
+    leadAr: "ما سيُسأل عنه كلُّ إنسان، والحسنةُ التي تمحو السيّئة.",
+    titles: [
+      "You will be questioned about your life, knowledge, wealth and body",
+      "Erasing a bad deed with a good deed"
+    ] }
+];
 
 // ---------- Guidance: Deeds & Consequences according to the Quran ----------
 // Presented for informational and reflective purposes. Readers are encouraged

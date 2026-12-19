@@ -2465,9 +2465,10 @@ document.addEventListener("DOMContentLoaded", () => {
    the sections. At the end of each one, a line names the next. Menu links to
    something smaller than a section (a card inside one) are skipped, so it
    goes section to section. judgement.html has its own (judge-next) and does
-   not opt in. The words come from the menu, so the two always match. */
-(function () {
-  const nav = document.querySelector("[data-next-links]");
+   not opt in. The words come from the menu, so the two always match.
+   A page that draws its sections after loading (hadith.html's Highlights)
+   calls iitwAddNextLines(menu) again once they are drawn. */
+function iitwAddNextLines(nav) {
   if (!nav) return;
   const seq = [];
   nav.querySelectorAll('a[href^="#"]').forEach(a => {
@@ -2487,9 +2488,12 @@ document.addEventListener("DOMContentLoaded", () => {
       '<span class="ar-only" dir="rtl"></span> <span aria-hidden="true">↓</span></a>';
     p.querySelector(".en-only").textContent = "Next: " + en;
     p.querySelector(".ar-only").textContent = "التالي: " + ar;
-    (seq[i].el.querySelector(".container") || seq[i].el).appendChild(p);
+    const host = seq[i].el.querySelector(".container") || seq[i].el;
+    host.querySelectorAll(":scope > p.sec-next").forEach(old => old.remove());
+    host.appendChild(p);
   }
-})();
+}
+iitwAddNextLines(document.querySelector("[data-next-links]"));
 
 /* ---- The header reacts to being scrolled ----
    At the top of a page the bar sits nearly transparent so the hero photograph
