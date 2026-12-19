@@ -23,14 +23,28 @@ photos". The library looked to him like a church. So:
   They are kept here only as a record. Do not propose them again.
 * **Photos are on hold** ("ignore them for now"), except the ones he names.
   He named one: the repeated photo.
-* **Done the same day:** the repeated Blue Mosque photo in the home gallery
-  (mosque-blue-1.jpg, deleted) is now `img/mosque-grand.jpg`.
-  * It is a grand Ottoman-style mosque at golden hour, made in Gemini (chat
-    "Grand Mosque Photography"); 1008×698 px, 110 KB.
-  * Its alt text names no real place.
-  * The same chat also has a red-sandstone Mughal-style mosque and a
-    white-marble one. The white one was not used: that look is already on
-    the site four times.
+* **Every mosque picture must show its minarets.** "Every mosque has that."
+  The picture he wanted changed was mosque-white-3 in the home gallery, a
+  domed mosque with no minaret, not the repeated photo.
+* **Pictures must look like real photographs.** He rejected a golden-hour
+  Gemini mosque (mosque-grand.jpg, live for an hour) as "too AI looking".
+  * The benchmark is the gallery's blue-hour photos with the lights on
+    (mosque-white-2…6, blue-2, blue-4). They are AI-made too, but they do
+    not look it.
+  * To get that look, give Gemini one of them as a style reference (see the
+    status log).
+* **Done the same day (final state):**
+  * Gallery tile 1 was mosque-blue-1, the same photo as the band above it.
+    It is now `img/mosque-ottoman-dusk.jpg`: an Ottoman-style mosque with
+    four minarets, seen from its courtyard at dusk. It was made in Gemini
+    with mosque-white-4 as the style reference.
+  * Gallery tile 6 was mosque-white-3 (no minaret). It is now
+    `img/mosque-dome-minarets.jpg`: the same photo, with two lit minarets
+    added by a Gemini edit.
+  * Both are 1008×698 px, about 100 KB. Their alt texts name no real place.
+  * mosque-blue-1, mosque-grand and mosque-white-3 are deleted.
+  * The Gemini chats are "Mosque Minaret Addition" (both final pictures) and
+    "Grand Mosque Photography" (the rejected golden ones).
 
 ## 1. What he asked (19 December 2026)
 
@@ -270,3 +284,14 @@ Photos are on hold except the ones he names (section 0).
     errors.
   * The one technical fault left is the old name on the app icons (section
     3, item 1), waiting for his yes.
+* 19 Dec 2026, evening: he said mosque-grand looked "too AI", and that the
+  photo he meant was the mosque with no minaret.
+  * Gallery tiles 1 and 6 were replaced (section 0).
+  * What worked in Gemini:
+    * To fix a picture, upload it and ask for the one change, keeping
+      everything else ("Edit this real photograph: … add two tall slender
+      minarets … keep everything else exactly the same").
+    * For a new picture, upload a gallery photo he likes "only as a guide to
+      the photographic style: a real camera photo at blue hour, the lights
+      on, natural colours, crisp, no glow", and ask for "an unedited real
+      photograph, not a render".
