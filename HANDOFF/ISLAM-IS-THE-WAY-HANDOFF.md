@@ -8346,6 +8346,13 @@ the home count 578 → 666, runs counted in full):**
 44. 7:203, 16:62, 59:2, 36:40, 17:106, 21:80, 37:147, 69:51 (all already
     pointed at; Monday fill 7 December 2026; al-Bukhari 4883 — Ibn Abbas
     calls al-Hashr 'Surat an-Nadir'). Home 930.
+45. 2:283, 3:152, 3:154, 4:116, 5:44, 11:118, 24:11, 2:192 (all already
+    pointed at; Monday fill 21 December 2026; al-Bukhari 3039 (Uhud's
+    archers), 4068 (Abu Talhah's slumber), 4749 and 4750 ('A'ishah). Home 938.
+    paritycheck wants the verse numbers of the English plain in the Arabic
+    plain too (surah name or digits). The home-count Arabic in i18n.js had
+    grown past paritycheck's length limit: 'ذي الأربع والستمائة صفحة' became
+    'ذي الـ٦٠٤ صفحات' to make room.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

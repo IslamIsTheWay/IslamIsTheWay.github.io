@@ -3208,6 +3208,46 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:207), read with 2:204-206",
         refAr: "سورة البقرة، الآية ٢٠٧، مع الآيات ٢٠٤–٢٠٦",
         strength: "quran"
+      },
+      {
+        n: 283,
+        ar: "۞ وَإِن كُنتُمۡ عَلَىٰ سَفَرٖ وَلَمۡ تَجِدُواْ كَاتِبٗا فَرِهَٰنٞ مَّقۡبُوضَةٞۖ فَإِنۡ أَمِنَ بَعۡضُكُم بَعۡضٗا فَلۡيُؤَدِّ ٱلَّذِي ٱؤۡتُمِنَ أَمَٰنَتَهُۥ وَلۡيَتَّقِ ٱللَّهَ رَبَّهُۥۗ وَلَا تَكۡتُمُواْ ٱلشَّهَٰدَةَۚ وَمَن يَكۡتُمۡهَا فَإِنَّهُۥٓ ءَاثِمٞ قَلۡبُهُۥۗ وَٱللَّهُ بِمَا تَعۡمَلُونَ عَلِيمٞ",
+        why: "And if you are on a journey and cannot find a scribe, then a pledge handed over. But if one of you trusts another, let the one who was trusted deliver his trust, and let him fear Allah, his Lord. And do not conceal testimony; whoever conceals it, his heart is sinful. And Allah knows what you do.\n\nIt completes the verse before it, the longest in the Quran, on writing down debts (2:282). When writing is not possible, a pledge held in hand takes its place.\n\nThen the verse moves from paper to the heart: where there is only trust, the trusted one must honour it. And hiding testimony is not called a sin of the tongue, but of the heart.",
+        whyAr: "﴿۞ وَإِن كُنتُمۡ عَلَىٰ سَفَرٖ وَلَمۡ تَجِدُواْ كَاتِبٗا فَرِهَٰنٞ مَّقۡبُوضَةٞۖ فَإِنۡ أَمِنَ بَعۡضُكُم بَعۡضٗا فَلۡيُؤَدِّ ٱلَّذِي ٱؤۡتُمِنَ أَمَٰنَتَهُۥ وَلۡيَتَّقِ ٱللَّهَ رَبَّهُۥۗ وَلَا تَكۡتُمُواْ ٱلشَّهَٰدَةَۚ وَمَن يَكۡتُمۡهَا فَإِنَّهُۥٓ ءَاثِمٞ قَلۡبُهُۥۗ وَٱللَّهُ بِمَا تَعۡمَلُونَ عَلِيمٞ﴾.\n\nوهي تُكمل الآيةَ التي قبلها، أطولَ آيةٍ في القرآن، وموضوعُها كتابةُ الدَّين. فإن لم تمكن الكتابة قام مقامها رهنٌ يُسلَّم باليد.\n\nثم تنتقل الآيةُ من الورق إلى القلب: إن اكتفى الطرفان بالثقة وحدها، فعلى المؤتمَن أن يردّ الأمانة. وإخفاءُ الشهادة لم يُنسب إلى اللسان، بل إلى القلب.",
+        plain: "It completes the verse on writing down debts (2:282): when no scribe can be found, a pledge held in hand takes the writing's place. Where there is only trust, the trusted one must honour it. And hiding testimony is called a sin of the heart, not of the tongue.",
+        plainAr: "تُكمل آيةَ كتابة الدَّين (٢٨٢): إن لم يوجد كاتب قام مقامها رهنٌ يُسلَّم باليد. وإن اكتفى الطرفان بالثقة وحدها فعلى المؤتمَن أن يردّ الأمانة. وإخفاءُ الشهادة نُسب إلى القلب، لا إلى اللسان.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:282)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِذَا تَدَايَنتُم بِدَيۡنٍ إِلَىٰٓ أَجَلٖ مُّسَمّٗى فَٱكۡتُبُوهُۚ وَلۡيَكۡتُب بَّيۡنَكُمۡ كَاتِبُۢ بِٱلۡعَدۡلِۚ وَلَا يَأۡبَ كَاتِبٌ أَن يَكۡتُبَ كَمَا عَلَّمَهُ ٱللَّهُۚ فَلۡيَكۡتُبۡ وَلۡيُمۡلِلِ ٱلَّذِي عَلَيۡهِ ٱلۡحَقُّ وَلۡيَتَّقِ ٱللَّهَ رَبَّهُۥ وَلَا يَبۡخَسۡ مِنۡهُ شَيۡـٔٗاۚ فَإِن كَانَ ٱلَّذِي عَلَيۡهِ ٱلۡحَقُّ سَفِيهًا أَوۡ ضَعِيفًا أَوۡ لَا يَسۡتَطِيعُ أَن يُمِلَّ هُوَ فَلۡيُمۡلِلۡ وَلِيُّهُۥ بِٱلۡعَدۡلِۚ وَٱسۡتَشۡهِدُواْ شَهِيدَيۡنِ مِن رِّجَالِكُمۡۖ فَإِن لَّمۡ يَكُونَا رَجُلَيۡنِ فَرَجُلٞ وَٱمۡرَأَتَانِ مِمَّن تَرۡضَوۡنَ مِنَ ٱلشُّهَدَآءِ أَن تَضِلَّ إِحۡدَىٰهُمَا فَتُذَكِّرَ إِحۡدَىٰهُمَا ٱلۡأُخۡرَىٰۚ وَلَا يَأۡبَ ٱلشُّهَدَآءُ إِذَا مَا دُعُواْۚ وَلَا تَسۡـَٔمُوٓاْ أَن تَكۡتُبُوهُ صَغِيرًا أَوۡ كَبِيرًا إِلَىٰٓ أَجَلِهِۦۚ ذَٰلِكُمۡ أَقۡسَطُ عِندَ ٱللَّهِ وَأَقۡوَمُ لِلشَّهَٰدَةِ وَأَدۡنَىٰٓ أَلَّا تَرۡتَابُوٓاْ إِلَّآ أَن تَكُونَ تِجَٰرَةً حَاضِرَةٗ تُدِيرُونَهَا بَيۡنَكُمۡ فَلَيۡسَ عَلَيۡكُمۡ جُنَاحٌ أَلَّا تَكۡتُبُوهَاۗ وَأَشۡهِدُوٓاْ إِذَا تَبَايَعۡتُمۡۚ وَلَا يُضَآرَّ كَاتِبٞ وَلَا شَهِيدٞۚ وَإِن تَفۡعَلُواْ فَإِنَّهُۥ فُسُوقُۢ بِكُمۡۗ وَٱتَّقُواْ ٱللَّهَۖ وَيُعَلِّمُكُمُ ٱللَّهُۗ وَٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٞ",
+            en: "O you who have believed, when you contract a debt for a specified term, write it down. And let a scribe write [it] between you in justice. Let no scribe refuse to write as Allah has taught him. So let him write and let the one who has the obligation dictate. And let him fear Allah, his Lord, and not leave anything out of it. But if the one who has the obligation is of limited understanding or weak or unable to dictate himself, then let his guardian dictate in justice. And bring to witness two witnesses from among your men. And if there are not two men [available], then a man and two women from those whom you accept as witnesses - so that if one of the women errs, then the other can remind her. And let not the witnesses refuse when they are called upon. And do not be [too] weary to write it, whether it is small or large, for its [specified] term. That is more just in the sight of Allah and stronger as evidence and more likely to prevent doubt between you, except when it is an immediate transaction which you conduct among yourselves. For [then] there is no blame upon you if you do not write it. And take witnesses when you conclude a contract. Let no scribe be harmed or any witness. For if you do so, indeed, it is [grave] disobedience in you. And fear Allah. And Allah teaches you. And Allah is Knowing of all things.",
+            how: "The verse before, the longest in the Quran, opens the subject: when you contract a debt for a fixed term, write it down.",
+            howAr: "والآيةُ التي قبلها، أطولُ آيةٍ في القرآن، تفتح الموضوع: ﴿إِذَا تَدَايَنتُم بِدَيۡنٍ إِلَىٰٓ أَجَلٖ مُّسَمّٗى فَٱكۡتُبُوهُۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:283), read with 2:282",
+        refAr: "سورة البقرة، الآية ٢٨٣، مع الآية ٢٨٢",
+        strength: "quran"
+      },
+      {
+        n: 192,
+        ar: "فَإِنِ ٱنتَهَوۡاْ فَإِنَّ ٱللَّهَ غَفُورٞ رَّحِيمٞ",
+        why: "But if they cease, then indeed Allah is Forgiving, Merciful. It comes two verses after the command to fight those who fight you, without transgressing (2:190).\n\nThe permission to fight is bounded on both sides: it begins with their aggression, and it ends when they stop. And the verse does not end with a threat but with two names of mercy.\n\nThe next verse repeats the limit: if they cease, there is to be no aggression except against the wrongdoers (2:193).",
+        whyAr: "﴿فَإِنِ ٱنتَهَوۡاْ فَإِنَّ ٱللَّهَ غَفُورٞ رَّحِيمٞ﴾. وتأتي بعد الأمر بقتال من يقاتلون المسلمين دون اعتداء بآيتين.\n\nفالإذنُ بالقتال محدودٌ من الطرفين: يبدأ بعدوانهم، وينتهي حين يكفّون. والآيةُ لا تُختم بوعيد، بل باسمين من أسماء الرحمة.\n\nوالآيةُ التالية تكرّر الحدّ: ﴿فَإِنِ ٱنتَهَوۡاْ فَلَا عُدۡوَٰنَ إِلَّا عَلَى ٱلظَّٰلِمِينَ﴾.",
+        plain: "It comes two verses after the command to fight those who fight you, without transgressing (2:190). The permission is bounded on both sides: it begins with their aggression and ends when they stop. And the verse ends not with a threat but with two names of mercy; the next verse repeats the limit (2:193).",
+        plainAr: "تأتي بعد الأمر بقتال من يقاتلون المسلمين دون اعتداء (١٩٠). فالإذنُ محدودٌ من الطرفين: يبدأ بعدوانهم، وينتهي حين يكفّون. ولا تُختم الآيةُ بوعيد، بل باسمين من أسماء الرحمة، والآيةُ التالية تكرّر الحدّ (١٩٣).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:190)",
+            ar: "وَقَٰتِلُواْ فِي سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَٰتِلُونَكُمۡ وَلَا تَعۡتَدُوٓاْۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلۡمُعۡتَدِينَ",
+            en: "Fight in the way of Allah those who fight you but do not transgress. Indeed. Allah does not like transgressors.",
+            how: "The command it closes: fight in the way of Allah those who fight you, but do not transgress.",
+            howAr: "والأمرُ الذي تختمه: ﴿وَقَٰتِلُواْ فِي سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَٰتِلُونَكُمۡ وَلَا تَعۡتَدُوٓاْۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:192), read with 2:190 and 2:193",
+        refAr: "سورة البقرة، الآية ١٩٢، مع الآيتين ١٩٠ و١٩٣",
+        strength: "quran"
       }
     ]
   },
@@ -5294,6 +5334,26 @@ const TADABBUR = {
         ref: "Surah An-Nur (24:39), read with 24:40",
         refAr: "سورة النور، الآية ٣٩، مع الآية ٤٠",
         strength: "quran"
+      },
+      {
+        n: 11,
+        ar: "إِنَّ ٱلَّذِينَ جَآءُو بِٱلۡإِفۡكِ عُصۡبَةٞ مِّنكُمۡۚ لَا تَحۡسَبُوهُ شَرّٗا لَّكُمۖ بَلۡ هُوَ خَيۡرٞ لَّكُمۡۚ لِكُلِّ ٱمۡرِيٕٖ مِّنۡهُم مَّا ٱكۡتَسَبَ مِنَ ٱلۡإِثۡمِۚ وَٱلَّذِي تَوَلَّىٰ كِبۡرَهُۥ مِنۡهُمۡ لَهُۥ عَذَابٌ عَظِيمٞ",
+        why: "Indeed, those who came with the slander are a group among you. Do not think it bad for you; rather it is good for you. Each of them will have what he earned of the sin, and the one who took the greater part of it will have a great punishment.\n\nThis opens the verses that cleared 'A'ishah, the Prophet's ﷺ wife, of the slander spread against her; her own long account is in al-Bukhari 4750. Asked who 'took the greater part of it', she said: «عَبْدُ اللَّهِ بْنُ أُبَىٍّ ابْنُ سَلُولَ» (al-Bukhari 4749).\n\nA month of pain is called good. Al-Baqarah states the rule: perhaps you dislike a thing and it is good for you (2:216). The good here was her innocence declared in the Quran itself, and the lesson for every believer in the next verse: why, when you heard it, did you not think well of one another (24:12)?",
+        whyAr: "﴿إِنَّ ٱلَّذِينَ جَآءُو بِٱلۡإِفۡكِ عُصۡبَةٞ مِّنكُمۡۚ لَا تَحۡسَبُوهُ شَرّٗا لَّكُمۖ بَلۡ هُوَ خَيۡرٞ لَّكُمۡۚ لِكُلِّ ٱمۡرِيٕٖ مِّنۡهُم مَّا ٱكۡتَسَبَ مِنَ ٱلۡإِثۡمِۚ وَٱلَّذِي تَوَلَّىٰ كِبۡرَهُۥ مِنۡهُمۡ لَهُۥ عَذَابٌ عَظِيمٞ﴾.\n\nبهذه الآية تبدأ الآياتُ التي برّأت عائشةَ زوجَ النبيّ ﷺ ممّا أُشيع عنها، وروايتُها الطويلة في البخاري (٤٧٥٠). وسُئلت عمّن تولّى معظمَ الإفك فقالت: «عَبْدُ اللَّهِ بْنُ أُبَىٍّ ابْنُ سَلُولَ» (البخاري ٤٧٤٩).\n\nفشهرٌ من الألم سُمّي خيرًا. والبقرةُ تذكر القاعدة: ﴿وَعَسَىٰٓ أَن تَكۡرَهُواْ شَيۡـٔٗا وَهُوَ خَيۡرٞ لَّكُمۡۖ﴾. والخيرُ هنا براءتُها المعلنة في القرآن نفسه، والدرسُ لكلّ مؤمنٍ في الآية التالية: ﴿لَّوۡلَآ إِذۡ سَمِعۡتُمُوهُ ظَنَّ ٱلۡمُؤۡمِنُونَ وَٱلۡمُؤۡمِنَٰتُ بِأَنفُسِهِمۡ خَيۡرٗا﴾.",
+        plain: "This opens the verses that cleared 'A'ishah of the slander spread against her (her account: al-Bukhari 4750); she named 'Abdullah ibn Ubayy ibn Salul as the one who led it (al-Bukhari 4749). A month of pain is called good — perhaps you dislike a thing and it is good for you (2:216): her innocence declared in the Quran, and a lesson to think well of one another (24:12).",
+        plainAr: "تبدأ بها الآياتُ التي برّأت عائشةَ ممّا أُشيع عنها (روايتُها في البخاري ٤٧٥٠)، وسمّت عبدَ الله بن أُبيّ ابنَ سلول رأسَ الإفك (البخاري ٤٧٤٩). فشهرٌ من الألم سُمّي خيرًا، وهذا ما تقوله البقرة (٢١٦). والخيرُ براءتُها في القرآن، ودرسٌ في حسن الظنّ بالمؤمنين (النور ١٢).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:216)",
+            ar: "كُتِبَ عَلَيۡكُمُ ٱلۡقِتَالُ وَهُوَ كُرۡهٞ لَّكُمۡۖ وَعَسَىٰٓ أَن تَكۡرَهُواْ شَيۡـٔٗا وَهُوَ خَيۡرٞ لَّكُمۡۖ وَعَسَىٰٓ أَن تُحِبُّواْ شَيۡـٔٗا وَهُوَ شَرّٞ لَّكُمۡۚ وَٱللَّهُ يَعۡلَمُ وَأَنتُمۡ لَا تَعۡلَمُونَ",
+            en: "Fighting has been enjoined upon you while it is hateful to you. But perhaps you hate a thing and it is good for you; and perhaps you love a thing and it is bad for you. And Allah Knows, while you know not.",
+            how: "Al-Baqarah states the rule: perhaps you dislike a thing and it is good for you.",
+            howAr: "والبقرةُ تذكر القاعدة: ﴿وَعَسَىٰٓ أَن تَكۡرَهُواْ شَيۡـٔٗا وَهُوَ خَيۡرٞ لَّكُمۡۖ﴾."
+          }
+        ],
+        ref: "Surah An-Nur (24:11), read with 24:12 and Al-Baqarah (2:216); 'A'ishah's account: Sahih al-Bukhari 4750, 4749",
+        refAr: "سورة النور، الآية ١١، مع الآية ١٢ وسورة البقرة ٢١٦؛ ورواية عائشة: صحيح البخاري ٤٧٥٠ و٤٧٤٩",
+        strength: "hadith"
       }
     ]
   },
@@ -7917,6 +7977,46 @@ const TADABBUR = {
         ref: "Surah Al 'Imran (3:182), read with 3:181, Al-Anfal (8:51) and Al-Hajj (22:10)",
         refAr: "سورة آل عمران، الآية ١٨٢، مع الآية ١٨١ وسورة الأنفال ٥١ وسورة الحجّ ١٠",
         strength: "quran"
+      },
+      {
+        n: 152,
+        ar: "وَلَقَدۡ صَدَقَكُمُ ٱللَّهُ وَعۡدَهُۥٓ إِذۡ تَحُسُّونَهُم بِإِذۡنِهِۦۖ حَتَّىٰٓ إِذَا فَشِلۡتُمۡ وَتَنَٰزَعۡتُمۡ فِي ٱلۡأَمۡرِ وَعَصَيۡتُم مِّنۢ بَعۡدِ مَآ أَرَىٰكُم مَّا تُحِبُّونَۚ مِنكُم مَّن يُرِيدُ ٱلدُّنۡيَا وَمِنكُم مَّن يُرِيدُ ٱلۡأٓخِرَةَۚ ثُمَّ صَرَفَكُمۡ عَنۡهُمۡ لِيَبۡتَلِيَكُمۡۖ وَلَقَدۡ عَفَا عَنكُمۡۗ وَٱللَّهُ ذُو فَضۡلٍ عَلَى ٱلۡمُؤۡمِنِينَ",
+        why: "Allah had fulfilled His promise to you when you were cutting them down by His permission, until you lost courage, disputed about the order, and disobeyed after He had shown you what you love. Among you are some who want this world, and among you are some who want the Hereafter. Then He turned you back from them to test you; and He has pardoned you.\n\nThis is the battle of Uhud. The Prophet ﷺ had placed fifty archers on a hill under 'Abdullah ibn Jubayr and told them: «فَلاَ تَبْرَحُوا مَكَانَكُمْ هَذَا حَتَّى أُرْسِلَ إِلَيْكُمْ» (al-Bukhari 3039, from al-Bara' ibn 'Azib). When the enemy fled, most of them left the hill for the spoils, and the battle turned.\n\nThe verse names the steps in order: losing courage, disputing, disobeying. Al-Anfal had warned of exactly this: do not dispute, or you will lose courage and your strength will go (8:46). And the verse still ends in pardon.",
+        whyAr: "﴿وَلَقَدۡ صَدَقَكُمُ ٱللَّهُ وَعۡدَهُۥٓ إِذۡ تَحُسُّونَهُم بِإِذۡنِهِۦۖ حَتَّىٰٓ إِذَا فَشِلۡتُمۡ وَتَنَٰزَعۡتُمۡ فِي ٱلۡأَمۡرِ وَعَصَيۡتُم مِّنۢ بَعۡدِ مَآ أَرَىٰكُم مَّا تُحِبُّونَۚ مِنكُم مَّن يُرِيدُ ٱلدُّنۡيَا وَمِنكُم مَّن يُرِيدُ ٱلۡأٓخِرَةَۚ ثُمَّ صَرَفَكُمۡ عَنۡهُمۡ لِيَبۡتَلِيَكُمۡۖ وَلَقَدۡ عَفَا عَنكُمۡۗ وَٱللَّهُ ذُو فَضۡلٍ عَلَى ٱلۡمُؤۡمِنِينَ﴾.\n\nهذه غزوةُ أحد. وضع النبيّ ﷺ خمسين راميًا على جبلٍ، وأمّر عليهم عبدَ الله بن جبير، وقال لهم: «فَلاَ تَبْرَحُوا مَكَانَكُمْ هَذَا حَتَّى أُرْسِلَ إِلَيْكُمْ» (البخاري ٣٠٣٩، عن البراء بن عازب). وحين انهزم العدوّ ترك أكثرُهم الجبلَ طلبًا للغنيمة، فانقلبت المعركة.\n\nوالآيةُ تذكر الخطوات بترتيبها: ضعفٌ، ثم نزاع، ثم معصية. وقد حذّرت الأنفالُ من هذا بعينه: ﴿وَلَا تَنَٰزَعُواْ فَتَفۡشَلُواْ وَتَذۡهَبَ رِيحُكُمۡۖ﴾. ومع ذلك خُتمت الآيةُ بالعفو.",
+        plain: "This is Uhud: the Prophet ﷺ told fifty archers not to leave their place until he sent for them (al-Bukhari 3039); when the enemy fled, most left for the spoils and the battle turned. The verse names the steps — losing courage, disputing, disobeying — that Al-Anfal warned of (8:46). And it still ends in pardon.",
+        plainAr: "هذه أحد: أمر النبيّ ﷺ خمسين راميًا ألّا يتركوا مكانهم حتى يُرسل إليهم (البخاري ٣٠٣٩)، فترك أكثرُهم الجبلَ للغنيمة وانقلبت المعركة. والآيةُ تذكر الخطوات: ضعف، ثم نزاع، ثم معصية، وهي التي حذّرت منها الأنفال (٤٦). ومع ذلك خُتمت بالعفو.",
+        links: [
+          {
+            ref: "Surah Al-Anfal (8:46)",
+            ar: "وَأَطِيعُواْ ٱللَّهَ وَرَسُولَهُۥ وَلَا تَنَٰزَعُواْ فَتَفۡشَلُواْ وَتَذۡهَبَ رِيحُكُمۡۖ وَٱصۡبِرُوٓاْۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ",
+            en: "And obey Allah and His Messenger, and do not dispute and [thus] lose courage and [then] your strength would depart; and be patient. Indeed, Allah is with the patient.",
+            how: "Al-Anfal warned of exactly these steps: do not dispute, or you will lose courage and your strength will go.",
+            howAr: "والأنفالُ حذّرت من هذه الخطوات بعينها: ﴿وَلَا تَنَٰزَعُواْ فَتَفۡشَلُواْ وَتَذۡهَبَ رِيحُكُمۡۖ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:152), read with Al-Anfal (8:46); the archers: Sahih al-Bukhari 3039, from al-Bara' ibn 'Azib",
+        refAr: "سورة آل عمران، الآية ١٥٢، مع سورة الأنفال ٤٦؛ والرماة: صحيح البخاري ٣٠٣٩، عن البراء بن عازب",
+        strength: "hadith"
+      },
+      {
+        n: 154,
+        ar: "ثُمَّ أَنزَلَ عَلَيۡكُم مِّنۢ بَعۡدِ ٱلۡغَمِّ أَمَنَةٗ نُّعَاسٗا يَغۡشَىٰ طَآئِفَةٗ مِّنكُمۡۖ وَطَآئِفَةٞ قَدۡ أَهَمَّتۡهُمۡ أَنفُسُهُمۡ يَظُنُّونَ بِٱللَّهِ غَيۡرَ ٱلۡحَقِّ ظَنَّ ٱلۡجَٰهِلِيَّةِۖ يَقُولُونَ هَل لَّنَا مِنَ ٱلۡأَمۡرِ مِن شَيۡءٖۗ قُلۡ إِنَّ ٱلۡأَمۡرَ كُلَّهُۥ لِلَّهِۗ يُخۡفُونَ فِيٓ أَنفُسِهِم مَّا لَا يُبۡدُونَ لَكَۖ يَقُولُونَ لَوۡ كَانَ لَنَا مِنَ ٱلۡأَمۡرِ شَيۡءٞ مَّا قُتِلۡنَا هَٰهُنَاۗ قُل لَّوۡ كُنتُمۡ فِي بُيُوتِكُمۡ لَبَرَزَ ٱلَّذِينَ كُتِبَ عَلَيۡهِمُ ٱلۡقَتۡلُ إِلَىٰ مَضَاجِعِهِمۡۖ وَلِيَبۡتَلِيَ ٱللَّهُ مَا فِي صُدُورِكُمۡ وَلِيُمَحِّصَ مَا فِي قُلُوبِكُمۡۚ وَٱللَّهُ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+        why: "Then, after the distress, He sent down upon you security: a slumber overcoming a party of you, while another party was preoccupied with themselves, thinking of Allah other than the truth. It continues the scene of Uhud from the verse before (3:153).\n\nAbu Talhah, who was there, said: «كُنْتُ فِيمَنْ تَغَشَّاهُ النُّعَاسُ يَوْمَ أُحُدٍ، حَتَّى سَقَطَ سَيْفِي مِنْ يَدِي مِرَارًا» — his sword fell and he picked it up, again and again (al-Bukhari 4068). Sleep, in the middle of a battle that had just turned, was a gift of calm.\n\nThe other group could not sleep: their worry was only for themselves. And the verse answers their 'if only we had stayed home': had you been in your houses, those for whom death was written would have gone out to the places where they lie.",
+        whyAr: "﴿ثُمَّ أَنزَلَ عَلَيۡكُم مِّنۢ بَعۡدِ ٱلۡغَمِّ أَمَنَةٗ نُّعَاسٗا يَغۡشَىٰ طَآئِفَةٗ مِّنكُمۡۖ وَطَآئِفَةٞ قَدۡ أَهَمَّتۡهُمۡ أَنفُسُهُمۡ يَظُنُّونَ بِٱللَّهِ غَيۡرَ ٱلۡحَقِّ ظَنَّ ٱلۡجَٰهِلِيَّةِۖ﴾. وهي تُكمل مشهدَ أحد من الآية التي قبلها.\n\nقال أبو طلحة، وكان حاضرًا: «كُنْتُ فِيمَنْ تَغَشَّاهُ النُّعَاسُ يَوْمَ أُحُدٍ، حَتَّى سَقَطَ سَيْفِي مِنْ يَدِي مِرَارًا» (البخاري ٤٠٦٨)، يسقط السيفُ فيأخذه، ثم يسقط فيأخذه. فالنومُ في وسط معركةٍ انقلبت للتوّ كان عطيّةَ سكينة.\n\nأمّا الطائفةُ الأخرى فلم تنم، لأنّ همّها كان أنفسَها فقط. والآيةُ تردّ على قولهم إنّهم لو بقوا في بيوتهم لسلموا: ﴿قُل لَّوۡ كُنتُمۡ فِي بُيُوتِكُمۡ لَبَرَزَ ٱلَّذِينَ كُتِبَ عَلَيۡهِمُ ٱلۡقَتۡلُ إِلَىٰ مَضَاجِعِهِمۡۖ﴾.",
+        plain: "After the distress at Uhud (3:153), Allah sent calm as sleep: Abu Talhah said his sword kept falling from his hand and he kept picking it up (al-Bukhari 4068). Another group could not sleep, worried only for themselves. And their 'if only we had stayed home' is answered: those for whom death was written would have gone out to meet it.",
+        plainAr: "بعد الغمّ في أحد (١٥٣) أنزل الله السكينةَ نومًا: قال أبو طلحة إنّ سيفه كان يسقط من يده فيأخذه مرارًا (البخاري ٤٠٦٨). وطائفةٌ أخرى لم تنم، همُّها أنفسُها فقط. وقولُهم إنّ البقاء في البيوت كان سيُنجيهم مردود: من كُتب عليه الموتُ خرج إليه.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:153)",
+            ar: "۞ إِذۡ تُصۡعِدُونَ وَلَا تَلۡوُۥنَ عَلَىٰٓ أَحَدٖ وَٱلرَّسُولُ يَدۡعُوكُمۡ فِيٓ أُخۡرَىٰكُمۡ فَأَثَٰبَكُمۡ غَمَّۢا بِغَمّٖ لِّكَيۡلَا تَحۡزَنُواْ عَلَىٰ مَا فَاتَكُمۡ وَلَا مَآ أَصَٰبَكُمۡۗ وَٱللَّهُ خَبِيرُۢ بِمَا تَعۡمَلُونَ",
+            en: "[Remember] when you [fled and] climbed [the mountain] without looking aside at anyone while the Messenger was calling you from behind. So Allah repaid you with distress upon distress so you would not grieve for that which had escaped you [of victory and spoils of war] or [for] that which had befallen you [of injury and death]. And Allah is [fully] Acquainted with what you do.",
+            how: "The verse before is the distress it follows: you were fleeing, and the Messenger was calling you from behind.",
+            howAr: "والآيةُ التي قبلها هي الغمّ الذي جاءت بعده: ﴿إِذۡ تُصۡعِدُونَ وَلَا تَلۡوُۥنَ عَلَىٰٓ أَحَدٖ وَٱلرَّسُولُ يَدۡعُوكُمۡ فِيٓ أُخۡرَىٰكُمۡ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:154), read with 3:153; Abu Talhah's slumber: Sahih al-Bukhari 4068",
+        refAr: "سورة آل عمران، الآية ١٥٤، مع الآية ١٥٣؛ ونعاسُ أبي طلحة: صحيح البخاري ٤٠٦٨",
+        strength: "hadith"
       }
     ]
   },
@@ -8614,6 +8714,26 @@ const TADABBUR = {
         ref: "Surah An-Nisa (4:76), read with Al 'Imran (3:175)",
         refAr: "سورة النساء، الآية ٧٦، مع سورة آل عمران ١٧٥",
         strength: "quran"
+      },
+      {
+        n: 116,
+        ar: "إِنَّ ٱللَّهَ لَا يَغۡفِرُ أَن يُشۡرَكَ بِهِۦ وَيَغۡفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَآءُۚ وَمَن يُشۡرِكۡ بِٱللَّهِ فَقَدۡ ضَلَّ ضَلَٰلَۢا بَعِيدًا",
+        why: "Allah does not forgive that partners be associated with Him, but He forgives what is less than that for whom He wills. And whoever associates partners with Allah has certainly gone far astray.\n\nAn-Nisa says this sentence twice. At 4:48 it ends: has certainly fabricated a tremendous sin; here it ends: has certainly gone far astray.\n\nEach ending fits its place. 4:48 comes among verses on those who changed the meaning of the Book; 4:116 comes after the one who follows a path other than the believers' (4:115), and before Satan, who said he would lead people astray (4:119).",
+        whyAr: "﴿إِنَّ ٱللَّهَ لَا يَغۡفِرُ أَن يُشۡرَكَ بِهِۦ وَيَغۡفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَآءُۚ وَمَن يُشۡرِكۡ بِٱللَّهِ فَقَدۡ ضَلَّ ضَلَٰلَۢا بَعِيدًا﴾.\n\nتقول النساءُ هذه الجملةَ مرّتين. ففي الآية ٤٨ تُختم بقوله: ﴿فَقَدِ ٱفۡتَرَىٰٓ إِثۡمًا عَظِيمًا﴾، وهنا تُختم بالضلال البعيد.\n\nوكلُّ ختامٍ يناسب موضعه. فالآيةُ ٤٨ بين آياتٍ عن الذين حرّفوا معاني الكتاب، والآيةُ ١١٦ بعد من يتّبع طريقًا غير طريق المؤمنين، وقبل الشيطان الذي توعّد بإضلال الناس.",
+        plain: "An-Nisa says this sentence twice. At 4:48 it ends with fabricating a tremendous sin, here with going far astray — and each ending fits its place: 4:48 sits among those who changed the Book's meaning; 4:116 follows the one who leaves the believers' path (4:115) and comes before Satan's vow to lead people astray (4:119).",
+        plainAr: "تقول النساءُ هذه الجملةَ مرّتين: في الآية ٤٨ تُختم بافتراء إثمٍ عظيم، وهنا بالضلال البعيد. وكلُّ ختامٍ يناسب موضعه: الأولى (٤٨) بين من حرّفوا معاني الكتاب، وهذه (١١٦) بعد من ترك طريقَ المؤمنين (١١٥)، وقبل وعيد الشيطان بالإضلال (١١٩).",
+        links: [
+          {
+            ref: "Surah An-Nisa (4:48)",
+            ar: "إِنَّ ٱللَّهَ لَا يَغۡفِرُ أَن يُشۡرَكَ بِهِۦ وَيَغۡفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَآءُۚ وَمَن يُشۡرِكۡ بِٱللَّهِ فَقَدِ ٱفۡتَرَىٰٓ إِثۡمًا عَظِيمًا",
+            en: "Indeed, Allah does not forgive association with Him, but He forgives what is less than that for whom He wills. And he who associates others with Allah has certainly fabricated a tremendous sin.",
+            how: "The same sentence earlier in An-Nisa, with a different ending: has certainly fabricated a tremendous sin.",
+            howAr: "والجملةُ نفسها قبلها في النساء، بختامٍ آخر: ﴿وَمَن يُشۡرِكۡ بِٱللَّهِ فَقَدِ ٱفۡتَرَىٰٓ إِثۡمًا عَظِيمًا﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:116), read with 4:48, 4:115 and 4:119",
+        refAr: "سورة النساء، الآية ١١٦، مع الآيات ٤٨ و١١٥ و١١٩",
+        strength: "quran"
       }
     ]
   },
@@ -9026,6 +9146,26 @@ const TADABBUR = {
         ref: "Surah Al-Ma'idah (5:87), read with Al-A'raf (7:32); the three men: Sahih al-Bukhari 5063, from Anas ibn Malik",
         refAr: "سورة المائدة، الآية ٨٧، مع سورة الأعراف ٣٢؛ والرجالُ الثلاثة: صحيح البخاري ٥٠٦٣، عن أنس بن مالك رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 44,
+        ar: "إِنَّآ أَنزَلۡنَا ٱلتَّوۡرَىٰةَ فِيهَا هُدٗى وَنُورٞۚ يَحۡكُمُ بِهَا ٱلنَّبِيُّونَ ٱلَّذِينَ أَسۡلَمُواْ لِلَّذِينَ هَادُواْ وَٱلرَّبَّٰنِيُّونَ وَٱلۡأَحۡبَارُ بِمَا ٱسۡتُحۡفِظُواْ مِن كِتَٰبِ ٱللَّهِ وَكَانُواْ عَلَيۡهِ شُهَدَآءَۚ فَلَا تَخۡشَوُاْ ٱلنَّاسَ وَٱخۡشَوۡنِ وَلَا تَشۡتَرُواْ بِـَٔايَٰتِي ثَمَنٗا قَلِيلٗاۚ وَمَن لَّمۡ يَحۡكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُوْلَٰٓئِكَ هُمُ ٱلۡكَٰفِرُونَ",
+        why: "Indeed, We sent down the Torah, in which was guidance and light. The prophets who submitted judged by it for the Jews, and so did the rabbis and the scholars, by what they were entrusted to guard of the Book of Allah, and they were witnesses to it.\n\nThe Torah's keeping was handed to people: its prophets, rabbis and scholars were 'entrusted to guard' it. Al-Hijr says the opposite of the Quran: We sent down the Reminder, and We will be its guardian (15:9).\n\nOne book was guarded by people who could fail; the other Allah guards Himself. And the verse speaks to its guardians too: do not fear people, fear Me, and do not sell My signs for a small price.",
+        whyAr: "﴿إِنَّآ أَنزَلۡنَا ٱلتَّوۡرَىٰةَ فِيهَا هُدٗى وَنُورٞۚ يَحۡكُمُ بِهَا ٱلنَّبِيُّونَ ٱلَّذِينَ أَسۡلَمُواْ لِلَّذِينَ هَادُواْ وَٱلرَّبَّٰنِيُّونَ وَٱلۡأَحۡبَارُ بِمَا ٱسۡتُحۡفِظُواْ مِن كِتَٰبِ ٱللَّهِ وَكَانُواْ عَلَيۡهِ شُهَدَآءَۚ﴾.\n\nفحفظُ التوراة سُلّم إلى البشر: أنبيائها وعلمائها، وهم المطالَبون بحفظها. والحِجرُ تقول عن القرآن عكسَ ذلك: ﴿إِنَّا نَحۡنُ نَزَّلۡنَا ٱلذِّكۡرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ﴾.\n\nفكتابٌ حفظه بشرٌ قد يخطئون، وكتابٌ تكفّل الله بحفظه. والآيةُ تخاطب الحفّاظَ أيضًا: ﴿فَلَا تَخۡشَوُاْ ٱلنَّاسَ وَٱخۡشَوۡنِ وَلَا تَشۡتَرُواْ بِـَٔايَٰتِي ثَمَنٗا قَلِيلٗاۚ﴾.",
+        plain: "The Torah's keeping was handed to people: its prophets, rabbis and scholars were 'entrusted to guard' it. Of the Quran, Al-Hijr says Allah Himself is its guardian (15:9). One book was guarded by people who could fail; the other Allah guards. And its guardians are told: do not fear people, and do not sell My signs for a small price.",
+        plainAr: "سُلّم حفظُ التوراة إلى البشر: أنبيائها وعلمائها. وعن القرآن تقول الحِجرُ إنّ الله نفسه حافظُه. فكتابٌ حفظه بشرٌ قد يخطئون، وكتابٌ تكفّل الله بحفظه. ويُقال للحفّاظ: لا تخافوا الناس، ولا تبيعوا آياتِ الله بثمنٍ قليل.",
+        links: [
+          {
+            ref: "Surah Al-Hijr (15:9)",
+            ar: "إِنَّا نَحۡنُ نَزَّلۡنَا ٱلذِّكۡرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ",
+            en: "Indeed, it is We who sent down the Qur'an and indeed, We will be its guardian.",
+            how: "Al-Hijr says the opposite of the Quran: We sent down the Reminder, and We will be its guardian.",
+            howAr: "والحِجرُ تقول عن القرآن عكسَ ذلك: ﴿إِنَّا نَحۡنُ نَزَّلۡنَا ٱلذِّكۡرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Ma'idah (5:44), read with Al-Hijr (15:9)",
+        refAr: "سورة المائدة، الآية ٤٤، مع سورة الحجر ٩",
+        strength: "quran"
       }
     ]
   },
@@ -15005,6 +15145,26 @@ const TADABBUR = {
         ],
         ref: "Surah Hud (11:123), read with Al-Fatihah (1:5)",
         refAr: "سورة هود، الآية ١٢٣، مع سورة الفاتحة ٥",
+        strength: "quran"
+      },
+      {
+        n: 118,
+        ar: "وَلَوۡ شَآءَ رَبُّكَ لَجَعَلَ ٱلنَّاسَ أُمَّةٗ وَٰحِدَةٗۖ وَلَا يَزَالُونَ مُخۡتَلِفِينَ",
+        why: "And had your Lord willed, He would have made mankind one community; but they will not cease to differ — except those on whom your Lord has mercy (11:119).\n\nAl-Ma'idah gives the purpose of the difference: had Allah willed, He would have made you one community, but to test you in what He has given you; so race one another to good (5:48).\n\nDifference among people is not an accident Allah failed to prevent: He could have prevented it. It is the field of the test. And the way out the next verse names is mercy, not uniformity.",
+        whyAr: "﴿وَلَوۡ شَآءَ رَبُّكَ لَجَعَلَ ٱلنَّاسَ أُمَّةٗ وَٰحِدَةٗۖ وَلَا يَزَالُونَ مُخۡتَلِفِينَ﴾، ﴿إِلَّا مَن رَّحِمَ رَبُّكَۚ﴾.\n\nوالمائدةُ تذكر حكمةَ الاختلاف: ﴿وَلَوۡ شَآءَ ٱللَّهُ لَجَعَلَكُمۡ أُمَّةٗ وَٰحِدَةٗ وَلَٰكِن لِّيَبۡلُوَكُمۡ فِي مَآ ءَاتَىٰكُمۡۖ فَٱسۡتَبِقُواْ ٱلۡخَيۡرَٰتِۚ﴾.\n\nفاختلافُ الناس ليس شيئًا عجز الله عن منعه، بل كان قادرًا على منعه. هو ميدانُ الابتلاء. والمخرجُ الذي تذكره الآيةُ التالية هو الرحمة، لا أن يصير الناسُ نسخةً واحدة.",
+        plain: "Allah could have made all people one community; they will keep differing, except those His mercy reaches (11:119). Al-Ma'idah gives the purpose: to test you in what He gave you — so race to good (5:48). Difference is not something Allah failed to prevent; it is the field of the test, and the way out is mercy, not sameness.",
+        plainAr: "كان بوسع الله أن يوحّد البشرَ كلَّهم على دينٍ واحد، وهم لا يزالون يختلفون إلّا من شملته رحمته (هود ١١٩). والمائدةُ تذكر الحكمة: الابتلاءُ فيما أعطاهم، فليتسابقوا إلى الخير (المائدة ٤٨). فالاختلافُ ميدانُ الابتلاء، والمخرجُ الرحمة، لا أن يصير الناسُ نسخةً واحدة.",
+        links: [
+          {
+            ref: "Surah Al-Ma'idah (5:48)",
+            ar: "وَأَنزَلۡنَآ إِلَيۡكَ ٱلۡكِتَٰبَ بِٱلۡحَقِّ مُصَدِّقٗا لِّمَا بَيۡنَ يَدَيۡهِ مِنَ ٱلۡكِتَٰبِ وَمُهَيۡمِنًا عَلَيۡهِۖ فَٱحۡكُم بَيۡنَهُم بِمَآ أَنزَلَ ٱللَّهُۖ وَلَا تَتَّبِعۡ أَهۡوَآءَهُمۡ عَمَّا جَآءَكَ مِنَ ٱلۡحَقِّۚ لِكُلّٖ جَعَلۡنَا مِنكُمۡ شِرۡعَةٗ وَمِنۡهَاجٗاۚ وَلَوۡ شَآءَ ٱللَّهُ لَجَعَلَكُمۡ أُمَّةٗ وَٰحِدَةٗ وَلَٰكِن لِّيَبۡلُوَكُمۡ فِي مَآ ءَاتَىٰكُمۡۖ فَٱسۡتَبِقُواْ ٱلۡخَيۡرَٰتِۚ إِلَى ٱللَّهِ مَرۡجِعُكُمۡ جَمِيعٗا فَيُنَبِّئُكُم بِمَا كُنتُمۡ فِيهِ تَخۡتَلِفُونَ",
+            en: "And We have revealed to you, [O Muhammad], the Book in truth, confirming that which preceded it of the Scripture and as a criterion over it. So judge between them by what Allah has revealed and do not follow their inclinations away from what has come to you of the truth. To each of you We prescribed a law and a method. Had Allah willed, He would have made you one nation [united in religion], but [He intended] to test you in what He has given you; so race to [all that is] good. To Allah is your return all together, and He will [then] inform you concerning that over which you used to differ.",
+            how: "Al-Ma'idah gives the purpose of the difference: to test you in what He has given you; so race one another to good.",
+            howAr: "والمائدةُ تذكر حكمةَ الاختلاف: ﴿وَلَٰكِن لِّيَبۡلُوَكُمۡ فِي مَآ ءَاتَىٰكُمۡۖ فَٱسۡتَبِقُواْ ٱلۡخَيۡرَٰتِۚ﴾."
+          }
+        ],
+        ref: "Surah Hud (11:118), read with 11:119 and Al-Ma'idah (5:48)",
+        refAr: "سورة هود، الآية ١١٨، مع الآية ١١٩ وسورة المائدة ٤٨",
         strength: "quran"
       }
     ]
