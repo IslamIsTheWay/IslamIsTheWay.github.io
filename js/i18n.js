@@ -26,10 +26,10 @@ const AR = {
   "Guidance": "التوجيه",
   "Quran in Life": "القرآن في حياتك",
   "The Quran in Your Life": "القرآن في حياتك",
-  "966 verses across 34 areas of life — faith, prayer, family, money, neighbours, justice, your tongue, the earth — each with what it says, how to live it, and examples from an ordinary day.":
-    "٩٦٦ آيةً في ٣٤ بابًا من أبواب الحياة — الإيمان، والصلاة، والأسرة، والمال، والجيران، والعدل، واللسان، والأرض — ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ.",
-  "How to live by the Quran, one area of life at a time: 966 verses in 34 sections, each with what it says, how to live it, examples from an ordinary day, and the Sunnah beside it — every verse in the Mushaf's own text and every hadith with its reference.":
-    "كيف تعيش بالقرآن، بابًا بابًا من أبواب الحياة: ٩٦٦ آيةً في ٣٤ قسمًا، ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ، والسنّة بجانبها — كلّ آيةٍ بنصّ المصحف نفسه، وكلّ حديثٍ بمرجعه.",
+  "974 verses across 34 areas of life — faith, prayer, family, money, neighbours, justice, your tongue, the earth — each with what it says, how to live it, and examples from an ordinary day.":
+    "٩٧٤ آيةً في ٣٤ بابًا من أبواب الحياة — الإيمان، والصلاة، والأسرة، والمال، والجيران، والعدل، واللسان، والأرض — ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ.",
+  "How to live by the Quran, one area of life at a time: 974 verses in 34 sections, each with what it says, how to live it, examples from an ordinary day, and the Sunnah beside it — every verse in the Mushaf's own text and every hadith with its reference.":
+    "كيف تعيش بالقرآن، بابًا بابًا من أبواب الحياة: ٩٧٤ آيةً في ٣٤ قسمًا، ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ، والسنّة بجانبها — كلّ آيةٍ بنصّ المصحف نفسه، وكلّ حديثٍ بمرجعه.",
   "Start reading": "ابدأ القراءة",
   "Verify": "تحقَّق",
   "Courses": "الدورات",

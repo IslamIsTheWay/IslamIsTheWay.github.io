@@ -8477,6 +8477,11 @@ Then Good character 14→19 (33:21 with al-Bukhari 3559, 9:128, 11:85, 3:76
 with Muslim 2553 — edition 6516, 3:17) — home 966 verses in 34 areas.
 Script: life_character2.py there. qscan does not read Life ITEMS; only
 build-life-pages.py --check catches typed Quran in them.
+Monday fill, 21 December 2026: Your time 15→20 (23:112-114, 36:68,
+50:39-40 with al-Bukhari 554 — Jarir, Fajr and 'Asr, 50:39 recited — 21:1,
+2:148) — home 974 verses in 34 areas. Script: life_time2.py in
+C:\Users\User\iitw-monday-sets. The builder caught 'يومًا أو بعضَ يوم'
+(2:259) and 'على كلّ شيءٍ قدير' in retellings.
 
 ## The Monday fill task (scheduled 4 December 2026)
 
