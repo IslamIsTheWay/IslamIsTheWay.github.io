@@ -3721,6 +3721,33 @@ const TADABBUR = {
         ref: "Surah Maryam (19:67), read with 19:66 and At-Tur (52:35)",
         refAr: "سورة مريم، الآية ٦٧، مع الآية ٦٦ وسورة الطور ٣٥",
         strength: "quran"
+      },
+      {
+        n: 66,
+        ar: "وَيَقُولُ ٱلۡإِنسَٰنُ أَءِذَا مَا مِتُّ لَسَوۡفَ أُخۡرَجُ حَيًّا",
+        why: "And man says: when I have died, will I really be brought out alive?\n\nThe answer is in the next verse, as a question back: does man not remember that We created him before, when he was nothing (19:67)? The first creation, from nothing, is the proof of the second.\n\nYa-Sin gives the same answer to the man who asked who will give life to bones once they have crumbled: say, He who produced them the first time will give them life (36:79).",
+        whyAr: "﴿وَيَقُولُ ٱلۡإِنسَٰنُ أَءِذَا مَا مِتُّ لَسَوۡفَ أُخۡرَجُ حَيًّا﴾.\n\nوالجوابُ في الآية التالية، سؤالٌ يُردّ عليه: ﴿أَوَلَا يَذۡكُرُ ٱلۡإِنسَٰنُ أَنَّا خَلَقۡنَٰهُ مِن قَبۡلُ وَلَمۡ يَكُ شَيۡـٔٗا﴾. فالخلقُ الأوّل من العدم هو الدليلُ على الثاني.\n\nويس تعطي الجوابَ نفسه لمن سأل عن إحياء العظام بعد أن تبلى: ﴿قُلۡ يُحۡيِيهَا ٱلَّذِيٓ أَنشَأَهَآ أَوَّلَ مَرَّةٖۖ﴾.",
+        plain: "The answer is in the next verse, as a question back: does man not remember that We created him before, when he was nothing (19:67)? The first creation, from nothing, is the proof of the second. Ya-Sin gives the same answer to the man who asked who will revive crumbled bones: He who produced them the first time (36:79).",
+        plainAr: "الجوابُ في الآية التالية (مريم ٦٧)، سؤالٌ يُردّ عليه: ألا يذكر الإنسانُ أنّه خُلق ولم يكن شيئًا؟ فالخلقُ الأوّل من العدم دليلُ الثاني. ويس تعطي الجوابَ نفسه لمن سأل عن إحياء العظام البالية (يس ٧٩): يحييها من أوجدها أوّلًا.",
+        links: [
+          {
+            ref: "Surah Maryam (19:67)",
+            ar: "أَوَلَا يَذۡكُرُ ٱلۡإِنسَٰنُ أَنَّا خَلَقۡنَٰهُ مِن قَبۡلُ وَلَمۡ يَكُ شَيۡـٔٗا",
+            en: "Does man not remember that We created him before, while he was nothing?",
+            how: "The answer, as a question back: does man not remember that We created him before, when he was nothing?",
+            howAr: "والجوابُ سؤالٌ يُردّ عليه: ﴿أَوَلَا يَذۡكُرُ ٱلۡإِنسَٰنُ أَنَّا خَلَقۡنَٰهُ مِن قَبۡلُ وَلَمۡ يَكُ شَيۡـٔٗا﴾."
+          },
+          {
+            ref: "Surah Ya-Sin (36:79)",
+            ar: "قُلۡ يُحۡيِيهَا ٱلَّذِيٓ أَنشَأَهَآ أَوَّلَ مَرَّةٖۖ وَهُوَ بِكُلِّ خَلۡقٍ عَلِيمٌ",
+            en: "Say, \"He will give them life who produced them the first time; and He is, of all creation, Knowing.\"",
+            how: "Ya-Sin gives the same answer: He who produced them the first time will give them life.",
+            howAr: "ويس تعطي الجوابَ نفسه: ﴿قُلۡ يُحۡيِيهَا ٱلَّذِيٓ أَنشَأَهَآ أَوَّلَ مَرَّةٖۖ﴾."
+          }
+        ],
+        ref: "Surah Maryam (19:66), read with 19:67 and Ya-Sin (36:79)",
+        refAr: "سورة مريم، الآية ٦٦، مع الآية ٦٧ وسورة يس ٧٩",
+        strength: "quran"
       }
     ]
   },
@@ -5920,6 +5947,26 @@ const TADABBUR = {
         ref: "Surah An-Naml (27:40), read with 27:19 and Ibrahim (14:7)",
         refAr: "سورة النمل، الآية ٤٠، مع الآية ١٩ وسورة إبراهيم ٧",
         strength: "quran"
+      },
+      {
+        n: 31,
+        ar: "أَلَّا تَعۡلُواْ عَلَيَّ وَأۡتُونِي مُسۡلِمِينَ",
+        why: "'Do not exalt yourselves against me, and come to me in submission.'\n\nIt is the whole message of Sulayman's letter to the Queen of Sheba, after its opening: it is from Sulayman, and it is: In the name of Allah, the Most Merciful, the Especially Merciful (27:30). The Queen had already called it a noble letter (27:29).\n\nA name, the basmalah, and one sentence.",
+        whyAr: "﴿أَلَّا تَعۡلُواْ عَلَيَّ وَأۡتُونِي مُسۡلِمِينَ﴾.\n\nوهي رسالةُ سليمان كلُّها إلى ملكة سبأ، بعد افتتاحها: ﴿إِنَّهُۥ مِن سُلَيۡمَٰنَ وَإِنَّهُۥ بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ﴾. وقد وصفتها الملكةُ قبل ذلك: ﴿إِنِّيٓ أُلۡقِيَ إِلَيَّ كِتَٰبٞ كَرِيمٌ﴾.\n\nاسمٌ، ثم البسملة، ثم جملةٌ واحدة.",
+        plain: "It is the whole message of Sulayman's letter to the Queen of Sheba, after its opening: it is from Sulayman, and it begins In the name of Allah, the Most Merciful (27:30). She had already called it a noble letter (27:29). A name, the basmalah and one sentence.",
+        plainAr: "هي رسالةُ سليمان كلُّها إلى ملكة سبأ، بعد افتتاحها باسمه وبالبسملة (النمل ٣٠). وقد وصفتها الملكةُ قبل ذلك بالكرم (٢٩). اسمٌ، ثم البسملة، ثم جملةٌ واحدة.",
+        links: [
+          {
+            ref: "Surah An-Naml (27:30)",
+            ar: "إِنَّهُۥ مِن سُلَيۡمَٰنَ وَإِنَّهُۥ بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+            en: "Indeed, it is from Solomon, and indeed, it reads: 'In the name of Allah, the Entirely Merciful, the Especially Merciful,",
+            how: "The letter's opening: it is from Sulayman, and it is: In the name of Allah, the Most Merciful, the Especially Merciful.",
+            howAr: "وافتتاحُ الرسالة: ﴿إِنَّهُۥ مِن سُلَيۡمَٰنَ وَإِنَّهُۥ بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ﴾."
+          }
+        ],
+        ref: "Surah An-Naml (27:31), read with 27:29-30",
+        refAr: "سورة النمل، الآية ٣١، مع الآيتين ٢٩–٣٠",
+        strength: "quran"
       }
     ]
   },
@@ -6201,6 +6248,13 @@ const TADABBUR = {
             en: "So We restored him to his mother that she might be content and not grieve and that she would know that the promise of Allah is true. But most of the people do not know.",
             how: "The first promise kept: We returned him to his mother, that her eye might be comforted and she not grieve.",
             howAr: "والوعدُ الأوّل يتحقّق: ﴿فَرَدَدۡنَٰهُ إِلَىٰٓ أُمِّهِۦ كَيۡ تَقَرَّ عَيۡنُهَا وَلَا تَحۡزَنَ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:12)",
+            ar: "۞ وَحَرَّمۡنَا عَلَيۡهِ ٱلۡمَرَاضِعَ مِن قَبۡلُ فَقَالَتۡ هَلۡ أَدُلُّكُمۡ عَلَىٰٓ أَهۡلِ بَيۡتٖ يَكۡفُلُونَهُۥ لَكُمۡ وَهُمۡ لَهُۥ نَٰصِحُونَ",
+            en: "And We had prevented from him [all] wet nurses before, so she said, \"Shall I direct you to a household that will be responsible for him for you while they are to him [for his upbringing] sincere?\"",
+            how: "The promise begins to be kept: We had forbidden him the wet nurses before.",
+            howAr: "ويبدأ الوفاءُ بالوعد: ﴿وَحَرَّمۡنَا عَلَيۡهِ ٱلۡمَرَاضِعَ مِن قَبۡلُ﴾."
           }
         ],
         ref: "Surah Al-Qasas (28:7), read with 28:9, 28:13 and Ta-Ha (20:39)",
@@ -6441,6 +6495,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Qasas (28:58), read with 28:57",
         refAr: "سورة القصص، الآية ٥٨، مع الآية ٥٧",
+        strength: "quran"
+      },
+      {
+        n: 12,
+        ar: "۞ وَحَرَّمۡنَا عَلَيۡهِ ٱلۡمَرَاضِعَ مِن قَبۡلُ فَقَالَتۡ هَلۡ أَدُلُّكُمۡ عَلَىٰٓ أَهۡلِ بَيۡتٖ يَكۡفُلُونَهُۥ لَكُمۡ وَهُمۡ لَهُۥ نَٰصِحُونَ",
+        why: "And We had forbidden him the wet nurses before, so she said: shall I show you a household who will take care of him for you, and they will be sincere to him?\n\n'She' is his sister, whom his mother had sent to follow him (28:11). The baby refused every nurse in Pharaoh's house, and that refusal opened the way home.\n\nAllah had promised his mother: We will return him to you (28:7). Two verses on comes the fulfilment: so We returned him to his mother, that her eye might be cooled and she not grieve, and that she might know the promise of Allah is true (28:13).",
+        whyAr: "﴿۞ وَحَرَّمۡنَا عَلَيۡهِ ٱلۡمَرَاضِعَ مِن قَبۡلُ فَقَالَتۡ هَلۡ أَدُلُّكُمۡ عَلَىٰٓ أَهۡلِ بَيۡتٖ يَكۡفُلُونَهُۥ لَكُمۡ وَهُمۡ لَهُۥ نَٰصِحُونَ﴾.\n\nوالقائلةُ أختُه، التي أرسلتها أمُّه تتبعه: ﴿وَقَالَتۡ لِأُخۡتِهِۦ قُصِّيهِۖ﴾. رفض الرضيعُ كلَّ مرضعةٍ في بيت فرعون، وكان رفضُه هو الطريقَ إلى البيت.\n\nوقد وعد اللهُ أمَّه: ﴿إِنَّا رَآدُّوهُ إِلَيۡكِ﴾. وبعد آيةٍ يأتي الوفاء: ﴿فَرَدَدۡنَٰهُ إِلَىٰٓ أُمِّهِۦ كَيۡ تَقَرَّ عَيۡنُهَا وَلَا تَحۡزَنَ وَلِتَعۡلَمَ أَنَّ وَعۡدَ ٱللَّهِ حَقّٞ﴾.",
+        plain: "'She' is his sister, whom his mother had sent to follow him (28:11). The baby refused every nurse in Pharaoh's house, and that refusal opened the way home. Allah had promised his mother: We will return him to you (28:7); the next verse is the fulfilment — returned to his mother, that her eye be cooled and she know Allah's promise is true (28:13).",
+        plainAr: "القائلةُ أختُه، التي أرسلتها أمُّه تتبعه (القصص ١١). رفض الرضيعُ كلَّ مرضعةٍ في بيت فرعون، وكان رفضُه الطريقَ إلى البيت. وقد وعد اللهُ أمَّه بردّه إليها (٧)، والآيةُ التالية هي الوفاء (١٣): رُدّ إلى أمّه لتقرّ عينُها وتعلمَ أنّ وعده صادق.",
+        links: [
+          {
+            ref: "Surah Al-Qasas (28:13)",
+            ar: "فَرَدَدۡنَٰهُ إِلَىٰٓ أُمِّهِۦ كَيۡ تَقَرَّ عَيۡنُهَا وَلَا تَحۡزَنَ وَلِتَعۡلَمَ أَنَّ وَعۡدَ ٱللَّهِ حَقّٞ وَلَٰكِنَّ أَكۡثَرَهُمۡ لَا يَعۡلَمُونَ",
+            en: "So We restored him to his mother that she might be content and not grieve and that she would know that the promise of Allah is true. But most of the people do not know.",
+            how: "The next verse is the fulfilment: so We returned him to his mother, that her eye might be cooled.",
+            howAr: "والآيةُ التالية هي الوفاء: ﴿فَرَدَدۡنَٰهُ إِلَىٰٓ أُمِّهِۦ كَيۡ تَقَرَّ عَيۡنُهَا﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:7)",
+            ar: "وَأَوۡحَيۡنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنۡ أَرۡضِعِيهِۖ فَإِذَا خِفۡتِ عَلَيۡهِ فَأَلۡقِيهِ فِي ٱلۡيَمِّ وَلَا تَخَافِي وَلَا تَحۡزَنِيٓۖ إِنَّا رَآدُّوهُ إِلَيۡكِ وَجَاعِلُوهُ مِنَ ٱلۡمُرۡسَلِينَ",
+            en: "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\"",
+            how: "The promise this verse begins to fulfil: We will return him to you.",
+            howAr: "والوعدُ الذي تبدأ هذه الآيةُ بالوفاء به: ﴿إِنَّا رَآدُّوهُ إِلَيۡكِ﴾."
+          }
+        ],
+        ref: "Surah Al-Qasas (28:12), read with 28:7, 28:11 and 28:13",
+        refAr: "سورة القصص، الآية ١٢، مع الآيات ٧ و١١ و١٣",
         strength: "quran"
       }
     ]
@@ -10589,6 +10670,13 @@ const TADABBUR = {
             en: "Indeed, those who are near your Lord are not prevented by arrogance from His worship, and they exalt Him, and to Him they prostrate.",
             how: "The same surah ends with those who never refuse: they glorify Him, and to Him they prostrate.",
             howAr: "والسورةُ نفسها تُختم بمن لا يأبون أبدًا: ﴿إِنَّ ٱلَّذِينَ عِندَ رَبِّكَ لَا يَسۡتَكۡبِرُونَ عَنۡ عِبَادَتِهِۦ وَيُسَبِّحُونَهُۥ وَلَهُۥ يَسۡجُدُونَۤ۩﴾."
+          },
+          {
+            ref: "Surah Sad (38:75)",
+            ar: "قَالَ يَٰٓإِبۡلِيسُ مَا مَنَعَكَ أَن تَسۡجُدَ لِمَا خَلَقۡتُ بِيَدَيَّۖ أَسۡتَكۡبَرۡتَ أَمۡ كُنتَ مِنَ ٱلۡعَالِينَ",
+            en: "[Allah] said, \"O Iblees, what prevented you from prostrating to that which I created with My hands? Were you arrogant [then], or were you [already] among the haughty?\"",
+            how: "Sad gives the same question: what prevented you from prostrating to what I created with My hands?",
+            howAr: "وسورةُ ص تذكر السؤالَ نفسه: ﴿مَا مَنَعَكَ أَن تَسۡجُدَ لِمَا خَلَقۡتُ بِيَدَيَّۖ﴾."
           }
         ],
         ref: "Surah Al-A'raf (7:12), read with Al-Hijr (15:26), Al-Baqarah (2:34) and Sad (38:76); 'the first to make an analogy was Iblis': al-Hasan al-Basri and Ibn Sirin, in Tafsir Ibn Kathir on 7:12; arrogance defined: Sahih Muslim 91, from 'Abdullah ibn Mas'ud",
@@ -12719,6 +12807,26 @@ const TADABBUR = {
         ref: "Surah Ar-Rahman (55:43), read with 55:13 and 55:44-45",
         refAr: "سورة الرحمن، الآية ٤٣، مع الآية ١٣ والآيتين ٤٤ و٤٥",
         strength: "quran"
+      },
+      {
+        n: 4,
+        ar: "عَلَّمَهُ ٱلۡبَيَانَ",
+        why: "He taught him clear expression.\n\nAr-Rahman counts its first gifts in four short verses: the Most Merciful taught the Quran, created man, and taught him clear expression (55:1-4). Ibn Kathir reports from al-Hasan al-Basri that it means speech.\n\nIn that order the Quran is named before the creation of man, and the gift of speech comes straight after it.",
+        whyAr: "﴿عَلَّمَهُ ٱلۡبَيَانَ﴾.\n\nتعدّ الرحمنُ أوّلَ نِعَمها في أربع آياتٍ قصيرة: ﴿ٱلرَّحۡمَٰنُ﴾، ﴿عَلَّمَ ٱلۡقُرۡءَانَ﴾، ﴿خَلَقَ ٱلۡإِنسَٰنَ﴾، ﴿عَلَّمَهُ ٱلۡبَيَانَ﴾. وينقل ابنُ كثير عن الحسن البصريّ أنّ البيانَ هو النُّطق.\n\nوفي هذا الترتيب ذُكر تعليمُ القرآن قبل خلق الإنسان، وجاءت نعمةُ النطق بعده مباشرة.",
+        plain: "Ar-Rahman counts its first gifts in four short verses: the Most Merciful taught the Quran, created man, and taught him clear expression (55:1-4). Ibn Kathir reports from al-Hasan al-Basri that it means speech. The Quran is named before the creation of man, and the gift of speech comes straight after it.",
+        plainAr: "تعدّ الرحمنُ أوّلَ نِعَمها في أربع آياتٍ قصيرة (الرحمن ١–٤): تعليمُ القرآن، وخلقُ الإنسان، وتعليمُه البيان. وينقل ابنُ كثير عن الحسن البصريّ أنّ البيانَ هو النُّطق. فتعليمُ القرآن مذكورٌ قبل خلق الإنسان، ونعمةُ النطق بعده مباشرة.",
+        links: [
+          {
+            ref: "Surah Ar-Rahman (55:3)",
+            ar: "خَلَقَ ٱلۡإِنسَٰنَ",
+            en: "Created man,",
+            how: "The verse before: He created man.",
+            howAr: "والآيةُ التي قبلها: ﴿خَلَقَ ٱلۡإِنسَٰنَ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rahman (55:4), read with 55:1-3; clear expression as speech: al-Hasan al-Basri, reported by Ibn Kathir",
+        refAr: "سورة الرحمن، الآية ٤، مع الآيات ١–٣؛ والبيانُ بمعنى النطق: الحسن البصريّ، نقله ابن كثير",
+        strength: "tafsir"
       }
     ]
   },
@@ -13648,6 +13756,26 @@ const TADABBUR = {
           }
         ],
         ref: "Surah Al-Mumtahanah (60:7)",
+        strength: "quran"
+      },
+      {
+        n: 9,
+        ar: "إِنَّمَا يَنۡهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ قَٰتَلُوكُمۡ فِي ٱلدِّينِ وَأَخۡرَجُوكُم مِّن دِيَٰرِكُمۡ وَظَٰهَرُواْ عَلَىٰٓ إِخۡرَاجِكُمۡ أَن تَوَلَّوۡهُمۡۚ وَمَن يَتَوَلَّهُمۡ فَأُوْلَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+        why: "Allah only forbids you, as to those who fought you over religion, drove you out of your homes and helped to drive you out, that you take them as allies. And whoever takes them as allies — those are the wrongdoers.\n\nIt is the second half of a pair. The verse before allows kindness and justice towards those who did not fight you over religion nor drive you from your homes, and ends: Allah loves those who are just (60:8).\n\nThe word 'only' sets the limit: what is forbidden is alliance with those who fought and expelled — not kindness to everyone outside the faith.",
+        whyAr: "﴿إِنَّمَا يَنۡهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ قَٰتَلُوكُمۡ فِي ٱلدِّينِ وَأَخۡرَجُوكُم مِّن دِيَٰرِكُمۡ وَظَٰهَرُواْ عَلَىٰٓ إِخۡرَاجِكُمۡ أَن تَوَلَّوۡهُمۡۚ وَمَن يَتَوَلَّهُمۡ فَأُوْلَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ﴾.\n\nوهي النصفُ الثاني من زوج. فالآيةُ التي قبلها تأذن بالبرّ والعدل مع من لم يحاربوا المسلمين بسبب دينهم ولم يطردوهم من بيوتهم، وتُختم بقوله: ﴿إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُقۡسِطِينَ﴾.\n\nوكلمةُ ﴿إِنَّمَا﴾ تضع الحدّ: الممنوعُ هو موالاةُ من قاتل وأخرج، لا البرُّ بكلّ من هو خارج الدين.",
+        plain: "It is the second half of a pair: the verse before allows kindness and justice towards those who did not fight the Muslims over religion nor drive them out, and ends: Allah loves those who are just (60:8). The word 'only' sets the limit — what is forbidden is alliance with those who fought and expelled, not kindness to everyone outside the faith.",
+        plainAr: "هي النصفُ الثاني من زوج: فالآيةُ التي قبلها تأذن بالبرّ والعدل مع من لم يقاتلوا المسلمين ولم يُخرجوهم، وتُختم بأنّ الله يحبّ أهلَ العدل (الممتحنة ٨). وأداةُ الحصر في أوّلها تضع الحدّ: الممنوعُ موالاةُ من قاتل وأخرج، لا البرُّ بكلّ من هو خارج الدين.",
+        links: [
+          {
+            ref: "Surah Al-Mumtahanah (60:8)",
+            ar: "لَّا يَنۡهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمۡ يُقَٰتِلُوكُمۡ فِي ٱلدِّينِ وَلَمۡ يُخۡرِجُوكُم مِّن دِيَٰرِكُمۡ أَن تَبَرُّوهُمۡ وَتُقۡسِطُوٓاْ إِلَيۡهِمۡۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُقۡسِطِينَ",
+            en: "Allah does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them. Indeed, Allah loves those who act justly.",
+            how: "The first half of the pair: kindness and justice towards those who did not fight you — Allah loves those who are just.",
+            howAr: "والنصفُ الأوّل من الزوج: ﴿أَن تَبَرُّوهُمۡ وَتُقۡسِطُوٓاْ إِلَيۡهِمۡۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُقۡسِطِينَ﴾."
+          }
+        ],
+        ref: "Surah Al-Mumtahanah (60:9), read with 60:8",
+        refAr: "سورة الممتحنة، الآية ٩، مع الآية ٨",
         strength: "quran"
       }
     ]
@@ -17075,6 +17203,13 @@ const TADABBUR = {
             en: "[It is] He who made for you from the green tree, fire, and then from it you ignite.",
             how: "The next verse adds a sign from daily life: He made fire for you from the green tree.",
             howAr: "والآيةُ التالية تضيف آيةً من الحياة اليوميّة: ﴿ٱلَّذِي جَعَلَ لَكُم مِّنَ ٱلشَّجَرِ ٱلۡأَخۡضَرِ نَارٗا﴾."
+          },
+          {
+            ref: "Surah Maryam (19:66)",
+            ar: "وَيَقُولُ ٱلۡإِنسَٰنُ أَءِذَا مَا مِتُّ لَسَوۡفَ أُخۡرَجُ حَيًّا",
+            en: "And the disbeliever says, \"When I have died, am I going to be brought forth alive?\"",
+            how: "Maryam gives the same objection: when I have died, will I really be brought out alive?",
+            howAr: "ومريمُ تذكر الاعتراضَ نفسه: ﴿وَيَقُولُ ٱلۡإِنسَٰنُ أَءِذَا مَا مِتُّ لَسَوۡفَ أُخۡرَجُ حَيًّا﴾."
           }
         ],
         ref: "Surah Ya-Sin (36:79), read with 36:78 and 36:80",
@@ -17431,6 +17566,26 @@ const TADABBUR = {
         ref: "Surah As-Saffat (37:147), read with 37:145-148 and Yunus (10:98)",
         refAr: "سورة الصافّات، الآية ١٤٧، مع الآيات ١٤٥–١٤٨ وسورة يونس ٩٨",
         strength: "quran"
+      },
+      {
+        n: 108,
+        ar: "وَتَرَكۡنَا عَلَيۡهِ فِي ٱلۡأٓخِرِينَ",
+        why: "And We left for him, among later generations:\n\nWhat was left is given in the next verse: peace be upon Ibrahim (37:109). It comes straight after the ransom of his son with a great sacrifice (37:107).\n\nAs-Saffat repeats the same pair of verses for other prophets: for Nuh, peace be upon Nuh among the worlds (37:78-79), and for Musa and Harun (37:119-120). In Ash-Shu'ara Ibrahim had asked for exactly this: grant me a truthful mention among the later generations (26:84).",
+        whyAr: "﴿وَتَرَكۡنَا عَلَيۡهِ فِي ٱلۡأٓخِرِينَ﴾.\n\nوما تُرك له تذكره الآيةُ التالية: ﴿سَلَٰمٌ عَلَىٰٓ إِبۡرَٰهِيمَ﴾. وتأتي بعد فداء ابنه مباشرة: ﴿وَفَدَيۡنَٰهُ بِذِبۡحٍ عَظِيمٖ﴾.\n\nوتكرّر الصافّاتُ الآيتين نفسيهما لأنبياء آخرين: لنوح ﴿سَلَٰمٌ عَلَىٰ نُوحٖ فِي ٱلۡعَٰلَمِينَ﴾، ولموسى وهارون ﴿سَلَٰمٌ عَلَىٰ مُوسَىٰ وَهَٰرُونَ﴾. وفي الشعراء سأل إبراهيمُ هذا بعينه: ﴿وَٱجۡعَل لِّي لِسَانَ صِدۡقٖ فِي ٱلۡأٓخِرِينَ﴾.",
+        plain: "What was left is in the next verse: peace be upon Ibrahim (37:109), straight after the ransom of his son with a great sacrifice (37:107). As-Saffat repeats the same pair for Nuh (37:78-79) and for Musa and Harun (37:119-120). In Ash-Shu'ara Ibrahim had asked for exactly this: a truthful mention among the later generations (26:84).",
+        plainAr: "ما تُرك له تذكره الآيةُ التالية (الصافات ١٠٩): السلامُ على إبراهيم، بعد فداء ابنه مباشرة (١٠٧). وتكرّر الصافّاتُ الآيتين نفسيهما لنوح (٧٨–٧٩) ولموسى وهارون (١١٩–١٢٠). وفي الشعراء سأل إبراهيمُ هذا بعينه (الشعراء ٨٤): ذِكرًا صادقًا فيمن يأتي بعده.",
+        links: [
+          {
+            ref: "Surah As-Saffat (37:107)",
+            ar: "وَفَدَيۡنَٰهُ بِذِبۡحٍ عَظِيمٖ",
+            en: "And We ransomed him with a great sacrifice,",
+            how: "It comes straight after the ransom: We ransomed him with a great sacrifice.",
+            howAr: "وتأتي بعد الفداء مباشرة: ﴿وَفَدَيۡنَٰهُ بِذِبۡحٍ عَظِيمٖ﴾."
+          }
+        ],
+        ref: "Surah As-Saffat (37:108), read with 37:107, 37:109, 37:78-79, 37:119-120 and Ash-Shu'ara (26:84)",
+        refAr: "سورة الصافات، الآية ١٠٨، مع الآيات ١٠٧ و١٠٩ و٧٨–٧٩ و١١٩–١٢٠ وسورة الشعراء ٨٤",
+        strength: "quran"
       }
     ]
   },
@@ -17566,6 +17721,33 @@ const TADABBUR = {
         ],
         ref: "Surah Sad (38:72), read with 38:71-73 and Al-Hijr (15:29)",
         refAr: "سورة ص، الآية ٧٢، مع الآيات ٧١–٧٣ وسورة الحجر ٢٩",
+        strength: "quran"
+      },
+      {
+        n: 75,
+        ar: "قَالَ يَٰٓإِبۡلِيسُ مَا مَنَعَكَ أَن تَسۡجُدَ لِمَا خَلَقۡتُ بِيَدَيَّۖ أَسۡتَكۡبَرۡتَ أَمۡ كُنتَ مِنَ ٱلۡعَالِينَ",
+        why: "He said: O Iblis, what prevented you from prostrating to what I created with My hands? Were you arrogant, or were you of the exalted ones?\n\nThe question names the honour Allah gave Adam: 'what I created with My hands'. Al-A'raf gives the same question in other words: what prevented you from prostrating when I commanded you (7:12)?\n\nIblis answered with a comparison of materials, not with the command: I am better than him; You created me from fire and created him from clay (38:76).",
+        whyAr: "﴿قَالَ يَٰٓإِبۡلِيسُ مَا مَنَعَكَ أَن تَسۡجُدَ لِمَا خَلَقۡتُ بِيَدَيَّۖ أَسۡتَكۡبَرۡتَ أَمۡ كُنتَ مِنَ ٱلۡعَالِينَ﴾.\n\nوالسؤالُ يسمّي التكريمَ الذي أعطاه اللهُ آدم: ﴿لِمَا خَلَقۡتُ بِيَدَيَّۖ﴾. والأعرافُ تذكر السؤالَ نفسه بلفظٍ آخر: ﴿مَا مَنَعَكَ أَلَّا تَسۡجُدَ إِذۡ أَمَرۡتُكَۖ﴾.\n\nوأجاب إبليسُ بالموازنة بين الطين والنار، لا بالأمر: ﴿قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ﴾.",
+        plain: "The question names the honour Allah gave Adam: 'what I created with My hands'. Al-A'raf puts the same question in other words: what prevented you from prostrating when I commanded you (7:12)? Iblis answered by comparing fire and clay, not by the command: I am better than him (38:76).",
+        plainAr: "السؤالُ يسمّي التكريمَ الذي أعطاه اللهُ آدم: أنّه خلقه بيديه. والأعرافُ تذكر السؤالَ نفسه بلفظٍ آخر (الأعراف ١٢). وأجاب إبليسُ بالموازنة بين النار والطين، لا بالأمر، فادّعى أنّه أفضلُ من آدم (ص ٧٦).",
+        links: [
+          {
+            ref: "Surah Sad (38:76)",
+            ar: "قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ",
+            en: "He said, \"I am better than him. You created me from fire and created him from clay.\"",
+            how: "Iblis's answer: I am better than him; You created me from fire and created him from clay.",
+            howAr: "وجوابُ إبليس: ﴿قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:12)",
+            ar: "قَالَ مَا مَنَعَكَ أَلَّا تَسۡجُدَ إِذۡ أَمَرۡتُكَۖ قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ",
+            en: "[Allah] said, \"What prevented you from prostrating when I commanded you?\" [Satan] said, \"I am better than him. You created me from fire and created him from clay.\"",
+            how: "Al-A'raf gives the same question in other words: what prevented you from prostrating when I commanded you?",
+            howAr: "والأعرافُ تذكر السؤالَ نفسه بلفظٍ آخر: ﴿مَا مَنَعَكَ أَلَّا تَسۡجُدَ إِذۡ أَمَرۡتُكَۖ﴾."
+          }
+        ],
+        ref: "Surah Sad (38:75), read with 38:76 and Al-A'raf (7:12)",
+        refAr: "سورة ص، الآية ٧٥، مع الآية ٧٦ وسورة الأعراف ١٢",
         strength: "quran"
       }
     ]
@@ -19546,6 +19728,13 @@ const TADABBUR = {
             en: "O you who have believed, do not put [yourselves] before Allah and His Messenger but fear Allah. Indeed, Allah is Hearing and Knowing.",
             how: "The verse before gives the first manner with the Messenger: do not put yourselves before Allah and His Messenger.",
             howAr: "والآيةُ التي قبلها تذكر الأدبَ الأوّل مع الرسول: ﴿لَا تُقَدِّمُواْ بَيۡنَ يَدَيِ ٱللَّهِ وَرَسُولِهِۦۖ﴾."
+          },
+          {
+            ref: "Surah Al-Hujurat (49:4)",
+            ar: "إِنَّ ٱلَّذِينَ يُنَادُونَكَ مِن وَرَآءِ ٱلۡحُجُرَٰتِ أَكۡثَرُهُمۡ لَا يَعۡقِلُونَ",
+            en: "Indeed, those who call you, [O Muhammad], from behind the chambers - most of them do not use reason.",
+            how: "Two verses later, those who called him from behind his rooms.",
+            howAr: "وبعد آيتين، الذين نادوه من وراء حُجراته: ﴿إِنَّ ٱلَّذِينَ يُنَادُونَكَ مِن وَرَآءِ ٱلۡحُجُرَٰتِ أَكۡثَرُهُمۡ لَا يَعۡقِلُونَ﴾."
           }
         ],
         ref: "Surah Al-Hujurat (49:2), read with 49:3; Thabit ibn Qays: Sahih al-Bukhari 4846, from Anas ibn Malik",
@@ -19578,6 +19767,33 @@ const TADABBUR = {
         ref: "Surah Al-Hujurat (49:1), read with 49:2-3",
         refAr: "سورة الحجرات، الآية ١، مع الآيتين ٢ و٣",
         strength: "quran"
+      },
+      {
+        n: 4,
+        ar: "إِنَّ ٱلَّذِينَ يُنَادُونَكَ مِن وَرَآءِ ٱلۡحُجُرَٰتِ أَكۡثَرُهُمۡ لَا يَعۡقِلُونَ",
+        why: "Indeed, those who call you from behind the private rooms — most of them do not reason.\n\nIbn Kathir reports that it came down about a delegation of Banu Tamim who stood outside the Prophet's rooms ﷺ and called out to him to come out. The surah opened with the manners owed to him: do not put yourselves before Allah and His Messenger (49:1), and do not raise your voices above the voice of the Prophet (49:2).\n\nThe next verse gives the better way: had they been patient until you came out to them, it would have been better for them; and Allah is Forgiving, Merciful (49:5).",
+        whyAr: "﴿إِنَّ ٱلَّذِينَ يُنَادُونَكَ مِن وَرَآءِ ٱلۡحُجُرَٰتِ أَكۡثَرُهُمۡ لَا يَعۡقِلُونَ﴾.\n\nويذكر ابنُ كثير أنّها نزلت في وفدٍ من بني تميم وقفوا خارج حُجرات النبيّ ﷺ ونادوه أن يخرج إليهم. وقد افتُتحت السورةُ بالأدب الواجب معه: ﴿لَا تُقَدِّمُواْ بَيۡنَ يَدَيِ ٱللَّهِ وَرَسُولِهِۦۖ﴾، و﴿لَا تَرۡفَعُوٓاْ أَصۡوَٰتَكُمۡ فَوۡقَ صَوۡتِ ٱلنَّبِيِّ﴾.\n\nوالآيةُ التالية تذكر الطريقَ الأفضل: ﴿وَلَوۡ أَنَّهُمۡ صَبَرُواْ حَتَّىٰ تَخۡرُجَ إِلَيۡهِمۡ لَكَانَ خَيۡرٗا لَّهُمۡۚ وَٱللَّهُ غَفُورٞ رَّحِيمٞ﴾.",
+        plain: "Ibn Kathir reports that it came down about a delegation of Banu Tamim who called the Prophet ﷺ out from behind his rooms. The surah opened with the manners owed to him: do not put yourselves before Allah and His Messenger (49:1), and do not raise your voices above his (49:2). The better way is in the next verse: had they waited until he came out, it would have been better for them (49:5).",
+        plainAr: "يذكر ابنُ كثير أنّها نزلت في وفدٍ من بني تميم نادوا النبيَّ ﷺ من خارج حُجراته. وقد افتُتحت سورةُ الحجرات بالأدب الواجب معه: لا يتقدّم المؤمنون على الله ورسوله (الحجرات ١)، ولا يعلو صوتُهم على صوته (٢). والطريقُ الأفضل في الآية التالية (٥): لو انتظروا خروجَه لكان ذلك خيرًا لهم.",
+        links: [
+          {
+            ref: "Surah Al-Hujurat (49:1)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُقَدِّمُواْ بَيۡنَ يَدَيِ ٱللَّهِ وَرَسُولِهِۦۖ وَٱتَّقُواْ ٱللَّهَۚ إِنَّ ٱللَّهَ سَمِيعٌ عَلِيمٞ",
+            en: "O you who have believed, do not put [yourselves] before Allah and His Messenger but fear Allah. Indeed, Allah is Hearing and Knowing.",
+            how: "The surah opened with the first of these manners: do not put yourselves before Allah and His Messenger.",
+            howAr: "وافتُتحت السورةُ بأوّل هذه الآداب: ﴿لَا تُقَدِّمُواْ بَيۡنَ يَدَيِ ٱللَّهِ وَرَسُولِهِۦۖ﴾."
+          },
+          {
+            ref: "Surah Al-Hujurat (49:2)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَرۡفَعُوٓاْ أَصۡوَٰتَكُمۡ فَوۡقَ صَوۡتِ ٱلنَّبِيِّ وَلَا تَجۡهَرُواْ لَهُۥ بِٱلۡقَوۡلِ كَجَهۡرِ بَعۡضِكُمۡ لِبَعۡضٍ أَن تَحۡبَطَ أَعۡمَٰلُكُمۡ وَأَنتُمۡ لَا تَشۡعُرُونَ",
+            en: "O you who have believed, do not raise your voices above the voice of the Prophet or be loud to him in speech like the loudness of some of you to others, lest your deeds become worthless while you perceive not.",
+            how: "And then: do not raise your voices above the voice of the Prophet.",
+            howAr: "ثم: ﴿لَا تَرۡفَعُوٓاْ أَصۡوَٰتَكُمۡ فَوۡقَ صَوۡتِ ٱلنَّبِيِّ﴾."
+          }
+        ],
+        ref: "Surah Al-Hujurat (49:4), read with 49:1-2 and 49:5; the delegation of Banu Tamim: Ibn Kathir",
+        refAr: "سورة الحجرات، الآية ٤، مع الآيتين ١–٢ والآية ٥؛ ووفدُ بني تميم: ابن كثير",
+        strength: "tafsir"
       }
     ]
   },

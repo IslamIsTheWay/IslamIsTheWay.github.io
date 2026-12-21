@@ -8364,6 +8364,10 @@ the home count 578 → 666, runs counted in full):**
     paritycheck wants the surah NAMED in the Arabic plain wherever the
     English cites one of its own verses as (s:a) — '(١٠٩)' alone fails,
     '(يوسف ١٠٩)' passes.
+48. 49:4, 60:9, 27:31, 28:12, 38:75, 55:4, 37:108, 19:66 (all already
+    pointed at; Monday fill 21 December 2026, local evening; Quran and Ibn
+    Kathir only (Banu Tamim's delegation; al-Hasan on al-bayan as speech).
+    Return links added in 49:2, 28:7, 7:12, 36:79). Home 962.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
