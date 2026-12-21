@@ -8377,8 +8377,11 @@ the home count 578 → 666, runs counted in full):**
 51. 3:63, 15:6, 28:18, 37:148, 44:59, 80:14, 96:10, 81:20 (all already
     pointed at; Monday fill 21 December 2026, local evening; Quran, and Ibn
     Kathir on the messenger of 81:19-20 as Jibril. Return links added in
-    10:98 and 96:19). Home 986. That run (sets 46–51 and Your time) went
-    from 95% to about
+    10:98 and 96:19). Home 986.
+52. 7:18, 5:29, 9:127, 34:4, 47:37, 76:26, 89:7, 21:79 (all already
+    pointed at; Monday fill 21 December 2026, local evening; Quran only.
+    Return link added in 9:124). Home 994. That run (sets 46–52 and Your
+    time) went from 95% to about
     97% weekly: a set costs roughly half a percent. The banned-word grep
     matches 'نحو' inside 'المنحوت' — read the hit before rewording.
 

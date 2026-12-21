@@ -4688,6 +4688,26 @@ const TADABBUR = {
         ref: "Surah Al-Anbiya (21:57), read with 21:58 and 21:63",
         refAr: "سورة الأنبياء، الآية ٥٧، مع الآيتين ٥٨ و٦٣",
         strength: "quran"
+      },
+      {
+        n: 79,
+        ar: "فَفَهَّمۡنَٰهَا سُلَيۡمَٰنَۚ وَكُلًّا ءَاتَيۡنَا حُكۡمٗا وَعِلۡمٗاۚ وَسَخَّرۡنَا مَعَ دَاوُۥدَ ٱلۡجِبَالَ يُسَبِّحۡنَ وَٱلطَّيۡرَۚ وَكُنَّا فَٰعِلِينَ",
+        why: "So We made Sulayman understand it; and to each of them We gave judgement and knowledge. And We made the mountains and the birds glorify Us along with Dawud; and it was We who did it.\n\n'It' is the case in the verse before: Dawud and Sulayman judging over the field into which a people's sheep had strayed by night (21:78). Sulayman was given the better understanding of that case.\n\nYet the verse goes straight on: to each of them We gave judgement and knowledge. Dawud is not lowered for it; and the verses that follow list his own gifts — the mountains and birds glorifying with him, and the making of armour (21:80).",
+        whyAr: "﴿فَفَهَّمۡنَٰهَا سُلَيۡمَٰنَۚ وَكُلًّا ءَاتَيۡنَا حُكۡمٗا وَعِلۡمٗاۚ وَسَخَّرۡنَا مَعَ دَاوُۥدَ ٱلۡجِبَالَ يُسَبِّحۡنَ وَٱلطَّيۡرَۚ وَكُنَّا فَٰعِلِينَ﴾.\n\nوالضميرُ يعود على القضيّة في الآية التي قبلها: ﴿وَدَاوُۥدَ وَسُلَيۡمَٰنَ إِذۡ يَحۡكُمَانِ فِي ٱلۡحَرۡثِ إِذۡ نَفَشَتۡ فِيهِ غَنَمُ ٱلۡقَوۡمِ وَكُنَّا لِحُكۡمِهِمۡ شَٰهِدِينَ﴾. فأُعطي سليمانُ الفهمَ الأصوبَ في تلك القضيّة.\n\nلكنّ الآيةَ تتابع مباشرة: ﴿وَكُلًّا ءَاتَيۡنَا حُكۡمٗا وَعِلۡمٗاۚ﴾. فلم يُنقَص داودُ بذلك، والآياتُ تذكر نِعَمه هو: تسبيحَ الجبال والطير معه، وصناعةَ الدروع: ﴿وَعَلَّمۡنَٰهُ صَنۡعَةَ لَبُوسٖ لَّكُمۡ لِتُحۡصِنَكُم مِّنۢ بَأۡسِكُمۡۖ﴾.",
+        plain: "'It' is the case in the verse before: Dawud and Sulayman judging over the field into which a people's sheep had strayed by night (21:78); Sulayman was given the better understanding of it. Yet the verse goes straight on: to each We gave judgement and knowledge. Dawud is not lowered for it, and his own gifts follow — the mountains and birds glorifying with him, and the making of armour (21:80).",
+        plainAr: "الضميرُ يعود على القضيّة في الآية التي قبلها (الأنبياء ٧٨): حكمُ داود وسليمان في الحرث الذي رعته غنمُ قومٍ ليلًا. فأُعطي سليمانُ الفهمَ الأصوب. لكنّ الآيةَ تتابع: كلاهما أُعطي حكمًا وعلمًا. فلم يُنقَص داودُ بذلك، وتأتي نِعَمُه هو: تسبيحُ الجبال والطير معه، وصناعةُ الدروع (٨٠).",
+        links: [
+          {
+            ref: "Surah Al-Anbiya (21:80)",
+            ar: "وَعَلَّمۡنَٰهُ صَنۡعَةَ لَبُوسٖ لَّكُمۡ لِتُحۡصِنَكُم مِّنۢ بَأۡسِكُمۡۖ فَهَلۡ أَنتُمۡ شَٰكِرُونَ",
+            en: "And We taught him the fashioning of coats of armor to protect you from your [enemy in] battle. So will you then be grateful?",
+            how: "Dawud's own gift in the next verse: We taught him the making of armour for you, to protect you in your battles.",
+            howAr: "ونعمةُ داود في الآية التالية: ﴿وَعَلَّمۡنَٰهُ صَنۡعَةَ لَبُوسٖ لَّكُمۡ لِتُحۡصِنَكُم مِّنۢ بَأۡسِكُمۡۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Anbiya (21:79), read with 21:78 and 21:80",
+        refAr: "سورة الأنبياء، الآية ٧٩، مع الآيتين ٧٨ و٨٠",
+        strength: "quran"
       }
     ]
   },
@@ -9555,6 +9575,26 @@ const TADABBUR = {
         ref: "Surah Al-Ma'idah (5:98), read with 5:99 and Al-Hijr (15:49-50)",
         refAr: "سورة المائدة، الآية ٩٨، مع الآية ٩٩ وسورة الحجر ٤٩–٥٠",
         strength: "quran"
+      },
+      {
+        n: 29,
+        ar: "إِنِّيٓ أُرِيدُ أَن تَبُوٓأَ بِإِثۡمِي وَإِثۡمِكَ فَتَكُونَ مِنۡ أَصۡحَٰبِ ٱلنَّارِۚ وَذَٰلِكَ جَزَٰٓؤُاْ ٱلظَّٰلِمِينَ",
+        why: "'I want you to carry my sin and your sin, and so be among the companions of the Fire. And that is the reward of the wrongdoers.'\n\nThese are the words of the son of Adam who would not raise his hand: if you stretch out your hand to kill me, I will not stretch out mine to kill you; I fear Allah, Lord of the worlds (5:28).\n\nHe did not wish his brother into the Fire; he chose to be the one wronged rather than the wrongdoer, and warned his brother where the killing would take him. The next verse tells what happened: his soul made the killing of his brother easy for him, so he killed him and became one of the losers (5:30).",
+        whyAr: "﴿إِنِّيٓ أُرِيدُ أَن تَبُوٓأَ بِإِثۡمِي وَإِثۡمِكَ فَتَكُونَ مِنۡ أَصۡحَٰبِ ٱلنَّارِۚ وَذَٰلِكَ جَزَٰٓؤُاْ ٱلظَّٰلِمِينَ﴾.\n\nوهي كلامُ ابن آدم الذي لم يمدّ يده: ﴿لَئِنۢ بَسَطتَ إِلَيَّ يَدَكَ لِتَقۡتُلَنِي مَآ أَنَا۠ بِبَاسِطٖ يَدِيَ إِلَيۡكَ لِأَقۡتُلَكَۖ إِنِّيٓ أَخَافُ ٱللَّهَ رَبَّ ٱلۡعَٰلَمِينَ﴾.\n\nفهو لم يتمنَّ النارَ لأخيه، بل اختار أن يكون المظلومَ لا الظالم، وحذّر أخاه إلى أين يأخذه القتل. والآيةُ التالية تذكر ما حدث: ﴿فَطَوَّعَتۡ لَهُۥ نَفۡسُهُۥ قَتۡلَ أَخِيهِ فَقَتَلَهُۥ فَأَصۡبَحَ مِنَ ٱلۡخَٰسِرِينَ﴾.",
+        plain: "These are the words of the son of Adam who would not raise his hand: if you stretch out your hand to kill me, I will not stretch out mine to kill you; I fear Allah (5:28). He chose to be the one wronged rather than the wrongdoer, and warned his brother where the killing would take him. The next verse tells what happened: his soul made it easy for him, so he killed him and became one of the losers (5:30).",
+        plainAr: "هي كلامُ ابن آدم الذي لم يمدّ يده (المائدة ٢٨): لن يرفع يدَه ليقتل أخاه وإن رفعها أخوه، لأنّه يخاف الله. فاختار أن يكون المظلومَ لا الظالم، وحذّر أخاه إلى أين يأخذه القتل. والآيةُ التالية تذكر ما حدث (٣٠): سهّلت عليه نفسُه الجريمة، فارتكبها وخسر.",
+        links: [
+          {
+            ref: "Surah Al-Ma'idah (5:28)",
+            ar: "لَئِنۢ بَسَطتَ إِلَيَّ يَدَكَ لِتَقۡتُلَنِي مَآ أَنَا۠ بِبَاسِطٖ يَدِيَ إِلَيۡكَ لِأَقۡتُلَكَۖ إِنِّيٓ أَخَافُ ٱللَّهَ رَبَّ ٱلۡعَٰلَمِينَ",
+            en: "If you should raise your hand against me to kill me - I shall not raise my hand against you to kill you. Indeed, I fear Allah, Lord of the worlds.",
+            how: "The words before it: if you stretch out your hand to kill me, I will not stretch out mine to kill you.",
+            howAr: "والكلامُ الذي قبلها: ﴿لَئِنۢ بَسَطتَ إِلَيَّ يَدَكَ لِتَقۡتُلَنِي مَآ أَنَا۠ بِبَاسِطٖ يَدِيَ إِلَيۡكَ لِأَقۡتُلَكَۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Ma'idah (5:29), read with 5:28 and 5:30",
+        refAr: "سورة المائدة، الآية ٢٩، مع الآيتين ٢٨ و٣٠",
+        strength: "quran"
       }
     ]
   },
@@ -11281,6 +11321,26 @@ const TADABBUR = {
         ref: "Surah Al-A'raf (7:175), read with 7:176 and Al-Jumu'ah (62:5)",
         refAr: "سورة الأعراف، الآية ١٧٥، مع الآية ١٧٦ وسورة الجمعة ٥",
         strength: "quran"
+      },
+      {
+        n: 18,
+        ar: "قَالَ ٱخۡرُجۡ مِنۡهَا مَذۡءُومٗا مَّدۡحُورٗاۖ لَّمَن تَبِعَكَ مِنۡهُمۡ لَأَمۡلَأَنَّ جَهَنَّمَ مِنكُمۡ أَجۡمَعِينَ",
+        why: "He said: get out of it, disgraced and driven away. Whoever of them follows you — I will fill Hell with you all.\n\nIt is Allah's answer to Iblis's threat in the verse before: I will come at them from before them and behind them, from their right and their left, and You will not find most of them grateful (7:17).\n\nThe threat was against all of mankind; the answer limits it to 'whoever of them follows you'. Iblis can come from every side, but only the one who follows him goes with him.",
+        whyAr: "﴿قَالَ ٱخۡرُجۡ مِنۡهَا مَذۡءُومٗا مَّدۡحُورٗاۖ لَّمَن تَبِعَكَ مِنۡهُمۡ لَأَمۡلَأَنَّ جَهَنَّمَ مِنكُمۡ أَجۡمَعِينَ﴾.\n\nوهي جوابُ الله على تهديد إبليس في الآية التي قبلها: ﴿ثُمَّ لَأٓتِيَنَّهُم مِّنۢ بَيۡنِ أَيۡدِيهِمۡ وَمِنۡ خَلۡفِهِمۡ وَعَنۡ أَيۡمَٰنِهِمۡ وَعَن شَمَآئِلِهِمۡۖ وَلَا تَجِدُ أَكۡثَرَهُمۡ شَٰكِرِينَ﴾.\n\nفالتهديدُ كان للبشر جميعًا، والجوابُ يحصره في ﴿لَّمَن تَبِعَكَ مِنۡهُمۡ﴾. فإبليسُ قد يأتي من كلّ جهة، لكنّ الذي يذهب معه هو من تبعه فقط.",
+        plain: "It is Allah's answer to Iblis's threat in the verse before: I will come at them from before and behind, from right and left, and You will not find most of them grateful (7:17). The threat was against all mankind; the answer limits it to 'whoever of them follows you'. Iblis can come from every side, but only the one who follows him goes with him.",
+        plainAr: "هي جوابُ الله على تهديد إبليس في الآية التي قبلها (الأعراف ١٧): أن يأتيهم من كلّ الجهات، وألّا يكون أكثرُهم شاكرين. فالتهديدُ كان للبشر جميعًا، والجوابُ يحصره في أتباعه. فإبليسُ قد يأتي من كلّ جهة، لكنّ الذي يذهب معه هو من تبعه فقط.",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:17)",
+            ar: "ثُمَّ لَأٓتِيَنَّهُم مِّنۢ بَيۡنِ أَيۡدِيهِمۡ وَمِنۡ خَلۡفِهِمۡ وَعَنۡ أَيۡمَٰنِهِمۡ وَعَن شَمَآئِلِهِمۡۖ وَلَا تَجِدُ أَكۡثَرَهُمۡ شَٰكِرِينَ",
+            en: "Then I will come to them from before them and from behind them and on their right and on their left, and You will not find most of them grateful [to You].\"",
+            how: "Iblis's threat that this verse answers: I will come at them from before them and behind them, from their right and their left.",
+            howAr: "وتهديدُ إبليس الذي تجيبه هذه الآية: ﴿ثُمَّ لَأٓتِيَنَّهُم مِّنۢ بَيۡنِ أَيۡدِيهِمۡ وَمِنۡ خَلۡفِهِمۡ وَعَنۡ أَيۡمَٰنِهِمۡ وَعَن شَمَآئِلِهِمۡۖ﴾."
+          }
+        ],
+        ref: "Surah Al-A'raf (7:18), read with 7:17",
+        refAr: "سورة الأعراف، الآية ١٨، مع الآية ١٧",
+        strength: "quran"
       }
     ]
   },
@@ -12348,6 +12408,13 @@ const TADABBUR = {
             en: "But as for those in whose hearts is disease, it has [only] increased them in evil [in addition] to their evil. And they will have died while they are disbelievers.",
             how: "The next verse gives the other effect: those with disease in their hearts — it increased them in filth added to their filth.",
             howAr: "والآيةُ التالية تذكر الأثرَ الآخر: ﴿وَأَمَّا ٱلَّذِينَ فِي قُلُوبِهِم مَّرَضٞ فَزَادَتۡهُمۡ رِجۡسًا إِلَىٰ رِجۡسِهِمۡ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:127)",
+            ar: "وَإِذَا مَآ أُنزِلَتۡ سُورَةٞ نَّظَرَ بَعۡضُهُمۡ إِلَىٰ بَعۡضٍ هَلۡ يَرَىٰكُم مِّنۡ أَحَدٖ ثُمَّ ٱنصَرَفُواْۚ صَرَفَ ٱللَّهُ قُلُوبَهُم بِأَنَّهُمۡ قَوۡمٞ لَّا يَفۡقَهُونَ",
+            en: "And whenever a surah is revealed, they look at each other, [saying], \"Does anyone see you?\" and then they dismiss themselves. Allah has dismissed their hearts because they are a people who do not understand.",
+            how: "The hypocrites at the same moment: whenever a surah is sent down, they look at one another, then slip away.",
+            howAr: "والمنافقون في اللحظة نفسها: ﴿وَإِذَا مَآ أُنزِلَتۡ سُورَةٞ نَّظَرَ بَعۡضُهُمۡ إِلَىٰ بَعۡضٍ هَلۡ يَرَىٰكُم مِّنۡ أَحَدٖ ثُمَّ ٱنصَرَفُواْۚ﴾."
           }
         ],
         ref: "Surah At-Tawbah (9:124), read with 9:125 and Al-Baqarah (2:10)",
@@ -12554,6 +12621,33 @@ const TADABBUR = {
         ],
         ref: "Surah At-Tawbah (9:67), read with 9:71",
         refAr: "سورة التوبة، الآية ٦٧، مع الآية ٧١",
+        strength: "quran"
+      },
+      {
+        n: 127,
+        ar: "وَإِذَا مَآ أُنزِلَتۡ سُورَةٞ نَّظَرَ بَعۡضُهُمۡ إِلَىٰ بَعۡضٍ هَلۡ يَرَىٰكُم مِّنۡ أَحَدٖ ثُمَّ ٱنصَرَفُواْۚ صَرَفَ ٱللَّهُ قُلُوبَهُم بِأَنَّهُمۡ قَوۡمٞ لَّا يَفۡقَهُونَ",
+        why: "And whenever a surah is sent down, they look at one another: does anyone see you? Then they slip away. Allah has turned their hearts away, because they are a people who do not understand.\n\nThree verses earlier At-Tawbah shows the believers at the same moment: whenever a surah is sent down, it increases them in faith, and they rejoice (9:124). The same surah reaches two kinds of hearts.\n\nThe verse before asks why the hypocrites do not learn: they are tested once or twice every year, yet they neither repent nor take heed (9:126). They turned away, and their hearts were turned away.",
+        whyAr: "﴿وَإِذَا مَآ أُنزِلَتۡ سُورَةٞ نَّظَرَ بَعۡضُهُمۡ إِلَىٰ بَعۡضٍ هَلۡ يَرَىٰكُم مِّنۡ أَحَدٖ ثُمَّ ٱنصَرَفُواْۚ صَرَفَ ٱللَّهُ قُلُوبَهُم بِأَنَّهُمۡ قَوۡمٞ لَّا يَفۡقَهُونَ﴾.\n\nوقبل ثلاث آيات تُظهر التوبةُ المؤمنين في اللحظة نفسها: ﴿فَأَمَّا ٱلَّذِينَ ءَامَنُواْ فَزَادَتۡهُمۡ إِيمَٰنٗا وَهُمۡ يَسۡتَبۡشِرُونَ﴾. فالسورةُ الواحدة تبلغ نوعين من القلوب.\n\nوالآيةُ التي قبلها تسأل لماذا لا يتعلّم المنافقون: ﴿أَوَلَا يَرَوۡنَ أَنَّهُمۡ يُفۡتَنُونَ فِي كُلِّ عَامٖ مَّرَّةً أَوۡ مَرَّتَيۡنِ ثُمَّ لَا يَتُوبُونَ وَلَا هُمۡ يَذَّكَّرُونَ﴾. انصرفوا، فصُرفت قلوبُهم.",
+        plain: "Three verses earlier At-Tawbah shows the believers at the same moment: a surah sent down increases them in faith, and they rejoice (9:124) — the same surah reaches two kinds of hearts. The verse before asks why the hypocrites do not learn: tested once or twice every year, they neither repent nor take heed (9:126). They turned away, and their hearts were turned away.",
+        plainAr: "قبل ثلاث آيات تُظهر التوبةُ المؤمنين في اللحظة نفسها (التوبة ١٢٤): تزيدهم السورةُ إيمانًا ويفرحون بها. فالسورةُ الواحدة تبلغ نوعين من القلوب. والآيةُ التي قبلها تسأل لماذا لا يتعلّم المنافقون (١٢٦): يُبتلَون في السنة مرّةً وأكثر، ولا يرجعون عن ذنوبهم. انصرفوا، فصُرفت قلوبُهم.",
+        links: [
+          {
+            ref: "Surah At-Tawbah (9:126)",
+            ar: "أَوَلَا يَرَوۡنَ أَنَّهُمۡ يُفۡتَنُونَ فِي كُلِّ عَامٖ مَّرَّةً أَوۡ مَرَّتَيۡنِ ثُمَّ لَا يَتُوبُونَ وَلَا هُمۡ يَذَّكَّرُونَ",
+            en: "Do they not see that they are tried every year once or twice but then they do not repent nor do they remember?",
+            how: "The verse before: they are tested once or twice every year, yet they neither repent nor take heed.",
+            howAr: "والآيةُ التي قبلها: ﴿أَوَلَا يَرَوۡنَ أَنَّهُمۡ يُفۡتَنُونَ فِي كُلِّ عَامٖ مَّرَّةً أَوۡ مَرَّتَيۡنِ ثُمَّ لَا يَتُوبُونَ وَلَا هُمۡ يَذَّكَّرُونَ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:124)",
+            ar: "وَإِذَا مَآ أُنزِلَتۡ سُورَةٞ فَمِنۡهُم مَّن يَقُولُ أَيُّكُمۡ زَادَتۡهُ هَٰذِهِۦٓ إِيمَٰنٗاۚ فَأَمَّا ٱلَّذِينَ ءَامَنُواْ فَزَادَتۡهُمۡ إِيمَٰنٗا وَهُمۡ يَسۡتَبۡشِرُونَ",
+            en: "And whenever a surah is revealed, there are among the hypocrites those who say, \"Which of you has this increased faith?\" As for those who believed, it has increased them in faith, while they are rejoicing.",
+            how: "The believers at the same moment: a surah sent down increases them in faith, and they rejoice.",
+            howAr: "والمؤمنون في اللحظة نفسها: ﴿فَأَمَّا ٱلَّذِينَ ءَامَنُواْ فَزَادَتۡهُمۡ إِيمَٰنٗا وَهُمۡ يَسۡتَبۡشِرُونَ﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:127), read with 9:124 and 9:126",
+        refAr: "سورة التوبة، الآية ١٢٧، مع الآيتين ١٢٤ و١٢٦",
         strength: "quran"
       }
     ]
@@ -17135,6 +17229,26 @@ const TADABBUR = {
         ref: "Surah Saba' (34:3), read with 34:4 and Al-An'am (6:59)",
         refAr: "سورة سبأ، الآية ٣، مع الآية ٤ وسورة الأنعام ٥٩",
         strength: "quran"
+      },
+      {
+        n: 4,
+        ar: "لِّيَجۡزِيَ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِۚ أُوْلَٰٓئِكَ لَهُم مَّغۡفِرَةٞ وَرِزۡقٞ كَرِيمٞ",
+        why: "So that He may reward those who believe and do righteous deeds. For them there is forgiveness and a noble provision.\n\nIt gives the reason for the Hour sworn to in the verse before: the disbelievers say the Hour will not come to us; say: yes, by my Lord, it will surely come to you, from the Knower of the unseen, from whom not an atom's weight escapes (34:3).\n\nThe next verse gives the other half: those who strove against Our signs to defeat them will have a painful punishment (34:5). The Hour is where every deed reaches its reward.",
+        whyAr: "﴿لِّيَجۡزِيَ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِۚ أُوْلَٰٓئِكَ لَهُم مَّغۡفِرَةٞ وَرِزۡقٞ كَرِيمٞ﴾.\n\nوهي تذكر الحكمةَ من الساعة التي أُقسم عليها في الآية التي قبلها: ﴿وَقَالَ ٱلَّذِينَ كَفَرُواْ لَا تَأۡتِينَا ٱلسَّاعَةُۖ قُلۡ بَلَىٰ وَرَبِّي لَتَأۡتِيَنَّكُمۡ عَٰلِمِ ٱلۡغَيۡبِۖ لَا يَعۡزُبُ عَنۡهُ مِثۡقَالُ ذَرَّةٖ﴾.\n\nوالآيةُ التالية تذكر النصفَ الآخر: ﴿وَٱلَّذِينَ سَعَوۡ فِيٓ ءَايَٰتِنَا مُعَٰجِزِينَ أُوْلَٰٓئِكَ لَهُمۡ عَذَابٞ مِّن رِّجۡزٍ أَلِيمٞ﴾. فالساعةُ هي حيث يبلغ كلُّ عملٍ جزاءه.",
+        plain: "It gives the reason for the Hour sworn to in the verse before: the disbelievers say it will not come; say: yes, by my Lord, it will surely come, from the Knower of the unseen, from whom not an atom's weight escapes (34:3). The next verse gives the other half: a painful punishment for those who strove against Allah's signs (34:5). The Hour is where every deed reaches its reward.",
+        plainAr: "تذكر الحكمةَ من الساعة التي أُقسم عليها في الآية التي قبلها (سبأ ٣): أنكرها الكافرون، فأقسم النبيّ ﷺ بربّه أنّها آتية، من عالم الغيب الذي لا يغيب عنه وزنُ ذرّة. والآيةُ التالية تذكر النصفَ الآخر (٥): العذابُ الأليم لمن حارب آياتِ الله يريد إبطالها. فالساعةُ هي حيث يبلغ كلُّ عملٍ جزاءه.",
+        links: [
+          {
+            ref: "Surah Saba (34:3)",
+            ar: "وَقَالَ ٱلَّذِينَ كَفَرُواْ لَا تَأۡتِينَا ٱلسَّاعَةُۖ قُلۡ بَلَىٰ وَرَبِّي لَتَأۡتِيَنَّكُمۡ عَٰلِمِ ٱلۡغَيۡبِۖ لَا يَعۡزُبُ عَنۡهُ مِثۡقَالُ ذَرَّةٖ فِي ٱلسَّمَٰوَٰتِ وَلَا فِي ٱلۡأَرۡضِ وَلَآ أَصۡغَرُ مِن ذَٰلِكَ وَلَآ أَكۡبَرُ إِلَّا فِي كِتَٰبٖ مُّبِينٖ",
+            en: "But those who disbelieve say, \"The Hour will not come to us.\" Say, \"Yes, by my Lord, it will surely come to you. [Allah is] the Knower of the unseen.\" Not absent from Him is an atom's weight within the heavens or within the earth or [what is] smaller than that or greater, except that it is in a clear register -",
+            how: "The Hour sworn to in the verse before: say, yes, by my Lord, it will surely come to you.",
+            howAr: "والساعةُ التي أُقسم عليها في الآية التي قبلها: ﴿قُلۡ بَلَىٰ وَرَبِّي لَتَأۡتِيَنَّكُمۡ﴾."
+          }
+        ],
+        ref: "Surah Saba (34:4), read with 34:3 and 34:5",
+        refAr: "سورة سبأ، الآية ٤، مع الآيتين ٣ و٥",
+        strength: "quran"
       }
     ]
   },
@@ -19714,6 +19828,26 @@ const TADABBUR = {
         ref: "Surah Muhammad (47:30), read with 47:29 and Al-Munafiqun (63:4); the tone of speech: Ibn Kathir",
         refAr: "سورة محمد، الآية ٣٠، مع الآية ٢٩ وسورة المنافقون ٤؛ ولحنُ القول: ابن كثير",
         strength: "tafsir"
+      },
+      {
+        n: 37,
+        ar: "إِن يَسۡـَٔلۡكُمُوهَا فَيُحۡفِكُمۡ تَبۡخَلُواْ وَيُخۡرِجۡ أَضۡغَٰنَكُمۡ",
+        why: "If He were to ask you for it and press you, you would be stingy, and He would bring out your hidden resentments.\n\nIt follows: if you believe and are mindful of Allah, He will give you your rewards and will not ask you for your wealth (47:36). This verse gives the reason the wealth is not demanded: pressed for it, the soul would hold back and its resentment would show.\n\nThe next verse names what is asked: you are invited to spend in the way of Allah, and among you are some who are stingy; and whoever is stingy is stingy only against himself (47:38).",
+        whyAr: "﴿إِن يَسۡـَٔلۡكُمُوهَا فَيُحۡفِكُمۡ تَبۡخَلُواْ وَيُخۡرِجۡ أَضۡغَٰنَكُمۡ﴾.\n\nوتأتي بعد: ﴿وَإِن تُؤۡمِنُواْ وَتَتَّقُواْ يُؤۡتِكُمۡ أُجُورَكُمۡ وَلَا يَسۡـَٔلۡكُمۡ أَمۡوَٰلَكُمۡ﴾. وهذه الآيةُ تذكر سببَ ألّا يُطلب المال: إذا أُلحّ على النفس فيه بخلت، وظهر ما تخفيه من ضيق.\n\nوالآيةُ التالية تسمّي ما يُطلب: ﴿هَٰٓأَنتُمۡ هَٰٓؤُلَآءِ تُدۡعَوۡنَ لِتُنفِقُواْ فِي سَبِيلِ ٱللَّهِ فَمِنكُم مَّن يَبۡخَلُۖ وَمَن يَبۡخَلۡ فَإِنَّمَا يَبۡخَلُ عَن نَّفۡسِهِۦۚ﴾.",
+        plain: "It follows: if you believe and are mindful of Allah, He will give you your rewards and will not ask for your wealth (47:36). This verse gives the reason the wealth is not demanded: pressed for it, the soul would hold back and its resentment would show. The next verse names what is asked: spending in Allah's way — and whoever is stingy is stingy only against himself (47:38).",
+        plainAr: "تأتي بعد وعدٍ بالأجر لمن آمن واتّقى، دون أن يُطلب منه مالُه (محمد ٣٦). وهذه الآيةُ تذكر سببَ ألّا يُطلب المال: إذا أُلحّ على النفس فيه بخلت، وظهر ما تخفيه من ضيق. والآيةُ التالية تسمّي ما يُطلب (٣٨): الإنفاقُ في سبيل الله، ومن بخل فإنّما يبخل على نفسه.",
+        links: [
+          {
+            ref: "Surah Muhammad (47:36)",
+            ar: "إِنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞۚ وَإِن تُؤۡمِنُواْ وَتَتَّقُواْ يُؤۡتِكُمۡ أُجُورَكُمۡ وَلَا يَسۡـَٔلۡكُمۡ أَمۡوَٰلَكُمۡ",
+            en: "[This] worldly life is only amusement and diversion. And if you believe and fear Allah, He will give you your rewards and not ask you for your properties.",
+            how: "The verse before: if you believe and are mindful of Allah, He will give you your rewards and will not ask you for your wealth.",
+            howAr: "والآيةُ التي قبلها: ﴿وَإِن تُؤۡمِنُواْ وَتَتَّقُواْ يُؤۡتِكُمۡ أُجُورَكُمۡ وَلَا يَسۡـَٔلۡكُمۡ أَمۡوَٰلَكُمۡ﴾."
+          }
+        ],
+        ref: "Surah Muhammad (47:37), read with 47:36 and 47:38",
+        refAr: "سورة محمد، الآية ٣٧، مع الآيتين ٣٦ و٣٨",
+        strength: "quran"
       }
     ]
   },
@@ -22637,6 +22771,26 @@ const TADABBUR = {
         ref: "Surah Al-Insan (76:25), read with 76:24-26 and Al-Muzzammil (73:8)",
         refAr: "سورة الإنسان، الآية ٢٥، مع الآيات ٢٤–٢٦ وسورة المزّمّل ٨",
         strength: "quran"
+      },
+      {
+        n: 26,
+        ar: "وَمِنَ ٱلَّيۡلِ فَٱسۡجُدۡ لَهُۥ وَسَبِّحۡهُ لَيۡلٗا طَوِيلًا",
+        why: "And in part of the night prostrate to Him, and glorify Him through a long night.\n\nIt continues the verse before: and remember the name of your Lord morning and evening (76:25). The day is held between remembrance at its two ends, and the night is given to prostration.\n\nThe verse after turns to those who do the opposite: these people love the fleeting life and leave behind them a heavy Day (76:27).",
+        whyAr: "﴿وَمِنَ ٱلَّيۡلِ فَٱسۡجُدۡ لَهُۥ وَسَبِّحۡهُ لَيۡلٗا طَوِيلًا﴾.\n\nوهي تكمل الآيةَ التي قبلها: ﴿وَٱذۡكُرِ ٱسۡمَ رَبِّكَ بُكۡرَةٗ وَأَصِيلٗا﴾. فالنهارُ بين ذِكرين في طرفيه، والليلُ للسجود.\n\nوالآيةُ التي بعدها تذكر من يفعلون العكس: ﴿إِنَّ هَٰٓؤُلَآءِ يُحِبُّونَ ٱلۡعَاجِلَةَ وَيَذَرُونَ وَرَآءَهُمۡ يَوۡمٗا ثَقِيلٗا﴾.",
+        plain: "It continues the verse before: remember the name of your Lord morning and evening (76:25). The day is held between remembrance at its two ends, and the night is given to prostration. The verse after turns to those who do the opposite: these people love the fleeting life and leave behind them a heavy Day (76:27).",
+        plainAr: "تكمل الآيةَ التي قبلها (الإنسان ٢٥): ذِكرُ الله في أوّل النهار وآخره. فالنهارُ بين ذِكرين في طرفيه، والليلُ للسجود. والآيةُ التي بعدها تذكر من يفعلون العكس (٢٧): هؤلاء يحبّون الدنيا الزائلة، ويُهملون يومًا ثقيلًا ينتظرهم.",
+        links: [
+          {
+            ref: "Surah Al-Insan (76:25)",
+            ar: "وَٱذۡكُرِ ٱسۡمَ رَبِّكَ بُكۡرَةٗ وَأَصِيلٗا",
+            en: "And mention the name of your Lord [in prayer] morning and evening",
+            how: "The verse before: and remember the name of your Lord morning and evening.",
+            howAr: "والآيةُ التي قبلها: ﴿وَٱذۡكُرِ ٱسۡمَ رَبِّكَ بُكۡرَةٗ وَأَصِيلٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Insan (76:26), read with 76:25 and 76:27",
+        refAr: "سورة الإنسان، الآية ٢٦، مع الآيتين ٢٥ و٢٧",
+        strength: "quran"
       }
     ]
   },
@@ -23751,6 +23905,26 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Fajr (89:6), read with 89:7-13 and Ar-Rum (30:9)",
         refAr: "سورة الفجر، الآية ٦، مع الآيات ٧–١٣ وسورة الروم ٩",
+        strength: "quran"
+      },
+      {
+        n: 7,
+        ar: "إِرَمَ ذَاتِ ٱلۡعِمَادِ",
+        why: "Iram, of the lofty pillars.\n\nIt continues the question in the verse before: have you not seen how your Lord dealt with 'Ad (89:6)? The next verse describes them: the like of which had never been created in the lands (89:8).\n\nThe surah goes on to Thamud who carved the rocks in the valley and Pharaoh of the stakes (89:9-10), and ends the list: your Lord is ever watchful (89:14). Strength and great buildings did not protect any of them.",
+        whyAr: "﴿إِرَمَ ذَاتِ ٱلۡعِمَادِ﴾.\n\nوهي تكمل السؤالَ في الآية التي قبلها: ﴿أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِعَادٍ﴾. والآيةُ التالية تصفهم: ﴿ٱلَّتِي لَمۡ يُخۡلَقۡ مِثۡلُهَا فِي ٱلۡبِلَٰدِ﴾.\n\nثم تذكر السورةُ ثمودَ الذين نحتوا الصخر في الوادي، وفرعونَ ذا الأوتاد، وتختم القائمة: ﴿إِنَّ رَبَّكَ لَبِٱلۡمِرۡصَادِ﴾. فلم تحمِ القوّةُ والأبنيةُ العظيمة أحدًا منهم.",
+        plain: "It continues the question in the verse before: have you not seen how your Lord dealt with 'Ad (89:6)? The next verse describes them: the like of which had never been created in the lands (89:8). The surah goes on to Thamud who carved the rocks and Pharaoh of the stakes (89:9-10), and ends the list: your Lord is ever watchful (89:14). Strength and great buildings protected none of them.",
+        plainAr: "تكمل السؤالَ في الآية التي قبلها (الفجر ٦) عمّا فعله اللهُ بعاد. والآيةُ التالية تصفهم (٨): لم يُخلق مثلُهم في البلاد. ثم تذكر السورةُ ثمودَ الذين نحتوا الصخر، وفرعونَ ذا الأوتاد (٩–١٠)، وتختم القائمة (١٤): ربُّك يرصد. فلم تحمِ القوّةُ والأبنيةُ العظيمة أحدًا منهم.",
+        links: [
+          {
+            ref: "Surah Al-Fajr (89:6)",
+            ar: "أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِعَادٍ",
+            en: "Have you not considered how your Lord dealt with 'Aad -",
+            how: "The question it continues: have you not seen how your Lord dealt with 'Ad?",
+            howAr: "والسؤالُ الذي تكمله: ﴿أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِعَادٍ﴾."
+          }
+        ],
+        ref: "Surah Al-Fajr (89:7), read with 89:6, 89:8-10 and 89:14",
+        refAr: "سورة الفجر، الآية ٧، مع الآيات ٦ و٨–١٠ و١٤",
         strength: "quran"
       }
     ]
