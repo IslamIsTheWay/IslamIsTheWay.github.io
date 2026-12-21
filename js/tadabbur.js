@@ -3268,6 +3268,26 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:93), read with 2:285; the soaking as love: Ibn Kathir",
         refAr: "سورة البقرة، الآية ٩٣، مع الآية ٢٨٥؛ والإشرابُ بمعنى الحبّ: ابن كثير",
         strength: "tafsir"
+      },
+      {
+        n: 237,
+        ar: "وَإِن طَلَّقۡتُمُوهُنَّ مِن قَبۡلِ أَن تَمَسُّوهُنَّ وَقَدۡ فَرَضۡتُمۡ لَهُنَّ فَرِيضَةٗ فَنِصۡفُ مَا فَرَضۡتُمۡ إِلَّآ أَن يَعۡفُونَ أَوۡ يَعۡفُوَاْ ٱلَّذِي بِيَدِهِۦ عُقۡدَةُ ٱلنِّكَاحِۚ وَأَن تَعۡفُوٓاْ أَقۡرَبُ لِلتَّقۡوَىٰۚ وَلَا تَنسَوُاْ ٱلۡفَضۡلَ بَيۡنَكُمۡۚ إِنَّ ٱللَّهَ بِمَا تَعۡمَلُونَ بَصِيرٌ",
+        why: "And if you divorce them before you have touched them, having already fixed a dowry for them, then half of what you fixed — unless they forgo it, or the one in whose hand is the marriage contract forgoes it. And to forgo is nearer to righteousness. And do not forget graciousness between you. Allah sees what you do.\n\nEven in a divorce before the marriage has begun, the verse asks for more than the bare right: to forgo is nearer to righteousness, and the graciousness between the two must not be forgotten.\n\nAt-Talaq gives the same rule for every divorce: hold them back with kindness or part with them with kindness (65:2).",
+        whyAr: "﴿وَإِن طَلَّقۡتُمُوهُنَّ مِن قَبۡلِ أَن تَمَسُّوهُنَّ وَقَدۡ فَرَضۡتُمۡ لَهُنَّ فَرِيضَةٗ فَنِصۡفُ مَا فَرَضۡتُمۡ إِلَّآ أَن يَعۡفُونَ أَوۡ يَعۡفُوَاْ ٱلَّذِي بِيَدِهِۦ عُقۡدَةُ ٱلنِّكَاحِۚ وَأَن تَعۡفُوٓاْ أَقۡرَبُ لِلتَّقۡوَىٰۚ وَلَا تَنسَوُاْ ٱلۡفَضۡلَ بَيۡنَكُمۡۚ إِنَّ ٱللَّهَ بِمَا تَعۡمَلُونَ بَصِيرٌ﴾.\n\nفحتى في طلاقٍ يقع قبل أن يبدأ الزواج، تطلب الآيةُ أكثرَ من الحقّ المجرّد: ﴿وَأَن تَعۡفُوٓاْ أَقۡرَبُ لِلتَّقۡوَىٰۚ﴾، و﴿وَلَا تَنسَوُاْ ٱلۡفَضۡلَ بَيۡنَكُمۡۚ﴾.\n\nوالطلاقُ تذكر القاعدةَ نفسها لكلّ فراق: ﴿فَأَمۡسِكُوهُنَّ بِمَعۡرُوفٍ أَوۡ فَارِقُوهُنَّ بِمَعۡرُوفٖ﴾.",
+        plain: "Even in a divorce before the marriage has begun, the verse asks for more than the bare right: forgoing is nearer to righteousness, and the graciousness between the two must not be forgotten. At-Talaq gives the same rule for every divorce: hold on with kindness or part with kindness (65:2).",
+        plainAr: "حتى في طلاقٍ يقع قبل أن يبدأ الزواج، تطلب الآيةُ أكثرَ من الحقّ المجرّد: فالعفوُ أقربُ إلى التقوى، والمعروفُ بين الطرفين لا يُنسى. وسورةُ الطلاق تذكر القاعدةَ نفسها لكلّ فراق (الطلاق ٢): إمساكٌ بإحسان أو مفارقةٌ بإحسان.",
+        links: [
+          {
+            ref: "Surah At-Talaq (65:2)",
+            ar: "فَإِذَا بَلَغۡنَ أَجَلَهُنَّ فَأَمۡسِكُوهُنَّ بِمَعۡرُوفٍ أَوۡ فَارِقُوهُنَّ بِمَعۡرُوفٖ وَأَشۡهِدُواْ ذَوَيۡ عَدۡلٖ مِّنكُمۡ وَأَقِيمُواْ ٱلشَّهَٰدَةَ لِلَّهِۚ ذَٰلِكُمۡ يُوعَظُ بِهِۦ مَن كَانَ يُؤۡمِنُ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ وَمَن يَتَّقِ ٱللَّهَ يَجۡعَل لَّهُۥ مَخۡرَجٗا",
+            en: "And when they have [nearly] fulfilled their term, either retain them according to acceptable terms or part with them according to acceptable terms. And bring to witness two just men from among you and establish the testimony for [the acceptance of] Allah. That is instructed to whoever should believe in Allah and the Last day. And whoever fears Allah - He will make for him a way out",
+            how: "At-Talaq gives the same rule for every divorce: hold them back with kindness or part with them with kindness.",
+            howAr: "والطلاقُ تذكر القاعدةَ نفسها: ﴿فَأَمۡسِكُوهُنَّ بِمَعۡرُوفٍ أَوۡ فَارِقُوهُنَّ بِمَعۡرُوفٖ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:237), read with At-Talaq (65:2)",
+        refAr: "سورة البقرة، الآية ٢٣٧، مع سورة الطلاق ٢",
+        strength: "quran"
       }
     ]
   },
@@ -4628,6 +4648,26 @@ const TADABBUR = {
         ref: "Surah Al-Anbiya (21:80), read with 21:79 and Saba' (34:10-11)",
         refAr: "سورة الأنبياء، الآية ٨٠، مع الآية ٧٩ وسورة سبأ ١٠–١١",
         strength: "quran"
+      },
+      {
+        n: 57,
+        ar: "وَتَٱللَّهِ لَأَكِيدَنَّ أَصۡنَٰمَكُم بَعۡدَ أَن تُوَلُّواْ مُدۡبِرِينَ",
+        why: "'And by Allah, I will surely plan against your idols after you have turned your backs and gone.'\n\nIbrahim had already argued with his father and his people over the statues they worshipped. This oath turns the argument into action, and the next verse carries it out: he broke them into pieces, all except their biggest one, so that they might turn back to it (21:58).\n\nLeaving the biggest was itself part of the argument. Asked who had done it, he said: rather, this biggest one of them did it — so ask them, if they can speak (21:63).",
+        whyAr: "﴿وَتَٱللَّهِ لَأَكِيدَنَّ أَصۡنَٰمَكُم بَعۡدَ أَن تُوَلُّواْ مُدۡبِرِينَ﴾.\n\nوقد جادل إبراهيمُ أباه وقومَه قبل ذلك في التماثيل التي يعبدونها. وهذا القسمُ ينقل الجدالَ إلى الفعل، والآيةُ التالية تنفّذه: ﴿فَجَعَلَهُمۡ جُذَٰذًا إِلَّا كَبِيرٗا لَّهُمۡ لَعَلَّهُمۡ إِلَيۡهِ يَرۡجِعُونَ﴾.\n\nوكان تركُ الكبير جزءًا من الحجّة نفسها. فحين سُئل عمّن فعل ذلك قال: ﴿بَلۡ فَعَلَهُۥ كَبِيرُهُمۡ هَٰذَا فَسۡـَٔلُوهُمۡ إِن كَانُواْ يَنطِقُونَ﴾.",
+        plain: "Ibrahim had already argued with his father and his people over their statues. This oath turns the argument into action, and the next verse carries it out: he broke them into pieces, all except the biggest, so they might turn back to it (21:58). Leaving the biggest was part of the argument: asked who did it, he said the biggest one did — ask them, if they can speak (21:63).",
+        plainAr: "جادل إبراهيمُ أباه وقومَه قبل ذلك في تماثيلهم. وهذا القسمُ ينقل الجدالَ إلى الفعل، والآيةُ التالية تنفّذه (الأنبياء ٥٨): حطّمها إلّا كبيرَها، لعلّهم يعودون إليه. وكان تركُ الكبير جزءًا من الحجّة: فحين سُئل قال إنّ كبيرها فعل ذلك، فليسألوها إن كانت تتكلّم (٦٣).",
+        links: [
+          {
+            ref: "Surah Al-Anbiya (21:58)",
+            ar: "فَجَعَلَهُمۡ جُذَٰذًا إِلَّا كَبِيرٗا لَّهُمۡ لَعَلَّهُمۡ إِلَيۡهِ يَرۡجِعُونَ",
+            en: "So he made them into fragments, except a large one among them, that they might return to it [and question].",
+            how: "The next verse carries out the oath: he broke them into pieces, all except their biggest one.",
+            howAr: "والآيةُ التالية تنفّذ القسم: ﴿فَجَعَلَهُمۡ جُذَٰذًا إِلَّا كَبِيرٗا لَّهُمۡ لَعَلَّهُمۡ إِلَيۡهِ يَرۡجِعُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Anbiya (21:57), read with 21:58 and 21:63",
+        refAr: "سورة الأنبياء، الآية ٥٧، مع الآيتين ٥٨ و٦٣",
+        strength: "quran"
       }
     ]
   },
@@ -5435,6 +5475,26 @@ const TADABBUR = {
         ref: "Surah An-Nur (24:11), read with 24:12 and Al-Baqarah (2:216); 'A'ishah's account: Sahih al-Bukhari 4750, 4749",
         refAr: "سورة النور، الآية ١١، مع الآية ١٢ وسورة البقرة ٢١٦؛ ورواية عائشة: صحيح البخاري ٤٧٥٠ و٤٧٤٩",
         strength: "hadith"
+      },
+      {
+        n: 48,
+        ar: "وَإِذَا دُعُوٓاْ إِلَى ٱللَّهِ وَرَسُولِهِۦ لِيَحۡكُمَ بَيۡنَهُمۡ إِذَا فَرِيقٞ مِّنۡهُم مُّعۡرِضُونَ",
+        why: "And when they are called to Allah and His Messenger, so that he may judge between them, at once a party of them turns away.\n\nThe next verse exposes the reason: if the right is on their side, they come to him readily (24:49). They accept the judgement only when it is in their favour.\n\nThree verses later the believers are described in the same situation: when they are called to Allah and His Messenger to judge between them, their only word is: we hear and we obey (24:51).",
+        whyAr: "﴿وَإِذَا دُعُوٓاْ إِلَى ٱللَّهِ وَرَسُولِهِۦ لِيَحۡكُمَ بَيۡنَهُمۡ إِذَا فَرِيقٞ مِّنۡهُم مُّعۡرِضُونَ﴾.\n\nوالآيةُ التالية تكشف السبب: ﴿وَإِن يَكُن لَّهُمُ ٱلۡحَقُّ يَأۡتُوٓاْ إِلَيۡهِ مُذۡعِنِينَ﴾. فهم يقبلون الحكمَ فقط إذا كان في صالحهم.\n\nوبعد ثلاث آيات يوصف المؤمنون في الموقف نفسه: ﴿إِنَّمَا كَانَ قَوۡلَ ٱلۡمُؤۡمِنِينَ إِذَا دُعُوٓاْ إِلَى ٱللَّهِ وَرَسُولِهِۦ لِيَحۡكُمَ بَيۡنَهُمۡ أَن يَقُولُواْ سَمِعۡنَا وَأَطَعۡنَاۚ﴾.",
+        plain: "The next verse exposes the reason: if the right is on their side, they come readily (24:49) — they accept the judgement only when it favours them. Three verses later the believers are described in the same situation: when called to Allah and His Messenger to judge between them, their only word is: we hear and we obey (24:51).",
+        plainAr: "الآيةُ التالية تكشف السبب (النور ٤٩): إن كان الحقُّ لهم جاؤوا طائعين، فهم يقبلون الحكمَ فقط إذا كان في صالحهم. وبعد ثلاث آيات يوصف المؤمنون في الموقف نفسه (٥١): فقولُهم الوحيد، حين يُطلب منهم أن يقبلوا حكمَ الشرع بينهم، السمعُ والطاعة.",
+        links: [
+          {
+            ref: "Surah An-Nur (24:51)",
+            ar: "إِنَّمَا كَانَ قَوۡلَ ٱلۡمُؤۡمِنِينَ إِذَا دُعُوٓاْ إِلَى ٱللَّهِ وَرَسُولِهِۦ لِيَحۡكُمَ بَيۡنَهُمۡ أَن يَقُولُواْ سَمِعۡنَا وَأَطَعۡنَاۚ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+            en: "The only statement of the [true] believers when they are called to Allah and His Messenger to judge between them is that they say, \"We hear and we obey.\" And those are the successful.",
+            how: "Three verses later, the believers in the same situation: we hear and we obey.",
+            howAr: "وبعد ثلاث آيات، المؤمنون في الموقف نفسه: ﴿أَن يَقُولُواْ سَمِعۡنَا وَأَطَعۡنَاۚ﴾."
+          }
+        ],
+        ref: "Surah An-Nur (24:48), read with 24:49 and 24:51",
+        refAr: "سورة النور، الآية ٤٨، مع الآيتين ٤٩ و٥١",
+        strength: "quran"
       }
     ]
   },
@@ -6522,6 +6582,26 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Qasas (28:12), read with 28:7, 28:11 and 28:13",
         refAr: "سورة القصص، الآية ١٢، مع الآيات ٧ و١١ و١٣",
+        strength: "quran"
+      },
+      {
+        n: 27,
+        ar: "قَالَ إِنِّيٓ أُرِيدُ أَنۡ أُنكِحَكَ إِحۡدَى ٱبۡنَتَيَّ هَٰتَيۡنِ عَلَىٰٓ أَن تَأۡجُرَنِي ثَمَٰنِيَ حِجَجٖۖ فَإِنۡ أَتۡمَمۡتَ عَشۡرٗا فَمِنۡ عِندِكَۖ وَمَآ أُرِيدُ أَنۡ أَشُقَّ عَلَيۡكَۚ سَتَجِدُنِيٓ إِن شَآءَ ٱللَّهُ مِنَ ٱلصَّٰلِحِينَ",
+        why: "He said: I wish to marry you to one of these two daughters of mine, on condition that you work for me for eight years; and if you complete ten, that is from you. I do not want to make things hard for you. You will find me, if Allah wills, among the righteous.\n\nIt follows his daughter's advice: hire him; the best one you can hire is the strong, the trustworthy (28:26). The old man of Madyan acted on it at once, and went further than hiring.\n\nThe terms are clear, the extra two years are left to Musa's choice, and the father promises not to be hard on him. Musa answers in the next verse: whichever of the two terms I complete, there is no wrong against me, and Allah is witness over what we say (28:28).",
+        whyAr: "﴿قَالَ إِنِّيٓ أُرِيدُ أَنۡ أُنكِحَكَ إِحۡدَى ٱبۡنَتَيَّ هَٰتَيۡنِ عَلَىٰٓ أَن تَأۡجُرَنِي ثَمَٰنِيَ حِجَجٖۖ فَإِنۡ أَتۡمَمۡتَ عَشۡرٗا فَمِنۡ عِندِكَۖ وَمَآ أُرِيدُ أَنۡ أَشُقَّ عَلَيۡكَۚ سَتَجِدُنِيٓ إِن شَآءَ ٱللَّهُ مِنَ ٱلصَّٰلِحِينَ﴾.\n\nوتأتي بعد نصيحة ابنته: ﴿يَٰٓأَبَتِ ٱسۡتَـٔۡجِرۡهُۖ إِنَّ خَيۡرَ مَنِ ٱسۡتَـٔۡجَرۡتَ ٱلۡقَوِيُّ ٱلۡأَمِينُ﴾. فعمل بها شيخُ مدين في الحال، وزاد على الاستئجار.\n\nفالشروطُ واضحة، والسنتان الزائدتان متروكتان لاختيار موسى، والأبُ يَعِد بألّا يشقّ عليه. ويجيب موسى في الآية التالية: ﴿أَيَّمَا ٱلۡأَجَلَيۡنِ قَضَيۡتُ فَلَا عُدۡوَٰنَ عَلَيَّۖ وَٱللَّهُ عَلَىٰ مَا نَقُولُ وَكِيلٞ﴾.",
+        plain: "It follows his daughter's advice: hire him; the best one you can hire is the strong, the trustworthy (28:26). The old man of Madyan acted on it at once, and went further than hiring. The terms are clear, the extra two years are Musa's choice, and he promises not to be hard on him. Musa answers: whichever term I complete, no wrong against me, and Allah is witness (28:28).",
+        plainAr: "تأتي بعد نصيحة ابنته (القصص ٢٦): أن يستأجره، فخيرُ الأُجَراء القويُّ الأمين. فعمل بها شيخُ مدين في الحال، وزاد على الاستئجار. فالشروطُ واضحة، والسنتان الزائدتان لاختيار موسى، والأبُ يَعِد بألّا يشقّ عليه. ويجيب موسى (٢٨): أيَّ المدّتين أتمّ فلا ظلمَ عليه، واللهُ شاهد.",
+        links: [
+          {
+            ref: "Surah Al-Qasas (28:26)",
+            ar: "قَالَتۡ إِحۡدَىٰهُمَا يَٰٓأَبَتِ ٱسۡتَـٔۡجِرۡهُۖ إِنَّ خَيۡرَ مَنِ ٱسۡتَـٔۡجَرۡتَ ٱلۡقَوِيُّ ٱلۡأَمِينُ",
+            en: "One of the women said, \"O my father, hire him. Indeed, the best one you can hire is the strong and the trustworthy.\"",
+            how: "His daughter's advice before it: hire him; the best one you can hire is the strong, the trustworthy.",
+            howAr: "ونصيحةُ ابنته قبلها: ﴿إِنَّ خَيۡرَ مَنِ ٱسۡتَـٔۡجَرۡتَ ٱلۡقَوِيُّ ٱلۡأَمِينُ﴾."
+          }
+        ],
+        ref: "Surah Al-Qasas (28:27), read with 28:26 and 28:28",
+        refAr: "سورة القصص، الآية ٢٧، مع الآيتين ٢٦ و٢٨",
         strength: "quran"
       }
     ]
@@ -12974,6 +13054,26 @@ const TADABBUR = {
         ref: "Surah Al-Waqi'ah (56:58), read with 56:59-72 and At-Tur (52:35)",
         refAr: "سورة الواقعة، الآية ٥٨، مع الآيات ٥٩–٧٢ وسورة الطور ٣٥",
         strength: "quran"
+      },
+      {
+        n: 59,
+        ar: "ءَأَنتُمۡ تَخۡلُقُونَهُۥٓ أَمۡ نَحۡنُ ٱلۡخَٰلِقُونَ",
+        why: "Is it you who create it, or are We the Creator?\n\nIt answers the verse before: have you considered what you emit (56:58)? It is the first of four such questions in Al-Waqi'ah, each about something people handle every day: the seed they sow — is it you who make it grow, or are We (56:64)? the water they drink — did you send it down from the clouds, or did We (56:69)? the fire they light — did you bring its tree into being, or did We (56:72)?\n\nEvery one ends the same way: man does his small part, and the creating is Allah's.",
+        whyAr: "﴿ءَأَنتُمۡ تَخۡلُقُونَهُۥٓ أَمۡ نَحۡنُ ٱلۡخَٰلِقُونَ﴾.\n\nوهي جوابُ الآية التي قبلها: ﴿أَفَرَءَيۡتُم مَّا تُمۡنُونَ﴾. وهي أوّلُ أربعة أسئلةٍ مثلها في الواقعة، كلٌّ منها عن شيءٍ يتعامل معه الناسُ كلَّ يوم: الزرع ﴿ءَأَنتُمۡ تَزۡرَعُونَهُۥٓ أَمۡ نَحۡنُ ٱلزَّٰرِعُونَ﴾، والماء ﴿ءَأَنتُمۡ أَنزَلۡتُمُوهُ مِنَ ٱلۡمُزۡنِ أَمۡ نَحۡنُ ٱلۡمُنزِلُونَ﴾، والنار ﴿ءَأَنتُمۡ أَنشَأۡتُمۡ شَجَرَتَهَآ أَمۡ نَحۡنُ ٱلۡمُنشِـُٔونَ﴾.\n\nوكلُّها تنتهي إلى المعنى نفسه: الإنسانُ يقوم بجزئه الصغير، والخلقُ لله.",
+        plain: "It answers the verse before: have you considered what you emit (56:58)? It is the first of four such questions in Al-Waqi'ah, each about something handled every day: the seed (56:64), the water (56:69), the fire (56:72) — 'is it you, or is it We?' Every one ends the same way: man does his small part, and the creating is Allah's.",
+        plainAr: "هي جوابُ الآية التي قبلها (الواقعة ٥٨). وهي أوّلُ أربعة أسئلةٍ مثلها في السورة، كلٌّ منها عن شيءٍ يتعامل معه الناسُ كلَّ يوم: الزرع (٦٤)، والماء (٦٩)، والنار (٧٢). وكلُّها تنتهي إلى المعنى نفسه: الإنسانُ يقوم بجزئه الصغير، والخلقُ لله.",
+        links: [
+          {
+            ref: "Surah Al-Waqi'ah (56:58)",
+            ar: "أَفَرَءَيۡتُم مَّا تُمۡنُونَ",
+            en: "Have you seen that which you emit?",
+            how: "The question it answers: have you considered what you emit?",
+            howAr: "والسؤالُ الذي تجيبه: ﴿أَفَرَءَيۡتُم مَّا تُمۡنُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Waqi'ah (56:59), read with 56:58, 56:64, 56:69 and 56:72",
+        refAr: "سورة الواقعة، الآية ٥٩، مع الآيات ٥٨ و٦٤ و٦٩ و٧٢",
+        strength: "quran"
       }
     ]
   },
@@ -15069,6 +15169,26 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Haqqah (69:51), read with 69:40-52 and Al-Waqi'ah (56:95-96)",
         refAr: "سورة الحاقّة، الآية ٥١، مع الآيات ٤٠–٥٢ وسورة الواقعة ٩٥–٩٦",
+        strength: "quran"
+      },
+      {
+        n: 52,
+        ar: "فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ",
+        why: "So glorify the name of your Lord, the Most Great.\n\nIt is the last verse of Al-Haqqah, and it comes straight after: and it is the truth of certainty (69:51).\n\nAl-Waqi'ah ends in exactly the same way: indeed, this is the truth of certainty (56:95), then the same command to glorify the name of your Lord, the Most Great (56:96). Two surahs about the Day close on the same two verses: certainty, then glorification.",
+        whyAr: "﴿فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ﴾.\n\nوهي آخرُ آيةٍ في الحاقّة، وتأتي مباشرةً بعد: ﴿وَإِنَّهُۥ لَحَقُّ ٱلۡيَقِينِ﴾.\n\nوالواقعةُ تُختم بالطريقة نفسها: ﴿إِنَّ هَٰذَا لَهُوَ حَقُّ ٱلۡيَقِينِ﴾، ثم الأمرُ نفسه: ﴿فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ﴾. فسورتان عن يوم القيامة تُختمان بالآيتين نفسيهما: اليقينُ، ثم التسبيح.",
+        plain: "It is the last verse of Al-Haqqah, straight after: and it is the truth of certainty (69:51). Al-Waqi'ah ends in exactly the same way: this is the truth of certainty (56:95), then the same command (56:96). Two surahs about the Day close on the same two verses: certainty, then glorification.",
+        plainAr: "هي آخرُ آيةٍ في الحاقّة، بعد وصف القرآن بأنّه حقُّ اليقين (الحاقة ٥١). والواقعةُ تُختم بالطريقة نفسها (الواقعة ٩٥–٩٦). فسورتان عن يوم القيامة تُختمان بالآيتين نفسيهما: اليقينُ، ثم التسبيح.",
+        links: [
+          {
+            ref: "Surah Al-Haqqah (69:51)",
+            ar: "وَإِنَّهُۥ لَحَقُّ ٱلۡيَقِينِ",
+            en: "And indeed, it is the truth of certainty.",
+            how: "The verse before: and it is the truth of certainty.",
+            howAr: "والآيةُ التي قبلها: ﴿وَإِنَّهُۥ لَحَقُّ ٱلۡيَقِينِ﴾."
+          }
+        ],
+        ref: "Surah Al-Haqqah (69:52), read with 69:51 and Al-Waqi'ah (56:95-96)",
+        refAr: "سورة الحاقة، الآية ٥٢، مع الآية ٥١ وسورة الواقعة ٩٥–٩٦",
         strength: "quran"
       }
     ]
@@ -17295,6 +17415,26 @@ const TADABBUR = {
         ],
         ref: "Surah Ya-Sin (36:40), read with 36:37-39 and Al-Anbiya (21:33)",
         refAr: "سورة يس، الآية ٤٠، مع الآيات ٣٧–٣٩ وسورة الأنبياء ٣٣",
+        strength: "quran"
+      },
+      {
+        n: 39,
+        ar: "وَٱلۡقَمَرَ قَدَّرۡنَٰهُ مَنَازِلَ حَتَّىٰ عَادَ كَٱلۡعُرۡجُونِ ٱلۡقَدِيمِ",
+        why: "And the moon — We have measured out stations for it, until it returns like the old, dried date stalk.\n\nThe moon passes through its stations night after night, growing to full and shrinking again, until it is a thin curved line like an old dry stalk of the date palm.\n\nIt sits between two verses on the same order: the sun runs to its appointed place (36:38), and the sun may not overtake the moon, nor the night outrun the day; each swims in an orbit (36:40).",
+        whyAr: "﴿وَٱلۡقَمَرَ قَدَّرۡنَٰهُ مَنَازِلَ حَتَّىٰ عَادَ كَٱلۡعُرۡجُونِ ٱلۡقَدِيمِ﴾.\n\nفالقمرُ يمرّ بمنازله ليلةً بعد ليلة، يكبر حتى يكتمل ثم يصغر، إلى أن يصير خطًّا رقيقًا منحنيًا كعِذقِ النخل القديم اليابس.\n\nوهي بين آيتين في النظام نفسه: ﴿وَٱلشَّمۡسُ تَجۡرِي لِمُسۡتَقَرّٖ لَّهَاۚ﴾، و﴿لَا ٱلشَّمۡسُ يَنۢبَغِي لَهَآ أَن تُدۡرِكَ ٱلۡقَمَرَ وَلَا ٱلَّيۡلُ سَابِقُ ٱلنَّهَارِۚ وَكُلّٞ فِي فَلَكٖ يَسۡبَحُونَ﴾.",
+        plain: "The moon passes through its stations night after night, growing to full and shrinking again, until it is a thin curved line like an old dry stalk of the date palm. It sits between two verses on the same order: the sun runs to its appointed place (36:38), and the sun may not overtake the moon, nor the night outrun the day; each swims in an orbit (36:40).",
+        plainAr: "القمرُ يمرّ بمنازله ليلةً بعد ليلة، يكبر حتى يكتمل ثم يصغر، إلى أن يصير خطًّا رقيقًا منحنيًا كعِذقِ النخل اليابس. وهي بين آيتين في النظام نفسه: الشمسُ تجري إلى موضعها (يس ٣٨)، ولا تلحق القمر، ولا يسبق الليلُ النهار، وكلٌّ يسبح في مداره (٤٠).",
+        links: [
+          {
+            ref: "Surah Ya-Sin (36:40)",
+            ar: "لَا ٱلشَّمۡسُ يَنۢبَغِي لَهَآ أَن تُدۡرِكَ ٱلۡقَمَرَ وَلَا ٱلَّيۡلُ سَابِقُ ٱلنَّهَارِۚ وَكُلّٞ فِي فَلَكٖ يَسۡبَحُونَ",
+            en: "It is not allowable for the sun to reach the moon, nor does the night overtake the day, but each, in an orbit, is swimming.",
+            how: "The next verse: the sun may not overtake the moon, nor the night outrun the day; each swims in an orbit.",
+            howAr: "والآيةُ التالية: ﴿لَا ٱلشَّمۡسُ يَنۢبَغِي لَهَآ أَن تُدۡرِكَ ٱلۡقَمَرَ وَلَا ٱلَّيۡلُ سَابِقُ ٱلنَّهَارِۚ وَكُلّٞ فِي فَلَكٖ يَسۡبَحُونَ﴾."
+          }
+        ],
+        ref: "Surah Ya-Sin (36:39), read with 36:38 and 36:40",
+        refAr: "سورة يس، الآية ٣٩، مع الآيتين ٣٨ و٤٠",
         strength: "quran"
       }
     ]
@@ -21681,6 +21821,26 @@ const TADABBUR = {
         ],
         ref: "Surah Nuh (71:19), read with 71:14-20 and Al-Baqarah (2:22)",
         refAr: "سورة نوح، الآية ١٩، مع الآيات ١٤–٢٠ وسورة البقرة ٢٢",
+        strength: "quran"
+      },
+      {
+        n: 20,
+        ar: "لِّتَسۡلُكُواْ مِنۡهَا سُبُلٗا فِجَاجٗا",
+        why: "'So that you may travel along its wide roads.'\n\nIt completes the verse before: and Allah has made the earth a wide expanse for you (71:19). Nuh is still speaking to his people, listing the signs around them: the seven heavens, the moon as a light and the sun as a lamp (71:15-16), their own growth from the earth (71:17), and the earth spread out beneath them.\n\nHe calls them to look at what they walk on every day: the wide roads they travel are themselves a gift and a sign.",
+        whyAr: "﴿لِّتَسۡلُكُواْ مِنۡهَا سُبُلٗا فِجَاجٗا﴾.\n\nوهي تُكمل الآيةَ التي قبلها: ﴿وَٱللَّهُ جَعَلَ لَكُمُ ٱلۡأَرۡضَ بِسَاطٗا﴾. فنوحٌ ما زال يخاطب قومَه، ويعدّد الآياتِ من حولهم: السماواتِ السبع، والقمرَ نورًا والشمسَ سراجًا، ونباتَهم من الأرض، والأرضَ مبسوطةً تحتهم.\n\nفهو يدعوهم إلى النظر فيما يمشون عليه كلَّ يوم: فالطرقُ الواسعة التي يسلكونها نعمةٌ وآيةٌ في نفسها.",
+        plain: "It completes the verse before: Allah has made the earth a wide expanse for you (71:19). Nuh is still listing the signs around his people: the seven heavens, the moon and the sun (71:15-16), their own growth from the earth (71:17), and the earth spread beneath them. The wide roads they travel every day are themselves a gift and a sign.",
+        plainAr: "تُكمل الآيةَ التي قبلها (نوح ١٩): جعل اللهُ الأرضَ بساطًا لهم. فنوحٌ ما زال يعدّد الآياتِ من حول قومه: السماواتِ السبع، والقمرَ والشمس (١٥–١٦)، ونباتَهم من الأرض (١٧)، والأرضَ مبسوطةً تحتهم. فالطرقُ الواسعة التي يسلكونها كلَّ يوم نعمةٌ وآيةٌ في نفسها.",
+        links: [
+          {
+            ref: "Surah Nuh (71:19)",
+            ar: "وَٱللَّهُ جَعَلَ لَكُمُ ٱلۡأَرۡضَ بِسَاطٗا",
+            en: "And Allah has made for you the earth an expanse",
+            how: "The verse it completes: and Allah has made the earth a wide expanse for you.",
+            howAr: "والآيةُ التي تُكملها: ﴿وَٱللَّهُ جَعَلَ لَكُمُ ٱلۡأَرۡضَ بِسَاطٗا﴾."
+          }
+        ],
+        ref: "Surah Nuh (71:20), read with 71:15-19",
+        refAr: "سورة نوح، الآية ٢٠، مع الآيات ١٥–١٩",
         strength: "quran"
       }
     ]
