@@ -3248,6 +3248,26 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:192), read with 2:190 and 2:193",
         refAr: "سورة البقرة، الآية ١٩٢، مع الآيتين ١٩٠ و١٩٣",
         strength: "quran"
+      },
+      {
+        n: 93,
+        ar: "وَإِذۡ أَخَذۡنَا مِيثَٰقَكُمۡ وَرَفَعۡنَا فَوۡقَكُمُ ٱلطُّورَ خُذُواْ مَآ ءَاتَيۡنَٰكُم بِقُوَّةٖ وَٱسۡمَعُواْۖ قَالُواْ سَمِعۡنَا وَعَصَيۡنَا وَأُشۡرِبُواْ فِي قُلُوبِهِمُ ٱلۡعِجۡلَ بِكُفۡرِهِمۡۚ قُلۡ بِئۡسَمَا يَأۡمُرُكُم بِهِۦٓ إِيمَٰنُكُمۡ إِن كُنتُم مُّؤۡمِنِينَ",
+        why: "And when We took your covenant and raised the mountain above you: take what We have given you with strength, and listen. They said: we hear and we disobey. And the calf was made to soak into their hearts because of their disbelief.\n\nIbn Kathir explains the soaking as love: the love of the calf entered their hearts as water enters the body. A heart can drink in what it worships until it no longer hears.\n\nThe believers' answer at the end of the same surah is the reverse of theirs: we hear and we obey; Your forgiveness, our Lord (2:285). The same first word, and the opposite second one.",
+        whyAr: "﴿وَإِذۡ أَخَذۡنَا مِيثَٰقَكُمۡ وَرَفَعۡنَا فَوۡقَكُمُ ٱلطُّورَ خُذُواْ مَآ ءَاتَيۡنَٰكُم بِقُوَّةٖ وَٱسۡمَعُواْۖ قَالُواْ سَمِعۡنَا وَعَصَيۡنَا وَأُشۡرِبُواْ فِي قُلُوبِهِمُ ٱلۡعِجۡلَ بِكُفۡرِهِمۡۚ﴾.\n\nويفسّر ابنُ كثير الإشرابَ بالحبّ: دخل حبُّ العجل قلوبَهم كما يدخل الماءُ الجسد. فالقلبُ قد يتشرّب ما يعبده حتى لا يعود يسمع.\n\nوجوابُ المؤمنين في آخر السورة نفسها عكسُ جوابهم: ﴿وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا﴾. الكلمةُ الأولى واحدة، والثانيةُ ضدّها.",
+        plain: "Told to hold the covenant with strength and listen, they said: we hear and we disobey. Ibn Kathir explains 'the calf soaked into their hearts' as its love entering them as water enters the body. The believers' answer at the end of the same surah is the reverse: we hear and we obey (2:285) — the same first word, the opposite second.",
+        plainAr: "أُمروا أن يأخذوا العهد بقوّة ويسمعوا، فقالوا إنّهم سمعوا وعصوا. ويفسّر ابنُ كثير تشرّبَ العجل بدخول حبّه قلوبَهم كما يدخل الماءُ الجسد. وجوابُ المؤمنين في آخر السورة عكسُ ذلك (٢٨٥): الكلمةُ الأولى واحدة، والثانيةُ ضدّها.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:285)",
+            ar: "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ وَٱلۡمُؤۡمِنُونَۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيۡنَ أَحَدٖ مِّن رُّسُلِهِۦۚ وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ",
+            en: "The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers, [saying], \"We make no distinction between any of His messengers.\" And they say, \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination.\"",
+            how: "The believers' answer at the end of the same surah is the reverse: we hear and we obey.",
+            howAr: "وجوابُ المؤمنين في آخر السورة عكسُ ذلك: ﴿وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:93), read with 2:285; the soaking as love: Ibn Kathir",
+        refAr: "سورة البقرة، الآية ٩٣، مع الآية ٢٨٥؛ والإشرابُ بمعنى الحبّ: ابن كثير",
+        strength: "tafsir"
       }
     ]
   },
@@ -3869,6 +3889,13 @@ const TADABBUR = {
             en: "Moses said to him, \"May I follow you on [the condition] that you teach me from what you have been taught of sound judgement?\"",
             how: "Al-Kahf shows a prophet asking to learn: may I follow you, so that you teach me some of what you have been taught?",
             howAr: "والكهفُ تُريك نبيًّا يطلب العلم: ﴿هَلۡ أَتَّبِعُكَ عَلَىٰٓ أَن تُعَلِّمَنِ مِمَّا عُلِّمۡتَ رُشۡدٗا﴾."
+          },
+          {
+            ref: "Surah Ta-Ha (20:113)",
+            ar: "وَكَذَٰلِكَ أَنزَلۡنَٰهُ قُرۡءَانًا عَرَبِيّٗا وَصَرَّفۡنَا فِيهِ مِنَ ٱلۡوَعِيدِ لَعَلَّهُمۡ يَتَّقُونَ أَوۡ يُحۡدِثُ لَهُمۡ ذِكۡرٗا",
+            en: "And thus We have sent it down as an Arabic Qur'an and have diversified therein the warnings that perhaps they will avoid [sin] or it would cause them remembrance.",
+            how: "The verse before: thus We sent it down as an Arabic Quran, and varied in it the warnings.",
+            howAr: "والآيةُ التي قبلها: ﴿وَكَذَٰلِكَ أَنزَلۡنَٰهُ قُرۡءَانًا عَرَبِيّٗا وَصَرَّفۡنَا فِيهِ مِنَ ٱلۡوَعِيدِ﴾."
           }
         ],
         ref: "Surah Ta-Ha (20:114), read with Al-Qiyamah (75:16-17); moving his lips with the revelation: Sahih al-Bukhari 4927, from Ibn Abbas",
@@ -4144,6 +4171,33 @@ const TADABBUR = {
         ],
         ref: "Surah Ta-Ha (20:112), read with 20:111 and An-Nahl (16:97)",
         refAr: "سورة طه، الآية ١١٢، مع الآية ١١١ وسورة النحل ٩٧",
+        strength: "quran"
+      },
+      {
+        n: 113,
+        ar: "وَكَذَٰلِكَ أَنزَلۡنَٰهُ قُرۡءَانًا عَرَبِيّٗا وَصَرَّفۡنَا فِيهِ مِنَ ٱلۡوَعِيدِ لَعَلَّهُمۡ يَتَّقُونَ أَوۡ يُحۡدِثُ لَهُمۡ ذِكۡرٗا",
+        why: "And thus We have sent it down as an Arabic Quran, and varied in it the warnings, that they may be mindful, or that it may bring them a reminder.\n\nIt follows the scenes of the Day of Judgement in Ta-Ha (20:102-112). The warnings are 'varied' — told in more than one way — so that what does not reach one heart one way reaches it another.\n\nThe next verse tells the Prophet ﷺ how to receive this Quran: do not hasten with it before its revelation is completed, and say: my Lord, increase me in knowledge (20:114).",
+        whyAr: "﴿وَكَذَٰلِكَ أَنزَلۡنَٰهُ قُرۡءَانًا عَرَبِيّٗا وَصَرَّفۡنَا فِيهِ مِنَ ٱلۡوَعِيدِ لَعَلَّهُمۡ يَتَّقُونَ أَوۡ يُحۡدِثُ لَهُمۡ ذِكۡرٗا﴾.\n\nوتأتي بعد مشاهد يوم القيامة في طه. فالوعيدُ مصرَّفٌ، أي يُعرض بأكثر من طريقة، حتى يبلغ القلبَ من طريقٍ ما لم يبلغه من طريق.\n\nوالآيةُ التالية تعلّم النبيّ ﷺ كيف يتلقّى هذا القرآن: ﴿وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا﴾.",
+        plain: "It follows Ta-Ha's scenes of the Day of Judgement (20:102-112). The warnings are 'varied' — told in more than one way — so that what does not reach a heart one way reaches it another. The next verse tells the Prophet ﷺ how to receive the Quran: do not hasten, and say: my Lord, increase me in knowledge (20:114).",
+        plainAr: "تأتي بعد مشاهد يوم القيامة في طه (١٠٢–١١٢). فالوعيدُ يُعرض بأكثر من طريقة، حتى يبلغ القلبَ من طريقٍ ما لم يبلغه من طريق. والآيةُ التالية تعلّم النبيّ ﷺ كيف يتلقّى القرآن (١١٤): لا يعجل، ويسأل ربَّه زيادةَ العلم.",
+        links: [
+          {
+            ref: "Surah Ta-Ha (20:112)",
+            ar: "وَمَن يَعۡمَلۡ مِنَ ٱلصَّٰلِحَٰتِ وَهُوَ مُؤۡمِنٞ فَلَا يَخَافُ ظُلۡمٗا وَلَا هَضۡمٗا",
+            en: "But he who does of righteous deeds while he is a believer - he will neither fear injustice nor deprivation.",
+            how: "The verse before ends the scenes of judgement: whoever does righteous deeds as a believer will fear no injustice.",
+            howAr: "والآيةُ التي قبلها تختم مشاهدَ الحساب: ﴿وَمَن يَعۡمَلۡ مِنَ ٱلصَّٰلِحَٰتِ وَهُوَ مُؤۡمِنٞ فَلَا يَخَافُ ظُلۡمٗا﴾."
+          },
+          {
+            ref: "Surah Ta-Ha (20:114)",
+            ar: "فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا",
+            en: "So high [above all] is Allah, the Sovereign, the Truth. And, [O Muhammad], do not hasten with [recitation of] the Qur'an before its revelation is completed to you, and say, \"My Lord, increase me in knowledge.\"",
+            how: "The next verse tells the Prophet ﷺ how to receive it: say, my Lord, increase me in knowledge.",
+            howAr: "والآيةُ التالية تعلّم كيف يُتلقّى: ﴿وَقُل رَّبِّ زِدۡنِي عِلۡمٗا﴾."
+          }
+        ],
+        ref: "Surah Ta-Ha (20:113), read with 20:102-112 and 20:114",
+        refAr: "سورة طه، الآية ١١٣، مع الآيات ١٠٢–١١٢ والآية ١١٤",
         strength: "quran"
       }
     ]
@@ -8017,6 +8071,26 @@ const TADABBUR = {
         ref: "Surah Al 'Imran (3:154), read with 3:153; Abu Talhah's slumber: Sahih al-Bukhari 4068",
         refAr: "سورة آل عمران، الآية ١٥٤، مع الآية ١٥٣؛ ونعاسُ أبي طلحة: صحيح البخاري ٤٠٦٨",
         strength: "hadith"
+      },
+      {
+        n: 69,
+        ar: "وَدَّت طَّآئِفَةٞ مِّنۡ أَهۡلِ ٱلۡكِتَٰبِ لَوۡ يُضِلُّونَكُمۡ وَمَا يُضِلُّونَ إِلَّآ أَنفُسَهُمۡ وَمَا يَشۡعُرُونَ",
+        why: "A party of the People of the Book wish they could lead you astray; but they lead astray none except themselves, and they do not perceive it.\n\nIt follows the verse on who has the best claim to Ibrahim: those who followed him, this Prophet, and those who believe (3:68). The argument was over Ibrahim; the wish behind it was to turn the believers away.\n\nThe verse turns the effort back on those who make it: whoever works to mislead others is the first one misled, and the worst of it is that he does not notice.",
+        whyAr: "﴿وَدَّت طَّآئِفَةٞ مِّنۡ أَهۡلِ ٱلۡكِتَٰبِ لَوۡ يُضِلُّونَكُمۡ وَمَا يُضِلُّونَ إِلَّآ أَنفُسَهُمۡ وَمَا يَشۡعُرُونَ﴾.\n\nوتأتي بعد الآية التي تذكر أحقَّ الناس بإبراهيم: من اتّبعوه، وهذا النبيّ، والمؤمنون. فالجدالُ كان في إبراهيم، والرغبةُ وراءه صرفُ المؤمنين عن دينهم.\n\nوالآيةُ تردّ السعيَ على أصحابه: من يعمل على إضلال غيره فهو أوّلُ الضالّين، وأسوأُ ما في الأمر أنّه لا ينتبه.",
+        plain: "It follows the verse on who has the best claim to Ibrahim (3:68): the argument was over Ibrahim, but the wish behind it was to turn the believers away. The verse turns the effort back on those who make it — whoever works to mislead others is the first one misled, and the worst of it is that he does not notice.",
+        plainAr: "تأتي بعد الآية التي تذكر أحقَّ الناس بإبراهيم (٦٨): فالجدالُ كان في إبراهيم، والرغبةُ وراءه صرفُ المؤمنين. والآيةُ تردّ السعيَ على أصحابه: من يعمل على إضلال غيره فهو أوّلُ الضالّين، وأسوأُ ما فيه أنّه لا ينتبه.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:68)",
+            ar: "إِنَّ أَوۡلَى ٱلنَّاسِ بِإِبۡرَٰهِيمَ لَلَّذِينَ ٱتَّبَعُوهُ وَهَٰذَا ٱلنَّبِيُّ وَٱلَّذِينَ ءَامَنُواْۗ وَٱللَّهُ وَلِيُّ ٱلۡمُؤۡمِنِينَ",
+            en: "Indeed, the most worthy of Abraham among the people are those who followed him [in submission to Allah] and this prophet, and those who believe [in his message]. And Allah is the ally of the believers.",
+            how: "The verse before: the people with the best claim to Ibrahim are those who followed him, this Prophet, and those who believe.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّ أَوۡلَى ٱلنَّاسِ بِإِبۡرَٰهِيمَ لَلَّذِينَ ٱتَّبَعُوهُ وَهَٰذَا ٱلنَّبِيُّ وَٱلَّذِينَ ءَامَنُواْۗ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:69), read with 3:68",
+        refAr: "سورة آل عمران، الآية ٦٩، مع الآية ٦٨",
+        strength: "quran"
       }
     ]
   },
@@ -8734,6 +8808,26 @@ const TADABBUR = {
         ref: "Surah An-Nisa (4:116), read with 4:48, 4:115 and 4:119",
         refAr: "سورة النساء، الآية ١١٦، مع الآيات ٤٨ و١١٥ و١١٩",
         strength: "quran"
+      },
+      {
+        n: 75,
+        ar: "وَمَا لَكُمۡ لَا تُقَٰتِلُونَ فِي سَبِيلِ ٱللَّهِ وَٱلۡمُسۡتَضۡعَفِينَ مِنَ ٱلرِّجَالِ وَٱلنِّسَآءِ وَٱلۡوِلۡدَٰنِ ٱلَّذِينَ يَقُولُونَ رَبَّنَآ أَخۡرِجۡنَا مِنۡ هَٰذِهِ ٱلۡقَرۡيَةِ ٱلظَّالِمِ أَهۡلُهَا وَٱجۡعَل لَّنَا مِن لَّدُنكَ وَلِيّٗا وَٱجۡعَل لَّنَا مِن لَّدُنكَ نَصِيرًا",
+        why: "And what is wrong with you that you do not fight in the way of Allah, and for the oppressed among men, women and children, who say: our Lord, take us out of this town whose people are oppressors, and appoint for us from Yourself a protector, and appoint for us from Yourself a helper?\n\nThese were the Muslims who could not leave Makkah. Ibn Abbas, who was a boy then, said: «كُنْتُ أَنَا وَأُمِّي، مِنَ الْمُسْتَضْعَفِينَ أَنَا مِنَ الْوِلْدَانِ، وَأُمِّي، مِنَ النِّسَاءِ» (al-Bukhari 1357).\n\nTheir prayer asks for two things only Allah can give: a protector and a helper. The next verse gives the answer: those who believe fight in the way of Allah, and the plot of Satan is weak (4:76).",
+        whyAr: "﴿وَمَا لَكُمۡ لَا تُقَٰتِلُونَ فِي سَبِيلِ ٱللَّهِ وَٱلۡمُسۡتَضۡعَفِينَ مِنَ ٱلرِّجَالِ وَٱلنِّسَآءِ وَٱلۡوِلۡدَٰنِ ٱلَّذِينَ يَقُولُونَ رَبَّنَآ أَخۡرِجۡنَا مِنۡ هَٰذِهِ ٱلۡقَرۡيَةِ ٱلظَّالِمِ أَهۡلُهَا وَٱجۡعَل لَّنَا مِن لَّدُنكَ وَلِيّٗا وَٱجۡعَل لَّنَا مِن لَّدُنكَ نَصِيرًا﴾.\n\nهؤلاء هم المسلمون الذين لم يستطيعوا الخروج من مكّة. قال ابنُ عبّاس، وكان صبيًّا يومها: «كُنْتُ أَنَا وَأُمِّي، مِنَ الْمُسْتَضْعَفِينَ أَنَا مِنَ الْوِلْدَانِ، وَأُمِّي، مِنَ النِّسَاءِ» (البخاري ١٣٥٧).\n\nودعاؤهم يطلب أمرين لا يعطيهما إلّا الله: وليًّا ونصيرًا. والآيةُ التالية تذكر الجواب: ﴿ٱلَّذِينَ ءَامَنُواْ يُقَٰتِلُونَ فِي سَبِيلِ ٱللَّهِۖ﴾، ثم: ﴿إِنَّ كَيۡدَ ٱلشَّيۡطَٰنِ كَانَ ضَعِيفًا﴾.",
+        plain: "These were the Muslims who could not leave Makkah. Ibn Abbas, a boy then, said: 'My mother and I were among the oppressed — I among the children, and my mother among the women' (al-Bukhari 1357). Their prayer asks for what only Allah gives: a protector and a helper. The next verse answers: the believers fight, and Satan's plot is weak (4:76).",
+        plainAr: "هؤلاء هم المسلمون الذين لم يستطيعوا الخروج من مكّة. قال ابنُ عبّاس، وكان صبيًّا، إنّه وأمّه كانا من المستضعفين (البخاري ١٣٥٧). ودعاؤهم يطلب ما لا يعطيه إلّا الله: وليًّا ونصيرًا. والآيةُ التالية تجيب (٧٦): المؤمنون يقاتلون، وكيدُ الشيطان ضعيف.",
+        links: [
+          {
+            ref: "Surah An-Nisa (4:76)",
+            ar: "ٱلَّذِينَ ءَامَنُواْ يُقَٰتِلُونَ فِي سَبِيلِ ٱللَّهِۖ وَٱلَّذِينَ كَفَرُواْ يُقَٰتِلُونَ فِي سَبِيلِ ٱلطَّٰغُوتِ فَقَٰتِلُوٓاْ أَوۡلِيَآءَ ٱلشَّيۡطَٰنِۖ إِنَّ كَيۡدَ ٱلشَّيۡطَٰنِ كَانَ ضَعِيفًا",
+            en: "Those who believe fight in the cause of Allah, and those who disbelieve fight in the cause of Taghut. So fight against the allies of Satan. Indeed, the plot of Satan has ever been weak.",
+            how: "The next verse answers their prayer: those who believe fight in the way of Allah, and the plot of Satan is weak.",
+            howAr: "والآيةُ التالية تجيب دعاءهم: ﴿إِنَّ كَيۡدَ ٱلشَّيۡطَٰنِ كَانَ ضَعِيفًا﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:75), read with 4:76; Ibn Abbas and his mother: Sahih al-Bukhari 1357",
+        refAr: "سورة النساء، الآية ٧٥، مع الآية ٧٦؛ وابنُ عبّاس وأمّه: صحيح البخاري ١٣٥٧",
+        strength: "hadith"
       }
     ]
   },
@@ -9827,6 +9921,26 @@ const TADABBUR = {
         ref: "Surah Al-An'am (6:124), read with Az-Zukhruf (43:31-32)",
         refAr: "سورة الأنعام، الآية ١٢٤، مع سورة الزخرف ٣١–٣٢",
         strength: "quran"
+      },
+      {
+        n: 110,
+        ar: "وَنُقَلِّبُ أَفۡـِٔدَتَهُمۡ وَأَبۡصَٰرَهُمۡ كَمَا لَمۡ يُؤۡمِنُواْ بِهِۦٓ أَوَّلَ مَرَّةٖ وَنَذَرُهُمۡ فِي طُغۡيَٰنِهِمۡ يَعۡمَهُونَ",
+        why: "And We will turn their hearts and their eyes away, just as they did not believe in it the first time, and leave them wandering blindly in their transgression.\n\nThe verse before gives the setting: they swore by Allah that if a sign came to them they would surely believe (6:109). The answer: a sign does not open a heart that has already refused.\n\nThe turning is the result of their first refusal, not its cause: 'just as they did not believe the first time'. Al-Anfal warns of the same thing: know that Allah comes between a person and his heart (8:24).",
+        whyAr: "﴿وَنُقَلِّبُ أَفۡـِٔدَتَهُمۡ وَأَبۡصَٰرَهُمۡ كَمَا لَمۡ يُؤۡمِنُواْ بِهِۦٓ أَوَّلَ مَرَّةٖ وَنَذَرُهُمۡ فِي طُغۡيَٰنِهِمۡ يَعۡمَهُونَ﴾.\n\nوالآيةُ التي قبلها تذكر السياق: حلفوا أنّهم سيؤمنون لو رأوا آية. والجواب: الآيةُ لا تفتح قلبًا رفض من قبل.\n\nفالتقليبُ نتيجةُ رفضهم الأوّل، لا سببُه، ولهذا قال: ﴿كَمَا لَمۡ يُؤۡمِنُواْ بِهِۦٓ أَوَّلَ مَرَّةٖ﴾. والأنفالُ تحذّر من الأمر نفسه: ﴿وَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ يَحُولُ بَيۡنَ ٱلۡمَرۡءِ وَقَلۡبِهِۦ﴾.",
+        plain: "They swore that if a sign came they would believe (6:109). The answer: a sign does not open a heart that has already refused. The turning is the result of the first refusal, not its cause — 'just as they did not believe the first time'. Al-Anfal warns of the same: Allah comes between a person and his heart (8:24).",
+        plainAr: "أقسموا أنّهم سيؤمنون إن جاءتهم آية (١٠٩). والجواب: الآيةُ لا تفتح قلبًا رفض من قبل. فالتقليبُ نتيجةُ الرفض الأوّل، لا سببُه. والأنفالُ تحذّر من الأمر نفسه (الأنفال ٢٤): قلبُ الإنسان بيد الله.",
+        links: [
+          {
+            ref: "Surah Al-Anfal (8:24)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱسۡتَجِيبُواْ لِلَّهِ وَلِلرَّسُولِ إِذَا دَعَاكُمۡ لِمَا يُحۡيِيكُمۡۖ وَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ يَحُولُ بَيۡنَ ٱلۡمَرۡءِ وَقَلۡبِهِۦ وَأَنَّهُۥٓ إِلَيۡهِ تُحۡشَرُونَ",
+            en: "O you who have believed, respond to Allah and to the Messenger when he calls you to that which gives you life. And know that Allah intervenes between a man and his heart and that to Him you will be gathered.",
+            how: "Al-Anfal warns of the same: know that Allah comes between a person and his heart.",
+            howAr: "والأنفالُ تحذّر من الأمر نفسه: ﴿وَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ يَحُولُ بَيۡنَ ٱلۡمَرۡءِ وَقَلۡبِهِۦ﴾."
+          }
+        ],
+        ref: "Surah Al-An'am (6:110), read with 6:109 and Al-Anfal (8:24)",
+        refAr: "سورة الأنعام، الآية ١١٠، مع الآية ١٠٩ وسورة الأنفال ٢٤",
+        strength: "quran"
       }
     ]
   },
@@ -10837,6 +10951,26 @@ const TADABBUR = {
         ],
         ref: "Surah Al-A'raf (7:203), read with 7:202 and 7:204",
         refAr: "سورة الأعراف، الآية ٢٠٣، مع الآيتين ٢٠٢ و٢٠٤",
+        strength: "quran"
+      },
+      {
+        n: 175,
+        ar: "وَٱتۡلُ عَلَيۡهِمۡ نَبَأَ ٱلَّذِيٓ ءَاتَيۡنَٰهُ ءَايَٰتِنَا فَٱنسَلَخَ مِنۡهَا فَأَتۡبَعَهُ ٱلشَّيۡطَٰنُ فَكَانَ مِنَ ٱلۡغَاوِينَ",
+        why: "And recite to them the news of the one to whom We gave Our signs, but he slipped out of them; so Satan followed him, and he became of those who went astray.\n\nThe commentators differ on who he was, and the Quran leaves him unnamed: the lesson is in the description. He was given the signs and 'slipped out of them' — the word for skin peeled away from what it covered.\n\nThe next verse gives his likeness: a dog that pants whether you chase it or leave it (7:176). Al-Jumu'ah gives the other likeness for knowledge carried and not lived: a donkey carrying books (62:5).",
+        whyAr: "﴿وَٱتۡلُ عَلَيۡهِمۡ نَبَأَ ٱلَّذِيٓ ءَاتَيۡنَٰهُ ءَايَٰتِنَا فَٱنسَلَخَ مِنۡهَا فَأَتۡبَعَهُ ٱلشَّيۡطَٰنُ فَكَانَ مِنَ ٱلۡغَاوِينَ﴾.\n\nواختلف المفسّرون في من هو، والقرآنُ لم يسمّه، فالعبرةُ في الوصف. أُعطي الآياتِ ثم انسلخ منها، والانسلاخُ نزعُ الجلد عمّا يغطّيه.\n\nوالآيةُ التالية تضرب له مثلًا: ﴿فَمَثَلُهُۥ كَمَثَلِ ٱلۡكَلۡبِ إِن تَحۡمِلۡ عَلَيۡهِ يَلۡهَثۡ أَوۡ تَتۡرُكۡهُ يَلۡهَثۚ﴾. والجمعةُ تضرب المثلَ الآخر لعلمٍ يُحمل ولا يُعمل به: ﴿كَمَثَلِ ٱلۡحِمَارِ يَحۡمِلُ أَسۡفَارَۢاۚ﴾.",
+        plain: "The commentators differ on who he was, and the Quran leaves him unnamed: the lesson is in the description. He was given the signs and slipped out of them — the word for skin peeled away. His likeness is a dog that pants either way (7:176); Al-Jumu'ah gives the other likeness for knowledge not lived: a donkey carrying books (62:5).",
+        plainAr: "اختلف المفسّرون في من هو، والقرآنُ لم يسمّه، فالعبرةُ في الوصف: أُعطي الآياتِ ثم انسلخ منها كما يُنزع الجلد. ومثلُه كلبٌ يلهث في الحالين (١٧٦)، والجمعةُ تضرب المثلَ الآخر لعلمٍ لا يُعمل به: حمارٌ يحمل الكتب (الجمعة ٥).",
+        links: [
+          {
+            ref: "Surah Al-Jumu'ah (62:5)",
+            ar: "مَثَلُ ٱلَّذِينَ حُمِّلُواْ ٱلتَّوۡرَىٰةَ ثُمَّ لَمۡ يَحۡمِلُوهَا كَمَثَلِ ٱلۡحِمَارِ يَحۡمِلُ أَسۡفَارَۢاۚ بِئۡسَ مَثَلُ ٱلۡقَوۡمِ ٱلَّذِينَ كَذَّبُواْ بِـَٔايَٰتِ ٱللَّهِۚ وَٱللَّهُ لَا يَهۡدِي ٱلۡقَوۡمَ ٱلظَّٰلِمِينَ",
+            en: "The example of those who were entrusted with the Torah and then did not take it on is like that of a donkey who carries volumes [of books]. Wretched is the example of the people who deny the signs of Allah. And Allah does not guide the wrongdoing people.",
+            how: "Al-Jumu'ah gives the other likeness for knowledge carried and not lived: a donkey carrying books.",
+            howAr: "والجمعةُ تضرب المثلَ الآخر لعلمٍ لا يُعمل به: ﴿كَمَثَلِ ٱلۡحِمَارِ يَحۡمِلُ أَسۡفَارَۢاۚ﴾."
+          }
+        ],
+        ref: "Surah Al-A'raf (7:175), read with 7:176 and Al-Jumu'ah (62:5)",
+        refAr: "سورة الأعراف، الآية ١٧٥، مع الآية ١٧٦ وسورة الجمعة ٥",
         strength: "quran"
       }
     ]
@@ -12091,6 +12225,26 @@ const TADABBUR = {
         ],
         ref: "Surah At-Tawbah (9:42), read with 9:41",
         refAr: "سورة التوبة، الآية ٤٢، مع الآية ٤١",
+        strength: "quran"
+      },
+      {
+        n: 67,
+        ar: "ٱلۡمُنَٰفِقُونَ وَٱلۡمُنَٰفِقَٰتُ بَعۡضُهُم مِّنۢ بَعۡضٖۚ يَأۡمُرُونَ بِٱلۡمُنكَرِ وَيَنۡهَوۡنَ عَنِ ٱلۡمَعۡرُوفِ وَيَقۡبِضُونَ أَيۡدِيَهُمۡۚ نَسُواْ ٱللَّهَ فَنَسِيَهُمۡۚ إِنَّ ٱلۡمُنَٰفِقِينَ هُمُ ٱلۡفَٰسِقُونَ",
+        why: "The hypocrite men and women are of one another: they enjoin what is wrong, forbid what is right, and close their hands. They forgot Allah, so He forgot them. Indeed, the hypocrites are the defiantly disobedient.\n\nFour verses later At-Tawbah describes the believers in the same shape, point for point: the believing men and women are allies of one another; they enjoin what is right, forbid what is wrong, establish prayer and give zakah (9:71).\n\nThe hypocrites are only 'of one another' — alike; the believers are 'allies' — they stand by each other. Closed hands against zakah given; forgetting Allah against prayer established.",
+        whyAr: "﴿ٱلۡمُنَٰفِقُونَ وَٱلۡمُنَٰفِقَٰتُ بَعۡضُهُم مِّنۢ بَعۡضٖۚ يَأۡمُرُونَ بِٱلۡمُنكَرِ وَيَنۡهَوۡنَ عَنِ ٱلۡمَعۡرُوفِ وَيَقۡبِضُونَ أَيۡدِيَهُمۡۚ نَسُواْ ٱللَّهَ فَنَسِيَهُمۡۚ إِنَّ ٱلۡمُنَٰفِقِينَ هُمُ ٱلۡفَٰسِقُونَ﴾.\n\nوبعد أربع آيات تصف التوبةُ المؤمنين على الصورة نفسها، نقطةً نقطة: ﴿وَٱلۡمُؤۡمِنُونَ وَٱلۡمُؤۡمِنَٰتُ بَعۡضُهُمۡ أَوۡلِيَآءُ بَعۡضٖۚ يَأۡمُرُونَ بِٱلۡمَعۡرُوفِ وَيَنۡهَوۡنَ عَنِ ٱلۡمُنكَرِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤۡتُونَ ٱلزَّكَوٰةَ﴾.\n\nفالمنافقون متشابهون فقط، أمّا المؤمنون فأولياء يقف بعضُهم مع بعض. والأيدي المقبوضة تقابلها الزكاةُ المؤدّاة، ونسيانُ الله تقابله الصلاةُ المقامة.",
+        plain: "Four verses later At-Tawbah describes the believers point for point (9:71). The hypocrites are only 'of one another' — alike; the believers are 'allies' who stand by each other. The hypocrites enjoin wrong, the believers right; closed hands against zakah given; forgetting Allah against prayer established.",
+        plainAr: "بعد أربع آيات تصف التوبةُ المؤمنين نقطةً نقطة (٧١). فالمنافقون متشابهون فقط، والمؤمنون أولياء يقف بعضُهم مع بعض. أولئك يأمرون بالمنكر، وهؤلاء بالمعروف. والأيدي المقبوضة تقابلها الزكاة، ونسيانُ الله تقابله الصلاة.",
+        links: [
+          {
+            ref: "Surah At-Tawbah (9:71)",
+            ar: "وَٱلۡمُؤۡمِنُونَ وَٱلۡمُؤۡمِنَٰتُ بَعۡضُهُمۡ أَوۡلِيَآءُ بَعۡضٖۚ يَأۡمُرُونَ بِٱلۡمَعۡرُوفِ وَيَنۡهَوۡنَ عَنِ ٱلۡمُنكَرِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤۡتُونَ ٱلزَّكَوٰةَ وَيُطِيعُونَ ٱللَّهَ وَرَسُولَهُۥٓۚ أُوْلَٰٓئِكَ سَيَرۡحَمُهُمُ ٱللَّهُۗ إِنَّ ٱللَّهَ عَزِيزٌ حَكِيمٞ",
+            en: "The believing men and believing women are allies of one another. They enjoin what is right and forbid what is wrong and establish prayer and give zakah and obey Allah and His Messenger. Those - Allah will have mercy upon them. Indeed, Allah is Exalted in Might and Wise.",
+            how: "Four verses later, the believers in the same shape: the believing men and women are allies of one another.",
+            howAr: "وبعد أربع آيات، المؤمنون على الصورة نفسها: ﴿وَٱلۡمُؤۡمِنُونَ وَٱلۡمُؤۡمِنَٰتُ بَعۡضُهُمۡ أَوۡلِيَآءُ بَعۡضٖۚ﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:67), read with 9:71",
+        refAr: "سورة التوبة، الآية ٦٧، مع الآية ٧١",
         strength: "quran"
       }
     ]
@@ -20584,6 +20738,26 @@ const TADABBUR = {
         ],
         ref: "Surah An-Nahl (16:62), read with 16:57-61",
         refAr: "سورة النحل، الآية ٦٢، مع الآيات ٥٧–٦١",
+        strength: "quran"
+      },
+      {
+        n: 58,
+        ar: "وَإِذَا بُشِّرَ أَحَدُهُم بِٱلۡأُنثَىٰ ظَلَّ وَجۡهُهُۥ مُسۡوَدّٗا وَهُوَ كَظِيمٞ",
+        why: "And when one of them is given good news of a female, his face stays darkened, and he suppresses his grief. The next verse goes on: he hides from people because of the 'bad' news, wondering whether to keep her in humiliation or bury her in the dust (16:59).\n\nThe Quran calls the birth of a daughter 'good news' — the same word it uses for the news of a son to Ibrahim and Zakariyya. The man's darkened face is the verse's judgement on him, not on her.\n\nAnd it ends: evil is what they decide (16:59). At-Takwir gives the reckoning: when the girl buried alive is asked, for what sin was she killed (81:8-9).",
+        whyAr: "﴿وَإِذَا بُشِّرَ أَحَدُهُم بِٱلۡأُنثَىٰ ظَلَّ وَجۡهُهُۥ مُسۡوَدّٗا وَهُوَ كَظِيمٞ﴾. والآيةُ التالية تُكمل: ﴿يَتَوَٰرَىٰ مِنَ ٱلۡقَوۡمِ مِن سُوٓءِ مَا بُشِّرَ بِهِۦٓۚ أَيُمۡسِكُهُۥ عَلَىٰ هُونٍ أَمۡ يَدُسُّهُۥ فِي ٱلتُّرَابِۗ﴾.\n\nفالقرآنُ يسمّي ولادةَ البنت بشارة، وهي الكلمةُ التي استعملها لبشارة إبراهيم وزكريّا بالولد. فاسودادُ وجه الرجل حكمٌ عليه هو، لا عليها.\n\nوتُختم الآيةُ التالية بذمّ حكمهم. والتكويرُ تذكر الحساب: ﴿وَإِذَا ٱلۡمَوۡءُۥدَةُ سُئِلَتۡ﴾، ﴿بِأَيِّ ذَنۢبٖ قُتِلَتۡ﴾.",
+        plain: "The Quran calls a daughter's birth 'good news' — the word it uses for the news of a son to Ibrahim and Zakariyya. The man's darkened face, and his thought of burying her (16:59), are the verse's judgement on him, not on her. At-Takwir gives the reckoning: the buried girl will be asked for what sin she was killed (81:8-9).",
+        plainAr: "يسمّي القرآنُ ولادةَ البنت بشارة، وهي الكلمةُ التي استعملها لبشارة إبراهيم وزكريّا بالولد. فاسودادُ وجه الرجل، وتفكيرُه في دفنها (النحل ٥٩)، حكمٌ عليه هو لا عليها. والتكويرُ تذكر الحساب (التكوير ٨–٩): تُسأل المدفونةُ عن ذنبها.",
+        links: [
+          {
+            ref: "Surah An-Nahl (16:62)",
+            ar: "وَيَجۡعَلُونَ لِلَّهِ مَا يَكۡرَهُونَۚ وَتَصِفُ أَلۡسِنَتُهُمُ ٱلۡكَذِبَ أَنَّ لَهُمُ ٱلۡحُسۡنَىٰۚ لَا جَرَمَ أَنَّ لَهُمُ ٱلنَّارَ وَأَنَّهُم مُّفۡرَطُونَ",
+            en: "And they attribute to Allah that which they dislike, and their tongues assert the lie that they will have the best [from Him]. Assuredly, they will have the Fire, and they will be [therein] neglected.",
+            how: "A few verses later: they attribute to Allah what they themselves dislike.",
+            howAr: "وبعد آياتٍ قليلة: ﴿وَيَجۡعَلُونَ لِلَّهِ مَا يَكۡرَهُونَۚ﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:58), read with 16:59 and At-Takwir (81:8-9)",
+        refAr: "سورة النحل، الآية ٥٨، مع الآية ٥٩ وسورة التكوير ٨–٩",
         strength: "quran"
       }
     ]

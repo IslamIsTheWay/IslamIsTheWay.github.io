@@ -8353,6 +8353,11 @@ the home count 578 → 666, runs counted in full):**
     plain too (surah name or digits). The home-count Arabic in i18n.js had
     grown past paritycheck's length limit: 'ذي الأربع والستمائة صفحة' became
     'ذي الـ٦٠٤ صفحات' to make room.
+46. 2:93, 3:69, 4:75, 6:110, 7:175, 9:67, 16:58, 20:113 (all already
+    pointed at; Monday fill 21 December 2026, local evening; al-Bukhari
+    1357 — Ibn Abbas and his mother among the oppressed. Return link added
+    in 20:114). Home 946. tad_newlib.fix_arabic_count now accepts
+    'صفحات' as well as 'صفحة' (set 45's shorter Arabic broke it).
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

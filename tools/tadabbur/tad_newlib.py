@@ -107,8 +107,10 @@ def fix_arabic_count(b=None, n=None, idx=None, a=None, i18=None):
     i18 = i18 or os.path.join(REPO, "js", "i18n.js")
     b = b if b is not None else io.open(i18, encoding="utf-8").read()
     n = n or count_verses()
-    oa = re.search(r"صفحة، و(.+?) — في كلّ سورةٍ", b).group(1)
-    b = b.replace("صفحة، و%s — في كلّ سورةٍ" % oa, "صفحة، و%s — في كلّ سورةٍ" % ar_phrase(n))
+    # "ذي الـ٦٠٤ صفحات" since set 45 (shorter, for paritycheck's length limit)
+    m = re.search(r"(صفحة|صفحات)، و(.+?) — في كلّ سورةٍ", b)
+    w, oa = m.group(1), m.group(2)
+    b = b.replace("%s، و%s — في كلّ سورةٍ" % (w, oa), "%s، و%s — في كلّ سورةٍ" % (w, ar_phrase(n)))
     if idx and a is not None:
         io.open(idx, "w", encoding="utf-8", newline="").write(a)
     io.open(i18, "w", encoding="utf-8", newline="").write(b)
