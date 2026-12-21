@@ -5739,6 +5739,13 @@ const TADABBUR = {
             en: "And warn, [O Muhammad], your closest kindred.",
             how: "The verse before is the other command: warn your nearest kin.",
             howAr: "والآيةُ التي قبلها هي الأمرُ الآخر: ﴿وَأَنذِرۡ عَشِيرَتَكَ ٱلۡأَقۡرَبِينَ﴾."
+          },
+          {
+            ref: "Surah Ash-Shu'ara (26:216)",
+            ar: "فَإِنۡ عَصَوۡكَ فَقُلۡ إِنِّي بَرِيٓءٞ مِّمَّا تَعۡمَلُونَ",
+            en: "And if they disobey you, then say, \"Indeed, I am disassociated from what you are doing.\"",
+            how: "Then: if they disobey you, say: I am free of what you do.",
+            howAr: "ثم: ﴿فَإِنۡ عَصَوۡكَ فَقُلۡ إِنِّي بَرِيٓءٞ مِّمَّا تَعۡمَلُونَ﴾."
           }
         ],
         ref: "Surah Ash-Shu'ara' (26:215), read with 26:214 and Al-Isra' (17:24); the warning to his family: Sahih al-Bukhari 4771, from Abu Hurayrah",
@@ -5771,6 +5778,33 @@ const TADABBUR = {
         ref: "Surah Ash-Shu'ara (26:214), read with 26:215; the call to his kin: Sahih al-Bukhari 4771, from Abu Hurayrah",
         refAr: "سورة الشعراء، الآية ٢١٤، مع الآية ٢١٥؛ ونداؤه لأقاربه: صحيح البخاري ٤٧٧١، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 216,
+        ar: "فَإِنۡ عَصَوۡكَ فَقُلۡ إِنِّي بَرِيٓءٞ مِّمَّا تَعۡمَلُونَ",
+        why: "And if they disobey you, say: I am free of what you do.\n\nIt follows the command to warn the nearest kin (26:214) and to lower the wing to the believers who follow (26:215). Warning comes first, gentleness to those who follow, and to those who refuse a clear statement.\n\nThe verse names what he is free of: what they do. The next verse gives the Prophet ﷺ his support: rely on the Mighty, the Merciful (26:217).",
+        whyAr: "﴿فَإِنۡ عَصَوۡكَ فَقُلۡ إِنِّي بَرِيٓءٞ مِّمَّا تَعۡمَلُونَ﴾.\n\nوتأتي بعد الأمر بإنذار الأقربين: ﴿وَأَنذِرۡ عَشِيرَتَكَ ٱلۡأَقۡرَبِينَ﴾، ثم: ﴿وَٱخۡفِضۡ جَنَاحَكَ لِمَنِ ٱتَّبَعَكَ مِنَ ٱلۡمُؤۡمِنِينَ﴾. فالإنذارُ أوّلًا، واللينُ لمن تبع، ولمن رفض بيانٌ واضح.\n\nوالآيةُ تسمّي ما يتبرّأ منه: عملَهم. والآيةُ التالية تعطي النبيَّ ﷺ سندَه: ﴿وَتَوَكَّلۡ عَلَى ٱلۡعَزِيزِ ٱلرَّحِيمِ﴾.",
+        plain: "It follows the command to warn the nearest kin (26:214) and to lower the wing to the believers who follow (26:215): warning first, gentleness to those who follow, and to those who refuse a clear statement. The verse names what he is free of: what they do. The next verse gives him his support: rely on the Mighty, the Merciful (26:217).",
+        plainAr: "تأتي بعد الأمر بإنذار الأقربين (الشعراء ٢١٤) وبخفض الجناح لمن تبعه من أهل الإيمان (٢١٥): الإنذارُ أوّلًا، واللينُ لمن تبع، ولمن رفض بيانٌ واضح. والآيةُ تسمّي ما يتبرّأ منه: عملَهم. والآيةُ التالية تعطيه سندَه (٢١٧): أن يتوكّل على ربّه، العزيزِ الرحيم.",
+        links: [
+          {
+            ref: "Surah Ash-Shu'ara (26:214)",
+            ar: "وَأَنذِرۡ عَشِيرَتَكَ ٱلۡأَقۡرَبِينَ",
+            en: "And warn, [O Muhammad], your closest kindred.",
+            how: "It follows the command to warn the nearest kin.",
+            howAr: "وتأتي بعد الأمر بالإنذار: ﴿وَأَنذِرۡ عَشِيرَتَكَ ٱلۡأَقۡرَبِينَ﴾."
+          },
+          {
+            ref: "Surah Ash-Shu'ara (26:215)",
+            ar: "وَٱخۡفِضۡ جَنَاحَكَ لِمَنِ ٱتَّبَعَكَ مِنَ ٱلۡمُؤۡمِنِينَ",
+            en: "And lower your wing to those who follow you of the believers.",
+            how: "And the command to lower the wing to the believers who follow.",
+            howAr: "والأمرِ باللين: ﴿وَٱخۡفِضۡ جَنَاحَكَ لِمَنِ ٱتَّبَعَكَ مِنَ ٱلۡمُؤۡمِنِينَ﴾."
+          }
+        ],
+        ref: "Surah Ash-Shu'ara (26:216), read with 26:214-215 and 26:217",
+        refAr: "سورة الشعراء، الآية ٢١٦، مع الآيتين ٢١٤–٢١٥ والآية ٢١٧",
+        strength: "quran"
       }
     ]
   },
@@ -9260,6 +9294,26 @@ const TADABBUR = {
         ref: "Surah Al-Ma'idah (5:44), read with Al-Hijr (15:9)",
         refAr: "سورة المائدة، الآية ٤٤، مع سورة الحجر ٩",
         strength: "quran"
+      },
+      {
+        n: 98,
+        ar: "ٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ شَدِيدُ ٱلۡعِقَابِ وَأَنَّ ٱللَّهَ غَفُورٞ رَّحِيمٞ",
+        why: "Know that Allah is severe in punishment, and that Allah is Forgiving, Merciful.\n\nThe two are named together in one verse. Al-Hijr pairs them the same way, with forgiveness first: inform My servants that I am the Forgiving, the Merciful, and that My punishment is the painful punishment (15:49-50).\n\nThe next verse adds: the Messenger's duty is only to convey, and Allah knows what you show and what you hide (5:99).",
+        whyAr: "﴿ٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ شَدِيدُ ٱلۡعِقَابِ وَأَنَّ ٱللَّهَ غَفُورٞ رَّحِيمٞ﴾.\n\nفالصفتان مذكورتان معًا في آيةٍ واحدة. والحِجرُ تجمع بينهما كذلك، والمغفرةُ فيها أوّلًا: ﴿نَبِّئۡ عِبَادِيٓ أَنِّيٓ أَنَا ٱلۡغَفُورُ ٱلرَّحِيمُ﴾، ﴿وَأَنَّ عَذَابِي هُوَ ٱلۡعَذَابُ ٱلۡأَلِيمُ﴾.\n\nوالآيةُ التالية تضيف: ﴿مَّا عَلَى ٱلرَّسُولِ إِلَّا ٱلۡبَلَٰغُۗ وَٱللَّهُ يَعۡلَمُ مَا تُبۡدُونَ وَمَا تَكۡتُمُونَ﴾.",
+        plain: "Severity in punishment and forgiveness are named together in one verse. Al-Hijr pairs them the same way, with forgiveness first: I am the Forgiving, the Merciful, and My punishment is the painful punishment (15:49-50). The next verse adds: the Messenger's duty is only to convey, and Allah knows what you show and what you hide (5:99).",
+        plainAr: "شدّةُ العقاب والمغفرةُ مذكورتان معًا في آيةٍ واحدة. والحِجرُ تجمع بينهما كذلك، والمغفرةُ أوّلًا (الحجر ٤٩–٥٠). والآيةُ التالية تضيف (٩٩): على الرسول التبليغُ فقط، وعلمُ الله يحيط بما يُظهره الناسُ وما يخفونه.",
+        links: [
+          {
+            ref: "Surah Al-Hijr (15:49-50)",
+            ar: "۞ نَبِّئۡ عِبَادِيٓ أَنِّيٓ أَنَا ٱلۡغَفُورُ ٱلرَّحِيمُ ۝ وَأَنَّ عَذَابِي هُوَ ٱلۡعَذَابُ ٱلۡأَلِيمُ",
+            en: "[O Muhammad], inform My servants that it is I who am the Forgiving, the Merciful. And that it is My punishment which is the painful punishment.",
+            how: "Al-Hijr pairs the two the same way, with forgiveness first.",
+            howAr: "والحِجرُ تجمع بينهما كذلك، والمغفرةُ أوّلًا: ﴿أَنِّيٓ أَنَا ٱلۡغَفُورُ ٱلرَّحِيمُ﴾."
+          }
+        ],
+        ref: "Surah Al-Ma'idah (5:98), read with 5:99 and Al-Hijr (15:49-50)",
+        refAr: "سورة المائدة، الآية ٩٨، مع الآية ٩٩ وسورة الحجر ٤٩–٥٠",
+        strength: "quran"
       }
     ]
   },
@@ -9613,6 +9667,13 @@ const TADABBUR = {
             en: "“And no bearer of burdens will bear the burden of another. And if a heavily laden soul calls another to carry it, nothing of it will be carried — even if he should be a close relative.”",
             how: "The same sentence with the scene attached: on that day someone will ask for help with the load, and the answer is no — and the Quran adds the detail that makes it final: even if the one asked is family.",
             howAr: "الجملةُ نفسُها ومعها المشهد: يُستغاث يوم القيامة بمن يحمل، فلا يُحمل شيء — وزاد القرآنُ ما يقطع الرجاء: ولو كان ذا قربى."
+          },
+          {
+            ref: "Surah Az-Zumar (39:7)",
+            ar: "إِن تَكۡفُرُواْ فَإِنَّ ٱللَّهَ غَنِيٌّ عَنكُمۡۖ وَلَا يَرۡضَىٰ لِعِبَادِهِ ٱلۡكُفۡرَۖ وَإِن تَشۡكُرُواْ يَرۡضَهُ لَكُمۡۗ وَلَا تَزِرُ وَازِرَةٞ وِزۡرَ أُخۡرَىٰۚ ثُمَّ إِلَىٰ رَبِّكُم مَّرۡجِعُكُمۡ فَيُنَبِّئُكُم بِمَا كُنتُمۡ تَعۡمَلُونَۚ إِنَّهُۥ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+            en: "If you disbelieve - indeed, Allah is Free from need of you. And He does not approve for His servants disbelief. And if you are grateful, He approves it for you; and no bearer of burdens will bear the burden of another. Then to your Lord is your return, and He will inform you about what you used to do. Indeed, He is Knowing of that within the breasts.",
+            how: "Az-Zumar repeats it, after the choice between disbelief and gratitude.",
+            howAr: "والزمرُ تكرّرها بعد الاختيار بين الكفر والشكر: ﴿وَلَا تَزِرُ وَازِرَةٞ وِزۡرَ أُخۡرَىٰۚ﴾."
           }
         ]
       },
@@ -14988,6 +15049,33 @@ const TADABBUR = {
         ref: "Surah Al-Ma'arij (70:5), read with 70:1-7 and Yusuf (12:18, 12:86)",
         refAr: "سورة المعارج، الآية ٥، مع الآيات ١–٧ وسورة يوسف ١٨ و٨٦",
         strength: "quran"
+      },
+      {
+        n: 6,
+        ar: "إِنَّهُمۡ يَرَوۡنَهُۥ بَعِيدٗا",
+        why: "Indeed, they see it as far away, and We see it as near (70:7).\n\n'It', says Ibn Kathir, is the coming of the punishment and of the Hour — the punishment asked about at the opening of the surah, on a Day whose measure is fifty thousand years (70:1, 70:4). They count it far off; Allah sees it near.\n\nThe verse before tells the Prophet ﷺ: so be patient with a beautiful patience (70:5).",
+        whyAr: "﴿إِنَّهُمۡ يَرَوۡنَهُۥ بَعِيدٗا﴾ ﴿وَنَرَىٰهُ قَرِيبٗا﴾.\n\nوالمقصودُ، كما يقول ابنُ كثير، وقوعُ العذاب وقيامُ الساعة: العذابُ الذي سُئل عنه في أوّل السورة، في يومٍ ﴿كَانَ مِقۡدَارُهُۥ خَمۡسِينَ أَلۡفَ سَنَةٖ﴾. هم يعدّونه بعيدًا، واللهُ يراه قريبًا.\n\nوالآيةُ التي قبلها تقول للنبيّ ﷺ: ﴿فَٱصۡبِرۡ صَبۡرٗا جَمِيلًا﴾.",
+        plain: "'It', says Ibn Kathir, is the coming of the punishment and the Hour — asked about at the opening of the surah, on a Day whose measure is fifty thousand years (70:1, 70:4). They count it far; Allah sees it near (70:7). The verse before tells the Prophet ﷺ: be patient with a beautiful patience (70:5).",
+        plainAr: "المقصودُ، كما يقول ابنُ كثير، وقوعُ العذاب وقيامُ الساعة، وقد سُئل عنه في أوّل السورة (المعارج ١ و٤)، في يومٍ مقدارُه خمسون ألف سنة. هم يعدّونه بعيدًا، واللهُ يراه قريبًا (٧). والآيةُ التي قبلها تأمر النبيَّ ﷺ بالصبر الجميل (٥).",
+        links: [
+          {
+            ref: "Surah Al-Ma'arij (70:4)",
+            ar: "تَعۡرُجُ ٱلۡمَلَٰٓئِكَةُ وَٱلرُّوحُ إِلَيۡهِ فِي يَوۡمٖ كَانَ مِقۡدَارُهُۥ خَمۡسِينَ أَلۡفَ سَنَةٖ",
+            en: "The angels and the Spirit will ascend to Him during a Day the extent of which is fifty thousand years.",
+            how: "The Day it speaks of: its measure is fifty thousand years.",
+            howAr: "واليومُ المقصود: ﴿فِي يَوۡمٖ كَانَ مِقۡدَارُهُۥ خَمۡسِينَ أَلۡفَ سَنَةٖ﴾."
+          },
+          {
+            ref: "Surah Al-Ma'arij (70:5)",
+            ar: "فَٱصۡبِرۡ صَبۡرٗا جَمِيلًا",
+            en: "So be patient with gracious patience.",
+            how: "The verse before: so be patient with a beautiful patience.",
+            howAr: "والآيةُ التي قبلها: ﴿فَٱصۡبِرۡ صَبۡرٗا جَمِيلًا﴾."
+          }
+        ],
+        ref: "Surah Al-Ma'arij (70:6), read with 70:1, 70:4-5 and 70:7; 'it' as the punishment and the Hour: Ibn Kathir",
+        refAr: "سورة المعارج، الآية ٦، مع الآيات ١ و٤–٥ و٧؛ والمقصودُ العذابُ والساعة: ابن كثير",
+        strength: "tafsir"
       }
     ]
   },
@@ -15601,6 +15689,26 @@ const TADABBUR = {
         ref: "Surah Yusuf (12:83), read with 12:18, 12:86 and 12:87; 'them all': Tafsir Ibn Kathir on 12:83",
         refAr: "سورة يوسف، الآية ٨٣، مع الآيات ١٨ و٨٦ و٨٧؛ ومعنى جميعهم: تفسير ابن كثير عند الآية",
         strength: "tafsir"
+      },
+      {
+        n: 110,
+        ar: "حَتَّىٰٓ إِذَا ٱسۡتَيۡـَٔسَ ٱلرُّسُلُ وَظَنُّوٓاْ أَنَّهُمۡ قَدۡ كُذِبُواْ جَآءَهُمۡ نَصۡرُنَا فَنُجِّيَ مَن نَّشَآءُۖ وَلَا يُرَدُّ بَأۡسُنَا عَنِ ٱلۡقَوۡمِ ٱلۡمُجۡرِمِينَ",
+        why: "Until, when the messengers despaired and thought they had been denied, Our help came to them, and whoever We willed was saved. And Our punishment is not turned back from the criminal people.\n\nThe help came at the very end, after the messengers themselves had despaired. Al-Baqarah describes the same hour for the believers: they were shaken until the Messenger and those with him said: when is the help of Allah? Unquestionably, the help of Allah is near (2:214).\n\nThe verse before reminds that the messengers were men who lived in towns, and asks: have they not travelled the earth and seen what became of those before them (12:109)?",
+        whyAr: "﴿حَتَّىٰٓ إِذَا ٱسۡتَيۡـَٔسَ ٱلرُّسُلُ وَظَنُّوٓاْ أَنَّهُمۡ قَدۡ كُذِبُواْ جَآءَهُمۡ نَصۡرُنَا فَنُجِّيَ مَن نَّشَآءُۖ وَلَا يُرَدُّ بَأۡسُنَا عَنِ ٱلۡقَوۡمِ ٱلۡمُجۡرِمِينَ﴾.\n\nجاء النصرُ في آخر لحظة، بعد أن يئس الرسلُ أنفسُهم. والبقرةُ تصف الساعةَ نفسها للمؤمنين: ﴿وَزُلۡزِلُواْ حَتَّىٰ يَقُولَ ٱلرَّسُولُ وَٱلَّذِينَ ءَامَنُواْ مَعَهُۥ مَتَىٰ نَصۡرُ ٱللَّهِۗ أَلَآ إِنَّ نَصۡرَ ٱللَّهِ قَرِيبٞ﴾.\n\nوالآيةُ التي قبلها تذكّر بأنّ الرسل كانوا رجالًا يسكنون القرى، وتسأل: ﴿أَفَلَمۡ يَسِيرُواْ فِي ٱلۡأَرۡضِ فَيَنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبۡلِهِمۡۗ﴾.",
+        plain: "The help came at the very end, after the messengers had despaired. Al-Baqarah describes the same hour for the believers: shaken until they asked when Allah's help would come — and the answer: it is near (2:214). The verse before asks whether they have not travelled the earth and seen what became of those before them (12:109).",
+        plainAr: "جاء النصرُ في آخر لحظة، بعد أن يئس الرسل. والبقرةُ تصف الساعةَ نفسها للمؤمنين (البقرة ٢١٤): زُلزلوا حتى سألوا عن موعد النصر، فجاء الجواب أنّه قريب. والآيةُ التي قبلها تسأل (يوسف ١٠٩): ألم يمشوا في الأرض فيروا ما انتهى إليه من سبقهم؟",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:214)",
+            ar: "أَمۡ حَسِبۡتُمۡ أَن تَدۡخُلُواْ ٱلۡجَنَّةَ وَلَمَّا يَأۡتِكُم مَّثَلُ ٱلَّذِينَ خَلَوۡاْ مِن قَبۡلِكُمۖ مَّسَّتۡهُمُ ٱلۡبَأۡسَآءُ وَٱلضَّرَّآءُ وَزُلۡزِلُواْ حَتَّىٰ يَقُولَ ٱلرَّسُولُ وَٱلَّذِينَ ءَامَنُواْ مَعَهُۥ مَتَىٰ نَصۡرُ ٱللَّهِۗ أَلَآ إِنَّ نَصۡرَ ٱللَّهِ قَرِيبٞ",
+            en: "Or do you think that you will enter Paradise while such [trial] has not yet come to you as came to those who passed on before you? They were touched by poverty and hardship and were shaken until [even their] messenger and those who believed with him said, \"When is the help of Allah?\" Unquestionably, the help of Allah is near.",
+            how: "Al-Baqarah describes the same hour for the believers: when is the help of Allah? Unquestionably, it is near.",
+            howAr: "والبقرةُ تصف الساعةَ نفسها للمؤمنين: ﴿مَتَىٰ نَصۡرُ ٱللَّهِۗ أَلَآ إِنَّ نَصۡرَ ٱللَّهِ قَرِيبٞ﴾."
+          }
+        ],
+        ref: "Surah Yusuf (12:110), read with 12:109 and Al-Baqarah (2:214)",
+        refAr: "سورة يوسف، الآية ١١٠، مع الآية ١٠٩ وسورة البقرة ٢١٤",
+        strength: "quran"
       }
     ]
   },
@@ -16508,6 +16616,26 @@ const TADABBUR = {
         ref: "Surah Al-Ahzab (33:71), read with 33:70; the careless word: Sahih al-Bukhari 6478, from Abu Hurayrah",
         refAr: "سورة الأحزاب، الآية ٧١، مع الآية ٧٠؛ والكلمةُ التي لا يُلقى لها بال: صحيح البخاري ٦٤٧٨، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 69,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَكُونُواْ كَٱلَّذِينَ ءَاذَوۡاْ مُوسَىٰ فَبَرَّأَهُ ٱللَّهُ مِمَّا قَالُواْۚ وَكَانَ عِندَ ٱللَّهِ وَجِيهٗا",
+        why: "O you who believe, do not be like those who harmed Musa; then Allah cleared him of what they said, and he was honoured in the sight of Allah.\n\nAs-Saff gives Musa's own words to his people: why do you harm me, when you know that I am the messenger of Allah to you (61:5)? He was hurt by the very people he had brought out of Egypt.\n\nThe verse does not say what they said; the lesson is in the warning. Earlier in the same surah the believers are told: it is not for you to harm the Messenger of Allah (33:53).",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَكُونُواْ كَٱلَّذِينَ ءَاذَوۡاْ مُوسَىٰ فَبَرَّأَهُ ٱللَّهُ مِمَّا قَالُواْۚ وَكَانَ عِندَ ٱللَّهِ وَجِيهٗا﴾.\n\nوالصفُّ تنقل كلامَ موسى لقومه: ﴿يَٰقَوۡمِ لِمَ تُؤۡذُونَنِي وَقَد تَّعۡلَمُونَ أَنِّي رَسُولُ ٱللَّهِ إِلَيۡكُمۡۖ﴾. فقد آذاه قومُه الذين أخرجهم من مصر.\n\nوالآيةُ لا تذكر ما قالوه، فالعبرةُ في التحذير. وقبل ذلك في السورة نفسها يقال للمؤمنين: ﴿وَمَا كَانَ لَكُمۡ أَن تُؤۡذُواْ رَسُولَ ٱللَّهِ﴾.",
+        plain: "As-Saff gives Musa's own words: why do you harm me, when you know I am Allah's messenger to you (61:5)? He was hurt by the people he had brought out of Egypt. The verse does not say what they said; the lesson is the warning — earlier in the same surah the believers are told it is not for them to harm the Messenger of Allah (33:53).",
+        plainAr: "تنقل الصفُّ كلامَ موسى (الصف ٥): لماذا يؤذونه وهم يعلمون أنّه رسولُ الله إليهم؟ فقد آذاه قومُه الذين أخرجهم من مصر. والآيةُ لا تذكر ما قالوه، فالعبرةُ في التحذير: وقبل ذلك في السورة نفسها (الأحزاب ٥٣) يُنهى المؤمنون عن إيذاء رسول الله.",
+        links: [
+          {
+            ref: "Surah As-Saff (61:5)",
+            ar: "وَإِذۡ قَالَ مُوسَىٰ لِقَوۡمِهِۦ يَٰقَوۡمِ لِمَ تُؤۡذُونَنِي وَقَد تَّعۡلَمُونَ أَنِّي رَسُولُ ٱللَّهِ إِلَيۡكُمۡۖ فَلَمَّا زَاغُوٓاْ أَزَاغَ ٱللَّهُ قُلُوبَهُمۡۚ وَٱللَّهُ لَا يَهۡدِي ٱلۡقَوۡمَ ٱلۡفَٰسِقِينَ",
+            en: "And [mention, O Muhammad], when Moses said to his people, \"O my people, why do you harm me while you certainly know that I am the messenger of Allah to you?\" And when they deviated, Allah caused their hearts to deviate. And Allah does not guide the defiantly disobedient people.",
+            how: "Musa's own words to his people: why do you harm me, when you know that I am the messenger of Allah to you?",
+            howAr: "وكلامُ موسى لقومه: ﴿يَٰقَوۡمِ لِمَ تُؤۡذُونَنِي وَقَد تَّعۡلَمُونَ أَنِّي رَسُولُ ٱللَّهِ إِلَيۡكُمۡۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Ahzab (33:69), read with 33:53 and As-Saff (61:5)",
+        refAr: "سورة الأحزاب، الآية ٦٩، مع الآية ٥٣ وسورة الصف ٥",
+        strength: "quran"
       }
     ]
   },
@@ -17703,6 +17831,33 @@ const TADABBUR = {
         ref: "Surah Az-Zumar (39:68), read with 39:67 and 39:69",
         refAr: "سورة الزمر، الآية ٦٨، مع الآيتين ٦٧ و٦٩",
         strength: "quran"
+      },
+      {
+        n: 7,
+        ar: "إِن تَكۡفُرُواْ فَإِنَّ ٱللَّهَ غَنِيٌّ عَنكُمۡۖ وَلَا يَرۡضَىٰ لِعِبَادِهِ ٱلۡكُفۡرَۖ وَإِن تَشۡكُرُواْ يَرۡضَهُ لَكُمۡۗ وَلَا تَزِرُ وَازِرَةٞ وِزۡرَ أُخۡرَىٰۚ ثُمَّ إِلَىٰ رَبِّكُم مَّرۡجِعُكُمۡ فَيُنَبِّئُكُم بِمَا كُنتُمۡ تَعۡمَلُونَۚ إِنَّهُۥ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+        why: "If you disbelieve, Allah is free of need of you, and He does not approve disbelief for His servants. And if you are grateful, He approves it for you. And no bearer of burdens bears the burden of another. Then to your Lord is your return, and He will inform you of what you used to do. He knows well what is in the breasts.\n\nThe verse before lists what He gave: He created you from a single soul, made from it its mate, and creates you in your mothers' wombs, creation after creation, in three darknesses (39:6). After the list comes the choice: disbelief, which He does not approve, or gratitude, which He does.\n\nNothing of it reaches Him: He is free of need either way. And each person carries his own load, as Al-An'am says in the same words (6:164).",
+        whyAr: "﴿إِن تَكۡفُرُواْ فَإِنَّ ٱللَّهَ غَنِيٌّ عَنكُمۡۖ وَلَا يَرۡضَىٰ لِعِبَادِهِ ٱلۡكُفۡرَۖ وَإِن تَشۡكُرُواْ يَرۡضَهُ لَكُمۡۗ وَلَا تَزِرُ وَازِرَةٞ وِزۡرَ أُخۡرَىٰۚ ثُمَّ إِلَىٰ رَبِّكُم مَّرۡجِعُكُمۡ فَيُنَبِّئُكُم بِمَا كُنتُمۡ تَعۡمَلُونَۚ إِنَّهُۥ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ﴾.\n\nوالآيةُ التي قبلها تعدّد ما أعطى: ﴿خَلَقَكُم مِّن نَّفۡسٖ وَٰحِدَةٖ ثُمَّ جَعَلَ مِنۡهَا زَوۡجَهَا﴾، ثم: ﴿يَخۡلُقُكُمۡ فِي بُطُونِ أُمَّهَٰتِكُمۡ خَلۡقٗا مِّنۢ بَعۡدِ خَلۡقٖ فِي ظُلُمَٰتٖ ثَلَٰثٖۚ﴾. وبعد التعداد يأتي الاختيار: كفرٌ لا يرضاه، أو شكرٌ يرضاه.\n\nولا يصل إليه شيءٌ من ذلك، فهو الغنيّ في الحالين. وكلُّ إنسانٍ يحمل حِمله، كما تقول الأنعامُ باللفظ نفسه (الأنعام ١٦٤).",
+        plain: "The verse before lists His gifts: one soul and its mate, creation stage after stage in three darknesses (39:6). Then the choice: disbelief, which He does not approve, or gratitude, which He does. Nothing of it reaches Him — He is free of need either way — and each person carries his own load, in the same words as Al-An'am (6:164).",
+        plainAr: "تعدّد الآيةُ التي قبلها عطاياه (الزمر ٦): نفسٌ واحدة وزوجُها، وخلقٌ طورًا بعد طور في ثلاث ظلمات. ثم الاختيار: كفرٌ لا يرضاه، أو شكرٌ يرضاه. ولا يصل إليه شيءٌ من ذلك، فهو الغنيّ في الحالين، وكلُّ إنسانٍ يحمل حِمله، باللفظ نفسه في الأنعام (الأنعام ١٦٤).",
+        links: [
+          {
+            ref: "Surah Az-Zumar (39:6)",
+            ar: "خَلَقَكُم مِّن نَّفۡسٖ وَٰحِدَةٖ ثُمَّ جَعَلَ مِنۡهَا زَوۡجَهَا وَأَنزَلَ لَكُم مِّنَ ٱلۡأَنۡعَٰمِ ثَمَٰنِيَةَ أَزۡوَٰجٖۚ يَخۡلُقُكُمۡ فِي بُطُونِ أُمَّهَٰتِكُمۡ خَلۡقٗا مِّنۢ بَعۡدِ خَلۡقٖ فِي ظُلُمَٰتٖ ثَلَٰثٖۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمۡ لَهُ ٱلۡمُلۡكُۖ لَآ إِلَٰهَ إِلَّا هُوَۖ فَأَنَّىٰ تُصۡرَفُونَ",
+            en: "He created you from one soul. Then He made from it its mate, and He produced for you from the grazing livestock eight mates. He creates you in the wombs of your mothers, creation after creation, within three darknesses. That is Allah, your Lord; to Him belongs dominion. There is no deity except Him, so how are you averted?",
+            how: "The verse before lists what He gave: He created you from a single soul and made from it its mate.",
+            howAr: "والآيةُ التي قبلها تعدّد ما أعطى: ﴿خَلَقَكُم مِّن نَّفۡسٖ وَٰحِدَةٖ ثُمَّ جَعَلَ مِنۡهَا زَوۡجَهَا﴾."
+          },
+          {
+            ref: "Surah Al-An'am (6:164)",
+            ar: "قُلۡ أَغَيۡرَ ٱللَّهِ أَبۡغِي رَبّٗا وَهُوَ رَبُّ كُلِّ شَيۡءٖۚ وَلَا تَكۡسِبُ كُلُّ نَفۡسٍ إِلَّا عَلَيۡهَاۚ وَلَا تَزِرُ وَازِرَةٞ وِزۡرَ أُخۡرَىٰۚ ثُمَّ إِلَىٰ رَبِّكُم مَّرۡجِعُكُمۡ فَيُنَبِّئُكُم بِمَا كُنتُمۡ فِيهِ تَخۡتَلِفُونَ",
+            en: "Say, \"Is it other than Allah I should desire as a lord while He is the Lord of all things? And every soul earns not [blame] except against itself, and no bearer of burdens will bear the burden of another. Then to your Lord is your return, and He will inform you concerning that over which you used to differ.\"",
+            how: "Al-An'am says it in the same words: no bearer of burdens bears the burden of another.",
+            howAr: "والأنعامُ تقولها باللفظ نفسه: ﴿وَلَا تَزِرُ وَازِرَةٞ وِزۡرَ أُخۡرَىٰۚ﴾."
+          }
+        ],
+        ref: "Surah Az-Zumar (39:7), read with 39:6 and Al-An'am (6:164)",
+        refAr: "سورة الزمر، الآية ٧، مع الآية ٦ وسورة الأنعام ١٦٤",
+        strength: "quran"
       }
     ]
   },
@@ -18243,6 +18398,26 @@ const TADABBUR = {
         ref: "Surah Fussilat (41:35), read with 41:34 and 41:36",
         refAr: "سورة فصّلت، الآية ٣٥، مع الآيتين ٣٤ و٣٦",
         strength: "quran"
+      },
+      {
+        n: 43,
+        ar: "مَّا يُقَالُ لَكَ إِلَّا مَا قَدۡ قِيلَ لِلرُّسُلِ مِن قَبۡلِكَۚ إِنَّ رَبَّكَ لَذُو مَغۡفِرَةٖ وَذُو عِقَابٍ أَلِيمٖ",
+        why: "Nothing is said to you except what was already said to the messengers before you. Indeed, your Lord is the possessor of forgiveness and the possessor of painful punishment.\n\nIbn Kathir reads it as a consolation for the Prophet ﷺ: what he was called had been said to every messenger before him. Adh-Dhariyat says it plainly: no messenger came to those before them but they said, a magician or a madman (51:52). The next verse gives one of their objections: had We made it a foreign Quran, they would have said: why are its verses not made clear (41:44)?\n\nThe verse ends by pairing forgiveness and painful punishment, as Al-Hijr does (15:49-50).",
+        whyAr: "﴿مَّا يُقَالُ لَكَ إِلَّا مَا قَدۡ قِيلَ لِلرُّسُلِ مِن قَبۡلِكَۚ إِنَّ رَبَّكَ لَذُو مَغۡفِرَةٖ وَذُو عِقَابٍ أَلِيمٖ﴾.\n\nويقرؤها ابنُ كثير تسليةً للنبيّ ﷺ: ما قيل له قيل لكلّ رسولٍ قبله. والذارياتُ تقولها صريحة: ﴿كَذَٰلِكَ مَآ أَتَى ٱلَّذِينَ مِن قَبۡلِهِم مِّن رَّسُولٍ إِلَّا قَالُواْ سَاحِرٌ أَوۡ مَجۡنُونٌ﴾. والآيةُ التالية تذكر اعتراضًا من اعتراضاتهم: ﴿وَلَوۡ جَعَلۡنَٰهُ قُرۡءَانًا أَعۡجَمِيّٗا لَّقَالُواْ لَوۡلَا فُصِّلَتۡ ءَايَٰتُهُۥٓۖ﴾.\n\nوتُختم الآيةُ بالجمع بين المغفرة والعقاب الأليم، كما تفعل الحِجر (الحجر ٤٩–٥٠).",
+        plain: "Ibn Kathir reads it as a consolation: what the Prophet ﷺ was called had been said to every messenger before him — Adh-Dhariyat: no messenger came but they said, a magician or a madman (51:52). The next verse gives one of their objections: had it been a foreign Quran, they would have asked why its verses were not made clear (41:44). It ends by pairing forgiveness and painful punishment, as Al-Hijr does (15:49-50).",
+        plainAr: "يقرؤها ابنُ كثير تسليةً للنبيّ ﷺ: ما قيل له قيل لكلّ رسولٍ قبله، والذارياتُ تقولها صريحة (الذاريات ٥٢): ما جاء رسولٌ إلّا وُصف بالسحر أو الجنون. والآيةُ التالية تذكر اعتراضًا من اعتراضاتهم (فصّلت ٤٤): لو كان القرآنُ أعجميًّا لسألوا لماذا لم تُبيَّن آياتُه. وتُختم بالجمع بين المغفرة والعقاب الأليم، كما تفعل الحجر (الحجر ٤٩–٥٠).",
+        links: [
+          {
+            ref: "Surah Fussilat (41:44)",
+            ar: "وَلَوۡ جَعَلۡنَٰهُ قُرۡءَانًا أَعۡجَمِيّٗا لَّقَالُواْ لَوۡلَا فُصِّلَتۡ ءَايَٰتُهُۥٓۖ ءَا۬عۡجَمِيّٞ وَعَرَبِيّٞۗ قُلۡ هُوَ لِلَّذِينَ ءَامَنُواْ هُدٗى وَشِفَآءٞۚ وَٱلَّذِينَ لَا يُؤۡمِنُونَ فِيٓ ءَاذَانِهِمۡ وَقۡرٞ وَهُوَ عَلَيۡهِمۡ عَمًىۚ أُوْلَٰٓئِكَ يُنَادَوۡنَ مِن مَّكَانِۭ بَعِيدٖ",
+            en: "And if We had made it a non-Arabic Qur'an, they would have said, \"Why are its verses not explained in detail [in our language]? Is it a foreign [recitation] and an Arab [messenger]?\" Say, \"It is, for those who believe, a guidance and cure.\" And those who do not believe - in their ears is deafness, and it is upon them blindness. Those are being called from a distant place.",
+            how: "The next verse gives one of their objections: had We made it a foreign Quran, they would have asked why its verses are not made clear.",
+            howAr: "والآيةُ التالية تذكر اعتراضًا من اعتراضاتهم: ﴿وَلَوۡ جَعَلۡنَٰهُ قُرۡءَانًا أَعۡجَمِيّٗا لَّقَالُواْ لَوۡلَا فُصِّلَتۡ ءَايَٰتُهُۥٓۖ﴾."
+          }
+        ],
+        ref: "Surah Fussilat (41:43), read with 41:44, Adh-Dhariyat (51:52) and Al-Hijr (15:49-50); the consolation: Ibn Kathir",
+        refAr: "سورة فصّلت، الآية ٤٣، مع الآية ٤٤ وسورة الذاريات ٥٢ وسورة الحجر ٤٩–٥٠؛ والتسلية: ابن كثير",
+        strength: "tafsir"
       }
     ]
   },
@@ -18983,6 +19158,26 @@ const TADABBUR = {
         ref: "Surah Muhammad (47:36), read with 47:35-37 and Al-Hadid (57:20)",
         refAr: "سورة محمّد، الآية ٣٦، مع الآيات ٣٥–٣٧ وسورة الحديد ٢٠",
         strength: "quran"
+      },
+      {
+        n: 30,
+        ar: "وَلَوۡ نَشَآءُ لَأَرَيۡنَٰكَهُمۡ فَلَعَرَفۡتَهُم بِسِيمَٰهُمۡۚ وَلَتَعۡرِفَنَّهُمۡ فِي لَحۡنِ ٱلۡقَوۡلِۚ وَٱللَّهُ يَعۡلَمُ أَعۡمَٰلَكُمۡ",
+        why: "And if We willed, We could show them to you, and you would know them by their mark; and you will surely know them by the tone of their speech. And Allah knows your deeds.\n\nThe verse before asks whether those with disease in their hearts think Allah will never bring their hidden hatred out (47:29). Ibn Kathir explains the tone of speech as what shows of their intentions in the way they talk: what a person hides comes out on his tongue.\n\nAl-Munafiqun describes the same people from the outside: when they speak, you listen to their speech; they are like propped-up timber (63:4). The words please; the tone gives them away.",
+        whyAr: "﴿وَلَوۡ نَشَآءُ لَأَرَيۡنَٰكَهُمۡ فَلَعَرَفۡتَهُم بِسِيمَٰهُمۡۚ وَلَتَعۡرِفَنَّهُمۡ فِي لَحۡنِ ٱلۡقَوۡلِۚ وَٱللَّهُ يَعۡلَمُ أَعۡمَٰلَكُمۡ﴾.\n\nوالآيةُ التي قبلها تسأل: ﴿أَمۡ حَسِبَ ٱلَّذِينَ فِي قُلُوبِهِم مَّرَضٌ أَن لَّن يُخۡرِجَ ٱللَّهُ أَضۡغَٰنَهُمۡ﴾. ويفسّر ابنُ كثير لحنَ القول بما يظهر من مقاصدهم في طريقة كلامهم: فما يخفيه الإنسانُ يخرج على لسانه.\n\nوسورةُ المنافقون تصفهم من الخارج: ﴿وَإِن يَقُولُواْ تَسۡمَعۡ لِقَوۡلِهِمۡۖ كَأَنَّهُمۡ خُشُبٞ مُّسَنَّدَةٞۖ﴾. فالكلامُ يعجب، ونبرتُه تفضحهم.",
+        plain: "The verse before asks whether the sick-hearted think Allah will never bring out their hidden hatred (47:29). Ibn Kathir explains 'the tone of speech' as what shows of their intentions in how they talk. Al-Munafiqun describes them from outside: when they speak you listen, yet they are like propped-up timber (63:4) — the words please; the tone gives them away.",
+        plainAr: "تسأل الآيةُ التي قبلها (محمد ٢٩): هل يظنّ مرضى القلوب أنّ الله لن يُظهر أحقادهم؟ ويفسّر ابنُ كثير لحنَ القول بما يظهر من مقاصدهم في طريقة كلامهم. وسورةُ المنافقون تصفهم من الخارج (المنافقون ٤): يُسمع لكلامهم، وهم كالخشب المسنّدة. فالكلامُ يعجب، ونبرتُه تفضحهم.",
+        links: [
+          {
+            ref: "Surah Al-Munafiqun (63:4)",
+            ar: "۞ وَإِذَا رَأَيۡتَهُمۡ تُعۡجِبُكَ أَجۡسَامُهُمۡۖ وَإِن يَقُولُواْ تَسۡمَعۡ لِقَوۡلِهِمۡۖ كَأَنَّهُمۡ خُشُبٞ مُّسَنَّدَةٞۖ يَحۡسَبُونَ كُلَّ صَيۡحَةٍ عَلَيۡهِمۡۚ هُمُ ٱلۡعَدُوُّ فَٱحۡذَرۡهُمۡۚ قَٰتَلَهُمُ ٱللَّهُۖ أَنَّىٰ يُؤۡفَكُونَ",
+            en: "And when you see them, their forms please you, and if they speak, you listen to their speech. [They are] as if they were pieces of wood propped up - they think that every shout is against them. They are the enemy, so beware of them. May Allah destroy them; how are they deluded?",
+            how: "Al-Munafiqun describes them from the outside: when they speak, you listen to their speech.",
+            howAr: "وسورةُ المنافقون تصفهم من الخارج: ﴿وَإِن يَقُولُواْ تَسۡمَعۡ لِقَوۡلِهِمۡۖ﴾."
+          }
+        ],
+        ref: "Surah Muhammad (47:30), read with 47:29 and Al-Munafiqun (63:4); the tone of speech: Ibn Kathir",
+        refAr: "سورة محمد، الآية ٣٠، مع الآية ٢٩ وسورة المنافقون ٤؛ ولحنُ القول: ابن كثير",
+        strength: "tafsir"
       }
     ]
   },

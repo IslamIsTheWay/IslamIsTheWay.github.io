@@ -8358,6 +8358,12 @@ the home count 578 → 666, runs counted in full):**
     1357 — Ibn Abbas and his mother among the oppressed. Return link added
     in 20:114). Home 946. tad_newlib.fix_arabic_count now accepts
     'صفحات' as well as 'صفحة' (set 45's shorter Arabic broke it).
+47. 12:110, 33:69, 47:30, 5:98, 41:43, 39:7, 26:216, 70:6 (all already
+    pointed at; Monday fill 21 December 2026, local evening; Quran and Ibn
+    Kathir only. Return links added in 6:164 and 26:215). Home 954.
+    paritycheck wants the surah NAMED in the Arabic plain wherever the
+    English cites one of its own verses as (s:a) — '(١٠٩)' alone fails,
+    '(يوسف ١٠٩)' passes.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
