@@ -3589,6 +3589,26 @@ const TADABBUR = {
         ref: "Surah Al-Kahf (18:103), read with 18:104 and Az-Zukhruf (43:36-37)",
         refAr: "سورة الكهف، الآية ١٠٣، مع الآية ١٠٤ وسورة الزخرف ٣٦–٣٧",
         strength: "quran"
+      },
+      {
+        n: 77,
+        ar: "فَٱنطَلَقَا حَتَّىٰٓ إِذَآ أَتَيَآ أَهۡلَ قَرۡيَةٍ ٱسۡتَطۡعَمَآ أَهۡلَهَا فَأَبَوۡاْ أَن يُضَيِّفُوهُمَا فَوَجَدَا فِيهَا جِدَارٗا يُرِيدُ أَن يَنقَضَّ فَأَقَامَهُۥۖ قَالَ لَوۡ شِئۡتَ لَتَّخَذۡتَ عَلَيۡهِ أَجۡرٗا",
+        why: "So they went on until they came to the people of a town and asked its people for food, but they refused to host them. Then they found in it a wall about to fall down, and he set it straight. Musa said: if you had wished, you could have taken a payment for it.\n\nThe town had refused them a meal, and still the wall was rebuilt for nothing. Musa's objection was a fair one by the measure of what he could see.\n\nThe reason comes at the end of the story: the wall belonged to two orphan boys in the city, with a treasure beneath it, and their father had been righteous; so your Lord wished that they reach maturity and bring out their treasure, as a mercy from your Lord (18:82).",
+        whyAr: "﴿فَٱنطَلَقَا حَتَّىٰٓ إِذَآ أَتَيَآ أَهۡلَ قَرۡيَةٍ ٱسۡتَطۡعَمَآ أَهۡلَهَا فَأَبَوۡاْ أَن يُضَيِّفُوهُمَا فَوَجَدَا فِيهَا جِدَارٗا يُرِيدُ أَن يَنقَضَّ فَأَقَامَهُۥۖ قَالَ لَوۡ شِئۡتَ لَتَّخَذۡتَ عَلَيۡهِ أَجۡرٗا﴾.\n\nفأهلُ القرية رفضوا أن يطعموهما، ومع ذلك بُني الجدارُ بلا أجر. وكان اعتراضُ موسى مقبولًا بميزان ما يراه.\n\nوالسببُ في آخر القصّة: ﴿وَأَمَّا ٱلۡجِدَارُ فَكَانَ لِغُلَٰمَيۡنِ يَتِيمَيۡنِ فِي ٱلۡمَدِينَةِ وَكَانَ تَحۡتَهُۥ كَنزٞ لَّهُمَا وَكَانَ أَبُوهُمَا صَٰلِحٗا فَأَرَادَ رَبُّكَ أَن يَبۡلُغَآ أَشُدَّهُمَا وَيَسۡتَخۡرِجَا كَنزَهُمَا رَحۡمَةٗ مِّن رَّبِّكَۚ﴾.",
+        plain: "The town had refused them a meal, and still the wall was rebuilt for nothing; Musa's objection was fair by what he could see. The reason comes at the end: the wall belonged to two orphan boys, with their treasure beneath it, and their father had been righteous — so Allah wished them to grow up and bring it out, as a mercy (18:82).",
+        plainAr: "رفض أهلُ القرية أن يطعموهما، ومع ذلك بُني الجدارُ بلا أجر، وكان اعتراضُ موسى مقبولًا بميزان ما يراه. والسببُ في آخر القصّة (الكهف ٨٢): الجدارُ ليتيمين تحته كنزُهما، وأبوهما رجلٌ صالح، فأراد اللهُ أن يكبرا ويستخرجاه، رحمةً منه.",
+        links: [
+          {
+            ref: "Surah Al-Kahf (18:82)",
+            ar: "وَأَمَّا ٱلۡجِدَارُ فَكَانَ لِغُلَٰمَيۡنِ يَتِيمَيۡنِ فِي ٱلۡمَدِينَةِ وَكَانَ تَحۡتَهُۥ كَنزٞ لَّهُمَا وَكَانَ أَبُوهُمَا صَٰلِحٗا فَأَرَادَ رَبُّكَ أَن يَبۡلُغَآ أَشُدَّهُمَا وَيَسۡتَخۡرِجَا كَنزَهُمَا رَحۡمَةٗ مِّن رَّبِّكَۚ وَمَا فَعَلۡتُهُۥ عَنۡ أَمۡرِيۚ ذَٰلِكَ تَأۡوِيلُ مَا لَمۡ تَسۡطِع عَّلَيۡهِ صَبۡرٗا",
+            en: "And as for the wall, it belonged to two orphan boys in the city, and there was beneath it a treasure for them, and their father had been righteous. So your Lord intended that they reach maturity and extract their treasure, as a mercy from your Lord. And I did it not of my own accord. That is the interpretation of that about which you could not have patience.\"",
+            how: "The reason, at the end of the story: the wall belonged to two orphan boys, and their father had been righteous.",
+            howAr: "والسببُ في آخر القصّة: ﴿وَأَمَّا ٱلۡجِدَارُ فَكَانَ لِغُلَٰمَيۡنِ يَتِيمَيۡنِ فِي ٱلۡمَدِينَةِ﴾."
+          }
+        ],
+        ref: "Surah Al-Kahf (18:77), read with 18:82",
+        refAr: "سورة الكهف، الآية ٧٧، مع الآية ٨٢",
+        strength: "quran"
       }
     ]
   },
@@ -5891,6 +5911,26 @@ const TADABBUR = {
         ],
         ref: "Surah Ash-Shu'ara (26:216), read with 26:214-215 and 26:217",
         refAr: "سورة الشعراء، الآية ٢١٦، مع الآيتين ٢١٤–٢١٥ والآية ٢١٧",
+        strength: "quran"
+      },
+      {
+        n: 210,
+        ar: "وَمَا تَنَزَّلَتۡ بِهِ ٱلشَّيَٰطِينُ",
+        why: "And it was not the devils who brought it down.\n\nAsh-Shu'ara answers the claim that the Quran was the work of devils, as a soothsayer's words were said to be. The next two verses close every way: it is not fitting for them, nor are they able (26:211); they are kept away from hearing it (26:212).\n\nEarlier the surah names who did bring it: the Trustworthy Spirit brought it down upon your heart (26:193-194). And Al-Waqi'ah describes the Book as touched only by the purified (56:79).",
+        whyAr: "﴿وَمَا تَنَزَّلَتۡ بِهِ ٱلشَّيَٰطِينُ﴾.\n\nفالشعراءُ تردّ على من قال إنّ القرآن من عمل الشياطين، كما يُقال في كلام الكُهّان. والآيتان التاليتان تُغلقان كلَّ باب: ﴿وَمَا يَنۢبَغِي لَهُمۡ وَمَا يَسۡتَطِيعُونَ﴾، ﴿إِنَّهُمۡ عَنِ ٱلسَّمۡعِ لَمَعۡزُولُونَ﴾.\n\nوقبل ذلك تسمّي السورةُ من نزل به: ﴿نَزَلَ بِهِ ٱلرُّوحُ ٱلۡأَمِينُ﴾، ﴿عَلَىٰ قَلۡبِكَ﴾. والواقعةُ تصف الكتابَ بأنّه ﴿لَّا يَمَسُّهُۥٓ إِلَّا ٱلۡمُطَهَّرُونَ﴾.",
+        plain: "Ash-Shu'ara answers the claim that the Quran was the work of devils, as a soothsayer's words were said to be. The next two verses close every way: it is not fitting for them, nor are they able (26:211); they are kept from hearing it (26:212). The surah names who did bring it — the Trustworthy Spirit (26:193-194) — and Al-Waqi'ah describes the Book as touched only by the purified (56:79).",
+        plainAr: "تردّ الشعراءُ على من قال إنّ القرآن من عمل الشياطين، كما يُقال في كلام الكُهّان. والآيتان التاليتان تُغلقان كلَّ باب (الشعراء ٢١١–٢١٢): لا يليق بهم، ولا يقدرون عليه، وهم ممنوعون من سماعه. وتسمّي السورةُ من نزل به، الروحَ الأمين (١٩٣–١٩٤)، والواقعةُ تصف الكتابَ بأنّ الذين يمسّونه مطهَّرون (الواقعة ٧٩).",
+        links: [
+          {
+            ref: "Surah Al-Waqi'ah (56:79)",
+            ar: "لَّا يَمَسُّهُۥٓ إِلَّا ٱلۡمُطَهَّرُونَ",
+            en: "None touch it except the purified.",
+            how: "Al-Waqi'ah describes the Book: none touch it except the purified.",
+            howAr: "والواقعةُ تصف الكتاب: ﴿لَّا يَمَسُّهُۥٓ إِلَّا ٱلۡمُطَهَّرُونَ﴾."
+          }
+        ],
+        ref: "Surah Ash-Shu'ara (26:210), read with 26:193-194, 26:211-212 and Al-Waqi'ah (56:79)",
+        refAr: "سورة الشعراء، الآية ٢١٠، مع الآيات ١٩٣–١٩٤ و٢١١–٢١٢ وسورة الواقعة ٧٩",
         strength: "quran"
       }
     ]
@@ -12907,6 +12947,26 @@ const TADABBUR = {
         ref: "Surah Ar-Rahman (55:4), read with 55:1-3; clear expression as speech: al-Hasan al-Basri, reported by Ibn Kathir",
         refAr: "سورة الرحمن، الآية ٤، مع الآيات ١–٣؛ والبيانُ بمعنى النطق: الحسن البصريّ، نقله ابن كثير",
         strength: "tafsir"
+      },
+      {
+        n: 15,
+        ar: "وَخَلَقَ ٱلۡجَآنَّ مِن مَّارِجٖ مِّن نَّارٖ",
+        why: "And He created the jinn from a smokeless flame of fire.\n\nIt is the second half of a pair: He created man from dry clay like pottery (55:14). Two creatures, two materials, each named in one short verse.\n\nAnd the refrain follows at once, addressed to both of them: so which of the favours of your Lord will you deny (55:16)? The surah speaks to the two kinds together, and these two verses tell the listener what each was made from.",
+        whyAr: "﴿وَخَلَقَ ٱلۡجَآنَّ مِن مَّارِجٖ مِّن نَّارٖ﴾.\n\nوهي النصفُ الثاني من زوج: ﴿خَلَقَ ٱلۡإِنسَٰنَ مِن صَلۡصَٰلٖ كَٱلۡفَخَّارِ﴾. مخلوقان، ومادّتان، كلٌّ منهما في آيةٍ قصيرة.\n\nثم تأتي اللازمةُ مباشرة، مخاطبةً الاثنين: ﴿فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ﴾. فالسورةُ تخاطب الصنفين معًا، وهاتان الآيتان تخبران السامعَ ممّا خُلق كلٌّ منهما.",
+        plain: "It is the second half of a pair: He created man from dry clay like pottery (55:14) — two creatures, two materials, each in one short verse. The refrain follows at once, addressed to both: so which of the favours of your Lord will you deny (55:16)? The surah speaks to the two kinds together, and these verses say what each was made from.",
+        plainAr: "هي النصفُ الثاني من زوج (الرحمن ١٤): الإنسانُ مخلوقٌ من طينٍ يابسٍ يشبه الآنية المشويّة. مخلوقان، ومادّتان، كلٌّ منهما في آيةٍ قصيرة. ثم تأتي اللازمةُ مباشرةً مخاطبةً الاثنين (١٦). فالسورةُ تخاطب الصنفين معًا، وهاتان الآيتان تخبران ممّا خُلق كلٌّ منهما.",
+        links: [
+          {
+            ref: "Surah Ar-Rahman (55:14)",
+            ar: "خَلَقَ ٱلۡإِنسَٰنَ مِن صَلۡصَٰلٖ كَٱلۡفَخَّارِ",
+            en: "He created man from clay like [that of] pottery.",
+            how: "The first half of the pair: He created man from dry clay like pottery.",
+            howAr: "والنصفُ الأوّل من الزوج: ﴿خَلَقَ ٱلۡإِنسَٰنَ مِن صَلۡصَٰلٖ كَٱلۡفَخَّارِ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rahman (55:15), read with 55:14 and 55:16",
+        refAr: "سورة الرحمن، الآية ١٥، مع الآيتين ١٤ و١٦",
+        strength: "quran"
       }
     ]
   },
@@ -16377,6 +16437,26 @@ const TADABBUR = {
         ref: "Surah Luqman (31:5), read with 31:3-4 and Al-Baqarah (2:5)",
         refAr: "سورة لقمان، الآية ٥، مع الآيتين ٣ و٤ وسورة البقرة ٥",
         strength: "quran"
+      },
+      {
+        n: 4,
+        ar: "ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤۡتُونَ ٱلزَّكَوٰةَ وَهُم بِٱلۡأٓخِرَةِ هُمۡ يُوقِنُونَ",
+        why: "Those who establish prayer, give zakah, and are certain of the Hereafter.\n\nIt describes the 'doers of good' for whom Luqman's surah says the Book is guidance and mercy (31:3): three marks — prayer, zakah, and certainty of what is to come.\n\nThe next verse gives their reward: those are on guidance from their Lord, and those are the successful (31:5). Al-Baqarah describes the God-fearing at its opening with these marks among others, and closes on the very same words (2:3-5).",
+        whyAr: "﴿ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤۡتُونَ ٱلزَّكَوٰةَ وَهُم بِٱلۡأٓخِرَةِ هُمۡ يُوقِنُونَ﴾.\n\nوهي تصف المحسنين الذين تقول السورةُ إنّ الكتاب لهم ﴿هُدٗى وَرَحۡمَةٗ لِّلۡمُحۡسِنِينَ﴾: ثلاثُ علامات، الصلاةُ، والزكاةُ، واليقينُ بما سيأتي.\n\nوالآيةُ التالية تذكر جزاءهم: ﴿أُوْلَٰٓئِكَ عَلَىٰ هُدٗى مِّن رَّبِّهِمۡۖ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ﴾. والبقرةُ تصف المتّقين في أوّلها بهذه العلامات وغيرها، وتُختم بالكلمات نفسها (البقرة ٣–٥).",
+        plain: "It describes the 'doers of good' for whom the Book is guidance and mercy (31:3): three marks — prayer, zakah, and certainty of what is to come. The next verse gives their reward: those are on guidance from their Lord, and those are the successful (31:5). Al-Baqarah describes the God-fearing at its opening with these marks among others, and closes on the very same words (2:3-5).",
+        plainAr: "تصف المحسنين الذين جُعل الكتابُ هدًى ورحمةً لهم (لقمان ٣): ثلاثُ علامات، الصلاةُ، والزكاةُ، واليقينُ بما سيأتي. والآيةُ التالية تذكر جزاءهم (٥): الهدى والفلاح. والبقرةُ تصف المتّقين في أوّلها بهذه العلامات وغيرها، وتُختم بالكلمات نفسها (البقرة ٣–٥).",
+        links: [
+          {
+            ref: "Surah Luqman (31:5)",
+            ar: "أُوْلَٰٓئِكَ عَلَىٰ هُدٗى مِّن رَّبِّهِمۡۖ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+            en: "Those are on [right] guidance from their Lord, and it is those who are the successful.",
+            how: "The next verse gives their reward: those are on guidance from their Lord, and those are the successful.",
+            howAr: "والآيةُ التالية تذكر جزاءهم: ﴿أُوْلَٰٓئِكَ عَلَىٰ هُدٗى مِّن رَّبِّهِمۡۖ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ﴾."
+          }
+        ],
+        ref: "Surah Luqman (31:4), read with 31:3, 31:5 and Al-Baqarah (2:3-5)",
+        refAr: "سورة لقمان، الآية ٤، مع الآيتين ٣ و٥ وسورة البقرة ٣–٥",
+        strength: "quran"
       }
     ]
   },
@@ -17726,6 +17806,26 @@ const TADABBUR = {
         ref: "Surah As-Saffat (37:108), read with 37:107, 37:109, 37:78-79, 37:119-120 and Ash-Shu'ara (26:84)",
         refAr: "سورة الصافات، الآية ١٠٨، مع الآيات ١٠٧ و١٠٩ و٧٨–٧٩ و١١٩–١٢٠ وسورة الشعراء ٨٤",
         strength: "quran"
+      },
+      {
+        n: 95,
+        ar: "قَالَ أَتَعۡبُدُونَ مَا تَنۡحِتُونَ",
+        why: "He said: do you worship what you yourselves carve?\n\nIbrahim's question puts the carver and the carved side by side: the hand that shaped the statue then bows to it. The next verse completes the argument: while Allah created you and what you make (37:96).\n\nThe maker cannot be lower than what he made, and both he and his work are created by Allah.",
+        whyAr: "﴿قَالَ أَتَعۡبُدُونَ مَا تَنۡحِتُونَ﴾.\n\nوسؤالُ إبراهيم يضع الناحتَ والمنحوتَ جنبًا إلى جنب: اليدُ التي صنعت التمثالَ تسجد له. والآيةُ التالية تُكمل الحجّة: ﴿وَٱللَّهُ خَلَقَكُمۡ وَمَا تَعۡمَلُونَ﴾.\n\nفالصانعُ لا يكون أدنى ممّا صنع، وهو وصنعتُه كلاهما خلقُ الله.",
+        plain: "Ibrahim's question puts the carver and the carved side by side: the hand that shaped the statue then bows to it. The next verse completes the argument: while Allah created you and what you make (37:96). The maker cannot be lower than what he made, and both he and his work are created by Allah.",
+        plainAr: "سؤالُ إبراهيم يضع الناحتَ والمنحوتَ جنبًا إلى جنب: اليدُ التي صنعت التمثالَ تسجد له. والآيةُ التالية تُكمل الحجّة (الصافات ٩٦). فالصانعُ لا يكون أدنى ممّا صنع، وهو وصنعتُه كلاهما خلقُ الله.",
+        links: [
+          {
+            ref: "Surah As-Saffat (37:96)",
+            ar: "وَٱللَّهُ خَلَقَكُمۡ وَمَا تَعۡمَلُونَ",
+            en: "While Allah created you and that which you do?\"",
+            how: "The next verse completes the argument: while Allah created you and what you make.",
+            howAr: "والآيةُ التالية تُكمل الحجّة: ﴿وَٱللَّهُ خَلَقَكُمۡ وَمَا تَعۡمَلُونَ﴾."
+          }
+        ],
+        ref: "Surah As-Saffat (37:95), read with 37:96",
+        refAr: "سورة الصافات، الآية ٩٥، مع الآية ٩٦",
+        strength: "quran"
       }
     ]
   },
@@ -17888,6 +17988,26 @@ const TADABBUR = {
         ],
         ref: "Surah Sad (38:75), read with 38:76 and Al-A'raf (7:12)",
         refAr: "سورة ص، الآية ٧٥، مع الآية ٧٦ وسورة الأعراف ١٢",
+        strength: "quran"
+      },
+      {
+        n: 73,
+        ar: "فَسَجَدَ ٱلۡمَلَٰٓئِكَةُ كُلُّهُمۡ أَجۡمَعُونَ",
+        why: "So the angels prostrated, all of them together.\n\nIt is the carrying out of the command in the verse before: when I have shaped him and breathed into him of My spirit, fall down before him in prostration (38:72).\n\nTwo words stress that not one angel held back: all of them, together. That makes the exception in the next verse stand out alone: except Iblis; he was arrogant and was of the disbelievers (38:74).",
+        whyAr: "﴿فَسَجَدَ ٱلۡمَلَٰٓئِكَةُ كُلُّهُمۡ أَجۡمَعُونَ﴾.\n\nوهي تنفيذُ الأمر في الآية التي قبلها: ﴿فَإِذَا سَوَّيۡتُهُۥ وَنَفَخۡتُ فِيهِ مِن رُّوحِي فَقَعُواْ لَهُۥ سَٰجِدِينَ﴾.\n\nوكلمتا التوكيد تبيّنان أنّ مَلَكًا واحدًا لم يتخلّف. ولهذا يقف الاستثناءُ في الآية التالية وحده: ﴿إِلَّآ إِبۡلِيسَ ٱسۡتَكۡبَرَ وَكَانَ مِنَ ٱلۡكَٰفِرِينَ﴾.",
+        plain: "It carries out the command in the verse before: when I have shaped him and breathed into him of My spirit, fall down in prostration (38:72). Two words stress that not one angel held back — all of them, together — which makes the exception in the next verse stand alone: except Iblis; he was arrogant (38:74).",
+        plainAr: "هي تنفيذُ الأمر في الآية التي قبلها (ص ٧٢). وكلمتا التوكيد تبيّنان أنّ مَلَكًا واحدًا لم يتخلّف، ولهذا يقف الاستثناءُ في الآية التالية وحده (٧٤): إبليسُ الذي تكبّر.",
+        links: [
+          {
+            ref: "Surah Sad (38:72)",
+            ar: "فَإِذَا سَوَّيۡتُهُۥ وَنَفَخۡتُ فِيهِ مِن رُّوحِي فَقَعُواْ لَهُۥ سَٰجِدِينَ",
+            en: "So when I have proportioned him and breathed into him of My [created] soul, then fall down to him in prostration.\"",
+            how: "The command it carries out: when I have shaped him and breathed into him of My spirit, fall down before him in prostration.",
+            howAr: "والأمرُ الذي تنفّذه: ﴿فَإِذَا سَوَّيۡتُهُۥ وَنَفَخۡتُ فِيهِ مِن رُّوحِي فَقَعُواْ لَهُۥ سَٰجِدِينَ﴾."
+          }
+        ],
+        ref: "Surah Sad (38:73), read with 38:72 and 38:74",
+        refAr: "سورة ص، الآية ٧٣، مع الآيتين ٧٢ و٧٤",
         strength: "quran"
       }
     ]
@@ -20079,6 +20199,26 @@ const TADABBUR = {
         ref: "Surah Qaf (50:9), read with 50:3, 50:10-11 and Al-A'raf (7:57)",
         refAr: "سورة ق، الآية ٩، مع الآيات ٣ و١٠–١١ وسورة الأعراف ٥٧",
         strength: "quran"
+      },
+      {
+        n: 11,
+        ar: "رِّزۡقٗا لِّلۡعِبَادِۖ وَأَحۡيَيۡنَا بِهِۦ بَلۡدَةٗ مَّيۡتٗاۚ كَذَٰلِكَ ٱلۡخُرُوجُ",
+        why: "As provision for the servants; and We gave life by it to a dead land. Thus will be the coming out.\n\nIt closes a picture that began two verses before: We sent down blessed water from the sky and grew by it gardens and grain for harvest (50:9), and tall palms with fruit stacked in layers (50:10).\n\nThen, in three words, the conclusion: the dead land coming back to life is how the dead will come out of their graves. Fatir draws the same conclusion from the same sight: thus is the resurrection (35:9).",
+        whyAr: "﴿رِّزۡقٗا لِّلۡعِبَادِۖ وَأَحۡيَيۡنَا بِهِۦ بَلۡدَةٗ مَّيۡتٗاۚ كَذَٰلِكَ ٱلۡخُرُوجُ﴾.\n\nوهي تختم صورةً بدأت قبل آيتين: ﴿وَنَزَّلۡنَا مِنَ ٱلسَّمَآءِ مَآءٗ مُّبَٰرَكٗا فَأَنۢبَتۡنَا بِهِۦ جَنَّٰتٖ وَحَبَّ ٱلۡحَصِيدِ﴾، ﴿وَٱلنَّخۡلَ بَاسِقَٰتٖ لَّهَا طَلۡعٞ نَّضِيدٞ﴾.\n\nثم تأتي الخلاصةُ في كلمتين: إحياءُ الأرض الميتة هو صورةُ خروج الموتى من قبورهم. وفاطرُ تستخلص الأمرَ نفسه من المشهد نفسه: ﴿كَذَٰلِكَ ٱلنُّشُورُ﴾.",
+        plain: "It closes a picture that began two verses before: blessed water from the sky, gardens and grain (50:9), and tall palms with layered fruit (50:10). Then the conclusion: the dead land coming back to life is how the dead will come out of their graves. Fatir draws the same conclusion from the same sight: thus is the resurrection (35:9).",
+        plainAr: "تختم صورةً بدأت قبل آيتين (ق ٩–١٠): ماءٌ مبارك، وجنّاتٌ وحبّ، ونخلٌ عالٍ ثمرُه منضّد. ثم الخلاصة: إحياءُ الأرض الميتة صورةُ خروج الموتى من قبورهم. وفاطرُ تستخلص الأمرَ نفسه من المشهد نفسه (فاطر ٩).",
+        links: [
+          {
+            ref: "Surah Qaf (50:9)",
+            ar: "وَنَزَّلۡنَا مِنَ ٱلسَّمَآءِ مَآءٗ مُّبَٰرَكٗا فَأَنۢبَتۡنَا بِهِۦ جَنَّٰتٖ وَحَبَّ ٱلۡحَصِيدِ",
+            en: "And We have sent down blessed rain from the sky and made grow thereby gardens and grain from the harvest",
+            how: "The picture it closes begins here: We sent down blessed water from the sky.",
+            howAr: "والصورةُ التي تختمها تبدأ هنا: ﴿وَنَزَّلۡنَا مِنَ ٱلسَّمَآءِ مَآءٗ مُّبَٰرَكٗا﴾."
+          }
+        ],
+        ref: "Surah Qaf (50:11), read with 50:9-10 and Fatir (35:9)",
+        refAr: "سورة ق، الآية ١١، مع الآيتين ٩–١٠ وسورة فاطر ٩",
+        strength: "quran"
       }
     ]
   },
@@ -21309,6 +21449,26 @@ const TADABBUR = {
         ],
         ref: "Surah An-Nahl (16:58), read with 16:59 and At-Takwir (81:8-9)",
         refAr: "سورة النحل، الآية ٥٨، مع الآية ٥٩ وسورة التكوير ٨–٩",
+        strength: "quran"
+      },
+      {
+        n: 80,
+        ar: "وَٱللَّهُ جَعَلَ لَكُم مِّنۢ بُيُوتِكُمۡ سَكَنٗا وَجَعَلَ لَكُم مِّن جُلُودِ ٱلۡأَنۡعَٰمِ بُيُوتٗا تَسۡتَخِفُّونَهَا يَوۡمَ ظَعۡنِكُمۡ وَيَوۡمَ إِقَامَتِكُمۡ وَمِنۡ أَصۡوَافِهَا وَأَوۡبَارِهَا وَأَشۡعَارِهَآ أَثَٰثٗا وَمَتَٰعًا إِلَىٰ حِينٖ",
+        why: "And Allah has made your houses a place of rest for you, and made for you from the hides of cattle tents that you find light on the day you travel and the day you camp; and from their wool, fur and hair, furnishings and goods for a time.\n\nAn-Nahl counts the gifts of shelter: the settled home for rest, and the tent of hides that is light to carry and quick to pitch. Even the wool, fur and hair are named, each as something of use.\n\nThe next verse goes on with the shade, the mountain shelters, the garments against heat and the armour against harm, and ends: thus He completes His favour upon you, that you may submit (16:81).",
+        whyAr: "﴿وَٱللَّهُ جَعَلَ لَكُم مِّنۢ بُيُوتِكُمۡ سَكَنٗا وَجَعَلَ لَكُم مِّن جُلُودِ ٱلۡأَنۡعَٰمِ بُيُوتٗا تَسۡتَخِفُّونَهَا يَوۡمَ ظَعۡنِكُمۡ وَيَوۡمَ إِقَامَتِكُمۡ وَمِنۡ أَصۡوَافِهَا وَأَوۡبَارِهَا وَأَشۡعَارِهَآ أَثَٰثٗا وَمَتَٰعًا إِلَىٰ حِينٖ﴾.\n\nتعدّ النحلُ نِعَمَ المأوى: البيتَ الثابتَ للسكون، والخيمةَ من الجلود الخفيفةَ في الحمل السريعةَ في النصب. وحتى الصوفُ والوبرُ والشعرُ مذكورةٌ بأسمائها، كلٌّ منها نافع.\n\nوالآيةُ التالية تكمل: الظلال، وأكنانَ الجبال، والثيابَ التي تقي الحرّ، والدروعَ التي تقي البأس، ثم تُختم: ﴿كَذَٰلِكَ يُتِمُّ نِعۡمَتَهُۥ عَلَيۡكُمۡ لَعَلَّكُمۡ تُسۡلِمُونَ﴾.",
+        plain: "An-Nahl counts the gifts of shelter: the settled home for rest, and the tent of hides, light to carry and quick to pitch. Even wool, fur and hair are named, each as something of use. The next verse goes on with shade, mountain shelters, garments against heat and armour against harm, and ends: thus He completes His favour upon you, that you may submit (16:81).",
+        plainAr: "تعدّ النحلُ نِعَمَ المأوى: البيتَ الثابتَ للسكون، والخيمةَ من الجلود الخفيفةَ في الحمل السريعةَ في النصب. وحتى الصوفُ والوبرُ والشعرُ مذكورةٌ بأسمائها. والآيةُ التالية تكمل (النحل ٨١): الظلالَ، وأكنانَ الجبال، والثيابَ، والدروع، ثم تُختم بإتمام النعمة لعلّهم يُسلمون.",
+        links: [
+          {
+            ref: "Surah An-Nahl (16:81)",
+            ar: "وَٱللَّهُ جَعَلَ لَكُم مِّمَّا خَلَقَ ظِلَٰلٗا وَجَعَلَ لَكُم مِّنَ ٱلۡجِبَالِ أَكۡنَٰنٗا وَجَعَلَ لَكُمۡ سَرَٰبِيلَ تَقِيكُمُ ٱلۡحَرَّ وَسَرَٰبِيلَ تَقِيكُم بَأۡسَكُمۡۚ كَذَٰلِكَ يُتِمُّ نِعۡمَتَهُۥ عَلَيۡكُمۡ لَعَلَّكُمۡ تُسۡلِمُونَ",
+            en: "And Allah has made for you, from that which He has created, shadows and has made for you from the mountains, shelters and has made for you garments which protect you from the heat and garments which protect you from your [enemy in] battle. Thus does He complete His favor upon you that you might submit [to Him].",
+            how: "The next verse goes on with shade, shelters and garments, and ends: thus He completes His favour upon you.",
+            howAr: "والآيةُ التالية تكمل النِّعَم، ثم تُختم: ﴿كَذَٰلِكَ يُتِمُّ نِعۡمَتَهُۥ عَلَيۡكُمۡ لَعَلَّكُمۡ تُسۡلِمُونَ﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:80), read with 16:81",
+        refAr: "سورة النحل، الآية ٨٠، مع الآية ٨١",
         strength: "quran"
       }
     ]

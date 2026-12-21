@@ -8370,8 +8370,12 @@ the home count 578 → 666, runs counted in full):**
     Return links added in 49:2, 28:7, 7:12, 36:79). Home 962.
 49. 2:237, 69:52, 56:59, 28:27, 24:48, 21:57, 71:20, 36:39 (all already
     pointed at; Monday fill 21 December 2026, local evening; Quran only).
-    Home 970. That run (sets 46–49 and Your time) went from 95% to about
-    97% weekly: a set costs roughly half a percent.
+    Home 970.
+50. 18:77, 38:73, 37:95, 50:11, 26:210, 55:15, 16:80, 31:4 (all already
+    pointed at; Monday fill 21 December 2026, local evening; Quran only).
+    Home 978. That run (sets 46–50 and Your time) went from 95% to about
+    97% weekly: a set costs roughly half a percent. The banned-word grep
+    matches 'نحو' inside 'المنحوت' — read the hit before rewording.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
