@@ -6643,6 +6643,26 @@ const TADABBUR = {
         ref: "Surah Al-Qasas (28:27), read with 28:26 and 28:28",
         refAr: "سورة القصص، الآية ٢٧، مع الآيتين ٢٦ و٢٨",
         strength: "quran"
+      },
+      {
+        n: 18,
+        ar: "فَأَصۡبَحَ فِي ٱلۡمَدِينَةِ خَآئِفٗا يَتَرَقَّبُ فَإِذَا ٱلَّذِي ٱسۡتَنصَرَهُۥ بِٱلۡأَمۡسِ يَسۡتَصۡرِخُهُۥۚ قَالَ لَهُۥ مُوسَىٰٓ إِنَّكَ لَغَوِيّٞ مُّبِينٞ",
+        why: "And he was in the city in the morning, afraid, watchful — and there was the man who had sought his help the day before, crying out to him again. Musa said to him: you are clearly one who leads astray.\n\nThe day before, Musa had struck a man in this one's quarrel and killed him without meaning to (28:15). He asked forgiveness and vowed: my Lord, for the favour You have given me, I will never be a helper to the criminals (28:17).\n\nThe next morning the same man was in a new fight. Musa kept his vow: before anything else he told the man the truth about himself.",
+        whyAr: "﴿فَأَصۡبَحَ فِي ٱلۡمَدِينَةِ خَآئِفٗا يَتَرَقَّبُ فَإِذَا ٱلَّذِي ٱسۡتَنصَرَهُۥ بِٱلۡأَمۡسِ يَسۡتَصۡرِخُهُۥۚ قَالَ لَهُۥ مُوسَىٰٓ إِنَّكَ لَغَوِيّٞ مُّبِينٞ﴾.\n\nوفي اليوم السابق ضرب موسى رجلًا في خصومة هذا الرجل فقتله دون قصد (القصص ١٥). فاستغفر وعاهد: ﴿قَالَ رَبِّ بِمَآ أَنۡعَمۡتَ عَلَيَّ فَلَنۡ أَكُونَ ظَهِيرٗا لِّلۡمُجۡرِمِينَ﴾.\n\nوفي الصباح التالي كان الرجلُ نفسُه في عراكٍ جديد. فوفى موسى بعهده: قبل أيّ شيءٍ آخر صارحه بحقيقة حاله.",
+        plain: "The day before, Musa had struck a man in this one's quarrel and killed him without meaning to (28:15). He asked forgiveness and vowed: my Lord, for the favour You have given me, I will never be a helper to the criminals (28:17). The next morning the same man was in a new fight, and Musa kept his vow: before anything else he told him the truth about himself.",
+        plainAr: "في اليوم السابق ضرب موسى رجلًا في خصومة هذا الرجل فقتله دون قصد (القصص ١٥). فاستغفر، وعاهد ربَّه ألّا يكون عونًا للمجرمين، شكرًا لنعمته عليه (١٧). وفي الصباح التالي كان الرجلُ نفسُه في عراكٍ جديد، فوفى موسى بعهده: صارحه أوّلًا بحقيقة حاله.",
+        links: [
+          {
+            ref: "Surah Al-Qasas (28:17)",
+            ar: "قَالَ رَبِّ بِمَآ أَنۡعَمۡتَ عَلَيَّ فَلَنۡ أَكُونَ ظَهِيرٗا لِّلۡمُجۡرِمِينَ",
+            en: "He said, \"My Lord, for the favor You bestowed upon me, I will never be an assistant to the criminals.\"",
+            how: "The vow he had made the day before: my Lord, for the favour You have given me, I will never be a helper to the criminals.",
+            howAr: "والعهدُ الذي قطعه في اليوم السابق: ﴿قَالَ رَبِّ بِمَآ أَنۡعَمۡتَ عَلَيَّ فَلَنۡ أَكُونَ ظَهِيرٗا لِّلۡمُجۡرِمِينَ﴾."
+          }
+        ],
+        ref: "Surah Al-Qasas (28:18), read with 28:15-17",
+        refAr: "سورة القصص، الآية ١٨، مع الآيات ١٥–١٧",
+        strength: "quran"
       }
     ]
   },
@@ -8325,6 +8345,26 @@ const TADABBUR = {
         ],
         ref: "Surah Al 'Imran (3:69), read with 3:68",
         refAr: "سورة آل عمران، الآية ٦٩، مع الآية ٦٨",
+        strength: "quran"
+      },
+      {
+        n: 63,
+        ar: "فَإِن تَوَلَّوۡاْ فَإِنَّ ٱللَّهَ عَلِيمُۢ بِٱلۡمُفۡسِدِينَ",
+        why: "But if they turn away, then Allah knows well the corrupters.\n\nIt closes the passage on 'Isa: the call to come with sons, women and selves and pray that the curse of Allah fall on the liars (3:61), then: this is the true account; there is no god but Allah (3:62).\n\nAfter the argument has been made and the invitation given, the matter is left with Allah, who knows who turns away and why.",
+        whyAr: "﴿فَإِن تَوَلَّوۡاْ فَإِنَّ ٱللَّهَ عَلِيمُۢ بِٱلۡمُفۡسِدِينَ﴾.\n\nوهي تختم المقطعَ عن عيسى: الدعوةَ إلى أن يأتي الطرفان بأبنائهم ونسائهم وأنفسهم ثم يبتهلوا ﴿فَنَجۡعَل لَّعۡنَتَ ٱللَّهِ عَلَى ٱلۡكَٰذِبِينَ﴾، ثم: ﴿إِنَّ هَٰذَا لَهُوَ ٱلۡقَصَصُ ٱلۡحَقُّۚ وَمَا مِنۡ إِلَٰهٍ إِلَّا ٱللَّهُۚ﴾.\n\nفبعد أن قامت الحجّةُ ووُجّهت الدعوة، يُترك الأمرُ لله الذي يعلم من يُعرض ولماذا.",
+        plain: "It closes the passage on 'Isa: the call to come with sons, women and selves and pray that the curse of Allah fall on the liars (3:61), then: this is the true account; there is no god but Allah (3:62). Once the argument is made and the invitation given, the matter is left with Allah, who knows who turns away and why.",
+        plainAr: "تختم المقطعَ عن عيسى (آل عمران ٦١–٦٢): الدعوةَ إلى المباهلة بالأبناء والنساء والأنفس، ثم التأكيدَ أنّ هذا هو الخبرُ الصادق وأنّ الألوهيّة لله وحده. فبعد أن قامت الحجّةُ ووُجّهت الدعوة، يُترك الأمرُ لله الذي يعلم من يُعرض ولماذا.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:62)",
+            ar: "إِنَّ هَٰذَا لَهُوَ ٱلۡقَصَصُ ٱلۡحَقُّۚ وَمَا مِنۡ إِلَٰهٍ إِلَّا ٱللَّهُۚ وَإِنَّ ٱللَّهَ لَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+            en: "Indeed, this is the true narration. And there is no deity except Allah. And indeed, Allah is the Exalted in Might, the Wise.",
+            how: "The verse before: this is the true account; there is no god but Allah.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّ هَٰذَا لَهُوَ ٱلۡقَصَصُ ٱلۡحَقُّۚ وَمَا مِنۡ إِلَٰهٍ إِلَّا ٱللَّهُۚ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:63), read with 3:61-62",
+        refAr: "سورة آل عمران، الآية ٦٣، مع الآيتين ٦١–٦٢",
         strength: "quran"
       }
     ]
@@ -15481,6 +15521,13 @@ const TADABBUR = {
             en: "And We sent him to [his people of] a hundred thousand or more. And they believed, so We gave them enjoyment [of life] for a time.",
             how: "As-Saffat gives their number — a hundred thousand or more — and uses the same words: they believed, so We gave them enjoyment for a time.",
             howAr: "الصافّاتُ تذكر عددَهم: ﴿مِاْئَةِ أَلۡفٍ أَوۡ يَزِيدُونَ﴾، وتستعمل اللفظَ نفسه: ﴿فَـَٔامَنُواْ فَمَتَّعۡنَٰهُمۡ إِلَىٰ حِينٖ﴾."
+          },
+          {
+            ref: "Surah As-Saffat (37:148)",
+            ar: "فَـَٔامَنُواْ فَمَتَّعۡنَٰهُمۡ إِلَىٰ حِينٖ",
+            en: "And they believed, so We gave them enjoyment [of life] for a time.",
+            how: "As-Saffat says the same in four words: they believed, so We gave them enjoyment for a time.",
+            howAr: "والصافّاتُ تقول الشيءَ نفسه: ﴿فَـَٔامَنُواْ فَمَتَّعۡنَٰهُمۡ إِلَىٰ حِينٖ﴾."
           }
         ],
         ref: "Surah Yunus (10:98)",
@@ -17826,6 +17873,33 @@ const TADABBUR = {
         ref: "Surah As-Saffat (37:95), read with 37:96",
         refAr: "سورة الصافات، الآية ٩٥، مع الآية ٩٦",
         strength: "quran"
+      },
+      {
+        n: 148,
+        ar: "فَـَٔامَنُواْ فَمَتَّعۡنَٰهُمۡ إِلَىٰ حِينٖ",
+        why: "And they believed, so We gave them enjoyment for a time.\n\nIt follows the verse on Yunus's mission: We sent him to a hundred thousand or more (37:147). After the whale and his return, his people believed.\n\nYunus (Surah 10) says the same, and calls them the one town whose faith benefited it: the people of Yunus — when they believed, We removed from them the punishment of disgrace in this world and gave them enjoyment for a time (10:98). Both verses end on the same words.",
+        whyAr: "﴿فَـَٔامَنُواْ فَمَتَّعۡنَٰهُمۡ إِلَىٰ حِينٖ﴾.\n\nوتأتي بعد الآية التي تذكر رسالة يونس: ﴿وَأَرۡسَلۡنَٰهُ إِلَىٰ مِاْئَةِ أَلۡفٍ أَوۡ يَزِيدُونَ﴾. فبعد الحوت وعودته آمن قومُه.\n\nوسورةُ يونس تقول الشيءَ نفسه، وتجعلهم القريةَ الوحيدة التي نفعها إيمانُها: ﴿إِلَّا قَوۡمَ يُونُسَ لَمَّآ ءَامَنُواْ كَشَفۡنَا عَنۡهُمۡ عَذَابَ ٱلۡخِزۡيِ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَمَتَّعۡنَٰهُمۡ إِلَىٰ حِينٖ﴾. والآيتان تُختمان بالكلمات نفسها.",
+        plain: "It follows Yunus's mission: We sent him to a hundred thousand or more (37:147). After the whale and his return, his people believed. Surah Yunus says the same and calls them the one town whose faith benefited it — their punishment of disgrace was lifted, and they were given enjoyment for a time (10:98). Both verses end on the same words.",
+        plainAr: "تأتي بعد إرسال يونس إلى قومٍ يبلغ عددُهم مئةَ ألفٍ ويزيد (الصافات ١٤٧). فبعد الحوت وعودته آمن قومُه. وسورةُ يونس تقول الشيءَ نفسه، وتجعلهم القريةَ الوحيدة التي نفعها إيمانُها (يونس ٩٨): رُفع عنهم عذابُ الذلّ في الدنيا، ومُتّعوا إلى أجل. والآيتان تُختمان بالكلمات نفسها.",
+        links: [
+          {
+            ref: "Surah As-Saffat (37:147)",
+            ar: "وَأَرۡسَلۡنَٰهُ إِلَىٰ مِاْئَةِ أَلۡفٍ أَوۡ يَزِيدُونَ",
+            en: "And We sent him to [his people of] a hundred thousand or more.",
+            how: "The verse before: We sent him to a hundred thousand or more.",
+            howAr: "والآيةُ التي قبلها: ﴿وَأَرۡسَلۡنَٰهُ إِلَىٰ مِاْئَةِ أَلۡفٍ أَوۡ يَزِيدُونَ﴾."
+          },
+          {
+            ref: "Surah Yunus (10:98)",
+            ar: "فَلَوۡلَا كَانَتۡ قَرۡيَةٌ ءَامَنَتۡ فَنَفَعَهَآ إِيمَٰنُهَآ إِلَّا قَوۡمَ يُونُسَ لَمَّآ ءَامَنُواْ كَشَفۡنَا عَنۡهُمۡ عَذَابَ ٱلۡخِزۡيِ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَمَتَّعۡنَٰهُمۡ إِلَىٰ حِينٖ",
+            en: "Then has there not been a [single] city that believed so its faith benefited it except the people of Jonah? When they believed, We removed from them the punishment of disgrace in worldly life and gave them enjoyment for a time.",
+            how: "Surah Yunus: the people of Yunus, the one town whose faith benefited it, given enjoyment for a time.",
+            howAr: "وسورةُ يونس: ﴿إِلَّا قَوۡمَ يُونُسَ لَمَّآ ءَامَنُواْ﴾."
+          }
+        ],
+        ref: "Surah As-Saffat (37:148), read with 37:147 and Yunus (10:98)",
+        refAr: "سورة الصافات، الآية ١٤٨، مع الآية ١٤٧ وسورة يونس ٩٨",
+        strength: "quran"
       }
     ]
   },
@@ -19280,6 +19354,26 @@ const TADABBUR = {
         ],
         ref: "Surah Ad-Dukhan (44:58), read with 44:59 and Al-Qamar (54:17)",
         refAr: "سورة الدخان، الآية ٥٨، مع الآية ٥٩ وسورة القمر ١٧",
+        strength: "quran"
+      },
+      {
+        n: 59,
+        ar: "فَٱرۡتَقِبۡ إِنَّهُم مُّرۡتَقِبُونَ",
+        why: "So wait and watch; they too are waiting and watching.\n\nIt is the last verse of Ad-Dukhan, straight after: We have made it easy in your tongue, so that they may take heed (44:58).\n\nThe Quran has been made easy and the reminder given; what remains is to wait. Both sides are waiting.",
+        whyAr: "﴿فَٱرۡتَقِبۡ إِنَّهُم مُّرۡتَقِبُونَ﴾.\n\nوهي آخرُ آيةٍ في الدخان، بعد: ﴿فَإِنَّمَا يَسَّرۡنَٰهُ بِلِسَانِكَ لَعَلَّهُمۡ يَتَذَكَّرُونَ﴾.\n\nفالقرآنُ يُسّر، والتذكيرُ بلغ، ولم يبقَ إلّا الانتظار. والطرفان كلاهما ينتظر.",
+        plain: "It is the last verse of Ad-Dukhan, straight after: We have made it easy in your tongue, so that they may take heed (44:58). The Quran has been made easy and the reminder given; what remains is to wait. Both sides are waiting.",
+        plainAr: "هي آخرُ آيةٍ في الدخان، بعد تيسير القرآن بلسان النبيّ ﷺ لعلّهم يتذكّرون (الدخان ٥٨). فالقرآنُ يُسّر، والتذكيرُ بلغ، ولم يبقَ إلّا الانتظار. والطرفان كلاهما ينتظر.",
+        links: [
+          {
+            ref: "Surah Ad-Dukhan (44:58)",
+            ar: "فَإِنَّمَا يَسَّرۡنَٰهُ بِلِسَانِكَ لَعَلَّهُمۡ يَتَذَكَّرُونَ",
+            en: "And indeed, We have eased the Qur'an in your tongue that they might be reminded.",
+            how: "The verse before: We have made it easy in your tongue, so that they may take heed.",
+            howAr: "والآيةُ التي قبلها: ﴿فَإِنَّمَا يَسَّرۡنَٰهُ بِلِسَانِكَ لَعَلَّهُمۡ يَتَذَكَّرُونَ﴾."
+          }
+        ],
+        ref: "Surah Ad-Dukhan (44:59), read with 44:58",
+        refAr: "سورة الدخان، الآية ٥٩، مع الآية ٥٨",
         strength: "quran"
       }
     ]
@@ -21001,6 +21095,26 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Hijr (15:86), read with 15:85 and 15:87",
         refAr: "سورة الحجر، الآية ٨٦، مع الآيتين ٨٥ و٨٧",
+        strength: "quran"
+      },
+      {
+        n: 6,
+        ar: "وَقَالُواْ يَٰٓأَيُّهَا ٱلَّذِي نُزِّلَ عَلَيۡهِ ٱلذِّكۡرُ إِنَّكَ لَمَجۡنُونٞ",
+        why: "And they said: O you to whom the Reminder has been sent down, you are surely mad.\n\nThey name the very thing they deny — 'you to whom the Reminder has been sent down' — and in the same breath call him mad. The next verse adds their demand: why do you not bring us the angels, if you are truthful (15:7)?\n\nAl-Qalam records the same charge, made with the same word, by people who looked at him with eyes that almost made him slip when they heard the Reminder (68:51).",
+        whyAr: "﴿وَقَالُواْ يَٰٓأَيُّهَا ٱلَّذِي نُزِّلَ عَلَيۡهِ ٱلذِّكۡرُ إِنَّكَ لَمَجۡنُونٞ﴾.\n\nفهم يسمّون الشيءَ الذي ينكرونه، أي الذِّكرَ المنزَّل عليه، ثم يصفونه بالجنون في الجملة نفسها. والآيةُ التالية تذكر طلبَهم: ﴿لَّوۡمَا تَأۡتِينَا بِٱلۡمَلَٰٓئِكَةِ إِن كُنتَ مِنَ ٱلصَّٰدِقِينَ﴾.\n\nوالقلمُ تنقل التهمةَ نفسها باللفظ نفسه، من قومٍ كادوا يُزلقونه بنظراتهم حين سمعوا الذكر: ﴿وَيَقُولُونَ إِنَّهُۥ لَمَجۡنُونٞ﴾.",
+        plain: "They name the very thing they deny — 'you to whom the Reminder has been sent down' — and in the same breath call him mad. The next verse adds their demand: why not bring us the angels, if you are truthful (15:7)? Al-Qalam records the same charge with the same word, from people whose looks almost made him slip when they heard the Reminder (68:51).",
+        plainAr: "هم يسمّون الشيءَ الذي ينكرونه، الذِّكرَ المنزَّل عليه، ثم يصفونه بالجنون في الجملة نفسها. والآيةُ التالية تذكر طلبَهم (الحجر ٧): أن يأتيهم بالملائكة إن كان صادقًا. والقلمُ تنقل التهمةَ نفسها باللفظ نفسه (القلم ٥١)، من قومٍ كادت نظراتُهم تُزلقه حين سمعوا الذكر.",
+        links: [
+          {
+            ref: "Surah Al-Qalam (68:51-52)",
+            ar: "وَإِن يَكَادُ ٱلَّذِينَ كَفَرُواْ لَيُزۡلِقُونَكَ بِأَبۡصَٰرِهِمۡ لَمَّا سَمِعُواْ ٱلذِّكۡرَ وَيَقُولُونَ إِنَّهُۥ لَمَجۡنُونٞ ۝ وَمَا هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ",
+            en: "And indeed, those who disbelieve would almost make you slip with their eyes when they hear the message, and they say, \"Indeed, he is mad.\" But it is not except a reminder to the worlds.",
+            how: "Al-Qalam records the same charge with the same word: and they say, he is surely mad.",
+            howAr: "والقلمُ تنقل التهمةَ نفسها باللفظ نفسه: ﴿وَيَقُولُونَ إِنَّهُۥ لَمَجۡنُونٞ﴾."
+          }
+        ],
+        ref: "Surah Al-Hijr (15:6), read with 15:7 and Al-Qalam (68:51)",
+        refAr: "سورة الحجر، الآية ٦، مع الآية ٧ وسورة القلم ٥١",
         strength: "quran"
       }
     ]
@@ -22851,6 +22965,26 @@ const TADABBUR = {
         ref: "Surah 'Abasa (80:13), read with 80:11-16 and Al-Waqi'ah (56:79)",
         refAr: "سورة عبس، الآية ١٣، مع الآيات ١١–١٦ وسورة الواقعة ٧٩",
         strength: "quran"
+      },
+      {
+        n: 14,
+        ar: "مَّرۡفُوعَةٖ مُّطَهَّرَةِۭ",
+        why: "Raised high, purified.\n\nIt continues the description of the Quran begun in the verse before: in honoured pages (80:13). Then come those who carry them: in the hands of scribes (80:15), noble and dutiful (80:16).\n\nFour short verses, each a few words: where the Quran is written, how high and pure it is, and who carries it.",
+        whyAr: "﴿مَّرۡفُوعَةٖ مُّطَهَّرَةِۭ﴾.\n\nوهي تكمل وصفَ القرآن الذي بدأ في الآية التي قبلها: ﴿فِي صُحُفٖ مُّكَرَّمَةٖ﴾. ثم يأتي حاملوها: ﴿بِأَيۡدِي سَفَرَةٖ﴾، ﴿كِرَامِۭ بَرَرَةٖ﴾.\n\nأربعُ آياتٍ قصيرة، في كلٍّ منها كلماتٌ قليلة: أين يُكتب القرآن، وما علوُّه وطهارتُه، ومن يحمله.",
+        plain: "It continues the description begun in the verse before: in honoured pages (80:13); then come those who carry them, in the hands of scribes (80:15), noble and dutiful (80:16). Four short verses: where the Quran is written, how high and pure it is, and who carries it.",
+        plainAr: "تكمل وصفَ القرآن الذي بدأ في الآية التي قبلها (عبس ١٣)، ثم يأتي حاملوها (١٥–١٦). أربعُ آياتٍ قصيرة: أين يُكتب القرآن، وما علوُّه وطهارتُه، ومن يحمله.",
+        links: [
+          {
+            ref: "Surah Abasa (80:13)",
+            ar: "فِي صُحُفٖ مُّكَرَّمَةٖ",
+            en: "[It is recorded] in honored sheets,",
+            how: "The verse before: in honoured pages.",
+            howAr: "والآيةُ التي قبلها: ﴿فِي صُحُفٖ مُّكَرَّمَةٖ﴾."
+          }
+        ],
+        ref: "Surah 'Abasa (80:14), read with 80:13 and 80:15-16",
+        refAr: "سورة عبس، الآية ١٤، مع الآية ١٣ والآيتين ١٥–١٦",
+        strength: "quran"
       }
     ]
   },
@@ -22928,6 +23062,26 @@ const TADABBUR = {
         ],
         ref: "Surah At-Takwir (81:19), read with 81:20-21 and Al-Haqqah (69:40-41); who the messenger is in each: Tafsir Ibn Kathir on 81:19 and 69:40",
         refAr: "سورة التكوير، الآية ١٩، مع الآيتين ٢٠ و٢١ وسورة الحاقّة ٤٠–٤١؛ ومن الرسولُ في كلّ موضع: تفسير ابن كثير عند الآيتين",
+        strength: "tafsir"
+      },
+      {
+        n: 20,
+        ar: "ذِي قُوَّةٍ عِندَ ذِي ٱلۡعَرۡشِ مَكِينٖ",
+        why: "Possessed of power, secure in rank with the Lord of the Throne.\n\nIt continues the description of 'a noble messenger' whose word the Quran is (81:19). Ibn Kathir explains that the messenger here is Jibril. The next verse completes the picture: obeyed there, and trustworthy (81:21).\n\nFour qualities of the one who brought the revelation down: noble, strong, near to Allah in rank, obeyed and trustworthy. And the verses go on to the Prophet ﷺ: your companion is not mad (81:22).",
+        whyAr: "﴿ذِي قُوَّةٍ عِندَ ذِي ٱلۡعَرۡشِ مَكِينٖ﴾.\n\nوهي تكمل وصفَ الرسول الكريم الذي القرآنُ قولُه: ﴿إِنَّهُۥ لَقَوۡلُ رَسُولٖ كَرِيمٖ﴾. ويبيّن ابنُ كثير أنّ الرسول هنا جبريل. والآيةُ التالية تُتمّ الصورة: ﴿مُّطَاعٖ ثَمَّ أَمِينٖ﴾.\n\nأربعُ صفاتٍ لمن نزل بالوحي: كريم، وقويّ، وذو مكانةٍ عند الله، ومطاعٌ أمين. ثم تنتقل الآياتُ إلى النبيّ ﷺ: ﴿وَمَا صَاحِبُكُم بِمَجۡنُونٖ﴾.",
+        plain: "It continues the description of 'a noble messenger' whose word the Quran is (81:19); Ibn Kathir explains that the messenger here is Jibril. The next verse completes it: obeyed there, and trustworthy (81:21). Four qualities of the one who brought the revelation down — noble, strong, near in rank, obeyed and trustworthy — then the verses turn to the Prophet ﷺ: your companion is not mad (81:22).",
+        plainAr: "تكمل وصفَ الرسول الكريم الذي القرآنُ قولُه (التكوير ١٩)، ويبيّن ابنُ كثير أنّه جبريل. والآيةُ التالية تُتمّ الصورة (٢١): مطاعٌ هناك، أمين. أربعُ صفاتٍ لمن نزل بالوحي: كريم، وقويّ، وذو مكانة، ومطاعٌ أمين. ثم تنتقل الآياتُ إلى النبيّ ﷺ (٢٢): ليس صاحبُهم مجنونًا.",
+        links: [
+          {
+            ref: "Surah At-Takwir (81:19)",
+            ar: "إِنَّهُۥ لَقَوۡلُ رَسُولٖ كَرِيمٖ",
+            en: "[That] indeed, the Qur'an is a word [conveyed by] a noble messenger",
+            how: "The verse before: it is the word of a noble messenger.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّهُۥ لَقَوۡلُ رَسُولٖ كَرِيمٖ﴾."
+          }
+        ],
+        ref: "Surah At-Takwir (81:20), read with 81:19 and 81:21-22; the messenger as Jibril: Ibn Kathir",
+        refAr: "سورة التكوير، الآية ٢٠، مع الآية ١٩ والآيتين ٢١–٢٢؛ والرسولُ جبريل: ابن كثير",
         strength: "tafsir"
       }
     ]
@@ -24416,6 +24570,13 @@ const TADABBUR = {
             en: "Does he not know that Allah sees?",
             how: "The surah ends with the servant told to prostrate and draw near; five verses earlier it gave the fact that makes it possible: does he not know that Allah sees?",
             howAr: "تُختم السورةُ بأمر العبد بالسجود والاقتراب، وقبلها بخمس آيات ذكرت الحقيقةَ التي تجعل ذلك ممكنًا: ﴿أَلَمۡ يَعۡلَم بِأَنَّ ٱللَّهَ يَرَىٰ﴾؟"
+          },
+          {
+            ref: "Surah Al-Alaq (96:10)",
+            ar: "عَبۡدًا إِذَا صَلَّىٰٓ",
+            en: "A servant when he prays?",
+            how: "The one forbidden, nine verses earlier: a servant when he prays.",
+            howAr: "والممنوعُ، قبل تسع آيات: ﴿عَبۡدًا إِذَا صَلَّىٰٓ﴾."
           }
         ],
         ref: "Surah Al-'Alaq (96:19)",
@@ -24481,6 +24642,33 @@ const TADABBUR = {
         ref: "Surah Al-'Alaq (96:9), read with 96:10-19; Abu Jahl's threat: Sahih Muslim 2797, from Abu Hurayrah",
         refAr: "سورة العلق، الآية ٩، مع الآيات ١٠–١٩؛ وتهديدُ أبي جهل: صحيح مسلم ٢٧٩٧، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 10,
+        ar: "عَبۡدًا إِذَا صَلَّىٰٓ",
+        why: "A servant when he prays?\n\nIt completes the question begun in the verse before: have you seen the one who forbids (96:9)? Who is forbidden, and from what? A servant, from his prayer.\n\nThe surah answers at its end, addressing the one who prays: no! do not obey him; prostrate and draw near (96:19). The obstruction is met not with argument but with more prayer.",
+        whyAr: "﴿عَبۡدًا إِذَا صَلَّىٰٓ﴾.\n\nوهي تكمل السؤالَ الذي بدأ في الآية التي قبلها: ﴿أَرَءَيۡتَ ٱلَّذِي يَنۡهَىٰ﴾. من الممنوع، وعمّ يُمنع؟ عبدٌ، عن صلاته.\n\nوالسورةُ تجيب في آخرها، مخاطبةً المصلّي: ﴿كـَلَّا لَا تُطِعۡهُ وَٱسۡجُدۡۤ وَٱقۡتَرِب۩﴾. فالمنعُ يُقابَل لا بالجدال بل بمزيدٍ من الصلاة.",
+        plain: "It completes the question begun in the verse before: have you seen the one who forbids (96:9)? Who is forbidden, and from what? A servant, from his prayer. The surah answers at its end, speaking to the one who prays: no! do not obey him; prostrate and draw near (96:19). The obstruction is met not with argument but with more prayer.",
+        plainAr: "تكمل السؤالَ الذي بدأ في الآية التي قبلها (العلق ٩). من الممنوع، وعمّ يُمنع؟ عبدٌ، عن صلاته. والسورةُ تجيب في آخرها مخاطبةً المصلّي (١٩): لا يطيعه، بل يسجد ويقترب. فالمنعُ يُقابَل لا بالجدال بل بمزيدٍ من الصلاة.",
+        links: [
+          {
+            ref: "Surah Al-Alaq (96:9)",
+            ar: "أَرَءَيۡتَ ٱلَّذِي يَنۡهَىٰ",
+            en: "Have you seen the one who forbids",
+            how: "The question it completes: have you seen the one who forbids?",
+            howAr: "والسؤالُ الذي تكمله: ﴿أَرَءَيۡتَ ٱلَّذِي يَنۡهَىٰ﴾."
+          },
+          {
+            ref: "Surah Al-Alaq (96:19)",
+            ar: "كـَلَّا لَا تُطِعۡهُ وَٱسۡجُدۡۤ وَٱقۡتَرِب۩",
+            en: "No! Do not obey him. But prostrate and draw near [to Allah].",
+            how: "The surah's answer at its end: no! do not obey him; prostrate and draw near.",
+            howAr: "وجوابُ السورة في آخرها: ﴿كـَلَّا لَا تُطِعۡهُ وَٱسۡجُدۡۤ وَٱقۡتَرِب۩﴾."
+          }
+        ],
+        ref: "Surah Al-'Alaq (96:10), read with 96:9 and 96:19",
+        refAr: "سورة العلق، الآية ١٠، مع الآيتين ٩ و١٩",
+        strength: "quran"
       }
     ]
   },
