@@ -1,0 +1,23 @@
+=== 63
+h: "The servants of the Most Merciful walk on the earth gently, and when the ignorant address them they say: Peace"
+hAr: {25:63|وعباد الرحمن الذين يمشون على الأرض هونا} — مدحٌ أم ذمّ؟
+said: الهوان على وجهين: أحدهما: تذلل الإنسان في نفسه لما لا يلحق به غضاضة، فيمدح به نحو قوله: {25:63|وعباد الرحمن الذين يمشون على الأرض هونا} ... الثاني: أن يكون من جهة متسلط مستخف به فيذم به ... وقوله: {25:63|وإذا خاطبهم الجاهلون قالوا سلاما}، أي: نطلب منكم السلامة، فيكون قوله (سلاما) نصبا بإضمار فعل، وقيل: معناه: قالوا سلاما، أي: سدادا من القول، فعلى هذا يكون صفة لمصدر محذوف
+en: Hawn, lowliness, is of two kinds. One is a person humbling himself in a way that brings him no disgrace — and he is praised for it: "the servants of the Most Merciful are those who walk on the earth gently (hawnan)". The other is lowliness that comes from someone overbearing who holds him cheap — and that is blamed.
+"And when the ignorant address them, they say: salam" means: we ask of you to be left in peace — the word standing for a sentence left unsaid. Or, it was said, it means they say what is sound and right.
+ar: «الهوان» على وجهين: أحدهما تذلّل الإنسان في نفسه لما لا يلحقه به غضاضة، فيُمدح به، نحو: {25:63|وعباد الرحمن الذين يمشون على الأرض هونا}؛ والثاني أن يكون من جهة متسلّطٍ مستخفٍّ به، فيُذمّ به.
+و{25:63|وإذا خاطبهم الجاهلون قالوا سلاما} أي: نطلب منكم السلامة؛ وقيل معناه: قالوا سدادًا من القول.
+link: 31:19 | واقصد في مشيك واغضض من صوتك | Walking with measure | القصد في المشي
+link: 28:55 | وإذا سمعوا اللغو أعرضوا عنه | Turning from idle talk | الإعراض عن اللغو
+link: 17:37 | ولا تمش في الأرض مرحا | Not with swagger | لا مرح ولا كبر
+
+=== 74
+h: "Grant us in our spouses and children the coolness of our eyes, and make us leaders of the God-fearing"
+hAr: {25:74|هب لنا من أزواجنا وذرياتنا قرة أعين} — ما «قرّة العين»؟
+said: وقرت عينه تقر: سرت، قال: {20:40|كي تقر عينها}، وقيل لمن يسر به: قرة عين، قال: {28:9|قرت عين لي ولك}، وقوله: {25:74|هب لنا من أزواجنا وذرياتنا قرة أعين}، قيل: أصله من القر، أي: البرد، فقرت عينه، قيل: معناه بردت فصحت، وقيل: بل لأن للسرور دمعة باردة قارة، وللحزن دمعة حارة، ولذلك يقال فيمن يدعى عليه: أسخن الله عينه، وقيل: هو من القرار. والمعنى: أعطاه الله ما تسكن به عينه فلا يطمح إلى غيره ... والإمام: المؤتم به، إنسانا كأن يقتدى بقوله أو فعله، أو كتابا، أو غير ذلك محقا كان أو مبطلا، وجمعه: أئمة ... وقوله: {25:74|واجعلنا للمتقين إماما}
+en: "His eye was cooled" means he was glad: "so that her eye might be cooled"; and someone who gladdens you is called "a coolness of the eye": "a coolness of the eye for me and for you"; "grant us in our spouses and children the coolness of our eyes". Some said the root is qurr, cold: his eye was cooled, and so made well. Others said it is because the tear of joy is cool and the tear of grief is hot — which is why one curses a man with "may Allah make his eye hot". Others took it from qarar, settling: Allah gave him what his eye can rest on, so that it does not reach for anything else.
+And an imam is one who is followed — a person whose word or deed is copied, or a book, or anything else, in the right or in the wrong. "And make us leaders of the God-fearing."
+ar: «قرّت عينه»: سُرّ، قال: {20:40|كي تقر عينها}، وقيل لمن يُسَرّ به: قرّة عين: {28:9|قرت عين لي ولك}، و{25:74|هب لنا من أزواجنا وذرياتنا قرة أعين}. قيل: أصله من «القُرّ» أي البرد، فقرّت عينه: بردت فصحّت؛ وقيل: لأنّ للسرور دمعةً باردة، وللحزن دمعةً حارّة، ولذلك يقال فيمن يُدعى عليه: أسخن الله عينه. وقيل: هو من «القرار»، والمعنى: أعطاه الله ما تسكن به عينه فلا يطمح إلى غيره.
+و«الإمام»: المؤتمّ به، إنسانًا يُقتدى بقوله أو فعله، أو كتابًا، أو غير ذلك، محقًّا كان أو مبطلًا: {25:74|واجعلنا للمتقين إماما}.
+link: 3:38 | رب هب لي من لدنك ذرية طيبة | Zakariyya asks for a child | دعاء زكريّا
+link: 52:21 | ألحقنا بهم ذريتهم | Families joined in Paradise | إلحاق الذرّيّة بآبائهم
+link: 32:24 | وجعلنا منهم أئمة يهدون بأمرنا لما صبروا | Leaders, through patience | الإمامة بالصبر

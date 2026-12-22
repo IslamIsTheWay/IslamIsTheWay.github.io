@@ -30,7 +30,7 @@ AREAS = [
     dict(id="raghib", icon="📜",
          paths=["js/raghib.js", "js/raghib-index.js", "js/raghib/"],
          title="Ar-Raghib al-Isfahani on the Quran",
-         blurb="His own explanation of the verses: through the first five surahs from his tafsir, and after them from his dictionary of the Quran — now as far as Surah Ta-Ha. Every word of his is checked letter by letter against the printed book, every verse he connects is in the Mushaf's own text, and the page he said it on is printed with it.",
+         blurb="His own explanation of the verses: through the first five surahs from his tafsir, and after them from his dictionary of the Quran — now as far as Surah Ar-Rum. Every word of his is checked letter by letter against the printed book, every verse he connects is in the Mushaf's own text, and the page he said it on is printed with it.",
          href="quran.html", cta="Open the Quran"),
     dict(id="comfort", icon="🌙",
          paths=["js/reading.js", "js/nav.js", "js/resume.js", "js/quran-search.js"],

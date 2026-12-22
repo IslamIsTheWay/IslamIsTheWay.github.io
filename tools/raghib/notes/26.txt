@@ -1,0 +1,23 @@
+=== 89
+h: "except whoever comes to Allah with a sound heart" — what soundness is
+hAr: {26:89|إلا من أتى الله بقلب سليم} — ما «القلب السليم»؟
+said: السلم والسلامة: التعري من الآفات الظاهرة والباطنة، قال: {26:89|بقلب سليم}، أي: متعر من الدغل، فهذا في الباطن، وقال تعالى: {2:71|مسلمة لا شية فيها}، فهذا في الظاهر ... والسلامة الحقيقية ليست إلا في الجنة، إذ فيها بقاء بلا فناء، وغنى بلا فقر، وعز بلا ذل، وصحة بلا سقم، كما قال تعالى: {6:127|لهم دار السلام عند ربهم}، أي: السلامة
+en: Silm and salama are being stripped bare of every blight, outward and inward. "With a sound heart" means a heart stripped of hidden rot and ill will — that is soundness within; "sound, with no blemish on her", said of the cow, is soundness without.
+And true soundness is only in Paradise, for in it there is lasting with no ending, wealth with no need, honour with no humiliation, and health with no sickness: "theirs is the Home of Salam with their Lord" — the home of soundness.
+ar: «السِّلم» و«السلامة»: التعرّي من الآفات الظاهرة والباطنة. {26:89|بقلب سليم}: متعرٍّ من الدَّغَل — وهذا في الباطن —، و{2:71|مسلمة لا شية فيها} في الظاهر.
+والسلامة الحقيقية ليست إلا في الجنّة، إذ فيها بقاءٌ بلا فناء، وغنًى بلا فقر، وعزٌّ بلا ذلّ، وصحّةٌ بلا سقم: {6:127|لهم دار السلام عند ربهم} أي: دار السلامة.
+link: 26:88 | يوم لا ينفع مال ولا بنون | The day wealth is no use | يومَ لا ينفع المال
+link: 37:84 | إذ جاء ربه بقلب سليم | Ibrahim came with it | إبراهيم والقلب السليم
+link: 50:33 | وجاء بقلب منيب | A heart that turns back to Him | القلب المنيب
+
+=== 225
+h: "Do you not see that they roam in every valley?" — the poets
+hAr: {26:225|ألم تر أنهم في كل واد يهيمون} — أيّ وادٍ؟
+said: أصل الوادي: الموضع الذي يسيل فيه الماء، ومنه سمي المفرج بين الجبلين واديا ... ويستعار الوادي للطريقة كالمذهب والأسلوب، فيقال: فلان في واد غير واديك. قال تعالى: {26:225|ألم تر أنهم في كل واد يهيمون} فإنه يعني أساليب الكلام من المدح والهجاء، والجدل والغزل، وغير ذلك من الأنواع ... والهيام: داء يأخذ الإبل من العطش، ويضرب به المثل فيمن اشتد به العشق، قال: {26:225|ألم تر أنهم في كل واد يهيمون} أي: في كل نوع من الكلام يغلون في المدح والذم، وسائر الأنواع المختلفات، ومنه: الهائم على وجهه المخالف للقصد الذاهب على وجهه
+en: A wadi, at root, is the place where water runs, and from it the gap between two mountains is called a wadi. It is borrowed for a way of going — a school, a manner: "he is in a valley other than yours". "Do you not see that they roam in every valley?" means the manners of speech: praise and lampoon, argument and love poetry, and the rest.
+Hiyam is a sickness that takes camels from thirst, and it is the proverb for one whose passion has grown too strong. So "they hama in every valley" means: in every kind of speech they go too far, in praise and in blame and in all the rest — and from it comes "wandering where his face points": the one who goes against any aim and drifts wherever he is facing.
+ar: أصل «الوادي»: الموضع الذي يسيل فيه الماء، ومنه سُمّي المنفرج بين الجبلين واديًا. ويُستعار للطريقة كالمذهب والأسلوب، فيقال: فلانٌ في وادٍ غير واديك. فـ{26:225|ألم تر أنهم في كل واد يهيمون} يعني: أساليب الكلام، من المدح والهجاء، والجدل والغزل، وغير ذلك.
+و«الهُيام»: داءٌ يأخذ الإبل من العطش، ويُضرب به المثل فيمن اشتدّ به العشق؛ فهم في كلّ نوعٍ من الكلام يَغلون في المدح والذمّ وسائر الأنواع. ومنه الهائمُ على وجهه: المخالف للقصد، الذاهب على وجهه.
+link: 26:224 | والشعراء يتبعهم الغاوون | Who follows the poets | من يتّبع الشعراء
+link: 26:226 | وأنهم يقولون ما لا يفعلون | Saying what they do not do | قولٌ بلا فعل
+link: 26:227 | إلا الذين آمنوا وعملوا الصالحات وذكروا الله كثيرا | The poets excepted | المستثنَون منهم

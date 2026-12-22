@@ -1,0 +1,23 @@
+=== 1
+h: "The believers have succeeded" — what falah is
+hAr: {23:1|قد أفلح المؤمنون} — ما «الفلاح»؟
+said: الفلح: الشق، وقيل: الحديد بالحديد يفلح، أي: يشق. والفلّاح: الأكّار لذلك، والفلاح: الظفر وإدراك بغية، وذلك ضربان: دنيوي وأخروي، فالدنيوي: الظفر بالسعادات التي تطيب بها حياة الدنيا، وهو البقاء والغنى والعز ... وفلاح أخروي، وذلك أربعة أشياء: بقاء بلا فناء، وغنى بلا فقر، وعز بلا ذل، وعلم بلا جهل ... وقال تعالى: {29:64|وإن الدار الآخرة لهي الحيوان}، {58:22|ألا إن حزب الله هم المفلحون}، {87:14|قد أفلح من تزكى}، {91:9|قد أفلح من زكاها}، {23:1|قد أفلح المؤمنون}
+en: Falh is splitting — "iron is split by iron" — and the fallah, the ploughman, is named for splitting the ground. Falah is winning and reaching what one seeks, and it is of two kinds. The worldly kind is winning the happinesses that make life in this world good: lasting, wealth and standing. The kind in the next life is four things: lasting with no ending, wealth with no need, honour with no humiliation, and knowledge with no ignorance.
+"The home of the next life — that is the real life"; "Allah's party are the ones who succeed"; "successful is he who purifies himself"; "successful is he who purifies it"; "The believers have succeeded."
+ar: «الفَلْح»: الشقّ — وقيل: الحديد بالحديد يُفلَح أي يُشقّ —، ومنه سُمّي الأكّار فلّاحًا. و«الفلاح»: الظفر وإدراك البُغية، وهو ضربان: دنيويّ، وهو الظفر بالسعادات التي تطيب بها حياة الدنيا: البقاء والغنى والعزّ؛ وأخرويّ، وهو أربعة أشياء: بقاءٌ بلا فناء، وغنًى بلا فقر، وعزٌّ بلا ذلّ، وعلمٌ بلا جهل.
+ثم يسوق: {29:64|وإن الدار الآخرة لهي الحيوان}، و{58:22|ألا إن حزب الله هم المفلحون}، و{87:14|قد أفلح من تزكى}، و{91:9|قد أفلح من زكاها}، و{23:1|قد أفلح المؤمنون}.
+link: 23:11 | الذين يرثون الفردوس هم فيها خالدون | Their success, named | ميراث الفردوس
+link: 3:185 | فمن زحزح عن النار وأدخل الجنة فقد فاز | Who has really won | الفوز الحقيقيّ
+link: 62:10 | واذكروا الله كثيرا لعلكم تفلحون | Remembrance, and success | الذكر والفلاح
+
+=== 115
+h: "Did you think that We created you in vain?" — what 'abath is
+hAr: {23:115|أفحسبتم أنما خلقناكم عبثا} — ما «العبث»؟
+said: العبث: أن يخلط بعمله لعبا، من قولهم: عبثت الأقط، والعبث: طعام مخلوط بشيء، ومنه قيل: العوبثاني لتمر وسمن وسويق مختلط. قال تعالى: {26:128|أتبنون بكل ريع آية تعبثون}، ويقال لما ليس له غرض صحيح: عبث. قال: {23:115|أفحسبتم أنما خلقناكم عبثا}
+en: 'Abath is mixing play into one's work — from "I 'abathtu the dried curd", mixed it up; a dish is called 'abath when it is mixed with something, and dates, ghee and meal stirred together were called 'awbathani. "Do you build a monument on every height, playing (ta'bathun)?" And whatever has no sound purpose is called 'abath: "Did you think that We created you in vain?"
+So the question is: did you think your life was play, a thing with no sound purpose?
+ar: «العبث»: أن يخلط الإنسان بعمله لعبًا، من قولهم: عبثتُ الأقِط أي خلطته؛ و«العبث» أيضًا طعامٌ مخلوطٌ بشيء، ومنه قيل «العوبثانيّ» لتمرٍ وسمنٍ وسويقٍ مختلط. قال: {26:128|أتبنون بكل ريع آية تعبثون}. ويقال لما ليس له غرضٌ صحيح: عبث، قال: {23:115|أفحسبتم أنما خلقناكم عبثا}.
+فالسؤال: أظننتم أنّ خلقكم لعبٌ، لا غرض صحيحًا له؟
+link: 23:116 | فتعالى الله الملك الحق | Far above that | تعالى الله عن العبث
+link: 51:56 | وما خلقت الجن والإنس إلا ليعبدون | What we were made for | الغاية من الخلق
+link: 38:27 | وما خلقنا السماء والأرض وما بينهما باطلا | Nothing made for nothing | لا شيء خُلق باطلًا

@@ -1,0 +1,23 @@
+=== 46
+h: "It is not the eyes that go blind, but the hearts within the chests"
+hAr: {22:46|فإنها لا تعمى الأبصار ولكن تعمى القلوب التي في الصدور} — أيّ العمَيَين أشدّ؟
+said: العمى يقال في افتقاد البصر والبصيرة، ويقال في الأول: أعمى، وفي الثاني: أعمى وعم، وعلى الأول قوله: {80:2|أن جاءه الأعمى}، وعلى الثاني ما ورد من ذم العمى في القرآن نحو قوله: {2:18|صم بكم عمي}، وقوله: {5:71|فعموا وصموا}، بل لم يعد افتقاد البصر في جنب افتقاد البصيرة عمى حتى قال: {22:46|فإنها لا تعمى الأبصار ولكن تعمى القلوب التي في الصدور} ... وقوله: {22:46|فإنها لا تعمى الأبصار ولكن تعمى القلوب التي في الصدور}، أي: العقول التي هي مندرسة فيما بين سائر القوى وليست بمهتدية، والله أعلم بذلك، وبوجه الصواب فيه
+en: Blindness is said of losing sight and of losing insight. "That the blind man came to him" is the first kind; the second is the blindness the Quran condemns: "deaf, dumb, blind"; "they went blind and deaf". In fact, beside the loss of insight, the loss of sight is not counted as blindness at all — so that He said: "It is not the eyes that go blind, but the hearts within the chests."
+And the hearts within the chests, ar-Raghib says, are the minds — buried among a person's other powers and not guided. Then he adds: "Allah knows best about that, and the right way to read it."
+ar: «العمى» يقال في فقد البصر وفقد البصيرة؛ يقال في الأوّل: أعمى، وفي الثاني: أعمى وعَمٍ. فمن الأوّل {80:2|أن جاءه الأعمى}، ومن الثاني ما ذمّه القرآن من العمى: {2:18|صم بكم عمي}، و{5:71|فعموا وصموا}. بل لم يُعدّ فقدُ البصر — إلى جنب فقد البصيرة — عمًى، حتّى قال: {22:46|فإنها لا تعمى الأبصار ولكن تعمى القلوب التي في الصدور}.
+والقلوب التي في الصدور عنده: العقول، مندرسةً بين سائر قوى الإنسان، غير مهتدية؛ ثم يقول: والله أعلم بذلك وبوجه الصواب فيه.
+link: 7:179 | لهم قلوب لا يفقهون بها ولهم أعين لا يبصرون بها | Eyes that do not see | قلوبٌ لا تفقه
+link: 17:72 | ومن كان في هذه أعمى فهو في الآخرة أعمى | Blind here, blind there | عمى الدنيا والآخرة
+link: 6:104 | قد جاءكم بصائر من ربكم | Insights have come | البصائر
+
+=== 78
+h: "Strive for Allah as He should be striven for… He has placed no hardship on you in the religion"
+hAr: {22:78|وجاهدوا في الله حق جهاده} و{22:78|وما جعل عليكم في الدين من حرج}
+said: الجَهد والجُهد: الطاقة والمشقة، وقيل: الجَهد بالفتح: المشقة، والجُهد: الوسع ... والاجتهاد: أخذ النفس ببذل الطاقة وتحمل المشقة، يقال: جهدت رأيي وأجهدته: أتعبته بالفكر، والجهاد والمجاهدة: استفراغ الوسع في مدافعة العدو، والجهاد ثلاثة أضرب: مجاهدة العدو الظاهر. ومجاهدة الشيطان. ومجاهدة النفس. وتدخل ثلاثتها في قوله تعالى: {22:78|وجاهدوا في الله حق جهاده} ... أصل الحرج والحراج مجتمع الشيئين، وتصور منه ضيق ما بينهما، فقيل للضيق: حرج، وللإثم حرج، قال تعالى: {4:65|ثم لا يجدوا في أنفسهم حرجا}، وقال عز وجل: {22:78|وما جعل عليكم في الدين من حرج} ... وقوله: {2:286|لا يكلف الله نفسا إلا وسعها} أي: ما يعدونه مشقة فهو سعة في المآل. نحو قوله: {22:78|وما جعل عليكم في الدين من حرج ملة أبيكم}
+en: Jahd and juhd are capacity and hardship — some say jahd, with a, is the hardship, and juhd, with u, the capacity. Ijtihad is making oneself spend one's capacity and bear the hardship: "I jahadtu my opinion" means I wore it out with thinking. Jihad is spending all one's capacity in pushing back an enemy, and it is of three kinds: against the visible enemy, against Shaytan, and against the self — and all three come into "Strive for Allah as He should be striven for."
+Haraj, at root, is the place where two things meet, and from it the narrowness between them was pictured — so narrowness is called haraj, and so is sin: "then find in themselves no haraj"; "He has placed no haraj on you in the religion". And "Allah does not burden a soul beyond its capacity" means: what people count as hardship turns out, in the end, to be ease — like "He has placed no hardship on you in the religion, the way of your father".
+ar: «الجَهد» و«الجُهد»: الطاقة والمشقّة، وقيل: الجَهد بالفتح المشقّة، والجُهد الوسع. و«الاجتهاد»: أخذ النفس ببذل الطاقة وتحمّل المشقّة، يقال: جهدتُ رأيي: أتعبته بالفكر. و«الجهاد»: استفراغ الوسع في مدافعة العدوّ، وهو ثلاثة أضرب: مجاهدة العدوّ الظاهر، ومجاهدة الشيطان، ومجاهدة النفس — وتدخل ثلاثتها في قوله: {22:78|وجاهدوا في الله حق جهاده}.
+و«الحرج» أصله مجتمع الشيئين، وتُصُوّر منه ضيق ما بينهما، فقيل للضيق: حرج، وللإثم: حرج: {4:65|ثم لا يجدوا في أنفسهم حرجا}، و{22:78|وما جعل عليكم في الدين من حرج}. و{2:286|لا يكلف الله نفسا إلا وسعها} أي: ما يعدّونه مشقّةً فهو سعةٌ في المآل، نحو: {22:78|وما جعل عليكم في الدين من حرج ملة أبيكم}.
+link: 29:69 | والذين جاهدوا فينا لنهدينهم سبلنا | Strive, and be guided | من جاهد هُدي
+link: 2:185 | يريد الله بكم اليسر ولا يريد بكم العسر | Ease, not hardship | اليسر لا العسر
+link: 5:6 | ما يريد الله ليجعل عليكم من حرج | No hardship intended | لا يريد بكم حرجًا

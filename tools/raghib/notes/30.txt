@@ -1,0 +1,23 @@
+=== 22
+h: "the difference of your tongues and your colours"
+hAr: {30:22|واختلاف ألسنتكم وألوانكم} — ما الآية في اختلاف الألسنة والألوان؟
+said: {30:22|واختلاف ألسنتكم وألوانكم} فاختلاف الألسنة إشارة إلى اختلاف اللغات، وإلى اختلاف النغمات، فإن لكل إنسان نغمة مخصوصة يميزها السمع، كما أن له صورة مخصوصة يميزها البصر ... وقوله: {30:22|واختلاف ألسنتكم وألوانكم} فإشارة إلى أنواع الألوان واختلاف الصور التي يختص كل واحد بهيئة غير هيئة صاحبه، وسحناء غير سحنائه مع كثرة عددهم، وذلك تنبيه على سعة قدرته
+en: "The difference of your tongues" points to the difference of languages — and to the difference of voices: every person has his own tone, which the ear can tell apart, just as he has his own face, which the eye can tell apart.
+And "your colours" points to the kinds of colouring and the difference of faces — each one with a look that is not his fellow's, and a complexion that is not his fellow's, for all their great number. And that is a pointer to how wide His power is.
+ar: {30:22|واختلاف ألسنتكم} إشارةٌ إلى اختلاف اللغات، وإلى اختلاف النغمات: فلكلّ إنسانٍ نغمةٌ مخصوصة يميّزها السمع، كما أنّ له صورةً مخصوصة يميّزها البصر.
+و{30:22|وألوانكم} إشارةٌ إلى أنواع الألوان واختلاف الصور: يختصّ كلُّ واحدٍ بهيئةٍ غير هيئة صاحبه، وسَحْناءَ غير سحنائه، مع كثرة عددهم؛ وذلك تنبيهٌ على سعة قدرته.
+link: 49:13 | وجعلناكم شعوبا وقبائل لتعارفوا | Made different, to know one another | لتعارفوا
+link: 35:28 | ومن الناس والدواب والأنعام مختلف ألوانه | Colours across creation | اختلاف الألوان في الخلق
+link: 30:20 | ومن آياته أن خلقكم من تراب | The sign just before it | الآية التي قبلها
+
+=== 30
+h: "the fitra of Allah, upon which He made people"
+hAr: {30:30|فطرت الله التي فطر الناس عليها} — ما «الفطرة»؟
+said: وفطر الله الخلق، وهو إيجاده الشيء وإبداعه على هيئة مترشحة لفعل من الأفعال، فقوله: {30:30|فطرت الله التي فطر الناس عليها}، فإشارة منه تعالى إلى ما فطر. أي: أبدع وركز في الناس من معرفته تعالى، وفطرة الله: هي ما ركز فيه من قوته على معرفة الإيمان، وهو المشار إليه بقوله: {43:87|ولئن سألتهم من خلقهم ليقولن الله} ... وقوله: {30:30|لا تبديل لخلق الله}، فإشارة إلى ما قدره وقضاه، وقيل معنى: {30:30|لا تبديل لخلق الله} نهي، أي: لا تغيروا خلقة الله
+en: "Allah fatara creation" is His bringing a thing into being and originating it in a shape made ready for some action. So "the fitra of Allah, upon which He fatara people" points to what He originated and set firmly in people of knowing Him: Allah's fitra is the power He set in a person to know faith. It is what is meant by "If you ask them who created them, they will surely say: Allah."
+"There is no changing Allah's creation" points to what He has measured out and decreed. Others said it is a command in the form of a statement: do not change the way Allah made you.
+ar: فطرُ الله الخلقَ: إيجاده الشيء وإبداعه على هيئةٍ مترشّحةٍ لفعلٍ من الأفعال. فقوله {30:30|فطرت الله التي فطر الناس عليها} إشارةٌ إلى ما أبدعه الله وركزه في الناس من معرفته؛ ففطرة الله ما ركزه في الإنسان من قوّته على معرفة الإيمان، وهو المشار إليه بقوله: {43:87|ولئن سألتهم من خلقهم ليقولن الله}.
+و{30:30|لا تبديل لخلق الله} إشارةٌ إلى ما قدّره وقضاه؛ وقيل: هو نهيٌ، أي: لا تغيّروا خلقة الله.
+link: 7:172 | وأشهدهم على أنفسهم ألست بربكم قالوا بلى | The witness before birth | الإشهاد الأوّل
+link: 43:87 | ولئن سألتهم من خلقهم ليقولن الله | Even they say: Allah | الإقرار بالخالق
+link: 30:31 | منيبين إليه واتقوه وأقيموا الصلاة | What the fitra asks of you | ما تقتضيه الفطرة

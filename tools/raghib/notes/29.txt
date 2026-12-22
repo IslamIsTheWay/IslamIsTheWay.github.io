@@ -1,0 +1,25 @@
+=== 2
+h: "Do people think they will be left to say 'We believe' and not be tried?"
+hAr: {29:2|أحسب الناس أن يتركوا أن يقولوا آمنا وهم لا يفتنون} — ما «الفتنة»؟
+said: أصل الفتن: إدخال الذهب النار لتظهر جودته من رداءته، واستعمل في إدخال الإنسان النار ... وتارة في الاختبار نحو: {20:40|وفتناك فتونا} ... وقوله: {29:1|الم} {29:2|أحسب الناس أن يتركوا أن يقولوا آمنا وهم لا يفتنون}، أي: لا يختبرون فيميز خبيثهم من طيبهم، كما قال: {8:37|ليميز الله الخبيث من الطيب}
+en: Fatn, at root, is putting gold into the fire so that its good shows from its bad. It was then used for putting a person into the fire, and at other times for testing: "We tried you with trials". So "Do people think they will be left to say 'We believe' and not be tried?" means: not tested, so that the bad among them is told apart from the good — as He said, "so that Allah may separate the bad from the good."
+The trial is not there to break the believer. It is the fire that shows the gold.
+ar: أصل «الفتن»: إدخال الذهب النار لتظهر جودته من رداءته، ثم استُعمل في إدخال الإنسان النار، وتارةً في الاختبار: {20:40|وفتناك فتونا}. فقوله {29:2|أحسب الناس أن يتركوا أن يقولوا آمنا وهم لا يفتنون} أي: لا يُختبرون فيُميَّز خبيثهم من طيّبهم، كما قال: {8:37|ليميز الله الخبيث من الطيب}.
+فالفتنة ليست لكسر المؤمن؛ إنّها النار التي تُظهر الذهب.
+link: 29:3 | ولقد فتنا الذين من قبلهم | Those before were tried too | فُتن من كان قبلهم
+link: 2:214 | أم حسبتم أن تدخلوا الجنة ولما يأتكم مثل الذين خلوا من قبلكم | Paradise is not reached without it | الجنّة والابتلاء
+link: 3:142 | ولما يعلم الله الذين جاهدوا منكم ويعلم الصابرين | Until the strivers are known | حتّى يُعلم المجاهدون
+
+=== 45
+h: "Prayer forbids indecency and wrong — and the remembrance of Allah is greater"
+hAr: {29:45|إن الصلاة تنهى عن الفحشاء والمنكر ولذكر الله أكبر} — أيّ ذكرٍ أكبر؟
+said: الذكر: تارة يقال ويراد به هيئة للنفس بها يمكن للإنسان أن يحفظ ما يقتنيه من المعرفة، وهو كالحفظ إلا أن الحفظ يقال اعتبارا بإحرازه، والذكر يقال اعتبارا باستحضاره، وتارة يقال لحضور الشيء القلب أو القول، ولذلك قيل: الذكر ذكران: ذكر بالقلب. وذكر باللسان. وكل واحد منهما ضربان: ذكر عن نسيان. وذكر لا عن نسيان بل عن إدامة الحفظ ... وقوله: {29:45|ولذكر الله أكبر}، أي: ذكر الله لعبده أكبر من ذكر العبد له، وذلك حث على الإكثار من ذكره ... وقوله عز وجل: {23:9|والذين هم على صلاتهم يحافظون}، فيه تنبيه أنهم يحفظون الصلاة بمراعاة أوقاتها ومراعاة أركانها، والقيام بها في غاية ما يكون من الطوق، وأن الصلاة تحفظهم الحفظ الذي نبه عليه في قوله: {29:45|إن الصلاة تنهى عن الفحشاء والمنكر}
+en: Dhikr is sometimes a state of the soul by which a person keeps the knowledge he has gained — like hifz, keeping, except that hifz is said of storing a thing and dhikr of calling it to mind — and sometimes it is a thing's coming into the heart or onto the tongue. So it was said: dhikr is of two kinds, of the heart and of the tongue, and each is of two kinds: remembering after forgetting, and remembering without forgetting, by keeping it always.
+"And the remembrance of Allah is greater" means: Allah's remembering His servant is greater than the servant's remembering Him — and that is an urging to remember Him much.
+And "those who guard their prayers" hints that they keep the prayer — its times, its pillars, doing it as fully as they can — and that the prayer keeps them: the keeping He pointed to in "prayer forbids indecency and wrong".
+ar: «الذكر» يقال تارةً ويراد به هيئةٌ للنفس يحفظ بها الإنسان ما يقتنيه من المعرفة — وهو كالحفظ، إلا أنّ الحفظ يقال اعتبارًا بإحرازه، والذكر اعتبارًا باستحضاره —، وتارةً يقال لحضور الشيء القلبَ أو القول؛ ولذلك قيل: الذكر ذكران: ذكرٌ بالقلب وذكرٌ باللسان، وكلٌّ منهما ضربان: ذكرٌ عن نسيان، وذكرٌ لا عن نسيانٍ بل عن إدامة الحفظ.
+و{29:45|ولذكر الله أكبر} أي: ذكرُ الله لعبده أكبرُ من ذكر العبد له، وذلك حثٌّ على الإكثار من ذكره.
+وفي {23:9|والذين هم على صلاتهم يحافظون} تنبيهٌ إلى أنّهم يحفظون الصلاة بمراعاة أوقاتها وأركانها والقيام بها في غاية الطاقة، وأنّ الصلاة تحفظهم الحفظ الذي نبّه عليه في {29:45|إن الصلاة تنهى عن الفحشاء والمنكر}.
+link: 2:152 | فاذكروني أذكركم | Remember Me, I remember you | ذكرُ الله لعبده
+link: 20:14 | وأقم الصلاة لذكري | Prayer is for remembering Him | الصلاة للذكر
+link: 33:41 | اذكروا الله ذكرا كثيرا | Remember Him much | الإكثار من الذكر

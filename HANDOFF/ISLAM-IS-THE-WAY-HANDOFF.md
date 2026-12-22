@@ -6295,9 +6295,18 @@ the pipeline was rebuilt INSIDE THE REPO: `tools/raghib/mufradat.py`, notes in
 
 Done 22 Dec (two key verses a surah): 11:43, 11:114; 12:18, 12:86; 13:11,
 13:28; 14:7, 14:24; 15:9, 15:88; 16:90, 16:125; 17:23, 17:24; 18:46,
-18:110; 19:4, 19:96; 20:25, 20:44. Next: 21-114, a batch at a time; update
-the "Recently Added" blurb (build-recent.py + its Arabic in js/i18n.js),
-which says how far the notes reach ("now as far as Surah Ta-Ha").
+18:110; 19:4, 19:96; 20:25, 20:44 (commit 99c6af366). Then 21:35, 21:87;
+22:46, 22:78; 23:1, 23:115; 24:37, 24:39; 25:63, 25:74; 26:89, 26:225;
+27:19, 27:62; 28:24, 28:56; 29:2, 29:45; 30:22, 30:30.
+Skipped on purpose in that batch: the hadith ar-Raghib cites without a
+grading ("المؤمن هين لين", "اللهم أغنني بالافتقار إليك", "جاهدوا
+أهواءكم", "كاد الفقر أن يكون كفرا"), and al-Balkhi's view on khalil
+(23:2 waits: the saying in its entry prints "روي: روي:"). 28:56's
+second kind of guidance quotes 32:24's words (the book cites al-Anbiya
+73, whose wording differs), so the quote is tagged 32:24.
+Next: 31-114, a batch at a time; update the "Recently Added" blurb
+(build-recent.py + its Arabic in js/i18n.js), which says how far the
+notes reach ("now as far as Surah Ar-Rum").
 
 
 # PART 32 - Two things a reader asked for, and a check that runs itself

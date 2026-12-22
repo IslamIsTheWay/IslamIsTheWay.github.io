@@ -1,0 +1,21 @@
+=== 37
+h: "Men whom neither trade nor selling distracts from the remembrance of Allah" — is trade the problem?
+hAr: {24:37|رجال لا تلهيهم تجارة ولا بيع عن ذكر الله} — هل في الآية ذمٌّ للتجارة؟
+said: ويقال: ألهاه كذا. أي: شغله عما هو أهم إليه. قال تعالى: {102:1|ألهاكم التكاثر}، {24:37|رجال لا تلهيهم تجارة ولا بيع عن ذكر الله} وليس ذلك نهيا عن التجارة وكراهية لها، بل هو نهي عن التهافت فيها والاشتغال عن الصلوات والعبادات بها. ألا ترى إلى قوله: {22:28|ليشهدوا منافع لهم}، {2:198|ليس عليكم جناح أن تبتغوا فضلا من ربكم}
+en: "It distracted him" means it busied him away from what mattered more to him: "competing for more has distracted you"; "men whom neither trade nor selling distracts from the remembrance of Allah". And this, ar-Raghib says, is not a ban on trade or a dislike of it. It forbids throwing oneself into trade and being busied by it away from the prayers and the acts of worship. Do you not see that He said of the pilgrims, "that they may witness benefits for themselves", and "there is no blame on you for seeking bounty from your Lord"?
+ar: يقال: ألهاه كذا، أي شغله عمّا هو أهمّ إليه: {102:1|ألهاكم التكاثر}، و{24:37|رجال لا تلهيهم تجارة ولا بيع عن ذكر الله}. وليس ذلك — عند الراغب — نهيًا عن التجارة ولا كراهيةً لها، بل نهيٌ عن التهافت فيها والاشتغال بها عن الصلوات والعبادات؛ ألا ترى إلى قوله في الحجّاج: {22:28|ليشهدوا منافع لهم}، و{2:198|ليس عليكم جناح أن تبتغوا فضلا من ربكم}؟
+link: 62:9 | فاسعوا إلى ذكر الله وذروا البيع | Leave the selling, for the call | ترك البيع عند النداء
+link: 62:10 | فإذا قضيت الصلاة فانتشروا في الأرض | After the prayer, go out | بعد الصلاة: السعي في الرزق
+link: 63:9 | لا تلهكم أموالكم ولا أولادكم عن ذكر الله | Wealth that distracts | ما يُلهي عن الذكر
+
+=== 39
+h: "Like a mirage in a plain, which the thirsty man takes for water"
+hAr: {24:39|كسراب بقيعة يحسبه الظمآن ماء} — لماذا «السراب»؟
+said: السراب: اللامع في المفازة كالماء، وذلك لانسرابه في مرأى العين، وكان السراب فيما لا حقيقة له كالشراب فيما له حقيقة، قال تعالى: {24:39|كسراب بقيعة يحسبه الظمآن ماء} ... الظمء: ما بين الشربتين، والظمأ: العطش الذي يعرض من ذلك. يقال: ظمئ يظمأ فهو ظمآن ... والقيع والقاع: المستوي من الأرض
+en: Sarab, a mirage, is the glitter in the open desert that looks like water — named for the way it slips (insaraba) across the eye; and sarab is for what has no reality what sharab, drink, is for what has one. "Like a mirage in a plain, which the thirsty man takes for water." Zim' is the time between two drinks, and zama' is the thirst that comes of it — the zam'an is the one who has gone long without drinking. And qi' and qa' are flat, level ground.
+A flat plain, a long thirst, and a shimmer with nothing behind it: that is the likeness given for the deeds of those who disbelieve.
+ar: «السراب»: اللامع في المفازة كأنّه ماء، سُمّي بذلك لانسرابه في مرأى العين؛ والسراب فيما لا حقيقة له كالشراب فيما له حقيقة: {24:39|كسراب بقيعة يحسبه الظمآن ماء}. و«الظِّمء»: ما بين الشربتين، و«الظمأ»: العطش الذي يعرض من ذلك. و«القِيع» و«القاع»: المستوي من الأرض.
+أرضٌ مستوية، وعطشٌ طال، ولمعانٌ لا شيء وراءه: ذلك مثلُ أعمال من كفر.
+link: 24:40 | أو كظلمات في بحر لجي | The second likeness: darkness | المثل الثاني: الظلمات
+link: 14:18 | أعمالهم كرماد اشتدت به الريح | Deeds like ashes | أعمالٌ كالرماد
+link: 18:104 | وهم يحسبون أنهم يحسنون صنعا | Sure they were doing well | ظنّوا أنّهم أحسنوا
