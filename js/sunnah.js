@@ -645,7 +645,7 @@ const SUNNAH = [
     titleAr: "صلاة التوبة وصلاة الحاجة",
     detail: "The Prophet ﷺ taught that whoever commits a sin, then performs wudu and prays two rak'ahs and seeks Allah's forgiveness, is forgiven. He also taught praying two rak'ahs and seeking guidance when facing any decision.",
     detailAr: "علّم النبي ﷺ أن من أذنب ثم توضأ وصلى ركعتين واستغفر الله غُفر له. وعلّم أن يصلي المرء ركعتين ويستخير الله عند كل أمر يهمّه.",
-    ref: "Jami at-Tirmidhi, Hadith 406; Sahih al-Bukhari, Hadith 1162",
+    ref: "Jami at-Tirmidhi, Hadith 406; Sahih al-Bukhari, Hadith 1166",
     strength: "Sahih — established in the collections",
     keys: ["repentance prayer","salat tawbah","istikharah","decision","sin","forgiveness","صلاة التوبة","الاستخارة","القرار","الذنب","المغفرة"]
   },
@@ -1985,7 +1985,7 @@ const SUNNAH = [
     titleAr: "الفزع إلى الصلاة عند الشدة",
     detail: "Whenever a matter distressed the Prophet ﷺ he would turn to prayer, and he was commanded to seek help through patience and prayer. He also taught the prayer of seeking guidance (istikharah) when facing a decision.",
     detailAr: "كان النبي ﷺ إذا حزبه أمر فزع إلى الصلاة، وأُمر بالاستعانة بالصبر والصلاة. وعلّم صلاة الاستخارة عند الحاجة إلى قرار.",
-    ref: "Sunan Abu Dawud, Hadith 1319; Sahih al-Bukhari, Hadith 1162 (istikharah)", refAr: "سنن أبي داود، حديث ١٣١٩؛ صحيح البخاري، حديث ١١٦٢ (الاستخارة)",
+    ref: "Sunan Abu Dawud, Hadith 1319; Sahih al-Bukhari, Hadith 1166 (istikharah)", refAr: "سنن أبي داود، حديث ١٣١٩؛ صحيح البخاري، حديث ١١٦٦ (الاستخارة)",
     strength: "Sahih — established in the collections",
     keys: ["prayer in hardship","istikharah","decision","confused","guidance","patience","الصلاة عند الشدة","الاستخارة","قرار","حيرة","الصبر"]
   },

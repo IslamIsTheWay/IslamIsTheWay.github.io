@@ -69,7 +69,7 @@ jobs:
       - name: Every file the Quran page needs is being served
         run: |
           set -u
-          BASE=https://islamistheway.github.io
+          BASE=https://livebythequran.com
           fail=0
           # the page itself, its data, and one notes part of every surah that has them
           files="quran.html js/quran.js js/quran-text.js js/raghib.js js/raghib-index.js

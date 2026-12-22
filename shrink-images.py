@@ -27,7 +27,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 IMG = os.path.join(HERE, "img")
 PHONE_W = 820          # a 390pt phone at 2x, and still sharp at 3x scaled down
 BUDGET_KB = 200        # nothing a reader downloads should be bigger than this
-KEEP = ("logo-full.png", "logo-alt.png")   # unused originals, left untouched
+KEEP = ()   # the two unused old logos (logo-full, logo-alt) were deleted on 22 Dec 2026
 
 
 def kb(p):

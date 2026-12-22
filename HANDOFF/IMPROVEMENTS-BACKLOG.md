@@ -295,3 +295,34 @@ Photos are on hold except the ones he names (section 0).
       the photographic style: a real camera photo at blue hour, the lights
       on, natural colours, crisp, no glow", and ask for "an unedited real
       photograph, not a render".
+* 22 Dec 2026: he asked for everything on this list, and anything else
+  worth improving ("in ways that was mentioned and in ways that wasn't").
+  Batch 1:
+  * **App icons:** icon-192, icon-512 and icon-maskable-512 were rebuilt
+    from logo-emblem.png: the same cream ground, gold ring and green frame,
+    the emblem centred, the old name gone. No new design.
+  * **Unused files deleted:** logo-alt.png, logo-full.png (both with the old
+    name), mosque-blue-3, mosque-blue-5, mosque-white-2, mosque-white-6.
+  * **Prophets, "One religion":** the Arabic note under each verse no longer
+    prints the verse a second time (21:25, 42:13, 5:48, and the hadith of
+    the prophets as brothers). It explains it in plain Arabic instead.
+  * **Judgement:** the same fault on eight verses (102:8, 17:36, 24:24,
+    36:65, 50:21, 75:22-23, 18:49, 26:88-89), fixed the same way. Hadith
+    notes that narrate the whole hadith around their quoted line were left:
+    the line is the hadith's climax, not a reprint.
+  * **Stories, the Dajjal:** the hadith of an-Nawwas is told once, in the
+    card on his description. The "forty days" card and the "what he offers"
+    card had retold it; they now point to it and keep their own lesson. The
+    Isfahan narration is told only in the last card. The description card's
+    "How long he stays" list was the forty-days card's list; it was removed.
+  * **Istikharah:** it is Bukhari **1166** (Jabir), checked on sunnah.com
+    and in the hadith-api edition; 1162 is Aisha on talking after the Fajr
+    sunnah. Two Sunnah entries said 1162; both now say 1166.
+  * **A lost letter:** the explanation of 28:16 quoted Bukhari 834 with two
+    U+FFFD characters where the و of «وَلاَ يَغْفِرُ» was. The hadith-api
+    edition itself carries that damage: check any text copied from it with
+    tools/textscan.py.
+  * **The weekly check (GitHub Actions) had failed every week.** It tested
+    islamistheway.github.io, which now answers 301, and two dark-theme
+    rules (.fb-tag, the menu bars) had no dark twin. All fixed; every
+    check-*.sh and tools/*scan.py passes.

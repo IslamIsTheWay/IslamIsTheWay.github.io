@@ -1,6 +1,6 @@
 ---
 name: islam-is-the-way
-description: Build, fix or add content to the Islam Is The Way website (islamistheway.github.io) — a bilingual Arabic/English Islamic education site and installable app, with the full Quran text offline, Hadith, Sunnah, Prophets, Companions, the Day of Judgement, the angels, the adhkar, the scholars' explanations, bid'ah, tadabbur, a daily reading commitment with streaks, courses and live classes. Use whenever working in the islam-is-the-way-site folder, or when the request involves this site's pages, its Arabic/English content, hadith gradings, the guidance search, the PWA or offline behaviour, the daily habit box, the staff dashboard, meetings, or deploying it.
+description: Build, fix or add content to the Live by the Quran website (livebythequran.com, formerly Islam Is The Way) — a bilingual Arabic/English Islamic education site and installable app, with the full Quran text offline, Hadith, Sunnah, Prophets, Companions, the Day of Judgement, the angels, the adhkar, the scholars' explanations, bid'ah, tadabbur, a daily reading commitment with streaks, courses and live classes. Use whenever working in the islam-is-the-way-site folder, or when the request involves this site's pages, its Arabic/English content, hadith gradings, the guidance search, the PWA or offline behaviour, the daily habit box, the staff dashboard, meetings, or deploying it.
 ---
 
 # Islam Is The Way — working on this website

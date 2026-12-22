@@ -3786,20 +3786,6 @@ const PROPHET_STORIES = [
             { en: "<strong>He cannot enter Makkah or Madinah.</strong> Angels stand at every road into them.",
               ar: "<strong>ولا يدخل مكّة ولا المدينة</strong>، على كلّ نَقْبٍ منهما ملائكة." }
           ] },
-        { head: "How long he stays",
-          headAr: "كم يمكث",
-          points: [
-            { en: "<strong>Forty days in total.</strong>",
-              ar: "<strong>أربعون يومًا جملةً</strong>." },
-            { en: "The <strong>first day is as long as a year</strong>.",
-              ar: "<strong>يومٌ كسنة</strong>." },
-            { en: "The <strong>second is as long as a month</strong>.",
-              ar: "<strong>ويومٌ كشهر</strong>." },
-            { en: "The <strong>third is as long as a week</strong>. (The hadith says <em>جمعة</em>, which in Arabic means both “Friday” and “a week” — here it is the week, because the list is descending: year, month, week.)",
-              ar: "<strong>ويومٌ كجمعة</strong>، والمراد بها <strong>الأسبوع</strong> لا يوم الجمعة، لأنّ السياق متدرّجٌ نازل: سنةٌ فشهرٌ فأسبوع." },
-            { en: "<strong>The rest are ordinary days.</strong> The Companions asked the practical question — in the day that lasts a year, is one day's prayers enough? He ﷺ said no: <strong>measure it out</strong>.",
-              ar: "<strong>وسائر أيّامه كأيّامكم</strong>. وسأل الصحابةُ السؤال العمليّ: ذلك اليوم الذي كسنة، أتكفينا فيه صلاةُ يوم؟ قال ﷺ: لا، <strong>اقدروا له قدره</strong>." }
-          ] },
         { head: "The point of the whole warning",
           headAr: "مقصود التحذير كلّه",
           points: [
@@ -3941,8 +3927,8 @@ const PROPHET_STORIES = [
     titleAr: "أربعون يومًا — واليوم الذي كسنة",
     theme: "How long it lasts, and the question the Companions asked about prayer",
     themeAr: "كم تدوم، والسؤال الذي سأله الصحابة عن الصلاة",
-    story: "An-Nawwas ibn Sam'an رضي الله عنه said the Prophet ﷺ spoke about the Dajjal one morning, lowering his voice and raising it, until they thought he was in a cluster of palm trees.\n\nThey asked: how long will he stay on the earth? He ﷺ said: \"Forty days — a day like a year, a day like a month, a day like a week, and the rest of his days like your days.\"\n\nThey said: \"O Messenger of Allah, that day which is like a year — will the prayers of one day be enough for us in it?\"\n\nHe said: \"No. Measure it out.\"\n\nThey said: and how fast is he on the earth? He said: \"Like rain driven by the wind.\"",
-    storyAr: "عن النوّاس بن سمعان رضي الله عنه قال: ذكر رسول الله ﷺ الدجّال ذات غداةٍ، فخفّض فيه ورفّع حتى ظنّوه في طائفة النخل.\n\nقالوا: يا رسول الله، وما لبثه في الأرض؟ قال: «أربعون يومًا: يومٌ كسنة، ويومٌ كشهر، ويومٌ كجمعة، وسائر أيّامه كأيّامكم».\n\nقالوا: يا رسول الله، فذلك اليوم الذي كسنة، أتكفينا فيه صلاةُ يوم؟\n\nقال: «لا، اقدروا له قدره».\n\nقالوا: يا رسول الله، وما إسراعه في الأرض؟ قال: «كالغيث استدبرته الريح».",
+    story: "This card explains one passage of the hadith of an-Nawwas ibn Sam'an رضي الله عنه, told in full in the card on his description above: how long the Dajjal stays, and the question the Companions asked about the prayer in the day that lasts a year.",
+    storyAr: "هذه البطاقة تشرح مقطعًا من حديث النوّاس بن سمعان رضي الله عنه، المرويِّ كاملًا في بطاقة صفته أعلاه: كم يمكث الدجّال، والسؤال الذي سأله الصحابة عن الصلاة في اليوم الذي كسنة.",
     arabic: "لَا، اقْدُرُوا لَهُ قَدْرَهُ",
     plain: {
       lead: "Two things worth noticing here, and the second one is easy to miss.",
@@ -4011,43 +3997,17 @@ const PROPHET_STORIES = [
     group: "dajjal",
     groupTitle: "The Dajjal — the trial at the end of time",
     groupTitleAr: "المسيح الدجّال — فتنة آخر الزمان",
-    title: "What he offers, what he withholds, and who goes after him",
-    titleAr: "ما يبذله وما يمنعه، ومن يتبعه",
+    title: "What he offers, and what he withholds",
+    titleAr: "ما يبذله وما يمنعه",
     theme: "The trial is prosperity, not only terror",
     themeAr: "الفتنة رخاءٌ لا ترهيبٌ فقط",
-    story: "In the hadith of an-Nawwas ibn Sam'an رضي الله عنه, the Prophet ﷺ described what the Dajjal does when he reaches a people.\n\nHe comes to a people and calls them, and they believe in him and respond. So he commands the sky and it rains, and he commands the earth and it brings forth its plants. Their grazing animals return to them in the evening with their humps at their tallest, their udders at their fullest and their flanks stretched.\n\nThen he comes to a people and calls them, and they reject what he says. So he turns away from them, and they are left in drought, with none of their wealth in their hands.\n\nHe passes by the wasteland and says to it: \"Bring out your treasures\" — and its treasures follow him like a swarm of bees.\n\nAnd the Prophet ﷺ said, in the narration of Anas ibn Malik رضي الله عنه, that the Dajjal will be followed by seventy thousand of the Jews of Isfahan, wearing Persian shawls.",
-    storyAr: "في حديث النوّاس بن سمعان رضي الله عنه وصف النبيُّ ﷺ ما يصنع الدجّال إذا أتى قومًا.\n\nيأتي القوم فيدعوهم فيؤمنون به ويستجيبون له، فيأمر السماء فتُمطر، ويأمر الأرض فتُنبت، فتروح عليهم سارحتهم أطول ما كانت ذُرًى، وأسبغه ضروعًا، وأمدّه خواصر.\n\nثمّ يأتي القوم فيدعوهم فيردّون عليه قوله، فينصرف عنهم، فيُصبحون مُمحِلين ليس بأيديهم شيءٌ من أموالهم.\n\nويمرّ بالخَرِبة فيقول لها: أخرجي كنوزك، فتتبعه كنوزها كيعاسيب النحل.\n\nوقال ﷺ في حديث أنس بن مالك رضي الله عنه: يتبع الدجّالَ من يهود أصبهان سبعون ألفًا عليهم الطيالسة.",
+    story: "This card is about one passage of the hadith of an-Nawwas ibn Sam'an رضي الله عنه, told in full in the card on his description above: what the Dajjal gives the people who believe him — rain, crops, fat livestock and the treasures of the ground — and how he leaves those who refuse him in drought, with nothing of their wealth in their hands.",
+    storyAr: "هذه البطاقة في مقطعٍ من حديث النوّاس بن سمعان رضي الله عنه، المرويِّ كاملًا في بطاقة صفته أعلاه: ما يُعطيه الدجّال لمن صدّقه — المطر والزرع والماشية السِّمان وكنوز الأرض — وكيف يترك من ردّه مُمحِلين ليس بأيديهم شيءٌ من أموالهم.",
     arabic: "فَيَأْمُرُ السَّمَاءَ فَتُمْطِرُ، وَيَأْمُرُ الأَرْضَ فَتُنْبِتُ",
     plain: {
       lead: "Most people picture the Dajjal as a tyrant who forces belief. The hadith describes something harder to resist than force: <strong>he pays.</strong>",
       leadAr: "يتصوّر أكثر الناس الدجّال جبّارًا يُكره على الإيمان به. والحديث يصف ما هو أشدّ من القهر: <strong>إنّه يُعطي</strong>.",
       groups: [
-        { head: "To those who accept him",
-          headAr: "لمن استجاب له",
-          points: [
-            { en: "He <strong>orders the sky and it rains</strong>.",
-              ar: "<strong>يأمر السماء فتُمطر</strong>." },
-            { en: "He <strong>orders the earth and the crops come up</strong>.",
-              ar: "<strong>ويأمر الأرض فتُنبت</strong>." },
-            { en: "Their livestock come home <strong>taller, fuller and heavier than they have ever been</strong>.",
-              ar: "وتروح عليهم مواشيهم <strong>أطول ما كانت وأسبغها ضروعًا وأمدّها خواصر</strong>." }
-          ] },
-        { head: "To those who refuse him",
-          headAr: "لمن ردّ عليه",
-          points: [
-            { en: "He simply <strong>turns away</strong>.",
-              ar: "<strong>ينصرف عنهم</strong> لا أكثر." },
-            { en: "They are left in <strong>drought, with nothing of their wealth in their hands</strong>.",
-              ar: "فيُصبحون <strong>مُمحِلين ليس بأيديهم شيءٌ من أموالهم</strong>." }
-          ] },
-        { head: "And what he can summon",
-          headAr: "وما يستدعيه",
-          points: [
-            { en: "He tells the ruined ground to <strong>give up its treasure, and it follows him like bees</strong>.",
-              ar: "يقول للخَرِبة: <strong>أخرجي كنوزك، فتتبعه كيعاسيب النحل</strong>." },
-            { en: "<strong>Seventy thousand</strong> of the Jews of Isfahan, in Persian shawls, go out with him.",
-              ar: "ويخرج معه <strong>سبعون ألفًا</strong> من يهود أصبهان عليهم الطيالسة." }
-          ] },
         { head: "So what is the test?",
           headAr: "فما الامتحان إذن؟",
           points: [
@@ -4058,9 +4018,9 @@ const PROPHET_STORIES = [
     },
     lesson: "This is the part of the description that is least talked about and hardest to face. The Dajjal does not only frighten people into following him — he rewards them, visibly and immediately, in the one currency everyone understands: rain, crops, fat livestock, treasure out of the ground. And those who refuse are not martyred dramatically; they are simply left poor while their neighbours prosper. That is the shape of the trial. It is not asking whether you can endure torture. It is asking whether you can watch someone else be paid for the thing you refused, and still refuse it.",
     lessonAr: "هذا أقلُّ ما يُتحدَّث عنه من الوصف، وأشقُّه على النفس. فالدجّال لا يُخوّف الناس ليتبعوه فقط، بل يعطيهم عطاءً ظاهرًا عاجلًا بالعملة التي يفهمها كلُّ أحد: مطرٌ وزرعٌ وماشيةٌ سِمانٌ وكنوزٌ تخرج من الأرض. وأمّا من ردّه فلا يُقتلون قتلةً ظاهرة، وإنّما يُتركون في جدبٍ وجيرانهم في رخاء. فهذه صورة الفتنة: ليست سؤالًا عن احتمال العذاب، بل عن أن ترى غيرك يُعطى ثمن ما رفضتَه ثمّ تثبت على رفضه.",
-    ref: "Sahih Muslim, Book of Tribulations and the Portents of the Last Hour — the hadith of an-Nawwas ibn Sam'an; the seventy thousand of Isfahan is in Sahih Muslim, the same book, from Anas ibn Malik", refAr: "صحيح مسلم، كتاب الفتن وأشراط الساعة — حديث النوّاس بن سمعان؛ والسبعون ألفًا من يهود أصبهان في صحيح مسلم، الكتاب نفسه، عن أنس بن مالك",
+    ref: "Sahih Muslim, Book of Tribulations and the Portents of the Last Hour — the hadith of an-Nawwas ibn Sam'an", refAr: "صحيح مسلم، كتاب الفتن وأشراط الساعة — حديث النوّاس بن سمعان",
     strength: "Sahih — Narrated by Muslim",
-    keys: ["dajjal","antichrist","rain","crops","wealth","treasure","followers","isfahan","seventy thousand","drought","trial","الدجال","المطر","الزرع","الكنوز","أصبهان","سبعون ألفًا","الفتنة","الرخاء","آخر الزمان"]
+    keys: ["dajjal","antichrist","rain","crops","wealth","treasure","drought","trial","prosperity","الدجال","المطر","الزرع","الكنوز","الفتنة","الرخاء","آخر الزمان"]
   },
   {
     id: "dajjal-end",
