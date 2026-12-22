@@ -1,0 +1,27 @@
+=== 10
+h: "Only the patient will be paid their reward in full, without reckoning"
+hAr: {39:10|إنما يوفى الصابرون أجرهم بغير حساب} — ماذا يعني أن يُعطى الأجر بلا عدّ؟
+said: وقوله: {84:25|لهم أجر غير ممنون} قيل: غير معدود كما قال: {39:10|بغير حساب} ... وقوله: {2:212|يرزق من يشاء بغير حساب}. ففيه أوجه: الأول: يعطيه أكثر مما يستحقه. والثاني: يعطيه ولا يأخذه منه. والثالث: يعطيه عطاء لا يمكن للبشر إحصاؤه ... والرابع: يعطيه بلا مضايقة، من قولهم: حاسبته: إذا ضايقته. والخامس: يعطيه أكثر مما يحسبه
+en: "Theirs is a reward not mamnun" — some said: not counted, as He said: "without reckoning".
+And on the same words in al-Baqara — "He provides for whom He wills without reckoning" — ar-Raghib gives several readings. He gives more than is deserved. He gives and does not take it back. He gives what no human being could count. He gives without being tight — from "I hasabtuhu", I was tight with him. He gives more than the person reckons on.
+"Only the patient will be paid their reward in full, without reckoning."
+ar: {84:25|لهم أجر غير ممنون} قيل: غير معدود، كما قال: {39:10|بغير حساب}.
+وفي الكلمات نفسها من سورة البقرة — {2:212|يرزق من يشاء بغير حساب} — يذكر الراغب أوجهًا: أن يعطيه أكثر ممّا يستحقّ؛ وأن يعطيه ولا يأخذه منه؛ وأن يعطيه عطاءً لا يمكن البشرَ إحصاؤه؛ وأن يعطيه بلا مضايقة، من قولهم: حاسبتُه إذا ضايقتُه؛ وأن يعطيه أكثر ممّا يحسب.
+فهذا أجر الصابرين: {39:10|إنما يوفى الصابرون أجرهم بغير حساب}.
+link: 16:96 | ولنجزين الذين صبروا أجرهم بأحسن ما كانوا يعملون | Paid by their best deeds | الجزاء بأحسن العمل
+link: 2:155 | وبشر الصابرين | Good news for the patient | بشرى الصابرين
+link: 3:200 | اصبروا وصابروا ورابطوا | Be patient, outlast | الصبر والمصابرة
+
+=== 53
+h: "My servants who have gone too far against themselves, do not despair of the mercy of Allah"
+hAr: {39:53|قل يا عبادي الذين أسرفوا على أنفسهم لا تقنطوا من رحمة الله} — لماذا «عبادي»؟
+said: {15:29|ونفخت فيه من روحي}، وإضافته إلى نفسه إضافة ملك، وتخصيصه بالإضافة تشريفا له وتعظيما، كقوله: {22:26|وطهر بيتي}، و{39:53|يا عبادي} ... السرف: تجاوز الحد في كل فعل يفعله الإنسان، وإن كان ذلك في الإنفاق أشهر ... وقوله: {39:53|يا عبادي الذين أسرفوا على أنفسهم}، فتناول الإسراف في المال، وفي غيره ... القنوط: اليأس من الخير ... وقال: {39:53|يا عبادي الذين أسرفوا على أنفسهم لا تقنطوا من رحمة الله}
+en: "I breathed into him of My spirit": Allah adding it to Himself is an addition of ownership — and singling it out by that addition honours it and raises it, like "purify My House" and "O My servants".
+Saraf is going past the limit in anything a person does, though it is best known in spending; and "My servants who have gone too far against themselves" covers going too far with wealth and with everything else. Qunut is despair of any good: "My servants who have gone too far against themselves, do not despair of the mercy of Allah."
+So the verse calls those who went furthest in sin by the most honouring name — "My servants" — before it tells them not to despair.
+ar: {15:29|ونفخت فيه من روحي}: إضافته إلى نفسه إضافةُ ملك، وتخصيصه بالإضافة تشريفٌ له وتعظيم، كقوله: {22:26|وطهر بيتي}، و{39:53|يا عبادي}.
+و«السَّرَف»: تجاوز الحدّ في كلّ فعلٍ يفعله الإنسان، وإن كان في الإنفاق أشهر؛ فقوله {39:53|يا عبادي الذين أسرفوا على أنفسهم} يتناول الإسراف في المال وفي غيره. و«القنوط»: اليأس من الخير: {39:53|لا تقنطوا من رحمة الله}.
+فالآية تنادي من بلغوا في الذنوب أبعدها بأشرف اسم — «عبادي» — قبل أن تنهاهم عن اليأس.
+link: 39:54 | وأنيبوا إلى ربكم وأسلموا له | Then: turn back to Him | ثمّ الإنابة
+link: 15:56 | ومن يقنط من رحمة ربه إلا الضالون | Despair belongs to the lost | اليأس من رحمته ضلال
+link: 4:110 | ومن يعمل سوءا أو يظلم نفسه ثم يستغفر الله يجد الله غفورا رحيما | Whoever asks forgiveness finds it | من استغفر وجد

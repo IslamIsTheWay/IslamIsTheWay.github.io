@@ -6297,16 +6297,22 @@ Done 22 Dec (two key verses a surah): 11:43, 11:114; 12:18, 12:86; 13:11,
 13:28; 14:7, 14:24; 15:9, 15:88; 16:90, 16:125; 17:23, 17:24; 18:46,
 18:110; 19:4, 19:96; 20:25, 20:44 (commit 99c6af366). Then 21:35, 21:87;
 22:46, 22:78; 23:1, 23:115; 24:37, 24:39; 25:63, 25:74; 26:89, 26:225;
-27:19, 27:62; 28:24, 28:56; 29:2, 29:45; 30:22, 30:30.
-Skipped on purpose in that batch: the hadith ar-Raghib cites without a
+27:19, 27:62; 28:24, 28:56; 29:2, 29:45; 30:22, 30:30 (commit fe3ac703d).
+Then 31:13, 31:18; 32:16; 33:21, 33:72; 34:46; 35:28; 36:39, 36:40;
+37:102; 38:26, 38:44; 39:10, 39:53; 40:19, 40:60 (one note where a surah
+had only one verse he explains at length). 36:40's سبح passage cites
+al-Anbiya 33, but its words (with the و) are 36:40's, so it is tagged
+36:40. In 31:13's ظلم entry he also tells, ungraded, the report about
+6:82 and Luqman's words; it is not restated.
+Skipped on purpose in the 21-30 batch: the hadith ar-Raghib cites without a
 grading ("المؤمن هين لين", "اللهم أغنني بالافتقار إليك", "جاهدوا
 أهواءكم", "كاد الفقر أن يكون كفرا"), and al-Balkhi's view on khalil
 (23:2 waits: the saying in its entry prints "روي: روي:"). 28:56's
 second kind of guidance quotes 32:24's words (the book cites al-Anbiya
 73, whose wording differs), so the quote is tagged 32:24.
-Next: 31-114, a batch at a time; update the "Recently Added" blurb
-(build-recent.py + its Arabic in js/i18n.js), which says how far the
-notes reach ("now as far as Surah Ar-Rum").
+Next: 41-114, a batch at a time; update the "Recently Added" blurb
+(build-recent.py + its English AND Arabic in js/i18n.js), which says how
+far the notes reach ("now as far as Surah Ghafir").
 
 
 # PART 32 - Two things a reader asked for, and a check that runs itself

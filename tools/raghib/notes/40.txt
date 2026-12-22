@@ -1,0 +1,25 @@
+=== 19
+h: "He knows the betrayal of the eyes and what the chests conceal"
+hAr: {40:19|يعلم خائنة الأعين وما تخفي الصدور} — ما «الخيانة»؟
+said: الخيانة والنفاق واحد، إلا أن الخيانة تقال اعتبارا بالعهد والأمانة، والنفاق يقال اعتبارا بالدين، ثم يتداخلان، فالخيانة: مخالفة الحق بنقض العهد في السر. ونقيض الخيانة: الأمانة ... وقيل: (خائنة) موضوعة موضع المصدر، نحو: قم قائما، وقوله: {40:19|يعلم خائنة الأعين}، على ما تقدم
+en: Khiyana and nifaq are one thing — except that khiyana is said with regard to a pledge and a trust, and nifaq with regard to religion; then each runs into the other. Khiyana is going against the truth by breaking a pledge in secret, and its opposite is amana, faithfulness. Some take kha'ina as standing in for the verbal noun — betrayal itself — as in "stand up, standing". And so: "He knows the betrayal of the eyes".
+Betrayal, he says, is done in secret — and this verse names the most hidden kind: what the eyes betray, and what the chests conceal. He knows both.
+ar: «الخيانة» و«النفاق» واحد، إلا أنّ الخيانة تقال اعتبارًا بالعهد والأمانة، والنفاق يقال اعتبارًا بالدين، ثم يتداخلان؛ فالخيانة: مخالفة الحقّ بنقض العهد في السرّ، ونقيضها الأمانة. وقيل: «خائنة» موضوعةٌ موضع المصدر، أي الخيانة نفسها، نحو قولهم: قم قائمًا؛ فـ{40:19|يعلم خائنة الأعين}.
+فالخيانة في السرّ، والآية تذكر أخفى السرّ: خيانة العيون، وما تُكنّه الصدور — ويعلمهما.
+link: 8:27 | لا تخونوا الله والرسول وتخونوا أماناتكم | Do not betray | لا تخونوا
+link: 24:30 | قل للمؤمنين يغضوا من أبصارهم | Lowering the gaze | غضّ البصر
+link: 50:16 | ونعلم ما توسوس به نفسه | He knows what the self whispers | يعلم وسوسة النفس
+
+=== 60
+h: "Call on Me, I will answer you"
+hAr: {40:60|ادعوني أستجب لكم} — ما «الاستجابة»؟
+said: والاستجابة قيل: هي الإجابة، وحقيقتها هي التحري للجواب والتهيؤ له، لكن عبر به عن الإجابة لقلة انفكاكها منها، قال تعالى: {8:24|استجيبوا لله وللرسول}، وقال: {40:60|ادعوني أستجب لكم} ... قال تعالى: {16:48|وهم داخرون}، أي: أذلاء، يقال: أدخرته فدخر، أي: أذللته فذل، وعلى ذلك قوله: {40:60|إن الذين يستكبرون عن عبادتي سيدخلون جهنم داخرين}
+en: Istijaba, some say, is simply answering; its real sense is setting oneself to answer and making ready for it — but it came to stand for the answer itself, because the two are so rarely apart: "respond to Allah and the Messenger"; "Call on Me, I will answer you".
+Dakhir means brought low: "I adkhartuhu and he dakhara" — I humbled him and he was humbled. So: "those too proud to worship Me will enter Hell, brought low."
+The verse sets the two side by side: whoever calls is answered; whoever is too proud to worship is brought low.
+ar: «الاستجابة» قيل: هي الإجابة، وحقيقتها التحرّي للجواب والتهيّؤ له، لكن عُبّر بها عن الإجابة لقلّة انفكاكها منها: {8:24|استجيبوا لله وللرسول}، و{40:60|ادعوني أستجب لكم}.
+و«الداخر»: الذليل، يقال: أدخرتُه فدخر، أي أذللتُه فذلّ؛ وعلى ذلك: {40:60|إن الذين يستكبرون عن عبادتي سيدخلون جهنم داخرين}.
+فالآية تجمع الأمرين: من دعا أُجيب، ومن استكبر عن العبادة أُذلّ.
+link: 2:186 | وإذا سألك عبادي عني فإني قريب | "I am near" | إنّي قريب
+link: 27:62 | أمن يجيب المضطر إذا دعاه | Who answers the desperate | من يجيب المضطرّ
+link: 7:55 | ادعوا ربكم تضرعا وخفية | Call humbly, quietly | الدعاء تضرّعًا وخفية

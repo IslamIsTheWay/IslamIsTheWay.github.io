@@ -1,0 +1,21 @@
+=== 21
+h: "In the Messenger of Allah you have an excellent example"
+hAr: {33:21|لقد كان لكم في رسول الله أسوة حسنة} — لماذا قال «حسنة»؟
+said: الأُسوة والإِسوة كالقُدوة والقِدوة، وهي الحالة التي يكون الإنسان عليها في اتباع غيره إن حسنا وإن قبيحا، وإن سارا وإن ضارا، ولهذا قال تعالى: {33:21|لقد كان لكم في رسول الله أسوة حسنة}، فوصفها بالحسنة
+en: Uswa (or iswa) is like qudwa: the state a person is in when following another — whether it is good or bad, pleasing or harmful. That is why He said "In the Messenger of Allah you have an excellent example": He described it as excellent.
+An example, by itself, can lead either way. This one Allah has called good.
+ar: «الأُسوة» و«الإِسوة» كالقُدوة والقِدوة: الحالة التي يكون عليها الإنسان في اتّباع غيره، حسنةً كانت أو قبيحة، سارّةً أو ضارّة؛ ولهذا قال: {33:21|لقد كان لكم في رسول الله أسوة حسنة}، فوصفها بالحسنة.
+فالقدوة في نفسها قد تقود إلى خيرٍ أو إلى شرّ؛ وهذه وصفها الله بأنّها حسنة.
+link: 60:4 | قد كانت لكم أسوة حسنة في إبراهيم والذين معه | Ibrahim, an example too | إبراهيم قدوةً
+link: 68:4 | وإنك لعلى خلق عظيم | The character being followed | الخلق العظيم
+link: 3:31 | قل إن كنتم تحبون الله فاتبعوني يحببكم الله | Follow him, and be loved | اتّباعه طريق المحبّة
+
+=== 72
+h: "We offered the trust to the heavens and the earth and the mountains"
+hAr: {33:72|إنا عرضنا الأمانة على السماوات والأرض والجبال} — ما «الأمانة»؟
+said: وقوله: {33:72|إنا عرضنا الأمانة على السماوات والأرض} قيل: هي كلمة التوحيد، وقيل: العدالة، وقيل: حروف التهجي، وقيل: العقل، وهو صحيح فإن العقل هو الذي بحصوله يتحصل معرفة التوحيد، وتجري العدالة وتعلم حروف التهجي، بل بحصوله تعلم كل ما في طوق البشر تعلمه، وفعل ما في طوقهم من الجميل فعله، وبه فضل على كثير ممن خلقه
+en: "We offered the trust to the heavens and the earth": some said the trust is the word of tawhid; some, justice; some, the letters of writing; and some, reason. That last, ar-Raghib says, is right — for it is by having reason that tawhid comes to be known, justice comes to be done, and the letters come to be learned; indeed by it is learned everything people are able to learn, and done every good thing they are able to do; and by it man was preferred over much of what Allah created.
+ar: {33:72|إنا عرضنا الأمانة على السماوات والأرض}: قيل: الأمانة كلمة التوحيد، وقيل: العدالة، وقيل: حروف التهجّي، وقيل: العقل — وهو عند الراغب الصحيح، فإنّ العقل هو الذي بحصوله تتحصّل معرفة التوحيد، وتجري العدالة، وتُتعلَّم حروف التهجّي؛ بل بحصوله يُتعلَّم كلّ ما في طوق البشر تعلّمه، ويُفعل كلّ ما في طوقهم من الجميل فعله، وبه فُضّل الإنسان على كثيرٍ ممّا خلق الله.
+link: 17:70 | ولقد كرمنا بني آدم | Honoured above much of creation | تكريم بني آدم
+link: 4:58 | إن الله يأمركم أن تؤدوا الأمانات إلى أهلها | Trusts, handed back | أداء الأمانات
+link: 23:8 | والذين هم لأماناتهم وعهدهم راعون | Keepers of their trusts | رعاية الأمانة

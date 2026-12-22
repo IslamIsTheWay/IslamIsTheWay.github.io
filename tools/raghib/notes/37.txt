@@ -1,0 +1,11 @@
+=== 102
+h: "Father, do what you are commanded" — a dream called a command
+hAr: {37:102|فلما بلغ معه السعي} و{37:102|يا أبت افعل ما تؤمر}
+said: السعي: المشي السريع، وهو دون العدو، ويستعمل للجد في الأمر، خيرا كان أو شرا ... وأكثر ما يستعمل السعي في الأفعال المحمودة ... والأمر: التقدم بالشيء سواء كان ذلك بقولهم: افعل وليفعل، أو كان ذلك بلفظ خبر نحو: {2:228|والمطلقات يتربصن بأنفسهن}، أو كان بإشارة أو غير ذلك، ألا ترى أنه قد سمى ما رأى إبراهيم في المنام من ذبح ابنه أمرا حيث قال: {37:102|إني أرى في المنام أني أذبحك فانظر ماذا ترى قال يا أبت افعل ما تؤمر} فسمى ما رآه في المنام من تعاطي الذبح أمرا
+en: Sa'y is walking fast — less than running — and it is used for working hard at something, good or bad, though mostly for praiseworthy deeds. "When the boy reached sa'y with him": the age of working hard at his father's side.
+And amr, a command, is setting something before a person to be done — whether by "do it", or in the form of a statement ("divorced women shall wait…"), or by a sign, or otherwise. Do you not see that what Ibrahim saw in his dream, of slaughtering his son, was called a command? "I see in a dream that I am slaughtering you, so see what you think." He said: "Father, do what you are commanded." What was seen in the dream was called a command.
+ar: «السعي»: المشي السريع، وهو دون العَدْو، ويُستعمل للجِدّ في الأمر، خيرًا كان أو شرًّا، وأكثر ما يُستعمل في الأفعال المحمودة؛ فـ{37:102|فلما بلغ معه السعي}: بلغ أن يجِدّ ويعمل مع أبيه.
+و«الأمر»: التقدّم بالشيء، سواءٌ كان بقولهم: افعل وليفعل، أو بلفظ خبرٍ نحو: {2:228|والمطلقات يتربصن بأنفسهن}، أو بإشارةٍ أو غير ذلك؛ ألا ترى أنّه سمّى ما رأى إبراهيم في المنام من ذبح ابنه أمرًا، حيث قال: {37:102|إني أرى في المنام أني أذبحك فانظر ماذا ترى قال يا أبت افعل ما تؤمر}؟ فسمّى ما رآه في المنام من تعاطي الذبح أمرًا.
+link: 37:103 | فلما أسلما وتله للجبين | Both of them submitted | فلمّا أسلما
+link: 37:107 | وفديناه بذبح عظيم | The ransom | الفداء
+link: 37:105 | قد صدقت الرؤيا | "You have fulfilled the dream" | تصديق الرؤيا

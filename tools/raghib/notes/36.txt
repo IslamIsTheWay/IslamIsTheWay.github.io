@@ -1,0 +1,23 @@
+=== 39
+h: "And the moon — We measured out stations for it, until it returns like an old date stalk"
+hAr: {36:39|والقمر قدرناه منازل حتى عاد كالعرجون القديم} — ما «العرجون»؟ ولماذا وُصف بالقديم؟
+said: القمر: قمر السماء. يقال عند الامتلاء وذلك بعد الثالثة، قيل: وسمي بذلك لأنه يقمر ضوء الكواكب ويفوز به ... وقال: {36:39|والقمر قدرناه منازل} ... قال تعالى: {36:39|حتى عاد كالعرجون القديم}، أي: ألفافه من أغصانه ... وأكثر ما يستعمل القديم باعتبار الزمان نحو: {36:39|كالعرجون القديم}
+en: Qamar is the moon — the word is used when it is full, after the third night; some said it is called qamar because it outshines (yaqmuru) the light of the stars and wins over it. "And the moon — We measured out stations for it." "Until it returns like the old 'urjun": the 'urjun is the curled part of a date cluster's stalks. And qadim, "old", is mostly used of time.
+So the moon that outshines the stars thins, night by night, back into an old curled stalk.
+ar: «القمر»: قمر السماء، يقال عند الامتلاء وذلك بعد الثالثة؛ قيل: سُمّي بذلك لأنّه يَقمُر ضوءَ الكواكب ويفوز به: {36:39|والقمر قدرناه منازل}. و{36:39|حتى عاد كالعرجون القديم}: «العرجون» ألفافه من أغصانه، و«القديم» أكثر ما يُستعمل باعتبار الزمان.
+فالقمر الذي يغلب ضوءَ الكواكب يعود ليلةً بعد ليلة عرجونًا قديمًا ملتفًّا.
+link: 10:5 | هو الذي جعل الشمس ضياء والقمر نورا وقدره منازل | Stations, for counting the years | منازل لعدد السنين
+link: 2:189 | يسألونك عن الأهلة قل هي مواقيت للناس | The crescents as times | الأهلّة مواقيت
+link: 36:38 | والشمس تجري لمستقر لها | The sun, just before | الشمس تجري
+
+=== 40
+h: "Each swims in an orbit"
+hAr: {36:40|وكل في فلك يسبحون} — ما «الفلك»؟ ولماذا «يسبحون»؟
+said: والفلك: مجرى الكواكب، وتسميته بذلك لكونه كالفلك، قال: {36:40|وكل في فلك يسبحون} ... السبح: المر السريع في الماء، وفي الهواء، يقال: سبح سبحا وسباحة، واستعير لمر النجوم في الفلك نحو: {36:40|وكل في فلك يسبحون}، ولجري الفرس نحو: {79:3|والسابحات سبحا}، ولسرعة الذهاب في العمل نحو: {73:7|إن لك في النهار سبحا طويلا}، والتسبيح: تنزيه الله تعالى. وأصله: المر السريع في عبادة الله تعالى
+en: Falak is the course the stars run in — named for being like the fulk, the ship: "each swims in an orbit". Sabh is moving fast through water or through air, and it is borrowed for the stars' passing through their orbits — "each swims in an orbit" — for a horse's running — "by those that swim along" — and for going quickly about one's work — "in the day you have long swimming". And tasbih is declaring Allah far above every flaw; at root it is passing swiftly in the worship of Allah.
+So the word that sets the sun and the moon swimming in their courses is the root of the word for glorifying Him.
+ar: «الفَلَك»: مجرى الكواكب، وسُمّي بذلك لكونه كالفُلك: {36:40|وكل في فلك يسبحون}. و«السَّبْح»: المرّ السريع في الماء وفي الهواء، واستُعير لمرّ النجوم في الفلك، ولجري الفرس: {79:3|والسابحات سبحا}، ولسرعة الذهاب في العمل: {73:7|إن لك في النهار سبحا طويلا}. و«التسبيح»: تنزيه الله، وأصله المرّ السريع في عبادة الله.
+فالكلمة التي تصف جريان الشمس والقمر في أفلاكهما هي أصل كلمة التسبيح.
+link: 21:33 | كل في فلك يسبحون | Said in al-Anbiya too | وفي الأنبياء مثلها
+link: 17:44 | وإن من شيء إلا يسبح بحمده | Everything glorifies Him | كلّ شيءٍ يسبّح
+link: 55:5 | الشمس والقمر بحسبان | Sun and moon, by reckoning | الشمس والقمر بحساب

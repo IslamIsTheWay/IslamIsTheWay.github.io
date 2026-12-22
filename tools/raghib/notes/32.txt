@@ -1,0 +1,13 @@
+=== 16
+h: "Their sides draw away from their beds; they call on their Lord in fear and in hope"
+hAr: {32:16|تتجافى جنوبهم عن المضاجع يدعون ربهم خوفا وطمعا} — ما الخوف وما الطمع؟
+said: أصل الجنب: الجارحة، وجمعه: جنوب ... وقال تعالى: {32:16|تتجافى جنوبهم عن المضاجع}، وقال عز وجل: {3:191|قياما وقعودا وعلى جنوبهم} ... الخوف: توقع مكروه عن أمارة مظنونة، أو معلومة، كما أن الرجاء والطمع توقع محبوب عن أمارة مظنونة، أو معلومة، ويضاد الخوف الأمن، ويستعمل ذلك في الأمور الدنيوية والأخروية ... وقال تعالى: {32:16|تتجافى جنوبهم عن المضاجع يدعون ربهم خوفا وطمعا}
+en: Janb, at root, is the side of the body, plural junub: "their sides draw away from their beds"; "standing, sitting and on their sides".
+Khawf, fear, is expecting something disliked, from a sign that is guessed or known — just as raja' and tama', hope, are expecting something loved, from a sign that is guessed or known. Its opposite is feeling safe, and it is used of this world's matters and the next's. "Their sides draw away from their beds; they call on their Lord in fear and in hope."
+So their night is spent between two expectations: of what they dread, and of what they love.
+ar: أصل «الجنب»: الجارحة، وجمعه جنوب: {32:16|تتجافى جنوبهم عن المضاجع}، و{3:191|قياما وقعودا وعلى جنوبهم}.
+و«الخوف»: توقّع مكروهٍ عن أمارةٍ مظنونةٍ أو معلومة، كما أنّ الرجاء والطمع توقّع محبوبٍ عن أمارةٍ مظنونةٍ أو معلومة؛ ويضادّ الخوفَ الأمنُ، ويُستعمل في أمور الدنيا والآخرة: {32:16|يدعون ربهم خوفا وطمعا}.
+فليلُهم بين توقّعين: توقّعِ ما يخافون، وتوقّعِ ما يحبّون.
+link: 51:17 | كانوا قليلا من الليل ما يهجعون | Little of the night asleep | قليلٌ نومهم بالليل
+link: 39:9 | أمن هو قانت آناء الليل ساجدا وقائما يحذر الآخرة ويرجو رحمة ربه | Fearing and hoping, by night | يحذر ويرجو
+link: 7:56 | وادعوه خوفا وطمعا | The same pair, commanded | الدعاء بين الخوف والطمع

@@ -1,0 +1,25 @@
+=== 26
+h: "Dawud, We have made you a successor on the earth… and do not follow desire"
+hAr: {38:26|يا داود إنا جعلناك خليفة في الأرض} — ما «الخلافة»؟
+said: والخلافة النيابة عن الغير إما لغيبة المنوب عنه، وإما لموته، وإما لعجزه، وإما لتشريف المستخلف. وعلى هذا الوجه الأخير استخلف الله أولياءه في الأرض، قال تعالى: {35:39|هو الذي جعلكم خلائف في الأرض}، {6:165|وهو الذي جعلكم خلائف الأرض} ... قال تعالى: {38:26|يا داود إنا جعلناك خليفة في الأرض} ... خطوت أخطو خطوة، أي: مرة، والخطوة ما بين القدمين، قال تعالى: {2:168|ولا تتبعوا خطوات الشيطان}، أي: لا تتبعوه، وذلك نحو قوله: {38:26|ولا تتبع الهوى}
+en: Khilafa is standing in for another — because the one stood in for is absent, or has died, or cannot act, or to honour the one who is made to stand in. It is in this last sense that Allah has made His friends successors on the earth: "He is the One who made you successors on the earth". "Dawud, We have made you a successor on the earth."
+And "do not follow the footsteps of Shaytan" means: do not follow him — like "do not follow desire".
+So the honour and the warning come in one verse: the place is given to honour him, and desire must not be allowed to take it.
+ar: «الخلافة»: النيابة عن الغير، إمّا لغيبة المنوب عنه، وإمّا لموته، وإمّا لعجزه، وإمّا لتشريف المستخلَف؛ وعلى هذا الوجه الأخير استخلف الله أولياءه في الأرض: {35:39|هو الذي جعلكم خلائف في الأرض}، و{38:26|يا داود إنا جعلناك خليفة في الأرض}.
+و{2:168|ولا تتبعوا خطوات الشيطان} أي: لا تتّبعوه، وذلك نحو قوله: {38:26|ولا تتبع الهوى}.
+فالتشريف والتحذير في آيةٍ واحدة: المكان أُعطي تشريفًا، فلا يُسلَّم للهوى.
+link: 2:30 | إني جاعل في الأرض خليفة | The first successor | أوّل خليفة
+link: 79:40 | ونهى النفس عن الهوى | Holding the self back from desire | كبح الهوى
+link: 4:135 | كونوا قوامين بالقسط | Standing firm for justice | القيام بالعدل
+
+=== 44
+h: "We found him patient — what an excellent servant! He was always turning back"
+hAr: {38:44|إنا وجدناه صابرا نعم العبد إنه أواب} — ما «الأوّاب»؟
+said: الأوب: ضرب من الرجوع، وذلك أن الأوب لا يقال إلا في الحيوان الذي له إرادة، والرجوع يقال فيه وفي غيره ... والأواب كالتواب، وهو الراجع إلى الله تعالى بترك المعاصي وفعل الطاعات ... الضغث: قبضة ريحان، أو حشيش أو قضبان، وجمعه: أضغاث. قال تعالى: {38:44|وخذ بيدك ضغثا}، وبه شبه الأحلام المختلطة التي لا يتبين حقائقها، قالوا {12:44|أضغاث أحلام}: حزم أخلاط من الأحلام ... و «نعم» كلمة تستعمل في المدح بإزاء بئس في الذم، قال تعالى: {38:44|نعم العبد إنه أواب}
+en: Awb is a kind of returning — but awb is said only of a living thing with a will, while ruju' is said of that and of anything else. The awwab is like the tawwab: one who keeps returning to Allah by leaving sins and doing acts of obedience. Ni'ma is the word of praise, set against bi'sa for blame: "What an excellent servant! He was always turning back."
+Daghth is a handful of sweet herbs, grass or sticks — "take in your hand a bundle" — and dreams so mixed that their meaning cannot be made out were likened to it: "jumbles of dreams", bundles of mixed-up dreams.
+ar: «الأوب»: ضربٌ من الرجوع، إلا أنّ الأوب لا يقال إلا في الحيّ الذي له إرادة، والرجوع يقال فيه وفي غيره. و«الأوّاب» كالتوّاب: الراجع إلى الله بترك المعاصي وفعل الطاعات. و«نِعْمَ» كلمةٌ تُستعمل في المدح بإزاء «بئس» في الذمّ: {38:44|نعم العبد إنه أواب}.
+و«الضِّغث»: قبضةٌ من ريحانٍ أو حشيشٍ أو قضبان، وجمعه أضغاث: {38:44|وخذ بيدك ضغثا}، وبه شُبّهت الأحلام المختلطة التي لا تتبيّن حقائقها: {12:44|أضغاث أحلام}، أي حُزَمٌ أخلاطٌ من الأحلام.
+link: 38:41 | واذكر عبدنا أيوب إذ نادى ربه | His call, just before | نداء أيّوب
+link: 21:83 | وأيوب إذ نادى ربه أني مسني الضر وأنت أرحم الراحمين | The same call, in al-Anbiya | دعاؤه في الأنبياء
+link: 50:32 | لكل أواب حفيظ | Paradise for everyone who turns back | الجنّة للأوّابين

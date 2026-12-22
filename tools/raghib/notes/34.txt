@@ -1,0 +1,11 @@
+=== 46
+h: "Stand up for Allah, in twos and alone, then think: there is no madness in your companion"
+hAr: {34:46|ثم تتفكروا ما بصاحبكم من جنة} — لماذا قال «صاحبكم»؟
+said: والجنة: الجنون، وقال تعالى: {34:46|ما بصاحبكم من جنة} أي: جنون. والجنون: حائل بين النفس والعقل ... وقوله: {34:46|ثم تتفكروا ما بصاحبكم من جنة}، وقد سمي النبي عليه السلام صاحبهم تنبيها أنكم صحبتموه، وجربتموه وعرفتموه ظاهره وباطنه، ولم تجدوا به خبلا وجنة
+en: Jinna is madness: "there is no madness in your companion" — and madness is something that comes between the soul and reason. And the Prophet is called their companion, sahib, to remind them: you kept company with him, you tested him, you knew him outside and in — and you found in him no derangement and no madness.
+So the verse asks them only to stand up for Allah, in twos or alone, and think honestly about a man they already knew.
+ar: «الجِنّة»: الجنون: {34:46|ما بصاحبكم من جنة} أي جنون، و«الجنون» حائلٌ بين النفس والعقل. وسُمّي النبيّ ﷺ صاحبَهم تنبيهًا إلى أنّكم صحبتموه وجرّبتموه وعرفتموه ظاهرَه وباطنه، فلم تجدوا به خبلًا ولا جِنّة.
+فالآية لا تطلب منهم إلا أن يقوموا لله، اثنين اثنين أو فُرادى، ثمّ يتفكّروا بصدقٍ في رجلٍ يعرفونه.
+link: 7:184 | أولم يتفكروا ما بصاحبهم من جنة | The same call, in al-A'raf | الدعوة نفسها في الأعراف
+link: 53:2 | ما ضل صاحبكم وما غوى | Your companion has not strayed | صاحبكم لم يضلّ
+link: 81:22 | وما صاحبكم بمجنون | Not mad | ليس بمجنون

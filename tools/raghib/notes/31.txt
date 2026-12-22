@@ -1,0 +1,25 @@
+=== 13
+h: "Do not associate anything with Allah — associating is a terrible wrong"
+hAr: {31:13|يا بني لا تشرك بالله إن الشرك لظلم عظيم} — ما «الظلم»؟
+said: {31:13|يا بني لا تشرك بالله} ... وسماه بذلك لكونه بناء للأب، فإن الأب هو الذي بناه وجعله الله بناء في إيجاده ... والظلم عند أهل اللغة وكثير من العلماء: وضع الشيء في غير موضعه المختص به، إما بنقصان أو بزيادة، وإما بعدول عن وقته أو مكانه ... والظلم يقال في مجاوزة الحق الذي يجري مجرى نقطة الدائرة، ويقال فيما يكثر وفيما يقل من التجاوز، ولهذا يستعمل في الذنب الكبير، وفي الذنب الصغير ... قال بعض الحكماء: الظلم ثلاثة: الأول: ظلم بين الإنسان وبين الله تعالى، وأعظمه: الكفر والشرك والنفاق، ولذلك قال: {31:13|إن الشرك لظلم عظيم} ... والثاني: ظلم بينه وبين الناس، وإياه قصد بقوله: ... {42:42|إنما السبيل على الذين يظلمون الناس} ... والثالث: ظلم بينه وبين نفسه، وإياه قصد بقوله: {35:32|فمنهم ظالم لنفسه} ... وكل هذه الثلاثة في الحقيقة ظلم للنفس، فإن الإنسان في أول ما يهم بالظلم فقد ظلم نفسه، فإذا الظالم أبدا مبتدئ في الظلم، ولهذا قال تعالى في غير موضع: {16:33|ما ظلمهم الله ولكن كانوا أنفسهم يظلمون}، {2:57|وما ظلمونا ولكن كانوا أنفسهم يظلمون}
+en: Luqman calls him bunayya, "my little son" — and a son, ibn, is so called because he is his father's building (bina'): the father built him, and Allah made him a building in bringing him into being.
+Zulm, wrongdoing, is — for the scholars of the language and many others — putting a thing in a place not its own: by too little or too much, or by moving it from its time or its place. It is overstepping the truth, which is like the centre point of a circle; and it is said of overstepping by much and by little, so it is used of great sins and of small.
+Some of the wise said wrongdoing is of three kinds. First, between a person and Allah — and the greatest of it is disbelief, associating partners with Him, and hypocrisy: hence "associating is a terrible wrong". Second, between him and people: "the blame is only on those who wrong people". Third, between him and himself: "among them is one who wrongs himself". And all three are, in truth, a wrong against oneself: the moment a person resolves on wrongdoing, he has already wronged himself — so every wrongdoer begins with himself. That is why Allah says, in more than one place: "Allah did not wrong them, but it was themselves they wronged", and "they did not wrong Us, but it was themselves they wronged."
+ar: يناديه لقمان: «بُنَيّ»؛ و«الابن» سُمّي بذلك لكونه بناءً للأب: فالأب هو الذي بناه، وجعله الله بناءً في إيجاده.
+و«الظلم» عند أهل اللغة وكثيرٍ من العلماء: وضع الشيء في غير موضعه المختصّ به، إمّا بنقصانٍ أو بزيادة، وإمّا بعدولٍ عن وقته أو مكانه. وهو مجاوزة الحقّ الذي يجري مجرى نقطة الدائرة، ويقال فيما كثر من التجاوز وفيما قلّ، ولهذا يُستعمل في الذنب الكبير والصغير.
+وقال بعض الحكماء: الظلم ثلاثة: الأوّل ظلمٌ بين الإنسان وبين الله، وأعظمه الكفر والشرك والنفاق، ولذلك قال: {31:13|إن الشرك لظلم عظيم}؛ والثاني ظلمٌ بينه وبين الناس: {42:42|إنما السبيل على الذين يظلمون الناس}؛ والثالث ظلمٌ بينه وبين نفسه: {35:32|فمنهم ظالم لنفسه}. وكلّ هذه الثلاثة في الحقيقة ظلمٌ للنفس، فإنّ الإنسان في أوّل ما يهمّ بالظلم يكون قد ظلم نفسه؛ فالظالم أبدًا يبتدئ بنفسه، ولهذا قال في غير موضع: {16:33|ما ظلمهم الله ولكن كانوا أنفسهم يظلمون}، و{2:57|وما ظلمونا ولكن كانوا أنفسهم يظلمون}.
+link: 6:82 | الذين آمنوا ولم يلبسوا إيمانهم بظلم | Faith not mixed with wrong | إيمانٌ لم يُخلط بظلم
+link: 4:48 | إن الله لا يغفر أن يشرك به | The sin that is not forgiven | الذنب الذي لا يُغفر
+link: 31:14 | ووصينا الإنسان بوالديه | The very next verse: parents | الوصيّة بالوالدين
+
+=== 18
+h: "Do not turn your cheek away from people… Allah does not love any self-admiring boaster"
+hAr: {31:18|ولا تصعر خدك للناس} — ما «التصعير»؟
+said: الصعر: ميل في العنق، والتصعير: إمالته عن النظر كبرا، قال تعالى: {31:18|ولا تصعر خدك للناس}، وكل صعب يقال له: مصعر ... الفخر: المباهاة في الأشياء الخارجة عن الإنسان كالمال والجاه، ويقال: له الفخر، ورجل فاخر، وفخور، وفخير، على التكثير. قال تعالى: {31:18|إن الله لا يحب كل مختال فخور}
+en: Sa'ar is a tilt in the neck, and tas'ir is turning the neck away from looking at someone, out of pride: "do not turn your cheek away from people". And fakhr is boasting of things outside oneself, like wealth and rank; a fakhur is one who boasts a great deal: "Allah does not love any self-admiring boaster."
+So the verse names pride twice: in the neck that turns away rather than look at people, and in the boast of what is not even part of you.
+ar: «الصَّعَر»: ميلٌ في العنق، و«التصعير»: إمالته عن النظر كِبرًا: {31:18|ولا تصعر خدك للناس}. و«الفخر»: المباهاة في الأشياء الخارجة عن الإنسان، كالمال والجاه، ورجلٌ فاخرٌ وفخورٌ وفخيرٌ على التكثير: {31:18|إن الله لا يحب كل مختال فخور}.
+فالآية تذكر الكِبر مرّتين: في عنقٍ يُمال عن النظر إلى الناس، وفي مباهاةٍ بما ليس من الإنسان أصلًا.
+link: 17:37 | ولا تمش في الأرض مرحا | Do not walk with swagger | لا تمشِ مرحًا
+link: 28:76 | لا تفرح إن الله لا يحب الفرحين | Qarun, told not to gloat | قارون والفرح بالمال
+link: 57:23 | والله لا يحب كل مختال فخور | Boasting over what you were given | التباهي بالعطاء

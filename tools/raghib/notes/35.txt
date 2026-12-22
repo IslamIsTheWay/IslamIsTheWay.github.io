@@ -1,0 +1,11 @@
+=== 28
+h: "Only those of His servants who have knowledge truly fear Allah"
+hAr: {35:28|إنما يخشى الله من عباده العلماء} — لماذا خُصّ العلماء بالخشية؟
+said: الخشية: خوف يشوبه تعظيم، وأكثر ما يكون ذلك عن علم بما يخشى منه، ولذلك خص العلماء بها في قوله: {35:28|إنما يخشى الله من عباده العلماء}
+en: Khashya is fear mixed with reverence, and it mostly comes from knowing what one fears — which is why He gave it especially to those who know: "Only those of His servants who have knowledge truly fear Allah."
+So the more a servant knows of his Lord, the more his fear is joined with reverence: the fear of one who knows, not of one who does not.
+ar: «الخشية»: خوفٌ يشوبه تعظيم، وأكثر ما يكون ذلك عن علمٍ بما يُخشى منه؛ ولذلك خُصّ العلماء بها في قوله: {35:28|إنما يخشى الله من عباده العلماء}.
+فكلّما زاد علم العبد بربّه اقترن خوفه بالتعظيم: خوفُ من يعرف، لا خوفُ من يجهل.
+link: 98:8 | ذلك لمن خشي ربه | The reward is for whoever fears Him | الجزاء لمن خشيه
+link: 39:9 | قل هل يستوي الذين يعلمون والذين لا يعلمون | Those who know and those who do not | العالم والجاهل لا يستويان
+link: 67:12 | إن الذين يخشون ربهم بالغيب لهم مغفرة وأجر كبير | Fearing Him unseen | الخشية بالغيب
