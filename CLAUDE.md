@@ -93,6 +93,15 @@ home card, the Recently Added blurb and their Arabic in i18n.js.
 `js/life-index.js` is generated too (the reader's 🌱 "Live this verse" button
 and the staff panel read it) — never edit it.
 
+## ONE EXPLANATION UNDER EACH VERSE — tadabbur and ar-Raghib together (22 Dec 2026)
+
+The owner: two panels for the same surah, each with its own list of verses,
+"separate the two and do not deliver the whole meaning"; merge them, for the
+whole Quran. So the reader has ONE 🧠 button, ONE list of explained verses
+and ONE box under each verse, with ar-Raghib al-Isfahani's part inside it,
+marked 📜. Never add a separate button, panel or verse list for any source
+of explanation; put it inside the verse's box. HANDOFF PART 31.
+
 ## ADDING EXPLAINED VERSES (js/tadabbur.js) — HANDOFF PART 50
 
 When the owner says "continue" for the Quran page he means **new explained

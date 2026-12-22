@@ -7715,14 +7715,20 @@ strong .q-hafs, b .q-hafs, .q-hafs strong, .q-hafs b { font-weight: normal; }
 }
 
 /* ============================================================
-   AR-RAGHIB AL-ISFAHANI — the 📜 button in the surah reader (js/raghib.js)
+   AR-RAGHIB AL-ISFAHANI — his part of the 🧠 boxes in the surah reader (js/raghib.js)
    ============================================================
    Parchment and brown, so it never reads as the Tadabbur panel (purple) or
    the story panel (green): this box is one named scholar's book, and the
    reader should always know whose words they are reading. */
-.rq-btn.rq-rg { background: #f3ead8; color: #6b4513; }
-.rq-btn.rq-rg.armed { background: #8a5a1a; color: #fff; }
-.rq-btn.rg-busy, .rg-full-btn.rg-busy { opacity: .6; cursor: progress; }
+.rg-full-btn.rg-busy, .rg-intro-btn.rg-busy { opacity: .6; cursor: progress; }
+/* Since 22 December 2026 his part is INSIDE a verse's 🧠 box, after the
+   tadabbur, and his introduction is inside the 🧠 panel: one explanation,
+   not two panels (the owner). Still in his parchment, so the reader always
+   knows whose words they are reading. */
+.tad-ayah .rg-ayah { margin: 18px 0 4px; }
+.tad-surah .rg-panel { margin: 16px 0; }
+/* "1–243" in the list of explained verses: one run, never split by a line. */
+.tad-run { white-space: nowrap; }
 .rg-panel[hidden], .rg-ayah[hidden], .rg-full[hidden] { display: none; }
 .rg-panel {
   background: #fbf7ef;

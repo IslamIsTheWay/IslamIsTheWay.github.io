@@ -6068,9 +6068,9 @@ answered with comfort first.
   الْجَنَّةِ حَتَّى يَرْجِعَ». The entry now says that, with all three references
   (and refAr / strengthAr).
 
-# PART 31 - Ar-Raghib al-Isfahani on the Quran page (the 📜 button)
+# PART 31 - Ar-Raghib al-Isfahani on the Quran page (inside 🧠 Tadabbur since 22 Dec 2026)
 
-## What the owner asked, and why it is its own button
+## What the owner asked
 
 He asked in August ("get the first ten surahs' explanations from the book of
 الراغب الأصفهاني — why the verses are there, how they are connected with
@@ -6081,10 +6081,30 @@ scholars say he is very good at making connections … use that man's books".
 He was right: the tadabbur panel quoted his *al-Mufradat* a few times and his
 tafsir not once.
 
-The 📜 button in the surah reader ("تفسير الراغب الأصفهاني") is separate from
-Tadabbur on purpose: it is one named scholar's book, and the reader must
-always know whose words they are reading. Drawn only where RAGHIB_INDEX has
-the surah.
+**22 December 2026: merged into the 🧠 Tadabbur. There is no 📜 button.**
+Until then he had a 📜 button and a panel of his own, with its own list of
+verses, beside the 🧠 panel and ITS list. The owner, on Al Imran: one said
+ar-Raghib explained ten verses and the other that the tadabbur explained
+five, perhaps different ones; "merge the two together… you can write that
+this is ar-Raghib al-Isfahani's explanation inside the tadabbur, but merge,
+because what you are doing separates the two and does not deliver the whole
+meaning"; and then "not just this one, for all quran". So now:
+
+* ONE button (🧠). His notes are fetched only once it is pressed
+  (`iitwRaghibStart`, the same lazy parts as before).
+* ONE box under each verse (`iitwExplainAyahHtml` in js/quran.js): the
+  tadabbur first, then his part INSIDE the same box, headed "📜 شرح الراغب
+  الأصفهاني لهذه الآية" (`iitwRaghibAyahHtml`). A verse he explains and the
+  tadabbur has not reached gets the box with his part alone.
+* His introduction is inside the 🧠 panel (`iitwRaghibPanelHtml`), and the
+  panel has ONE list of explained verses: the tadabbur's and his notes'
+  together (`iitwExplainedVerses`), runs of three or more printed "1–243".
+  In the five surahs his tafsir reaches, the list's last sentence says his
+  own words are under every verse except the ones with nothing of his.
+* The parchment colours stay, so the reader still knows whose words are
+  his. Never give him a button, a panel or a list of his own again;
+  tools/functest.py (quran_tadabbur_and_raghib_panels) fails if anyone does,
+  and cross-checks the list against the data in surahs 3, 7 and 41.
 
 ## The sources (all in the scratchpad `raghib/` folder of that session; re-fetch from OpenITI)
 

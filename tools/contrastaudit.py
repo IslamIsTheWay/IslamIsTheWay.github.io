@@ -43,7 +43,6 @@ STATES = {
     "quran.html": [
         ("reader: al-Fatihah", "openSurah(SURAHS[0])"),
         ("reader: tadabbur panel", "if (window.iitwToggleTadabbur) iitwToggleTadabbur()"),
-        ("reader: ar-Raghib panel", "if (window.iitwToggleRaghib) iitwToggleRaghib()"),
         ("reader: al-Baqarah", "openSurah(SURAHS[1])"),
         ("reader: miracles panel", "if (window.iitwToggleMiracle) iitwToggleMiracle()"),
     ],

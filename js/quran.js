@@ -290,11 +290,10 @@ async function openSurah(surah) {
        could ever load quran.js. */
     const tad = (typeof iitwTadabburFor === "function") ? iitwTadabburFor(surah.n) : null;
     window._tadOpen = false;
-    /* Ar-Raghib al-Isfahani (js/raghib.js): drawn only where his tafsir or
-       his al-Mufradat has something on this surah. Its boxes are built on
-       the first press, so the reader opens exactly as fast as before. */
-    const rg = (typeof iitwRaghibFor === "function") ? iitwRaghibFor(surah.n) : null;
-    window._rgOpen = false;
+    /* Ar-Raghib al-Isfahani (js/raghib.js) has no button of his own: his part
+       of each verse is inside that verse's 🧠 box (iitwExplainAyahHtml), and
+       his notes are fetched only once the 🧠 button is pressed. */
+    window._rgWatching = null;
 
     let html = `<div class="reciter-bar">
       <div class="reciter-now">🎧 <span class="en-only">Reciter: <strong>${current.name}</strong> </span><span dir="rtl" style="font-family:'Amiri',serif;"><span class="ar-only">القارئ: </span>${current.ar}</span></div>
@@ -335,8 +334,9 @@ async function openSurah(surah) {
              GRADED, and one of them is graded not-established on purpose. -->
         ${iitwMiraclesFor(surah.n) ? `<button onclick="iitwToggleMiracle()" class="rq-btn rq-mir" id="rqMirBtn"
                 title="What this verse said before anyone could check it"><span class="en-only">🔬 The verse and what was found</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">🔬 الآية وما اكتُشف بعدها</span></button>` : ""}
-        ${rg ? `<button onclick="iitwToggleRaghib()" class="rq-btn rq-rg" id="rqRgBtn"
-                title="Ar-Raghib al-Isfahani: his explanation of these verses and the verses he connects them with"><span class="en-only">📜 Ar-Raghib's explanation</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">📜 تفسير الراغب الأصفهاني</span></button>` : ""}
+        <!-- No 📜 button. Ar-Raghib al-Isfahani's explanation is part of the
+             🧠 one: inside the same box under each verse (the owner, 22
+             December 2026: two panels "separate the two"). -->
       </div>
     </div>
     <div class="rq-save-note" id="rqSaveNote"></div>
@@ -377,7 +377,7 @@ async function openSurah(surah) {
           <div class="translation-text" dir="ltr"><span class="ayah-num">${ayah.numberInSurah}</span>${translation}</div>
           <div class="ayah-cite"><span class="en-only">Surah ${surah.name} — <strong>${cite}</strong> </span><span dir="rtl" style="font-family:'Amiri',serif;">سورة ${surah.arabic || surah.name} — الآية ${toArabicDigits(ayah.numberInSurah)}</span></div>
           ${iitwLiveBtnHtml(surah.n, ayah.numberInSurah)}
-          ${tad ? iitwTadabburAyahHtml(tad, ayah.numberInSurah) : ""}
+          ${iitwExplainAyahHtml(tad, surah, ayah.numberInSurah)}
         </div>
       `;
 
@@ -1008,6 +1008,130 @@ function iitwToggleMiracle() {
 /* The panel under the surah title: why the Quran opens here, why
    seven verses, and — when only part of a surah is covered — a
    plain statement of exactly which verses have tadabbur. */
+/* ============================================================
+   ONE EXPLANATION: the tadabbur and ar-Raghib al-Isfahani together
+   ============================================================
+   The owner, 22 December 2026. In Al Imran the 📜 panel said ar-Raghib
+   explained ten verses and the 🧠 panel said the tadabbur explained five,
+   perhaps different ones, and two lists side by side "separate the two and
+   do not deliver the whole meaning". Merge them, he said; it is fine to
+   write that a part is ar-Raghib's, but merge, and for the whole Quran, not
+   one surah. So there is one button (🧠), one list of the verses explained,
+   and ONE box under each verse: the tadabbur first, then his part inside
+   it, marked 📜 (js/raghib.js). Never give him a button, a panel or a list
+   of his own again. */
+
+/* The head of a verse's box, for a box that holds only his part. The same
+   head as every other box: it is the same box. */
+function iitwTadHeadHtml(sNum, n) {
+  const sm = (typeof SURAHS !== "undefined")
+    ? SURAHS.filter(function (s) { return s.n === sNum; })[0] : null;
+  let h = '<div class="tad-ayah-head">🧠 <span class="en-only">Why this verse, and why these words</span>' +
+          '<span class="ar-only" dir="rtl">لِمَ هذه الآية، ولِمَ هذه الألفاظ</span></div>';
+  if (sm) {
+    h += '<div class="tad-which">' +
+         '<span class="en-only">Surah ' + sm.name + ' &middot; verse ' + n +
+           '  (' + sm.n + ':' + n + ')</span>' +
+         '<span class="ar-only" dir="rtl">سورة ' + sm.arabic + ' &middot; الآية ' +
+           toArabicDigits(n) + '  (' + toArabicDigits(sm.n) + ':' + toArabicDigits(n) + ')</span>' +
+         '</div>';
+  }
+  return h;
+}
+
+/* Everything that explains verse n, in ONE box: the tadabbur, and inside
+   it, after it, ar-Raghib's part. A verse he explains that the tadabbur has
+   not reached yet gets the box with his part alone. */
+function iitwExplainAyahHtml(tad, surah, n) {
+  const rgPart = (typeof iitwRaghibAyahHtml === "function") ? iitwRaghibAyahHtml(surah.n, n) : "";
+  const tadHtml = tad ? iitwTadabburAyahHtml(tad, n, rgPart) : "";
+  if (tadHtml || !rgPart) return tadHtml;
+  return '<div class="tad-ayah tad-hidden">' + iitwTadHeadHtml(surah.n, n) + rgPart + '</div>';
+}
+
+/* The verses explained in this surah, by the tadabbur or by ar-Raghib's
+   notes, each once and in order: the one list the panel prints. Derived
+   from the data, never typed. */
+function iitwExplainedVerses(tad, sNum) {
+  const seen = {};
+  const rgv = (typeof iitwRaghibVerses === "function") ? iitwRaghibVerses(sNum) : [];
+  return (tad ? tad.verses : []).concat(rgv)
+    .filter(function (v) { if (seen[v]) return false; seen[v] = true; return true; })
+    .sort(function (a, b) { return a - b; });
+}
+
+/* The numbers are BUTTONS, not text. Ayat al-Kursi has had a full entry
+   all along, but it sits 255 verses down a surah of 286, so the only way to
+   reach it was to scroll past everything, and the owner reasonably
+   concluded it had never been written. A list that names a verse without
+   being able to take you to it is a catalogue of things you cannot find.
+   Three or more verses in a row print as one run, "1–243", each end a
+   button: with ar-Raghib's notes in it, al-Baqarah's list would otherwise
+   be some two hundred and fifty buttons before the first verse. */
+function iitwJumpListHtml(verses) {
+  const btn = function (v) {
+    return '<button type="button" class="tad-jump" onclick="iitwJumpToTadabburVerse(' + v + ')">' +
+           '<span class="en-only">' + v + '</span>' +
+           '<span class="ar-only" dir="rtl">' + toArabicDigits(v) + '</span></button>';
+  };
+  let h = "";
+  for (let i = 0; i < verses.length; ) {
+    let j = i;
+    while (j + 1 < verses.length && verses[j + 1] === verses[j] + 1) j++;
+    if (j - i >= 2) h += '<span class="tad-run">' + btn(verses[i]) + '–' + btn(verses[j]) + '</span>';
+    else for (let k = i; k <= j; k++) h += btn(verses[k]);
+    i = j + 1;
+  }
+  return h;
+}
+
+/* The ONE coverage line under the surah panel. "The rest has not been
+   written yet" is said only where it is true: in the five surahs his tafsir
+   reaches, every other verse has his own words under it, and the line says
+   that instead. */
+function iitwCoverageHtml(tad, surah) {
+  const verses = iitwExplainedVerses(tad, surah.n);
+  const rg = (typeof iitwRaghibCoverage === "function") ? iitwRaghibCoverage(surah.n) : null;
+  const full = !!(rg && rg.full);
+  if (!verses.length && !full) return "";
+  const total = surah.verses || 0;
+  const covered = verses.length >= total;
+  const rest = !covered && (!tad || tad.partial);
+  let en = "", ar = "";
+  if (verses.length) {
+    en = 'Explained so far: ' + (verses.length === 1 ? 'verse ' : 'verses ');
+    ar = 'شُرح إلى الآن: ' + (verses.length === 1 ? 'الآية ' : 'الآيات ');
+  }
+  let h = '<div class="tad-coverage">';
+  if (verses.length) {
+    h += '<span class="en-only">' + en + '</span><span class="ar-only" dir="rtl">' + ar + '</span>' +
+         iitwJumpListHtml(verses);
+  }
+  let enTail = "", arTail = "";
+  if (verses.length) {
+    enTail = ' of this surah — tap a number to go straight to it';
+    arTail = ' من هذه السورة — انقُر الرقم ينقلك إليه';
+    if (full) {
+      enTail += covered ? '.' : '. The rest are not explained in plain words yet.';
+      arTail += covered ? '.' : '. وما بقي لم يُشرح بكلامٍ بسيط بعد.';
+    } else {
+      enTail += rest ? '. The rest has not been written yet, and nothing here pretends otherwise.' : '.';
+      arTail += rest ? '. وما بقي لم يُكتب بعد، وليس هنا ما يُوهم غير ذلك.' : '.';
+    }
+  }
+  if (full) {
+    const none = rg.none || [];
+    enTail += ' Ar-Raghib\'s own words, in Arabic, are in the part marked 📜 under every verse of this surah' +
+      (none.length ? ', except ' + (none.length > 1 ? 'verses ' : 'verse ') + none.join(', ') +
+        ', on which nothing of his survives' : '') + '.';
+    arTail += ' وكلامُ الراغب نفسه في الجزء المعلَّم بـ📜 تحت كلّ آيةٍ من هذه السورة' +
+      (none.length ? '، إلا ' + (none.length > 1 ? 'الآيات ' : 'الآية ') +
+        none.map(toArabicDigits).join('، ') + ' فلم يصلنا من كلامه عليها شيء' : '') + '.';
+  }
+  h += '<span class="en-only">' + enTail + '</span><span class="ar-only" dir="rtl">' + arTail + '</span>';
+  return h + '</div>';
+}
+
 function iitwTadabburSurahHtml(tad, surah) {
   const d = tad.data;
   let h = '<div class="tad-surah tad-hidden" id="tadSurahPanel">';
@@ -1026,34 +1150,11 @@ function iitwTadabburSurahHtml(tad, surah) {
          '</div>';
   });
 
-  /* Which verses actually have tadabbur. Derived from the data, not
-     typed — the same lesson the analytics page taught.
-
-     The numbers are BUTTONS, not text. Ayat al-Kursi has had a full
-     entry all along, but it sits 255 verses down a surah of 286, so
-     the only way to reach it was to scroll past everything — and the
-     owner reasonably concluded it had never been written. A list that
-     names a verse without being able to take you to it is a catalogue
-     of things you cannot find. */
-  const jump = tad.verses.map(function (v) {
-    return '<button type="button" class="tad-jump" onclick="iitwJumpToTadabburVerse(' + v + ')">' +
-           '<span class="en-only">' + v + '</span>' +
-           '<span class="ar-only" dir="rtl">' +
-             (typeof toArabicDigits === "function" ? toArabicDigits(v) : v) + '</span>' +
-           '</button>';
-  }).join("");
-  h += '<div class="tad-coverage">' +
-       '<span class="en-only">Tadabbur is written for ' +
-         (tad.verses.length === 1 ? 'verse ' : 'verses ') + '</span>' +
-       '<span class="ar-only" dir="rtl">التدبّر مكتوبٌ لِ' +
-         (tad.verses.length === 1 ? 'الآية ' : 'الآيات ') + '</span>' +
-       jump +
-       '<span class="en-only"> of this surah — tap a number to go straight to it' +
-         (tad.partial ? '. The rest has not been written yet, and nothing here pretends otherwise.' : '.') +
-       '</span>' +
-       '<span class="ar-only" dir="rtl"> من هذه السورة — انقُر الرقم ينقلك إليه' +
-         (tad.partial ? '. وما بقي لم يُكتب بعد، وليس هنا ما يُوهم غير ذلك.' : '.') +
-       '</span></div>';
+  /* Ar-Raghib al-Isfahani, where he has anything on this surah: who he is
+     and what his part under each verse holds — inside this panel, never a
+     panel of its own. Then the ONE list of the verses explained. */
+  if (typeof iitwRaghibPanelHtml === "function") h += iitwRaghibPanelHtml(surah.n);
+  h += iitwCoverageHtml(tad, surah);
 
   h += '</div>';
   return h;
@@ -1077,6 +1178,8 @@ function iitwTadabburEmptyHtml(surah) {
       '<p>Rather than show you a thin summary and call it tadabbur, this says plainly that it is not ready. Open the Quran page and the section above the surah list names every surah that is finished.</p></div>' +
     '<div class="ar-only" dir="rtl"><p>هذا يُكتب آيةً آية وكلمةً كلمة: لِمَ وقعت كلّ آيةٍ في موضعها، ولِمَ اختير لفظٌ دون الذي بجانبه، وأيُّ آيةٍ في موضعٍ آخر من القرآن تُتمّ المعنى. وهو على هذا العمق بطيء، وسورة ' + (surah.arabic || surah.name) + ' لم تُعمل بعد.</p>' +
       '<p>وبدل أن يُعرض عليك تلخيصٌ رقيقٌ يُسمّى تدبّرًا، يُقال لك صراحةً إنه لم يتمّ. وفي صدر صفحة القرآن بيانُ السور التي فُرغ منها.</p></div>' +
+    (typeof iitwRaghibPanelHtml === "function" ? iitwRaghibPanelHtml(surah.n) : "") +
+    iitwCoverageHtml(null, surah) +
     '</div>';
 }
 
@@ -1150,7 +1253,7 @@ function iitwLivePanelHtml(s, a) {
 
 /* The block under one verse. Returns "" when this verse has no
    entry, so verses without tadabbur are simply left alone. */
-function iitwTadabburAyahHtml(tad, n) {
+function iitwTadabburAyahHtml(tad, n, extra) {
   const a = (tad.data.ayat || []).filter(function (x) { return x.n === n; })[0];
   /* A verse may carry a verb-form note without having a tadabbur block of its
      own — js/tadabbur-tense.js is keyed "surah:ayah" and grew separately, so
@@ -1158,7 +1261,7 @@ function iitwTadabburAyahHtml(tad, n) {
      that had no block rendered nothing at all and looked like a data error. */
   const tn = (typeof iitwTenseFor === "function") ? iitwTenseFor(tad.num, n) : null;
   if (!a && !tn) return "";
-  if (!a) return iitwTenseOnlyHtml(tad, n, tn);
+  if (!a) return iitwTenseOnlyHtml(tad, n, tn, extra);
 
   let h = '<div class="tad-ayah tad-hidden">';
   h += '<div class="tad-ayah-head">🧠 <span class="en-only">Why this verse, and why these words</span>' +
@@ -1292,6 +1395,10 @@ function iitwTadabburAyahHtml(tad, n) {
          tadBadge(df.strength || "ikhtilaf") + '</div>';
   }
 
+  /* Ar-Raghib al-Isfahani's part of this verse, marked 📜: in the same box,
+     after the tadabbur (iitwExplainAyahHtml). */
+  if (extra) h += extra;
+
   /* Its own page (verse/<surah>-<ayah>.html, tools/build-verse-pages.py):
      the address to share, and the one search engines can list. */
   if (tad.num) {
@@ -1375,7 +1482,7 @@ function iitwTenseBlockHtml(t) {
 
 /* The panel for a verse that has a verb-form note and nothing else. Same
    frame as the full one so the two never look like different features. */
-function iitwTenseOnlyHtml(tad, n, tn) {
+function iitwTenseOnlyHtml(tad, n, tn, extra) {
   let h = '<div class="tad-ayah tad-hidden">';
   h += '<div class="tad-ayah-head">🧠 <span class="en-only">Why this verse, and why these words</span>' +
        '<span class="ar-only" dir="rtl">لِمَ هذه الآية، ولِمَ هذه الألفاظ</span></div>';
@@ -1389,7 +1496,7 @@ function iitwTenseOnlyHtml(tad, n, tn) {
            toArabicDigits(n) + '  (' + toArabicDigits(sm.n) + ':' + toArabicDigits(n) + ')</span>' +
          '</div>';
   }
-  h += iitwTenseBlockHtml(tn) + '</div>';
+  h += iitwTenseBlockHtml(tn) + (extra || "") + '</div>';
   return h;
 }
 
@@ -1405,7 +1512,22 @@ function iitwJumpToTadabburVerse(n) {
   if (!window._tadOpen) iitwToggleTadabbur();
   const el = document.getElementById("ayah-" + n);
   if (!el) return;
-  el.scrollIntoView({ behavior: "smooth", block: "center" });
+  /* Instant, not smooth, in a surah with ar-Raghib's notes: they arrive in
+     parts as their verses come near the screen, and each part filled in
+     behind a smooth scroll cut it short (measured: the jump to 2:130 stopped
+     8,700px above it). rgFillPart (js/raghib.js) then keeps the verse where
+     it is while the parts above it fill in. The verse lands just under the
+     reader's sticky title bar, measured, since its height changes with the
+     screen (117px on a laptop). */
+  const rg = window._openSurah && typeof iitwRaghibFor === "function" && iitwRaghibFor(window._openSurah.n);
+  const scroller = el.closest(".modal");
+  if (rg && scroller) {
+    const bar = scroller.querySelector(".modal-header");
+    const below = (bar ? bar.getBoundingClientRect().height : 0) + 10;
+    scroller.scrollTop += el.getBoundingClientRect().top - scroller.getBoundingClientRect().top - below;
+  } else {
+    el.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
   el.classList.add("ayah-flash");
   setTimeout(function () { el.classList.remove("ayah-flash"); }, 2200);
 }
@@ -1425,6 +1547,12 @@ function iitwToggleTadabbur() {
        three buttons fought and their flags desynced from the screen. */
     "#modalBody .tad-surah:not(.story-panel):not(.mir-panel), #modalBody .tad-ayah")
     .forEach(function (el) { el.classList.toggle("tad-hidden", !open); });
+
+  /* Ar-Raghib's part of each box: from the first opening on, his notes are
+     fetched part by part as their verses come near the screen. */
+  if (open && window._openSurah && typeof iitwRaghibStart === "function") {
+    iitwRaghibStart(window._openSurah.n);
+  }
 
   /* The label is rebuilt as .en-only / .ar-only spans rather than as one
      string with the Arabic appended. Written as a single string it showed

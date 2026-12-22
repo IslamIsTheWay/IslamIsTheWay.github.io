@@ -246,23 +246,60 @@ def quran_audio_follows_the_reciter(ctx):
 
 @scenario
 def quran_tadabbur_and_raghib_panels(ctx):
+    # 22 December 2026, the owner: the tadabbur and ar-Raghib al-Isfahani's
+    # explanation are ONE explanation. Two panels, each with its own list of
+    # verses, "separate the two and do not deliver the whole meaning". So:
+    # one button, one list, and one box under each verse with his part inside.
     pg = open_page(ctx, "quran.html")
     pg.evaluate("openSurah(SURAHS[0])")
     pg.wait_for_selector("#modalBody #ayah-7", timeout=20000)
+    check(not pg.query_selector("#rqRgBtn"), "ar-Raghib has a button of his own again; his part belongs inside the 🧠 boxes")
     pg.click("#rqTadBtn")
     pg.wait_for_timeout(700)
     tad = pg.evaluate("[...document.querySelectorAll('#modalBody [class*=tad]')].filter(e => e.getClientRects().length).map(e => e.innerText).join(' ').length")
     check(tad > 400, "the Tadabbur panel opened with almost nothing in it (%d characters)" % tad)
-    pg.click("#rqRgBtn")
-    pg.wait_for_selector("#rgPanel:not([hidden])", timeout=15000)
-    pg.wait_for_timeout(1500)
-    rg = pg.inner_text("#rgPanel")
-    check(len(rg) > 300, "ar-Raghib's panel is nearly empty (%d characters)" % len(rg))
-    check(re.search("Raghib|الراغب", rg), "ar-Raghib's panel does not name him")
-    pg.click("#rqRgBtn")
+    pg.wait_for_selector("#ayah-1 .tad-ayah .rg-ayah .rg-note", timeout=15000)
+    rg = pg.inner_text("#tadSurahPanel #rgPanel")
+    check(len(rg) > 300, "ar-Raghib's introduction in the 🧠 panel is nearly empty (%d characters)" % len(rg))
+    check(re.search("Raghib|الراغب", rg), "ar-Raghib's introduction does not name him")
+    lone = pg.evaluate("[...document.querySelectorAll('#modalBody .rg-ayah')].filter(e => !e.closest('.tad-ayah')).length")
+    check(lone == 0, "%d of ar-Raghib's verse boxes stand outside the verse's 🧠 box" % lone)
+    two = pg.evaluate("[...document.querySelectorAll('#modalBody .ayah-block')].filter(b => b.querySelectorAll(':scope > .tad-ayah').length > 1).length")
+    check(two == 0, "%d verses have more than one explanation box" % two)
+    pg.click("#rqTadBtn")
     pg.wait_for_timeout(400)
-    check(pg.evaluate("document.getElementById('rgPanel').hidden || !document.getElementById('rgPanel').getClientRects().length"),
-          "pressing the ar-Raghib button again did not close the panel")
+    left = pg.evaluate("[...document.querySelectorAll('#modalBody .tad-ayah, #modalBody .rg-ayah, #rgPanel')].filter(e => e.getClientRects().length).length")
+    check(left == 0, "pressing 🧠 again left %d explanation boxes open" % left)
+    # Al Imran, the surah he named: ONE list, holding the verses of both,
+    # checked against the data read a second way (the runs expanded).
+    for k in (2, 6, 40):
+        pg.evaluate("openSurah(SURAHS[%d])" % k)
+        pg.wait_for_function("window._openSurah && window._openSurah.n === %d && document.getElementById('ayah-' + SURAHS[%d].verses)" % (k + 1, k), timeout=20000)
+        pg.click("#rqTadBtn")
+        pg.wait_for_timeout(600)
+        lists = pg.evaluate("document.querySelectorAll('#tadSurahPanel .tad-coverage').length")
+        check(lists == 1, "surah %d: %d lists of explained verses, not one" % (k + 1, lists))
+        shown = pg.evaluate("""(() => {
+          const out = [], line = document.querySelector('#tadSurahPanel .tad-coverage');
+          const n = b => +b.getAttribute('onclick').match(/\\((\\d+)\\)/)[1];
+          line.querySelectorAll(':scope > .tad-jump').forEach(b => out.push(n(b)));
+          line.querySelectorAll(':scope > .tad-run').forEach(r => {
+            const e = r.querySelectorAll('.tad-jump');
+            for (let v = n(e[0]); v <= n(e[1]); v++) out.push(v);
+          });
+          return out.sort((a, b) => a - b);
+        })()""")
+        want = pg.evaluate("""(() => {
+          const s = %d, set = new Set();
+          (TADABBUR[s].ayat || []).forEach(a => set.add(a.n));
+          const r = RAGHIB_INDEX[String(s)];
+          ((r && r.notes && r.notes.verses) || []).forEach(v => set.add(v));
+          return [...set].sort((a, b) => a - b);
+        })()""" % (k + 1))
+        check(shown == want, "surah %d: the list of explained verses is not the tadabbur's and ar-Raghib's together: %s" % (k + 1, sorted(set(shown) ^ set(want))[:12]))
+        boxless = pg.evaluate("(%s).filter(v => !document.querySelector('#ayah-' + v + ' > .tad-ayah')).length" % want)
+        check(boxless == 0, "surah %d: %d listed verses have no explanation box under them" % (k + 1, boxless))
+        pg.click("#rqTadBtn")
     return pg
 
 

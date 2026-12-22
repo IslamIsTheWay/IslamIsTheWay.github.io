@@ -1,5 +1,5 @@
 /* ============================================================
-   AR-RAGHIB AL-ISFAHANI ON THE QURAN PAGE — the 📜 button
+   AR-RAGHIB AL-ISFAHANI ON THE QURAN PAGE — his part of the 🧠 explanation
    ============================================================
    Asked for by the owner more than once: the explanations of the first ten
    surahs "from the book of al-Raghib al-Isfahani — why the verses are there,
@@ -21,7 +21,18 @@
                              then the verse shows a "loading" line.
      js/raghib/full/<n>-<k>.js  EVERYTHING he wrote on each verse, loaded
                              only when a reader asks for it
-   Nothing is fetched until the button is pressed.
+   Nothing is fetched until the 🧠 button is pressed.
+
+   ONE EXPLANATION, NOT TWO (the owner, 22 December 2026)
+     He had a 📜 button and a panel of his own, with its own list of verses,
+     beside the 🧠 tadabbur and ITS list. In Al Imran one said ten verses and
+     the other five, possibly different ones, and the owner said that
+     separates the two and does not deliver the whole meaning: merge them,
+     for the whole Quran. So he has no button. js/quran.js draws ONE box
+     under each verse (iitwExplainAyahHtml) with the tadabbur first and his
+     part inside it, marked 📜 (iitwRaghibAyahHtml); his introduction is
+     inside the 🧠 panel (iitwRaghibPanelHtml); and the panel's ONE list of
+     verses is the tadabbur's and his notes' together (iitwRaghibVerses).
 
    RULES
    * `said` is his words. Never paraphrase inside it; the plain-language
@@ -190,11 +201,11 @@ function iitwRaghibIntro(btn) {
    `notes` null = its part is not loaded yet: a "loading" line stands in, and
    the box carries data-rg-part so rgWatchParts can fetch it. */
 function rgVerseHtml(s, a, notes, chunk, none, part) {
-  var sm = rgSurah(s);
   var hasNotes = notes === null || notes.length > 0;     // a part still loading has notes
   var h = '<div class="rg-ayah" data-rg="' + a + '"' + (notes === null ? ' data-rg-part="' + part + '"' : '') + '>';
-  h += '<div class="rg-ayah-head">📜 <span class="en-only">Ar-Raghib al-Isfahani on ' + (sm ? sm.name + " " : "") + s + ':' + a + '</span>' +
-       '<span class="ar-only" dir="rtl">الراغب الأصفهاني على الآية ' + rgDigits(a) + (sm ? ' من سورة ' + sm.arabic : '') + '</span></div>';
+  /* The box around it already names the surah and the verse. */
+  h += '<div class="rg-ayah-head">📜 <span class="en-only">Ar-Raghib al-Isfahani\'s explanation of this verse</span>' +
+       '<span class="ar-only" dir="rtl">شرح الراغب الأصفهاني لهذه الآية</span></div>';
   if (notes === null) {
     h += '<div class="rg-wait"><span class="en-only">Loading his notes on this verse…</span>' +
          '<span class="ar-only" dir="rtl">جارٍ تحميل شرحه لهذه الآية…</span></div>';
@@ -213,24 +224,23 @@ function rgVerseHtml(s, a, notes, chunk, none, part) {
   return h + '</div>';
 }
 
-/* ---------- the panel under the surah title ---------- */
+/* ---------- his introduction, at the top of the 🧠 panel ---------- */
 function rgPanelHtml(s, idx) {
   var sm = rgSurah(s) || { name: String(s), arabic: String(s) };
-  var noteVerses = (idx.notes && idx.notes.verses) || [];
-  var h = '<div class="rg-panel" id="rgPanel" hidden>';
-  h += '<div class="rg-panel-head">📜 <span class="en-only">Ar-Raghib al-Isfahani on Surah ' + sm.name + '</span>' +
-       '<span class="ar-only" dir="rtl">الراغب الأصفهاني على سورة ' + sm.arabic + '</span></div>';
+  var h = '<div class="rg-panel" id="rgPanel">';
+  h += '<div class="rg-panel-head">📜 <span class="en-only">Ar-Raghib al-Isfahani\'s explanation is part of this one</span>' +
+       '<span class="ar-only" dir="rtl">وشرحُ الراغب الأصفهاني جزءٌ من هذا الشرح</span></div>';
   h += '<div class="en-only">' +
     '<p>Abu al-Qasim al-Husayn ibn Muhammad, known as Ar-Raghib al-Isfahani, died in 502 AH (1108 CE). Scholars still turn to his <em>al-Mufradat</em>, the dictionary of the Quran\'s words, and he is known for how he connects verses: he takes a word back to its root meaning, then follows it through the Quran, so that one verse explains another.</p>' +
     (s <= 5
-      ? '<p>His tafsir survives from the beginning of the Quran to the end of Surah al-Ma\'idah. Under each verse you will find his own words, copied from the book and checked against it letter by letter; the same point in plain words; the verses he connects it with, in the Mushaf\'s text; and the volume and page of the printed edition, with a link to read the page yourself. <strong>Everything he wrote on this verse</strong> opens his whole commentary on it.</p>'
-      : '<p>His tafsir stops at the end of Surah al-Ma\'idah. What you see under the verses of this surah is from his <em>al-Mufradat</em>: where he explains a word of the Quran and cites this verse, and the other verses he explains it by.</p>') +
+      ? '<p>His tafsir survives from the beginning of the Quran to the end of Surah al-Ma\'idah. Under each verse of Surah ' + sm.name + ', in the same box as the tadabbur, the part marked 📜 is his: his own words, copied from the book and checked against it letter by letter; the same point in plain words; the verses he connects it with, in the Mushaf\'s text; and the volume and page of the printed edition, with a link to read the page yourself. <strong>Everything he wrote on this verse</strong> opens his whole commentary on it.</p>'
+      : '<p>His tafsir stops at the end of Surah al-Ma\'idah. The part marked 📜 under the verses of Surah ' + sm.name + ', in the same box as the tadabbur, is from his <em>al-Mufradat</em>: where he explains a word of the Quran and cites the verse, and the other verses he explains it by.</p>') +
     '</div>';
   h += '<div class="ar-only" dir="rtl">' +
     '<p>أبو القاسم الحسين بن محمد، المعروف بالراغب الأصفهاني، توفّي سنة ٥٠٢هـ. وما زال أهل العلم يرجعون إلى كتابه «المفردات في غريب القرآن»، وعُرف بطريقته في ربط الآيات: يردّ اللفظ إلى أصل معناه، ثم يتتبّعه في القرآن، فتُفسَّر الآيةُ بالآية.</p>' +
     (s <= 5
-      ? '<p>وقد وصلنا تفسيره من أول القرآن إلى آخر سورة المائدة. وتجد تحت كل آية: كلامه بنصّه منقولًا من كتابه ومطابَقًا عليه حرفًا حرفًا، ثم المعنى نفسه بكلامٍ بسيط، ثم الآيات التي ربطها بها بخطّ المصحف، ثم الجزء والصفحة من الطبعة مع رابطٍ تقرأ منه الصفحة بنفسك. وزرّ <strong>«كلّ ما كتبه على هذه الآية»</strong> يفتح كلامه عليها كاملًا.</p>'
-      : '<p>وقد انتهى تفسيره عند آخر سورة المائدة، فما تجده تحت آيات هذه السورة من كتابه «المفردات»: حيث يشرح لفظًا من ألفاظ القرآن ويستشهد بهذه الآية، والآياتِ الأخرى التي يفسّره بها.</p>') +
+      ? '<p>وقد وصلنا تفسيره من أول القرآن إلى آخر سورة المائدة. وتحت كلّ آيةٍ من سورة ' + sm.arabic + '، في الصندوق نفسه مع التدبّر، الجزءُ المعلَّم بـ📜 هو كلامه: كلامه بنصّه منقولًا من كتابه ومطابَقًا عليه حرفًا حرفًا، ثم المعنى نفسه بكلامٍ بسيط، ثم الآيات التي ربطها بها بخطّ المصحف، ثم الجزء والصفحة من الطبعة مع رابطٍ تقرأ منه الصفحة بنفسك. وزرّ <strong>«كلّ ما كتبه على هذه الآية»</strong> يفتح كلامه عليها كاملًا.</p>'
+      : '<p>وقد انتهى تفسيره عند آخر سورة المائدة، فالجزء المعلَّم بـ📜 تحت آيات سورة ' + sm.arabic + '، في الصندوق نفسه مع التدبّر، من كتابه «المفردات»: حيث يشرح لفظًا من ألفاظ القرآن ويستشهد بالآية، والآياتِ الأخرى التي يفسّره بها.</p>') +
     '</div>';
   if (typeof RAGHIB_INTRO_HASH !== "undefined" && RAGHIB_INTRO_HASH) {
     h += '<button type="button" class="rg-intro-btn" onclick="iitwRaghibIntro(this)">🧭 ' +
@@ -238,46 +248,76 @@ function rgPanelHtml(s, idx) {
          '<span class="ar-only" dir="rtl">كيف يعلّمنا أن ننظر إلى الدين</span></button>' +
          '<div class="rg-intro" id="rgIntro" hidden></div>';
   }
-  if (noteVerses.length) {
-    var jump = noteVerses.map(function (v) {
-      return '<button type="button" class="tad-jump" onclick="iitwJumpToRaghibVerse(' + v + ')">' +
-             '<span class="en-only">' + v + '</span><span class="ar-only" dir="rtl">' + rgDigits(v) + '</span></button>';
-    }).join("");
-    h += '<div class="rg-coverage"><span class="en-only">Explained in plain words so far: verses </span>' +
-         '<span class="ar-only" dir="rtl">شُرح بكلامٍ بسيط إلى الآن: الآيات </span>' + jump + '</div>';
-  }
-  if (idx.none && idx.none.length) {
-    h += '<div class="rg-coverage"><span class="en-only">Nothing of his commentary survives on verse' + (idx.none.length > 1 ? "s " : " ") + idx.none.join(", ") + '; the verse says so.</span>' +
-         '<span class="ar-only" dir="rtl">لم يصلنا من كلامه شيءٌ على ' + (idx.none.length > 1 ? "الآيات " : "الآية ") + idx.none.map(rgDigits).join("، ") + '، ويُقال ذلك تحتها.</span></div>';
-  }
   return h + '</div>';
 }
 
-/* ---------- the button ---------- */
-function iitwToggleRaghib() {
-  var s = window._openSurah && window._openSurah.n;
+/* ---------- which verses he has something on: the index alone ----------
+   From RAGHIB_INDEX, which is always loaded, so js/quran.js can draw his
+   part of every verse's box when the surah opens. Once per surah. */
+function rgPrep(s, idx) {
+  if (idx.ready) return idx;
+  var hasNotes = {};
+  ((idx.notes && idx.notes.verses) || []).forEach(function (a) { hasNotes[a] = true; });
+  var chunkOf = {};
+  (idx.full || []).forEach(function (c) { c[2].forEach(function (a) { chunkOf[a] = c; }); });
+  var sm = rgSurah(s);
+  var total = sm ? sm.verses : 0;
+  var none = [];
+  /* His tafsir reaches the end of al-Ma'idah: there a verse with nothing of
+     his says so. Beyond it (al-Mufradat) silence is the normal case. */
+  if (s <= 5) {
+    for (var a = 1; a <= total; a++) if (!chunkOf[a] && !hasNotes[a]) none.push(a);
+  }
+  idx.hasNotes = hasNotes;
+  idx.chunkOf = chunkOf;
+  idx.none = none;
+  idx.ready = true;
+  return idx;
+}
+
+/* ---------- what js/quran.js asks for ---------- */
+
+/* His part of verse a's box, marked 📜, or "" where he has nothing on it. */
+function iitwRaghibAyahHtml(s, a) {
   var idx = iitwRaghibFor(s);
-  if (!idx) return;
-  var open = !window._rgOpen;
-  window._rgOpen = open;
-  var btn = document.getElementById("rqRgBtn");
-  if (btn) {
-    btn.classList.toggle("armed", open);
-    btn.innerHTML = '<span class="en-only">📜 ' + (open ? "Hide Ar-Raghib" : "Ar-Raghib's explanation") + '</span>' +
-      '<span class="ar-only" dir="rtl" style="font-family:\'Amiri\',serif;">📜 ' + (open ? "إخفاء تفسير الراغب" : "تفسير الراغب الأصفهاني") + '</span>';
-  }
-  if (!open) {
-    document.querySelectorAll("#modalBody .rg-panel, #modalBody .rg-ayah").forEach(function (el) { el.hidden = true; });
-    return;
-  }
-  var ready = document.getElementById("rgPanel");
-  if (ready) {
-    document.querySelectorAll("#modalBody .rg-panel, #modalBody .rg-ayah").forEach(function (el) { el.hidden = false; });
-    if (window.applyI18n) window.applyI18n();
-    iitwRevealPanel(ready);
-    return;
-  }
-  rgRender(s, idx);
+  if (!idx) return "";
+  rgPrep(s, idx);
+  var isNone = idx.none.indexOf(a) >= 0;
+  if (!idx.hasNotes[a] && !idx.chunkOf[a] && !isNone) return "";
+  var p = idx.hasNotes[a] ? rgPartOf(idx, a) : null;
+  return rgVerseHtml(s, a, idx.hasNotes[a] ? rgNotesFor(idx, a) : [], idx.chunkOf[a], isNone, p && p[0]);
+}
+
+/* His introduction, for the top of the 🧠 panel. */
+function iitwRaghibPanelHtml(s) {
+  var idx = iitwRaghibFor(s);
+  return idx ? rgPanelHtml(s, rgPrep(s, idx)) : "";
+}
+
+/* The verses his notes explain in plain words: they join the tadabbur's in
+   the panel's one list. */
+function iitwRaghibVerses(s) {
+  var idx = iitwRaghibFor(s);
+  return idx ? ((idx.notes && idx.notes.verses) || []).slice() : [];
+}
+
+/* For that list's last sentence: in the five surahs his tafsir reaches
+   (full), his own words are under every verse but those in `none`. */
+function iitwRaghibCoverage(s) {
+  var idx = iitwRaghibFor(s);
+  if (!idx) return null;
+  rgPrep(s, idx);
+  return { full: s <= 5 && (idx.full || []).length > 0, none: idx.none.slice() };
+}
+
+/* Called by the 🧠 button when it opens: from then on his notes are fetched
+   part by part as their verses come near the screen. Once per surah opened
+   (openSurah resets _rgWatching, because it draws the boxes anew). */
+function iitwRaghibStart(s) {
+  var idx = iitwRaghibFor(s);
+  if (!idx || window._rgWatching === s) return;
+  window._rgWatching = s;
+  rgWatchParts(s, rgPrep(s, idx));
 }
 
 /* ---------- the notes, one part at a time ---------- */
@@ -293,38 +333,6 @@ function rgNotesFor(idx, a) {
   var arr = p && window.RAGHIB && window.RAGHIB[p[0]];
   if (!arr) return null;
   return arr.filter(function (n) { return a >= n.a[0] && a <= n.a[1]; });
-}
-
-function rgRender(s, idx) {
-  if (!window._openSurah || window._openSurah.n !== s || !window._rgOpen) return;
-  var hasNotes = {};
-  ((idx.notes && idx.notes.verses) || []).forEach(function (a) { hasNotes[a] = true; });
-  var chunkOf = {};
-  (idx.full || []).forEach(function (c) { c[2].forEach(function (a) { chunkOf[a] = c; }); });
-  idx.chunkOf = chunkOf;
-  var sm = rgSurah(s);
-  var total = sm ? sm.verses : 0;
-  var none = [];
-  if (s <= 5) {
-    for (var a = 1; a <= total; a++) if (!chunkOf[a] && !hasNotes[a]) none.push(a);
-  }
-  idx.none = none;
-
-  var anchor = document.querySelector("#modalBody .mushaf-info");
-  if (anchor) anchor.insertAdjacentHTML("afterend", rgPanelHtml(s, idx));
-  for (var v = 1; v <= total; v++) {
-    var block = document.getElementById("ayah-" + v);
-    if (!block) continue;
-    var isNone = none.indexOf(v) >= 0;
-    if (!hasNotes[v] && !chunkOf[v] && !isNone) continue;
-    var p = hasNotes[v] ? rgPartOf(idx, v) : null;
-    block.insertAdjacentHTML("beforeend",
-      rgVerseHtml(s, v, hasNotes[v] ? rgNotesFor(idx, v) : [], chunkOf[v], isNone, p && p[0]));
-  }
-  document.querySelectorAll("#modalBody .rg-panel, #modalBody .rg-ayah").forEach(function (el) { el.hidden = false; });
-  if (window.applyI18n) window.applyI18n();
-  iitwRevealPanel(document.getElementById("rgPanel"));
-  rgWatchParts(s, idx);
 }
 
 /* Fetch a part when one of its verses comes within reach of the screen.
@@ -430,18 +438,6 @@ function rgFillPart(s, idx, name) {
   var grew = 0;
   was.forEach(function (x) { if (x.above) grew += x.el.getBoundingClientRect().height - x.h; });
   if (grew) scroller.scrollTop += grew;
-}
-
-/* An instant jump, not a smooth one: on the way down a smooth scroll crosses
-   parts that are still loading, and each one filled in behind it cut the
-   scroll short (measured: the jump to 2:130 stopped 8,700px above it). */
-function iitwJumpToRaghibVerse(n) {
-  var el = document.getElementById("ayah-" + n);
-  if (!el) return;
-  var box = el.querySelector(".rg-ayah") || el;
-  box.scrollIntoView({ behavior: "auto", block: "start" });
-  el.classList.add("ayah-flash");
-  setTimeout(function () { el.classList.remove("ayah-flash"); }, 2200);
 }
 
 /* ---------- everything he wrote on a verse ---------- */

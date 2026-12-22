@@ -326,3 +326,12 @@ Photos are on hold except the ones he names (section 0).
     islamistheway.github.io, which now answers 301, and two dark-theme
     rules (.fb-tag, the menu bars) had no dark twin. All fixed; every
     check-*.sh and tools/*scan.py passes.
+
+- **22 Dec 2026, batch 2: the tadabbur and ar-Raghib are one explanation.**
+  His words, on Al Imran: the 📜 panel said ar-Raghib explained ten verses
+  and the 🧠 panel said the tadabbur explained five, maybe different ones;
+  "merge the two together", and "not just this one, for all quran". Done for
+  every surah: one 🧠 button, one list of explained verses (both sources,
+  runs printed "1–243"), one box under each verse with ar-Raghib's part
+  inside it, marked 📜 شرح الراغب الأصفهاني. The 📜 button is gone. Details:
+  HANDOFF PART 31 and the rule near the top of CLAUDE.md.
