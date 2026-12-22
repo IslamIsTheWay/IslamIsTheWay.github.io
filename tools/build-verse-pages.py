@@ -225,6 +225,147 @@ def entry_html(surah, a, explained, meta):
     return "".join(h)
 
 
+# ---------------------------------------------------------------- ar-Raghib
+# His part of the verse's box, as in the Quran reader since 22 December 2026:
+# ONE explanation, the tadabbur first and his part inside the same box,
+# marked 📜 (the owner: two panels "separate the two and do not deliver the
+# whole meaning"). Mirrors rgVerseHtml / rgNoteHtml / rgSrcHtml /
+# rgIntroSrcHtml / rgRefParts in js/raghib.js - change one, change the other.
+# "Everything he wrote on this verse" is the reader's own button: the page
+# loads js/raghib-index.js and js/raghib.js (RG_SCRIPTS), which fetch his
+# full text on the press, exactly as in the reader. Only pages with that
+# button load them.
+RG_SCRIPTS = ["raghib-index.js", "raghib.js"]
+RG_BOOKS = {
+    "D": ("al-Dhari'a ila Makarim al-Shari'a", "الذريعة إلى مكارم الشريعة", 1390),
+    "T": ("Tafsil al-Nash'atayn wa-Tahsil al-Sa'adatayn", "تفصيل النشأتين وتحصيل السعادتين", 21562),
+    "M": ("al-Mufradat fi Gharib al-Quran", "المفردات في غريب القرآن", 0),
+}
+_RG = {}
+
+
+def rg_index():
+    if "index" not in _RG:
+        _RG["index"] = load_const(os.path.join(REPO, "js", "raghib-index.js"), "RAGHIB_INDEX")
+    return _RG["index"]
+
+
+def rg_part(name):
+    """js/raghib/<name>.js: `(window.RAGHIB = ...)["<name>"] = [ ...JSON... ];`"""
+    key = "part:" + name
+    if key not in _RG:
+        t = io.open(os.path.join(REPO, "js", "raghib", name + ".js"), encoding="utf-8").read()
+        i = t.index("] = [") + 4
+        _RG[key] = json.loads(t[i:t.rindex("]") + 1])
+    return _RG[key]
+
+
+def rg_ref(ref, surahs):
+    m = re.match(r"^(\d+):(\d+)(?:-(\d+))?(?:–(\d+):(\d+))?$", str(ref))
+    if not m:
+        en = ar = str(ref)
+    else:
+        s1 = surahs.get(int(m.group(1)))
+        if m.group(4):
+            s2 = surahs.get(int(m.group(4)))
+            en = ((s1["name"] + " ") if s1 else "") + m.group(1) + ":" + m.group(2) + " – " + \
+                 ((s2["name"] + " ") if s2 else "") + m.group(4) + ":" + m.group(5)
+            ar = (s1["arabic"] if s1 else m.group(1)) + ": " + ar_digits(m.group(2)) + " – " + \
+                 (s2["arabic"] if s2 else m.group(4)) + ": " + ar_digits(m.group(5))
+        else:
+            a = m.group(2) + "–" + m.group(3) if m.group(3) else m.group(2)
+            en = ((s1["name"] + " ") if s1 else "") + m.group(1) + ":" + a
+            ar = (s1["arabic"] if s1 else m.group(1)) + ": " + ar_digits(a)
+    return '<span class="en-only">' + en + '</span><span class="ar-only" dir="rtl">' + ar + '</span>'
+
+
+def rg_para(text, rtl=False):
+    if not text:
+        return ""
+    return "".join('<p' + (' dir="rtl"' if rtl else '') + '>' + p + '</p>' for p in str(text).split("\n"))
+
+
+def rg_src(n):
+    p, pe = n.get("p"), n.get("pe")
+    two = bool(pe) and pe != p
+    if n.get("book"):
+        b = RG_BOOKS.get(n["book"], (n["book"], n["book"], 0))
+        link = ''
+        if n.get("sid") and b[2]:
+            link = (' <a href="https://shamela.ws/book/%d/%s" target="_blank" rel="noopener">'
+                    '<span class="en-only">read the page ↗</span><span class="ar-only">اقرأ الصفحة ↗</span></a>'
+                    % (b[2], n["sid"]))
+        return ('<div class="rg-src">📚 <span class="en-only">Ar-Raghib al-Isfahani, <em>' + b[0] + '</em>, ' +
+                ("pp. %s–%s" % (p, pe) if two else "p. %s" % p) + ' (al-Maktaba al-Shamela)</span>'
+                '<span class="ar-only" dir="rtl">الراغب الأصفهاني، «' + b[1] + '»، ص' +
+                (ar_digits(p) + "–" + ar_digits(pe) if two else ar_digits(p)) + ' (المكتبة الشاملة)</span>' +
+                link + '</div>')
+    pages = "%s–%s" % (p, pe) if two else str(p)
+    pages_ar = ar_digits(p) + "–" + ar_digits(pe) if two else ar_digits(p)
+    link = ''
+    if n.get("sid"):
+        link = (' <a href="https://shamela.ws/book/9231/%s" target="_blank" rel="noopener">'
+                '<span class="en-only">read the page ↗</span><span class="ar-only">اقرأ الصفحة ↗</span></a>' % n["sid"])
+    return ('<div class="rg-src">📚 <span class="en-only">Tafsir Ar-Raghib al-Isfahani, vol. %s, %s%s'
+            ' (al-Maktaba al-Shamela)</span>' % (n.get("v"), "pp. " if two else "p. ", pages) +
+            '<span class="ar-only" dir="rtl">تفسير الراغب الأصفهاني، ج' + ar_digits(n.get("v")) + ' ص' + pages_ar +
+            ' (المكتبة الشاملة)</span>' + link + '</div>')
+
+
+def rg_note(n, surahs):
+    h = '<div class="rg-note">'
+    h += ('<h4 class="rg-h"><span class="en-only">' + n["h"] + '</span><span class="ar-only" dir="rtl">' +
+          n["hAr"] + '</span></h4>')
+    h += ('<div class="rg-said" dir="rtl" lang="ar"><div class="rg-label"><span class="en-only">In his own words '
+          '(Arabic)</span><span class="ar-only">قال الراغب</span></div><p>' +
+          str(n["said"]).replace(" ... ", " … ") + '</p></div>')
+    h += ('<div class="rg-plain"><div class="rg-label">💬 <span class="en-only">What he is saying, in plain words'
+          '</span><span class="ar-only">المعنى بكلامٍ بسيط</span></div>'
+          '<div class="en-only">' + rg_para(n.get("en")) + '</div>'
+          '<div class="ar-only" dir="rtl">' + rg_para(n.get("ar"), True) + '</div></div>')
+    if n.get("links"):
+        h += ('<div class="rg-links"><div class="rg-label">🔗 <span class="en-only">The verses he connects it with'
+              '</span><span class="ar-only">الآيات التي ربطها بها</span></div>')
+        for l in n["links"]:
+            h += ('<div class="rg-link"><div class="rg-link-q" dir="rtl" lang="ar">' + l["q"] + '</div>'
+                  '<div class="rg-link-ref">' + rg_ref(l["ref"], surahs) + '</div>' +
+                  ('<div class="rg-link-why en-only">' + l["en"] + '</div>' if l.get("en") else "") +
+                  ('<div class="rg-link-why ar-only" dir="rtl">' + l["ar"] + '</div>' if l.get("ar") else "") +
+                  '</div>')
+        h += '</div>'
+    return h + rg_src(n) + '</div>'
+
+
+def rg_verse_html(sn, n, surahs):
+    """His part of verse sn:n, or "" where he has nothing on it."""
+    idx = rg_index().get(str(sn))
+    if not idx:
+        return ""
+    notes = []
+    for part in (idx.get("notes") or {}).get("parts") or []:
+        if part[2] <= n <= part[3]:
+            notes = [x for x in rg_part(part[0]) if x["a"][0] <= n <= x["a"][1]]
+    chunk = any(n in c[2] for c in idx.get("full") or [])
+    none = sn <= 5 and not notes and not chunk
+    if not notes and not chunk and not none:
+        return ""
+    h = '<div class="rg-ayah" data-rg="%d">' % n
+    h += ('<div class="rg-ayah-head">📜 <span class="en-only">Ar-Raghib al-Isfahani\'s explanation of this verse'
+          '</span><span class="ar-only" dir="rtl">شرح الراغب الأصفهاني لهذه الآية</span></div>')
+    h += "".join(rg_note(x, surahs) for x in notes)
+    if chunk:
+        h += ('<button type="button" class="rg-full-btn" onclick="iitwRaghibFull(this,%d,%d)">📖 '
+              '<span class="en-only">%s (Arabic)</span><span class="ar-only" dir="rtl">%s</span></button>'
+              '<div class="rg-full" hidden></div>'
+              % (sn, n, "Everything he wrote on this verse" if notes else "Read what he wrote on this verse",
+                 "كلّ ما كتبه على هذه الآية" if notes else "اقرأ ما كتبه على هذه الآية"))
+    elif none:
+        h += ('<div class="rg-none"><span class="en-only">Nothing of Ar-Raghib\'s commentary on this verse survives '
+              'in the printed text of his tafsir.</span><span class="ar-only" dir="rtl">لم يصلنا من كلام الراغب على '
+              'هذه الآية شيءٌ في النصّ المطبوع من تفسيره.</span></div>')
+    return h + '</div>'
+
+
 def plain_text(s, limit):
     s = re.sub(r"<[^>]+>|\*\*", "", s or "").replace("\n", " ").strip()
     s = re.sub(r"\s+", " ", s)
@@ -387,9 +528,9 @@ def crumbs_ld(trail):
             % json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
 
 
-def page(title, desc, url, header, footer, head, body, stamp, self_path, ld=""):
+def page(title, desc, url, header, footer, head, body, stamp, self_path, ld="", scripts_list=None):
     foot = footer.replace('href="#feedback"', 'href="%s#feedback"' % self_path)
-    scripts = "".join('  <script src="js/%s?v=%s"></script>\n' % (j, stamp) for j in SCRIPTS)
+    scripts = "".join('  <script src="js/%s?v=%s"></script>\n' % (j, stamp) for j in (scripts_list or SCRIPTS))
     out = (head.replace("@@TITLE@@", html.escape(title, quote=True))
                .replace("@@DESC@@", html.escape(desc, quote=True))
                .replace("@@URL@@", url) + ld +
@@ -427,6 +568,7 @@ def build():
                                                    (" — " + name[1]) if name else "")
             title = ttl_en + " | " + ttl_ar
             desc = plain_text(a.get("plain"), 150) + " " + plain_text(a.get("plainAr"), 140)
+            rg_html = rg_verse_html(sn, n, surahs)
             fname = "%d-%d.html" % (sn, n)
             url = SITE + "verse/" + fname
             prev_a = ayat[i - 1]["n"] if i > 0 else None
@@ -471,13 +613,14 @@ def build():
                  verse,
                  LISTEN % (sn, n),
                  ('<p class="vp-en en-only">“' + en + '”</p>\n') if en else "",
-                 entry_html(sn, a, explained, meta),
+                 entry_html(sn, a, explained, meta) + rg_html,
                  life_block(life.get((sn, n)), n),
                  nav)
             files[fname] = page(title, desc, url, header, footer, head, body, stamp, "verse/" + fname,
                                 crumbs_ld([("Quran Library", SITE + "quran.html"),
                                            ("Surah " + meta["name"], SITE + "verse/index.html#s%d" % sn),
-                                           ("Verse %d" % n, None)]))
+                                           ("Verse %d" % n, None)]),
+                                scripts_list=(SCRIPTS + RG_SCRIPTS) if "rg-full-btn" in rg_html else None)
             links_here.append('<a href="verse/%d-%d.html">%s</a>' % (sn, n, ar_digits(n) if False else n))
         index_rows.append(
             '<div class="vp-index-surah" id="s%d"><h2><span class="en-only">%d. %s</span>'
@@ -537,7 +680,12 @@ def surah_names_js():
     return ("/* GENERATED by tools/build-verse-pages.py from SURAHS in js/data.js - do not edit.\n"
             "   For i18n.js on pages that do not load data.js (the verse pages): without it\n"
             "   a reference read «سورة Al-Hashr» in Arabic. See surah_names_js(). */\n"
-            "window.IITW_SURAH_NAMES = " + json.dumps(names, ensure_ascii=False) + ";\n")
+            "window.IITW_SURAH_NAMES = " + json.dumps(names, ensure_ascii=False) + ";\n"
+            "/* By number, [name, arabic, verses]: js/raghib.js names the verses he links\n"
+            "   on the verse pages, which do not load SURAHS. */\n"
+            "window.IITW_SURAH_LIST = " + json.dumps([[s["name"], s["arabic"], s["verses"]]
+                                                     for s in sorted(surahs, key=lambda s: s["n"])],
+                                                    ensure_ascii=False) + ";\n")
 
 
 def main():

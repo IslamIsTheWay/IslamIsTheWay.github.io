@@ -1516,6 +1516,27 @@ AUDIO_STUB = ("window.__played=[];window.__el=null;"
 
 
 @scenario
+def verse_page_carries_raghib(ctx):
+    """22 December 2026: a verse page shows ar-Raghib's part INSIDE its
+    explanation box, as the reader does (one explanation, not two), and
+    "Everything he wrote on this verse" opens his text there too, its page
+    tags in Arabic digits although the page loads neither quran.js nor
+    data.js."""
+    pg = open_page(ctx, "verse/3-7.html", lang="ar")
+    check(pg.evaluate("() => !!document.querySelector('.vp-entry .rg-ayah .rg-note')"),
+          "verse/3-7.html has no ar-Raghib part inside its explanation box")
+    check(pg.evaluate("() => [...document.querySelectorAll('.rg-ayah')].every(e => e.closest('.vp-entry'))"),
+          "ar-Raghib's part stands outside the verse page's explanation box")
+    pg.click(".vp-entry .rg-full-btn")
+    pg.wait_for_selector(".vp-entry .rg-full:not([hidden]) .rg-full-text", timeout=15000)
+    tag = pg.inner_text(".vp-entry .rg-full .rg-pg")
+    check(re.search("[\u0660-\u0669]", tag) and not re.search("[0-9]", tag),
+          "his page tag is not in Arabic digits: %r" % tag)
+    check(not pg._errors, "errors on the verse page: %s" % pg._errors[:2])
+    return pg
+
+
+@scenario
 def verse_page_listen_and_reciter(ctx):
     """Most readers arrive on a verse page (53 of the first 76 visits counted),
     and could not hear the verse. js/listen.js plays it from everyayah.com in

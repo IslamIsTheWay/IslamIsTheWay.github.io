@@ -46,12 +46,17 @@ function iitwRaghibFor(n) {
   return RAGHIB_INDEX[String(n)] || null;
 }
 
+/* Both work without js/quran.js and js/data.js too: the verse pages load
+   this file for "Everything he wrote on this verse" and have neither. */
 function rgDigits(n) {
-  return (typeof toArabicDigits === "function") ? toArabicDigits(n) : String(n);
+  if (typeof toArabicDigits === "function") return toArabicDigits(n);
+  return String(n).replace(/[0-9]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩".charAt(+d); });
 }
 
 function rgSurah(n) {
-  return (typeof SURAHS !== "undefined") ? SURAHS.filter(function (s) { return s.n === +n; })[0] : null;
+  if (typeof SURAHS !== "undefined") return SURAHS.filter(function (s) { return s.n === +n; })[0];
+  var b = window.IITW_SURAH_LIST && window.IITW_SURAH_LIST[+n - 1];   // js/surah-names.js
+  return b ? { n: +n, name: b[0], arabic: b[1], verses: b[2] } : null;
 }
 
 function rgEsc(s) {
