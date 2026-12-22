@@ -1,0 +1,23 @@
+=== 90
+h: "Allah commands justice and ihsan" — why ihsan is above justice
+hAr: {16:90|إن الله يأمر بالعدل والإحسان} — لماذا كان الإحسان فوق العدل؟
+said: وقوله تعالى: {16:90|إن الله يأمر بالعدل والإحسان}، فالإحسان فوق العدل ... فالإحسان زائد على العدل، فتحري العدل واجب، وتحري الإحسان ندب وتطوع ... فإن العدل هو المساواة في المكافأة إن خيرا فخير، وإن شرا فشر، والإحسان أن يقابل الخير بأكثر منه، والشر بأقل منه
+en: "Allah commands justice and ihsan": ihsan, ar-Raghib says, is above justice. Justice is equality in repaying — good for good, harm for harm; ihsan is meeting good with more than it, and harm with less. So ihsan is something added on top of justice: to aim at justice is a duty; to aim at ihsan is a recommended, freely given good.
+So the verse sets a floor and opens a ceiling: no one may fall below being just, and everyone is invited to rise above it.
+ar: {16:90|إن الله يأمر بالعدل والإحسان}: «الإحسان» فوق العدل. فالعدل المساواة في المكافأة — إن خيرًا فخير، وإن شرًّا فشرّ —، والإحسان أن تقابل الخير بأكثر منه، والشرّ بأقلّ منه. فالإحسان زائدٌ على العدل: تحرّي العدل واجب، وتحرّي الإحسان ندبٌ وتطوّع.
+فالآية تضع حدًّا لا يُنزل عنه، وتفتح بابًا للصعود فوقه.
+link: 42:40 | وجزاء سيئة سيئة مثلها فمن عفا وأصلح فأجره على الله | Justice, then pardon above it | العدل ثم العفو فوقه
+link: 28:77 | وأحسن كما أحسن الله إليك | Do good as Allah did good to you | الإحسان شكرٌ للإحسان
+link: 55:60 | هل جزاء الإحسان إلا الإحسان | Good repaid with good | جزاء الإحسان
+
+=== 125
+h: "Call to the way of your Lord with wisdom and good counsel, and argue in the best way"
+hAr: {16:125|ادع إلى سبيل ربك بالحكمة والموعظة الحسنة وجادلهم بالتي هي أحسن}
+said: والحكمة: إصابة الحق بالعلم والعقل، فالحكمة من الله تعالى: معرفة الأشياء وإيجادها على غاية الإحكام، ومن الإنسان: معرفة الموجودات وفعل الخيرات ... الوعظ: زجر مقترن بتخويف. قال الخليل: هو التذكير بالخير فيما يرق له القلب، والعظة والموعظة: الاسم ... الجدال: المفاوضة على سبيل المنازعة والمغالبة، وأصله من: جدلت الحبل، أي: أحكمت فتله ... ومنه: الجدال، فكأن المتجادلين يفتل كل واحد الآخر عن رأيه
+en: Three ways of calling, each named by a word ar-Raghib explains. Hikmah, wisdom, is hitting the truth through knowledge and reason: from Allah it is knowing things and bringing them into being perfectly made; from a person, knowing what exists and doing what is good.
+Wa'z, counsel, is a warning joined with a reminder of what to fear — or, in al-Khalil's words, reminding someone of the good in a way that softens the heart. Jidal, arguing, is talking things over as a contest, and its root is "I twisted the rope tight": as if each of the two were trying to twist the other out of his view. That is why it must be "in the best way".
+ar: ثلاث طرقٍ للدعوة، لكلٍّ منها لفظٌ يشرحه: «الحكمة» إصابة الحقّ بالعلم والعقل؛ فهي من الله معرفة الأشياء وإيجادها على غاية الإحكام، ومن الإنسان معرفة الموجودات وفعل الخيرات.
+و«الوعظ» زجرٌ مقترنٌ بتخويف، وقال الخليل: هو التذكير بالخير فيما يرقّ له القلب. و«الجدال» المفاوضة على سبيل المنازعة والمغالبة، وأصله من «جدلتُ الحبل» أي أحكمتُ فتله، فكأنّ المتجادلَين يفتل كلٌّ منهما الآخر عن رأيه؛ ولذلك قُيّد بأن يكون {16:125|بالتي هي أحسن}.
+link: 29:46 | ولا تجادلوا أهل الكتاب إلا بالتي هي أحسن | Arguing in the best way | الجدال بالتي هي أحسن
+link: 31:12 | ولقد آتينا لقمان الحكمة أن اشكر لله | The wisdom given to Luqman | الحكمة التي أوتيها لقمان
+link: 20:44 | فقولا له قولا لينا | Soft words, even to Pharaoh | القول الليّن حتى لفرعون

@@ -14,7 +14,7 @@ usage (a local server must be running):
     python tools/functest.py              everything
     python tools/functest.py quran        the scenarios whose name contains "quran"
 """
-import os, sys, re, traceback
+import os, sys, re, json, traceback
 from playwright.sync_api import sync_playwright
 
 BASE = os.environ.get("IITW_BASE", "http://localhost:8791/")
@@ -289,15 +289,20 @@ def quran_tadabbur_and_raghib_panels(ctx):
           });
           return out.sort((a, b) => a - b);
         })()""")
-        want = pg.evaluate("""(() => {
-          const s = %d, set = new Set();
-          (TADABBUR[s].ayat || []).forEach(a => set.add(a.n));
+        # (a passage entry — verses joined by " • " in `ar` — explains every
+        # verse from a.n on, and its one box sits under a.n)
+        want, first = pg.evaluate("""(() => {
+          const s = %d, set = new Set(), first = {};
+          (TADABBUR[s].ayat || []).forEach(a => {
+            const k = String(a.ar || "").split(" \\u2022 ").length;
+            for (let i = 0; i < k; i++) { set.add(a.n + i); first[a.n + i] = a.n; }
+          });
           const r = RAGHIB_INDEX[String(s)];
           ((r && r.notes && r.notes.verses) || []).forEach(v => set.add(v));
-          return [...set].sort((a, b) => a - b);
+          return [[...set].sort((a, b) => a - b), first];
         })()""" % (k + 1))
         check(shown == want, "surah %d: the list of explained verses is not the tadabbur's and ar-Raghib's together: %s" % (k + 1, sorted(set(shown) ^ set(want))[:12]))
-        boxless = pg.evaluate("(%s).filter(v => !document.querySelector('#ayah-' + v + ' > .tad-ayah')).length" % want)
+        boxless = pg.evaluate("((w, f) => w.filter(v => !document.querySelector('#ayah-' + (f[v] || v) + ' > .tad-ayah')).length)(%s, %s)" % (json.dumps(want), json.dumps(first)))
         check(boxless == 0, "surah %d: %d listed verses have no explanation box under them" % (k + 1, boxless))
         pg.click("#rqTadBtn")
     return pg

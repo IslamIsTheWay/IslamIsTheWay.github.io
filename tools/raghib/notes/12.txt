@@ -1,0 +1,23 @@
+=== 18
+h: "Your souls made something look fair to you — so, beautiful patience"
+hAr: {12:18|بل سولت لكم أنفسكم أمرا فصبر جميل} — «التسويل» و«الصبر»
+said: وقوله: {12:18|بل سولت لكم أنفسكم أمرا} أي: ما تأمر النفس الأمارة بالسوء ... والتسويل: تزيين النفس لما تحرص عليه، وتصوير القبيح منه بصورة الحسن ... الصبر: الإمساك في ضيق، يقال: صبرت الدابة: حبستها بلا علف، وصبرت فلانا: خلفته خلفة لا خروج له منها، والصبر: حبس النفس على ما يقتضيه العقل والشرع، أو عما يقتضيان حبسها عنه ... وقوله: {12:18|فصبر جميل}، معناه: الأمر والحث على ذلك
+en: Ya'qub's sons brought back Yusuf's shirt with false blood on it, and he answered: "No — your souls have made something look fair to you. So, beautiful patience." The "something" (amr, literally a command) is what the soul that commands evil commands. Taswil is the soul making fair what it craves — painting the ugly part of it in the colours of the good.
+Sabr, patience, is holding back in a narrow place: the Arabs said "I sabar-ed the animal" when they penned it in without fodder, and "I sabar-ed him" when they left someone shut in with no way out. Patience is holding the self to what reason and the law require, or back from what they require it to be held back from. And "so, beautiful patience" is a command and a spur: Ya'qub holding himself to it.
+ar: لمّا جاء إخوة يوسف بقميصه ملطّخًا بدمٍ مكذوب قال يعقوب: {12:18|بل سولت لكم أنفسكم أمرا}، أي: ما تأمر به النفس الأمّارة بالسوء. و«التسويل»: تزيين النفس لما تحرص عليه، وتصوير القبيح منه بصورة الحسن.
+و«الصبر»: الإمساك في ضيق؛ يقال: صبرتُ الدابّة، إذا حبستها بلا علف. والصبر: حبس النفس على ما يقتضيه العقل والشرع، أو عمّا يقتضيان حبسها عنه. و{12:18|فصبر جميل} أمرٌ وحثٌّ عليه: أمر يعقوبُ نفسَه أن تصبر صبرًا جميلًا.
+link: 12:53 | إن النفس لأمارة بالسوء إلا ما رحم ربي | The soul that commands evil | النفس الأمّارة بالسوء
+link: 12:83 | فصبر جميل عسى الله أن يأتيني بهم جميعا | The same words, years later | الكلمة نفسها بعد سنين
+link: 70:5 | فاصبر صبرا جميلا | Beautiful patience, commanded | الأمر بالصبر الجميل
+
+=== 86
+h: "I lay out my grief and sorrow only before Allah" — what bathth is
+hAr: {12:86|إنما أشكو بثي وحزني إلى الله} — ما «البثّ»؟
+said: وقوله عز وجل: {12:86|نما أشكوا بثي وحزني} أي: غمي الذي أبثه عن كتمان، فهو مصدر في تقدير مفعول، أو بمعنى: غمي الذي بث فكري، نحو: توزعني الفكر، فيكون في معنى الفاعل ... الشكو والشكاية والشكاة والشكوى: إظهار البث ... وأصل الشكو فتح الشكوة وإظهار ما فيه، وهي: سقاء صغير يجعل فيه الماء، وكأنه في الأصل استعارة، كقولهم: بثثت له ما في وعائي، ونفضت ما في جرابي
+en: Bathth is grief spread out. Ar-Raghib reads Ya'qub's word two ways: "my grief that I spread out after keeping it hidden" — the grief he had held in for years and now lays open; or "my grief that has scattered my thoughts", as one says "my thoughts are torn in pieces".
+Shakwa, complaint, is laying grief open. Its root is opening a shakwa — a small waterskin — and showing what is inside; as one says, "I emptied my bag out to him". So Ya'qub did not stop grieving and did not hide it: he emptied it out — but only before Allah.
+ar: «البثّ» في قول يعقوب: {12:86|إنما أشكو بثي وحزني إلى الله} له وجهان: غمّي الذي أبثّه بعد كتمان — فهو مصدرٌ بمعنى المفعول —، أو: غمّي الذي بثّ فكري وفرّقه، كما يقال: توزّعني الفكر — فيكون بمعنى الفاعل.
+و«الشكوى»: إظهار البثّ؛ وأصلها فتح «الشَّكْوة» — وهي سقاءٌ صغير يُجعل فيه الماء — وإظهار ما فيها، كقولهم: بثثتُ له ما في وعائي، ونفضت ما في جرابي. فيعقوب لم يكتم حزنه ولم يتركه، بل أفرغه — ولكن عند الله وحده.
+link: 12:87 | ولا تيأسوا من روح الله | Never despair of Allah's relief | لا تيأسوا من رَوح الله
+link: 12:84 | وابيضت عيناه من الحزن فهو كظيم | The grief he held in | الحزن الذي كظمه
+link: 58:1 | وتشتكي إلى الله والله يسمع تحاوركما | Another who complained to Allah | شكوى أخرى إلى الله

@@ -1,0 +1,23 @@
+=== 25
+h: "My Lord, open my chest for me" — sharh, and why the chest
+hAr: {20:25|رب اشرح لي صدري} — ما «الشرح»؟ ولماذا «الصدر»؟
+said: أصل الشرح: بسط اللحم ونحوه، يقال: شرحت اللحم، وشرحته، ومنه: شرح الصدر أي: بسطه بنور إلهي وسكينة من جهة الله وروح منه. قال تعالى: {20:25|رب اشرح لي صدري}، وقال: {94:1|ألم نشرح لك صدرك}، {39:22|أفمن شرح الله صدره} ... قال بعض الحكماء: حيثما ذكر الله تعالى القلب فإشارة إلى العقل والعلم نحو: {50:37|إن في ذلك لذكرى لمن كان له قلب}، وحيثما ذكر الصدر فإشارة إلى ذلك، وإلى سائر القوى من الشهوة والهوى والغضب ونحوها، وقوله: {20:25|رب اشرح لي صدري}، فسؤال لإصلاح قواه ... قال: {20:36|قد أوتيت سؤلك يا موسى}، وذلك ما سأله بقوله: {20:25|رب اشرح لي صدري}
+en: Sharh, at root, is spreading meat out flat — "I sharah-ed the meat" — and from it comes sharh as-sadr: the chest spread open with a light from Allah, a calm from Him and a spirit from Him. "My Lord, open my chest for me"; "Did We not open your chest for you?"; "is he whose chest Allah has opened…".
+And why the chest? Ar-Raghib records a saying of the wise: wherever Allah mentions the heart, He points to reason and knowledge — "in that is a reminder for whoever has a heart" — and wherever He mentions the chest, He points to that and to all the other powers in a person: desire, inclination, anger. So Musa's prayer was a prayer for all his powers to be set right. And the answer came: "you have been granted what you asked, Musa".
+ar: أصل «الشرح» بسط اللحم ونحوه، يقال: شرحتُ اللحم؛ ومنه «شرح الصدر»: بسطه بنورٍ إلهيٍّ وسكينةٍ من جهة الله وروحٍ منه. قال: {20:25|رب اشرح لي صدري}، و{94:1|ألم نشرح لك صدرك}، و{39:22|أفمن شرح الله صدره للإسلام}.
+ولماذا الصدر؟ ينقل الراغب عن بعض الحكماء: حيثما ذكر الله القلب فإشارةٌ إلى العقل والعلم، نحو: {50:37|إن في ذلك لذكرى لمن كان له قلب}، وحيثما ذكر الصدر فإشارةٌ إلى ذلك وإلى سائر القوى من الشهوة والهوى والغضب؛ فدعاء موسى سؤالٌ لإصلاح قواه كلّها. فجاءه الجواب: {20:36|قد أوتيت سؤلك يا موسى}.
+link: 94:1 | ألم نشرح لك صدرك | The same gift to the Prophet | الشرح نفسه للنبيّ
+link: 39:22 | أفمن شرح الله صدره للإسلام فهو على نور من ربه | A chest opened, a light | صدرٌ مشروحٌ ونور
+link: 6:125 | فمن يرد الله أن يهديه يشرح صدره للإسلام | Whom Allah wills to guide | علامة من أراد الله هدايته
+
+=== 44
+h: "Speak to him gently — perhaps he will remember or fear"
+hAr: {20:44|فقولا له قولا لينا لعله يتذكر أو يخشى} — ما «لعلّ» هنا؟
+said: لعل: طمع وإشفاق، وذكر بعض المفسرين أن «لعل» من الله واجب، وفسر في كثير من المواضع ب «كي»، وقالوا: إن الطمع والإشفاق لا يصح على الله تعالى، و «لعل» وإن كان طمعا فإن ذلك يقتضي في كلامهم تارة طمع المخاطب، وتارة طمع غيرهما ... وقوله في فرعون: {20:44|لعله يتذكر أو يخشى} فإطماع لموسى عليه السلام مع هرون، ومعناه: {20:44|فقولا له قولا لينا} راجيين أن {20:44|يتذكر أو يخشى}
+en: La'alla is hope and fear — "perhaps". Some commentators said la'alla from Allah means certainty, and read it in many places as "so that", saying hope and fear cannot be ascribed to Allah. Ar-Raghib's answer: la'alla does express a hope, but in the Arabs' speech it may be the hope of the one addressed, or of someone else. So "perhaps he will remember or fear", said of Pharaoh, gives the hope to Musa and Harun: speak to him gently, hoping that he will remember or fear.
+Even the worst tyrant was to be spoken to softly, by men who still hoped for him.
+ar: «لعلّ» طمعٌ وإشفاق. وذكر بعض المفسّرين أنّ «لعلّ» من الله واجب، وفسّروها في مواضع كثيرة بـ«كي»، وقالوا: الطمع والإشفاق لا يصحّان على الله. و«لعلّ» عند الراغب — وإن كانت طمعًا — تقتضي في كلامهم تارةً طمع المخاطَب، وتارةً طمع غيرهما. فقوله في فرعون: {20:44|لعله يتذكر أو يخشى} إطماعٌ لموسى وهارون، ومعناه: {20:44|فقولا له قولا لينا} راجيَين أن {20:44|يتذكر أو يخشى}.
+فحتّى أعتى الطغاة أُمر أن يُخاطَب بلين، ممّن لا يزال يرجو له الخير.
+link: 20:43 | اذهبا إلى فرعون إنه طغى | Sent to the one who transgressed | اذهبا إلى فرعون
+link: 79:18 | فقل هل لك إلى أن تزكى | The gentle question he was to ask | السؤال الليّن
+link: 3:159 | ولو كنت فظا غليظ القلب لانفضوا من حولك | Harshness drives people away | الغلظة تنفّر

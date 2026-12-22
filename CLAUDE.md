@@ -102,6 +102,17 @@ and ONE box under each verse, with ar-Raghib al-Isfahani's part inside it,
 marked 📜. Never add a separate button, panel or verse list for any source
 of explanation; put it inside the verse's box. HANDOFF PART 31.
 
+**Adding ar-Raghib to more verses (surahs 6-114, from his al-Mufradat):**
+`tools/raghib/mufradat.py` — `cites 12 --explained` lists the verses of a
+surah he explains, `verse 12:18` prints his words around each citation as
+printed, and `check 12` / `write 12` build `js/raghib/12.js` and
+`js/raghib-index.js` from `tools/raghib/notes/12.txt` (format in the tool's
+docstring). It refuses a note unless every excerpt of `said` is found in the
+book letter by letter; it reads the pages from where the words sit (a note
+drawn from two entries prints each page, `pg`), cuts every `{s:a|words}`
+from js/quran-text, and refuses four Mushaf words in a row typed loose, or
+two inside « ». Never edit js/raghib/ by hand.
+
 ## ADDING EXPLAINED VERSES (js/tadabbur.js) — HANDOFF PART 50
 
 When the owner says "continue" for the Quran page he means **new explained

@@ -1,0 +1,23 @@
+=== 4
+h: "My bones have grown weak, and my head has caught fire with white hair"
+hAr: {19:4|رب إني وهن العظم مني واشتعل الرأس شيبا}
+said: الوهن: ضعف من حيث الخلق، أو الخلق. قال تعالى: {19:4|قال رب إني وهن العظم مني} ... الشعل: التهاب النار، يقال: شعلة من النار، وقد أشعلتها ... قال تعالى: {19:4|واشتعل الرأس شيبا}، تشبيها بالاشتعال من حيث اللون، واشتعل فلان غضبا تشبيها به من حيث الحركة ... الشيب والمشيب: بياض الشعر
+en: Zakariyya's prayer opens with two pictures. Wahn is weakness — in the body's make, or in one's character: "my bones have grown weak". Shu'l is the blazing of a fire; "my head has caught fire with white hair" likens it to a blaze by its colour — as "he caught fire with anger" likens anger to a blaze by its movement. Shayb is simply the whiteness of hair.
+So an old man stands before his Lord with nothing to offer but weakness and a white head — and asks Him for an heir.
+ar: يبدأ دعاء زكريا بصورتين: «الوهن» ضعفٌ من حيث الخَلق أو الخُلق: {19:4|إني وهن العظم مني}. و«الشَّعْل» التهاب النار، و{19:4|واشتعل الرأس شيبا} تشبيهٌ بالاشتعال من حيث اللون، كما يقال: اشتعل فلانٌ غضبًا، تشبيهًا به من حيث الحركة. و«الشيب» بياض الشعر.
+فشيخٌ يقف بين يدي ربّه لا يقدّم إلا ضعفه وبياض رأسه، ثم يسأله وارثًا.
+link: 19:3 | إذ نادى ربه نداء خفيا | A call made in secret | نداءٌ خفيّ
+link: 19:5 | فهب لي من لدنك وليا | What he asked for | ما سأله
+link: 30:54 | ثم جعل من بعد قوة ضعفا وشيبة | Weakness and white hair after strength | ضعفٌ وشيبة بعد قوّة
+
+=== 96
+h: "The Most Merciful will place love for them" — what wudd is
+hAr: {19:96|سيجعل لهم الرحمن ودا} — ما «الودّ»؟
+said: الود: محبة الشيء، وتمني كونه، ويستعمل في كل واحد من المعنيين على أن التمني يتضمن معنى الود، لأن التمني هو تشهي حصول ما توده، وقوله تعالى: {30:21|وجعل بينكم مودة ورحمة}، وقوله: {19:96|سيجعل لهم الرحمن ودا}، فإشارة إلى ما أوقع بينهم من الألفة المذكورة في قوله: {8:63|لو أنفقت ما في الأرض جميعا ما ألفت} ... فيصح أن يكون معنى: {19:96|سيجعل لهم الرحمن ودا} معنى قوله: {5:54|فسوف يأتي الله بقوم يحبهم ويحبونه}
+en: Wudd is loving a thing and wishing for it — the word carries both, since a wish is a craving for what you love to come about. "He placed between you love and mercy" is said of husbands and wives; and "the Most Merciful will place wudd for them", said of those who believe and do good, points to the bond He put between them — the one named in "had you spent all that is on the earth, you could not have joined their hearts".
+And it may mean, ar-Raghib says, what is meant by "Allah will bring a people whom He loves and who love Him".
+ar: «الودّ»: محبّة الشيء وتمنّي كونه، ويُستعمل في كلٍّ من المعنيين، لأنّ التمنّي تشهّي حصول ما تودّه. قال: {30:21|وجعل بينكم مودة ورحمة}، و{19:96|سيجعل لهم الرحمن ودا} إشارةٌ إلى ما أوقع بين المؤمنين من الألفة المذكورة في قوله: {8:63|لو أنفقت ما في الأرض جميعا ما ألفت بين قلوبهم}.
+ويصحّ أن يكون معناها معنى قوله: {5:54|فسوف يأتي الله بقوم يحبهم ويحبونه}.
+link: 8:63 | وألف بين قلوبهم | Hearts He joined | قلوبٌ ألّف بينها
+link: 5:54 | يحبهم ويحبونه | He loves them, they love Him | يحبّهم ويحبّونه
+link: 85:14 | وهو الغفور الودود | The Forgiving, the Loving | الغفور الودود

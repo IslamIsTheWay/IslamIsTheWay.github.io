@@ -6261,6 +6261,44 @@ words of one verse of js/quran-text.js (4,550 of them at first build).
 * Still to write: a section on his method in the tafsir (his Muqaddima,
   vol. 1); more key verses in 3-10 whenever there is time.
 
+## 22 Dec 2026 — al-Mufradat for the rest of the Quran
+
+The owner, after the merge: "ايوه ابدأ أضف المفردات لباقي السور" — add
+al-Mufradat to the remaining surahs. The September scripts (build_raghib.py,
+build_mufradat.py, mf.py) had lived in a session scratchpad and were gone, so
+the pipeline was rebuilt INSIDE THE REPO: `tools/raghib/mufradat.py`, notes in
+`tools/raghib/notes/<surah>.txt`. It reproduces the old 8:29 note exactly
+(pp. 633-634, the same Mushaf text). What it does:
+
+* **The book**: OpenITI 0502RaghibIsbahani.Mufradat.Shamela0023636-ara1 (the
+  al-Dawudi edition the 6-10 notes were checked against), fetched once into
+  C:\Users\User\.claude\iitw-raghib-cache\mufradat (env IITW_RAGHIB_CACHE).
+  A PageV01Pyyy marker CLOSES page yyy. A verse is cited "words [السورة/ N]".
+* **Finding verses**: `cites S --explained` (only where he goes on to explain
+  the verse: أي، يعني، معناه، قيل… after it; T marks a verse that already has
+  a tadabbur box), `verse S:A` (every citation with his words around it).
+* **Checking**: every excerpt of `said` (split on " ... ") must be found in
+  the book, letters only (no marks; one hamza and alif; ى=ي, ة=ه), citations
+  blanked; `{s:a|the book's words}` is the book form for the check and
+  tad_lib.QF's Mushaf words for the page; two refs side by side on
+  consecutive verses make one ﴿… ۝ …﴾. The book's typos stay in `said`
+  (12:86 prints «نما أشكوا»; the Mushaf's text replaces it inside ﴿﴾); where
+  a clause is corrupt (16:90's «يعطي ما عليه، ويأخذ أقل مما له» for justice)
+  the note quotes around it rather than correcting him.
+* **Pages**: p/pe as before; a note drawn from places that are not one run
+  of pages also carries `pg`, and rgPagesText (js/raghib.js) / rg_pages
+  (build-verse-pages.py) print "pp. 89, 437, 474" — never one range that
+  would claim the pages between.
+* **Loose Quran**: the site's own rule (CLAUDE.md, life pages) — four words
+  of a verse in a row outside ﴿﴾, or two inside « », in `said`, `ar`, `hAr`
+  or a link's Arabic label, refuses the note.
+
+Done 22 Dec (two key verses a surah): 11:43, 11:114; 12:18, 12:86; 13:11,
+13:28; 14:7, 14:24; 15:9, 15:88; 16:90, 16:125; 17:23, 17:24; 18:46,
+18:110; 19:4, 19:96; 20:25, 20:44. Next: 21-114, a batch at a time; update
+the "Recently Added" blurb (build-recent.py + its Arabic in js/i18n.js),
+which says how far the notes reach ("now as far as Surah Ta-Ha").
+
 
 # PART 32 - Two things a reader asked for, and a check that runs itself
 

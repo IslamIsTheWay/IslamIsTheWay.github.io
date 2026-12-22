@@ -1,0 +1,23 @@
+=== 46
+h: "The things that last, the good deeds, are better with your Lord"
+hAr: {18:46|والباقيات الصالحات خير عند ربك ثوابا} — ما «الباقيات الصالحات»؟
+said: البقاء: ثبات الشيء على حاله الأولى، وهو يضاد الفناء ... ولكون ما في الآخرة دائما، قال الله عز وجل: {28:60|وما عند الله خير وأبقى}، وقوله تعالى: {18:46|والباقيات الصالحات}، أي: ما يبقى ثوابه للإنسان من الأعمال، وقد فسر بأنها الصلوات الخمس، وقيل: سبحان الله والحمد لله، والصحيح أنها كل عبادة يقصد بها وجه الله تعالى
+en: Baqa', lasting, is a thing staying as it first was — the opposite of passing away. And because what is in the Hereafter is everlasting, Allah said, "what is with Allah is better and more lasting". "The things that last, the good deeds" are the deeds whose reward stays with a person. Some explained them as the five prayers; some as saying subhan Allah and al-hamdu lillah; and ar-Raghib's verdict is that the right view is: every act of worship done for the sake of Allah.
+The same verse begins, "wealth and children are the adornment of the life of this world" — and adornment fades; what is done for Allah is what stays.
+ar: «البقاء» ثبات الشيء على حاله الأولى، وهو ضدّ الفناء؛ ولأنّ ما في الآخرة دائمٌ قال: {28:60|وما عند الله خير وأبقى}. و{18:46|والباقيات الصالحات}: ما يبقى ثوابه للإنسان من الأعمال؛ وقد فُسّرت بالصلوات الخمس، وقيل: قول سبحان الله والحمد لله، والصحيح عنده أنها كلّ عبادةٍ يُقصد بها وجه الله.
+وأوّل الآية: {18:46|المال والبنون زينة الحياة الدنيا}؛ والزينة تذهب، ويبقى ما أريد به الله.
+link: 16:96 | ما عندكم ينفد وما عند الله باق | What you have runs out | ما عندكم ينفد
+link: 19:76 | والباقيات الصالحات خير عند ربك ثوابا وخير مردا | The same words in Maryam | الكلمة نفسها في سورة مريم
+link: 55:27 | ويبقى وجه ربك ذو الجلال والإكرام | What remains | ويبقى وجه ربك
+
+=== 110
+h: "I am only a human like you; it is revealed to me" — and the two kinds of shirk
+hAr: {18:110|قل إنما أنا بشر مثلكم يوحى إلي} — وضربا «الشرك»
+said: وعلى هذا قال: {18:110|إنما أنا بشر مثلكم}، تنبيها أن الناس يتساوون في البشرية، وإنما يتفاضلون بما يختصون به من المعارف الجليلة والأعمال الجميلة، ولذلك قال بعده: {18:110|يوحى إلي}، تنبيها أني بذلك تميزت عنكم ... وشرك الإنسان في الدين ضربان: أحدهما: الشرك العظيم، وهو: إثبات شريك لله تعالى ... والثاني: الشرك الصغير، وهو مراعاة غير الله معه في بعض الأمور، وهو الرياء والنفاق ... وقوله تعالى: {18:110|فمن كان يرجوا لقاء ربه فليعمل عملا صالحا ولا يشرك بعبادة ربه أحدا}، محمول على الشركين
+en: "Say: I am only a human like you" — a reminder that people are equal in being human, and differ only by what they are given of great knowledge and fine deeds; which is why He added straight after, "it is revealed to me": that is what set me apart from you.
+The verse ends: "so whoever hopes to meet his Lord, let him do righteous work, and not associate anyone in the worship of his Lord". Shirk in religion, ar-Raghib says, is of two kinds: the great — affirming a partner to Allah, the greatest unbelief; and the small — keeping someone other than Allah in view alongside Him in some matters: showing off, and hypocrisy. This verse, he says, is to be taken of both.
+ar: {18:110|قل إنما أنا بشر مثلكم} تنبيهٌ على أنّ الناس يتساوون في البشرية، وإنما يتفاضلون بما يختصّون به من المعارف الجليلة والأعمال الجميلة؛ ولذلك قال بعده: {18:110|يوحى إلي}، أي: بهذا تميّزتُ عنكم.
+وختام الآية: {18:110|فمن كان يرجو لقاء ربه فليعمل عملا صالحا ولا يشرك بعبادة ربه أحدا}. و«الشرك» في الدين ضربان: الشرك العظيم، وهو إثبات شريكٍ لله، وذلك أعظم الكفر؛ والشرك الصغير، وهو مراعاة غير الله معه في بعض الأمور، وهو الرياء والنفاق. والآية عنده محمولةٌ على الشركين جميعًا.
+link: 4:48 | إن الله لا يغفر أن يشرك به ويغفر ما دون ذلك لمن يشاء | The great shirk | الشرك الأكبر
+link: 107:6 | الذين هم يراءون | Those who show off | الذين هم يراءون
+link: 98:5 | وما أمروا إلا ليعبدوا الله مخلصين له الدين | Worship made sincere | العبادة الخالصة

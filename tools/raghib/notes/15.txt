@@ -1,0 +1,23 @@
+=== 9
+h: "We have sent down the Reminder, and We are its guardians" — tanzil, and a Book kept safe
+hAr: {15:9|إنا نحن نزلنا الذكر وإنا له لحافظون} — «التنزيل» و«الحفظ»
+said: والفرق بين الإنزال والتنزيل في وصف القرآن والملائكة أن التنزيل يختص بالموضع الذي يشير إليه إنزاله مفرقا، ومرة بعد أخرى، والإنزال عام، فمما ذكر فيه التنزيل قوله: {26:193|نزل به الروح الأمين} ... {17:106|ونزلناه تنزيلا}، {15:9|إنا نحن نزلنا الذكر} ... وقوله: {56:77|إنه لقرآن كريم}{56:78|في كتاب مكنون} قيل: عنى بالكتاب المكنون اللوح المحفوظ، وقيل: هو قلوب المؤمنين، وقيل: ذلك إشارة إلى كونه محفوظا عند الله تعالى، كما قال: {15:9|وإنا له لحافظون}
+en: Ar-Raghib draws a line between inzal and tanzil, two words for "sending down", when they are said of the Quran and the angels: tanzil is used where the sending down is meant to be piece by piece, time after time; inzal is the general word. So "We have sent down the Reminder" is said with tanzil — the Quran came down in parts, over the years of the Prophet's mission — as are "the Trustworthy Spirit brought it down" and "We sent it down in stages".
+And of "a noble Quran, in a Book kept hidden", he records three readings of the hidden Book: the Preserved Tablet; the hearts of the believers; or a pointer to its being kept safe with Allah — "as He said: and We are its guardians".
+ar: يفرّق الراغب بين «الإنزال» و«التنزيل» في وصف القرآن والملائكة: فالتنزيل يختصّ بما يُشار فيه إلى إنزاله مفرّقًا، ومرّةً بعد أخرى، والإنزال عامّ. ومما ذُكر فيه التنزيل: {26:193|نزل به الروح الأمين}، و{17:106|ونزلناه تنزيلا}، و{15:9|إنا نحن نزلنا الذكر}.
+وفي {56:78|في كتاب مكنون} ثلاثة أقوالٍ يذكرها: اللوح المحفوظ، أو قلوب المؤمنين، أو إشارةٌ إلى كونه محفوظًا عند الله، كما قال: {15:9|وإنا له لحافظون}.
+link: 17:106 | وقرءانا فرقناه لتقرأه على الناس على مكث ونزلناه تنزيلا | Sent down in parts, on purpose | نزّلناه مفرّقًا
+link: 41:42 | لا يأتيه الباطل من بين يديه ولا من خلفه | Falsehood cannot reach it | لا يأتيه الباطل
+link: 56:79 | لا يمسه إلا المطهرون | Touched only by the purified | لا يمسّه غير المطهَّرين
+
+=== 88
+h: "Do not grieve over them" — what is forbidden when grief is forbidden
+hAr: {15:88|ولا تحزن عليهم} — عمّ يُنهى من يُنهى عن الحزن؟
+said: الحزن والحزن: خشونة في الأرض وخشونة في النفس لما يحصل فيه من الغم، ويضاده الفرح ... وقوله تعالى: {3:139|ولا تحزنوا}، {15:88|ولا تحزن}، فليس ذلك بنهي عن تحصيل الحزن، فالحزن ليس يحصل بالاختيار، ولكن النهي في الحقيقة إنما هو عن تعاطي ما يورث الحزن واكتسابه ... وأيضا فحث للإنسان أن يتصور ما عليه جبلت الدنيا، حتى إذا ما بغتته نائبة لم يكترث بها لمعرفته إياها، ويجب عليه أن يروض نفسه على تحمل صغار النوب حتى يتوصل بها إلى تحمل كبارها
+en: Huzn, grief, is roughness — rough ground, and a roughness in the soul from the gloom that settles in it; its opposite is joy.
+"Do not grieve", said to the believers, and "do not grieve over them", said to the Prophet here, are not, ar-Raghib says, a command not to feel grief: grief does not come by choice. What is forbidden is taking up what breeds grief and gathering it in. And it is a spur to picture what this world is made of, so that when a calamity takes you by surprise you are not undone by it, because you knew it; and to train yourself to bear small troubles, so that through them you come to bear great ones.
+ar: «الحُزن» و«الحَزَن»: خشونةٌ في الأرض، وخشونةٌ في النفس لما يحصل فيها من الغمّ، وضدّه الفرح.
+و{3:139|ولا تحزنوا}، و{15:88|ولا تحزن عليهم}، ليس نهيًا عن أن يجد الإنسان الحزن، فالحزن لا يحصل بالاختيار؛ وإنما النهي في الحقيقة عن تعاطي ما يورث الحزن واكتسابه. وهو أيضًا حثٌّ على أن يتصوّر الإنسان ما جُبلت عليه الدنيا، حتى إذا بغتته نائبةٌ لم يكترث بها لمعرفته إيّاها، وأن يروّض نفسه على تحمّل صغار النوب حتى يتوصّل بها إلى تحمّل كبارها.
+link: 3:139 | ولا تهنوا ولا تحزنوا وأنتم الأعلون إن كنتم مؤمنين | Do not weaken, do not grieve | لا تهنوا ولا تحزنوا
+link: 57:23 | لكيلا تأسوا على ما فاتكم ولا تفرحوا بما آتاكم | Not undone by what is lost | لا أسى على ما فات
+link: 9:40 | لا تحزن إن الله معنا | Said to his companion in the cave | قالها النبيّ لصاحبه في الغار

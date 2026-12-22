@@ -285,6 +285,22 @@ def rg_para(text, rtl=False):
     return "".join('<p' + (' dir="rtl"' if rtl else '') + '>' + p + '</p>' for p in str(text).split("\n"))
 
 
+def rg_pages(n, ar):
+    """As rgPagesText in js/raghib.js: the pages a note's words sit on, as runs."""
+    d = ar_digits if ar else str
+    runs = []
+    if n.get("pg"):
+        for p in n["pg"]:
+            if runs and p == runs[-1][1] + 1:
+                runs[-1][1] = p
+            else:
+                runs.append([p, p])
+    else:
+        runs.append([n.get("p"), n.get("pe") or n.get("p")])
+    many = len(runs) > 1 or runs[0][0] != runs[0][1]
+    return many, ("، " if ar else ", ").join(d(a) if a == b else d(a) + "–" + d(b) for a, b in runs)
+
+
 def rg_src(n):
     p, pe = n.get("p"), n.get("pe")
     two = bool(pe) and pe != p
@@ -295,10 +311,11 @@ def rg_src(n):
             link = (' <a href="https://shamela.ws/book/%d/%s" target="_blank" rel="noopener">'
                     '<span class="en-only">read the page ↗</span><span class="ar-only">اقرأ الصفحة ↗</span></a>'
                     % (b[2], n["sid"]))
+        many, txt = rg_pages(n, False)
         return ('<div class="rg-src">📚 <span class="en-only">Ar-Raghib al-Isfahani, <em>' + b[0] + '</em>, ' +
-                ("pp. %s–%s" % (p, pe) if two else "p. %s" % p) + ' (al-Maktaba al-Shamela)</span>'
+                ("pp. " if many else "p. ") + txt + ' (al-Maktaba al-Shamela)</span>'
                 '<span class="ar-only" dir="rtl">الراغب الأصفهاني، «' + b[1] + '»، ص' +
-                (ar_digits(p) + "–" + ar_digits(pe) if two else ar_digits(p)) + ' (المكتبة الشاملة)</span>' +
+                rg_pages(n, True)[1] + ' (المكتبة الشاملة)</span>' +
                 link + '</div>')
     pages = "%s–%s" % (p, pe) if two else str(p)
     pages_ar = ar_digits(p) + "–" + ar_digits(pe) if two else ar_digits(p)
@@ -642,8 +659,8 @@ def build():
         '%s\n</div></section>'
     ) % (total, ar_digits(total), "\n".join(index_rows))
     files["index.html"] = page("Every explained verse of the Quran, in plain words | كل الآيات المشروحة",
-                               "%d verses of the Quran explained simply — what each says, why it is worded that "
-                               "way, and where the Quran completes it. شرح %s آية من القرآن بكلام بسيط."
+                               "%d explanations of the Quran's verses in plain words — what each says, why it is "
+                               "worded that way, and where the Quran completes it. %s شرحًا لآيات القرآن بكلام بسيط."
                                % (total, ar_digits(total)),
                                SITE + "verse/index.html", header, footer, head, idx_body, stamp, "verse/index.html")
     return files

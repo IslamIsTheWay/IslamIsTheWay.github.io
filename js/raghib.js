@@ -158,20 +158,38 @@ function rgNoteHtml(n) {
 var RG_BOOKS = {
   D: { en: "al-Dhari'a ila Makarim al-Shari'a", ar: "الذريعة إلى مكارم الشريعة", shamela: 1390 },
   T: { en: "Tafsil al-Nash'atayn wa-Tahsil al-Sa'adatayn", ar: "تفصيل النشأتين وتحصيل السعادتين", shamela: 21562 },
-  /* The surahs his tafsir does not reach (6-10) are explained from his
+  /* The surahs his tafsir does not reach (6-114) are explained from his
      dictionary of the Quran; this digitisation carries no page ids, so the
      source line names the book and page with no link. */
   M: { en: "al-Mufradat fi Gharib al-Quran", ar: "المفردات في غريب القرآن", shamela: 0 }
 };
 
+/* The pages a note's words sit on. A note drawn from more than one place in
+   the book carries pg, every page its words are on (tools/raghib/mufradat.py),
+   shown as runs: "pp. 437, 474–475" — never one range that would pretend the
+   pages between were his words on it. Older notes carry p and pe only. */
+function rgPagesText(n, ar) {
+  var d = ar ? rgDigits : String, runs = [];
+  if (n.pg && n.pg.length) {
+    n.pg.forEach(function (p) {
+      var r = runs[runs.length - 1];
+      if (r && p === r[1] + 1) r[1] = p; else runs.push([p, p]);
+    });
+  } else runs.push([n.p, n.pe || n.p]);
+  return {
+    many: runs.length > 1 || runs[0][0] !== runs[0][1],
+    txt: runs.map(function (r) { return r[0] === r[1] ? d(r[0]) : d(r[0]) + "–" + d(r[1]); }).join(ar ? "، " : ", ")
+  };
+}
+
 function rgIntroSrcHtml(n) {
   var b = RG_BOOKS[n.book] || { en: n.book, ar: n.book, shamela: 0 };
-  var two = n.pe && n.pe !== n.p;
+  var pgEn = rgPagesText(n, false), pgAr = rgPagesText(n, true);
   var link = (n.sid && b.shamela) ? ' <a href="https://shamela.ws/book/' + b.shamela + '/' + n.sid + '" target="_blank" rel="noopener">' +
     '<span class="en-only">read the page ↗</span><span class="ar-only">اقرأ الصفحة ↗</span></a>' : "";
   return '<div class="rg-src">📚 ' +
-    '<span class="en-only">Ar-Raghib al-Isfahani, <em>' + b.en + '</em>, ' + (two ? "pp. " + n.p + "–" + n.pe : "p. " + n.p) + ' (al-Maktaba al-Shamela)</span>' +
-    '<span class="ar-only" dir="rtl">الراغب الأصفهاني، «' + b.ar + '»، ص' + (two ? rgDigits(n.p) + "–" + rgDigits(n.pe) : rgDigits(n.p)) + ' (المكتبة الشاملة)</span>' +
+    '<span class="en-only">Ar-Raghib al-Isfahani, <em>' + b.en + '</em>, ' + (pgEn.many ? "pp. " : "p. ") + pgEn.txt + ' (al-Maktaba al-Shamela)</span>' +
+    '<span class="ar-only" dir="rtl">الراغب الأصفهاني، «' + b.ar + '»، ص' + pgAr.txt + ' (المكتبة الشاملة)</span>' +
     link + '</div>';
 }
 

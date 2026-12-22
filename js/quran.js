@@ -1049,13 +1049,29 @@ function iitwExplainAyahHtml(tad, surah, n) {
   return '<div class="tad-ayah tad-hidden">' + iitwTadHeadHtml(surah.n, n) + rgPart + '</div>';
 }
 
+/* A tadabbur entry may explain a passage: its `ar` holds the words of each
+   verse joined by " • " (26:78-82 is one entry, five verses), and its box
+   sits under the first, a.n. Every verse of the passage is explained, so
+   every one is listed and counted: listing only the first made the line's
+   own words — "the rest has not been written yet" — untrue of the others
+   (71 such passages, 22 Dec 2026). The verses run on from a.n; checked
+   against the Mushaf for every passage. */
+function iitwTadPassageVerses(tad) {
+  const out = [];
+  ((tad && tad.data && tad.data.ayat) || []).forEach(function (a) {
+    const k = String(a.ar || "").split(" \u2022 ").length;
+    for (let i = 0; i < k; i++) out.push(a.n + i);
+  });
+  return out;
+}
+
 /* The verses explained in this surah, by the tadabbur or by ar-Raghib's
    notes, each once and in order: the one list the panel prints. Derived
    from the data, never typed. */
 function iitwExplainedVerses(tad, sNum) {
   const seen = {};
   const rgv = (typeof iitwRaghibVerses === "function") ? iitwRaghibVerses(sNum) : [];
-  return (tad ? tad.verses : []).concat(rgv)
+  return iitwTadPassageVerses(tad).concat(rgv)
     .filter(function (v) { if (seen[v]) return false; seen[v] = true; return true; })
     .sort(function (a, b) { return a - b; });
 }
@@ -1657,28 +1673,21 @@ function renderTadabburIntro() {
      typed, so it cannot drift from the file the way the home page numbers
      did. */
   const totalSurahs = (typeof SURAHS !== "undefined") ? SURAHS.length : 114;
-  let verseCount = 0;
+  /* The number of verses explained, and the fewest in any one surah (so
+     "at least N in every surah" is measured rather than asserted), are
+     counted by the same function that prints each surah's list: the
+     tadabbur's verses, every verse of a passage, and ar-Raghib's notes, each
+     verse once. Summing the lists gives this number — it cannot say one
+     thing here and another inside a surah. */
+  let verseCount = 0, fewest = Infinity;
   if (typeof TADABBUR !== "undefined") {
     Object.keys(TADABBUR).forEach(function (k) {
-      (TADABBUR[k].ayat || []).forEach(function (a) {
-        verseCount += String(a.ar || "").split(" \u2022 ").length;
-      });
-    });
-  }
-  const allCovered = nums.length >= totalSurahs;
-
-  /* Fewest verses explained in any one surah — so the claim "at least N in
-     every surah" is measured rather than asserted. */
-  let fewest = Infinity;
-  if (typeof TADABBUR !== "undefined") {
-    Object.keys(TADABBUR).forEach(function (k) {
-      let v = 0;
-      (TADABBUR[k].ayat || []).forEach(function (a) {
-        v += String(a.ar || "").split(" \u2022 ").length;
-      });
+      const v = iitwExplainedVerses(iitwTadabburFor(+k), +k).length;
+      verseCount += v;
       if (v < fewest) fewest = v;
     });
   }
+  const allCovered = nums.length >= totalSurahs;
   if (!isFinite(fewest)) fewest = 0;
 
   const enWhere = allCovered

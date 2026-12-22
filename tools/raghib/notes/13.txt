@@ -1,0 +1,23 @@
+=== 11
+h: "Allah does not change what a people have until they change what is in themselves" — two kinds of change
+hAr: {13:11|إن الله لا يغير ما بقوم حتى يغيروا ما بأنفسهم} — وجها «التغيير»
+said: والتعقيب: أن يأتي بشيء بعد آخر، يقال: عقب الفرس في عدوه. قال: {13:11|له معقبات من بين يديه ومن خلفه}، أي: ملائكة يتعاقبون عليه حافظين له ... والتغيير يقال على وجهين: أحدهما: لتغيير صورة الشيء دون ذاته. يقال: غيرت داري: إذا بنيتها بناء غير الذي كان. والثاني: لتبديله بغيره. نحو: غيرت غلامي ودابتي: إذا أبدلتهما بغيرهما. نحو: {13:11|إن الله لا يغير ما بقوم حتى يغيروا ما بأنفسهم}
+en: The verse opens with those who guard a person: "he has mu'aqqibat before him and behind him". Ta'qib is one thing coming after another — said of a horse when one burst of running follows another — so these are angels taking turns over him, guarding him.
+Then: "Allah does not change what a people have until they change what is in themselves." Change, ar-Raghib says, is of two kinds: changing a thing's form while it stays itself — "I changed my house", when you rebuild it differently — and changing it for something else — "I changed my servant, my mount", when you replace them. He gives this verse as the example of the second: Allah does not exchange a people's state for another until they first exchange what is in themselves.
+ar: تبدأ الآية بمن يحفظ الإنسان: {13:11|له معقبات من بين يديه ومن خلفه}، و«التعقيب»: أن يأتي شيءٌ بعد آخر — يقال: عقّب الفرس في عدوه —، فهم ملائكةٌ يتعاقبون عليه حافظين له.
+ثم: {13:11|إن الله لا يغير ما بقوم حتى يغيروا ما بأنفسهم}. و«التغيير» على وجهين: تغيير صورة الشيء دون ذاته — كقولك: غيّرت داري، إذا بنيتها بناءً غير الذي كان —، وتبديله بغيره — كقولك: غيّرت غلامي ودابّتي، إذا أبدلتهما بغيرهما —، ومثّل للثاني بهذه الآية: لا يُبدِّل الله حال قومٍ بغيرها حتى يبدّلوا هم ما بأنفسهم.
+link: 8:53 | ذلك بأن الله لم يك مغيرا نعمة أنعمها على قوم حتى يغيروا ما بأنفسهم | The same law, for a blessing | السنّة نفسها في النعمة
+link: 82:10 | وإن عليكم لحافظين | Guardians over you | الحافظون عليكم
+link: 86:4 | إن كل نفس لما عليها حافظ | Every soul has a keeper | على كل نفسٍ حافظ
+
+=== 28
+h: "Truly, in the remembrance of Allah hearts find rest" — what itmi'nan is
+hAr: {13:28|ألا بذكر الله تطمئن القلوب} — ما «الطمأنينة»؟
+said: الطمأنينة والاطمئنان: السكون بعد الانزعاج. قال تعالى: {8:10|ولتطمئن به قلوبكم}، {2:260|ولكن ليطمئن قلبي}، {89:27|يا أيتها النفس المطمئنة}، وهي أن لا تصير أمارة بالسوء، وقال تعالى: {13:28|ألا بذكر الله تطمئن القلوب}، تنبيها أن بمعرفته تعالى والإكثار من عبادته يكتسب اطمئنان النفس المسئول بقوله: {2:260|ولكن ليطمئن قلبي}
+en: Itmi'nan is stillness after agitation — not the calm of something never stirred, but of something that was shaken and has settled. "So that your hearts may be at rest by it"; Ibrahim's "but so that my heart may be at rest"; "O soul at rest" — the soul that no longer commands evil.
+"Truly, in the remembrance of Allah hearts find rest": ar-Raghib reads it as a pointer — that by knowing Allah and worshipping Him much, the soul gains the very rest Ibrahim asked for.
+ar: «الطمأنينة» و«الاطمئنان»: السكون بعد الانزعاج — لا سكون ما لم يتحرّك قطّ، بل سكون ما اضطرب ثم قرّ. قال تعالى: {8:10|ولتطمئن به قلوبكم}، وقال إبراهيم: {2:260|ولكن ليطمئن قلبي}، و{89:27|يا أيتها النفس المطمئنة}، وهي التي لا تصير أمّارةً بالسوء.
+و{13:28|ألا بذكر الله تطمئن القلوب} تنبيهٌ على أن بمعرفة الله والإكثار من عبادته تكتسب النفس الاطمئنانَ الذي سأله إبراهيم.
+link: 2:260 | رب أرني كيف تحيي الموتى | Ibrahim asks for that rest | إبراهيم يسأل الطمأنينة
+link: 89:27 | يا أيتها النفس المطمئنة | The soul at rest | النفس المطمئنة
+link: 8:2 | إذا ذكر الله وجلت قلوبهم | The other face of remembrance: awe | الوجه الآخر للذكر: الوجل
