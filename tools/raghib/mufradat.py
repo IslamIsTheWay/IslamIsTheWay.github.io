@@ -56,7 +56,9 @@ OUT = os.path.join(REPO, "js", "raghib")
 INDEX = os.path.join(REPO, "js", "raghib-index.js")
 PART_BYTES = 160 * 1024
 PAGE = re.compile(r"PageV(\d+)P(\d+)")
-CITE = re.compile(r"\[([^\]/\n]+)/\s*(\d+)(?:\s*[-–]\s*(\d+))?\s*\]")
+# A citation never holds a "[": without that, an editor's "[" earlier in the
+# entry swallowed everything up to the next citation (4 places, 22 Dec).
+CITE = re.compile(r"\[([^\[\]/\n]+)/\s*(\d+)(?:\s*[-–]\s*(\d+))?\s*\]")
 
 
 # ------------------------------------------------------------------ letters

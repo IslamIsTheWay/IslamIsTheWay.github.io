@@ -1,0 +1,25 @@
+=== 12
+h: "Do not spy, and do not backbite one another"
+hAr: {49:12|ولا تجسسوا ولا يغتب بعضكم بعضا} — ما «التجسّس»؟ وما «الغِيبة»؟
+said: قال الله تعالى: {49:12|ولا تجسسوا}، أصل الجس: مس العرق وتعرف نبضه للحكم به على الصحة والسقم، وهو أخص من الحس، فإن الحس تعرف ما يدركه الحس. والجس: تعرف حال ما من ذلك، ومن لفظ الجس اشتق الجاسوس ... والغيبة: أن يذكر الإنسان غيره بما فيه من عيب من غير أن أحوج إلى ذكره، قال تعالى: {49:12|ولا يغتب بعضكم بعضا} ... وقوله: {49:12|أيحب أحدكم أن يأكل لحم أخيه ميتا فكرهتموه} تنبيه أن أكل لحم الأخ شيء قد جبلت النفس على كراهتها له وإن تحراه الإنسان ... وذلك كتسمية الاغتياب والوقيعة بأكل اللحم
+en: Jass, at root, is touching the vein and feeling its pulse to judge health or sickness. It is narrower than hass, sensing: hass is knowing what the senses grasp, while jass is finding out some particular state of it — and from jass comes jasus, a spy. "Do not spy."
+Ghiba, backbiting, is mentioning someone else with a fault that is in him, without needing to mention it: "and do not backbite one another". "Would one of you like to eat the flesh of his dead brother? You would hate it": a warning that eating a brother's flesh is something the self is made to hate, even if a person goes after it. Backbiting and slander are, in the same way, called eating flesh.
+So the verse closes both doors: feeling out what is hidden in people, and speaking of the faults that are in them.
+ar: {49:12|ولا تجسسوا}: أصل «الجسّ»: مسّ العِرق وتعرّف نبضه للحكم به على الصحّة والسقم، وهو أخصّ من «الحسّ»؛ فإنّ الحسّ تعرّف ما يدركه الحسّ، والجسّ تعرّف حالٍ ما من ذلك، ومن لفظ الجسّ اشتُقّ «الجاسوس».
+و«الغِيبة»: أن يذكر الإنسان غيره بما فيه من عيبٍ من غير أن أُحوج إلى ذكره: {49:12|ولا يغتب بعضكم بعضا}. وقوله: {49:12|أيحب أحدكم أن يأكل لحم أخيه ميتا فكرهتموه} تنبيهٌ إلى أنّ أكل لحم الأخ شيءٌ جُبلت النفس على كراهته وإن تحرّاه الإنسان؛ وكذلك سُمّي الاغتياب والوقيعة أكلًا للّحم.
+فالآية تغلق البابين: تتبّعَ ما خفي من أحوال الناس، وذِكرَ ما فيهم من عيب.
+link: 49:10 | إنما المؤمنون إخوة | Believers are brothers | المؤمنون إخوة
+link: 104:1 | ويل لكل همزة لمزة | Woe to every slanderer | الويل للهمّاز اللمّاز
+link: 24:19 | إن الذين يحبون أن تشيع الفاحشة | Loving to spread indecency | حبّ إشاعة الفاحشة
+
+=== 13
+h: "We made you peoples and tribes so you may know one another; the noblest of you is the most God-fearing"
+hAr: {49:13|وجعلناكم شعوبا وقبائل لتعارفوا إن أكرمكم عند الله أتقاكم}
+said: الشعب: القبيلة المتشعبة من حي واحد، وجمعه: شعوب، قال تعالى: {49:13|شعوبا وقبائل} ... والقبيل: جمع قبيلة، وهي الجماعة المجتمعة التي يقبل بعضها على بعض. قال تعالى: {49:13|وجعلناكم شعوبا وقبائل} ... وتعارفوا: عرف بعضهم بعضا. قال: {49:13|لتعارفوا} ... وقوله تعالى: {49:13|إن أكرمكم عند الله أتقاكم} فإنما كان كذلك لأن الكرم الأفعال المحمودة، وأكرمها وأشرفها ما يقصد به وجه الله تعالى، فمن قصد ذلك بمحاسن فعله فهو التقي، فإذا أكرم الناس أتقاهم
+en: Sha'b is a tribe branching out (mutasha''iba) from a single clan, plural shu'ub: "peoples and tribes". Qabil is the plural of qabila: the gathering whose members turn towards (yuqbil) one another. Ta'arafu: they came to know one another: "so that you may know one another".
+"The noblest of you in the sight of Allah is the most God-fearing of you": because karam, nobility, is praiseworthy deeds, and the noblest and most honourable of them are those done seeking the Face of Allah. Whoever seeks that with his good deeds is the God-fearing one — so the noblest of people is the most God-fearing of them.
+ar: «الشَّعب»: القبيلة المتشعّبة من حيٍّ واحد، وجمعه شعوب. و«القبيل» جمع قبيلة، وهي الجماعة المجتمعة التي يُقبل بعضها على بعض: {49:13|وجعلناكم شعوبا وقبائل}. و«تعارفوا»: عرف بعضهم بعضًا: {49:13|لتعارفوا}.
+و{49:13|إن أكرمكم عند الله أتقاكم}: لأنّ «الكرم» الأفعال المحمودة، وأكرمها وأشرفها ما يُقصد به وجه الله؛ فمن قصد ذلك بمحاسن فعله فهو التقيّ، فأكرم الناس أتقاهم.
+link: 4:1 | خلقكم من نفس واحدة | From a single soul | من نفسٍ واحدة
+link: 30:22 | واختلاف ألسنتكم وألوانكم | Your tongues and colours | اختلاف الألسنة والألوان
+link: 3:102 | اتقوا الله حق تقاته | Fear Allah as He should be feared | التقوى حقّ التقوى

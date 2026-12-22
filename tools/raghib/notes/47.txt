@@ -1,0 +1,11 @@
+=== 24
+h: "Do they not reflect on the Quran, or are there locks upon hearts?"
+hAr: {47:24|أفلا يتدبرون القرآن أم على قلوب أقفالها} — ما «الأقفال»؟
+said: القفل جمعه: أقفال. يقال: أقفلت الباب، وقد جعل ذلك مثلا لكل مانع للإنسان من تعاطي فعل، فيقال: فلان مقفل عن كذا. قال تعالى: {47:24|أم على قلوب أقفالها} وقيل للبخيل: مقفل اليدين، كما يقال: مغلول اليدين
+en: Qufl, a lock, plural aqfal: "I locked (aqfaltu) the door". It was made a figure for anything that keeps a person from doing something: "so-and-so is locked away from it". "Or are there locks upon hearts?" And a miser is called "locked of hand", as one says "chained of hand".
+So the verse asks: what keeps them from reflecting on the Quran — is something locking their hearts shut?
+ar: «القُفل» جمعه أقفال، يقال: أقفلتُ الباب؛ وقد جُعل ذلك مثلًا لكلّ مانعٍ للإنسان من تعاطي فعل، فيقال: فلانٌ مُقفَلٌ عن كذا: {47:24|أم على قلوب أقفالها}، وقيل للبخيل: مُقفَل اليدين، كما يقال: مغلول اليدين.
+فالآية تسأل: ما الذي يمنعهم من تدبّر القرآن؟ أهي أقفالٌ على قلوبهم؟
+link: 4:82 | أفلا يتدبرون القرآن | The same question, in an-Nisa | السؤال نفسه في النساء
+link: 38:29 | كتاب أنزلناه إليك مبارك ليدبروا آياته | Sent down to be reflected on | أُنزل ليُتدبّر
+link: 83:14 | كلا بل ران على قلوبهم ما كانوا يكسبون | Rust upon hearts | الرَّين على القلوب

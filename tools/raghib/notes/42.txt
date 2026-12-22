@@ -1,0 +1,21 @@
+=== 11
+h: "There is nothing like Him"
+hAr: {42:11|ليس كمثله شيء وهو السميع البصير} — لماذا كلمة «المِثل» هنا؟
+said: وذلك أن الند يقال فيما يشارك في الجوهر فقط، والشبه يقال فيما يشارك في الكيفية فقط، والمساوي يقال فيما يشارك في الكمية فقط، والشكل يقال فيما يشاركه في القدر والمساحة فقط، والمثل عام في جميع ذلك، ولهذا لما أراد الله تعالى نفي التشبيه من كل وجه خصه بالذكر فقال: {42:11|ليس كمثله شيء} وأما الجمع بين الكاف والمثل فقد قيل: ذلك لتأكيد النفي تنبيها على أنه لا يصح استعمال المثل ولا الكاف، فنفى ب (ليس) الأمرين جميعا
+en: The words for likeness differ, he says: a nidd shares only in substance; a shibh only in quality; a musawi only in quantity; a shakl only in size and extent — while mithl covers all of these. So when Allah wished to deny any likeness to Him in every respect, He chose that word: "There is nothing like Him." As for putting ka ("like") together with mithl, some said it strengthens the denial: neither mithl nor ka can rightly be used of Him, so laysa denies both at once.
+ar: الألفاظ الموضوعة للمشابهة تختلف: «النِّدّ» يقال فيما يشارك في الجوهر فقط، و«الشِّبه» فيما يشارك في الكيفيّة فقط، و«المساوي» فيما يشارك في الكمّيّة فقط، و«الشَّكل» فيما يشاركه في القدر والمساحة فقط، و«المِثل» عامٌّ في جميع ذلك؛ ولهذا لمّا أراد الله نفي التشبيه من كلّ وجهٍ خصّه بالذكر فقال: {42:11|ليس كمثله شيء}. وأمّا الجمع بين الكاف والمثل فقيل: لتأكيد النفي، تنبيهًا على أنّه لا يصحّ استعمال المثل ولا الكاف، فنفى بـ«ليس» الأمرين جميعًا.
+link: 112:4 | ولم يكن له كفوا أحد | None is His equal | لا كفء له
+link: 16:74 | فلا تضربوا لله الأمثال | Make no likenesses for Allah | لا تُضرب لله الأمثال
+link: 19:65 | هل تعلم له سميا | Is there any namesake for Him? | لا سميّ له
+
+=== 38
+h: "Their affairs are by consultation among them"
+hAr: {42:38|وأمرهم شورى بينهم} — ما «الشورى»؟
+said: والتشاور والمشاورة والمشورة: استخراج الرأي بمراجعة البعض إلى البعض، من قولهم: شرت العسل: إذا اتخذته من موضعه، واستخرجته منه. قال الله تعالى: {3:159|وشاورهم في الأمر}، والشورى: الأمر الذي يتشاور فيه. قال: {42:38|وأمرهم شورى بينهم}
+en: Mushawara, consulting, is drawing out an opinion by each going back over it with the other. It comes from "shurtu al-'asal": I took the honey from its place and drew it out. "Consult them in the matter." And shura is the matter that is consulted on: "their affairs are by consultation among them".
+So consultation is pictured as gathering honey: the best opinion is drawn out from where it lies.
+ar: «التشاور» و«المشاورة» و«المَشُورة»: استخراج الرأي بمراجعة البعض إلى البعض، من قولهم: شُرتُ العسل، إذا اتّخذته من موضعه واستخرجته منه: {3:159|وشاورهم في الأمر}. و«الشورى»: الأمر الذي يُتشاور فيه: {42:38|وأمرهم شورى بينهم}.
+فالمشاورة كاستخراج العسل: يُستخرج أحسن الرأي من موضعه.
+link: 3:159 | وشاورهم في الأمر | The Prophet told to consult | الأمر بالمشاورة
+link: 42:37 | والذين يجتنبون كبائر الإثم | The qualities just before | الصفات قبلها
+link: 2:233 | فإن أرادا فصالا عن تراض منهما وتشاور | Parents consulting on weaning | تشاور الوالدين في الفطام

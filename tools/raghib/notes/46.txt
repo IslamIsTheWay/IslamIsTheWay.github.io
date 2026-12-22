@@ -1,0 +1,13 @@
+=== 15
+h: "His mother carried him with hardship and gave birth to him with hardship"
+hAr: {46:15|حملته أمه كرها ووضعته كرها} — ما «الحمل»؟ وما «البلوغ»؟
+said: البلوغ والبلاغ: الانتهاء إلى أقصى المقصد والمنتهى، مكانا كان أو زمانا، أو أمرا من الأمور المقدرة، وربما يعبر به عن المشارفة عليه وإن لم ينته إليه، فمن الانتهاء: {46:15|بلغ أشده وبلغ أربعين سنة} ... {46:15|حملته أمه كرها ووضعته كرها}، {46:15|وحمله وفصاله ثلاثون شهرا}، والأصل في ذلك الحمل على الظهر، فاستعير للحبل بدلالة قولهم: وسقت الناقة: إذا حملت. وأصل الوسق: الحمل المحمول ... وإصلاح الله تعالى الإنسان يكون تارة بخلقه إياه صالحا، وتارة بإزالة ما فيه من فساد بعد وجوده، وتارة يكون بالحكم له بالصلاح. قال تعالى: ... {46:15|وأصلح لي في ذريتي}
+en: Bulugh, reaching, is arriving at the furthest point of a goal or limit — in place, in time, or in some measured matter; sometimes it is used of coming close to it without arriving. Of arriving: "when he reached his full strength and reached forty years".
+"His mother carried him with hardship and gave birth to him with hardship"; "his carrying and weaning are thirty months". Haml at root is carrying on the back, and it was borrowed for pregnancy — as their saying shows: "the she-camel wasaqat", she conceived, where wasq at root is a load carried.
+And Allah's making a person righteous is sometimes by creating him righteous, sometimes by removing what corruption is in him after he exists, and sometimes by judging him righteous: "and make my offspring righteous for me".
+ar: «البلوغ» و«البلاغ»: الانتهاء إلى أقصى المقصد والمنتهى، مكانًا كان أو زمانًا أو أمرًا من الأمور المقدّرة، وربّما يُعبَّر به عن المشارفة عليه وإن لم ينتهِ إليه؛ فمن الانتهاء: {46:15|بلغ أشده وبلغ أربعين سنة}.
+و{46:15|حملته أمه كرها ووضعته كرها}، و{46:15|وحمله وفصاله ثلاثون شهرا}: الأصل في «الحمل» الحملُ على الظهر، فاستُعير للحَبَل، بدلالة قولهم: وسقت الناقة إذا حملت، وأصل الوسق: الحِمل المحمول.
+و«إصلاح الله الإنسانَ» يكون تارةً بخلقه إيّاه صالحًا، وتارةً بإزالة ما فيه من فسادٍ بعد وجوده، وتارةً بالحكم له بالصلاح: {46:15|وأصلح لي في ذريتي}.
+link: 31:14 | حملته أمه وهنا على وهن | Weakness upon weakness | وهنًا على وهن
+link: 17:24 | وقل رب ارحمهما كما ربياني صغيرا | Mercy for them, as they raised you | الدعاء للوالدين
+link: 2:233 | والوالدات يرضعن أولادهن حولين كاملين | Two full years of nursing | الرضاع حولين

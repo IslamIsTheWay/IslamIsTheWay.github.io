@@ -1,0 +1,11 @@
+=== 53
+h: "We will show them Our signs in the horizons and in themselves"
+hAr: {41:53|سنريهم آياتنا في الآفاق وفي أنفسهم} — ما «الآفاق»؟
+said: قال تعالى: {41:53|سنريهم آياتنا في الآفاق} أي: في النواحي، والواحد: أفق وأفق، ويقال في النسبة إليه: أفقي، وقد أفق فلان: إذا ذهب في الآفاق
+en: "We will show them Our signs in the horizons": in the regions all around. One of them is an ufuq; and "afaqa so-and-so" means he went off into the far regions.
+So the signs are promised in two places: out across every region of the world, and inside the self.
+ar: {41:53|سنريهم آياتنا في الآفاق} أي: في النواحي، والواحد «أُفُق»، ويقال في النسبة إليه: «أُفُقيّ»، وأَفَق فلانٌ: إذا ذهب في الآفاق.
+فالآيات موعودةٌ في موضعين: في نواحي الدنيا كلّها، وفي النفس نفسها.
+link: 51:20 | وفي الأرض آيات للموقنين | Signs in the earth | آياتٌ في الأرض
+link: 3:190 | إن في خلق السماوات والأرض | Signs in the heavens and earth | آياتٌ في خلق السماء والأرض
+link: 41:54 | ألا إنه بكل شيء محيط | He encompasses everything | الإحاطة بكلّ شيء

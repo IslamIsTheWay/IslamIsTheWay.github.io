@@ -1,0 +1,9 @@
+=== 4
+h: "In it every wise matter is made distinct"
+hAr: {44:4|فيها يفرق كل أمر حكيم}
+said: وقوله تعالى: {77:4|فالفارقات فرقا}، يعني: الملائكة الذين يفصلون بين الأشياء حسبما أمرهم الله، وعلى هذا قوله: {44:4|فيها يفرق كل أمر حكيم}
+en: "By those that separate distinctly" means the angels who separate things from one another as Allah commands them; and so too "in it every wise matter is made distinct" — in the blessed night named in the verse before.
+ar: {77:4|فالفارقات فرقا} يعني: الملائكة الذين يفصلون بين الأشياء حسبما أمرهم الله؛ وعلى هذا قوله: {44:4|فيها يفرق كل أمر حكيم}، أي في الليلة المباركة التي ذُكرت في الآية قبلها.
+link: 44:3 | إنا أنزلناه في ليلة مباركة | The blessed night | الليلة المباركة
+link: 97:4 | تنزل الملائكة والروح فيها | The angels descend in it | تنزّل الملائكة
+link: 97:1 | إنا أنزلناه في ليلة القدر | The Night of Decree | ليلة القدر

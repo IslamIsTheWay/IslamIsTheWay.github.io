@@ -1,0 +1,13 @@
+=== 29
+h: "Muhammad is the Messenger of Allah… like a crop that puts out its shoots"
+hAr: {48:29|محمد رسول الله} — ماذا في اسمه؟ وما مَثَل الزرع؟
+said: فأحمد إشارة إلى النبي صلى الله عليه وسلم باسمه وفعله، تنبيها أنه كما وجد اسمه أحمد يوجد وهو محمود في أخلاقه وأحواله ... وقوله تعالى: {48:29|محمد رسول الله}، فمحمد هاهنا وإن كان من وجه اسما له علما- ففيه إشارة إلى وصفه بذلك وتخصيصه بمعناه ... والسيماء والسيمياء: العلامة ... وقال تعالى: {48:29|سيماهم في وجوههم} ... وشطء الزرع: فروخ الزرع، وهو ما خرج منه ... قال تعالى: {48:29|كزرع أخرج شطأه}، أي: فراخه ... وآزره: أعانه وقواه، وأصله من شد الإزار، قال تعالى: {48:29|كزرع أخرج شطأه فآزره} ... وقوله: {48:29|فاستوى على سوقه}، قيل: هو جمع ساق
+en: Ahmad points to the Prophet ﷺ by his name and by his deeds — a sign that, just as his name is Ahmad, he is found to be mahmud, praised, in his character and his states. "Muhammad is the Messenger of Allah": Muhammad here, though in one respect simply his name, also points to his being described by it and singled out by its meaning — one much praised.
+Sima is a mark: "their mark is on their faces". Shat' is the shoots a crop puts out: "like a crop that puts out its shoots". Azara is to help and strengthen — from tightening the izar, the waist-wrap: "like a crop that puts out its shoots and strengthens them". And "rises on its stalks": suq, some said, is the plural of saq, a stalk.
+So the verse draws the Prophet and those with him as one field: a name that means "praised", the mark of prostration on their faces, and a crop whose shoots grow strong and stand straight.
+ar: «أحمد» إشارةٌ إلى النبيّ ﷺ باسمه وفعله، تنبيهًا إلى أنّه كما وُجد اسمه أحمد يوجد وهو محمودٌ في أخلاقه وأحواله. و{48:29|محمد رسول الله}: فـ«محمد» هاهنا وإن كان من وجهٍ اسمًا له علمًا، ففيه إشارةٌ إلى وصفه بذلك وتخصيصه بمعناه.
+و«السيماء»: العلامة: {48:29|سيماهم في وجوههم}. و«شطء الزرع»: فروخه، وهو ما خرج منه: {48:29|كزرع أخرج شطأه} أي فراخه. و«آزره»: أعانه وقوّاه، وأصله من شدّ الإزار: {48:29|فآزره}. و{48:29|فاستوى على سوقه}: قيل: «السوق» جمع ساق.
+فالآية ترسم النبيّ ومن معه حقلًا واحدًا: اسمٌ معناه المحمود، وأثر السجود في الوجوه، وزرعٌ تقوى فروخه وتستوي على سوقها.
+link: 61:6 | ومبشرا برسول يأتي من بعدي اسمه أحمد | "His name is Ahmad" | البشارة باسمه أحمد
+link: 3:144 | وما محمد إلا رسول قد خلت من قبله الرسل | Messengers passed before him | رسلٌ مضوا قبله
+link: 48:18 | لقد رضي الله عن المؤمنين إذ يبايعونك تحت الشجرة | Those under the tree | أهل الشجرة

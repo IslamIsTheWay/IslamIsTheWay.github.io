@@ -1,0 +1,25 @@
+=== 36
+h: "Whoever turns a blind eye from the remembrance of the Most Merciful, We assign him a devil"
+hAr: {43:36|ومن يعش عن ذكر الرحمن نقيض له شيطانا فهو له قرين} — ما «يعشُ»؟ وما «نقيّض»؟
+said: والعشا: ظلمة تعترض في العين، يقال: رجل أعشى، وامرأة عشواء ... عشي عن كذا نحو: عمي عنه. قال تعالى: {43:36|ومن يعش عن ذكر الرحمن} ... {43:36|فهو له قرين} وجمعه: قرناء. قال: {41:25|وقيضنا لهم قرناء} ... وقوله: {43:36|ومن يعش عن ذكر الرحمن نقيض له شيطانا} أي: نتح، ليستولي عليه استيلاء القيض على البيض، وهو القشر الأعلى
+en: 'Asha is a darkness that comes over the eye: a man is a'sha, a woman 'ashwa'. "'Ashiya 'an something" is like "he was blind to it": "whoever turns a blind eye from the remembrance of the Most Merciful". "He is his companion (qarin)" — plural quranaa': "We assigned them companions". And "We assign him a devil" means: We allot him one, to take hold of him as the qayd — the egg's outer shell — takes hold of the egg.
+So the one who dims his own eyes to the remembrance is given a companion that closes round him like a shell.
+ar: «العَشا»: ظلمةٌ تعترض في العين، يقال: رجلٌ أعشى وامرأةٌ عشواء؛ و«عَشِيَ عن كذا» نحو: عمي عنه: {43:36|ومن يعش عن ذكر الرحمن}. و«القرين» جمعه قرناء: {41:25|وقيضنا لهم قرناء}. و{43:36|نقيض له شيطانا} أي: نُتِحْ له شيطانًا ليستولي عليه استيلاءَ القَيْض على البيض، وهو القشر الأعلى.
+فمن أعشى عينيه عن الذكر قُيّض له قرينٌ يحيط به إحاطة القشر بالبيضة.
+link: 20:124 | ومن أعرض عن ذكري فإن له معيشة ضنكا | A narrow life | المعيشة الضنك
+link: 43:38 | بيني وبينك بعد المشرقين | His regret at the end | ندمه على قرينه
+link: 50:27 | قال قرينه ربنا ما أطغيته | The companion disowns him | القرين يتبرّأ منه
+
+=== 67
+h: "Close friends, on that Day, will be enemies to one another — except the God-fearing"
+hAr: {43:67|الأخلاء يومئذ بعضهم لبعض عدو إلا المتقين}
+said: والصداقة: صدق الاعتقاد في المودة، وذلك مختص بالإنسان دون غيره، قال: {26:100|فما لنا من شافعين} {26:101|ولا صديق حميم}. وذلك إشارة إلى نحو قوله: {43:67|الأخلاء يومئذ بعضهم لبعض عدو إلا المتقين} ... {25:28|يا ويلتى ليتني لم أتخذ فلانا خليلا}، تنبيها أن كل إنسان يندم على من خاله وصاحبه في تحري باطل، فيقول: ليتني لم أخاله، وذلك إشارة إلى ما قال: {43:67|الأخلاء يومئذ بعضهم لبعض عدو إلا المتقين}
+en: Sadaqa, friendship, is being true in one's belief in another's love, and it belongs to human beings alone. "We have no intercessors, and no devoted friend": that points to the like of "Close friends, on that Day, will be enemies to one another — except the God-fearing."
+And "Woe to me! If only I had not taken so-and-so as a close friend" is a warning that everyone will regret the one he befriended and kept company with in pursuing falsehood, and say: if only I had not befriended him. That too points to this verse.
+So the only friendship that survives that Day is the one built on fearing Allah.
+ar: «الصداقة»: صدق الاعتقاد في المودّة، وذلك مختصٌّ بالإنسان دون غيره: {26:100|فما لنا من شافعين} {26:101|ولا صديق حميم}، وذلك إشارةٌ إلى نحو قوله: {43:67|الأخلاء يومئذ بعضهم لبعض عدو إلا المتقين}.
+وفي {25:28|يا ويلتى ليتني لم أتخذ فلانا خليلا} تنبيهٌ إلى أنّ كلّ إنسانٍ يندم على من خالّه وصاحبه في تحرّي باطل، فيقول: ليتني لم أُخالّه؛ وذلك إشارةٌ إلى هذه الآية.
+فلا تبقى يومئذٍ إلا صحبةٌ بُنيت على التقوى.
+link: 25:27 | ويوم يعض الظالم على يديه | Biting his hands | عضّ اليدين ندمًا
+link: 2:166 | إذ تبرأ الذين اتبعوا من الذين اتبعوا | The followed disown their followers | تبرّؤ المتبوعين
+link: 9:71 | والمؤمنون والمؤمنات بعضهم أولياء بعض | Believers, allies of one another | ولاية المؤمنين

@@ -1,0 +1,11 @@
+=== 23
+h: "Have you seen the one who takes his own desire as his god?"
+hAr: {45:23|أفرأيت من اتخذ إلهه هواه} — ما «الهوى»؟
+said: والغشاوة: ما يغطى به الشيء، قال: {45:23|وجعل على بصره غشاوة} ... الهوى: ميل النفس إلى الشهوة. ويقال ذلك للنفس المائلة إلى الشهوة، وقيل: سمي بذلك لأنه يهوي بصاحبه في الدنيا إلى كل داهية، وفي الآخرة إلى الهاوية ... وقد عظم الله تعالى ذم اتباع الهوى، فقال تعالى: {45:23|أفرأيت من اتخذ إلهه هواه}، {38:26|ولا تتبع الهوى}، {7:176|واتبع هواه} وقوله: {2:120|ولئن اتبعت أهواءهم} فإنما قاله بلفظ الجمع تنبيها على أن لكل واحد هوى غير هوى الآخر، ثم هوى كل واحد لا يتناهى، فإذا اتباع أهوائهم نهاية الضلال والحيرة
+en: Ghishawa is what a thing is covered with: "and put a covering over his sight". Hawa, desire, is the self leaning towards what it craves; the word is used of the craving self too. Some said it is called hawa because it makes its owner fall (yahwi) — in this world into every calamity, and in the next into the Pit (al-hawiya).
+Allah made the blame of following desire very great: "Have you seen the one who takes his own desire as his god?"; "do not follow desire"; "he followed his desire". And where He says "if you followed their desires", He says it in the plural to show that each person's desire is other than the next person's — and each one's desire has no end; so following their desires is the very end of going astray and of bewilderment.
+ar: «الغِشاوة»: ما يُغطّى به الشيء: {45:23|وجعل على بصره غشاوة}. و«الهوى»: ميل النفس إلى الشهوة، ويقال ذلك للنفس المائلة إلى الشهوة؛ وقيل: سُمّي بذلك لأنّه يهوي بصاحبه في الدنيا إلى كلّ داهية، وفي الآخرة إلى الهاوية.
+وقد عظّم الله ذمّ اتّباع الهوى: {45:23|أفرأيت من اتخذ إلهه هواه}، و{38:26|ولا تتبع الهوى}، و{7:176|واتبع هواه}. وقوله {2:120|ولئن اتبعت أهواءهم} قاله بلفظ الجمع تنبيهًا إلى أنّ لكلّ واحدٍ هوًى غير هوى الآخر، ثمّ هوى كلّ واحدٍ لا يتناهى؛ فاتّباع أهوائهم نهاية الضلال والحيرة.
+link: 25:43 | أرأيت من اتخذ إلهه هواه | Said in al-Furqan too | ومثلها في الفرقان
+link: 28:50 | ومن أضل ممن اتبع هواه بغير هدى من الله | The most astray of all | أضلّ الناس
+link: 18:28 | واتبع هواه وكان أمره فرطا | Do not obey such a one | لا تُطع متّبع الهوى

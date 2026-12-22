@@ -6303,16 +6303,24 @@ Then 31:13, 31:18; 32:16; 33:21, 33:72; 34:46; 35:28; 36:39, 36:40;
 had only one verse he explains at length). 36:40's سبح passage cites
 al-Anbiya 33, but its words (with the و) are 36:40's, so it is tagged
 36:40. In 31:13's ظلم entry he also tells, ungraded, the report about
-6:82 and Luqman's words; it is not restated.
+6:82 and Luqman's words; it is not restated (commit 9021e7fd3).
+Then 41:53; 42:11, 42:38; 43:36, 43:67; 44:4; 45:23; 46:15; 47:24;
+48:29; 49:12, 49:13; 50:16, 50:18. Left out: passages inside the
+editor's square brackets (46:15's "forty years" lines under شد, and
+the muhkam/mutashabih discussion under شبه that 42:11 could have used).
+Tool fix in that batch: CITE (the citation pattern) let a "[" inside,
+so an editor's "[" swallowed the text up to the next citation in 4
+places and `show`/`check` could not find it; 11-50 all re-checked at
+0 problems after the fix.
 Skipped on purpose in the 21-30 batch: the hadith ar-Raghib cites without a
 grading ("المؤمن هين لين", "اللهم أغنني بالافتقار إليك", "جاهدوا
 أهواءكم", "كاد الفقر أن يكون كفرا"), and al-Balkhi's view on khalil
 (23:2 waits: the saying in its entry prints "روي: روي:"). 28:56's
 second kind of guidance quotes 32:24's words (the book cites al-Anbiya
 73, whose wording differs), so the quote is tagged 32:24.
-Next: 41-114, a batch at a time; update the "Recently Added" blurb
+Next: 51-114, a batch at a time; update the "Recently Added" blurb
 (build-recent.py + its English AND Arabic in js/i18n.js), which says how
-far the notes reach ("now as far as Surah Ghafir").
+far the notes reach ("now as far as Surah Qaf").
 
 
 # PART 32 - Two things a reader asked for, and a check that runs itself

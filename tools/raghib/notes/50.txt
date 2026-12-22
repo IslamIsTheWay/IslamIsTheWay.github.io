@@ -1,0 +1,25 @@
+=== 16
+h: "We are nearer to him than his jugular vein"
+hAr: {50:16|ونحن أقرب إليه من حبل الوريد} — ما «الوريد»؟ وأيّ قربٍ هذا؟
+said: القرب والبعد يتقابلان ... ويستعمل ذلك في المكان، وفي الزمان، وفي النسبة، وفي الحظوة، والرعاية، والقدرة ... وفي القدرة نحو: {50:16|ونحن أقرب إليه من حبل الوريد} ... والوريد: عرق يتصل بالكبد والقلب، وفيه مجاري الدم والروح. قال تعالى: {50:16|ونحن أقرب إليه من حبل الوريد} أي: من روحه
+en: Nearness and farness are opposites, and nearness is used of place, of time, of kinship, of favour, of care — and of power. Of power: "We are nearer to him than his jugular vein."
+The warid is a vein joined to the liver and the heart, in which the blood and the spirit run: "We are nearer to him than his jugular vein" — that is, than his own spirit.
+ar: «القرب» و«البعد» يتقابلان، ويُستعمل القرب في المكان، وفي الزمان، وفي النسبة، وفي الحُظوة، والرعاية، والقدرة؛ ومن القرب في القدرة: {50:16|ونحن أقرب إليه من حبل الوريد}.
+و«الوريد»: عِرقٌ يتّصل بالكبد والقلب، وفيه مجاري الدم والروح؛ فـ{50:16|ونحن أقرب إليه من حبل الوريد} أي: من روحه.
+link: 56:85 | ونحن أقرب إليه منكم ولكن لا تبصرون | Nearer than those at the deathbed | أقرب من الحاضرين
+link: 57:4 | وهو معكم أين ما كنتم | With you wherever you are | معكم أينما كنتم
+link: 8:24 | واعلموا أن الله يحول بين المرء وقلبه | Between a man and his heart | بين المرء وقلبه
+
+=== 18
+h: "He utters no word but there is a watcher by him, ready"
+hAr: {50:18|ما يلفظ من قول إلا لديه رقيب عتيد} — ما «الرقيب»؟ وما «العتيد»؟
+said: والرقيب: الحافظ، وذلك إما لمراعاته رقبة المحفوظ، وإما لرفعه رقبته ... وقال تعالى: {50:18|إلا لديه رقيب عتيد} ... العتاد: ادخار الشيء قبل الحاجة إليه كالإعداد، والعتيد: المعد والمعد. قال تعالى: {50:23|هذا ما لدي عتيد}، {50:18|رقيب عتيد}، أي: معتد أعمال العباد ... اللفظ بالكلام مستعار من: لفظ الشيء من الفم، ولفظ الرحى الدقيق، ومنه سمي الديك اللافظة، لطرحه بعض ما يلتقطه للدجاج. قال تعالى: {50:18|ما يلفظ من قول إلا لديه رقيب عتيد}
+en: Raqib is a guardian — either because he watches over the neck (raqaba) of what he guards, or because he lifts his own neck to look: "but there is a watcher by him". 'Atad is laying a thing by before it is needed, like i'dad, preparing; and 'atid is what is made ready, or the one who makes ready: "this is what I have, ready"; "a watcher, ready" — that is, keeping the servants' deeds ready.
+Lafz, uttering speech, is borrowed from a thing being cast out (lafaza) of the mouth, and from the mill casting out flour; and so the cock is called al-lafiza, for casting out some of what it picks up to the hens. "He utters no word but there is a watcher by him, ready."
+So every word, the moment it leaves the mouth, is received by one who is ready for it.
+ar: «الرقيب»: الحافظ، إمّا لمراعاته رقبة المحفوظ، وإمّا لرفعه رقبته: {50:18|إلا لديه رقيب عتيد}. و«العَتاد»: ادّخار الشيء قبل الحاجة إليه كالإعداد، و«العتيد»: المُعَدّ والمُعِدّ: {50:23|هذا ما لدي عتيد}، و{50:18|رقيب عتيد} أي: معتدٌ أعمال العباد.
+و«اللفظ» بالكلام مستعارٌ من: لفظِ الشيء من الفم، ولفظِ الرحى الدقيقَ، ومنه سُمّي الديك «اللافظة» لطرحه بعض ما يلتقطه للدجاج: {50:18|ما يلفظ من قول إلا لديه رقيب عتيد}.
+فكلّ كلمةٍ ما إن تخرج من الفم حتى يتلقّاها مُعَدٌّ لها.
+link: 82:10 | وإن عليكم لحافظين | Guardians over you | الحفظة علينا
+link: 18:49 | مال هذا الكتاب لا يغادر صغيرة ولا كبيرة إلا أحصاها | A book that leaves nothing out | كتابٌ لا يغادر شيئًا
+link: 17:36 | إن السمع والبصر والفؤاد | Hearing, sight and heart, questioned | السمع والبصر والفؤاد مسؤولة
