@@ -1,0 +1,21 @@
+=== 17
+h: "We have made the Quran easy to remember — is there anyone who will remember?"
+hAr: {54:17|ولقد يسرنا القرآن للذكر فهل من مدكر}
+said: اليسر: ضد العسر. قال تعالى: {2:185|يريد الله بكم اليسر ولا يريد بكم العسر} ... وتيسر كذا واستيسر أي: تسهل ... ومنه: أيسرت المرأة ... قال تعالى: {54:17|ولقد يسرنا القرآن للذكر}، {19:97|فإنما يسرناه بلسانك}
+en: Yusr, ease, is the opposite of 'usr, hardship: "Allah wants ease for you and does not want hardship for you". "Tayassara" and "istaysara" mean it became easy; from it comes "aysarat al-mar'a" — the woman had an easy birth. "We have made the Quran easy to remember"; "We have made it easy in your tongue".
+So the Quran has been made easy to take in and to keep; the verse's question is only whether anyone will take it.
+ar: «اليُسر»: ضدّ العُسر: {2:185|يريد الله بكم اليسر ولا يريد بكم العسر}. و«تيسّر كذا واستيسر»: تسهّل، ومنه: أيسرت المرأة، أي سهلت ولادتها: {54:17|ولقد يسرنا القرآن للذكر}، و{19:97|فإنما يسرناه بلسانك}.
+فالقرآن قد سُهّل حفظه وفهمه، وإنّما يبقى سؤال الآية: هل من أحدٍ يتذكّر؟
+link: 44:58 | فإنما يسرناه بلسانك لعلهم يتذكرون | Made easy so they remember | التيسير للتذكّر
+link: 73:20 | فاقرءوا ما تيسر من القرآن | Recite what is easy | قراءة ما تيسّر
+link: 87:8 | ونيسرك لليسرى | Eased to the easy way | التيسير لليسرى
+
+=== 49
+h: "We created everything in measure"
+hAr: {54:49|إنا كل شيء خلقناه بقدر}
+said: وقوله: {15:19|وأنبتنا فيها من كل شيء موزون} فقد قيل: هو المعادن كالفضة والذهب، وقيل: بل ذلك إشارة إلى كل ما أوجده الله تعالى، وأنه خلقه باعتدال كما قال: {54:49|إنا كل شيء خلقناه بقدر}
+en: "We caused to grow in it everything weighed out": some said, the metals such as silver and gold; others said it points to everything Allah brought into being — that He created it in balance, as He said: "We created everything in measure."
+ar: {15:19|وأنبتنا فيها من كل شيء موزون}: قيل: هو المعادن كالفضّة والذهب، وقيل: بل ذلك إشارةٌ إلى كلّ ما أوجده الله، وأنّه خلقه باعتدال، كما قال: {54:49|إنا كل شيء خلقناه بقدر}.
+link: 25:2 | وخلق كل شيء فقدره تقديرا | Created and measured | خلقٌ وتقدير
+link: 13:8 | وكل شيء عنده بمقدار | Everything has its measure with Him | كلّ شيءٍ بمقدار
+link: 87:3 | والذي قدر فهدى | Measured, then guided | قدّر فهدى

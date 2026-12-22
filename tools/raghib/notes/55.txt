@@ -1,0 +1,11 @@
+=== 27
+h: "Possessor of Majesty and Honour"
+hAr: {55:27|ويبقى وجه ربك ذو الجلال والإكرام} — ما «الجلال»؟
+said: الجلالة: عظم القدر، والجلال بغير الهاء: التناهي في ذلك، وخص بوصف الله تعالى، فقيل: {55:27|ذو الجلال والإكرام}، ولم يستعمل في غيره، والجليل: العظيم القدر. ووصفه تعالى بذلك إما لخلقه الأشياء العظيمة المستدل بها عليه، أو لأنه يجل عن الإحاطة به، أو لأنه يجل أن يدرك بالحواس
+en: Jalala is greatness of standing; jalal, without the -a, is the utmost of it, and it was kept for describing Allah: "Possessor of Majesty and Honour" — used of no one else. Jalil is one of great standing. He is described so either because He created the great things by which He is known, or because He is too great to be encompassed, or because He is too great to be grasped by the senses.
+So when everything on the earth passes away, what remains is described by a majesty nothing can encompass.
+ar: «الجلالة»: عِظَم القدر، و«الجلال» بغير الهاء: التناهي في ذلك، وخُصّ بوصف الله تعالى: {55:27|ذو الجلال والإكرام}، ولم يُستعمل في غيره، و«الجليل»: العظيم القدر. ووُصف تعالى بذلك إمّا لخلقه الأشياء العظيمة المستدلّ بها عليه، أو لأنّه يجلّ عن الإحاطة به، أو لأنّه يجلّ أن يُدرك بالحواسّ.
+فإذا فني كلّ من على الأرض بقي من وُصف بجلالٍ لا يُحاط به.
+link: 55:26 | كل من عليها فان | Everything on it passes | فناء كلّ شيء
+link: 55:78 | تبارك اسم ربك ذي الجلال والإكرام | The surah's last verse | خاتمة السورة
+link: 28:88 | كل شيء هالك إلا وجهه | All perishes but Him | كلّ شيءٍ هالك

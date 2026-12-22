@@ -1,0 +1,11 @@
+=== 8
+h: "Allah does not forbid you to be good to those who have not fought you"
+hAr: {60:8|لا ينهاكم الله عن الذين لم يقاتلوكم في الدين} — ما «البِرّ»؟
+said: البر خلاف البحر، وتصور منه التوسع فاشتق منه البر، أي: التوسع في فعل الخير ... وبر الوالدين: التوسع في الإحسان إليهما، وضده العقوق، قال تعالى: {60:8|لا ينهاكم الله عن الذين لم يقاتلوكم في الدين ولم يخرجوكم من دياركم أن تبروهم}
+en: Barr, dry land, is the opposite of bahr, the sea, and wideness was pictured from it — so birr, goodness, was taken from it: being wide-handed in doing good. Birr to parents is doing good to them widely, and its opposite is 'uquq, undutifulness. "Allah does not forbid you, as to those who have not fought you over religion nor driven you from your homes, to be good to them."
+So the word the verse uses for treating them is the word of wide-handed goodness.
+ar: «البَرّ» خلاف البحر، وتُصوّر منه التوسّع، فاشتُقّ منه «البِرّ»، أي التوسّع في فعل الخير. و«برّ الوالدين»: التوسّع في الإحسان إليهما، وضدّه العقوق؛ قال تعالى: {60:8|لا ينهاكم الله عن الذين لم يقاتلوكم في الدين ولم يخرجوكم من دياركم أن تبروهم}.
+فالكلمة التي اختارتها الآية لمعاملتهم هي كلمة التوسّع في الخير.
+link: 60:9 | إنما ينهاكم الله عن الذين قاتلوكم في الدين | Those who did fight you | الذين قاتلوا
+link: 2:177 | ليس البر أن تولوا وجوهكم | What righteousness really is | حقيقة البرّ
+link: 31:15 | وصاحبهما في الدنيا معروفا | Kindness to parents even then | مصاحبة الوالدين بالمعروف

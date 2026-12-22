@@ -1,0 +1,29 @@
+=== 32
+h: "Do not claim purity for yourselves… those who avoid the major sins, except slight lapses"
+hAr: {53:32|فلا تزكوا أنفسكم هو أعلم بمن اتقى} — ما «اللمم»؟ ولماذا النهي عن تزكية النفس؟
+said: والجنين: الولد ما دام في بطن أمه، وجمعه: أجنة. قال تعالى: {53:32|وإذ أنتم أجنة في بطون أمهاتكم} ... والثاني: بالقول، كتزكية العدل غيره، وذلك مذموم أن يفعل الإنسان بنفسه، وقد نهى الله تعالى عنه فقال: {53:32|فلا تزكوا أنفسكم}، ونهيه عن ذلك تأديب لقبح مدح الإنسان نفسه عقلا وشرعا، ولهذا قيل لحكيم: ما الذي لا يحسن وإن كان حقا؟ فقال: مدح الرجل نفسه ... والكبيرة متعارفة في كل ذنب تعظم عقوبته، والجمع: الكبائر ... واللمم: مقاربة المعصية، ويعبر به عن الصغيرة، ويقال: فلان يفعل كذا لمما. أي: حينا بعد حين، وكذلك قوله: {53:32|الذين يجتنبون كبائر الإثم والفواحش إلا اللمم} وهو من قولك: ألممت بكذا. أي: نزلت به، وقاربته من غير مواقعة
+en: Janin is the child as long as it is in its mother's belly, plural ajinna: "when you were still unborn in your mothers' bellies".
+Tazkiya, declaring pure, is of two kinds; the second is by word — as an upright man vouches for another — and that is blameworthy when a person does it for himself. Allah forbade it: "Do not claim purity for yourselves." His forbidding it teaches how ugly it is for a man to praise himself, by reason and by revelation. And so a wise man was asked: "What is not good even when it is true?" He said: "A man praising himself."
+Kabira, a major sin, is commonly any sin whose punishment is great, plural kaba'ir. And lamam is coming near to a sin; it is used for a minor one, and "so-and-so does it lamaman" means now and then. So: "those who avoid the major sins and indecencies, except slight lapses" — from "alamamtu bi-something": I stopped by it and came near it without falling into it.
+So the verse tells them not to praise their own purity: He knew them before they were born.
+ar: «الجنين»: الولد ما دام في بطن أمّه، وجمعه أجنّة: {53:32|وإذ أنتم أجنة في بطون أمهاتكم}.
+و«التزكية» ضربان، والثاني منهما بالقول، كتزكية العدل غيره، وذلك مذمومٌ أن يفعله الإنسان بنفسه، وقد نهى الله عنه فقال: {53:32|فلا تزكوا أنفسكم}؛ ونهيه عن ذلك تأديبٌ لقبح مدح الإنسان نفسه عقلًا وشرعًا، ولهذا قيل لحكيم: ما الذي لا يحسن وإن كان حقًّا؟ فقال: مدح الرجل نفسه.
+و«الكبيرة» متعارفةٌ في كلّ ذنبٍ تعظم عقوبته، والجمع الكبائر. و«اللَّمَم»: مقاربة المعصية، ويُعبَّر به عن الصغيرة، ويقال: فلانٌ يفعل كذا لَمَمًا، أي حينًا بعد حين؛ وكذلك قوله: {53:32|الذين يجتنبون كبائر الإثم والفواحش إلا اللمم}، وهو من قولك: ألممتُ بكذا، أي نزلت به وقاربته من غير مواقعة.
+فالآية تنهاهم عن مدح أنفسهم بالطهارة: فهو أعلم بهم منذ كانوا أجنّة.
+link: 4:49 | ألم تر إلى الذين يزكون أنفسهم بل الله يزكي من يشاء | Those who praise their own purity | الذين يمدحون أنفسهم
+link: 4:31 | إن تجتنبوا كبائر ما تنهون عنه نكفر عنكم سيئاتكم | Avoid the great sins | اجتناب الكبائر
+link: 91:9 | قد أفلح من زكاها | The one who purifies it succeeds | فلاح من زكّاها
+
+=== 39
+h: "A person has nothing but what he strives for"
+hAr: {53:39|وأن ليس للإنسان إلا ما سعى}
+said: وقوله عز وجل: {78:36|جزاء من ربك عطاء حسابا}، فقد قيل: كافيا، وقيل: ذلك إشارة إلى ما قال: {53:39|وأن ليس للإنسان إلا ما سعى} ... وقوله تعالى: {2:254|لا بيع فيه ولا خلة}، أي: لا يمكن في القيامة ابتياع حسنة ولا استجلابها بمودة، وذلك إشارة إلى قوله سبحانه: {53:39|وأن ليس للإنسان إلا ما سعى}
+en: "A reward from your Lord, a gift hisaban": some said, sufficient; and some said it points to "a person has nothing but what he strives for".
+And "a Day in which there is no trading and no friendship" means: on the Day of Resurrection no good deed can be bought, nor won through someone's love — and that points to the same verse: "a person has nothing but what he strives for."
+So on that Day nothing can be bought and no friend can hand his deeds over: what you have is what you strove for.
+ar: {78:36|جزاء من ربك عطاء حسابا}: قيل: كافيًا، وقيل: ذلك إشارةٌ إلى ما قال: {53:39|وأن ليس للإنسان إلا ما سعى}.
+و{2:254|لا بيع فيه ولا خلة} أي: لا يمكن في القيامة ابتياع حسنةٍ ولا استجلابها بمودّة؛ وذلك إشارةٌ إلى قوله: {53:39|وأن ليس للإنسان إلا ما سعى}.
+فيومئذٍ لا تُشترى حسنة، ولا يهبها صديق: ليس لك إلا ما سعيت.
+link: 53:40 | وأن سعيه سوف يرى | His striving will be seen | سعيه سيُرى
+link: 99:7 | فمن يعمل مثقال ذرة خيرا يره | An atom's weight of good | مثقال ذرّة
+link: 17:19 | ومن أراد الآخرة وسعى لها سعيها وهو مؤمن | Striving for the Hereafter | السعي للآخرة

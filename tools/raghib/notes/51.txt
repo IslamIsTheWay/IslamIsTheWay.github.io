@@ -1,0 +1,11 @@
+=== 49
+h: "Of everything We created pairs"
+hAr: {51:49|ومن كل شيء خلقنا زوجين لعلكم تذكرون} — لماذا قال «زوجين»؟
+said: وقوله: {36:36|سبحان الذي خلق الأزواج}، {51:49|ومن كل شيء خلقنا زوجين}، فتنبيه أن الأشياء كلها مركبة من جوهر وعرض، ومادة وصورة، وأن لا شيء يتعرى من تركيب يقتضي كونه مصنوعا، وأنه لا بد له من صانع تنبيها أنه تعالى هو الفرد، وقوله: {51:49|خلقنا زوجين}، فبين أن كل ما في العالم زوج من حيث إن له ضدا، أو مثلا ما، أو تركيبا ما، بل لا ينفك بوجه من تركيب، وإنما ذكر هاهنا زوجين تنبيها أن الشيء- وإن لم يكن له ضد، ولا مثل- فإنه لا ينفك من تركيب جوهر وعرض، وذلك زوجان ... ويقال في الله: فرد، تنبيها أنه بخلاف الأشياء كلها في الازدواج المنبه عليه بقوله: {51:49|ومن كل شيء خلقنا زوجين}
+en: "Glory be to the One who created the pairs"; "of everything We created pairs": a reminder that all things are composed — of substance and accident, of matter and form — and that nothing is free of a composition that shows it was made, and so must have a Maker: a reminder that He alone is single (al-Fard). Everything in the world is a pair, in that it has an opposite, or something like it, or some composition; indeed nothing is ever free of composition. He said "pairs" here to show that a thing, even with no opposite and nothing like it, is never free of being substance joined with accident — and that is a pair.
+And Allah is called Fard, single, to show that He is unlike all things in this pairing the verse points to.
+ar: {36:36|سبحان الذي خلق الأزواج}، و{51:49|ومن كل شيء خلقنا زوجين}: تنبيهٌ إلى أنّ الأشياء كلّها مركّبةٌ من جوهرٍ وعرض، ومادّةٍ وصورة، وأنّه لا شيء يتعرّى من تركيبٍ يقتضي كونه مصنوعًا، وأنّه لا بدّ له من صانع؛ تنبيهًا إلى أنّه تعالى هو الفرد. فكلّ ما في العالم زوجٌ من حيث إنّ له ضدًّا، أو مثلًا ما، أو تركيبًا ما، بل لا ينفكّ بوجهٍ من تركيب؛ وإنّما ذكر هاهنا «زوجين» تنبيهًا إلى أنّ الشيء — وإن لم يكن له ضدٌّ ولا مثل — لا ينفكّ من تركيب جوهرٍ وعرض، وذلك زوجان.
+ويقال في الله: «فرد»، تنبيهًا إلى أنّه بخلاف الأشياء كلّها في هذا الازدواج.
+link: 112:1 | قل هو الله أحد | He is One | الأحد
+link: 13:3 | ومن كل الثمرات جعل فيها زوجين اثنين | Every fruit in pairs | الثمرات أزواجًا
+link: 42:11 | فاطر السماوات والأرض جعل لكم من أنفسكم أزواجا | Pairs from yourselves | أزواجٌ من أنفسكم

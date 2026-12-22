@@ -1,0 +1,11 @@
+=== 20
+h: "Like rain whose plants delight the kuffar — then it dries"
+hAr: {57:20|كمثل غيث أعجب الكفار نباته} — من «الكفّار» هنا؟
+said: والغيث: المطر في قوله: {57:20|كمثل غيث أعجب الكفار نباته} ... وقوله: {57:20|كمثل غيث أعجب الكفار نباته} قيل: عنى بالكفار الزراع، لأنهم يغطون البذر في التراب ستر الكفار حق الله تعالى بدلالة قوله: {48:29|يعجب الزراع ليغيظ بهم الكفار} ولأن الكافر لا اختصاص له بذلك. وقيل: بل عنى الكفار، وخصهم بكونهم معجبين بالدنيا وزخارفها وراكنين إليها
+en: Ghayth is rain, in "like rain whose plants delight the kuffar". Who are the kuffar here? Some said: the farmers — because they cover (kafara) the seed in the soil as the disbelievers cover the right of Allah; as shown by "it delights the farmers, so that He may enrage the disbelievers by them", and because there is nothing particular to a disbeliever in delighting at crops. Others said: it does mean the disbelievers, singled out because they are the ones delighted by this world and its ornaments, and resting on it.
+Either way the picture is the same: a green that delights, then yellows, then breaks — like the life it is a parable for.
+ar: «الغيث»: المطر في قوله: {57:20|كمثل غيث أعجب الكفار نباته}. قيل: عنى بالكفّار الزُّرّاع، لأنّهم يغطّون البذر في التراب سَتْرَ الكفّار حقّ الله، بدلالة قوله: {48:29|يعجب الزراع ليغيظ بهم الكفار}، ولأنّ الكافر لا اختصاص له بذلك. وقيل: بل عنى الكفّار، وخصّهم بكونهم مُعجَبين بالدنيا وزخارفها وراكنين إليها.
+وعلى القولين فالصورة واحدة: خُضرةٌ تُعجب، ثمّ تصفرّ، ثمّ تصير حطامًا — كالحياة التي ضُربت لها مثلًا.
+link: 18:45 | واضرب لهم مثل الحياة الدنيا كماء أنزلناه من السماء | The same parable in al-Kahf | المثل نفسه في الكهف
+link: 10:24 | إنما مثل الحياة الدنيا كماء أنزلناه من السماء | And in Yunus | ومثله في يونس
+link: 3:185 | وما الحياة الدنيا إلا متاع الغرور | The enjoyment of delusion | متاع الغرور

@@ -1,0 +1,9 @@
+=== 10
+h: "And the foremost, the foremost"
+hAr: {56:10|والسابقون السابقون} — من هم «السابقون»؟
+said: ويستعار السبق لإحراز الفضل والتبريز، وعلى ذلك: {56:10|والسابقون السابقون}، أي: المتقدمون إلى ثواب الله وجنته بالأعمال الصالحة، نحو قوله: {3:114|ويسارعون في الخيرات}، وكذا قوله: {23:61|وهم لها سابقون}
+en: Sabq, getting ahead, is borrowed for winning merit and excelling; and so "the foremost, the foremost": those who go ahead towards Allah's reward and His Garden by good deeds — like "they hasten to good things", and "they are the first to reach them".
+ar: يُستعار «السَّبْق» لإحراز الفضل والتبريز، وعلى ذلك: {56:10|والسابقون السابقون} أي: المتقدّمون إلى ثواب الله وجنّته بالأعمال الصالحة، نحو قوله: {3:114|ويسارعون في الخيرات}، و{23:61|وهم لها سابقون}.
+link: 56:11 | أولئك المقربون | They are the ones brought near | المقرّبون
+link: 57:21 | سابقوا إلى مغفرة من ربكم | Race to forgiveness | المسابقة إلى المغفرة
+link: 9:100 | والسابقون الأولون من المهاجرين والأنصار | The first Emigrants and Helpers | أوّل المهاجرين والأنصار

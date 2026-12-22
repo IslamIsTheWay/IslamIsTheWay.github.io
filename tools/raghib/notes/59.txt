@@ -1,0 +1,21 @@
+=== 9
+h: "They prefer others over themselves, even if they are in need"
+hAr: {59:9|ويؤثرون على أنفسهم ولو كان بهم خصاصة} — ما «الإيثار»؟ وما «الخصاصة»؟
+said: ويستعار الأثر للفضل، والإيثار للتفضل ومنه: آثرته، وقوله تعالى: {59:9|ويؤثرون على أنفسهم} ... الحاجة إلى الشيء: الفقر إليه مع محبته ... وقال: {59:9|حاجة مما أوتوا} ... وعبر عن الفقر الذي لم يسد بالخصاصة، كما عبر عنه بالخلة، قال: {59:9|ويؤثرون على أنفسهم ولو كان بهم خصاصة} ... الشح: بخل مع حرص، وذلك فيما كان عادة. قال تعالى: {4:128|وأحضرت الأنفس الشح}، وقال سبحانه: {59:9|ومن يوق شح نفسه}
+en: Athar, a trace, is borrowed for merit, and ithar for preferring another: "I preferred him (atharhu)". "They prefer others over themselves." Haja, need, is lack of a thing together with love of it: "any need for what they were given". Khasasa names the lack that has not been filled — as khalla does: "they prefer others over themselves, even if they are in need". And shuhh is meanness joined with greed, where it has become a habit: "souls are prone to meanness"; "whoever is saved from the meanness of his own soul".
+So the verse praises a giving that comes out of need: a person gives what he loves while he himself lacks it.
+ar: يُستعار «الأثر» للفضل، و«الإيثار» للتفضّل، ومنه: آثرتُه: {59:9|ويؤثرون على أنفسهم}. و«الحاجة» إلى الشيء: الفقر إليه مع محبّته: {59:9|حاجة مما أوتوا}. وعُبّر عن الفقر الذي لم يُسدّ بـ«الخصاصة»، كما عُبّر عنه بالخَلّة: {59:9|ولو كان بهم خصاصة}. و«الشُّحّ»: بخلٌ مع حرص، وذلك فيما كان عادة: {4:128|وأحضرت الأنفس الشح}، و{59:9|ومن يوق شح نفسه}.
+فالآية تمدح عطاءً يخرج من الحاجة: يعطي المرء ما يحبّه وهو إليه فقير.
+link: 76:8 | ويطعمون الطعام على حبه مسكينا ويتيما وأسيرا | Feeding others out of love for it | الإطعام على حبّه
+link: 3:92 | لن تنالوا البر حتى تنفقوا مما تحبون | Spend from what you love | الإنفاق ممّا تحبّ
+link: 64:16 | ومن يوق شح نفسه فأولئك هم المفلحون | Said in at-Taghabun too | وفي التغابن مثلها
+
+=== 19
+h: "Do not be like those who forgot Allah, so He made them forget themselves"
+hAr: {59:19|ولا تكونوا كالذين نسوا الله فأنساهم أنفسهم}
+said: النسيان: ترك الإنسان ضبط ما استودع، إما لضعف قلبه، وإما عن غفلة، وإما عن قصد حتى ينحذف عن القلب ذكره ... وقوله: {59:19|ولا تكونوا كالذين نسوا الله فأنساهم أنفسهم} فتنبيه أن الإنسان بمعرفته بنفسه يعرف الله، فنسيانه لله هو من نسيانه نفسه
+en: Nisyan, forgetting, is a person's letting go of what was entrusted to him — from a weak heart, or from heedlessness, or on purpose, until its memory is wiped from the heart. "Do not be like those who forgot Allah, so He made them forget themselves" is a reminder that a person comes to know Allah through knowing himself — so his forgetting Allah is part of his forgetting himself.
+ar: «النسيان»: ترك الإنسان ضبط ما استُودع، إمّا لضعف قلبه، وإمّا عن غفلة، وإمّا عن قصدٍ حتى ينحذف عن القلب ذكره. و{59:19|ولا تكونوا كالذين نسوا الله فأنساهم أنفسهم} تنبيهٌ إلى أنّ الإنسان بمعرفته بنفسه يعرف الله، فنسيانه لله هو من نسيانه نفسه.
+link: 59:18 | ولتنظر نفس ما قدمت لغد | Look at what you sent ahead | ما قدّمت لغد
+link: 9:67 | نسوا الله فنسيهم | They forgot Him, so He forgot them | نسوه فنسيهم
+link: 20:126 | كذلك أتتك آياتنا فنسيتها | Signs that were forgotten | آياتٌ نُسيت

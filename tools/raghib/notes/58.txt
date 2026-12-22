@@ -1,0 +1,11 @@
+=== 11
+h: "Make room in gatherings… Allah raises those who believe and those given knowledge by degrees"
+hAr: {58:11|يرفع الله الذين آمنوا منكم والذين أوتوا العلم درجات}
+said: الفسح والفسيح: الواسع من المكان، والتفسح: التوسع، يقال: فسحت مجلسه فتفسح فيه. قال تعالى: {58:11|يا أيها الذين آمنوا إذا قيل لكم تفسحوا في المجالس فافسحوا يفسح الله لكم}، ومنه قيل: فسحت لفلان أن يفعل كذا، كقولك: وسعت له ... النشز: المرتفع من الأرض، ونشز فلان: إذا قصد نشزا، ومنه: نشز فلان عن مقره: نبا، وكل ناب ناشز. قال تعالى: {58:11|وإذا قيل انشزوا فانشزوا} ... وقوله تعالى: {58:11|والذين أوتوا العلم درجات}، فتنبيه منه تعالى على تفاوت منازل العلوم وتفاوت أربابها
+en: Fash is roomy space, and tafassuh is spreading out: "I made room in his sitting place and he spread out in it". "Believers, when you are told to make room in gatherings, make room — Allah will make room for you." From it comes "I gave so-and-so room to do something", like "I made it wide for him". Nashz is raised ground; "nashaza so-and-so" means he made for raised ground, and so "he rose from his place" — anything that springs up is nashiz: "and when you are told to rise, rise". And "those given knowledge, by degrees" is Allah's reminder that the ranks of knowledge differ, and so do the ranks of those who hold it.
+So the verse moves from making room, to rising, to being raised: give way in the gathering, and Allah gives room and raises.
+ar: «الفَسح» و«الفسيح»: الواسع من المكان، و«التفسّح»: التوسّع، يقال: فسحتُ مجلسه فتفسّح فيه: {58:11|يا أيها الذين آمنوا إذا قيل لكم تفسحوا في المجالس فافسحوا يفسح الله لكم}، ومنه قيل: فسحتُ لفلانٍ أن يفعل كذا، كقولك: وسّعت له. و«النَّشَز»: المرتفع من الأرض، ونشز فلانٌ: إذا قصد نشزًا، ومنه: نشز فلانٌ عن مقرّه: نبا، وكلّ نابٍ ناشز: {58:11|وإذا قيل انشزوا فانشزوا}. و{58:11|والذين أوتوا العلم درجات}: تنبيهٌ منه تعالى على تفاوت منازل العلوم وتفاوت أربابها.
+فالآية تنتقل من التفسّح، إلى القيام، إلى الرفعة: من وسّع في المجلس وسّع الله له ورفعه.
+link: 20:114 | وقل رب زدني علما | "My Lord, increase me in knowledge" | الدعاء بزيادة العلم
+link: 39:9 | قل هل يستوي الذين يعلمون والذين لا يعلمون | Those who know and those who do not | العالم والجاهل
+link: 35:28 | إنما يخشى الله من عباده العلماء | Knowledge and fear | العلم والخشية

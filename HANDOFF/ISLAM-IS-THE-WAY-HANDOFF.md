@@ -6311,16 +6311,23 @@ the muhkam/mutashabih discussion under شبه that 42:11 could have used).
 Tool fix in that batch: CITE (the citation pattern) let a "[" inside,
 so an editor's "[" swallowed the text up to the next citation in 4
 places and `show`/`check` could not find it; 11-50 all re-checked at
-0 problems after the fix.
+0 problems after the fix (commit 2f49e6359).
+Then 51:49; 52:48; 53:32, 53:39; 54:17, 54:49; 55:27; 56:10; 57:20;
+58:11; 59:9, 59:19; 60:8. 52:48's صبر passage cites al-Tur 48 but
+prints "فاصبر لحكم ربك", al-Qalam 48's wording, so that quote is tagged
+68:48 and the note says so. Left out on purpose: 56:79 (his reading
+"only one who has purified himself reaches its realities" would sit
+under the verse as if it were the ruling on touching the Mushaf) and,
+in 55:27, the وجه passage ("قيل: ذاته") — only جل is used.
 Skipped on purpose in the 21-30 batch: the hadith ar-Raghib cites without a
 grading ("المؤمن هين لين", "اللهم أغنني بالافتقار إليك", "جاهدوا
 أهواءكم", "كاد الفقر أن يكون كفرا"), and al-Balkhi's view on khalil
 (23:2 waits: the saying in its entry prints "روي: روي:"). 28:56's
 second kind of guidance quotes 32:24's words (the book cites al-Anbiya
 73, whose wording differs), so the quote is tagged 32:24.
-Next: 51-114, a batch at a time; update the "Recently Added" blurb
+Next: 61-114, a batch at a time; update the "Recently Added" blurb
 (build-recent.py + its English AND Arabic in js/i18n.js), which says how
-far the notes reach ("now as far as Surah Qaf").
+far the notes reach ("now as far as Surah Al-Mumtahanah").
 
 
 # PART 32 - Two things a reader asked for, and a check that runs itself
