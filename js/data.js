@@ -1945,6 +1945,8 @@ const HADITHS = [
     titleAr: "كلُّ عملٍ بحسب نيّته",
     strength: "Sahih — Narrated by al-Bukhari",
     // not bare العمل — it is also "my job": «خسرت عملي» opened this hadith
+    explain: "Two sentences, two points. First: every deed is weighed by the intention behind it — the same prayer, gift or job can be worship or showing off, depending on why it is done. Second: each person gets exactly what he aimed at — whoever aimed at Allah has Him; whoever aimed at people's praise or something of this world gets only that. So ordinary acts — eating, sleeping, working — become reward when a good intention goes with them. The intention is what the heart aims at, not what the tongue says.",
+    explainAr: "في الحديث جملتان، لكلٍّ منهما معنى. الأولى: أن كل عملٍ يُوزن بالنية التي وراءه، فالصلاة نفسها، والهدية نفسها، والوظيفة نفسها، قد تكون عبادةً أو رياءً بحسب سببها. والثانية: أن لكل إنسانٍ ما قصده بالضبط: من قصد الله نال رضاه، ومن قصد مدح الناس أو شيئًا من الدنيا فليس له إلا ذلك. ولهذا يصير العمل العادي، كالأكل والنوم والعمل، أجرًا إذا صاحبته نيةٌ صالحة. والنية: ما يقصده القلب، لا ما يقوله اللسان.",
     keys: ["intention","intentions","niyyah","sincerity","sincere","showing off","riya","why i do it","deeds","actions","reward","النية","النيات","نية","الإخلاص","إخلاص","الرياء","الأعمال","العمل الصالح","الأجر"]
   },
   {
@@ -1956,6 +1958,8 @@ const HADITHS = [
     title: "Loving for your brother what you love for yourself",
     titleAr: "أن تحبّ لأخيك ما تحبّ لنفسك",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
+    explain: "“Does not believe” here means his faith is not complete — not that he leaves Islam. The test is practical: wish for others the good you wish for yourself — success, health, guidance — and dislike for them the harm you dislike for yourself. It uproots envy, because you cannot envy someone while wanting his good as you want your own.",
+    explainAr: "ونفي الإيمان هنا معناه أن إيمانه لا يكمل، لا أنه يخرج من الإسلام. والاختبار عمليّ: أن تتمنى لغيرك الخير الذي تتمناه لنفسك، من نجاحٍ وصحةٍ وهداية، وتكره له الشر الذي تكرهه لنفسك. وهذا يقتلع الحسد من القلب، فلا يمكن أن تحسد إنسانًا وأنت تحبّ له ما تحبّ لنفسك.",
     keys: ["brother","brotherhood","love","loving others","wish well","envy","jealousy","selfish","أخي","الأخوة","المحبة","حب","يحب لأخيه","الحسد","الأنانية","jealous","envious","resent","happy for others","حسدت","أحسد","غيرة","أخيك","لأخيك","أخاك","نفسك","لنفسك","أخوك"]
   },
   {
@@ -1967,6 +1971,8 @@ const HADITHS = [
     title: "The best people are those with the best manners",
     titleAr: "مِن خيارِكم أحسنُكم أخلاقًا",
     strength: "Sahih — Narrated by al-Bukhari",
+    explain: "The hadith measures people's worth by their character: among the best of you are those with the best manners. Good character is how you deal with people: a cheerful face, holding back harm, doing good freely, and bearing their mistakes. And it can be learned and trained — it is not only a nature someone is born with.",
+    explainAr: "يقيس الحديث خيرية الناس بأخلاقهم: فمن خيركم أحسنكم خُلُقًا. وحُسن الخلق هو طريقة تعاملك مع الناس: وجهٌ بشوش، وكفّ الأذى عنهم، وبذل المعروف، واحتمال أخطائهم. وهو شيءٌ يُكتسب بالتدريب، لا طبعٌ يولد به الإنسان فقط.",
     keys: ["manners","good manners","character","behaviour","how to behave","akhlaq","best people","politeness","kindness","الأخلاق","حسن الخلق","الخلق","الأدب","المعاملة","السلوك","أحسن الناس"]
   },
   {
@@ -1978,6 +1984,8 @@ const HADITHS = [
     title: "Say something good or stay silent",
     titleAr: "قل خيرًا أو اصمت",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
+    explain: "Before speaking, ask one question: is this good? If it is useful, true and kind, say it. If it is not, or you are not sure, silence is safer. The hadith ties this to faith in the Last Day, because every word is recorded, and its speaker will meet it again on that Day.",
+    explainAr: "قبل أن تتكلم اسأل نفسك سؤالًا واحدًا: هل هذا الكلام خير؟ فإن كان نافعًا صادقًا لطيفًا فقُله، وإن لم يكن خيرًا، أو شككت فيه، فالسكوت أسلم. وربط الحديث ذلك بالإيمان باليوم الآخر، لأن كل كلمةٍ تُكتب، وسيلقاها صاحبها في ذلك اليوم.",
     keys: ["speech","speak","talking","silence","stay silent","keep quiet","words","gossip","say good","watch your words","tongue","الكلام","الصمت","السكوت","اللسان","الغيبة","قل خيرا","حفظ اللسان","أسكت","اسكت","أتكلم","تكلم","لا تتكلم","الصمت خير","أرد أو أسكت"]
   },
   {
@@ -1994,6 +2002,8 @@ const HADITHS = [
     titleAr: "التبسّم في وجه أخيك صدقة",
     strength: "Sahih — Narrated by at-Tirmidhi (outside the two Sahihs); authenticated by al-Albani",
     strengthAr: "صحيح — رواه الترمذي (خارج الصحيحين)، وصحّحه الألباني",
+    explain: "Charity is not only money. A smile costs nothing, yet it brings joy to your brother's heart, and Allah writes it for you as a sadaqah (charity). This opens the door of good to the poor and the rich alike: anyone can give charity every day.",
+    explainAr: "الصدقة ليست مالًا فقط. فالابتسامة لا تكلّف شيئًا، لكنها تُدخل السرور على قلب أخيك، والله يكتبها لك صدقة. وبهذا يتّسع باب الخير للفقير والغني معًا: كل واحدٍ يستطيع أن يتصدّق كل يوم.",
     keys: ["smile","smiling","charity","sadaqah","kindness","cheerful","good deed","easy good deeds","face","الابتسامة","ابتسم","التبسم","صدقة","الصدقة","المعروف","البشاشة","اللطف"]
   },
   {
@@ -2026,6 +2036,8 @@ const HADITHS = [
     title: "Wanting good for your neighbour",
     titleAr: "أن تحبّ لجارك ما تحبّ لنفسك",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
+    explain: "This is the same teaching as loving for your brother what you love for yourself, in a narration of Sahih Muslim that names the neighbour. The neighbour is singled out because you see him every day: his successes and his troubles are in front of your eyes, so this is where the test between envy and goodwill is hardest.",
+    explainAr: "هذا هو التعليم نفسه في حبّ الخير لأخيك كما تحبه لنفسك، في روايةٍ لمسلمٍ ذُكر فيها الجار. وخُصّ الجار لأنه من تراه كل يوم: نجاحه ومشاكله أمام عينيك، فهنا يكون الامتحان بين الحسد وحبّ الخير أصعب.",
     keys: ["neighbour","neighbor","neighbours","neighbors","next door","love for your neighbour","الجار","الجيران","جاري","حق الجار","جيراني","بيت الجيران"]
   },
   {
@@ -2041,6 +2053,8 @@ const HADITHS = [
     title: "Small, consistent deeds are the most beloved to Allah",
     titleAr: "أحبُّ الأعمال إلى الله أدومها وإن قلّ",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
+    explain: "Allah loves the deed that lasts, even if it is small: two rak'ahs every night, a page of Quran a day, a little charity every week. A small deed kept up keeps the heart connected to Allah every day, while a big burst of zeal that soon stops leaves nothing behind. Choose an amount you can keep for years, not days.",
+    explainAr: "أحبّ العمل إلى الله ما يدوم وإن كان قليلًا: ركعتان كل ليلة، أو صفحةٌ من القرآن كل يوم، أو صدقةٌ صغيرة كل أسبوع. فالعمل القليل الدائم يُبقي القلب متصلًا بالله كل يوم، أما الحماس الكبير الذي ينقطع سريعًا فلا يبقى منه شيء. فاختر مقدارًا تستطيع أن تستمر عليه سنوات، لا أيامًا.",
     keys: ["consistency","consistent","regular","little and often","small deeds","habit","routine","keep going","daily","beloved deeds","give up","المداومة","الاستمرار","أحب الأعمال","الدوام","ولو قل","الاستقامة","عادة","القليل","العمل القليل","الدائم","المستمر","أدومه","أفضل العمل أدومه","انقطعت"]
   },
   {
@@ -2059,6 +2073,8 @@ const HADITHS = [
     title: "Feeding people, and greeting those you do not know",
     titleAr: "إطعام الطعام، وإلقاء السلام على من لا تعرف",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
+    explain: "Two simple deeds that bind people together: feeding — the hungry, the guest, the neighbour — and greeting with salam everyone you meet, not only those you know. Greeting strangers breaks the habit of keeping kindness for friends, and makes peace a habit between all people. “Tuqri' as-salam” means to say “as-salamu 'alaykum”.",
+    explainAr: "عملان بسيطان يجمعان الناس: إطعام الطعام، للجائع والضيف والجار، وإلقاء السلام على كل من تلقاه، لا على من تعرفه فقط. والسلام على من لا تعرف يكسر عادة قصر اللطف على الأصدقاء، ويجعل السلام عادةً بين الناس كلهم. و«تقرأ السلام» معناها: تقول السلام عليكم.",
     keys: ["food","feed","feeding","feed people","share food","sharing","generosity","generous","hospitality","guests","greeting","salam","say salam","strangers",
            "الطعام","إطعام الطعام","أطعم","المشاركة","الكرم","الضيافة","الضيف","السلام","إفشاء السلام","من لا تعرف"]
   },
@@ -2071,6 +2087,8 @@ const HADITHS = [
     title: "Seeking knowledge is a duty on every Muslim",
     titleAr: "طلب العلم فريضةٌ على كلّ مسلم",
     strength: "Sahih — Narrated by Ibn Majah; authenticated by as-Suyuti and al-Albani",
+    explain: "The knowledge meant here, as the scholars explain, is what every Muslim needs for his own religion: what to believe, how to pray and fast, and how to deal honestly in his work. That much is a duty on each person. Going deeper and specialising is a duty on the community as a whole: it is enough that some learn it on behalf of everyone.",
+    explainAr: "العلم المقصود هنا، كما شرحه العلماء، هو ما يحتاجه كل مسلمٍ في دينه: ماذا يعتقد، وكيف يصلي ويصوم، وكيف يتعامل بأمانةٍ في عمله. فهذا القدر فرضٌ على كل واحد. أما التوسّع والتخصّص في العلم ففرضٌ على مجموع الأمة، يكفي أن يتعلّمه بعضهم عن الجميع.",
     keys: ["knowledge","seek knowledge","learn","learning","study","student","school","obligation","duty","education","ilm","العلم","طلب العلم","التعلم","الدراسة","فريضة","طالب علم","التعليم","studying","obligatory","compulsory","must learn","التعلم واجب","أتعلم","أدرس"]
   },
   {
@@ -2095,6 +2113,8 @@ const HADITHS = [
     title: "Guard your tongue and chastity, and earn Paradise",
     titleAr: "احفظ لسانك وفرجك تُضمَن لك الجنة",
     strength: "Sahih — Narrated by al-Bukhari",
+    explain: "“What is between his jaws” is the tongue; “what is between his legs” is chastity. These two are named because most sins pass through them: lies, backbiting and cursing through the tongue, and forbidden desire through the other. Whoever truly guards both has a promise of Paradise from the Prophet ﷺ himself.",
+    explainAr: "المقصود بما بين لحييه: اللسان، واللَّحيان: عظما الفكّ؛ والمقصود بما بين رجليه: الفَرج، أي العِفّة. وخُصّ هذان لأن أكثر الذنوب تمرّ منهما: الكذب والغيبة واللعن من اللسان، والشهوة الحرام من الآخر. فمن حفظهما حقًّا فله وعدٌ بالجنة من النبي ﷺ نفسه.",
     keys: ["tongue","guard your tongue","speech","chastity","private parts","zina","desire","temptation","paradise","jannah","self control","اللسان","حفظ اللسان","الفرج","العفة","الزنا","الشهوة","الجنة","ضبط النفس","لساني","أتكلم كثيرا","شهوتي"]
   },
   {
@@ -2106,6 +2126,8 @@ const HADITHS = [
     title: "The best people are those who benefit others most",
     titleAr: "خير الناس أنفعهم للناس",
     strength: "Strong — Narrated by at-Tabarani; graded Strong by al-Albani",
+    explain: "Here a person is measured by what others gain from him: knowledge he teaches, help he gives, a problem he solves, harm he keeps away from them. The benefit may be big or small; what matters is that your presence makes people's lives better.",
+    explainAr: "هنا يُقاس الإنسان بما ينتفع به الناس منه: علمٌ يعلّمه، أو عونٌ يقدّمه، أو مشكلةٌ يحلّها، أو أذى يمنعه عنهم. والنفع قد يكون كبيرًا أو صغيرًا، والمهمّ أن يجعل وجودك حياة الناس أفضل.",
     keys: ["benefit others","help","helping","useful","service","best people","volunteer","community","giving","نفع الناس","أنفع","خدمة الناس","المساعدة","خير الناس","الخير"]
   },
   {
@@ -2130,6 +2152,8 @@ const HADITHS = [
     title: "Allah looks at your heart and deeds, not your looks or wealth",
     titleAr: "الله ينظر إلى القلوب والأعمال، لا إلى الصور والأموال",
     strength: "Sahih — Narrated by Muslim",
+    explain: "People judge by looks and money; Allah does not. He looks at the heart — its sincerity, its fear of Him, its intention — and at the deeds that come from it. So a poor or plain-looking person whose heart and deeds are sound is greater with Allah than a rich, handsome one who has neither.",
+    explainAr: "الناس يحكمون بالشكل والمال، والله لا يحكم بهما. إنما ينظر إلى القلب، بإخلاصه وخوفه منه ونيته، وإلى الأعمال التي تخرج منه. فالفقير أو البسيط الشكل إذا صلح قلبه وعمله أعظم عند الله من غنيٍّ جميلٍ ليس عنده ذلك.",
     keys: ["heart","hearts","appearance","looks","beauty","wealth","money","rich","poor","judging people","showing off","sincerity","insecure","القلب","القلوب","المظهر","الشكل","الصور","المال","الغنى","الفقر","الإخلاص","قلبي","شكلي","مالي","أقارن نفسي"]
   },
   {
@@ -2141,6 +2165,8 @@ const HADITHS = [
     title: "Make matters easy, do not make them hard",
     titleAr: "يسّروا ولا تعسّروا",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
+    explain: "A rule for anyone who teaches, calls to Islam or leads others: make the religion easy for people, as it truly is, and do not make it heavier than Allah made it. Begin with hope and good news, not with threats, so people come closer instead of running away. This is not changing the rulings; it is presenting them gently.",
+    explainAr: "قاعدةٌ لكل من يعلّم أو يدعو إلى الإسلام أو يقود غيره: يسّروا الدين على الناس كما هو في حقيقته، ولا تجعلوه أثقل مما جعله الله. وابدؤوا بالبشارة والأمل لا بالتخويف، ليقترب الناس بدل أن ينفروا، أي يبتعدوا. وليس هذا تغييرًا للأحكام، بل عرضٌ لها برفق.",
     keys: ["easy","ease","make it easy","hard","difficult","strict","harsh","gentle","good news","put people off","teaching","dawah","التيسير","يسروا","السهولة","التشديد","العسر","الرفق","التبشير","التنفير"]
   },
   {
@@ -2152,6 +2178,8 @@ const HADITHS = [
     title: "Seeking knowledge is a path to Paradise",
     titleAr: "طلب العلم طريقٌ إلى الجنة",
     strength: "Sahih — Narrated by Muslim",
+    explain: "“Treads a path” covers every effort for beneficial knowledge: travelling to a teacher, attending a lesson, reading — even looking for an answer on a page like this one. The reward is of the same kind as the deed: you took a path to knowledge, so Allah makes easy for you a path to Paradise.",
+    explainAr: "سلوك الطريق هنا يشمل كل جهدٍ في طلب العلم النافع: السفر إلى معلّم، أو حضور درس، أو القراءة، بل حتى البحث عن جوابٍ في صفحةٍ كهذه. والجزاء من جنس العمل: سلكتَ طريقًا إلى العلم، فيسهّل الله لك طريقًا إلى الجنة.",
     keys: ["knowledge","seek knowledge","learn","learning","study","student","path to paradise","paradise","reward of learning","ilm","العلم","طلب العلم","التعلم","طريق الجنة","الجنة","الدراسة","طالب علم"]
   },
   {
@@ -2168,6 +2196,8 @@ const HADITHS = [
     titleAr: "ليس المؤمن بالطعّان ولا اللعّان ولا الفاحش ولا البذيء",
     strength: "Sahih — Narrated by at-Tirmidhi (outside the two Sahihs); authenticated by al-Albani",
     strengthAr: "صحيح — رواه الترمذي (خارج الصحيحين)، وصحّحه الألباني",
+    explain: "Four kinds of speech that are never a believer's habit: aṭ-ṭa''ān, who attacks people's honour and lineage; al-la''ān, who curses a lot; al-fāḥish, who says or does what is obscene; and al-badhī', the foul-mouthed and rude. The forms of these words describe someone who does it often: a slip can be forgiven, but it must never become your character.",
+    explainAr: "أربعة أنواعٍ من الكلام لا تكون عادةً للمؤمن: الطَّعّان، وهو الذي يطعن في أعراض الناس وأنسابهم؛ واللَّعّان، الذي يكثر اللعن؛ والفاحش، الذي يقول القبيح أو يفعله؛ والبذيء، سيّئ اللسان الوقح. وصيغة هذه الكلمات تعني من يكثر من ذلك: فالزلّة تُغفر، لكن لا يصحّ أن تصير طبعًا لك.",
     keys: ["slander","curse","cursing","swearing","obscene","bad language","rude","insult","speech","tongue","abuse","الطعن","اللعن","السب","الشتم","الفحش","الكلام البذيء","اللسان","الإساءة"]
   },
   {
@@ -2192,6 +2222,8 @@ const HADITHS = [
     title: "Show mercy to those on earth and you will be shown mercy",
     titleAr: "ارحموا مَن في الأرض يرحمكم مَن في السماء",
     strength: "Sahih — Narrated by Abu Dawud and at-Tirmidhi; authenticated by al-Albani",
+    explain: "The reward is of the same kind as the deed: show mercy to everyone on earth — people, the weak, even animals — and the One above the heavens, Allah, shows mercy to you. Mercy here is real action: helping, forgiving, being gentle — not only feeling sorry.",
+    explainAr: "الجزاء من جنس العمل: ارحم كل من في الأرض، من الناس والضعفاء وحتى الحيوانات، يرحمك من في السماء، وهو الله سبحانه. والرحمة هنا فعلٌ حقيقي: مساعدةٌ وعفوٌ ورفق، لا مجرد شعورٍ بالشفقة.",
     keys: ["mercy","merciful","compassion","kindness","harsh","animals","children","show mercy","gentle","الرحمة","ارحموا","الرحماء","الشفقة","اللين","القسوة","الرفق","الحيوان","الحيوانات","الأطفال","أطفالي"]
   },
   {
@@ -2203,6 +2235,8 @@ const HADITHS = [
     title: "Relieving a fellow believer's hardship",
     titleAr: "تفريج كربة المؤمن",
     strength: "Sahih — Narrated by Muslim",
+    explain: "Naffasa means to relieve, to let someone breathe again; a kurbah is a distress that grips a person. Relieve a believer of one distress of this world — a debt, an illness, a worry — and Allah relieves you of one of the distresses of the Day of Resurrection, which are far greater. A generous trade: small help in this world for a great reward on the hardest day.",
+    explainAr: "«نفّس» معناها: فرّج وخفّف حتى يتنفّس صاحبه، و«الكُربة»: الشدّة التي تضيّق على الإنسان. ففرّج عن مؤمنٍ شدّةً من شدائد الدنيا، كدَينٍ أو مرضٍ أو همّ، يفرّج الله عنك شدّةً من شدائد يوم القيامة، وهي أعظم بكثير. فهي تجارةٌ رابحة: عونٌ صغيرٌ في الدنيا، بأجرٍ عظيمٍ في أصعب يوم.",
     keys: ["help","helping","hardship","difficulty","trouble","relieve","support","someone in need","favour","day of judgement","reward","debt","الكربة","تفريج الكرب","المساعدة","العون","الشدة","الضيق","قضاء الحوائج","أساعد","محتاج","مكروب","في ضيق"]
   },
   {
@@ -2214,6 +2248,8 @@ const HADITHS = [
     title: "Allah does not show mercy to those who show no mercy",
     titleAr: "لا يرحم الله من لا يرحم الناس",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
+    explain: "This is the other side of “show mercy and you will be shown mercy”: whoever is harsh with people — his family, his workers, the weak — closes on himself the door of Allah's mercy. Everyone needs Allah's mercy, and the way to it runs through being merciful to people.",
+    explainAr: "هذا هو الوجه الآخر لقوله ﷺ: ارحموا تُرحموا. فمن قسا على الناس، من أهله وعمّاله والضعفاء، أغلق على نفسه باب رحمة الله. وكلنا نحتاج إلى رحمة الله، والطريق إليها يمرّ برحمة الناس.",
     keys: ["mercy","no mercy","harsh","cruel","hard hearted","kindness","people","الرحمة","لا يرحم","القسوة","قسوة القلب","الرفق","الشفقة"]
   },
   {
@@ -2225,6 +2261,8 @@ const HADITHS = [
     title: "The best of you learns the Quran and teaches it",
     titleAr: "خيركم من تعلّم القرآن وعلّمه",
     strength: "Sahih — Narrated by al-Bukhari",
+    explain: "Learning the Quran covers reading it correctly, memorising it, understanding its meanings and living by it; teaching it covers passing on any of that — even one verse to a child. The best people combine the two: they take from the Quran and give it to others, so its benefit keeps spreading.",
+    explainAr: "تعلّم القرآن يشمل قراءته قراءةً صحيحة، وحفظه، وفهم معانيه، والعمل به؛ وتعليمه يشمل نقل أيّ شيءٍ من ذلك لغيرك، ولو آيةً واحدةً لطفل. وأفضل الناس من جمع الأمرين: يأخذ من القرآن ويعطيه لغيره، فيستمر نفعه وينتشر.",
     keys: ["quran","learn quran","teach quran","memorise","memorize","hifz","recitation","recite","teacher","student","القرآن","تعلم القرآن","تعليم القرآن","حفظ القرآن","التلاوة","المعلم","أحفظ القرآن","أتعلم القرآن","حفظي","المصحف"]
   },
   {
@@ -2249,6 +2287,8 @@ const HADITHS = [
     title: "You will be questioned about your life, knowledge, wealth and body",
     titleAr: "ستُسأل عن عمرك وعلمك ومالك وجسمك",
     strength: "Sahih — Narrated by at-Tirmidhi; graded Sahih by at-Tirmidhi and al-Albani",
+    explain: "On the Day of Judgment no one moves from his place until he answers four questions: your life — on what did you spend it; your knowledge — what did you do with it; your money — where did it come from and where did it go (money alone has two questions); and your body — in what did you wear it out. Every day of your life is an answer being written now to these questions.",
+    explainAr: "يوم القيامة لا يتحرك أحدٌ من مكانه حتى يُسأل أربعة أسئلة: عمرك فيمَ أفنيته، أي فيمَ قضيته؛ وعلمك ماذا عملت به؛ ومالك من أين كسبته وفيمَ أنفقته، فللمال وحده سؤالان؛ وجسمك فيمَ أبليته، أي فيمَ استهلكته وأتعبته. وكل يومٍ من حياتك جوابٌ يُكتب الآن لهذه الأسئلة.",
     keys: ["accountability","questioned","day of judgement","judgement day","life","time","knowledge","wealth","money","body","health","how you spent it","الحساب","يوم القيامة","السؤال","العمر","الوقت","العلم","المال","الجسد","عمري","وقتي","مالي","سأسأل","محاسبة النفس"]
   },
   {
@@ -2289,6 +2329,8 @@ const HADITHS = [
     title: "Do not become angry",
     titleAr: "لا تغضب",
     strength: "Sahih — Narrated by al-Bukhari",
+    explain: "The man asked for advice again and again, and got the same answer every time — which shows how much harm comes from anger: wounding words, broken homes, regret. “Do not become angry” means: stay away from what provokes it, and when it comes, do not act on it — keep silent, sit down, and seek refuge in Allah from Satan.",
+    explainAr: "طلب الرجل النصيحة مرةً بعد مرة، فكان الجواب نفسه في كل مرة، وهذا يبيّن كم من الشرّ يخرج من الغضب: كلامٌ جارح، وبيوتٌ تتفرّق، وندم. ومعنى «لا تغضب»: ابتعد عن أسباب الغضب، وإذا جاءك فلا تفعل ما يدفعك إليه: اسكت، واجلس، واستعذ بالله من الشيطان.",
     keys: ["anger","angry","temper","rage","lose my temper","control anger","calm","self control","advice","shouting","الغضب","لا تغضب","العصبية","الانفعال","ضبط النفس","الحلم","الهدوء","غضبي","أغضب","تغضب","عصبي","انفعالي","أنفعل","سريع الغضب"]
   },
   {
@@ -2300,6 +2342,8 @@ const HADITHS = [
     title: "Modesty brings nothing but good",
     titleAr: "الحياء لا يأتي إلا بخير",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
+    explain: "Ḥayā' (modesty) is the feeling that holds you back from what is shameful, out of shame before Allah and before people. Because it stops an ugly deed before it happens, nothing but good comes from it. Shyness that stops you from saying what is true or from learning your religion is not this ḥayā' — it is weakness.",
+    explainAr: "الحياء: شعورٌ يمنعك من القبيح، استحياءً من الله ومن الناس. ولأنه يوقف الفعل القبيح قبل أن يقع، فلا يأتي منه إلا الخير. أما الخجل الذي يمنعك من قول الحق أو تعلّم دينك فليس هو هذا الحياء، بل هو ضعف.",
     keys: ["modesty","shy","shyness","haya","shame","decency","bashful","embarrassed","الحياء","الحياء خير","الخجل","الاحتشام","العفة","الأدب","أستحي","خجول","حيائي"]
   },
   {
@@ -2311,6 +2355,8 @@ const HADITHS = [
     title: "Men imitating women, and women imitating men",
     titleAr: "تشبّه الرجال بالنساء والنساء بالرجال",
     strength: "Sahih — Narrated by al-Bukhari",
+    explain: "A curse is a prayer that someone be kept far from Allah's mercy, and it is only for a grave sin. It falls here on those who deliberately take on what belongs to the other sex — in dress, adornment, or way of speaking and walking. It does not cover someone born with a softer voice or manner who does not seek it: the scholars say the blame is on the one who chooses and puts it on, and the one who has it by nature should gently work on what he can change. Islam wants men to be men and women to be women, each honoured in their own nature.",
+    explainAr: "اللعن: الدعاء بالطرد من رحمة الله، ولا يكون إلا على ذنبٍ كبير. وهو هنا لمن يتعمّد أن يأخذ ما يختصّ به الجنس الآخر: في اللباس، أو الزينة، أو طريقة الكلام والمشي. ولا يشمل من خُلق بصوتٍ أو حركاتٍ فيها لينٌ وهو لا يقصد ذلك: فقد قال العلماء إن الذمّ على من يختار ذلك ويتكلّفه، وعلى صاحب الطبع أن يعالج برفقٍ ما يقدر على تغييره. فالإسلام يريد أن يكون الرجل رجلًا والمرأة امرأة، وكلٌّ مكرَّمٌ في فطرته.",
     keys: ["imitate","imitating","imitation","resemble","men wearing women","woman clothes","women's clothes","man wearing","dress like","clothing","clothes","dress","attire","garment","cross dress","تشبه","المتشبهين","لبس","ملابس","ثياب","زي","رجل يلبس","تشبه بالنساء"]
   },
   {
@@ -2322,6 +2368,8 @@ const HADITHS = [
     title: "Your mother, then your mother, then your mother, then your father",
     titleAr: "أمّك ثم أمّك ثم أمّك ثم أبوك",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
+    explain: "Three times “your mother”, then once “your father”: the scholars explain that the mother has three shares of your good company for three hardships she carried alone — pregnancy, giving birth and nursing. Ṣaḥābah here means companionship and treatment: a kind word, time, care and service. Both parents are owed this; the mother first.",
+    explainAr: "ثلاث مراتٍ «أمك» ثم مرةً «أبوك»: وقد شرح العلماء أن للأم ثلاثة أنصبةٍ من حسن الصحبة لثلاث مشاقّ انفردت بها: الحمل، والولادة، والرضاع. و«الصَّحابة» هنا معناها: المرافقة وحسن المعاملة، من كلمةٍ طيبةٍ ووقتٍ ورعايةٍ وخدمة. وكلا الوالدين له هذا الحق، والأم أولًا.",
     keys: ["mother","father","parents","parent","family","mom","dad","dutiful","obey parents","أم","الأم","أمي","امي","أمك","الوالدة","أب","الأب","أبي","والدين","الوالدين","بر الوالدين","بر الأم","عقوق","أهل"]
   },
   {
@@ -2339,6 +2387,8 @@ const HADITHS = [
        "I lost my job and cannot pay the rent" matched this hadith and told a
        worried person that whoever cheats us is not one of us. They are phrases
        now, so they need the actual sense of cheating to be present. */
+    explain: "Ghishsh (cheating) is hiding a fault in order to deceive: a defect in goods, a false review, cheating in an exam, a hidden fee. In another narration in Sahih Muslim, the Prophet ﷺ said the like when he put his hand into a heap of food in the market and found it wet underneath, with the dry grain on top. “Not one of us” means not on our way and our guidance — a severe warning, not a small matter.",
+    explainAr: "«الغِشّ»: إخفاء العيب لخداع الناس، كعيبٍ في سلعة، أو تقييمٍ كاذب، أو غشٍّ في امتحان، أو رسومٍ مخفيّة. وفي روايةٍ أخرى عند مسلم قال النبي ﷺ مثل ذلك لما أدخل يده في كومة طعامٍ في السوق فوجد أسفلها مبلولًا والجافّ فوقه. ومعنى «فليس منا»: ليس على طريقتنا وهدينا، وهو تحذيرٌ شديد لا أمرٌ صغير.",
     keys: ["cheat","cheating","fraud","deceive","scam","business","trade","sell","selling","buy","customer","cheat at work","cheating at work","cheat in exam","cheating in exam","copy in exam","غش","خداع","تدليس","تجارة","بيع","غش في العمل","الغش في الامتحان","نصب"]
   },
   {
@@ -2350,6 +2400,8 @@ const HADITHS = [
     title: "Cutting off relatives and family ties",
     titleAr: "قطيعة الرحم",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
+    explain: "Raḥim here means relatives — the family ties of blood. Cutting them means abandoning relatives: no visits, no greeting, no help when they need it, especially because of a quarrel. The scholars explain that such a person does not enter Paradise with the first who enter it, unless Allah pardons him — and whoever holds it to be allowed is in greater danger. The cure is easy: a call, a visit, a message.",
+    explainAr: "«الرَّحِم» هنا: الأقارب الذين تجمعك بهم قرابة النسب. وقطعها: هجر الأقارب، فلا زيارة ولا سلام ولا عون عند الحاجة، خاصةً بسبب خصومة. وقد شرح العلماء أن القاطع لا يدخل الجنة مع أول من يدخلها، إلا أن يعفو الله عنه، ومن استحلّ ذلك فأمره أخطر. والعلاج سهل: اتصالٌ، أو زيارة، أو رسالة.",
     keys: ["family","relative","relatives","kinship","brother","sister","uncle","aunt","cousin","cut off","not speaking","estranged","quarrel","قطيعة","رحم","صلة الرحم","أقارب","أخي","أختي","خصام","هجر"]
   },
   {
@@ -2361,6 +2413,8 @@ const HADITHS = [
     title: "Treating your wife and family well",
     titleAr: "الإحسان إلى الزوجة والأهل",
     strength: "Sahih — Narrated by at-Tirmidhi; authenticated by al-Albani",
+    explain: "Many people are kind outside and harsh at home. The Prophet ﷺ made the home the real test: the best of you is the best to his wife, children and family — and he made himself the example: he helped with the work of the house, joked with his family and was patient with them.",
+    explainAr: "كثيرٌ من الناس لطفاء خارج البيت قساةٌ داخله. فجعل النبي ﷺ البيت هو الامتحان الحقيقي: خيركم أحسنكم معاملةً لزوجته وأولاده وأهله، وجعل نفسه القدوة: فقد كان يساعد في عمل البيت، ويمازح أهله، ويصبر عليهم.",
     keys: ["wife","husband","marriage","married","spouse","family","home","argue with wife","divorce","زوجة","زوج","زواج","أهلي","بيت","طلاق","خلاف"]
   },
   {
@@ -2372,6 +2426,8 @@ const HADITHS = [
     title: "Not harming people with your tongue or hand",
     titleAr: "المسلم من سلم المسلمون من لسانه ويده",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
+    explain: "This defines the true Muslim by what people experience from him: from his tongue — no insults, lies or backbiting — and from his hand — no hitting, stealing or cheating. The tongue comes first because its harm is easier and spreads further — today even through a phone. And harming non-Muslims is not allowed either: wronging anyone is forbidden.",
+    explainAr: "يعرّف الحديث المسلم الحقيقي بما يلقاه الناس منه: من لسانه، فلا شتم ولا كذب ولا غيبة؛ ومن يده، فلا ضرب ولا سرقة ولا غش. وقُدّم اللسان لأن أذاه أسهل وأوسع انتشارًا، واليوم حتى عن طريق الهاتف. ولا يحلّ أذى غير المسلمين أيضًا، فظلم أيّ أحدٍ حرام.",
     keys: ["harm","hurt","hit","fight","fighting","bully","abuse","insult","violence","shout","swear","لسان","أذى","ضرب","شتم","سب","عنف","إيذاء","خصام"]
   },
   {
@@ -2383,6 +2439,8 @@ const HADITHS = [
     title: "Alcohol, drugs and every intoxicant",
     titleAr: "الخمر والمخدّرات وكلّ مُسكِر",
     strength: "Sahih — Narrated by Muslim",
+    explain: "Khamr is not only wine: the hadith defines it by what it does — anything that intoxicates, that covers and takes away the mind, is khamr, whatever its name or form: a drink, a pill or a powder. And every khamr is forbidden; another hadith says: “Whatever intoxicates in a large amount, a small amount of it is forbidden.”",
+    explainAr: "الخمر ليست هي النبيذ وحده: فقد عرّفها الحديث بأثرها، فكل ما يُسكر، أي يغطّي العقل ويُذهبه، فهو خمر، مهما كان اسمه أو شكله: شرابًا أو حبوبًا أو مسحوقًا. وكل خمرٍ حرام، وفي حديثٍ آخر: «ما أسكر كثيره فقليله حرام».",
     keys: ["alcohol","drink","drinking","drunk","wine","beer","drug","drugs","weed","smoking","intoxicant","addiction","خمر","مسكر","شرب","مخدرات","إدمان","تدخين"]
   },
   {
@@ -2394,6 +2452,8 @@ const HADITHS = [
     title: "Wronging or oppressing another person",
     titleAr: "الظلم ظلماتٌ يوم القيامة",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
+    explain: "Ẓulm (wrongdoing) is taking what is not your right, or keeping from someone what is his right — money, honour, wages, even a word. On the Day of Resurrection it becomes darkness upon darkness for the wrongdoer, at the time when the believers walk in their light. Every right taken here will be paid back there.",
+    explainAr: "الظلم: أن تأخذ ما ليس من حقك، أو تمنع غيرك حقّه، من مالٍ أو عرضٍ أو أجرٍ أو حتى كلمة. ويوم القيامة يكون الظلم ظلماتٍ على صاحبه، في الوقت الذي يمشي فيه المؤمنون في نورهم. وكل حقٍّ أُخذ هنا سيُردّ هناك.",
     keys: ["oppress","oppression","wrong someone","unfair","injustice","abuse","tyrant","took my right","ظلم","اعتداء","حق","جور","استبداد"]
   },
   {
@@ -2405,6 +2465,8 @@ const HADITHS = [
     title: "How to treat your neighbour",
     titleAr: "كيف تعامل جارك",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
+    explain: "Honouring the neighbour is more than not harming him: greet him, help him, give him some of your food, visit him when he is ill, bear small annoyances, and keep his secrets. The hadith makes it a sign of faith in Allah and the Last Day: the first to feel a believer's goodness are the people nearest to his door.",
+    explainAr: "إكرام الجار أكثر من مجرد عدم أذاه: أن تسلّم عليه، وتعينه، وتهديه من طعامك، وتعوده إذا مرض، وتصبر على الإزعاج الصغير منه، وتحفظ سرّه. وجعل الحديث ذلك علامةً على الإيمان بالله واليوم الآخر: فأول من يشعر بخير المؤمن أقرب الناس إلى بابه.",
     keys: ["neighbour","neighbor","neighbours","next door","building","jar","جار","جيران","سكن","بيت الجيران"]
   },
   {
@@ -2416,6 +2478,8 @@ const HADITHS = [
     title: "Covering someone's fault instead of exposing it",
     titleAr: "ستر عيب المسلم بدل فضحه",
     strength: "Sahih — Narrated by Muslim",
+    explain: "Satr (covering) means not exposing a Muslim's slip or hidden fault — not spreading it, not posting it — while advising him in private. Allah's reward is of the same kind: He covers you in this world and the next. This is for someone who stumbled into a sin and hides it, not for someone who openly harms people: that harm must be stopped.",
+    explainAr: "«السَّتر»: ألا تفضح زلّة مسلمٍ أو عيبه الخفيّ، فلا تنشره ولا تكتبه على الإنترنت، مع نصحه سرًّا. وجزاء الله من جنس العمل: يسترك في الدنيا والآخرة. وهذا لمن تعثّر في ذنبٍ وأخفاه، لا لمن يؤذي الناس علنًا، فهذا يجب أن يُمنع أذاه.",
     keys: ["expose","exposing","secret","scandal","shame someone","spread","reveal","conceal","cover fault","ستر","فضح","سر","عيب","نشر","تشهير"]
   },
   {
@@ -2440,6 +2504,8 @@ const HADITHS = [
     title: "No harming, and no answering harm with harm",
     titleAr: "لا ضرر ولا ضرار",
     strength: "Strong — Narrated by Ibn Majah and Malik; authenticated by al-Albani",
+    explain: "Ḍarar is harming someone in the first place; ḍirār is answering harm with greater harm, or harming on purpose. Both are ruled out. This short hadith became one of the great rules of Islamic law: whatever causes harm — in trade, building, marriage or neighbourliness — is not allowed, and harm must be removed.",
+    explainAr: "«الضَّرَر»: أن تؤذي غيرك ابتداءً، و«الضِّرار»: أن تردّ الأذى بأذى أكبر منه، أو تتعمّد الإضرار. وكلاهما ممنوع. وصار هذا الحديث القصير من القواعد الكبرى في الفقه الإسلامي: كل ما يسبّب الضرر، في البيع أو البناء أو الزواج أو الجوار، لا يجوز، والضرر يجب أن يُزال.",
     keys: ["revenge","payback","harm","damage","retaliate","get back at","dispute","ضرر","انتقام","إضرار","خصومة","ثأر"]
   },
   {
@@ -2451,6 +2517,8 @@ const HADITHS = [
     title: "Advising others sincerely, not exposing them",
     titleAr: "النصيحة الصادقة، لا الفضيحة",
     strength: "Sahih — Narrated by Muslim",
+    explain: "Naṣīḥah is not only giving an opinion: it means sincerity — wanting the real good of the other. In the full hadith the Companions asked: to whom? He said: to Allah, to His Book, to His Messenger, to the leaders of the Muslims and to their common people. Sincerity to people means advising them truthfully, gently and in private — not exposing them.",
+    explainAr: "«النصيحة» ليست مجرد إبداء رأي: معناها الإخلاص، أي أن تريد الخير الحقيقي للآخر. وفي الحديث كاملًا سأل الصحابة: لمن؟ فقال: لله، ولكتابه، ولرسوله، ولأئمة المسلمين، وعامّتهم. والنصيحة للناس أن تنصحهم بصدقٍ ورفقٍ وفي السرّ، لا أن تفضحهم.",
     keys: ["advice","advise","counsel","correct someone","friend doing wrong","help friend","نصيحة","نصح","إرشاد","توجيه","صديق"]
   },
   {
@@ -2463,6 +2531,8 @@ const HADITHS = [
     titleAr: "الدَّين وقضاؤه",
     strength: "Strong — Narrated by at-Tirmidhi; graded Strong by al-Albani",
     // not bare دين — it is also الدِّين: «ما هو الدين» (what is the religion) opened this
+    explain: "Mu'allaqah means held back, suspended: the soul of a believer who dies owing money is held back from its good standing until the debt is paid for him. This shows how serious debt is — the Prophet ﷺ said: “Every sin of the martyr is forgiven, except debt.” Pay what you owe, write your debts in your will, and if a relative dies in debt, paying it for him is among the greatest things you can do for him.",
+    explainAr: "«مُعلَّقة» معناها: محبوسةٌ موقوفة، فنفس المؤمن الذي يموت وعليه دَينٌ محبوسةٌ عن مقامها الحسن حتى يُقضى عنه. وهذا يبيّن خطورة الدَّين، حتى قال النبي ﷺ: «يُغفر للشهيد كلُّ ذنبٍ إلا الدَّين». فأدِّ ما عليك، واكتب ديونك في وصيتك، وإن مات قريبٌ لك وعليه دَين فقضاؤه عنه من أعظم ما تقدّمه له.",
     keys: ["debt","owe","owed","borrow","borrowed","loan","money i owe","repay","pay back","ديون","عندي دين","علي دين","الدين علي","مديون","قضاء الدين","اقتراض","سداد","استدانة"]
   },
   {

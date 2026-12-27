@@ -1651,7 +1651,10 @@ def life_guide_sections_and_arabic(ctx):
     pg.evaluate("() => {" + AUDIO_STUB + "}")
     pg.add_init_script(AUDIO_STUB)
     check(pg.evaluate("() => !!document.querySelector('header a[href=\"life.html\"]')"), "the menu does not lead to the guide")
-    check(pg.evaluate("() => !!document.querySelector('a.card[href=\"life.html\"]')"), "the home page has no card for the guide")
+    # Since 28 Dec 2026 the home page's 41 boxes are 8 doors (<details>); the
+    # guide is a link inside the Quran door, its count in the link's words.
+    HOME_LIFE = "a.card[href=\\\"life.html\\\"], .door-links a[href=\\\"life.html\\\"]"
+    check(pg.evaluate("() => !!document.querySelector('" + HOME_LIFE + "')"), "the home page has no card or door link for the guide")
     # ...and its own section, first under the verses (the owner asked for it
     # on 27 November 2026: "very crucial and important")
     check(pg.evaluate("() => { const s = document.querySelector('#live-quran'); return !!s && "
@@ -1659,9 +1662,10 @@ def life_guide_sections_and_arabic(ctx):
                       "s.previousElementSibling && s.previousElementSibling.id === 'resume'; }"),
           "the home page has no 'Live by the Quran' section right under the verses")
     # the number of areas the home card promises (check-counts.sh keeps it true)
-    areas = int(pg.evaluate("() => (document.querySelector('a.card[href=\"life.html\"] p').textContent"
+    areas = int(pg.evaluate("() => (document.querySelector('" + HOME_LIFE + "').textContent"
                             ".match(/across (\\d+) areas/) || [0, 0])[1]"))
-    pg.click("a.card[href='life.html']")
+    pg.evaluate("() => { const a = document.querySelector('" + HOME_LIFE + "'); const d = a.closest('details'); if (d) d.open = true; a.scrollIntoView(); }")
+    pg.click("a.card[href='life.html'], .door-links a[href='life.html']")
     pg.wait_for_load_state("networkidle")
     pg.wait_for_timeout(400)
     tiles = pg.evaluate("() => [...document.querySelectorAll('a.lq-tile')].map(a => "
