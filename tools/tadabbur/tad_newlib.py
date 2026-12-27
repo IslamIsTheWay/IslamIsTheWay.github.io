@@ -42,7 +42,10 @@ ONES = {1: "إحدى", 2: "اثنتان", 3: "ثلاث", 4: "أربع", 5: "خم
 TENS = {2: "عشرون", 3: "ثلاثون", 4: "أربعون", 5: "خمسون", 6: "ستّون", 7: "سبعون", 8: "ثمانون", 9: "تسعون"}
 TEENS = {10: "عشر", 11: "إحدى عشرة", 12: "اثنتا عشرة", 13: "ثلاث عشرة", 14: "أربع عشرة", 15: "خمس عشرة",
          16: "ستّ عشرة", 17: "سبع عشرة", 18: "ثماني عشرة", 19: "تسع عشرة"}
-HUND = {5: "خمسمئة", 6: "ستّمئة", 7: "سبعمئة", 8: "ثمانمئة", 9: "تسعمئة"}
+HUND = {5: "خمسمئة", 6: "ستّمئة", 7: "سبعمئة", 8: "ثمانمئة", 9: "تسعمئة",
+        # past 1000 (set 53, 28 December 2026): 1002 = ألف وآيتان
+        10: "ألف", 11: "ألف ومئة", 12: "ألف ومئتان", 13: "ألف وثلاثمئة",
+        14: "ألف وأربعمئة", 15: "ألف وخمسمئة"}
 
 
 def ar_count(n):
@@ -63,6 +66,11 @@ def ar_count(n):
 def ar_phrase(n):
     """The number with its noun, as Arabic agrees it: 600 آية, 601 وآية,
     602 وآيتان, 603-610 + آيات (plural), 611 and up + آية (singular)."""
+    if n >= 1000:
+        # paritycheck reads 1002 in words only with اثن…, which the dual
+        # آيتان does not have; from a thousand on the number is written in
+        # digits, like الـ٦٠٤ beside it (set 53, 28 December 2026).
+        return str(n).translate(str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")) + " آية"
     h, r = divmod(n, 100)
     base = HUND[h]
     if r == 0:
@@ -92,7 +100,10 @@ def set_home_count():
     n = count_verses()
     idx = os.path.join(REPO, "index.html"); i18 = os.path.join(REPO, "js", "i18n.js")
     a = io.open(idx, encoding="utf-8").read(); b = io.open(i18, encoding="utf-8").read()
-    old = int(re.search(r"Madani Mushaf, and (\d+) verses", a).group(1))
+    # The new home page (28 December 2026) dropped the English sentence from
+    # index.html; the number lives in its stats card, and the sentence stays
+    # in js/i18n.js.
+    old = int(re.search(r'\{ n: (\d+), fixed: true,\s+en: "verses explained in depth"', a).group(1))
     if old == n:
         print("home count already", n); return
     a = a.replace("Madani Mushaf, and %d verses" % old, "Madani Mushaf, and %d verses" % n)

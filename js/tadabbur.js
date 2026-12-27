@@ -3288,6 +3288,33 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:237), read with At-Talaq (65:2)",
         refAr: "سورة البقرة، الآية ٢٣٧، مع سورة الطلاق ٢",
         strength: "quran"
+      },
+      {
+        n: 228,
+        ar: "وَٱلۡمُطَلَّقَٰتُ يَتَرَبَّصۡنَ بِأَنفُسِهِنَّ ثَلَٰثَةَ قُرُوٓءٖۚ وَلَا يَحِلُّ لَهُنَّ أَن يَكۡتُمۡنَ مَا خَلَقَ ٱللَّهُ فِيٓ أَرۡحَامِهِنَّ إِن كُنَّ يُؤۡمِنَّ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ وَبُعُولَتُهُنَّ أَحَقُّ بِرَدِّهِنَّ فِي ذَٰلِكَ إِنۡ أَرَادُوٓاْ إِصۡلَٰحٗاۚ وَلَهُنَّ مِثۡلُ ٱلَّذِي عَلَيۡهِنَّ بِٱلۡمَعۡرُوفِۚ وَلِلرِّجَالِ عَلَيۡهِنَّ دَرَجَةٞۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+        why: "Divorced women wait for three periods, and it is not lawful for them to hide what Allah has created in their wombs. Their husbands have more right to take them back in that time if they want reconciliation. Wives have rights like the rights over them, according to what is fair, and men have a degree above them.\n\nThe verse sets a waiting time before a divorce becomes final, and gives the husband the right to take his wife back within it — but only 'if they want reconciliation', not to harm her.\n\nThen, in one line, it states rights on both sides: the wife is owed what is owed by her, by what is known to be fair. The 'degree' is explained in An-Nisa: men are in charge of women by what Allah has given and by what they spend (4:34). The next verse sets the limit: divorce is twice; then keep her fairly or let her go with kindness (2:229).",
+        whyAr: "﴿وَٱلۡمُطَلَّقَٰتُ يَتَرَبَّصۡنَ بِأَنفُسِهِنَّ ثَلَٰثَةَ قُرُوٓءٖۚ وَلَا يَحِلُّ لَهُنَّ أَن يَكۡتُمۡنَ مَا خَلَقَ ٱللَّهُ فِيٓ أَرۡحَامِهِنَّ إِن كُنَّ يُؤۡمِنَّ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ وَبُعُولَتُهُنَّ أَحَقُّ بِرَدِّهِنَّ فِي ذَٰلِكَ إِنۡ أَرَادُوٓاْ إِصۡلَٰحٗاۚ وَلَهُنَّ مِثۡلُ ٱلَّذِي عَلَيۡهِنَّ بِٱلۡمَعۡرُوفِۚ وَلِلرِّجَالِ عَلَيۡهِنَّ دَرَجَةٞۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ﴾.\n\nفالآيةُ تجعل للطلاق مدّةَ انتظارٍ قبل أن يصير نهائيًّا، وتعطي الزوجَ حقَّ إرجاع زوجته فيها. لكنّ ذلك مشروطٌ بقوله ﴿إِنۡ أَرَادُوٓاْ إِصۡلَٰحٗاۚ﴾، لا بقصد الإضرار بها.\n\nثم تذكر في سطرٍ واحد الحقوقَ من الجهتين: ﴿وَلَهُنَّ مِثۡلُ ٱلَّذِي عَلَيۡهِنَّ بِٱلۡمَعۡرُوفِۚ﴾. والدرجةُ تفسّرها سورةُ النساء: ﴿ٱلرِّجَالُ قَوَّٰمُونَ عَلَى ٱلنِّسَآءِ بِمَا فَضَّلَ ٱللَّهُ بَعۡضَهُمۡ عَلَىٰ بَعۡضٖ وَبِمَآ أَنفَقُواْ مِنۡ أَمۡوَٰلِهِمۡۚ﴾. والآيةُ التالية تضع الحدّ: ﴿ٱلطَّلَٰقُ مَرَّتَانِۖ فَإِمۡسَاكُۢ بِمَعۡرُوفٍ أَوۡ تَسۡرِيحُۢ بِإِحۡسَٰنٖۗ﴾.",
+        plain: "The verse sets a waiting time before a divorce becomes final, and lets the husband take his wife back within it only if both want reconciliation, not to harm her. In one line it states rights on both sides: the wife is owed what is owed by her, by what is fair. The 'degree' is explained in An-Nisa: men are in charge, by what Allah has given and what they spend (4:34). The next verse sets the limit: divorce is twice; then keep her fairly or let her go kindly (2:229).",
+        plainAr: "تجعل الآيةُ للطلاق مدّةَ انتظارٍ قبل أن يصير نهائيًّا، وتعطي الزوجَ حقَّ إرجاع زوجته فيها بشرط أن يريد الصلح، لا الإضرارَ بها. وتذكر في سطرٍ واحد الحقوقَ من الجهتين: للزوجة حقوقٌ تساوي ما عليها من واجبات، بالعدل المعروف. والدرجةُ تفسّرها سورةُ النساء (النساء ٣٤): قيامُ الرجل على البيت بما أعطاه الله وبما ينفق. والآيةُ التالية تضع الحدّ (البقرة ٢٢٩): الطلاقُ مرّتان، ثم إبقاءٌ بالمعروف أو فراقٌ بإحسان.",
+        links: [
+          {
+            ref: "Surah An-Nisa (4:34)",
+            ar: "ٱلرِّجَالُ قَوَّٰمُونَ عَلَى ٱلنِّسَآءِ بِمَا فَضَّلَ ٱللَّهُ بَعۡضَهُمۡ عَلَىٰ بَعۡضٖ وَبِمَآ أَنفَقُواْ مِنۡ أَمۡوَٰلِهِمۡۚ فَٱلصَّٰلِحَٰتُ قَٰنِتَٰتٌ حَٰفِظَٰتٞ لِّلۡغَيۡبِ بِمَا حَفِظَ ٱللَّهُۚ وَٱلَّٰتِي تَخَافُونَ نُشُوزَهُنَّ فَعِظُوهُنَّ وَٱهۡجُرُوهُنَّ فِي ٱلۡمَضَاجِعِ وَٱضۡرِبُوهُنَّۖ فَإِنۡ أَطَعۡنَكُمۡ فَلَا تَبۡغُواْ عَلَيۡهِنَّ سَبِيلًاۗ إِنَّ ٱللَّهَ كَانَ عَلِيّٗا كَبِيرٗا",
+            en: "Men are in charge of women by [right of] what Allah has given one over the other and what they spend [for maintenance] from their wealth. So righteous women are devoutly obedient, guarding in [the husband's] absence what Allah would have them guard. But those [wives] from whom you fear arrogance - [first] advise them; [then if they persist], forsake them in bed; and [finally], strike them. But if they obey you [once more], seek no means against them. Indeed, Allah is ever Exalted and Grand.",
+            how: "The 'degree' explained: men are in charge of women, by what Allah has given one over the other and by what they spend of their wealth.",
+            howAr: "والدرجةُ مفسَّرة: ﴿ٱلرِّجَالُ قَوَّٰمُونَ عَلَى ٱلنِّسَآءِ بِمَا فَضَّلَ ٱللَّهُ بَعۡضَهُمۡ عَلَىٰ بَعۡضٖ وَبِمَآ أَنفَقُواْ مِنۡ أَمۡوَٰلِهِمۡۚ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:229)",
+            ar: "ٱلطَّلَٰقُ مَرَّتَانِۖ فَإِمۡسَاكُۢ بِمَعۡرُوفٍ أَوۡ تَسۡرِيحُۢ بِإِحۡسَٰنٖۗ وَلَا يَحِلُّ لَكُمۡ أَن تَأۡخُذُواْ مِمَّآ ءَاتَيۡتُمُوهُنَّ شَيۡـًٔا إِلَّآ أَن يَخَافَآ أَلَّا يُقِيمَا حُدُودَ ٱللَّهِۖ فَإِنۡ خِفۡتُمۡ أَلَّا يُقِيمَا حُدُودَ ٱللَّهِ فَلَا جُنَاحَ عَلَيۡهِمَا فِيمَا ٱفۡتَدَتۡ بِهِۦۗ تِلۡكَ حُدُودُ ٱللَّهِ فَلَا تَعۡتَدُوهَاۚ وَمَن يَتَعَدَّ حُدُودَ ٱللَّهِ فَأُوْلَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+            en: "Divorce is twice. Then, either keep [her] in an acceptable manner or release [her] with good treatment. And it is not lawful for you to take anything of what you have given them unless both fear that they will not be able to keep [within] the limits of Allah. But if you fear that they will not keep [within] the limits of Allah, then there is no blame upon either of them concerning that by which she ransoms herself. These are the limits of Allah, so do not transgress them. And whoever transgresses the limits of Allah - it is those who are the wrongdoers.",
+            how: "The next verse sets the limit: divorce is twice; then keep her fairly or let her go with kindness.",
+            howAr: "والآيةُ التالية تضع الحدّ: ﴿ٱلطَّلَٰقُ مَرَّتَانِۖ فَإِمۡسَاكُۢ بِمَعۡرُوفٍ أَوۡ تَسۡرِيحُۢ بِإِحۡسَٰنٖۗ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:228), read with 2:229 and 4:34",
+        refAr: "سورة البقرة، الآية ٢٢٨، مع الآية ٢٢٩ وسورة النساء ٣٤",
+        strength: "quran"
       }
     ]
   },
@@ -9123,6 +9150,33 @@ const TADABBUR = {
         ref: "Surah An-Nisa (4:75), read with 4:76; Ibn Abbas and his mother: Sahih al-Bukhari 1357",
         refAr: "سورة النساء، الآية ٧٥، مع الآية ٧٦؛ وابنُ عبّاس وأمّه: صحيح البخاري ١٣٥٧",
         strength: "hadith"
+      },
+      {
+        n: 50,
+        ar: "ٱنظُرۡ كَيۡفَ يَفۡتَرُونَ عَلَى ٱللَّهِ ٱلۡكَذِبَۖ وَكَفَىٰ بِهِۦٓ إِثۡمٗا مُّبِينًا",
+        why: "Look how they invent lies about Allah; and that is enough as a plain sin.\n\nIt follows the verse about those who declare themselves pure, when it is Allah who purifies whom He wills (4:49). Claiming that Allah favours you, with no word from Him, is a lie told about Allah.\n\nThe Quran gives an example of such a claim and its answer: the Jews and the Christians said, we are the sons of Allah and His beloved; say: then why does He punish you for your sins? (5:18).",
+        whyAr: "﴿ٱنظُرۡ كَيۡفَ يَفۡتَرُونَ عَلَى ٱللَّهِ ٱلۡكَذِبَۖ وَكَفَىٰ بِهِۦٓ إِثۡمٗا مُّبِينًا﴾.\n\nوتأتي بعد الآية عمّن يمدحون أنفسهم بالطهارة، والتزكيةُ لله وحده: ﴿أَلَمۡ تَرَ إِلَى ٱلَّذِينَ يُزَكُّونَ أَنفُسَهُمۚ بَلِ ٱللَّهُ يُزَكِّي مَن يَشَآءُ﴾. فأن تدّعي أنّ الله يفضّلك، بلا كلمةٍ منه، افتراءٌ في حقّ الله.\n\nوالقرآنُ يذكر مثالًا لهذه الدعوى وجوابها: ﴿وَقَالَتِ ٱلۡيَهُودُ وَٱلنَّصَٰرَىٰ نَحۡنُ أَبۡنَٰٓؤُاْ ٱللَّهِ وَأَحِبَّٰٓؤُهُۥۚ قُلۡ فَلِمَ يُعَذِّبُكُم بِذُنُوبِكُمۖ﴾.",
+        plain: "It follows the verse about those who declare themselves pure, when it is Allah who purifies whom He wills (4:49). Claiming that Allah favours you, with no word from Him, is a lie told about Allah. The Quran gives an example of such a claim and its answer: some said they were Allah's sons and beloved; then why does He punish you for your sins? (5:18).",
+        plainAr: "تأتي بعد الآية عن الذين يمدحون أنفسهم بالطهارة (النساء ٤٩)، والله هو الذي يطهّر من يشاء. فأن تدّعي أنّ الله يفضّلك، بلا كلمةٍ منه، افتراءٌ في حقّ الله. والقرآنُ يذكر مثالًا لهذه الدعوى وجوابها (المائدة ١٨): قال قومٌ إنّهم أبناءُ الله وأحبّاؤه، فجاء الجواب: لماذا يعذّبكم إذن على ذنوبكم؟",
+        links: [
+          {
+            ref: "Surah An-Nisa (4:49)",
+            ar: "أَلَمۡ تَرَ إِلَى ٱلَّذِينَ يُزَكُّونَ أَنفُسَهُمۚ بَلِ ٱللَّهُ يُزَكِّي مَن يَشَآءُ وَلَا يُظۡلَمُونَ فَتِيلًا",
+            en: "Have you not seen those who claim themselves to be pure? Rather, Allah purifies whom He wills, and injustice is not done to them, [even] as much as a thread [inside a date seed].",
+            how: "The verse before: those who declare themselves pure — rather, Allah purifies whom He wills.",
+            howAr: "والآيةُ التي قبلها: ﴿أَلَمۡ تَرَ إِلَى ٱلَّذِينَ يُزَكُّونَ أَنفُسَهُمۚ بَلِ ٱللَّهُ يُزَكِّي مَن يَشَآءُ﴾."
+          },
+          {
+            ref: "Surah Al-Ma'idah (5:18)",
+            ar: "وَقَالَتِ ٱلۡيَهُودُ وَٱلنَّصَٰرَىٰ نَحۡنُ أَبۡنَٰٓؤُاْ ٱللَّهِ وَأَحِبَّٰٓؤُهُۥۚ قُلۡ فَلِمَ يُعَذِّبُكُم بِذُنُوبِكُمۖ بَلۡ أَنتُم بَشَرٞ مِّمَّنۡ خَلَقَۚ يَغۡفِرُ لِمَن يَشَآءُ وَيُعَذِّبُ مَن يَشَآءُۚ وَلِلَّهِ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَمَا بَيۡنَهُمَاۖ وَإِلَيۡهِ ٱلۡمَصِيرُ",
+            en: "But the Jews and the Christians say, \"We are the children of Allah and His beloved.\" Say, \"Then why does He punish you for your sins?\" Rather, you are human beings from among those He has created. He forgives whom He wills, and He punishes whom He wills. And to Allah belongs the dominion of the heavens and the earth and whatever is between them, and to Him is the [final] destination.",
+            how: "An example of the claim and its answer: we are the sons of Allah and His beloved — then why does He punish you for your sins?",
+            howAr: "ومثالُ الدعوى وجوابها: ﴿وَقَالَتِ ٱلۡيَهُودُ وَٱلنَّصَٰرَىٰ نَحۡنُ أَبۡنَٰٓؤُاْ ٱللَّهِ وَأَحِبَّٰٓؤُهُۥۚ قُلۡ فَلِمَ يُعَذِّبُكُم بِذُنُوبِكُمۖ﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:50), read with 4:49 and 5:18",
+        refAr: "سورة النساء، الآية ٥٠، مع الآية ٤٩ وسورة المائدة ١٨",
+        strength: "quran"
       }
     ]
   },
@@ -9594,6 +9648,60 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Ma'idah (5:29), read with 5:28 and 5:30",
         refAr: "سورة المائدة، الآية ٢٩، مع الآيتين ٢٨ و٣٠",
+        strength: "quran"
+      },
+      {
+        n: 69,
+        ar: "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَٱلَّذِينَ هَادُواْ وَٱلصَّٰبِـُٔونَ وَٱلنَّصَٰرَىٰ مَنۡ ءَامَنَ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِ وَعَمِلَ صَٰلِحٗا فَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+        why: "Those who believe, and the Jews, the Sabians and the Christians — whoever believes in Allah and the Last Day and does good, no fear will be on them, nor will they grieve.\n\nIt repeats the condition of Al-Baqarah (2:62): the promise is not to a name but to whoever, of each group, believes in Allah and the Last Day and does good.\n\nIn Al-Ma'idah it comes straight after this: say, O People of the Book, you stand on nothing until you uphold the Torah, the Gospel and what has been sent down to you from your Lord (5:68). The belonging alone counts for nothing; what counts is faith and deeds.",
+        whyAr: "﴿إِنَّ ٱلَّذِينَ ءَامَنُواْ وَٱلَّذِينَ هَادُواْ وَٱلصَّٰبِـُٔونَ وَٱلنَّصَٰرَىٰ مَنۡ ءَامَنَ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِ وَعَمِلَ صَٰلِحٗا فَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ﴾.\n\nوهي تكرّر شرطَ سورة البقرة: ﴿إِنَّ ٱلَّذِينَ ءَامَنُواْ وَٱلَّذِينَ هَادُواْ وَٱلنَّصَٰرَىٰ وَٱلصَّٰبِـِٔينَ مَنۡ ءَامَنَ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِ وَعَمِلَ صَٰلِحٗا فَلَهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ﴾. فالوعدُ ليس لاسمٍ، بل لمن صدّق من كلّ فريقٍ بالله وبيوم القيامة، وأحسن العمل.\n\nوفي المائدة تأتي بعد هذه الآية مباشرة: ﴿قُلۡ يَٰٓأَهۡلَ ٱلۡكِتَٰبِ لَسۡتُمۡ عَلَىٰ شَيۡءٍ حَتَّىٰ تُقِيمُواْ ٱلتَّوۡرَىٰةَ وَٱلۡإِنجِيلَ وَمَآ أُنزِلَ إِلَيۡكُم مِّن رَّبِّكُمۡۗ﴾. فالانتسابُ وحده لا يكفي، والذي يُحسب هو الإيمانُ والعمل.",
+        plain: "It repeats the condition of Al-Baqarah (2:62): the promise is not to a name but to whoever, of each group, believes in Allah and the Last Day and does good. In Al-Ma'idah it comes straight after this: O People of the Book, you stand on nothing until you uphold the Torah, the Gospel and what has been sent down to you from your Lord (5:68). Belonging alone counts for nothing; what counts is faith and deeds.",
+        plainAr: "تكرّر شرطَ سورة البقرة (البقرة ٦٢): فالوعدُ ليس لاسمٍ، بل لمن صدّق من كلّ فريقٍ بالله وبيوم القيامة، وأحسن العمل. وفي المائدة تأتي بعد آيةٍ تقول لأهل الكتاب (المائدة ٦٨): دينُكم لا وزن له ما لم تعملوا بالتوراة والإنجيل وبما جاءكم من ربّكم. فالانتسابُ وحده لا يكفي، والذي يُحسب هو الإيمانُ والعمل.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:62)",
+            ar: "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَٱلَّذِينَ هَادُواْ وَٱلنَّصَٰرَىٰ وَٱلصَّٰبِـِٔينَ مَنۡ ءَامَنَ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِ وَعَمِلَ صَٰلِحٗا فَلَهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+            en: "Indeed, those who believed and those who were Jews or Christians or Sabeans [before Prophet Muhammad] - those [among them] who believed in Allah and the Last Day and did righteousness - will have their reward with their Lord, and no fear will there be concerning them, nor will they grieve.",
+            how: "The same condition in Al-Baqarah: whoever believes in Allah and the Last Day and does good.",
+            howAr: "والشرطُ نفسه في البقرة: ﴿مَنۡ ءَامَنَ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِ وَعَمِلَ صَٰلِحٗا﴾."
+          },
+          {
+            ref: "Surah Al-Ma'idah (5:68)",
+            ar: "قُلۡ يَٰٓأَهۡلَ ٱلۡكِتَٰبِ لَسۡتُمۡ عَلَىٰ شَيۡءٍ حَتَّىٰ تُقِيمُواْ ٱلتَّوۡرَىٰةَ وَٱلۡإِنجِيلَ وَمَآ أُنزِلَ إِلَيۡكُم مِّن رَّبِّكُمۡۗ وَلَيَزِيدَنَّ كَثِيرٗا مِّنۡهُم مَّآ أُنزِلَ إِلَيۡكَ مِن رَّبِّكَ طُغۡيَٰنٗا وَكُفۡرٗاۖ فَلَا تَأۡسَ عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ",
+            en: "Say, \"O People of the Scripture, you are [standing] on nothing until you uphold [the law of] the Torah, the Gospel, and what has been revealed to you from your Lord.\" And that which has been revealed to you from your Lord will surely increase many of them in transgression and disbelief. So do not grieve over the disbelieving people.",
+            how: "The verse before it: you stand on nothing until you uphold the Torah, the Gospel and what has been sent down to you.",
+            howAr: "والآيةُ التي قبلها: ﴿قُلۡ يَٰٓأَهۡلَ ٱلۡكِتَٰبِ لَسۡتُمۡ عَلَىٰ شَيۡءٍ حَتَّىٰ تُقِيمُواْ ٱلتَّوۡرَىٰةَ وَٱلۡإِنجِيلَ﴾."
+          }
+        ],
+        ref: "Surah Al-Ma'idah (5:69), read with 5:68 and 2:62",
+        refAr: "سورة المائدة، الآية ٦٩، مع الآية ٦٨ وسورة البقرة ٦٢",
+        strength: "quran"
+      },
+      {
+        n: 77,
+        ar: "قُلۡ يَٰٓأَهۡلَ ٱلۡكِتَٰبِ لَا تَغۡلُواْ فِي دِينِكُمۡ غَيۡرَ ٱلۡحَقِّ وَلَا تَتَّبِعُوٓاْ أَهۡوَآءَ قَوۡمٖ قَدۡ ضَلُّواْ مِن قَبۡلُ وَأَضَلُّواْ كَثِيرٗا وَضَلُّواْ عَن سَوَآءِ ٱلسَّبِيلِ",
+        why: "Say: O People of the Book, do not go to extremes in your religion beyond the truth, and do not follow the desires of a people who went astray before, led many astray, and strayed from the level path.\n\nThe same command, 'do not go to extremes in your religion', is given in An-Nisa, where it is explained: the Messiah, Jesus son of Mary, was a messenger of Allah and His word (4:171).\n\nTwo verses earlier Al-Ma'idah gives the measure that ends the excess: the Messiah son of Mary was only a messenger, messengers passed away before him, his mother was truthful, and both of them used to eat food (5:75). Going beyond that is the extreme the verse forbids.",
+        whyAr: "﴿قُلۡ يَٰٓأَهۡلَ ٱلۡكِتَٰبِ لَا تَغۡلُواْ فِي دِينِكُمۡ غَيۡرَ ٱلۡحَقِّ وَلَا تَتَّبِعُوٓاْ أَهۡوَآءَ قَوۡمٖ قَدۡ ضَلُّواْ مِن قَبۡلُ وَأَضَلُّواْ كَثِيرٗا وَضَلُّواْ عَن سَوَآءِ ٱلسَّبِيلِ﴾.\n\nوالأمرُ نفسه في سورة النساء، وهناك يُفسَّر: ﴿يَٰٓأَهۡلَ ٱلۡكِتَٰبِ لَا تَغۡلُواْ فِي دِينِكُمۡ وَلَا تَقُولُواْ عَلَى ٱللَّهِ إِلَّا ٱلۡحَقَّۚ إِنَّمَا ٱلۡمَسِيحُ عِيسَى ٱبۡنُ مَرۡيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ﴾.\n\nوقبل آيتين تذكر المائدةُ الميزانَ الذي يُنهي الغلوّ: ﴿مَّا ٱلۡمَسِيحُ ٱبۡنُ مَرۡيَمَ إِلَّا رَسُولٞ قَدۡ خَلَتۡ مِن قَبۡلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٞۖ كَانَا يَأۡكُلَانِ ٱلطَّعَامَۗ﴾. وتجاوزُ ذلك هو الغلوُّ الذي تنهى عنه الآية.",
+        plain: "The same command, 'do not go to extremes in your religion', is given in An-Nisa, where it is explained: the Messiah, Jesus son of Mary, was a messenger of Allah and His word (4:171). Two verses earlier Al-Ma'idah gives the measure that ends the excess: he was only a messenger like those before him, his mother was truthful, and both of them used to eat food (5:75). Going beyond that is the extreme the verse forbids.",
+        plainAr: "الأمرُ نفسه في سورة النساء، وهناك يُفسَّر (النساء ١٧١): عيسى عليه السلام رسولٌ من رسل الله، وكلمةٌ منه. وقبل آيتين تذكر المائدةُ الميزانَ الذي يُنهي الغلوّ (المائدة ٧٥): هو رسولٌ كمن سبقه من الرسل، وأمُّه صادقة، وكانا يأكلان الطعام كسائر البشر. وتجاوزُ ذلك هو الغلوُّ الذي تنهى عنه الآية.",
+        links: [
+          {
+            ref: "Surah An-Nisa (4:171)",
+            ar: "يَٰٓأَهۡلَ ٱلۡكِتَٰبِ لَا تَغۡلُواْ فِي دِينِكُمۡ وَلَا تَقُولُواْ عَلَى ٱللَّهِ إِلَّا ٱلۡحَقَّۚ إِنَّمَا ٱلۡمَسِيحُ عِيسَى ٱبۡنُ مَرۡيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلۡقَىٰهَآ إِلَىٰ مَرۡيَمَ وَرُوحٞ مِّنۡهُۖ فَـَٔامِنُواْ بِٱللَّهِ وَرُسُلِهِۦۖ وَلَا تَقُولُواْ ثَلَٰثَةٌۚ ٱنتَهُواْ خَيۡرٗا لَّكُمۡۚ إِنَّمَا ٱللَّهُ إِلَٰهٞ وَٰحِدٞۖ سُبۡحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٞۘ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ وَكَفَىٰ بِٱللَّهِ وَكِيلٗا",
+            en: "O People of the Scripture, do not commit excess in your religion or say about Allah except the truth. The Messiah, Jesus, the son of Mary, was but a messenger of Allah and His word which He directed to Mary and a soul [created at a command] from Him. So believe in Allah and His messengers. And do not say, \"Three\"; desist - it is better for you. Indeed, Allah is but one God. Exalted is He above having a son. To Him belongs whatever is in the heavens and whatever is on the earth. And sufficient is Allah as Disposer of affairs.",
+            how: "The same command in An-Nisa, with its explanation: the Messiah, Jesus son of Mary, was a messenger of Allah.",
+            howAr: "والأمرُ نفسه في النساء مع تفسيره: ﴿لَا تَغۡلُواْ فِي دِينِكُمۡ وَلَا تَقُولُواْ عَلَى ٱللَّهِ إِلَّا ٱلۡحَقَّۚ إِنَّمَا ٱلۡمَسِيحُ عِيسَى ٱبۡنُ مَرۡيَمَ رَسُولُ ٱللَّهِ﴾."
+          },
+          {
+            ref: "Surah Al-Ma'idah (5:75)",
+            ar: "مَّا ٱلۡمَسِيحُ ٱبۡنُ مَرۡيَمَ إِلَّا رَسُولٞ قَدۡ خَلَتۡ مِن قَبۡلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٞۖ كَانَا يَأۡكُلَانِ ٱلطَّعَامَۗ ٱنظُرۡ كَيۡفَ نُبَيِّنُ لَهُمُ ٱلۡأٓيَٰتِ ثُمَّ ٱنظُرۡ أَنَّىٰ يُؤۡفَكُونَ",
+            en: "The Messiah, son of Mary, was not but a messenger; [other] messengers have passed on before him. And his mother was a supporter of truth. They both used to eat food. Look how We make clear to them the signs; then look how they are deluded.",
+            how: "The measure two verses earlier: the Messiah son of Mary was only a messenger, and he and his mother used to eat food.",
+            howAr: "والميزانُ قبل آيتين: ﴿مَّا ٱلۡمَسِيحُ ٱبۡنُ مَرۡيَمَ إِلَّا رَسُولٞ قَدۡ خَلَتۡ مِن قَبۡلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٞۖ كَانَا يَأۡكُلَانِ ٱلطَّعَامَۗ﴾."
+          }
+        ],
+        ref: "Surah Al-Ma'idah (5:77), read with 5:75 and 4:171",
+        refAr: "سورة المائدة، الآية ٧٧، مع الآية ٧٥ وسورة النساء ١٧١",
         strength: "quran"
       }
     ]
@@ -11789,6 +11897,33 @@ const TADABBUR = {
         ref: "Surah Al-Anfal (8:20), read with 8:21 and 8:24",
         refAr: "سورة الأنفال، الآية ٢٠، مع الآيتين ٢١ و٢٤",
         strength: "quran"
+      },
+      {
+        n: 74,
+        ar: "وَٱلَّذِينَ ءَامَنُواْ وَهَاجَرُواْ وَجَٰهَدُواْ فِي سَبِيلِ ٱللَّهِ وَٱلَّذِينَ ءَاوَواْ وَّنَصَرُوٓاْ أُوْلَٰٓئِكَ هُمُ ٱلۡمُؤۡمِنُونَ حَقّٗاۚ لَّهُم مَّغۡفِرَةٞ وَرِزۡقٞ كَرِيمٞ",
+        why: "Those who believed, emigrated and strove in the way of Allah, and those who gave shelter and help — they are the believers in truth. For them is forgiveness and a noble provision.\n\nAl-Anfal gives the title 'the believers in truth' twice. At its opening it goes to those whose hearts tremble at the mention of Allah, who pray and who spend (8:2-4). At its close it goes to those who left their homes for Allah and those who took them in.\n\nBoth verses end with the same promise of forgiveness and a noble provision. Faith is named in the heart at the start of the surah, and in what it costs at the end.",
+        whyAr: "﴿وَٱلَّذِينَ ءَامَنُواْ وَهَاجَرُواْ وَجَٰهَدُواْ فِي سَبِيلِ ٱللَّهِ وَٱلَّذِينَ ءَاوَواْ وَّنَصَرُوٓاْ أُوْلَٰٓئِكَ هُمُ ٱلۡمُؤۡمِنُونَ حَقّٗاۚ لَّهُم مَّغۡفِرَةٞ وَرِزۡقٞ كَرِيمٞ﴾.\n\nفسورةُ الأنفال تعطي وصفَ ﴿ٱلۡمُؤۡمِنُونَ حَقّٗاۚ﴾ مرّتين. في أوّلها تعطيه للذين تخشع قلوبُهم عند ذكر الله، ويصلّون وينفقون: ﴿أُوْلَٰٓئِكَ هُمُ ٱلۡمُؤۡمِنُونَ حَقّٗاۚ لَّهُمۡ دَرَجَٰتٌ عِندَ رَبِّهِمۡ وَمَغۡفِرَةٞ وَرِزۡقٞ كَرِيمٞ﴾. وفي آخرها تعطيه للذين تركوا ديارهم لله، وللذين آووهم.\n\nوالآيتان تنتهيان بالوعد نفسه بالمغفرة والرزق الكريم. فالإيمانُ يوصف في أوّل السورة بما في القلب، وفي آخرها بما يكلّف صاحبه.",
+        plain: "Al-Anfal gives the title 'the believers in truth' twice. At its opening it goes to those whose hearts tremble at the mention of Allah, who pray and who spend (8:2-4). At its close it goes to those who left their homes for Allah and those who took them in. Both verses end with the same promise of forgiveness and a noble provision: faith named in the heart at the start, and in what it costs at the end.",
+        plainAr: "تعطي سورةُ الأنفال وصفَ المؤمنين حقًّا مرّتين. في أوّلها تعطيه للذين تخشع قلوبُهم عند ذكر الله، ويصلّون وينفقون (الأنفال ٢–٤). وفي آخرها تعطيه للذين تركوا ديارهم لله، وللذين آووهم. والآيتان تنتهيان بالوعد نفسه بالمغفرة والرزق الكريم. فالإيمانُ يوصف في أوّل السورة بما في القلب، وفي آخرها بما يكلّف صاحبه.",
+        links: [
+          {
+            ref: "Surah Al-Anfal (8:4)",
+            ar: "أُوْلَٰٓئِكَ هُمُ ٱلۡمُؤۡمِنُونَ حَقّٗاۚ لَّهُمۡ دَرَجَٰتٌ عِندَ رَبِّهِمۡ وَمَغۡفِرَةٞ وَرِزۡقٞ كَرِيمٞ",
+            en: "Those are the believers, truly. For them are degrees [of high position] with their Lord and forgiveness and noble provision.",
+            how: "The same title at the surah's opening: it is they who are the believers in truth.",
+            howAr: "والوصفُ نفسه في أوّل السورة: ﴿أُوْلَٰٓئِكَ هُمُ ٱلۡمُؤۡمِنُونَ حَقّٗاۚ﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:72)",
+            ar: "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَهَاجَرُواْ وَجَٰهَدُواْ بِأَمۡوَٰلِهِمۡ وَأَنفُسِهِمۡ فِي سَبِيلِ ٱللَّهِ وَٱلَّذِينَ ءَاوَواْ وَّنَصَرُوٓاْ أُوْلَٰٓئِكَ بَعۡضُهُمۡ أَوۡلِيَآءُ بَعۡضٖۚ وَٱلَّذِينَ ءَامَنُواْ وَلَمۡ يُهَاجِرُواْ مَا لَكُم مِّن وَلَٰيَتِهِم مِّن شَيۡءٍ حَتَّىٰ يُهَاجِرُواْۚ وَإِنِ ٱسۡتَنصَرُوكُمۡ فِي ٱلدِّينِ فَعَلَيۡكُمُ ٱلنَّصۡرُ إِلَّا عَلَىٰ قَوۡمِۭ بَيۡنَكُمۡ وَبَيۡنَهُم مِّيثَٰقٞۗ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٞ",
+            en: "Indeed, those who have believed and emigrated and fought with their wealth and lives in the cause of Allah and those who gave shelter and aided - they are allies of one another. But those who believed and did not emigrate - for you there is no guardianship of them until they emigrate. And if they seek help of you for the religion, then you must help, except against a people between yourselves and whom is a treaty. And Allah is Seeing of what you do.",
+            how: "The emigrants and those who sheltered them, two verses before: they are allies of one another.",
+            howAr: "والمهاجرون والذين آووهم قبل آيتين: ﴿وَٱلَّذِينَ ءَاوَواْ وَّنَصَرُوٓاْ أُوْلَٰٓئِكَ بَعۡضُهُمۡ أَوۡلِيَآءُ بَعۡضٖۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Anfal (8:74), read with 8:2-4 and 8:72",
+        refAr: "سورة الأنفال، الآية ٧٤، مع الآيات ٢–٤ و٧٢",
+        strength: "quran"
       }
     ]
   },
@@ -12648,6 +12783,87 @@ const TADABBUR = {
         ],
         ref: "Surah At-Tawbah (9:127), read with 9:124 and 9:126",
         refAr: "سورة التوبة، الآية ١٢٧، مع الآيتين ١٢٤ و١٢٦",
+        strength: "quran"
+      },
+      {
+        n: 4,
+        ar: "إِلَّا ٱلَّذِينَ عَٰهَدتُّم مِّنَ ٱلۡمُشۡرِكِينَ ثُمَّ لَمۡ يَنقُصُوكُمۡ شَيۡـٔٗا وَلَمۡ يُظَٰهِرُواْ عَلَيۡكُمۡ أَحَدٗا فَأَتِمُّوٓاْ إِلَيۡهِمۡ عَهۡدَهُمۡ إِلَىٰ مُدَّتِهِمۡۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُتَّقِينَ",
+        why: "Except those of the polytheists with whom you made a treaty and who then did not fail you in anything nor backed anyone against you: complete their treaty with them to its term. Allah loves those who are mindful of Him.\n\nAt-Tawbah opens by declaring the treaties with the polytheists ended (9:1-3); this verse makes the exception. Whoever kept his word keeps his treaty to its end.\n\nThe verse closes the command with 'Allah loves those who are mindful of Him': keeping a promise to an enemy who kept his is part of taqwa. Three verses later the same words close the same rule: as long as they are straight with you, be straight with them (9:7).",
+        whyAr: "﴿إِلَّا ٱلَّذِينَ عَٰهَدتُّم مِّنَ ٱلۡمُشۡرِكِينَ ثُمَّ لَمۡ يَنقُصُوكُمۡ شَيۡـٔٗا وَلَمۡ يُظَٰهِرُواْ عَلَيۡكُمۡ أَحَدٗا فَأَتِمُّوٓاْ إِلَيۡهِمۡ عَهۡدَهُمۡ إِلَىٰ مُدَّتِهِمۡۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُتَّقِينَ﴾.\n\nتبدأ سورةُ التوبة بإعلان انتهاء العهود مع المشركين، وهذه الآيةُ تستثني: فمن وفّى بكلمته بقي له عهدُه إلى آخره.\n\nوالآيةُ تختم الأمر بقوله ﴿إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُتَّقِينَ﴾: فالوفاءُ لعدوٍّ وفى لك من التقوى. وبعد ثلاث آيات تختم الكلماتُ نفسها الحكمَ نفسه: ﴿فَمَا ٱسۡتَقَٰمُواْ لَكُمۡ فَٱسۡتَقِيمُواْ لَهُمۡۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُتَّقِينَ﴾.",
+        plain: "At-Tawbah opens by declaring the treaties with the polytheists ended (9:1-3); this verse makes the exception: whoever kept his word keeps his treaty to its end. It closes the command with 'Allah loves those who are mindful of Him' — keeping a promise to an enemy who kept his is part of taqwa. Three verses later the same words close the same rule: as long as they are straight with you, be straight with them (9:7).",
+        plainAr: "تبدأ سورةُ التوبة بإعلان انتهاء العهود مع المشركين (التوبة ١–٣)، وهذه الآيةُ تستثني: فمن وفّى بكلمته بقي له عهدُه إلى آخره. وتختم الأمرَ بمحبّة الله لأهل التقوى، فالوفاءُ لعدوٍّ وفى لك من التقوى. وبعد ثلاث آيات تختم الكلماتُ نفسها الحكمَ نفسه (التوبة ٧): ما داموا مستقيمين معكم، فاستقيموا معهم.",
+        links: [
+          {
+            ref: "Surah At-Tawbah (9:5)",
+            ar: "فَإِذَا ٱنسَلَخَ ٱلۡأَشۡهُرُ ٱلۡحُرُمُ فَٱقۡتُلُواْ ٱلۡمُشۡرِكِينَ حَيۡثُ وَجَدتُّمُوهُمۡ وَخُذُوهُمۡ وَٱحۡصُرُوهُمۡ وَٱقۡعُدُواْ لَهُمۡ كُلَّ مَرۡصَدٖۚ فَإِن تَابُواْ وَأَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ فَخَلُّواْ سَبِيلَهُمۡۚ إِنَّ ٱللَّهَ غَفُورٞ رَّحِيمٞ",
+            en: "And when the sacred months have passed, then kill the polytheists wherever you find them and capture them and besiege them and sit in wait for them at every place of ambush. But if they should repent, establish prayer, and give zakah, let them [go] on their way. Indeed, Allah is Forgiving and Merciful.",
+            how: "The command that follows the exception: when the sacred months have passed.",
+            howAr: "والأمرُ الذي يأتي بعد الاستثناء: ﴿فَإِذَا ٱنسَلَخَ ٱلۡأَشۡهُرُ ٱلۡحُرُمُ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:7)",
+            ar: "كَيۡفَ يَكُونُ لِلۡمُشۡرِكِينَ عَهۡدٌ عِندَ ٱللَّهِ وَعِندَ رَسُولِهِۦٓ إِلَّا ٱلَّذِينَ عَٰهَدتُّمۡ عِندَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِۖ فَمَا ٱسۡتَقَٰمُواْ لَكُمۡ فَٱسۡتَقِيمُواْ لَهُمۡۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُتَّقِينَ",
+            en: "How can there be for the polytheists a treaty in the sight of Allah and with His Messenger, except for those with whom you made a treaty at al-Masjid al-Haram? So as long as they are upright toward you, be upright toward them. Indeed, Allah loves the righteous [who fear Him].",
+            how: "The same rule three verses later: as long as they are straight with you, be straight with them.",
+            howAr: "والحكمُ نفسه بعد ثلاث آيات: ﴿فَمَا ٱسۡتَقَٰمُواْ لَكُمۡ فَٱسۡتَقِيمُواْ لَهُمۡۚ﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:4), read with 9:1-3, 9:5 and 9:7",
+        refAr: "سورة التوبة، الآية ٤، مع الآيات ١–٣ و٥ و٧",
+        strength: "quran"
+      },
+      {
+        n: 7,
+        ar: "كَيۡفَ يَكُونُ لِلۡمُشۡرِكِينَ عَهۡدٌ عِندَ ٱللَّهِ وَعِندَ رَسُولِهِۦٓ إِلَّا ٱلَّذِينَ عَٰهَدتُّمۡ عِندَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِۖ فَمَا ٱسۡتَقَٰمُواْ لَكُمۡ فَٱسۡتَقِيمُواْ لَهُمۡۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُتَّقِينَ",
+        why: "How can the polytheists have a treaty with Allah and His Messenger — except those with whom you made a treaty at the Sacred Mosque? As long as they are straight with you, be straight with them. Allah loves those who are mindful of Him.\n\nThe verse asks how a treaty can stand with those who do not keep it, and at once makes the exception: a treaty made at the Sacred Mosque stands, for as long as the other side stands by it.\n\nIt is the same rule as the exception in 9:4, closed with the same words. The verse before has just ordered that a polytheist who asks for protection be given it and escorted to safety (9:6).",
+        whyAr: "﴿كَيۡفَ يَكُونُ لِلۡمُشۡرِكِينَ عَهۡدٌ عِندَ ٱللَّهِ وَعِندَ رَسُولِهِۦٓ إِلَّا ٱلَّذِينَ عَٰهَدتُّمۡ عِندَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِۖ فَمَا ٱسۡتَقَٰمُواْ لَكُمۡ فَٱسۡتَقِيمُواْ لَهُمۡۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُتَّقِينَ﴾.\n\nفالآيةُ تسأل كيف يبقى عهدٌ مع من لا يفي به، ثم تستثني في الحال: العهدُ الذي عُقد في جوار البيت الحرام باقٍ، ما دام الطرفُ الآخر وفيًّا له.\n\nوهو الحكمُ نفسه في الاستثناء: ﴿فَأَتِمُّوٓاْ إِلَيۡهِمۡ عَهۡدَهُمۡ إِلَىٰ مُدَّتِهِمۡۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُتَّقِينَ﴾، يُختم بالكلمات نفسها. والآيةُ التي قبلها أمرت أن يُجار المشركُ الذي يطلب الأمان، ثم يُوصَل إلى مكانٍ يأمن فيه: ﴿وَإِنۡ أَحَدٞ مِّنَ ٱلۡمُشۡرِكِينَ ٱسۡتَجَارَكَ فَأَجِرۡهُ﴾.",
+        plain: "The verse asks how a treaty can stand with those who do not keep it, and at once makes the exception: a treaty made at the Sacred Mosque stands, for as long as the other side stands by it. It is the same rule as the exception in 9:4, closed with the same words. The verse before has just ordered that a polytheist who asks for protection be given it and escorted to safety (9:6).",
+        plainAr: "تسأل الآيةُ كيف يبقى عهدٌ مع من لا يفي به، ثم تستثني في الحال: العهدُ الذي عُقد في جوار البيت الحرام باقٍ، ما دام الطرفُ الآخر وفيًّا له. وهو الحكمُ نفسه في الاستثناء (التوبة ٤)، يُختم بالكلمات نفسها. والآيةُ التي قبلها (التوبة ٦) أمرت أن يُعطى الأمانَ المشركُ الذي يطلبه، ثم يُوصَل إلى مكانٍ يأمن فيه.",
+        links: [
+          {
+            ref: "Surah At-Tawbah (9:6)",
+            ar: "وَإِنۡ أَحَدٞ مِّنَ ٱلۡمُشۡرِكِينَ ٱسۡتَجَارَكَ فَأَجِرۡهُ حَتَّىٰ يَسۡمَعَ كَلَٰمَ ٱللَّهِ ثُمَّ أَبۡلِغۡهُ مَأۡمَنَهُۥۚ ذَٰلِكَ بِأَنَّهُمۡ قَوۡمٞ لَّا يَعۡلَمُونَ",
+            en: "And if any one of the polytheists seeks your protection, then grant him protection so that he may hear the words of Allah. Then deliver him to his place of safety. That is because they are a people who do not know.",
+            how: "The verse before: if a polytheist asks you for protection, grant it, then escort him to where he is safe.",
+            howAr: "والآيةُ التي قبلها: ﴿وَإِنۡ أَحَدٞ مِّنَ ٱلۡمُشۡرِكِينَ ٱسۡتَجَارَكَ فَأَجِرۡهُ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:4)",
+            ar: "إِلَّا ٱلَّذِينَ عَٰهَدتُّم مِّنَ ٱلۡمُشۡرِكِينَ ثُمَّ لَمۡ يَنقُصُوكُمۡ شَيۡـٔٗا وَلَمۡ يُظَٰهِرُواْ عَلَيۡكُمۡ أَحَدٗا فَأَتِمُّوٓاْ إِلَيۡهِمۡ عَهۡدَهُمۡ إِلَىٰ مُدَّتِهِمۡۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُتَّقِينَ",
+            en: "Excepted are those with whom you made a treaty among the polytheists and then they have not been deficient toward you in anything or supported anyone against you; so complete for them their treaty until their term [has ended]. Indeed, Allah loves the righteous [who fear Him].",
+            how: "The same rule earlier: complete their treaty with them to its term; Allah loves those who are mindful of Him.",
+            howAr: "والحكمُ نفسه قبلها: ﴿فَأَتِمُّوٓاْ إِلَيۡهِمۡ عَهۡدَهُمۡ إِلَىٰ مُدَّتِهِمۡۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُتَّقِينَ﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:7), read with 9:4 and 9:6",
+        refAr: "سورة التوبة، الآية ٧، مع الآيتين ٤ و٦",
+        strength: "quran"
+      },
+      {
+        n: 13,
+        ar: "أَلَا تُقَٰتِلُونَ قَوۡمٗا نَّكَثُوٓاْ أَيۡمَٰنَهُمۡ وَهَمُّواْ بِإِخۡرَاجِ ٱلرَّسُولِ وَهُم بَدَءُوكُمۡ أَوَّلَ مَرَّةٍۚ أَتَخۡشَوۡنَهُمۡۚ فَٱللَّهُ أَحَقُّ أَن تَخۡشَوۡهُ إِن كُنتُم مُّؤۡمِنِينَ",
+        why: "Will you not fight a people who broke their oaths, set out to drive the Messenger out, and were the first to attack you? Do you fear them? Allah has more right to be feared, if you are believers.\n\nThe verse gives three reasons, all from the other side: they broke their oaths, they planned to expel the Messenger, and they started the fighting. The verse before names the condition: if they break their oaths after their treaty and attack your religion (9:12).\n\nSo the fighting in At-Tawbah is against those who broke their word — not those who kept it, whose treaties are to be completed (9:4, 9:7). And the verse ends on fear: the one to be feared is Allah, not the enemy.",
+        whyAr: "﴿أَلَا تُقَٰتِلُونَ قَوۡمٗا نَّكَثُوٓاْ أَيۡمَٰنَهُمۡ وَهَمُّواْ بِإِخۡرَاجِ ٱلرَّسُولِ وَهُم بَدَءُوكُمۡ أَوَّلَ مَرَّةٍۚ أَتَخۡشَوۡنَهُمۡۚ فَٱللَّهُ أَحَقُّ أَن تَخۡشَوۡهُ إِن كُنتُم مُّؤۡمِنِينَ﴾.\n\nفالآيةُ تذكر ثلاثةَ أسباب، كلُّها من الطرف الآخر: نقضوا أيمانهم، وأرادوا إخراجَ الرسول ﷺ، وبدؤوا القتال. والآيةُ التي قبلها تذكر الشرط: ﴿وَإِن نَّكَثُوٓاْ أَيۡمَٰنَهُم مِّنۢ بَعۡدِ عَهۡدِهِمۡ وَطَعَنُواْ فِي دِينِكُمۡ﴾.\n\nفالقتالُ في سورة التوبة لمن نقض عهده، لا لمن وفّى به، فهذا يُتمّ له عهدُه: ﴿فَأَتِمُّوٓاْ إِلَيۡهِمۡ عَهۡدَهُمۡ إِلَىٰ مُدَّتِهِمۡۚ﴾. والآيةُ تنتهي بالخوف: الذي يُخشى هو اللهُ، لا العدوّ.",
+        plain: "The verse gives three reasons, all from the other side: they broke their oaths, planned to expel the Messenger, and started the fighting. The verse before names the condition: if they break their oaths after their treaty and attack your religion (9:12). So the fighting in At-Tawbah is against those who broke their word — not those who kept it, whose treaties are to be completed (9:4, 9:7). And it ends on fear: the one to be feared is Allah, not the enemy.",
+        plainAr: "تذكر الآيةُ ثلاثةَ أسباب، كلُّها من الطرف الآخر: نقضوا أيمانهم، وأرادوا إخراجَ الرسول ﷺ، وبدؤوا القتال. والآيةُ التي قبلها تذكر الشرط (التوبة ١٢): أن ينقضوا عهدهم ويطعنوا في الدين. فالقتالُ في سورة التوبة لمن نقض عهده، لا لمن وفّى به، فهذا يُتمّ له عهدُه (التوبة ٤ و٧). والآيةُ تنتهي بالخوف: الذي يُخشى هو اللهُ، لا العدوّ.",
+        links: [
+          {
+            ref: "Surah At-Tawbah (9:5)",
+            ar: "فَإِذَا ٱنسَلَخَ ٱلۡأَشۡهُرُ ٱلۡحُرُمُ فَٱقۡتُلُواْ ٱلۡمُشۡرِكِينَ حَيۡثُ وَجَدتُّمُوهُمۡ وَخُذُوهُمۡ وَٱحۡصُرُوهُمۡ وَٱقۡعُدُواْ لَهُمۡ كُلَّ مَرۡصَدٖۚ فَإِن تَابُواْ وَأَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ فَخَلُّواْ سَبِيلَهُمۡۚ إِنَّ ٱللَّهَ غَفُورٞ رَّحِيمٞ",
+            en: "And when the sacred months have passed, then kill the polytheists wherever you find them and capture them and besiege them and sit in wait for them at every place of ambush. But if they should repent, establish prayer, and give zakah, let them [go] on their way. Indeed, Allah is Forgiving and Merciful.",
+            how: "The command these reasons explain: fight the polytheists once the sacred months have passed.",
+            howAr: "والأمرُ الذي تشرحه هذه الأسباب: ﴿فَإِذَا ٱنسَلَخَ ٱلۡأَشۡهُرُ ٱلۡحُرُمُ فَٱقۡتُلُواْ ٱلۡمُشۡرِكِينَ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:12)",
+            ar: "وَإِن نَّكَثُوٓاْ أَيۡمَٰنَهُم مِّنۢ بَعۡدِ عَهۡدِهِمۡ وَطَعَنُواْ فِي دِينِكُمۡ فَقَٰتِلُوٓاْ أَئِمَّةَ ٱلۡكُفۡرِ إِنَّهُمۡ لَآ أَيۡمَٰنَ لَهُمۡ لَعَلَّهُمۡ يَنتَهُونَ",
+            en: "And if they break their oaths after their treaty and defame your religion, then fight the leaders of disbelief, for indeed, there are no oaths [sacred] to them; [fight them that] they might cease.",
+            how: "The condition in the verse before: if they break their oaths after their treaty and attack your religion.",
+            howAr: "والشرطُ في الآية التي قبلها: ﴿وَإِن نَّكَثُوٓاْ أَيۡمَٰنَهُم مِّنۢ بَعۡدِ عَهۡدِهِمۡ وَطَعَنُواْ فِي دِينِكُمۡ﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:13), read with 9:12, 9:4 and 9:7",
+        refAr: "سورة التوبة، الآية ١٣، مع الآيات ١٢ و٤ و٧",
         strength: "quran"
       }
     ]

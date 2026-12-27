@@ -8472,6 +8472,14 @@ the home count 578 → 666, runs counted in full):**
     time) went from 95% to about
     97% weekly: a set costs roughly half a percent. The banned-word grep
     matches 'نحو' inside 'المنحوت' — read the hit before rewording.
+53. 2:228, 4:50, 5:69, 5:77, 8:74, 9:4, 9:7, 9:13 (all already pointed
+    at; Monday fill 28 December 2026; Quran only). Home 1002 — past a
+    thousand. Two fixes in tad_newlib.py: the new home page (c6b3c13) no
+    longer has the English "Madani Mushaf, and N verses" sentence in
+    index.html, so set_home_count reads the old number from the stats card
+    ({ n: N, fixed: true, en: "verses explained in depth" }); and from 1000
+    on, ar_phrase writes the Arabic number in digits ('و١٠٠٢ آية') —
+    'ألف وآيتان' fails paritycheck, which wants اثن… for the 2.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
