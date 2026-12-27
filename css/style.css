@@ -956,6 +956,11 @@ section {
   padding: 40px 0;
 }
 
+/* Never a dead end (iitwAskUsHtml in main.js): under an empty answer, the
+   other search and "send us your question". */
+.ask-us { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 18px auto 4px; }
+.ask-us .btn { min-height: 44px; }
+
 /* ---- Site search: the rest of the site, under the people (search.html) ---- */
 .ss-nobody { text-align: center; color: var(--text-muted); margin: 6px 0 0; }
 .ss-wrap { margin-top: 8px; }

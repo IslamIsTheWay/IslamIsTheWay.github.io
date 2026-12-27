@@ -98,6 +98,31 @@ check "golden figures"  "$(count_golden)"   "${claim_golden:-MISSING}"
 # Counted by its own generator — VERSES, once each, not cards: a card can hold
 # a run of them (59:22-24 is three), and the first count said 471 when the
 # cards held 688.
+# The card paragraphs and Common Questions type three more numbers. On 27
+# December 2026 the stats strip above them counted 57 stories, 55 chosen
+# hadith and 14 Judgement stages while the paragraphs still said 52, 43 and
+# 13 — the strip is computed, the prose was not, and nothing compared them.
+echo "Checking the numbers typed into the home page's paragraphs…"
+count_block() {                 # count_block <file> <array name>
+  python - "$1" "$2" <<'PY'
+import io, re, sys
+s = io.open(sys.argv[1], encoding="utf-8").read()
+i = s.index(sys.argv[2]); j = s.index("\n];", i)
+print(len(re.findall(r"^  \{", s[i:j], re.M)))
+PY
+}
+n_stories=$(count_block js/data.js "const PROPHET_STORIES = [")
+n_hadith=$(count_block js/data.js "const HADITHS = [")
+n_stages=$(count_block js/judgement.js "JUDGEMENT_STAGES")
+for f in index.html js/i18n.js; do
+  for c in $(grep -oE '[0-9]+ moments from' "$f" | grep -oE '^[0-9]+'); do check "$f stories" "$n_stories" "$c"; done
+  for c in $(grep -oE 'plus [0-9]+ chosen ones' "$f" | grep -oE '[0-9]+'); do check "$f chosen hadith" "$n_hadith" "$c"; done
+  for c in $(grep -oE '[0-9]+ stages in three parts' "$f" | grep -oE '^[0-9]+'); do check "$f Judgement stages" "$n_stages" "$c"; done
+done
+if grep -qE '(Thirteen|Twelve|Fifteen) stages in three parts' index.html; then
+  echo "MISMATCH  index.html spells the Judgement stages in words; write the number ($n_stages)"; fail=1
+fi
+
 echo "Checking the Quran in Your Life numbers…"
 python tools/build-life-pages.py --counts | sed 's/^/  /'
 [ "${PIPESTATUS[0]}" -eq 0 ] || fail=1

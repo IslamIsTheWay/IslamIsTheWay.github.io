@@ -2024,6 +2024,33 @@ function escapeHtml(str) {
   return div.innerHTML;
 }
 
+/* ------------------------------------------------------------
+   WHEN A SEARCH HAS NOTHING — never a dead end.
+   A reader who is told "nothing found" leaves, and asks somewhere else.
+   So the empty answer offers the two things that can still help: the
+   other search on this site (a sentence about your life is read best on
+   the Guidance page, a name or a subject by the site search), and sending
+   the question itself to us — it goes into the message box at the foot of
+   the page, ready to send, where every message is read.
+   `other` is "guidance" or "search": the page to offer.
+   ------------------------------------------------------------ */
+function iitwAskUsHtml(q, other) {
+  const enc = encodeURIComponent(q || "");
+  const toG = other === "guidance";
+  return `<div class="ask-us">
+    <a class="btn btn-outline btn-small" href="${toG ? "guidance.html" : "search.html"}?q=${enc}">${toG ? "🧭" : "🔎"} <span class="en-only">${toG ? "Ask it on the Guidance page" : "Search the whole site"}</span><span class="ar-only" dir="rtl">${toG ? "اسأله في صفحة التوجيه" : "ابحث في الموقع كلّه"}</span></a>
+    <button type="button" class="btn btn-primary btn-small" data-q="${escapeHtml(q || "")}" onclick="iitwAskUs(this.getAttribute('data-q'))">✉️ <span class="en-only">Send us your question</span><span class="ar-only" dir="rtl">أرسل لنا سؤالك</span></button>
+  </div>`;
+}
+function iitwAskUs(q) {
+  const box = document.getElementById("iitwFbMsg");
+  if (!box) { location.hash = "feedback"; return; }
+  const ar = document.documentElement.classList.contains("lang-ar");
+  if (q && !box.value.trim()) box.value = (ar ? "سؤالي: " : "My question: ") + q;
+  box.scrollIntoView({ behavior: "smooth", block: "center" });
+  setTimeout(() => { try { box.focus({ preventScroll: true }); } catch (e) { box.focus(); } }, 450);
+}
+
 /* ============================================================
    SITE-WIDE FEEDBACK
    ------------------------------------------------------------

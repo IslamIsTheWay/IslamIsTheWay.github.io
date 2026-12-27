@@ -207,9 +207,11 @@ const BASICS = {
           extraRefAr: "سنن ابن ماجه، كتاب الأحكام، حديث ٢٣٤٠",
           note: "SAY WHICH PART IS WHICH, because that is what makes the ruling usable. The verses and the hadith above are TEXT. \"Therefore smoking is forbidden\" is the scholars' APPLICATION of them to a substance the texts never mention. That application is held by the overwhelming majority today — and some earlier scholars, writing when the harm was genuinely unknown, said only that it was disliked. Knowing that is not a loophole; it is the difference between following a ruling and understanding it.",
           noteAr: "وبيِّن أيُّ الأمرين هو الأمر، فبه يصير الحكمُ نافعًا: فالآياتُ والحديثُ المتقدّمة نصّ. وأمّا قولُهم «فالتدخينُ حرام» فهو تطبيقُ أهل العلم لها على شيءٍ لم تسمّه النصوص. وعلى هذا التطبيق جمهورُ المعاصرين الساحق — وقال بعضُ المتقدّمين ممّن كتبوا والضررُ في زمانهم مجهول: إنه مكروه. ومعرفةُ هذا ليست مخرجًا، وإنما هي الفرقُ بين أن تتّبع حكمًا وأن تفهمه.",
-          keys: ["smoking", "cigarettes", "is smoking haram", "tobacco", "shisha", "hookah", "vape", "vaping", "nicotine", "quit smoking", "smoke", "cigar",
+          // 27 Dec 2026: "i want to quit" answered "I want to quit my job" with this card, and bare
+          // "smoke" and «احاول اوقف» were the same trap. Keys name the subject: quit SMOKING.
+          keys: ["smoking", "cigarettes", "is smoking haram", "tobacco", "shisha", "hookah", "vape", "vaping", "nicotine", "quit smoking", "cigar",
                  "التدخين", "الدخان", "السجائر", "سيجارة", "حكم التدخين", "الشيشة", "النرجيلة", "المعسل", "الفيب", "التبغ", "اقلع عن التدخين",
-                 "i smoke cigarettes", "i smoke every day", "i want to quit", "quit the cigarettes", "trying to stop smoking", "a pack a day", "vaping instead", "بدخن", "بدي اترك التدخين", "احاول اوقف", "علبة باليوم", "الفيب بدل السجاير"]
+                 "i smoke cigarettes", "i smoke every day", "quit the cigarettes", "trying to stop smoking", "a pack a day", "vaping instead", "بدخن", "بدي اترك التدخين", "علبة باليوم", "الفيب بدل السجاير"]
         },
         {
           id: "bh-earning", num: "", icon: "💵",
@@ -229,9 +231,11 @@ const BASICS = {
           linkEn: "Interest, and working somewhere that deals in what is forbidden",
           linkAr: "الربا، والعمل فيما يتعامل بالحرام",
           keys: ["haram money", "haram income", "is my job halal", "earning", "stealing", "cheating at work",
-                 // "bank interest", not bare "interest": "I lost interest in praying" opened this card
-                 "bribe", "bank interest", "interest on money", "riba", "المال الحرام", "الكسب الحرام", "هل عملي حلال", "السرقة",
-                 "الرشوة", "الربا", "الغش في العمل", "is my work halal", "is my salary halal", "هل وظيفتي حلال",
+                 // Riba and bank interest have their own ruling on this page (fq-bank-interest), which
+                 // answers them; this overview card handed those keys over on 27 Dec 2026, when "is riba
+                 // haram" was still being answered here with the general card on halal earning.
+                 "bribe", "المال الحرام", "الكسب الحرام", "هل عملي حلال", "السرقة",
+                 "الرشوة", "الغش في العمل", "is my work halal", "is my salary halal", "هل وظيفتي حلال",
                  "هل راتبي حلال"]
         }
       ]

@@ -54,7 +54,7 @@ AREAS = [
     dict(id="judgement", icon="⏳",
          paths=["judgement.html", "js/judgement.js", "js/judgement-closing.js", "js/signs.js", "js/angels.js", "js/grave.js", "js/endmap.js", "js/destination.js"],
          title="The Day of Judgement",
-         blurb="Thirteen stages in three parts, in the order they happen: death and the soul, the grave and its questions; then how the world itself ends, sign by sign; then the Day — the Trumpet, the standing, the seven under the shade, the settling of what people owe each other, the Records, the Scales, the Bridge, and the gates.",
+         blurb="Fourteen stages in three parts, in the order they happen: death and the soul, the grave and its questions; then how the world itself ends, sign by sign; then the Day — the Trumpet, the standing, the seven under the shade, the settling of what people owe each other, the Records, the Scales, the Bridge, and the gates.",
          href="judgement.html", cta="See the Stages"),
 ]
 
