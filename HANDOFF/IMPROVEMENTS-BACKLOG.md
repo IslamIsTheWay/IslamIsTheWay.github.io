@@ -335,3 +335,36 @@ Photos are on hold except the ones he names (section 0).
   runs printed "1–243"), one box under each verse with ar-Raghib's part
   inside it, marked 📜 شرح الراغب الأصفهاني. The 📜 button is gone. Details:
   HANDOFF PART 31 and the rule near the top of CLAUDE.md.
+
+- **27-28 Dec 2026: the 50-site comparison became an improvement PROGRAMME.**
+  He asked for ~50 similar sites/apps compared feature by feature, then
+  ("work on all these, the weakest and the weak, and make the strong
+  stronger... like a program of improvement because we can't do that at
+  one time"). The comparison and the programme live in his private Claude
+  artifact "مقارنة عِش بالقرآن بالمواقع والتطبيقات الشبيهة"
+  (https://claude.ai/artifact/XGwduavu878wM44pG5G2qJ): 24 features, each
+  with our verdict, and four phases. Flip a step's status there (the
+  PROGRAM array) whenever one ships. He approved all seven big decisions.
+  Done and live (commit c6b3c13aa): the new home page (ask box + 8 doors,
+  was home-preview.html), plain-Arabic ar-Raghib for al-Fatiha and the
+  introduction, explanations for all 55 chosen hadith (our own words,
+  checked against HadeethEnc; HadeethEnc's republishing terms could not be
+  confirmed, so nothing is copied from it).
+  NEXT, in order: (1) al-Tafsir al-Muyassar (King Fahd Complex) for every
+  verse, first item in the verse box, Arabic mode (English already shows
+  Saheeh International) — licence checked on QuranEnc: republish allowed
+  with NO modification, name the publisher + QuranEnc.com + version
+  (arabic_moyassar V1.0.1), keep it updated, no ads. API:
+  https://quranenc.com/api/v1/translation/sura/arabic_moyassar/{s}.
+  (2) voice search, (3) the free grounded "ask the site" assistant — he
+  calls both important; (4) daily verse + streak with 2 freezes a week,
+  (5) repeat-verse xN, (6) tap-to-preview for verse/hadith references that
+  SHOWS THE SOURCE, (7) saved verses, (8) /ar/ URLs + hreflang,
+  (9) NEW LANGUAGES — he wants the top languages Muslims speak
+  (Indonesian, Urdu, Bengali, Turkish, Malay, then Spanish): interface +
+  QuranEnc's licensed translations first, then the explanations,
+  (10) al-Baqarah plain Arabic (297 notes, rgfocus.py/rgjson_apply.py
+  method: JSON patched directly, quotes rebuilt from the Mushaf).
+  DROPPED at his request: i'rab of every word ("no da'wah value").
+  Videos: he can make short ones with his Gemini NotebookLM for chosen
+  topics — ask him for specific ones when a page needs it.
