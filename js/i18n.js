@@ -51,6 +51,10 @@ const AR = {
 
   // ---- Home ----
   "Unlock the Wisdom of the Quran": "اكتشف حكمة القرآن الكريم",
+  /* The home page's ask box (proposed in home-preview.html): a placeholder
+     and a screen-reader label are attributes, which only this dictionary reaches. */
+  "Ask or search: patience, Yusuf, I feel anxious…": "اسأل أو ابحث: الصبر، يوسف، أشعر بالقلق…",
+  "Ask or search": "اسأل أو ابحث",
   "A welcoming space to read the Quran, follow the Sunnah of the Prophet ﷺ through the ordinary day, read the stories of his life and what awaits on the Day of Judgement, explore the lives of the Prophets and his noble Companions, and find trustworthy, referenced answers — all in one place.":
     "مكانٌ يرحّب بك لتقرأ القرآن، وتتّبع سنة النبي ﷺ في يومك المعتاد، وتقرأ قصص حياته وما ينتظر العباد يوم القيامة، وتتعرّف على سِيَر الأنبياء وصحابته الكرام، وتجد أجوبةً موثّقة بمراجعها — في مكان واحد.",
   "Open the Quran Library": "افتح مكتبة القرآن",

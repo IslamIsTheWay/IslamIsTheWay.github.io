@@ -27,7 +27,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612272256" />
+  <link rel="stylesheet" href="css/style.css?v=202612272306" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <!-- Installable as an app (PWA). The service worker is network-first and
        cannot cause a stale page — see the note at the top of sw.js. -->
@@ -179,7 +179,7 @@ html.lang-ar .door-desc, html.lang-ar .door-links a { font-family: 'Amiri', seri
            hand over to each other when they have nothing. -->
       <form class="ask-box" id="askBox" role="search" action="search.html" method="get" autocomplete="off">
         <input id="askInput" name="q" type="search" dir="auto" enterkeyhint="search" aria-label="Ask or search"
-          placeholder="Ask or search: patience, Yusuf, I feel anxious…" data-ph-ar="اسأل أو ابحث: الصبر، يوسف، أشعر بالقلق…" />
+          placeholder="Ask or search: patience, Yusuf, I feel anxious…" />
         <button type="submit" class="ask-go"><span aria-hidden="true">🔎</span><span class="en-only">Search</span><span class="ar-only" dir="rtl">ابحث</span></button>
       </form>
       <div class="ask-chips">
@@ -715,13 +715,13 @@ html.lang-ar .door-desc, html.lang-ar .door-links a { font-family: 'Amiri', seri
     </div>
   </footer>
 
-  <script src="js/data.js?v=202612272256"></script>
+  <script src="js/data.js?v=202612272306"></script>
   <!-- The daily box needs the sunnah practices and the Quran
        commitment. wird.js is read only if a commitment exists; it is
        small and shares the storage with the Quran page. -->
-  <script src="js/sunnah.js?v=202612272256"></script>
-  <script src="js/wird.js?v=202612272256"></script>
-  <script src="js/daily.js?v=202612272256"></script>
+  <script src="js/sunnah.js?v=202612272306"></script>
+  <script src="js/wird.js?v=202612272306"></script>
+  <script src="js/daily.js?v=202612272306"></script>
   <script>
     /* ---------- The numbers strip ----------
        COUNTED, not typed. data.js is the only data file the home page loads
@@ -894,13 +894,13 @@ html.lang-ar .door-desc, html.lang-ar .door-links a { font-family: 'Amiri', seri
       hadithPreview.appendChild(card);
     });
   </script>
-  <script src="js/wordlens.js?v=202612272256"></script>
-  <script src="js/recent.js?v=202612272256"></script>
-  <script src="js/resume.js?v=202612272256"></script>
-  <script src="js/share.js?v=202612272256"></script>
-  <script src="js/main.js?v=202612272256"></script>
-  <script src="js/reciters.js?v=202612272256"></script>
-  <script src="js/listen.js?v=202612272256"></script>
+  <script src="js/wordlens.js?v=202612272306"></script>
+  <script src="js/recent.js?v=202612272306"></script>
+  <script src="js/resume.js?v=202612272306"></script>
+  <script src="js/share.js?v=202612272306"></script>
+  <script src="js/main.js?v=202612272306"></script>
+  <script src="js/reciters.js?v=202612272306"></script>
+  <script src="js/listen.js?v=202612272306"></script>
   <script>
     /* ---------- Recommended recitations ----------
        Reads what the admin published in data/site-config.json. Runs after
@@ -983,9 +983,9 @@ html.lang-ar .door-desc, html.lang-ar .door-links a { font-family: 'Amiri', seri
       if (window.applyI18n) window.applyI18n();
     })();
   </script>
-  <script src="js/reading.js?v=202612272256"></script>
-  <script src="js/nav.js?v=202612272256"></script>
-  <script src="js/i18n.js?v=202612272256"></script>
+  <script src="js/reading.js?v=202612272306"></script>
+  <script src="js/nav.js?v=202612272306"></script>
+  <script src="js/i18n.js?v=202612272306"></script>
   <script>
 /* ===== ASK OR SEARCH — the box at the top of the home page =====
    A sentence or a question ("I feel anxious", "is interest haram") is asked
@@ -1008,12 +1008,7 @@ html.lang-ar .door-desc, html.lang-ar .door-links a { font-family: 'Amiri', seri
       if (q.length < 2) { input.focus(); return; }
       location.href = target(q) + encodeURIComponent(q);
     });
-    /* The placeholder in the reader's language. i18n.js translates
-       placeholders from its dictionary; this one carries its own Arabic. */
-    var en = input.getAttribute("placeholder"), ar = input.getAttribute("data-ph-ar");
-    var setPh = function () { input.setAttribute("placeholder", isAr() ? ar : en); };
-    setPh();
-    new MutationObserver(setPh).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+    /* Its placeholder is translated by i18n.js, from the dictionary. */
   }
   /* A chip asks its question in the language the page is in. */
   document.querySelectorAll(".ask-chip[data-to]").forEach(function (a) {

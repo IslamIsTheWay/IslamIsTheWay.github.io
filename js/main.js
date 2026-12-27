@@ -2048,7 +2048,13 @@ function iitwAskUs(q) {
   const ar = document.documentElement.classList.contains("lang-ar");
   if (q && !box.value.trim()) box.value = (ar ? "سؤالي: " : "My question: ") + q;
   box.scrollIntoView({ behavior: "smooth", block: "center" });
-  setTimeout(() => { try { box.focus({ preventScroll: true }); } catch (e) { box.focus(); } }, 450);
+  setTimeout(() => {
+    try { box.focus({ preventScroll: true }); } catch (e) { box.focus(); }
+    /* A smooth scroll that never ran (a page that is not being drawn just
+       then) must not leave the reader where they were: jump instead. */
+    const r = box.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > window.innerHeight) box.scrollIntoView({ behavior: "instant", block: "center" });
+  }, 700);
 }
 
 /* ============================================================
