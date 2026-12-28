@@ -5952,6 +5952,13 @@ const TADABBUR = {
             en: "They who are during their prayer humbly submissive",
             how: "The verse after: those who are humble in their prayer.",
             howAr: "والآيةُ التي بعدها: ﴿ٱلَّذِينَ هُمۡ فِي صَلَاتِهِمۡ خَٰشِعُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:118)",
+            ar: "وَقُل رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ",
+            en: "And, [O Muhammad], say, \"My Lord, forgive and have mercy, and You are the best of the merciful.\"",
+            how: "How the surah closes: my Lord, forgive and have mercy.",
+            howAr: "وخاتمةُ السورة: ﴿وَقُل رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ﴾."
           }
         ],
         plain: "In plain words: the word for success here has digging inside it. It is what you reach by breaking through, not what falls to you.",
@@ -6484,6 +6491,94 @@ const TADABBUR = {
         ref: "Surah Al-Mu'minun (23:11), read with 23:10 and 18:107; Sahih al-Bukhari 2790 (Abu Hurairah)",
         refAr: "سورة المؤمنون، الآية ١١، مع الآية ١٠ وسورة الكهف ١٠٧؛ صحيح البخاري ٢٧٩٠ عن أبي هريرة",
         strength: "hadith"
+      },
+      {
+        n: 96,
+        ar: "ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ ٱلسَّيِّئَةَۚ نَحۡنُ أَعۡلَمُ بِمَا يَصِفُونَ",
+        why: "Repel evil with what is best. We know best what they describe.\n\nThe Prophet ﷺ is told to answer the harm of his enemies not with the same, but with the best response. And Allah reminds him: We know what they say — the answer to them is with Us.\n\nFussilat gives the same command and its fruit: repel with what is best, and the one between you and whom there was enmity becomes like a close friend (41:34).",
+        whyAr: "﴿ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ ٱلسَّيِّئَةَۚ نَحۡنُ أَعۡلَمُ بِمَا يَصِفُونَ﴾.\n\nيُؤمر النبيُّ ﷺ أن يقابل أذى أعدائه لا بمثله، بل بأحسن الردود. ويذكّره اللهُ: نحن نعلم ما يقولون، والجوابُ عليهم عندنا.\n\nوسورةُ فصّلت تذكر الأمرَ نفسه وثمرته: ﴿ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ فَإِذَا ٱلَّذِي بَيۡنَكَ وَبَيۡنَهُۥ عَدَٰوَةٞ كَأَنَّهُۥ وَلِيٌّ حَمِيمٞ﴾.",
+        plain: "The Prophet ﷺ is told to answer the harm of his enemies not with the same, but with the best response. And Allah reminds him: We know what they say — the answer to them is with Us. Fussilat gives the same command and its fruit: repel with what is best, and the one between you and whom there was enmity becomes like a close friend (41:34).",
+        plainAr: "يُؤمر النبيُّ ﷺ أن يقابل أذى أعدائه لا بمثله، بل بأحسن الردود. ويذكّره اللهُ: نحن نعلم ما يقولون، والجوابُ عليهم عندنا. وسورةُ فصّلت تذكر الأمرَ نفسه وثمرته (فصلت ٣٤): ردُّ السيّئة بالأحسن يجعل العدوَّ كالصديق القريب.",
+        links: [
+          {
+            ref: "Surah Fussilat (41:34)",
+            ar: "وَلَا تَسۡتَوِي ٱلۡحَسَنَةُ وَلَا ٱلسَّيِّئَةُۚ ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ فَإِذَا ٱلَّذِي بَيۡنَكَ وَبَيۡنَهُۥ عَدَٰوَةٞ كَأَنَّهُۥ وَلِيٌّ حَمِيمٞ",
+            en: "And not equal are the good deed and the bad. Repel [evil] by that [deed] which is better; and thereupon the one whom between you and him is enmity [will become] as though he was a devoted friend.",
+            how: "The same command in Fussilat: repel with what is best, and your enemy becomes like a close friend.",
+            howAr: "والأمرُ نفسُه في سورة فصّلت: ﴿ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ فَإِذَا ٱلَّذِي بَيۡنَكَ وَبَيۡنَهُۥ عَدَٰوَةٞ كَأَنَّهُۥ وَلِيٌّ حَمِيمٞ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:97)",
+            ar: "وَقُل رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ",
+            en: "And say, \"My Lord, I seek refuge in You from the incitements of the devils,",
+            how: "The verse after: say, my Lord, I seek refuge in You from the promptings of the devils.",
+            howAr: "والآيةُ التي بعدها: ﴿وَقُل رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:96), read with 23:97 and 41:34",
+        refAr: "سورة المؤمنون، الآية ٩٦، مع الآية ٩٧ وسورة فصلت ٣٤",
+        strength: "quran"
+      },
+      {
+        n: 97,
+        ar: "وَقُل رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ",
+        why: "And say: my Lord, I seek refuge in You from the promptings of the devils.\n\nRight after the command to repel evil with good (23:96) comes refuge from the devils. Ibn Kathir explains the pairing: the enemy among people is won over with kindness, but the devil has no remedy except seeking refuge in Allah.\n\nThe next verse adds: and I seek refuge in You, my Lord, from their even coming near me (23:98). Al-A'raf gives the same remedy: if a prompting from Satan stirs you, seek refuge in Allah (7:200).",
+        whyAr: "﴿وَقُل رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ﴾.\n\nبعد الأمر بدفع السيّئة بالحسنة (المؤمنون ٩٦) تأتي الاستعاذةُ من الشياطين. ويشرح ابنُ كثير هذا الجمع: العدوُّ من الناس يُكسب بالإحسان، أمّا الشيطانُ فلا علاجَ له إلا الاستعاذةُ بالله.\n\nوالآيةُ التالية تضيف الاستعاذةَ من حضورهم أصلًا (المؤمنون ٩٨). وسورةُ الأعراف تذكر العلاجَ نفسه: ﴿وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ فَٱسۡتَعِذۡ بِٱللَّهِۚ إِنَّهُۥ سَمِيعٌ عَلِيمٌ﴾.",
+        plain: "Right after the command to repel evil with good (23:96) comes refuge from the devils. Ibn Kathir explains the pairing: the enemy among people is won over with kindness, but the devil has no remedy except seeking refuge in Allah. The next verse adds refuge from their even coming near (23:98). Al-A'raf gives the same remedy: if a prompting from Satan stirs you, seek refuge in Allah (7:200).",
+        plainAr: "بعد الأمر بدفع السيّئة بالحسنة (المؤمنون ٩٦) تأتي الاستعاذةُ من الشياطين. ويشرح ابنُ كثير هذا الجمع: العدوُّ من الناس يُكسب بالإحسان، أمّا الشيطانُ فلا علاجَ له إلا الاستعاذةُ بالله. والآيةُ التالية تضيف الاستعاذةَ من حضورهم أصلًا (المؤمنون ٩٨). وسورةُ الأعراف تذكر العلاجَ نفسه (الأعراف ٢٠٠): إذا حرّكك الشيطانُ فالجأ إلى الله.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:96)",
+            ar: "ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ ٱلسَّيِّئَةَۚ نَحۡنُ أَعۡلَمُ بِمَا يَصِفُونَ",
+            en: "Repel, by [means of] what is best, [their] evil. We are most knowing of what they describe.",
+            how: "The verse before: repel evil with what is best.",
+            howAr: "والآيةُ التي قبلها: ﴿ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ ٱلسَّيِّئَةَۚ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:98)",
+            ar: "وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ",
+            en: "And I seek refuge in You, my Lord, lest they be present with me.\"",
+            how: "The verse after: and I seek refuge in You, my Lord, from their coming near me.",
+            howAr: "والآيةُ التي بعدها: ﴿وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:200)",
+            ar: "وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ فَٱسۡتَعِذۡ بِٱللَّهِۚ إِنَّهُۥ سَمِيعٌ عَلِيمٌ",
+            en: "And if an evil suggestion comes to you from Satan, then seek refuge in Allah. Indeed, He is Hearing and Knowing.",
+            how: "The same remedy in Al-A'raf: if a prompting from Satan stirs you, seek refuge in Allah.",
+            howAr: "والعلاجُ نفسُه في سورة الأعراف: ﴿وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيۡطَٰنِ نَزۡغٞ فَٱسۡتَعِذۡ بِٱللَّهِۚ إِنَّهُۥ سَمِيعٌ عَلِيمٌ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:97), with Ibn Kathir's tafsir; read with 23:96, 23:98 and 7:200",
+        refAr: "سورة المؤمنون، الآية ٩٧، مع تفسير ابن كثير؛ ومع الآيتين ٩٦ و٩٨ وسورة الأعراف ٢٠٠",
+        strength: "tafsir"
+      },
+      {
+        n: 118,
+        ar: "وَقُل رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ",
+        why: "And say: my Lord, forgive and have mercy, and You are the best of those who show mercy.\n\nThe surah that opened with 'the believers have succeeded' (23:1) closes with a du'a for forgiveness and mercy. Success does not end in pride; it ends in asking.\n\nEarlier the same words were the du'a of the believers whom the disbelievers mocked: our Lord, we have believed, so forgive us and have mercy on us, and You are the best of those who show mercy (23:109).",
+        whyAr: "﴿وَقُل رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ﴾.\n\nالسورةُ التي بدأت بقوله: ﴿قَدۡ أَفۡلَحَ ٱلۡمُؤۡمِنُونَ﴾، تُختم بدعاءٍ للمغفرة والرحمة. فالفلاحُ لا ينتهي بالغرور، بل بالسؤال.\n\nوقبلُ كانت الكلماتُ نفسها دعاءَ المؤمنين الذين سخر منهم الكافرون: ﴿رَبَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَا وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ﴾.",
+        plain: "The surah that opened with 'the believers have succeeded' (23:1) closes with a du'a for forgiveness and mercy. Success does not end in pride; it ends in asking. Earlier the same words were the du'a of the believers whom the disbelievers mocked: our Lord, we have believed, so forgive us and have mercy on us, and You are the best of those who show mercy (23:109).",
+        plainAr: "السورةُ التي بدأت بفلاح المؤمنين (المؤمنون ١) تُختم بدعاءٍ للمغفرة والرحمة. فالفلاحُ لا ينتهي بالغرور، بل بالسؤال. وقبلُ كانت الكلماتُ نفسها دعاءَ المؤمنين الذين سخر منهم الكافرون (المؤمنون ١٠٩): يعلنون إيمانَهم ويطلبون المغفرةَ والرحمة.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:1)",
+            ar: "قَدۡ أَفۡلَحَ ٱلۡمُؤۡمِنُونَ",
+            en: "Certainly will the believers have succeeded:",
+            how: "How the surah opened: the believers have succeeded.",
+            howAr: "وبدايةُ السورة: ﴿قَدۡ أَفۡلَحَ ٱلۡمُؤۡمِنُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:109)",
+            ar: "إِنَّهُۥ كَانَ فَرِيقٞ مِّنۡ عِبَادِي يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَا وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ",
+            en: "Indeed, there was a party of My servants who said, 'Our Lord, we have believed, so forgive us and have mercy upon us, and You are the best of the merciful.'",
+            how: "The same du'a earlier in the surah: our Lord, we have believed, so forgive us and have mercy on us.",
+            howAr: "والدعاءُ نفسُه قبلُ في السورة: ﴿رَبَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَا وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:118), read with 23:1 and 23:109",
+        refAr: "سورة المؤمنون، الآية ١١٨، مع الآيتين ١ و١٠٩",
+        strength: "quran"
       }
     ]
   },
@@ -6832,6 +6927,13 @@ const TADABBUR = {
             en: "And [they are] those who do not testify to falsehood, and when they pass near ill speech, they pass by with dignity.",
             how: "Later in the passage: those who do not witness falsehood, and pass by idle talk with dignity.",
             howAr: "وبعدُ في المقطع: ﴿وَٱلَّذِينَ لَا يَشۡهَدُونَ ٱلزُّورَ وَإِذَا مَرُّواْ بِٱللَّغۡوِ مَرُّواْ كِرَامٗا﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:75)",
+            ar: "أُوْلَٰٓئِكَ يُجۡزَوۡنَ ٱلۡغُرۡفَةَ بِمَا صَبَرُواْ وَيُلَقَّوۡنَ فِيهَا تَحِيَّةٗ وَسَلَٰمًا",
+            en: "Those will be awarded the Chamber for what they patiently endured, and they will be received therein with greetings and [words of] peace.",
+            how: "Where the description ends: they will be rewarded with the high chamber for their patience.",
+            howAr: "وحيث ينتهي الوصف: ﴿أُوْلَٰٓئِكَ يُجۡزَوۡنَ ٱلۡغُرۡفَةَ بِمَا صَبَرُواْ﴾."
           }
         ],
         ref: "Surah Al-Furqan (25:63) · Al-Mufradat, Ar-Raghib al-Isfahani, entry h-w-n",
@@ -6942,6 +7044,13 @@ const TADABBUR = {
             en: "And those who do not invoke with Allah another deity or kill the soul which Allah has forbidden [to be killed], except by right, and do not commit unlawful sexual intercourse. And whoever should do that will meet a penalty.",
             how: "The sins it answers, two verses before: calling on another god, killing, zina.",
             howAr: "والذنوبُ التي تجيبها، قبلها بآيتين: ﴿وَٱلَّذِينَ لَا يَدۡعُونَ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:69)",
+            ar: "يُضَٰعَفۡ لَهُ ٱلۡعَذَابُ يَوۡمَ ٱلۡقِيَٰمَةِ وَيَخۡلُدۡ فِيهِۦ مُهَانًا",
+            en: "Multiplied for him is the punishment on the Day of Resurrection, and he will abide therein humiliated -",
+            how: "The verse before: the punishment will be doubled for him, and he will remain in it disgraced.",
+            howAr: "والآيةُ التي قبلها: ﴿يُضَٰعَفۡ لَهُ ٱلۡعَذَابُ يَوۡمَ ٱلۡقِيَٰمَةِ وَيَخۡلُدۡ فِيهِۦ مُهَانًا﴾."
           }
         ],
         ref: "Surah Al-Furqan (25:70), read with 25:68-71 and Az-Zumar (39:53); the man whose sins were changed: Sahih Muslim 190, from Abu Dharr",
@@ -7226,11 +7335,140 @@ const TADABBUR = {
             en: "Say, \"Come, I will recite what your Lord has prohibited to you. [He commands] that you not associate anything with Him, and to parents, good treatment, and do not kill your children out of poverty; We will provide for you and them. And do not approach immoralities - what is apparent of them and what is concealed. And do not kill the soul which Allah has forbidden [to be killed] except by [legal] right. This has He instructed you that you may use reason.\"",
             how: "The same sins in Al-An'am: associate nothing with Him, do not kill, do not approach indecencies.",
             howAr: "والذنوبُ نفسُها في سورة الأنعام: ﴿أَلَّا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:69)",
+            ar: "يُضَٰعَفۡ لَهُ ٱلۡعَذَابُ يَوۡمَ ٱلۡقِيَٰمَةِ وَيَخۡلُدۡ فِيهِۦ مُهَانًا",
+            en: "Multiplied for him is the punishment on the Day of Resurrection, and he will abide therein humiliated -",
+            how: "The verse after: the punishment will be doubled for him on the Day of Resurrection.",
+            howAr: "والآيةُ التي بعدها: ﴿يُضَٰعَفۡ لَهُ ٱلۡعَذَابُ يَوۡمَ ٱلۡقِيَٰمَةِ﴾."
           }
         ],
         ref: "Surah Al-Furqan (25:68), read with 25:70 and 6:151; Sahih al-Bukhari 4761 (Abdullah ibn Mas'ud)",
         refAr: "سورة الفرقان، الآية ٦٨، مع الآية ٧٠ وسورة الأنعام ١٥١؛ صحيح البخاري ٤٧٦١ عن عبد الله بن مسعود",
         strength: "hadith"
+      },
+      {
+        n: 69,
+        ar: "يُضَٰعَفۡ لَهُ ٱلۡعَذَابُ يَوۡمَ ٱلۡقِيَٰمَةِ وَيَخۡلُدۡ فِيهِۦ مُهَانًا",
+        why: "The punishment will be doubled for him on the Day of Resurrection, and he will remain in it, disgraced.\n\nIt completes the verse before: whoever calls on another god, kills unjustly, or commits zina will meet the penalty (25:68). Here the penalty is described: doubled, lasting, and with disgrace.\n\nBut the very next verse opens the door: except whoever repents, believes and does righteous work — Allah will change their bad deeds into good ones (25:70).",
+        whyAr: "﴿يُضَٰعَفۡ لَهُ ٱلۡعَذَابُ يَوۡمَ ٱلۡقِيَٰمَةِ وَيَخۡلُدۡ فِيهِۦ مُهَانًا﴾.\n\nوهي تكمل الآيةَ التي قبلها: من أشرك بالله، أو قتل بغير حقّ، أو زنى، لقي جزاءه (الفرقان ٦٨). وهنا يُوصف الجزاء: مضاعفٌ، دائمٌ، ومعه الإهانة.\n\nلكنّ الآيةَ التالية مباشرةً تفتح الباب: ﴿إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلٗا صَٰلِحٗا فَأُوْلَٰٓئِكَ يُبَدِّلُ ٱللَّهُ سَيِّـَٔاتِهِمۡ حَسَنَٰتٖۗ﴾.",
+        plain: "It completes the verse before: whoever calls on another god, kills unjustly, or commits zina will meet the penalty (25:68). Here the penalty is described: doubled, lasting, and with disgrace. But the very next verse opens the door: except whoever repents, believes and does righteous work — Allah will change their bad deeds into good ones (25:70).",
+        plainAr: "تكمل الآيةَ التي قبلها: من أشرك بالله، أو قتل بغير حقّ، أو زنى، لقي جزاءه (الفرقان ٦٨). وهنا يُوصف الجزاء: مضاعفٌ، دائمٌ، ومعه الإهانة. لكنّ الآيةَ التالية مباشرةً تفتح الباب (الفرقان ٧٠): من تاب وأصلح يبدّل اللهُ سيّئاته حسنات.",
+        links: [
+          {
+            ref: "Surah Al-Furqan (25:68)",
+            ar: "وَٱلَّذِينَ لَا يَدۡعُونَ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ وَلَا يَقۡتُلُونَ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّ وَلَا يَزۡنُونَۚ وَمَن يَفۡعَلۡ ذَٰلِكَ يَلۡقَ أَثَامٗا",
+            en: "And those who do not invoke with Allah another deity or kill the soul which Allah has forbidden [to be killed], except by right, and do not commit unlawful sexual intercourse. And whoever should do that will meet a penalty.",
+            how: "The verse before: those who do not call on another god besides Allah, nor kill, nor commit zina.",
+            howAr: "والآيةُ التي قبلها: ﴿وَٱلَّذِينَ لَا يَدۡعُونَ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ وَلَا يَقۡتُلُونَ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّ وَلَا يَزۡنُونَۚ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:70)",
+            ar: "إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلٗا صَٰلِحٗا فَأُوْلَٰٓئِكَ يُبَدِّلُ ٱللَّهُ سَيِّـَٔاتِهِمۡ حَسَنَٰتٖۗ وَكَانَ ٱللَّهُ غَفُورٗا رَّحِيمٗا",
+            en: "Except for those who repent, believe and do righteous work. For them Allah will replace their evil deeds with good. And ever is Allah Forgiving and Merciful.",
+            how: "The verse after: except whoever repents, believes and does righteous work.",
+            howAr: "والآيةُ التي بعدها: ﴿إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلٗا صَٰلِحٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Furqan (25:69), read with 25:68 and 25:70",
+        refAr: "سورة الفرقان، الآية ٦٩، مع الآيتين ٦٨ و٧٠",
+        strength: "quran"
+      },
+      {
+        n: 75,
+        ar: "أُوْلَٰٓئِكَ يُجۡزَوۡنَ ٱلۡغُرۡفَةَ بِمَا صَبَرُواْ وَيُلَقَّوۡنَ فِيهَا تَحِيَّةٗ وَسَلَٰمًا",
+        why: "Those will be rewarded with the high chamber for their patience, and they will be met in it with greeting and peace.\n\nThe long description of the servants of the Most Merciful (25:63-74) ends with one reason for their reward: their patience.\n\nAr-Ra'd describes the same welcome from the angels: peace be upon you for your patience; how excellent is the final home (13:24).",
+        whyAr: "﴿أُوْلَٰٓئِكَ يُجۡزَوۡنَ ٱلۡغُرۡفَةَ بِمَا صَبَرُواْ وَيُلَقَّوۡنَ فِيهَا تَحِيَّةٗ وَسَلَٰمًا﴾.\n\nينتهي الوصفُ الطويل لعباد الرحمن (الفرقان ٦٣-٧٤) بسببٍ واحدٍ لجزائهم: صبرُهم.\n\nوسورةُ الرعد تصف الاستقبالَ نفسه من الملائكة: ﴿سَلَٰمٌ عَلَيۡكُم بِمَا صَبَرۡتُمۡۚ فَنِعۡمَ عُقۡبَى ٱلدَّارِ﴾.",
+        plain: "The long description of the servants of the Most Merciful (25:63-74) ends with one reason for their reward: their patience. Ar-Ra'd describes the same welcome from the angels: peace be upon you for your patience; how excellent is the final home (13:24).",
+        plainAr: "ينتهي الوصفُ الطويل لعباد الرحمن (الفرقان ٦٣-٧٤) بسببٍ واحدٍ لجزائهم: صبرُهم. وسورةُ الرعد تصف الاستقبالَ نفسه من الملائكة (الرعد ٢٤): سلامٌ لهم جزاءَ صبرهم، ونعم المنزلُ الأخير.",
+        links: [
+          {
+            ref: "Surah Al-Furqan (25:76)",
+            ar: "خَٰلِدِينَ فِيهَاۚ حَسُنَتۡ مُسۡتَقَرّٗا وَمُقَامٗا",
+            en: "Abiding eternally therein. Good is the settlement and residence.",
+            how: "The verse after: remaining in it — excellent as a place to settle and to stay.",
+            howAr: "والآيةُ التي بعدها: ﴿خَٰلِدِينَ فِيهَاۚ حَسُنَتۡ مُسۡتَقَرّٗا وَمُقَامٗا﴾."
+          },
+          {
+            ref: "Surah Ar-Ra'd (13:24)",
+            ar: "سَلَٰمٌ عَلَيۡكُم بِمَا صَبَرۡتُمۡۚ فَنِعۡمَ عُقۡبَى ٱلدَّارِ",
+            en: "\"Peace be upon you for what you patiently endured. And excellent is the final home.\"",
+            how: "The same welcome in Ar-Ra'd: peace be upon you for your patience.",
+            howAr: "والاستقبالُ نفسُه في سورة الرعد: ﴿سَلَٰمٌ عَلَيۡكُم بِمَا صَبَرۡتُمۡۚ فَنِعۡمَ عُقۡبَى ٱلدَّارِ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:63)",
+            ar: "وَعِبَادُ ٱلرَّحۡمَٰنِ ٱلَّذِينَ يَمۡشُونَ عَلَى ٱلۡأَرۡضِ هَوۡنٗا وَإِذَا خَاطَبَهُمُ ٱلۡجَٰهِلُونَ قَالُواْ سَلَٰمٗا",
+            en: "And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them [harshly], they say [words of] peace,",
+            how: "Where the description began: the servants of the Most Merciful walk on the earth gently.",
+            howAr: "وحيث بدأ الوصف: ﴿وَعِبَادُ ٱلرَّحۡمَٰنِ ٱلَّذِينَ يَمۡشُونَ عَلَى ٱلۡأَرۡضِ هَوۡنٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Furqan (25:75), read with 25:63-76 and 13:24",
+        refAr: "سورة الفرقان، الآية ٧٥، مع الآيات ٦٣ إلى ٧٦ وسورة الرعد ٢٤",
+        strength: "quran"
+      },
+      {
+        n: 76,
+        ar: "خَٰلِدِينَ فِيهَاۚ حَسُنَتۡ مُسۡتَقَرّٗا وَمُقَامٗا",
+        why: "Remaining in it — excellent as a place to settle and to stay.\n\nThe same two words were used of Hell in the du'a of the servants of the Most Merciful: evil as a place to settle and to stay (25:66). Here they return, turned to the opposite.\n\nThey asked to be kept from the first; they were given the second. The verse before named the reason: their patience (25:75).",
+        whyAr: "﴿خَٰلِدِينَ فِيهَاۚ حَسُنَتۡ مُسۡتَقَرّٗا وَمُقَامٗا﴾.\n\nاستُعملت الكلمتان نفسهما عن النار في دعاء عباد الرحمن: ﴿إِنَّهَا سَآءَتۡ مُسۡتَقَرّٗا وَمُقَامٗا﴾. وهنا تعودان، مقلوبتين إلى ضدّهما.\n\nسألوا أن يُصرفوا عن الأولى، فأُعطوا الثانية. والآيةُ قبلها ذكرت السبب: صبرَهم (الفرقان ٧٥).",
+        plain: "The same two words were used of Hell in the du'a of the servants of the Most Merciful: evil as a place to settle and to stay (25:66). Here they return, turned to the opposite. They asked to be kept from the first; they were given the second. The verse before named the reason: their patience (25:75).",
+        plainAr: "استُعملت الكلمتان نفسهما عن النار في دعاء عباد الرحمن (الفرقان ٦٦): ساءت منزلًا ومقامًا. وهنا تعودان، مقلوبتين إلى ضدّهما. سألوا أن يُصرفوا عن الأولى، فأُعطوا الثانية. والآيةُ قبلها ذكرت السبب: صبرَهم (الفرقان ٧٥).",
+        links: [
+          {
+            ref: "Surah Al-Furqan (25:66)",
+            ar: "إِنَّهَا سَآءَتۡ مُسۡتَقَرّٗا وَمُقَامٗا",
+            en: "Indeed, it is evil as a settlement and residence.\"",
+            how: "The same words of Hell, in their du'a: evil as a place to settle and to stay.",
+            howAr: "والكلمتان نفسهما عن النار في دعائهم: ﴿إِنَّهَا سَآءَتۡ مُسۡتَقَرّٗا وَمُقَامٗا﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:75)",
+            ar: "أُوْلَٰٓئِكَ يُجۡزَوۡنَ ٱلۡغُرۡفَةَ بِمَا صَبَرُواْ وَيُلَقَّوۡنَ فِيهَا تَحِيَّةٗ وَسَلَٰمًا",
+            en: "Those will be awarded the Chamber for what they patiently endured, and they will be received therein with greetings and [words of] peace.",
+            how: "The verse before: they will be rewarded with the high chamber for their patience.",
+            howAr: "والآيةُ التي قبلها: ﴿أُوْلَٰٓئِكَ يُجۡزَوۡنَ ٱلۡغُرۡفَةَ بِمَا صَبَرُواْ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:77)",
+            ar: "قُلۡ مَا يَعۡبَؤُاْ بِكُمۡ رَبِّي لَوۡلَا دُعَآؤُكُمۡۖ فَقَدۡ كَذَّبۡتُمۡ فَسَوۡفَ يَكُونُ لِزَامَۢا",
+            en: "Say, \"What would my Lord care for you if not for your supplication?\" For you [disbelievers] have denied, so your denial is going to be adherent.",
+            how: "The verse after, closing the surah: my Lord would not care about you, were it not for your calling on Him.",
+            howAr: "والآيةُ التي بعدها، خاتمةُ السورة: ﴿قُلۡ مَا يَعۡبَؤُاْ بِكُمۡ رَبِّي لَوۡلَا دُعَآؤُكُمۡۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Furqan (25:76), read with 25:66 and 25:75",
+        refAr: "سورة الفرقان، الآية ٧٦، مع الآيتين ٦٦ و٧٥",
+        strength: "quran"
+      },
+      {
+        n: 77,
+        ar: "قُلۡ مَا يَعۡبَؤُاْ بِكُمۡ رَبِّي لَوۡلَا دُعَآؤُكُمۡۖ فَقَدۡ كَذَّبۡتُمۡ فَسَوۡفَ يَكُونُ لِزَامَۢا",
+        why: "Say: my Lord would not care about you at all, were it not for your calling on Him. But you have denied, so it will cling to you.\n\nThe surah ends by putting a person's whole worth in one thing: his calling on Allah. Without it, Allah has no need of him at all.\n\nGhafir gives the other side of the same truth: your Lord said, call on Me, I will answer you (40:60).",
+        whyAr: "﴿قُلۡ مَا يَعۡبَؤُاْ بِكُمۡ رَبِّي لَوۡلَا دُعَآؤُكُمۡۖ فَقَدۡ كَذَّبۡتُمۡ فَسَوۡفَ يَكُونُ لِزَامَۢا﴾.\n\nتُختم السورةُ بوضع قيمة الإنسان كلّها في أمرٍ واحد: دعائه لربّه. فبغيره لا حاجةَ لله به أبدًا.\n\nوسورةُ غافر تذكر الجانبَ الآخر من الحقيقة نفسها: ﴿وَقَالَ رَبُّكُمُ ٱدۡعُونِيٓ أَسۡتَجِبۡ لَكُمۡۚ﴾.",
+        plain: "The surah ends by putting a person's whole worth in one thing: his calling on Allah. Without it, Allah has no need of him at all. Ghafir gives the other side of the same truth: your Lord said, call on Me, I will answer you (40:60).",
+        plainAr: "تُختم السورةُ بوضع قيمة الإنسان كلّها في أمرٍ واحد: دعائه لربّه. فبغيره لا حاجةَ لله به أبدًا. وسورةُ غافر تذكر الجانبَ الآخر من الحقيقة نفسها (غافر ٦٠): أن يدعوه الناسُ فيستجيب لهم.",
+        links: [
+          {
+            ref: "Surah Ghafir (40:60)",
+            ar: "وَقَالَ رَبُّكُمُ ٱدۡعُونِيٓ أَسۡتَجِبۡ لَكُمۡۚ إِنَّ ٱلَّذِينَ يَسۡتَكۡبِرُونَ عَنۡ عِبَادَتِي سَيَدۡخُلُونَ جَهَنَّمَ دَاخِرِينَ",
+            en: "And your Lord says, \"Call upon Me; I will respond to you.\" Indeed, those who disdain My worship will enter Hell [rendered] contemptible.",
+            how: "The other side in Ghafir: your Lord said, call on Me, I will answer you.",
+            howAr: "والجانبُ الآخر في سورة غافر: ﴿وَقَالَ رَبُّكُمُ ٱدۡعُونِيٓ أَسۡتَجِبۡ لَكُمۡۚ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:76)",
+            ar: "خَٰلِدِينَ فِيهَاۚ حَسُنَتۡ مُسۡتَقَرّٗا وَمُقَامٗا",
+            en: "Abiding eternally therein. Good is the settlement and residence.",
+            how: "The verse before: excellent as a place to settle and to stay.",
+            howAr: "والآيةُ التي قبلها: ﴿خَٰلِدِينَ فِيهَاۚ حَسُنَتۡ مُسۡتَقَرّٗا وَمُقَامٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Furqan (25:77), read with 40:60",
+        refAr: "سورة الفرقان، الآية ٧٧، مع سورة غافر ٦٠",
+        strength: "quran"
       }
     ]
   },
@@ -13298,6 +13536,13 @@ const TADABBUR = {
             en: "And if there comes to you from Satan an evil suggestion, then seek refuge in Allah. Indeed, He is the Hearing, the Knowing.",
             how: "Fussilat repeats the command after 'answer evil with good': seek refuge in Allah — He is the All-Hearing, the All-Knowing.",
             howAr: "وفصّلت تعيد الأمرَ بعد مقابلة الإساءة بالإحسان: ﴿فَٱسۡتَعِذۡ بِٱللَّهِۖ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:97)",
+            ar: "وَقُل رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ",
+            en: "And say, \"My Lord, I seek refuge in You from the incitements of the devils,",
+            how: "The du'a in Al-Mu'minun: my Lord, I seek refuge in You from the promptings of the devils.",
+            howAr: "والدعاءُ في سورة المؤمنون: ﴿وَقُل رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ﴾."
           }
         ],
         ref: "Surah Al-A'raf (7:200), read with 7:199, 7:201 and Fussilat (41:36); the prod as anger: Tafsir Ibn Kathir on 7:200; the two men: Sahih al-Bukhari 3282, from Sulayman ibn Surad",
@@ -22231,6 +22476,13 @@ const TADABBUR = {
             en: "And when My servants ask you, [O Muhammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me. So let them respond to Me [by obedience] and believe in Me that they may be [rightly] guided.",
             how: "Ghafir gives the command — call upon Me, I will answer — and puts not calling under arrogance. Al-Baqarah says how near the One being called is: I am near.",
             howAr: "غافرٌ تأمر: ﴿ٱدۡعُونِيٓ أَسۡتَجِبۡ لَكُمۡۚ﴾، وتجعل تركَ الدعاء من الاستكبار، والبقرةُ تقول كم هو قريبٌ من يُدعى: ﴿فَإِنِّي قَرِيبٌۖ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:77)",
+            ar: "قُلۡ مَا يَعۡبَؤُاْ بِكُمۡ رَبِّي لَوۡلَا دُعَآؤُكُمۡۖ فَقَدۡ كَذَّبۡتُمۡ فَسَوۡفَ يَكُونُ لِزَامَۢا",
+            en: "Say, \"What would my Lord care for you if not for your supplication?\" For you [disbelievers] have denied, so your denial is going to be adherent.",
+            how: "The other side in Al-Furqan: my Lord would not care about you, were it not for your calling on Him.",
+            howAr: "والجانبُ الآخر في سورة الفرقان: ﴿قُلۡ مَا يَعۡبَؤُاْ بِكُمۡ رَبِّي لَوۡلَا دُعَآؤُكُمۡۖ﴾."
           }
         ],
         ref: "Surah Ghafir (40:60)",
@@ -22548,6 +22800,13 @@ const TADABBUR = {
             en: "But none is granted it except those who are patient, and none is granted it except one having a great portion [of good].",
             how: "The next verse says how hard this is: none is granted it except those who are patient.",
             howAr: "والآيةُ التالية تذكر صعوبةَ ذلك: ﴿وَمَا يُلَقَّىٰهَآ إِلَّا ٱلَّذِينَ صَبَرُواْ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:96)",
+            ar: "ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ ٱلسَّيِّئَةَۚ نَحۡنُ أَعۡلَمُ بِمَا يَصِفُونَ",
+            en: "Repel, by [means of] what is best, [their] evil. We are most knowing of what they describe.",
+            how: "The same command in Al-Mu'minun: repel evil with what is best.",
+            howAr: "والأمرُ نفسُه في سورة المؤمنون: ﴿ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ ٱلسَّيِّئَةَۚ﴾."
           }
         ],
         ref: "Surah Fussilat (41:34), read with 41:35",
@@ -25495,6 +25754,13 @@ const TADABBUR = {
             en: "And they attribute to Allah that which they dislike, and their tongues assert the lie that they will have the best [from Him]. Assuredly, they will have the Fire, and they will be [therein] neglected.",
             how: "A few verses later: they attribute to Allah what they themselves dislike.",
             howAr: "وبعد آياتٍ قليلة: ﴿وَيَجۡعَلُونَ لِلَّهِ مَا يَكۡرَهُونَۚ﴾."
+          },
+          {
+            ref: "Surah At-Takwir (81:9)",
+            ar: "بِأَيِّ ذَنۢبٖ قُتِلَتۡ",
+            en: "For what sin she was killed",
+            how: "The question on the Day, in At-Takwir: for what sin she was killed.",
+            howAr: "والسؤالُ يومَ القيامة في سورة التكوير: ﴿بِأَيِّ ذَنۢبٖ قُتِلَتۡ﴾."
           }
         ],
         ref: "Surah An-Nahl (16:58), read with 16:59 and At-Takwir (81:8-9)",
@@ -27534,6 +27800,15 @@ const TADABBUR = {
         whyAr: "وقع هذا في تعداد أشراط الآخرة: ﴿إِذَا ٱلشَّمۡسُ كُوِّرَتۡ﴾، ﴿وَإِذَا ٱلنُّجُومُ ٱنكَدَرَتۡ﴾، ﴿وَإِذَا ٱلۡجِبَالُ سُيِّرَتۡ﴾، ﴿وَإِذَا ٱلۡبِحَارُ سُجِّرَتۡ﴾. حوادثُ الكون كلِّه، ثم **بنتٌ واحدة**.\n\nوهذا الموضعُ هو الحجّة: ففي زلزلة العالم بأسره تُفرد بآيةٍ جريمةٌ خاصّةٌ وقعت في الظلام على من لم يُقيّدها أحد. فلم يكن فيها شيءٌ من الصِّغَر بحيث يضيع.\n\nوالصياغةُ هي التي تجعلها فظيعةً على الجناة: ﴿**سُئِلَتۡ**﴾ هي، لا هم. فالتي لم يكن لها صوتٌ يوم دُفنت هي التي أُعطيت الكلام، والسؤالُ الموجَّه إليها — بأيّ ذنبٍ قُتلتُ؟ — لا جواب له، ولهذا بعينه وُجّه إليها دونهم. فالتهمةُ تُنكَر، وأمّا سؤالُ المجنيّ عليه على رؤوس الخلائق فلا يُنكَر.",
         plain: "It sits in a list of the end of the universe — the sun folded up, the stars falling, the seas set alight — and then one girl. A private crime nobody recorded is given its own verse. And she is the one asked, not they: the one with no voice is given the floor.",
         plainAr: "جاءت في سياق انتهاء الكون: الشمسُ تُكوَّر، والنجومُ تنكدر، والبحارُ تُسجَّر — ثم طفلةٌ واحدة. جريمةٌ خاصّةٌ لم يُسجّلها أحدٌ أُفردت بآية. والسؤالُ لها هي لا لهم: فأُعطيت الكلمةَ من لم يكن لها صوت.",
+        links: [
+          {
+            ref: "Surah At-Takwir (81:9)",
+            ar: "بِأَيِّ ذَنۢبٖ قُتِلَتۡ",
+            en: "For what sin she was killed",
+            how: "The verse after: for what sin she was killed.",
+            howAr: "والآيةُ التي بعدها: ﴿بِأَيِّ ذَنۢبٖ قُتِلَتۡ﴾."
+          }
+        ],
         ref: "Surah At-Takwir (81:8-9)",
         strength: "quran"
       },
@@ -27811,6 +28086,33 @@ const TADABBUR = {
         ref: "Surah At-Takwir (81:28), read with 81:27 and 81:29",
         refAr: "سورة التكوير، الآية ٢٨، مع الآيتين ٢٧ و٢٩",
         strength: "quran"
+      },
+      {
+        n: 9,
+        ar: "بِأَيِّ ذَنۢبٖ قُتِلَتۡ",
+        why: "For what sin she was killed.\n\nThe verse before: when the girl buried alive is asked (81:8). The question on the Day is put to her, the victim; Ibn Kathir explains that asking her is itself a threat to the one who killed her.\n\nAn-Nahl shows the moment it began: the father given news of a daughter hides from people, wondering whether to keep her in disgrace or bury her in the dust (16:58-59).",
+        whyAr: "﴿بِأَيِّ ذَنۢبٖ قُتِلَتۡ﴾.\n\nوالآيةُ التي قبلها: ﴿وَإِذَا ٱلۡمَوۡءُۥدَةُ سُئِلَتۡ﴾. فالسؤالُ يومَ القيامة يُوجَّه إليها، وهي المظلومة. ويوضّح ابنُ كثير أنّ سؤالها نفسه تهديدٌ لمن قتلها.\n\nوسورةُ النحل تصوّر اللحظةَ التي بدأ فيها ذلك: الأبُ الذي يُبشَّر بالبنت يتوارى عن الناس: ﴿أَيُمۡسِكُهُۥ عَلَىٰ هُونٍ أَمۡ يَدُسُّهُۥ فِي ٱلتُّرَابِۗ﴾.",
+        plain: "The verse before: when the girl buried alive is asked (81:8). The question on the Day is put to her, the victim; Ibn Kathir explains that asking her is itself a threat to the one who killed her. An-Nahl shows the moment it began: the father given news of a daughter hides from people, wondering whether to keep her in disgrace or bury her in the dust (16:58-59).",
+        plainAr: "الآيةُ التي قبلها (التكوير ٨): حين تُسأل البنتُ المدفونةُ حيّة. فالسؤالُ يومَ القيامة يُوجَّه إليها، وهي المظلومة. ويوضّح ابنُ كثير أنّ سؤالها نفسه تهديدٌ لمن قتلها. وسورةُ النحل تصوّر اللحظةَ التي بدأ فيها ذلك (النحل ٥٨-٥٩): الأبُ الذي يُبشَّر بالبنت يتوارى عن الناس، ويتردّد بين أن يبقيها على هوان وأن يدفنها في التراب.",
+        links: [
+          {
+            ref: "Surah At-Takwir (81:8)",
+            ar: "وَإِذَا ٱلۡمَوۡءُۥدَةُ سُئِلَتۡ",
+            en: "And when the girl [who was] buried alive is asked",
+            how: "The verse before: when the girl buried alive is asked.",
+            howAr: "والآيةُ التي قبلها: ﴿وَإِذَا ٱلۡمَوۡءُۥدَةُ سُئِلَتۡ﴾."
+          },
+          {
+            ref: "Surah An-Nahl (16:58)",
+            ar: "وَإِذَا بُشِّرَ أَحَدُهُم بِٱلۡأُنثَىٰ ظَلَّ وَجۡهُهُۥ مُسۡوَدّٗا وَهُوَ كَظِيمٞ",
+            en: "And when one of them is informed of [the birth of] a female, his face becomes dark, and he suppresses grief.",
+            how: "Where it began, in An-Nahl: when one of them is given news of a daughter, his face darkens.",
+            howAr: "وحيث بدأ ذلك، في سورة النحل: ﴿وَإِذَا بُشِّرَ أَحَدُهُم بِٱلۡأُنثَىٰ ظَلَّ وَجۡهُهُۥ مُسۡوَدّٗا﴾."
+          }
+        ],
+        ref: "Surah At-Takwir (81:9), with Ibn Kathir's tafsir; read with 81:8 and 16:58-59",
+        refAr: "سورة التكوير، الآية ٩، مع تفسير ابن كثير؛ ومع الآية ٨ وسورة النحل ٥٨ و٥٩",
+        strength: "tafsir"
       }
     ]
   },

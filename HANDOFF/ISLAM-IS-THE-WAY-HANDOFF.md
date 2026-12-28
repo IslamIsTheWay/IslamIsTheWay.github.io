@@ -8591,6 +8591,14 @@ the home count 578 → 666, runs counted in full):**
     81:29, 25:64, 25:70, 6:151). Home 1146. reader_live_this_verse timed
     out once on Page.goto (30 s) and passed on two re-runs — a load
     timeout, not a fault; re-run before deciding.
+72. 25:76 (pointed at) and 25:69, 25:75, 25:77, 81:9, 23:96, 23:97,
+    23:118 (Monday fill 28 December 2026, night; Quran only, with Ibn
+    Kathir on 81:9 (asking the girl is a threat to her killer) and 23:97
+    (the human enemy is won with kindness, the devil only by refuge).
+    Return links added in 25:68, 25:70, 25:63, 40:60, 81:8, 16:58, 41:34,
+    7:200, 23:1, 25:76). Home 1154. The one-way trap again, inside one set:
+    25:77 linked 25:76 (both new) — every link between two NEW entries
+    must be written in both entries' links.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
