@@ -8642,6 +8642,9 @@ the home count 578 → 666, runs counted in full):**
     al-Bukhari 3673 (Abu Sa'id: Uhud in gold would not reach their
     handful); Ibn Kathir on 'trustees' (57:7). Return links added in 57:4,
     57:11, 9:100, 57:12, 65:3, 64:1, 59:22). Home 1218.
+81. 57:2, 57:5, 57:6, 57:8, 57:9, 57:29, 64:10, 64:12 (Monday fill 29
+    December 2026, night; Quran only. Return links added in 57:3, 64:4,
+    57:7, 2:257, 57:28, 64:9, 64:13, 4:59). Home 1226.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

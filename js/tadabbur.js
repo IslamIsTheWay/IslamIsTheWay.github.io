@@ -2468,6 +2468,13 @@ const TADABBUR = {
             en: "It is He who confers blessing upon you, and His angels [ask Him to do so] that He may bring you out from darknesses into the light. And ever is He, to the believers, Merciful.",
             how: "Al-Ahzab names the means: He it is who sends blessings upon you, and His angels, to bring you out of the darknesses into the light.",
             howAr: "الأحزابُ تذكر الوسيلة: ﴿هُوَ ٱلَّذِي يُصَلِّي عَلَيۡكُمۡ وَمَلَٰٓئِكَتُهُۥ لِيُخۡرِجَكُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۚ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:9)",
+            ar: "هُوَ ٱلَّذِي يُنَزِّلُ عَلَىٰ عَبۡدِهِۦٓ ءَايَٰتِۭ بَيِّنَٰتٖ لِّيُخۡرِجَكُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۚ وَإِنَّ ٱللَّهَ بِكُمۡ لَرَءُوفٞ رَّحِيمٞ",
+            en: "It is He who sends down upon His Servant [Muhammad] verses of clear evidence that He may bring you out from darknesses into the light. And indeed, Allah is to you Kind and Merciful.",
+            how: "The same in Al-Hadid: He sends down clear signs, to bring you out of the darkness into the light.",
+            howAr: "والأمرُ نفسُه في سورة الحديد: ﴿لِّيُخۡرِجَكُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۚ﴾."
           }
         ],
         ref: "Surah Al-Baqarah (2:257), read with 2:256 and Al-An'am (6:1)",
@@ -11655,6 +11662,13 @@ const TADABBUR = {
             en: "And give full measure when you measure, and weigh with an even balance. That is the best [way] and best in result.",
             how: "The same closing words in Al-Isra, after fair measure: that is better and best in outcome.",
             howAr: "والخاتمةُ نفسُها في سورة الإسراء، بعد الكيل العادل: ﴿ذَٰلِكَ خَيۡرٞ وَأَحۡسَنُ تَأۡوِيلٗا﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:12)",
+            ar: "وَأَطِيعُواْ ٱللَّهَ وَأَطِيعُواْ ٱلرَّسُولَۚ فَإِن تَوَلَّيۡتُمۡ فَإِنَّمَا عَلَىٰ رَسُولِنَا ٱلۡبَلَٰغُ ٱلۡمُبِينُ",
+            en: "And obey Allah and obey the Messenger; but if you turn away - then upon Our Messenger is only [the duty of] clear notification.",
+            how: "The same command in At-Taghabun: obey Allah and obey the Messenger; the Messenger's duty is to deliver clearly.",
+            howAr: "والأمرُ نفسُه في سورة التغابن: ﴿وَأَطِيعُواْ ٱللَّهَ وَأَطِيعُواْ ٱلرَّسُولَۚ﴾، ﴿فَإِنَّمَا عَلَىٰ رَسُولِنَا ٱلۡبَلَٰغُ ٱلۡمُبِينُ﴾."
           }
         ],
         ref: "Surah An-Nisa (4:59), with Ibn Kathir's tafsir; read with 4:58; Sahih al-Bukhari 4584 (Ibn Abbas)",
@@ -17595,6 +17609,13 @@ const TADABBUR = {
             en: "It is He who created the heavens and earth in six days and then established Himself above the Throne. He knows what penetrates into the earth and what emerges from it and what descends from the heaven and what ascends therein; and He is with you wherever you are. And Allah, of what you do, is Seeing.",
             how: "The verse after: He is with you wherever you are.",
             howAr: "والآيةُ التي بعدها: ﴿وَهُوَ مَعَكُمۡ أَيۡنَ مَا كُنتُمۡۚ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:2)",
+            ar: "لَهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ يُحۡيِۦ وَيُمِيتُۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ",
+            en: "His is the dominion of the heavens and earth. He gives life and causes death, and He is over all things competent.",
+            how: "The verse before: His is the kingdom of the heavens and the earth; He gives life and causes death.",
+            howAr: "والآيةُ التي قبلها: ﴿لَهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ يُحۡيِۦ وَيُمِيتُۖ﴾."
           }
         ],
         ref: "Surah Al-Hadid (57:3), read with 57:4; Sahih Muslim, Book of Remembrance and Du'a (Abu Hurairah)",
@@ -17622,6 +17643,13 @@ const TADABBUR = {
             en: "Who is it that would loan Allah a goodly loan so He will multiply it for him and he will have a noble reward?",
             how: "Four verses later: who will lend Allah a goodly loan?",
             howAr: "وبعد أربع آيات: ﴿مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:8)",
+            ar: "وَمَا لَكُمۡ لَا تُؤۡمِنُونَ بِٱللَّهِ وَٱلرَّسُولُ يَدۡعُوكُمۡ لِتُؤۡمِنُواْ بِرَبِّكُمۡ وَقَدۡ أَخَذَ مِيثَٰقَكُمۡ إِن كُنتُم مُّؤۡمِنِينَ",
+            en: "And why do you not believe in Allah while the Messenger invites you to believe in your Lord and He has taken your covenant, if you should [truly] be believers?",
+            how: "The verse after: why do you not believe in Allah, when the Messenger is calling you?",
+            howAr: "والآيةُ التي بعدها: ﴿وَمَا لَكُمۡ لَا تُؤۡمِنُونَ بِٱللَّهِ وَٱلرَّسُولُ يَدۡعُوكُمۡ لِتُؤۡمِنُواْ﴾."
           }
         ],
         ref: "Surah Al-Hadid (57:7), with Ibn Kathir's tafsir; read with 57:10",
@@ -17669,10 +17697,172 @@ const TADABBUR = {
             en: "On the Day you see the believing men and believing women, their light proceeding before them and on their right, [it will be said], \"Your good tidings today are [of] gardens beneath which rivers flow, wherein you will abide eternally.\" That is what is the great attainment.",
             how: "The light earlier in the surah: their light running ahead of them and on their right.",
             howAr: "والنورُ قبلُ في السورة: ﴿يَسۡعَىٰ نُورُهُم بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَٰنِهِمۖ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:29)",
+            ar: "لِّئَلَّا يَعۡلَمَ أَهۡلُ ٱلۡكِتَٰبِ أَلَّا يَقۡدِرُونَ عَلَىٰ شَيۡءٖ مِّن فَضۡلِ ٱللَّهِ وَأَنَّ ٱلۡفَضۡلَ بِيَدِ ٱللَّهِ يُؤۡتِيهِ مَن يَشَآءُۚ وَٱللَّهُ ذُو ٱلۡفَضۡلِ ٱلۡعَظِيمِ",
+            en: "[This is] so that the People of the Scripture may know that they are not able [to obtain] anything from the bounty of Allah and that [all] bounty is in the hand of Allah; He gives it to whom He wills. And Allah is the possessor of great bounty.",
+            how: "The verse after: bounty is in Allah's hand; He gives it to whom He wills.",
+            howAr: "والآيةُ التي بعدها: ﴿وَأَنَّ ٱلۡفَضۡلَ بِيَدِ ٱللَّهِ يُؤۡتِيهِ مَن يَشَآءُۚ﴾."
           }
         ],
         ref: "Surah Al-Hadid (57:28), read with 57:12",
         refAr: "سورة الحديد، الآية ٢٨، مع الآية ١٢",
+        strength: "quran"
+      },
+      {
+        n: 2,
+        ar: "لَهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ يُحۡيِۦ وَيُمِيتُۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ",
+        why: "His is the kingdom of the heavens and the earth. He gives life and causes death, and He has power over all things.\n\nAfter all creation glorifies Him (57:1), the surah names why: the kingdom is His, life and death are in His hand, and nothing is beyond His power.\n\nThe next verse adds His four names: the First and the Last, the Manifest and the Hidden (57:3). And three verses later the kingdom is named again, with where everything goes: to Allah all matters return (57:5).",
+        whyAr: "﴿لَهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ يُحۡيِۦ وَيُمِيتُۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ﴾.\n\nبعد تسبيح الخلق كلّه له (الحديد ١)، تذكر السورةُ السبب: المُلكُ له، والحياةُ والموت بيده، ولا يعجزه شيء.\n\nوالآيةُ التالية تضيف أسماءه الأربعة: ﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ﴾. وبعد ثلاث آياتٍ يُذكر المُلكُ مرّةً أخرى، ومعه المرجع: ﴿وَإِلَى ٱللَّهِ تُرۡجَعُ ٱلۡأُمُورُ﴾.",
+        plain: "After all creation glorifies Him (57:1), the surah names why: the kingdom is His, life and death are in His hand, and nothing is beyond His power. The next verse adds four of His names (57:3). And three verses later the kingdom is named again, with where everything goes: to Allah all matters return (57:5).",
+        plainAr: "بعد تسبيح الخلق كلّه له (الحديد ١)، تذكر السورةُ السبب: المُلكُ له، والحياةُ والموت بيده، ولا يعجزه شيء. والآيةُ التالية تضيف أربعةً من أسمائه (الحديد ٣). وبعد ثلاث آياتٍ يُذكر المُلكُ مرّةً أخرى، ومعه المرجع (الحديد ٥): إليه تعود الأمورُ كلُّها.",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:3)",
+            ar: "هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ",
+            en: "He is the First and the Last, the Ascendant and the Intimate, and He is, of all things, Knowing.",
+            how: "The verse after: He is the First and the Last, the Manifest and the Hidden.",
+            howAr: "والآيةُ التي بعدها: ﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:5)",
+            ar: "لَّهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَإِلَى ٱللَّهِ تُرۡجَعُ ٱلۡأُمُورُ",
+            en: "His is the dominion of the heavens and earth. And to Allah are returned [all] matters.",
+            how: "Three verses after: His is the kingdom of the heavens and the earth, and to Allah all matters return.",
+            howAr: "وبعدها بثلاث آيات: ﴿لَّهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَإِلَى ٱللَّهِ تُرۡجَعُ ٱلۡأُمُورُ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:2), read with 57:1, 57:3 and 57:5",
+        refAr: "سورة الحديد، الآية ٢، مع الآيات ١ و٣ و٥",
+        strength: "quran"
+      },
+      {
+        n: 5,
+        ar: "لَّهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَإِلَى ٱللَّهِ تُرۡجَعُ ٱلۡأُمُورُ",
+        why: "His is the kingdom of the heavens and the earth, and to Allah all matters are returned.\n\nThe kingdom was named in 57:2 with life and death; here it is named again with the return: whatever happens, every matter ends with Him.\n\nThe next verse shows that kingdom at work every day: He merges the night into the day and the day into the night (57:6).",
+        whyAr: "﴿لَّهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَإِلَى ٱللَّهِ تُرۡجَعُ ٱلۡأُمُورُ﴾.\n\nذُكر المُلكُ في الآية ٢ مع الحياة والموت، وهنا يُذكر مرّةً أخرى مع المرجع: مهما حدث، فكلُّ أمرٍ ينتهي إليه.\n\nوالآيةُ التالية تُري هذا المُلكَ يعمل كلَّ يوم: ﴿يُولِجُ ٱلَّيۡلَ فِي ٱلنَّهَارِ وَيُولِجُ ٱلنَّهَارَ فِي ٱلَّيۡلِۚ﴾.",
+        plain: "The kingdom was named in 57:2 with life and death; here it is named again with the return: whatever happens, every matter ends with Him. The next verse shows that kingdom at work every day: He merges the night into the day and the day into the night (57:6).",
+        plainAr: "ذُكر المُلكُ في الآية ٢ مع الحياة والموت، وهنا يُذكر مرّةً أخرى مع المرجع: مهما حدث، فكلُّ أمرٍ ينتهي إليه. والآيةُ التالية تُري هذا المُلكَ يعمل كلَّ يوم (الحديد ٦): يدخل الليلُ في النهار، والنهارُ في الليل.",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:2)",
+            ar: "لَهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ يُحۡيِۦ وَيُمِيتُۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ",
+            en: "His is the dominion of the heavens and earth. He gives life and causes death, and He is over all things competent.",
+            how: "The same kingdom in 57:2: He gives life and causes death.",
+            howAr: "والمُلكُ نفسُه في الآية ٢: ﴿لَهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ يُحۡيِۦ وَيُمِيتُۖ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:6)",
+            ar: "يُولِجُ ٱلَّيۡلَ فِي ٱلنَّهَارِ وَيُولِجُ ٱلنَّهَارَ فِي ٱلَّيۡلِۚ وَهُوَ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+            en: "He causes the night to enter the day and causes the day to enter the night, and he is Knowing of that within the breasts.",
+            how: "The verse after: He merges the night into the day and the day into the night.",
+            howAr: "والآيةُ التي بعدها: ﴿يُولِجُ ٱلَّيۡلَ فِي ٱلنَّهَارِ وَيُولِجُ ٱلنَّهَارَ فِي ٱلَّيۡلِۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:5), read with 57:2 and 57:6",
+        refAr: "سورة الحديد، الآية ٥، مع الآيتين ٢ و٦",
+        strength: "quran"
+      },
+      {
+        n: 6,
+        ar: "يُولِجُ ٱلَّيۡلَ فِي ٱلنَّهَارِ وَيُولِجُ ٱلنَّهَارَ فِي ٱلَّيۡلِۚ وَهُوَ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+        why: "He merges the night into the day and the day into the night, and He knows what is in the hearts.\n\nEvery day the night gives way to the day, and the day to the night. The same verse joins this vast order with His knowledge of what is in the hearts.\n\nAt-Taghabun ends a verse with the same words: Allah knows what is in the hearts (64:4).",
+        whyAr: "﴿يُولِجُ ٱلَّيۡلَ فِي ٱلنَّهَارِ وَيُولِجُ ٱلنَّهَارَ فِي ٱلَّيۡلِۚ وَهُوَ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ﴾.\n\nكلَّ يومٍ يتراجع الليلُ أمامَ النهار، والنهارُ أمامَ الليل. والآيةُ نفسها تجمع هذا النظامَ الواسع مع علمه بما في القلوب.\n\nوسورةُ التغابن تختم آيةً بالكلمات نفسها: ﴿وَٱللَّهُ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ﴾.",
+        plain: "Every day the night gives way to the day, and the day to the night. The same verse joins this vast order with His knowledge of what is in the hearts. At-Taghabun ends a verse with the same words: Allah knows what is in the hearts (64:4).",
+        plainAr: "كلَّ يومٍ يتراجع الليلُ أمامَ النهار، والنهارُ أمامَ الليل. والآيةُ نفسها تجمع هذا النظامَ الواسع مع علمه بما في القلوب. وسورةُ التغابن تختم آيةً بالكلمات نفسها (التغابن ٤).",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:5)",
+            ar: "لَّهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَإِلَى ٱللَّهِ تُرۡجَعُ ٱلۡأُمُورُ",
+            en: "His is the dominion of the heavens and earth. And to Allah are returned [all] matters.",
+            how: "The verse before: His is the kingdom of the heavens and the earth.",
+            howAr: "والآيةُ التي قبلها: ﴿لَّهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:4)",
+            ar: "يَعۡلَمُ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَيَعۡلَمُ مَا تُسِرُّونَ وَمَا تُعۡلِنُونَۚ وَٱللَّهُ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+            en: "He knows what is within the heavens and earth and knows what you conceal and what you declare. And Allah is Knowing of that within the breasts.",
+            how: "The same ending in At-Taghabun: Allah knows what is in the hearts.",
+            howAr: "والخاتمةُ نفسُها في سورة التغابن: ﴿وَٱللَّهُ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:6), read with 57:5 and 64:4",
+        refAr: "سورة الحديد، الآية ٦، مع الآية ٥ وسورة التغابن ٤",
+        strength: "quran"
+      },
+      {
+        n: 8,
+        ar: "وَمَا لَكُمۡ لَا تُؤۡمِنُونَ بِٱللَّهِ وَٱلرَّسُولُ يَدۡعُوكُمۡ لِتُؤۡمِنُواْ بِرَبِّكُمۡ وَقَدۡ أَخَذَ مِيثَٰقَكُمۡ إِن كُنتُم مُّؤۡمِنِينَ",
+        why: "Why do you not believe in Allah, when the Messenger is calling you to believe in your Lord, and He has taken your pledge, if you are believers?\n\nTwo reasons are given for faith that leave no excuse: the Messenger is among you, calling; and a pledge has already been taken from you.\n\nThe verse after says what the Messenger brings: clear signs, sent down to bring you out of the darkness into the light (57:9).",
+        whyAr: "﴿وَمَا لَكُمۡ لَا تُؤۡمِنُونَ بِٱللَّهِ وَٱلرَّسُولُ يَدۡعُوكُمۡ لِتُؤۡمِنُواْ بِرَبِّكُمۡ وَقَدۡ أَخَذَ مِيثَٰقَكُمۡ إِن كُنتُم مُّؤۡمِنِينَ﴾.\n\nيُذكر للإيمان سببان لا يتركان عذرًا: الرسولُ بينكم يدعو، والميثاقُ قد أُخذ منكم.\n\nوالآيةُ التالية تذكر ما يأتي به الرسول: ﴿هُوَ ٱلَّذِي يُنَزِّلُ عَلَىٰ عَبۡدِهِۦٓ ءَايَٰتِۭ بَيِّنَٰتٖ لِّيُخۡرِجَكُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۚ﴾.",
+        plain: "Two reasons are given for faith that leave no excuse: the Messenger is among you, calling; and a pledge has already been taken from you. The verse after says what the Messenger brings: clear signs, sent down to bring you out of the darkness into the light (57:9).",
+        plainAr: "يُذكر للإيمان سببان لا يتركان عذرًا: الرسولُ بينكم يدعو، والميثاقُ قد أُخذ منكم. والآيةُ التالية تذكر ما يأتي به الرسول (الحديد ٩): آياتٌ واضحة تُخرجكم من الظلام إلى الضياء.",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:7)",
+            ar: "ءَامِنُواْ بِٱللَّهِ وَرَسُولِهِۦ وَأَنفِقُواْ مِمَّا جَعَلَكُم مُّسۡتَخۡلَفِينَ فِيهِۖ فَٱلَّذِينَ ءَامَنُواْ مِنكُمۡ وَأَنفَقُواْ لَهُمۡ أَجۡرٞ كَبِيرٞ",
+            en: "Believe in Allah and His Messenger and spend out of that in which He has made you successors. For those who have believed among you and spent, there will be a great reward.",
+            how: "The verse before: believe in Allah and His Messenger, and spend.",
+            howAr: "والآيةُ التي قبلها: ﴿ءَامِنُواْ بِٱللَّهِ وَرَسُولِهِۦ وَأَنفِقُواْ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:9)",
+            ar: "هُوَ ٱلَّذِي يُنَزِّلُ عَلَىٰ عَبۡدِهِۦٓ ءَايَٰتِۭ بَيِّنَٰتٖ لِّيُخۡرِجَكُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۚ وَإِنَّ ٱللَّهَ بِكُمۡ لَرَءُوفٞ رَّحِيمٞ",
+            en: "It is He who sends down upon His Servant [Muhammad] verses of clear evidence that He may bring you out from darknesses into the light. And indeed, Allah is to you Kind and Merciful.",
+            how: "The verse after: He sends down clear signs on His servant, to bring you out of the darkness into the light.",
+            howAr: "والآيةُ التي بعدها: ﴿هُوَ ٱلَّذِي يُنَزِّلُ عَلَىٰ عَبۡدِهِۦٓ ءَايَٰتِۭ بَيِّنَٰتٖ لِّيُخۡرِجَكُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:8), read with 57:7 and 57:9",
+        refAr: "سورة الحديد، الآية ٨، مع الآيتين ٧ و٩",
+        strength: "quran"
+      },
+      {
+        n: 9,
+        ar: "هُوَ ٱلَّذِي يُنَزِّلُ عَلَىٰ عَبۡدِهِۦٓ ءَايَٰتِۭ بَيِّنَٰتٖ لِّيُخۡرِجَكُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۚ وَإِنَّ ٱللَّهَ بِكُمۡ لَرَءُوفٞ رَّحِيمٞ",
+        why: "He is the One who sends down clear signs on His servant, to bring you out of the darkness into the light. Allah is Kind and Merciful to you.\n\nThe revelation is described by its purpose: to bring people out of darkness into light. The verse ends with two names of gentleness: Kind, Merciful.\n\nAl-Baqarah says the same of Allah's care for the believers: Allah is the ally of those who believe; He brings them out of the darkness into the light (2:257).",
+        whyAr: "﴿هُوَ ٱلَّذِي يُنَزِّلُ عَلَىٰ عَبۡدِهِۦٓ ءَايَٰتِۭ بَيِّنَٰتٖ لِّيُخۡرِجَكُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۚ وَإِنَّ ٱللَّهَ بِكُمۡ لَرَءُوفٞ رَّحِيمٞ﴾.\n\nيُوصف الوحيُ بغايته: أن يُخرج الناسَ من الظلام إلى الضياء. وتُختم الآيةُ باسمين من أسماء الرفق: الرؤوف، الرحيم.\n\nوسورةُ البقرة تذكر ذلك عن رعاية الله للمؤمنين: ﴿ٱللَّهُ وَلِيُّ ٱلَّذِينَ ءَامَنُواْ يُخۡرِجُهُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۖ﴾.",
+        plain: "The revelation is described by its purpose: to bring people out of darkness into light. The verse ends with two names of gentleness: Kind, Merciful. Al-Baqarah says the same of Allah's care for the believers: Allah is the ally of those who believe; He brings them out of the darkness into the light (2:257).",
+        plainAr: "يُوصف الوحيُ بغايته: أن يُخرج الناسَ من الظلام إلى الضياء. وتُختم الآيةُ باسمين من أسماء الرفق: الرؤوف، الرحيم. وسورةُ البقرة تذكر ذلك عن رعاية الله للمؤمنين (البقرة ٢٥٧): هو وليُّهم، ينقلهم من الظلام إلى الضياء.",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:8)",
+            ar: "وَمَا لَكُمۡ لَا تُؤۡمِنُونَ بِٱللَّهِ وَٱلرَّسُولُ يَدۡعُوكُمۡ لِتُؤۡمِنُواْ بِرَبِّكُمۡ وَقَدۡ أَخَذَ مِيثَٰقَكُمۡ إِن كُنتُم مُّؤۡمِنِينَ",
+            en: "And why do you not believe in Allah while the Messenger invites you to believe in your Lord and He has taken your covenant, if you should [truly] be believers?",
+            how: "The verse before: why do you not believe in Allah, when the Messenger is calling you?",
+            howAr: "والآيةُ التي قبلها: ﴿وَمَا لَكُمۡ لَا تُؤۡمِنُونَ بِٱللَّهِ وَٱلرَّسُولُ يَدۡعُوكُمۡ لِتُؤۡمِنُواْ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:257)",
+            ar: "ٱللَّهُ وَلِيُّ ٱلَّذِينَ ءَامَنُواْ يُخۡرِجُهُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۖ وَٱلَّذِينَ كَفَرُوٓاْ أَوۡلِيَآؤُهُمُ ٱلطَّٰغُوتُ يُخۡرِجُونَهُم مِّنَ ٱلنُّورِ إِلَى ٱلظُّلُمَٰتِۗ أُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلنَّارِۖ هُمۡ فِيهَا خَٰلِدُونَ",
+            en: "Allah is the ally of those who believe. He brings them out from darknesses into the light. And those who disbelieve - their allies are Taghut. They take them out of the light into darknesses. Those are the companions of the Fire; they will abide eternally therein.",
+            how: "The same in Al-Baqarah: Allah is the ally of those who believe; He brings them out of the darkness into the light.",
+            howAr: "والأمرُ نفسُه في سورة البقرة: ﴿ٱللَّهُ وَلِيُّ ٱلَّذِينَ ءَامَنُواْ يُخۡرِجُهُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:9), read with 57:8 and 2:257",
+        refAr: "سورة الحديد، الآية ٩، مع الآية ٨ وسورة البقرة ٢٥٧",
+        strength: "quran"
+      },
+      {
+        n: 29,
+        ar: "لِّئَلَّا يَعۡلَمَ أَهۡلُ ٱلۡكِتَٰبِ أَلَّا يَقۡدِرُونَ عَلَىٰ شَيۡءٖ مِّن فَضۡلِ ٱللَّهِ وَأَنَّ ٱلۡفَضۡلَ بِيَدِ ٱللَّهِ يُؤۡتِيهِ مَن يَشَآءُۚ وَٱللَّهُ ذُو ٱلۡفَضۡلِ ٱلۡعَظِيمِ",
+        why: "So that the People of the Book may know that they have no power over any of Allah's bounty, and that bounty is in Allah's hand; He gives it to whom He wills, and Allah is the Lord of great bounty.\n\nThe verse before promised the believers a double share of His mercy, a light and forgiveness (57:28). This verse closes the surah: bounty is not owned by any people; it is in Allah's hand alone.\n\nThe surah ends with the word bounty, three times in one verse.",
+        whyAr: "﴿لِّئَلَّا يَعۡلَمَ أَهۡلُ ٱلۡكِتَٰبِ أَلَّا يَقۡدِرُونَ عَلَىٰ شَيۡءٖ مِّن فَضۡلِ ٱللَّهِ وَأَنَّ ٱلۡفَضۡلَ بِيَدِ ٱللَّهِ يُؤۡتِيهِ مَن يَشَآءُۚ وَٱللَّهُ ذُو ٱلۡفَضۡلِ ٱلۡعَظِيمِ﴾.\n\nوعدت الآيةُ قبلها المؤمنين بنصيبين من الرحمة، ونورٍ ومغفرة (الحديد ٢٨). وهذه الآيةُ تختم السورة: الفضلُ لا تملكه أمّةٌ من الأمم، بل هو بيد الله وحده.\n\nوتنتهي السورةُ بكلمة الفضل، ثلاثَ مرّاتٍ في آيةٍ واحدة.",
+        plain: "The verse before promised the believers a double share of His mercy, a light and forgiveness (57:28). This verse closes the surah: bounty is not owned by any people; it is in Allah's hand alone. The surah ends with the word bounty, three times in one verse.",
+        plainAr: "وعدت الآيةُ قبلها المؤمنين بنصيبين من الرحمة، ونورٍ ومغفرة (الحديد ٢٨). وهذه الآيةُ تختم السورة: الفضلُ لا تملكه أمّةٌ من الأمم، بل هو بيد الله وحده. وتنتهي السورةُ بكلمة الفضل، ثلاثَ مرّاتٍ في آيةٍ واحدة.",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:28)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَءَامِنُواْ بِرَسُولِهِۦ يُؤۡتِكُمۡ كِفۡلَيۡنِ مِن رَّحۡمَتِهِۦ وَيَجۡعَل لَّكُمۡ نُورٗا تَمۡشُونَ بِهِۦ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ غَفُورٞ رَّحِيمٞ",
+            en: "O you who have believed, fear Allah and believe in His Messenger; He will [then] give you a double portion of His mercy and make for you a light by which you will walk and forgive you; and Allah is Forgiving and Merciful.",
+            how: "The verse before: He will give you a double share of His mercy, and a light to walk by.",
+            howAr: "والآيةُ التي قبلها: ﴿يُؤۡتِكُمۡ كِفۡلَيۡنِ مِن رَّحۡمَتِهِۦ وَيَجۡعَل لَّكُمۡ نُورٗا تَمۡشُونَ بِهِۦ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:29), read with 57:28",
+        refAr: "سورة الحديد، الآية ٢٩، مع الآية ٢٨",
         strength: "quran"
       }
     ]
@@ -19073,6 +19263,13 @@ const TADABBUR = {
             en: "Does He who created not know, while He is the Subtle, the Acquainted?",
             how: "Al-Mulk: does He not know, the One who created?",
             howAr: "وسورةُ الملك: ﴿أَلَا يَعۡلَمُ مَنۡ خَلَقَ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:6)",
+            ar: "يُولِجُ ٱلَّيۡلَ فِي ٱلنَّهَارِ وَيُولِجُ ٱلنَّهَارَ فِي ٱلَّيۡلِۚ وَهُوَ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+            en: "He causes the night to enter the day and causes the day to enter the night, and he is Knowing of that within the breasts.",
+            how: "The same ending in Al-Hadid: He knows what is in the hearts.",
+            howAr: "والخاتمةُ نفسُها في سورة الحديد: ﴿وَهُوَ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ﴾."
           }
         ],
         ref: "Surah At-Taghabun (64:4), read with 64:3 and 67:14",
@@ -19215,6 +19412,13 @@ const TADABBUR = {
             en: "Every soul will taste death, and you will only be given your [full] compensation on the Day of Resurrection. So he who is drawn away from the Fire and admitted to Paradise has attained [his desire]. And what is the life of this world except the enjoyment of delusion.",
             how: "The same triumph in Al Imran: whoever is moved away from the Fire and admitted to Paradise has triumphed.",
             howAr: "والفوزُ نفسُه في سورة آل عمران: ﴿فَمَن زُحۡزِحَ عَنِ ٱلنَّارِ وَأُدۡخِلَ ٱلۡجَنَّةَ فَقَدۡ فَازَۗ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:10)",
+            ar: "وَٱلَّذِينَ كَفَرُواْ وَكَذَّبُواْ بِـَٔايَٰتِنَآ أُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلنَّارِ خَٰلِدِينَ فِيهَاۖ وَبِئۡسَ ٱلۡمَصِيرُ",
+            en: "But the ones who disbelieved and denied Our verses - those are the companions of the Fire, abiding eternally therein; and wretched is the destination.",
+            how: "The verse after: those who disbelieve and deny Our signs are the companions of the Fire.",
+            howAr: "والآيةُ التي بعدها: ﴿وَٱلَّذِينَ كَفَرُواْ وَكَذَّبُواْ بِـَٔايَٰتِنَآ أُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلنَّارِ﴾."
           }
         ],
         ref: "Surah At-Taghabun (64:9), with Ibn Kathir's tafsir (from Ibn Abbas); read with 3:185",
@@ -19235,6 +19439,13 @@ const TADABBUR = {
             en: "And will provide for him from where he does not expect. And whoever relies upon Allah - then He is sufficient for him. Indeed, Allah will accomplish His purpose. Allah has already set for everything a [decreed] extent.",
             how: "The promise in At-Talaq: whoever puts his trust in Allah, He is enough for him.",
             howAr: "والوعدُ في سورة الطلاق: ﴿وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:12)",
+            ar: "وَأَطِيعُواْ ٱللَّهَ وَأَطِيعُواْ ٱلرَّسُولَۚ فَإِن تَوَلَّيۡتُمۡ فَإِنَّمَا عَلَىٰ رَسُولِنَا ٱلۡبَلَٰغُ ٱلۡمُبِينُ",
+            en: "And obey Allah and obey the Messenger; but if you turn away - then upon Our Messenger is only [the duty of] clear notification.",
+            how: "The verse before: obey Allah and obey the Messenger.",
+            howAr: "والآيةُ التي قبلها: ﴿وَأَطِيعُواْ ٱللَّهَ وَأَطِيعُواْ ٱلرَّسُولَۚ﴾."
           }
         ],
         ref: "Surah At-Taghabun (64:13), read with 65:3",
@@ -19266,6 +19477,53 @@ const TADABBUR = {
         ],
         ref: "Surah At-Taghabun (64:18), read with 64:1 and 59:22",
         refAr: "سورة التغابن، الآية ١٨، مع الآية ١ وسورة الحشر ٢٢",
+        strength: "quran"
+      },
+      {
+        n: 10,
+        ar: "وَٱلَّذِينَ كَفَرُواْ وَكَذَّبُواْ بِـَٔايَٰتِنَآ أُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلنَّارِ خَٰلِدِينَ فِيهَاۖ وَبِئۡسَ ٱلۡمَصِيرُ",
+        why: "And those who disbelieve and deny Our signs — they are the companions of the Fire, remaining in it; and what an evil destination.\n\nThe Day of mutual loss and gain (64:9) has two outcomes. The verse before gave the first: gardens and the great triumph. This verse gives the second.\n\nTwo failures are named together: disbelief, and denial of the signs.",
+        whyAr: "﴿وَٱلَّذِينَ كَفَرُواْ وَكَذَّبُواْ بِـَٔايَٰتِنَآ أُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلنَّارِ خَٰلِدِينَ فِيهَاۖ وَبِئۡسَ ٱلۡمَصِيرُ﴾.\n\nليوم التغابن (التغابن ٩) عاقبتان. ذكرت الآيةُ قبلها الأولى: الجنّات والفوز العظيم. وهذه الآيةُ تذكر الثانية.\n\nويُذكر خطآن معًا: الكفر، والتكذيبُ بالآيات.",
+        plain: "The Day of mutual loss and gain (64:9) has two outcomes. The verse before gave the first: gardens and the great triumph. This verse gives the second. Two failures are named together: disbelief, and denial of the signs.",
+        plainAr: "ليوم التغابن (التغابن ٩) عاقبتان. ذكرت الآيةُ قبلها الأولى: الجنّات والفوز العظيم. وهذه الآيةُ تذكر الثانية. ويُذكر خطآن معًا: الكفر، والتكذيبُ بالآيات.",
+        links: [
+          {
+            ref: "Surah At-Taghabun (64:9)",
+            ar: "يَوۡمَ يَجۡمَعُكُمۡ لِيَوۡمِ ٱلۡجَمۡعِۖ ذَٰلِكَ يَوۡمُ ٱلتَّغَابُنِۗ وَمَن يُؤۡمِنۢ بِٱللَّهِ وَيَعۡمَلۡ صَٰلِحٗا يُكَفِّرۡ عَنۡهُ سَيِّـَٔاتِهِۦ وَيُدۡخِلۡهُ جَنَّٰتٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدٗاۚ ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ",
+            en: "The Day He will assemble you for the Day of Assembly - that is the Day of Deprivation. And whoever believes in Allah and does righteousness - He will remove from him his misdeeds and admit him to gardens beneath which rivers flow, wherein they will abide forever. That is the great attainment.",
+            how: "The verse before: that is the Day of mutual loss and gain.",
+            howAr: "والآيةُ التي قبلها: ﴿ذَٰلِكَ يَوۡمُ ٱلتَّغَابُنِۗ﴾."
+          }
+        ],
+        ref: "Surah At-Taghabun (64:10), read with 64:9",
+        refAr: "سورة التغابن، الآية ١٠، مع الآية ٩",
+        strength: "quran"
+      },
+      {
+        n: 12,
+        ar: "وَأَطِيعُواْ ٱللَّهَ وَأَطِيعُواْ ٱلرَّسُولَۚ فَإِن تَوَلَّيۡتُمۡ فَإِنَّمَا عَلَىٰ رَسُولِنَا ٱلۡبَلَٰغُ ٱلۡمُبِينُ",
+        why: "Obey Allah and obey the Messenger. But if you turn away, Our Messenger's duty is only to deliver clearly.\n\nThe command to obey comes with a reminder of the Messenger's role: he delivers; he does not force.\n\nAn-Nisa gives the same double command, with the way to settle disputes (4:59). And the next verse names the source of strength: in Allah let the believers put their trust (64:13).",
+        whyAr: "﴿وَأَطِيعُواْ ٱللَّهَ وَأَطِيعُواْ ٱلرَّسُولَۚ فَإِن تَوَلَّيۡتُمۡ فَإِنَّمَا عَلَىٰ رَسُولِنَا ٱلۡبَلَٰغُ ٱلۡمُبِينُ﴾.\n\nيأتي الأمرُ بالطاعة مع تذكيرٍ بمهمّة الرسول: يبلّغ ولا يُكره.\n\nوسورةُ النساء تذكر الأمرَ المزدوجَ نفسه، مع طريقة حلّ النزاع (النساء ٥٩). والآيةُ التالية تذكر مصدرَ القوّة: ﴿وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ﴾.",
+        plain: "The command to obey comes with a reminder of the Messenger's role: he delivers; he does not force. An-Nisa gives the same double command, with the way to settle disputes (4:59). And the next verse names the source of strength: in Allah let the believers put their trust (64:13).",
+        plainAr: "يأتي الأمرُ بالطاعة مع تذكيرٍ بمهمّة الرسول: يبلّغ ولا يُكره. وسورةُ النساء تذكر الأمرَ المزدوجَ نفسه، مع طريقة حلّ النزاع (النساء ٥٩). والآيةُ التالية تذكر مصدرَ القوّة (التغابن ١٣): التوكّلَ على الله.",
+        links: [
+          {
+            ref: "Surah An-Nisa (4:59)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ أَطِيعُواْ ٱللَّهَ وَأَطِيعُواْ ٱلرَّسُولَ وَأُوْلِي ٱلۡأَمۡرِ مِنكُمۡۖ فَإِن تَنَٰزَعۡتُمۡ فِي شَيۡءٖ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمۡ تُؤۡمِنُونَ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ ذَٰلِكَ خَيۡرٞ وَأَحۡسَنُ تَأۡوِيلًا",
+            en: "O you who have believed, obey Allah and obey the Messenger and those in authority among you. And if you disagree over anything, refer it to Allah and the Messenger, if you should believe in Allah and the Last Day. That is the best [way] and best in result.",
+            how: "The same command in An-Nisa: obey Allah and obey the Messenger.",
+            howAr: "والأمرُ نفسُه في سورة النساء: ﴿أَطِيعُواْ ٱللَّهَ وَأَطِيعُواْ ٱلرَّسُولَ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:13)",
+            ar: "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ",
+            en: "Allah - there is no deity except Him. And upon Allah let the believers rely.",
+            how: "The verse after: in Allah let the believers put their trust.",
+            howAr: "والآيةُ التي بعدها: ﴿وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ﴾."
+          }
+        ],
+        ref: "Surah At-Taghabun (64:12), read with 64:13 and 4:59",
+        refAr: "سورة التغابن، الآية ١٢، مع الآية ١٣ وسورة النساء ٥٩",
         strength: "quran"
       }
     ]
