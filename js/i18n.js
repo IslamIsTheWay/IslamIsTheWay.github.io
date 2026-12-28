@@ -283,6 +283,7 @@ const AR = {
   "Listen": "استمع",
   "Speak instead of typing": "تحدث بدل الكتابة",
   "Search by voice": "ابحث بصوتك",
+  "Days in a row — two rest days a week do not break it": "أيام متتالية — يوما راحة في الأسبوع لا يقطعانها",
   "Toward a complete Quran": "نحو ختمة كاملة",
   "Smaller Mushaf line": "تصغير خطّ المصحف",
   "Larger Mushaf line": "تكبير خطّ المصحف",

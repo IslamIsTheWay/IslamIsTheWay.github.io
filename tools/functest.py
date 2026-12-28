@@ -1879,6 +1879,35 @@ def guidance_is_a_conversation(ctx):
     return pg
 
 
+@scenario
+def home_daily_verse_and_rest_days(ctx):
+    """The daily goal (28 Dec 2026): the home box carries one explained verse
+    a day in Mushaf order, which moves on only the day after it is ticked;
+    and two empty days a week do not break the run (iitwRunWithRest in
+    js/wird.js, shared with the reading commitment on quran.html)."""
+    pg = open_page(ctx, "index.html")
+    href = pg.evaluate("(document.querySelector('.daily-tick[data-id=\"verse\"]') || {parentElement: null}).parentElement"
+                       " ? document.querySelector('.daily-tick[data-id=\"verse\"]').parentElement.querySelector('a').getAttribute('href') : ''")
+    check(href == "verse/1-1.html", "the daily verse of a first visit is not 1:1: " + href)
+    pg.click(".daily-tick[data-id='verse']")
+    pg.wait_for_timeout(200)
+    check(pg.evaluate("dailyVerseToday().key") == "1-1", "ticking the daily verse changed it the same day")
+    pg.evaluate("(() => { const v = JSON.parse(localStorage.getItem('iitw-daily-verse')); v.last = '2000-01-01'; localStorage.setItem('iitw-daily-verse', JSON.stringify(v)); })()")
+    check(pg.evaluate("dailyVerseToday().key") == "1-2", "the next day did not bring the next explained verse")
+    # rest days: a run with one empty day in its week holds; four empty days break it
+    r = pg.evaluate("""(() => {
+      const k = o => { const d = new Date(); d.setDate(d.getDate() + o); return iitwDayKey(d); };
+      const run = days => { const set = new Set(days.map(k)); const first = days.map(k).sort()[0];
+                            return iitwRunWithRest(x => set.has(x), first).days; };
+      return { kept: run([-1, -2, -3, -5, -6]), broken: run([-1, -12, -13]), today: run([0, -1]) };
+    })()""")
+    check(r["today"] == 2, "a run of today and yesterday reads %r" % r["today"])
+    check(r["broken"] == 1, "a run with a week of empty days between did not break: %r" % r["broken"])
+    check(r["kept"] >= 4, "one empty day broke the run (two rest days a week): %r" % r["kept"])
+    check(pg.evaluate("!!document.querySelector('.daily-rest')"), "the daily box does not say two rest days a week do not break it")
+    return pg
+
+
 def main():
     want = [a for a in sys.argv[1:] if not a.startswith("--")]
     passed, failed = [], []

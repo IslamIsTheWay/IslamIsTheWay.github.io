@@ -56,6 +56,7 @@ function dailyToggle(id) {
   const t = dailyToday();
   all[t] = all[t] || {};
   all[t][id] = !all[t][id];
+  if (id === "verse") dailyVerseMark(all[t][id]);
   /* Keep 400 days and no more. Without a trim this grows for ever in a store
      that is only a few megabytes. */
   const keys = Object.keys(all).sort();
@@ -64,18 +65,21 @@ function dailyToggle(id) {
   return all[t];
 }
 
-/* Consecutive days on which at least ONE thing was done. Counted from
-   yesterday as well, so the streak does not read zero all morning. */
-function dailyStreak() {
+/* Days on which at least ONE thing was done, in a run that two empty days
+   a week do not break (iitwRunWithRest in js/wird.js — the same rule as the
+   reading commitment). Counted from yesterday as well, so the run does not
+   read zero all morning. */
+function dailyFirstDay() {
   const all = dailyLoad();
-  const p = n => String(n).padStart(2, "0");
-  const key = d => d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
-  const any = k => all[k] && Object.keys(all[k]).some(x => all[k][x]);
-  const day = new Date();
-  if (!any(key(day))) day.setDate(day.getDate() - 1);
-  let n = 0;
-  while (any(key(day))) { n++; day.setDate(day.getDate() - 1); }
-  return n;
+  return Object.keys(all).filter(k => Object.keys(all[k]).some(x => all[k][x])).sort()[0] || "";
+}
+function dailyRun() {
+  return (typeof iitwRunWithRest === "function")
+    ? iitwRunWithRest(dailyDayDone, dailyFirstDay()) : { days: 0, rest: [] };
+}
+function dailyStreak() { return dailyRun().days; }
+function dailyRestUsed() {
+  return (typeof iitwRestUsedThisWeek === "function") ? iitwRestUsedThisWeek(dailyDayDone, dailyFirstDay()) : 0;
 }
 
 /* ============================================================
@@ -119,6 +123,7 @@ function dailyWeek() {
   const d = new Date();
   d.setDate(d.getDate() - 6);
   const today = dailyToday();
+  const rest = dailyRun().rest;
   for (let i = 0; i < 7; i++) {
     const k = dailyKeyOf(d);
     out.push({
@@ -126,6 +131,7 @@ function dailyWeek() {
       en: DAILY_DOW_EN[d.getDay()],
       ar: DAILY_DOW_AR[d.getDay()],
       done: dailyDayDone(k),
+      rest: rest.indexOf(k) >= 0,
       isToday: k === today,
       isJumuah: d.getDay() === 5
     });
@@ -138,24 +144,7 @@ function dailyWeek() {
    where it is a target; showing it while it EQUALS the current streak would
    just print the same number twice. */
 function dailyBest() {
-  const all = dailyLoad();
-  const days = Object.keys(all)
-    .filter(k => Object.keys(all[k]).some(x => all[k][x]))
-    .sort();
-  let best = 0, run = 0, prev = null;
-  days.forEach(k => {
-    if (prev) {
-      const gap = Math.round(
-        (new Date(k + "T00:00:00") - new Date(prev + "T00:00:00")) / 86400000
-      );
-      run = (gap === 1) ? run + 1 : 1;
-    } else {
-      run = 1;
-    }
-    if (run > best) best = run;
-    prev = k;
-  });
-  return best;
+  return (typeof iitwBestWithRest === "function") ? iitwBestWithRest(dailyDayDone, dailyFirstDay()) : 0;
 }
 
 /* Where this streak sits between the marked days in js/wird.js — which one
@@ -202,7 +191,19 @@ function dailyItems() {
              en: quranEn, ar: quranAr,
              kindEn: "The Quran", kindAr: "القرآن" });
 
-  /* 2. A story from his life ﷺ. */
+  /* 2. A verse to reflect on — the next explained verse, in Mushaf order
+        (dailyVerseToday below). */
+  const dv = dailyVerseToday();
+  if (dv) {
+    const su = (typeof SURAHS !== "undefined") ? SURAHS.filter(x => x.n === dv.s)[0] : null;
+    out.push({ id: "verse", icon: "🧠", href: "verse/" + dv.key + ".html",
+               en: (su ? su.name : "Surah " + dv.s) + " " + dv.s + ":" + dv.a + " — read it with its explanation",
+               ar: "سورة " + (su ? su.arabic : dailyArNum(dv.s)) + "، الآية " + dailyArNum(dv.a) + " — اقرأها بشرحها",
+               kindEn: "A verse to reflect on · " + (dv.i + 1) + " of " + dv.total,
+               kindAr: "آية تتدبّرها · " + dailyArNum(dv.i + 1) + " من " + dailyArNum(dv.total) });
+  }
+
+  /* 3. A story from his life ﷺ. */
   if (typeof PROPHET_STORIES !== "undefined" && PROPHET_STORIES.length) {
     const s = PROPHET_STORIES[i % PROPHET_STORIES.length];
     out.push({ id: "story", icon: "📜", href: "stories.html",
@@ -210,7 +211,7 @@ function dailyItems() {
                kindEn: "A moment from his life ﷺ", kindAr: "موقف من سيرته ﷺ" });
   }
 
-  /* 3. A sunnah to actually do today. */
+  /* 4. A sunnah to actually do today. */
   if (typeof SUNNAH !== "undefined" && SUNNAH.length) {
     const s = SUNNAH[i % SUNNAH.length];
     out.push({ id: "sunnah", icon: "🌿", href: "sunnah.html",
@@ -218,7 +219,7 @@ function dailyItems() {
                kindEn: "A sunnah to act on", kindAr: "سنّة تعمل بها" });
   }
 
-  /* 4. Revision — the thing he asked for by name: what you memorised before
+  /* 5. Revision — the thing he asked for by name: what you memorised before
         and have started to forget. The short surahs are what most people hold,
         so the rotation walks backwards from An-Nas. */
   if (typeof SURAHS !== "undefined" && SURAHS.length) {
@@ -237,4 +238,40 @@ function dailyItems() {
 
 function dailyArNum(n) {
   return String(n).replace(/[0-9]/g, d => "٠١٢٣٤٥٦٧٨٩"[+d]);
+}
+
+/* ============================================================
+   🧠 A VERSE TO REFLECT ON — one explained verse a day, in Mushaf order
+   ============================================================
+   The daily goal of the improvement programme (28 Dec 2026). Like the
+   reading commitment it follows the PLACE, not the calendar: miss a day and
+   tomorrow brings the verse you did not reach, not a later one, and nothing
+   scolds. Ticking it moves you on tomorrow; unticking it the same day takes
+   it back. The list is IITW_VERSE_PAGES (js/surah-names.js, written by
+   tools/build-verse-pages.py with the verse pages), so a newly explained
+   verse joins it the day it is published. */
+const DAILY_VERSE_KEY = "iitw-daily-verse";
+
+function dailyVerseLoad() {
+  try {
+    const v = JSON.parse(localStorage.getItem(DAILY_VERSE_KEY));
+    return (v && typeof v.n === "number") ? v : { n: 0, last: "" };
+  } catch (e) { return { n: 0, last: "" }; }
+}
+
+function dailyVerseToday() {
+  const list = window.IITW_VERSE_PAGES;
+  if (!list || !list.length) return null;
+  const v = dailyVerseLoad();
+  const i = Math.max(0, v.n - (v.last === dailyToday() ? 1 : 0)) % list.length;
+  const sa = list[i].split("-");
+  return { s: +sa[0], a: +sa[1], key: list[i], i: i, total: list.length };
+}
+
+function dailyVerseMark(on) {
+  const v = dailyVerseLoad();
+  const t = dailyToday();
+  if (on && v.last !== t) { v.n++; v.last = t; }
+  else if (!on && v.last === t) { v.n = Math.max(0, v.n - 1); v.last = ""; }
+  try { localStorage.setItem(DAILY_VERSE_KEY, JSON.stringify(v)); } catch (e) {}
 }

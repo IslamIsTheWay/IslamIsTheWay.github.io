@@ -684,7 +684,7 @@ def sitemap_text(files):
 NAMES_JS = os.path.join(REPO, "js", "surah-names.js")
 
 
-def surah_names_js():
+def surah_names_js(files=None):
     """js/surah-names.js — the 114 names, generated from SURAHS in js/data.js.
 
     i18n.js turns "Surah Al-Hashr" into «سورة الحشر» with a map it builds from
@@ -702,13 +702,25 @@ def surah_names_js():
             "   on the verse pages, which do not load SURAHS. */\n"
             "window.IITW_SURAH_LIST = " + json.dumps([[s["name"], s["arabic"], s["verses"]]
                                                      for s in sorted(surahs, key=lambda s: s["n"])],
-                                                    ensure_ascii=False) + ";\n")
+                                                    ensure_ascii=False) + ";\n" + verse_list_js(files))
+
+
+def verse_list_js(files):
+    """IITW_VERSE_PAGES: every verse page, in the order of the Mushaf - the
+    home page's daily "verse to reflect on" walks it (js/daily.js). Written
+    with the pages, so a newly explained verse joins it the day it is out."""
+    if not files:
+        return ""
+    keys = sorted((int(a), int(b)) for a, b in
+                  (k[:-5].split("-") for k in files if k.endswith(".html") and "-" in k))
+    return ("/* Every verse page, in Mushaf order: the home page's daily verse (js/daily.js). */\n"
+            "window.IITW_VERSE_PAGES = " + json.dumps(["%d-%d" % k for k in keys]) + ";\n")
 
 
 def main():
     files = build()
     sm = sitemap_text(files)
-    names_js = surah_names_js()
+    names_js = surah_names_js(files)
     if "--check" in sys.argv:
         stale = []
         for name, content in files.items():

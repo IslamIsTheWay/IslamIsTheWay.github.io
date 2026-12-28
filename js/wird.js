@@ -115,18 +115,88 @@ function wirdMarkDone(w) {
   return w;
 }
 
-/* Consecutive days ending today or yesterday. Counting back from yesterday
-   as well is deliberate: at 9am a reader who has not read yet today still
-   has their streak, instead of being shown a zero for most of the day. */
+/* ============================================================
+   TWO REST DAYS A WEEK (28 Dec 2026)
+   ============================================================
+   From the owner's improvement programme: two days off in a week, "so the
+   count is not lost because of one day". A day with nothing done does not
+   end the run while it is one of at most TWO such days in its week — the
+   week Saturday to Friday, as it is lived here. A third empty day in the
+   same week ends it. Rest days are not added to the number: it still counts
+   only the days actually kept. Today is never a rest day — it is not over.
+
+   One rule for both counts on the site: the daily box on the home page
+   (js/daily.js) and the reading commitment here, so the two never disagree.
+   isDone(key) answers for one "YYYY-MM-DD"; first is the first day there is
+   anything to count from. */
+function iitwDayKey(d) {
+  const p = n => String(n).padStart(2, "0");
+  return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
+}
+
+/* Empty days in the week (Saturday to Friday) that holds `d`, counted up to
+   yesterday and never before `first`. */
+function iitwWeekMisses(d, isDone, first) {
+  const s = new Date(d.getFullYear(), d.getMonth(), d.getDate(), 12);
+  s.setDate(s.getDate() - ((s.getDay() + 1) % 7));
+  const today = iitwDayKey(new Date());
+  let n = 0;
+  for (let i = 0; i < 7; i++) {
+    const k = iitwDayKey(s);
+    if (k >= today) break;
+    if (k >= first && !isDone(k)) n++;
+    s.setDate(s.getDate() + 1);
+  }
+  return n;
+}
+
+/* The run ending today or yesterday (yesterday too, so a reader who has not
+   read yet at 9am still sees their run, not a zero), with the rest days it
+   leaned on. */
+function iitwRunWithRest(isDone, first) {
+  const out = { days: 0, rest: [] };
+  if (!first) return out;
+  const d = new Date();
+  d.setHours(12, 0, 0, 0);
+  if (!isDone(iitwDayKey(d))) d.setDate(d.getDate() - 1);
+  for (;;) {
+    const k = iitwDayKey(d);
+    if (k < first) break;
+    if (isDone(k)) out.days++;
+    else if (iitwWeekMisses(d, isDone, first) <= 2) out.rest.push(k);
+    else break;
+    d.setDate(d.getDate() - 1);
+  }
+  return out;
+}
+
+/* The longest run ever, by the same rule. */
+function iitwBestWithRest(isDone, first) {
+  if (!first) return 0;
+  const d = new Date(first + "T12:00:00");
+  const end = new Date();
+  end.setHours(12, 0, 0, 0);
+  const today = iitwDayKey(end);
+  let best = 0, run = 0;
+  while (d <= end) {
+    const k = iitwDayKey(d);
+    if (isDone(k)) { run++; if (run > best) best = run; }
+    else if (k !== today && iitwWeekMisses(d, isDone, first) > 2) run = 0;
+    d.setDate(d.getDate() + 1);
+  }
+  return best;
+}
+
+/* How many of this week's two rest days are already used. */
+function iitwRestUsedThisWeek(isDone, first) {
+  return first ? Math.min(2, iitwWeekMisses(new Date(), isDone, first)) : 0;
+}
+
+/* The commitment's run of days, with the two rest days a week. */
 function wirdStreak(w) {
   if (!w.log) return 0;
-  const day = new Date();
-  const p = n => String(n).padStart(2, "0");
-  const key = d => d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
-  if (!w.log[key(day)]) day.setDate(day.getDate() - 1);
-  let n = 0;
-  while (w.log[key(day)]) { n++; day.setDate(day.getDate() - 1); }
-  return n;
+  const first = Object.keys(w.log).sort()[0] || w.startedAt;
+  return iitwRunWithRest(k => !!w.log[k], first).days;
 }
 
 /* ---------- which surah is on a given Mushaf page ----------
