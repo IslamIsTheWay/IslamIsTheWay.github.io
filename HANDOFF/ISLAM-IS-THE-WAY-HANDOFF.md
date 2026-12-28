@@ -8791,6 +8791,10 @@ retellings that closed on the Mushaf's own words (24:17, 3:167, 16:105).
 Then Your mind 16→21 (47:24, 7:179, 67:10, 2:269, 30:8 — Quran only;
 al-Bukhari 73 is already in Envy) — home 1021 verses in 35 areas.
 Script: life_mind2.py. The builder caught 7:179 and 'من يشاء من عباده'.
+Then Parents 16→21 (6:151 with al-Bukhari 5970 — Ibn Mas'ud: prayer on
+time, then kindness to parents; 71:28; 12:93; 12:99; 46:16) — home 1026
+verses in 35 areas. Script: life_parents2.py. 9:114 and 26:86 (du'a for
+a disbelieving father) were left out on purpose: they need a fiqh ruling.
 
 ## The Monday fill task (scheduled 4 December 2026)
 
