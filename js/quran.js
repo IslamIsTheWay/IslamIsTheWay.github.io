@@ -387,6 +387,8 @@ async function openSurah(surah) {
       <div>
         <button onclick="playAllAyahs()" class="rq-btn rq-play">▶ <span class="en-only">Play Full Surah</span><span class="ar-only" dir="rtl">تشغيل السورة كاملة</span></button>
         <button onclick="stopAudio()" class="rq-btn rq-stop">⏹ <span class="en-only">Stop</span><span class="ar-only" dir="rtl">إيقاف</span></button>
+        <button onclick="iitwCycleRepeat()" class="rq-btn rq-repeat${iitwRepeatN() > 1 ? " on" : ""}" id="rqRepeatBtn" aria-pressed="${iitwRepeatN() > 1}"
+                title="Repeat each verse — for memorising">${iitwRepeatLabel(iitwRepeatN())}</button>
         <!-- READING SIZE. The Mushaf line is 1.72rem, which is small on a
              phone held at arm's length and for older eyes; the two buttons
              scale the verse, its translation and every panel under it, and
@@ -539,7 +541,11 @@ function iitwAudioEl() {
 function iitwAudioPlay(url, onEnded) {
   const el = iitwAudioEl();
   el.onended = onEnded;
-  el.src = url;
+  /* The same verse again (🔁 repeat): rewind rather than reload it. */
+  let abs = url;
+  try { abs = new URL(url, location.href).href; } catch (e) {}
+  if (el.src && el.src === abs) { try { el.currentTime = 0; } catch (e) { el.src = url; } }
+  else el.src = url;
   let p;
   try { p = el.play(); } catch (e) { iitwAudioFailed(); return; }
   if (p && typeof p.catch === "function") {
@@ -573,9 +579,59 @@ function iitwMarkFinished(ayahNum) {
   if (typeof window.iitwArmSaveButton === "function") window.iitwArmSaveButton(ayahNum);
 }
 
+/* ---------- REPEAT EACH VERSE, FOR MEMORISING (28 Dec 2026) ----------
+   From the owner's improvement programme: a button that recites each verse
+   3, 5 or 10 times. One 🔁 button beside Stop cycles off → 3 → 5 → 10; it
+   applies to a verse's own 🔊 and to Play Full Surah, where each verse is
+   heard that many times before the next one starts. While it plays, the
+   button counts ("2 of 5"). Remembered on this device. */
+const IITW_REPEAT_KEY = "iitw-repeat";
+const IITW_REPEATS = [1, 3, 5, 10];
+function iitwRepeatN() {
+  let n = 1;
+  try { n = parseInt(localStorage.getItem(IITW_REPEAT_KEY) || "1", 10); } catch (e) {}
+  return IITW_REPEATS.indexOf(n) >= 0 ? n : 1;
+}
+function iitwRepeatLabel(n) {
+  return n === 1
+    ? '🔁 <span class="en-only">Repeat: off</span><span class="ar-only" dir="rtl">التكرار: لا</span>'
+    : '🔁 <span class="en-only">Repeat ×' + n + '</span><span class="ar-only" dir="rtl">كرّر ' + toArabicDigits(n) + ' مرات</span>';
+}
+function iitwRepeatShow(ayahNum, k) {
+  const b = document.getElementById("rqRepeatBtn");
+  if (!b) return;
+  const n = iitwRepeatN();
+  b.classList.toggle("on", n > 1);
+  b.setAttribute("aria-pressed", n > 1 ? "true" : "false");
+  b.innerHTML = (ayahNum && n > 1)
+    ? '🔁 <span class="en-only">' + k + ' of ' + n + '</span><span class="ar-only" dir="rtl">' +
+      toArabicDigits(k) + ' من ' + toArabicDigits(n) + '</span>'
+    : iitwRepeatLabel(n);
+}
+function iitwCycleRepeat() {
+  const n = IITW_REPEATS[(IITW_REPEATS.indexOf(iitwRepeatN()) + 1) % IITW_REPEATS.length];
+  try { localStorage.setItem(IITW_REPEAT_KEY, String(n)); } catch (e) {}
+  iitwRepeatShow(null);
+}
+/* Play one verse as many times as the button says, then call done(). The
+   count is read after each recitation, so changing it mid-way takes effect
+   on the verse being heard. */
+function iitwPlayTimes(url, ayahNum, done) {
+  let k = 0;
+  const once = () => {
+    k++;
+    iitwRepeatShow(ayahNum, k);
+    iitwAudioPlay(url, () => {
+      if (k < iitwRepeatN()) once();
+      else { iitwRepeatShow(null); done(); }
+    });
+  };
+  once();
+}
+
 function playAyah(url, ayahNum) {
   stopAudio();
-  iitwAudioPlay(url, () => iitwMarkFinished(ayahNum));
+  iitwPlayTimes(url, ayahNum, () => iitwMarkFinished(ayahNum));
 }
 
 function playAllAyahs() {
@@ -588,7 +644,7 @@ function playAllAyahs() {
 function playNextAyah() {
   if (ayahPlayIndex >= window._ayahAudios.length) return;
   const num = window._ayahNumbers ? window._ayahNumbers[ayahPlayIndex] : ayahPlayIndex + 1;
-  iitwAudioPlay(window._ayahAudios[ayahPlayIndex], () => {
+  iitwPlayTimes(window._ayahAudios[ayahPlayIndex], num, () => {
     // Each verse of a full-surah reading also arms the save, so stopping
     // part-way through still leaves the right verse ready to save.
     iitwMarkFinished(num);
@@ -598,6 +654,7 @@ function playNextAyah() {
 }
 
 function stopAudio() {
+  iitwRepeatShow(null);
   if (currentAudioEl) {
     currentAudioEl.onended = null;     // a stopped surah must not carry on to the next verse
     currentAudioEl.pause();

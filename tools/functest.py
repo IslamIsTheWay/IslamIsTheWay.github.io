@@ -1908,6 +1908,43 @@ def home_daily_verse_and_rest_days(ctx):
     return pg
 
 
+@scenario
+def quran_repeat_each_verse(ctx):
+    """🔁 Repeat each verse (28 Dec 2026): the button beside Stop cycles
+    off → 3 → 5 → 10 and is remembered; with ×3, Play Full Surah recites
+    each verse three times before the next, and the button counts while it
+    plays. A stand-in player replaces the audio (the recitation hosts are
+    blocked in these tests)."""
+    pg = open_page(ctx, "quran.html")
+    pg.evaluate("openSurah(SURAHS[0])")
+    pg.wait_for_selector("#modalBody #ayah-7", timeout=20000)
+    check("Repeat: off" in pg.inner_text("#rqRepeatBtn"), "the repeat button does not start off: " + pg.inner_text("#rqRepeatBtn"))
+    pg.click("#rqRepeatBtn")
+    check("×3" in pg.inner_text("#rqRepeatBtn"), "one tap did not set ×3: " + pg.inner_text("#rqRepeatBtn"))
+    check(pg.evaluate("localStorage.getItem('iitw-repeat')") == "3", "the repeat choice was not remembered")
+    pg.evaluate("""window.__plays = []; window.__counts = [];
+      iitwAudioPlay = function (url, onEnded) {
+        window.__plays.push(String(url));
+        window.__counts.push(document.getElementById('rqRepeatBtn').innerText);
+        setTimeout(onEnded, 5);
+      };
+      true;""")  # not the function itself: evaluate() calls a function it is handed
+    pg.evaluate("playAllAyahs()")
+    pg.wait_for_function("window.__plays.length >= 21 && window._lastFinishedAyah === 7", timeout=15000)
+    pg.wait_for_timeout(200)
+    plays = pg.evaluate("window.__plays")
+    check(len(plays) == 21, "al-Fatihah ×3 played %d recitations, not 21: %r" % (len(plays), [u.split("/")[-1] for u in plays]))
+    check(plays[0] == plays[1] == plays[2] and plays[3] != plays[2] and plays[3] == plays[5],
+          "the verses were not each played three times in a row")
+    counts = pg.evaluate("window.__counts")
+    check("2 of 3" in counts[1], "the button did not count the repetitions: %r" % counts[:3])
+    check("×3" in pg.inner_text("#rqRepeatBtn"), "the button kept counting after the surah ended")
+    for want in ("×5", "×10", "Repeat: off"):
+        pg.click("#rqRepeatBtn")
+        check(want in pg.inner_text("#rqRepeatBtn"), "the repeat button did not cycle to " + want)
+    return pg
+
+
 def main():
     want = [a for a in sys.argv[1:] if not a.startswith("--")]
     passed, failed = [], []
