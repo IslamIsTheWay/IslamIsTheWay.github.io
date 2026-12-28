@@ -8554,6 +8554,15 @@ the home count 578 → 666, runs counted in full):**
     added in 37:8 and 16:97). Home 1106. The run stopped here on the
     5-hour rule (84% before this set). Pointed-at verses left for the
     next run: 22:40, 53:11, 4:92 (and whatever this set's links add).
+67. 4:92, 22:40, 53:11 (pointed at) and 4:93, 22:39, 22:41, 53:12, 4:59
+    (Monday fill 28 December 2026, night; al-Bukhari 4590 (Sa'id ibn
+    Jubair from Ibn Abbas: 4:93 was the last revealed on it — 4:93 is
+    ikhtilaf, Ibn Kathir gives the majority view that repentance is
+    accepted), 4584 (Ibn Abbas, Abdullah ibn Hudhafah), 4855 (Masruq from
+    A'ishah); Muslim 176.02 (Ibn Abbas, 'saw Him with his heart twice' —
+    cited by book: Book of Faith; 53:11 is ikhtilaf). Return links added in
+    25:70, 22:38, 3:110, 6:103, 4:58). Home 1114. preview_start was
+    refused again (no one to approve); tests ran with IITW_SERVE_DIR.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

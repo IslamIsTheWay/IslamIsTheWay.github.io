@@ -5603,6 +5603,13 @@ const TADABBUR = {
             en: "if you support Allah, He will support you",
             how: "Al-Hajj promises the defending; Muhammad names what turns defending into victory, and it is a thing you do first.",
             howAr: "الحجُّ يَعِد بالمدافعة، ومحمدٌ تسمّي ما يصيّر المدافعةَ نصرًا، وهو شيءٌ تبدأ به أنت."
+          },
+          {
+            ref: "Surah Al-Hajj (22:39)",
+            ar: "أُذِنَ لِلَّذِينَ يُقَٰتَلُونَ بِأَنَّهُمۡ ظُلِمُواْۚ وَإِنَّ ٱللَّهَ عَلَىٰ نَصۡرِهِمۡ لَقَدِيرٌ",
+            en: "Permission [to fight] has been given to those who are being fought, because they were wronged. And indeed, Allah is competent to give them victory.",
+            how: "The verse after: permission is given to those who are fought against, because they have been wronged.",
+            howAr: "والآيةُ التي بعدها: ﴿أُذِنَ لِلَّذِينَ يُقَٰتَلُونَ بِأَنَّهُمۡ ظُلِمُواْۚ﴾."
           }
         ],
         ref: "Surah Al-Hajj (22:38)",
@@ -5701,6 +5708,94 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Hajj (22:74), read with 22:73 and Az-Zumar (39:67)",
         refAr: "سورة الحجّ، الآية ٧٤، مع الآية ٧٣ وسورة الزمر ٦٧",
+        strength: "quran"
+      },
+      {
+        n: 39,
+        ar: "أُذِنَ لِلَّذِينَ يُقَٰتَلُونَ بِأَنَّهُمۡ ظُلِمُواْۚ وَإِنَّ ٱللَّهَ عَلَىٰ نَصۡرِهِمۡ لَقَدِيرٌ",
+        why: "Permission is given to those who are fought against, because they have been wronged; and Allah is able to give them victory.\n\nIbn Kathir reports from several of the early scholars that this was the first verse revealed about fighting. Until then the believers in Makkah had been told to bear harm patiently.\n\nThe verse gives the reason with the permission: they were wronged. And the next verse says how: driven from their homes for nothing except saying, our Lord is Allah (22:40).",
+        whyAr: "﴿أُذِنَ لِلَّذِينَ يُقَٰتَلُونَ بِأَنَّهُمۡ ظُلِمُواْۚ وَإِنَّ ٱللَّهَ عَلَىٰ نَصۡرِهِمۡ لَقَدِيرٌ﴾.\n\nينقل ابنُ كثير عن غير واحدٍ من السلف أنّ هذه أوّلُ آيةٍ نزلت في القتال. وكان المؤمنون في مكّة قبلها يُؤمرون بالصبر على الأذى.\n\nوالآيةُ تذكر السببَ مع الإذن: ﴿بِأَنَّهُمۡ ظُلِمُواْۚ﴾. والآيةُ التالية تبيّن كيف: ﴿ٱلَّذِينَ أُخۡرِجُواْ مِن دِيَٰرِهِم بِغَيۡرِ حَقٍّ إِلَّآ أَن يَقُولُواْ رَبُّنَا ٱللَّهُۗ﴾.",
+        plain: "Ibn Kathir reports from several of the early scholars that this was the first verse revealed about fighting. Until then the believers in Makkah had been told to bear harm patiently. The verse gives the reason with the permission: they were wronged. And the next verse says how: driven from their homes for nothing except saying, our Lord is Allah (22:40).",
+        plainAr: "ينقل ابنُ كثير عن غير واحدٍ من السلف أنّ هذه أوّلُ آيةٍ نزلت في القتال. وكان المؤمنون في مكّة قبلها يُؤمرون بالصبر على الأذى. والآيةُ تذكر السببَ مع الإذن: أنّهم ظُلموا. والآيةُ التالية تبيّن كيف (الحج ٤٠): أُخرجوا من بيوتهم بلا ذنب، إلا أنّهم قالوا إنّ ربّهم الله.",
+        links: [
+          {
+            ref: "Surah Al-Hajj (22:38)",
+            ar: "۞ إِنَّ ٱللَّهَ يُدَٰفِعُ عَنِ ٱلَّذِينَ ءَامَنُوٓاْۗ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ خَوَّانٖ كَفُورٍ",
+            en: "Indeed, Allah defends those who have believed. Indeed, Allah does not like everyone treacherous and ungrateful.",
+            how: "The verse before: Allah defends those who believe.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّ ٱللَّهَ يُدَٰفِعُ عَنِ ٱلَّذِينَ ءَامَنُوٓاْۗ﴾."
+          },
+          {
+            ref: "Surah Al-Hajj (22:40)",
+            ar: "ٱلَّذِينَ أُخۡرِجُواْ مِن دِيَٰرِهِم بِغَيۡرِ حَقٍّ إِلَّآ أَن يَقُولُواْ رَبُّنَا ٱللَّهُۗ وَلَوۡلَا دَفۡعُ ٱللَّهِ ٱلنَّاسَ بَعۡضَهُم بِبَعۡضٖ لَّهُدِّمَتۡ صَوَٰمِعُ وَبِيَعٞ وَصَلَوَٰتٞ وَمَسَٰجِدُ يُذۡكَرُ فِيهَا ٱسۡمُ ٱللَّهِ كَثِيرٗاۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓۚ إِنَّ ٱللَّهَ لَقَوِيٌّ عَزِيزٌ",
+            en: "[They are] those who have been evicted from their homes without right - only because they say, \"Our Lord is Allah.\" And were it not that Allah checks the people, some by means of others, there would have been demolished monasteries, churches, synagogues, and mosques in which the name of Allah is much mentioned. And Allah will surely support those who support Him. Indeed, Allah is Powerful and Exalted in Might.",
+            how: "The next verse: those driven from their homes without right, only for saying, our Lord is Allah.",
+            howAr: "والآيةُ التالية: ﴿ٱلَّذِينَ أُخۡرِجُواْ مِن دِيَٰرِهِم بِغَيۡرِ حَقٍّ إِلَّآ أَن يَقُولُواْ رَبُّنَا ٱللَّهُۗ﴾."
+          }
+        ],
+        ref: "Surah Al-Hajj (22:39), with Ibn Kathir's tafsir; read with 22:38 and 22:40",
+        refAr: "سورة الحج، الآية ٣٩، مع تفسير ابن كثير؛ ومع الآيتين ٣٨ و٤٠",
+        strength: "tafsir"
+      },
+      {
+        n: 40,
+        ar: "ٱلَّذِينَ أُخۡرِجُواْ مِن دِيَٰرِهِم بِغَيۡرِ حَقٍّ إِلَّآ أَن يَقُولُواْ رَبُّنَا ٱللَّهُۗ وَلَوۡلَا دَفۡعُ ٱللَّهِ ٱلنَّاسَ بَعۡضَهُم بِبَعۡضٖ لَّهُدِّمَتۡ صَوَٰمِعُ وَبِيَعٞ وَصَلَوَٰتٞ وَمَسَٰجِدُ يُذۡكَرُ فِيهَا ٱسۡمُ ٱللَّهِ كَثِيرٗاۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓۚ إِنَّ ٱللَّهَ لَقَوِيٌّ عَزِيزٌ",
+        why: "Those who were driven from their homes without right, only because they said, our Lord is Allah. Were it not for Allah repelling some people by means of others, monasteries, churches, synagogues and mosques, in which Allah's name is mentioned much, would have been destroyed. Allah will surely help whoever helps Him; Allah is Strong, Mighty.\n\nTheir only 'crime' was a sentence: our Lord is Allah. The permission to fight in the verse before (22:39) was given for this.\n\nThen the verse names a law of history: Allah checks some people by others, or the houses of worship would be torn down — and it names the houses of the earlier faiths before the mosques. Al-Baqarah says the same after Dawud killed Jalut: without it the earth would be ruined (2:251).",
+        whyAr: "﴿ٱلَّذِينَ أُخۡرِجُواْ مِن دِيَٰرِهِم بِغَيۡرِ حَقٍّ إِلَّآ أَن يَقُولُواْ رَبُّنَا ٱللَّهُۗ وَلَوۡلَا دَفۡعُ ٱللَّهِ ٱلنَّاسَ بَعۡضَهُم بِبَعۡضٖ لَّهُدِّمَتۡ صَوَٰمِعُ وَبِيَعٞ وَصَلَوَٰتٞ وَمَسَٰجِدُ يُذۡكَرُ فِيهَا ٱسۡمُ ٱللَّهِ كَثِيرٗاۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓۚ إِنَّ ٱللَّهَ لَقَوِيٌّ عَزِيزٌ﴾.\n\nفلم تكن جريمتُهم إلا جملة: ربُّنا الله. ولهذا أُعطي الإذنُ بالقتال في الآية قبلها (الحج ٣٩).\n\nثم تذكر الآيةُ سنّةً من سنن التاريخ: يكفّ اللهُ بعضَ الناس ببعض، وإلا هُدمت بيوتُ العبادة. وتذكر معابدَ الأديان السابقة قبل المساجد. وسورةُ البقرة تقول ذلك بعد أن قتل داودُ جالوت: ﴿وَلَوۡلَا دَفۡعُ ٱللَّهِ ٱلنَّاسَ بَعۡضَهُم بِبَعۡضٖ لَّفَسَدَتِ ٱلۡأَرۡضُ﴾.",
+        plain: "Their only 'crime' was a sentence: our Lord is Allah. The permission to fight in the verse before (22:39) was given for this. Then the verse names a law of history: Allah checks some people by others, or the houses of worship would be torn down — and it names the houses of the earlier faiths before the mosques. Al-Baqarah says the same after Dawud killed Jalut: without it the earth would be ruined (2:251).",
+        plainAr: "لم تكن جريمتُهم إلا جملة: ربُّنا الله. ولهذا أُعطي الإذنُ بالقتال في الآية قبلها (الحج ٣٩). ثم تذكر الآيةُ سنّةً من سنن التاريخ: يكفّ اللهُ بعضَ الناس ببعض، وإلا هُدمت بيوتُ العبادة. وتذكر معابدَ الأديان السابقة قبل المساجد. وسورةُ البقرة تقول ذلك بعد أن قتل داودُ جالوت (البقرة ٢٥١): لولا هذا الكفّ لعمّ الفسادُ الأرض.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:251)",
+            ar: "فَهَزَمُوهُم بِإِذۡنِ ٱللَّهِ وَقَتَلَ دَاوُۥدُ جَالُوتَ وَءَاتَىٰهُ ٱللَّهُ ٱلۡمُلۡكَ وَٱلۡحِكۡمَةَ وَعَلَّمَهُۥ مِمَّا يَشَآءُۗ وَلَوۡلَا دَفۡعُ ٱللَّهِ ٱلنَّاسَ بَعۡضَهُم بِبَعۡضٖ لَّفَسَدَتِ ٱلۡأَرۡضُ وَلَٰكِنَّ ٱللَّهَ ذُو فَضۡلٍ عَلَى ٱلۡعَٰلَمِينَ",
+            en: "So they defeated them by permission of Allah, and David killed Goliath, and Allah gave him the kingship and prophethood and taught him from that which He willed. And if it were not for Allah checking [some] people by means of others, the earth would have been corrupted, but Allah is full of bounty to the worlds.",
+            how: "The same law in Al-Baqarah: were it not for Allah repelling some people by others, the earth would be ruined.",
+            howAr: "والسنّةُ نفسُها في سورة البقرة: ﴿وَلَوۡلَا دَفۡعُ ٱللَّهِ ٱلنَّاسَ بَعۡضَهُم بِبَعۡضٖ لَّفَسَدَتِ ٱلۡأَرۡضُ﴾."
+          },
+          {
+            ref: "Surah Al-Hajj (22:39)",
+            ar: "أُذِنَ لِلَّذِينَ يُقَٰتَلُونَ بِأَنَّهُمۡ ظُلِمُواْۚ وَإِنَّ ٱللَّهَ عَلَىٰ نَصۡرِهِمۡ لَقَدِيرٌ",
+            en: "Permission [to fight] has been given to those who are being fought, because they were wronged. And indeed, Allah is competent to give them victory.",
+            how: "The verse before: permission is given to those who are fought against, because they have been wronged.",
+            howAr: "والآيةُ التي قبلها: ﴿أُذِنَ لِلَّذِينَ يُقَٰتَلُونَ بِأَنَّهُمۡ ظُلِمُواْۚ﴾."
+          },
+          {
+            ref: "Surah Al-Hajj (22:41)",
+            ar: "ٱلَّذِينَ إِن مَّكَّنَّٰهُمۡ فِي ٱلۡأَرۡضِ أَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ وَأَمَرُواْ بِٱلۡمَعۡرُوفِ وَنَهَوۡاْ عَنِ ٱلۡمُنكَرِۗ وَلِلَّهِ عَٰقِبَةُ ٱلۡأُمُورِ",
+            en: "[And they are] those who, if We give them authority in the land, establish prayer and give zakah and enjoin what is right and forbid what is wrong. And to Allah belongs the outcome of [all] matters.",
+            how: "The next verse: who are those Allah helps — those who, given power in the land, establish the prayer.",
+            howAr: "والآيةُ التالية: ﴿ٱلَّذِينَ إِن مَّكَّنَّٰهُمۡ فِي ٱلۡأَرۡضِ أَقَامُواْ ٱلصَّلَوٰةَ﴾."
+          }
+        ],
+        ref: "Surah Al-Hajj (22:40), read with 22:39, 22:41 and 2:251",
+        refAr: "سورة الحج، الآية ٤٠، مع الآيتين ٣٩ و٤١ وسورة البقرة ٢٥١",
+        strength: "quran"
+      },
+      {
+        n: 41,
+        ar: "ٱلَّذِينَ إِن مَّكَّنَّٰهُمۡ فِي ٱلۡأَرۡضِ أَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ وَأَمَرُواْ بِٱلۡمَعۡرُوفِ وَنَهَوۡاْ عَنِ ٱلۡمُنكَرِۗ وَلِلَّهِ عَٰقِبَةُ ٱلۡأُمُورِ",
+        why: "Those who, if We establish them in the land, establish the prayer, give the zakah, command what is right and forbid what is wrong. And to Allah belongs the outcome of all matters.\n\nThe verse before promised: Allah will surely help whoever helps Him (22:40). This verse says who they are, by what they do once they have power: prayer, zakah, commanding the good, forbidding the evil.\n\nPower here is a trust, not a prize. Al Imran describes this community by the same two duties: you command what is right and forbid what is wrong, and believe in Allah (3:110).",
+        whyAr: "﴿ٱلَّذِينَ إِن مَّكَّنَّٰهُمۡ فِي ٱلۡأَرۡضِ أَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ وَأَمَرُواْ بِٱلۡمَعۡرُوفِ وَنَهَوۡاْ عَنِ ٱلۡمُنكَرِۗ وَلِلَّهِ عَٰقِبَةُ ٱلۡأُمُورِ﴾.\n\nوعدت الآيةُ قبلها: ﴿وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓۚ﴾. وهذه الآيةُ تقول من هم، بما يفعلونه حين يملكون القوّة: الصلاة، والزكاة، والأمر بالخير، والنهي عن الشرّ.\n\nفالقوّةُ هنا أمانة، لا غنيمة. وسورةُ آل عمران تصف هذه الأمّةَ بالواجبين نفسيهما: ﴿تَأۡمُرُونَ بِٱلۡمَعۡرُوفِ وَتَنۡهَوۡنَ عَنِ ٱلۡمُنكَرِ وَتُؤۡمِنُونَ بِٱللَّهِۗ﴾.",
+        plain: "The verse before promised: Allah will surely help whoever helps Him (22:40). This verse says who they are, by what they do once they have power: prayer, zakah, commanding the good, forbidding the evil. Power here is a trust, not a prize. Al Imran describes this community by the same two duties: you command what is right and forbid what is wrong, and believe in Allah (3:110).",
+        plainAr: "وعدت الآيةُ قبلها بنصر من ينصر الله (الحج ٤٠). وهذه الآيةُ تقول من هم، بما يفعلونه حين يملكون القوّة: الصلاة، والزكاة، والأمر بالخير، والنهي عن الشرّ. فالقوّةُ هنا أمانة، لا غنيمة. وسورةُ آل عمران تصف هذه الأمّةَ بالواجبين نفسيهما (آل عمران ١١٠): الأمر بالخير والنهي عن الشرّ، مع الإيمان بالله.",
+        links: [
+          {
+            ref: "Surah Al-Hajj (22:40)",
+            ar: "ٱلَّذِينَ أُخۡرِجُواْ مِن دِيَٰرِهِم بِغَيۡرِ حَقٍّ إِلَّآ أَن يَقُولُواْ رَبُّنَا ٱللَّهُۗ وَلَوۡلَا دَفۡعُ ٱللَّهِ ٱلنَّاسَ بَعۡضَهُم بِبَعۡضٖ لَّهُدِّمَتۡ صَوَٰمِعُ وَبِيَعٞ وَصَلَوَٰتٞ وَمَسَٰجِدُ يُذۡكَرُ فِيهَا ٱسۡمُ ٱللَّهِ كَثِيرٗاۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓۚ إِنَّ ٱللَّهَ لَقَوِيٌّ عَزِيزٌ",
+            en: "[They are] those who have been evicted from their homes without right - only because they say, \"Our Lord is Allah.\" And were it not that Allah checks the people, some by means of others, there would have been demolished monasteries, churches, synagogues, and mosques in which the name of Allah is much mentioned. And Allah will surely support those who support Him. Indeed, Allah is Powerful and Exalted in Might.",
+            how: "The verse before: Allah will surely help whoever helps Him.",
+            howAr: "والآيةُ التي قبلها: ﴿وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓۚ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:110)",
+            ar: "كُنتُمۡ خَيۡرَ أُمَّةٍ أُخۡرِجَتۡ لِلنَّاسِ تَأۡمُرُونَ بِٱلۡمَعۡرُوفِ وَتَنۡهَوۡنَ عَنِ ٱلۡمُنكَرِ وَتُؤۡمِنُونَ بِٱللَّهِۗ وَلَوۡ ءَامَنَ أَهۡلُ ٱلۡكِتَٰبِ لَكَانَ خَيۡرٗا لَّهُمۚ مِّنۡهُمُ ٱلۡمُؤۡمِنُونَ وَأَكۡثَرُهُمُ ٱلۡفَٰسِقُونَ",
+            en: "You are the best nation produced [as an example] for mankind. You enjoin what is right and forbid what is wrong and believe in Allah. If only the People of the Scripture had believed, it would have been better for them. Among them are believers, but most of them are defiantly disobedient.",
+            how: "The same duties in Al Imran: you command what is right, forbid what is wrong, and believe in Allah.",
+            howAr: "والواجبان نفسُهما في سورة آل عمران: ﴿تَأۡمُرُونَ بِٱلۡمَعۡرُوفِ وَتَنۡهَوۡنَ عَنِ ٱلۡمُنكَرِ وَتُؤۡمِنُونَ بِٱللَّهِۗ﴾."
+          }
+        ],
+        ref: "Surah Al-Hajj (22:41), read with 22:40 and 3:110",
+        refAr: "سورة الحج، الآية ٤١، مع الآية ٤٠ وسورة آل عمران ١١٠",
         strength: "quran"
       }
     ]
@@ -6458,6 +6553,13 @@ const TADABBUR = {
             en: "And he who repents and does righteousness does indeed turn to Allah with [accepted] repentance.",
             how: "The next verse: whoever repents and does good has truly turned to Allah — a real turning.",
             howAr: "والآيةُ التي تليها: ﴿وَمَن تَابَ وَعَمِلَ صَٰلِحٗا فَإِنَّهُۥ يَتُوبُ إِلَى ٱللَّهِ مَتَابٗا﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:93)",
+            ar: "وَمَن يَقۡتُلۡ مُؤۡمِنٗا مُّتَعَمِّدٗا فَجَزَآؤُهُۥ جَهَنَّمُ خَٰلِدٗا فِيهَا وَغَضِبَ ٱللَّهُ عَلَيۡهِ وَلَعَنَهُۥ وَأَعَدَّ لَهُۥ عَذَابًا عَظِيمٗا",
+            en: "But whoever kills a believer intentionally - his recompense is Hell, wherein he will abide eternally, and Allah has become angry with him and has cursed him and has prepared for him a great punishment.",
+            how: "The warning this verse answers: whoever kills a believer deliberately, his reward is Hell.",
+            howAr: "والوعيدُ الذي تجيبه هذه الآية: ﴿وَمَن يَقۡتُلۡ مُؤۡمِنٗا مُّتَعَمِّدٗا فَجَزَآؤُهُۥ جَهَنَّمُ﴾."
           }
         ],
         ref: "Surah Al-Furqan (25:70), read with 25:68-71 and Az-Zumar (39:53); the man whose sins were changed: Sahih Muslim 190, from Abu Dharr",
@@ -8360,6 +8462,13 @@ const TADABBUR = {
             en: "And thus we have made you a just community that you will be witnesses over the people and the Messenger will be a witness over you. And We did not make the qiblah which you used to face except that We might make evident who would follow the Messenger from who would turn back on his heels. And indeed, it is difficult except for those whom Allah has guided. And never would Allah have caused you to lose your faith. Indeed Allah is, to the people, Kind and Merciful.",
             how: "Al 'Imran calls it the best nation; Al-Baqarah had given the reason it was made a middle nation: to be witnesses over people, with the Messenger a witness over you.",
             howAr: "آلُ عمران تسمّيها خيرَ أمّة، وكانت البقرةُ قد ذكرت لماذا جُعلت وسطًا: ﴿لِّتَكُونُواْ شُهَدَآءَ عَلَى ٱلنَّاسِ وَيَكُونَ ٱلرَّسُولُ عَلَيۡكُمۡ شَهِيدٗاۗ﴾."
+          },
+          {
+            ref: "Surah Al-Hajj (22:41)",
+            ar: "ٱلَّذِينَ إِن مَّكَّنَّٰهُمۡ فِي ٱلۡأَرۡضِ أَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ وَأَمَرُواْ بِٱلۡمَعۡرُوفِ وَنَهَوۡاْ عَنِ ٱلۡمُنكَرِۗ وَلِلَّهِ عَٰقِبَةُ ٱلۡأُمُورِ",
+            en: "[And they are] those who, if We give them authority in the land, establish prayer and give zakah and enjoin what is right and forbid what is wrong. And to Allah belongs the outcome of [all] matters.",
+            how: "The same duties in Al-Hajj: those who, given power in the land, establish the prayer and command what is right.",
+            howAr: "والواجباتُ نفسُها في سورة الحج: ﴿ٱلَّذِينَ إِن مَّكَّنَّٰهُمۡ فِي ٱلۡأَرۡضِ أَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ وَأَمَرُواْ بِٱلۡمَعۡرُوفِ﴾."
           }
         ]
       },
@@ -9492,6 +9601,13 @@ const TADABBUR = {
             en: "And do not consume one another's wealth unjustly or send it [in bribery] to the rulers in order that [they might aid] you [to] consume a portion of the wealth of the people in sin, while you know [it is unlawful].",
             how: "An-Nisa commands the judge to judge with justice; Al-Baqarah forbids the other side of the courtroom: lowering your case to the judges to take what you know is not yours.",
             howAr: "النساءُ تأمر القاضيَ بالعدل، والبقرةُ تنهى الجانبَ الآخر من المجلس: ﴿وَتُدۡلُواْ بِهَآ إِلَى ٱلۡحُكَّامِ لِتَأۡكُلُواْ فَرِيقٗا مِّنۡ أَمۡوَٰلِ ٱلنَّاسِ بِٱلۡإِثۡمِ وَأَنتُمۡ تَعۡلَمُونَ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:59)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ أَطِيعُواْ ٱللَّهَ وَأَطِيعُواْ ٱلرَّسُولَ وَأُوْلِي ٱلۡأَمۡرِ مِنكُمۡۖ فَإِن تَنَٰزَعۡتُمۡ فِي شَيۡءٖ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمۡ تُؤۡمِنُونَ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ ذَٰلِكَ خَيۡرٞ وَأَحۡسَنُ تَأۡوِيلًا",
+            en: "O you who have believed, obey Allah and obey the Messenger and those in authority among you. And if you disagree over anything, refer it to Allah and the Messenger, if you should believe in Allah and the Last Day. That is the best [way] and best in result.",
+            how: "The verse after: obey Allah, obey the Messenger and those in authority among you.",
+            howAr: "والآيةُ التي بعدها: ﴿أَطِيعُواْ ٱللَّهَ وَأَطِيعُواْ ٱلرَّسُولَ وَأُوْلِي ٱلۡأَمۡرِ مِنكُمۡۖ﴾."
           }
         ],
         ref: "Surah An-Nisa (4:58) · The key of the Ka'bah: reported in the books of tafsir and sira — historical report, not in the two Sahihs",
@@ -10224,6 +10340,87 @@ const TADABBUR = {
         ref: "Surah An-Nisa (4:50), read with 4:49 and 5:18",
         refAr: "سورة النساء، الآية ٥٠، مع الآية ٤٩ وسورة المائدة ١٨",
         strength: "quran"
+      },
+      {
+        n: 92,
+        ar: "وَمَا كَانَ لِمُؤۡمِنٍ أَن يَقۡتُلَ مُؤۡمِنًا إِلَّا خَطَـٔٗاۚ وَمَن قَتَلَ مُؤۡمِنًا خَطَـٔٗا فَتَحۡرِيرُ رَقَبَةٖ مُّؤۡمِنَةٖ وَدِيَةٞ مُّسَلَّمَةٌ إِلَىٰٓ أَهۡلِهِۦٓ إِلَّآ أَن يَصَّدَّقُواْۚ فَإِن كَانَ مِن قَوۡمٍ عَدُوّٖ لَّكُمۡ وَهُوَ مُؤۡمِنٞ فَتَحۡرِيرُ رَقَبَةٖ مُّؤۡمِنَةٖۖ وَإِن كَانَ مِن قَوۡمِۭ بَيۡنَكُمۡ وَبَيۡنَهُم مِّيثَٰقٞ فَدِيَةٞ مُّسَلَّمَةٌ إِلَىٰٓ أَهۡلِهِۦ وَتَحۡرِيرُ رَقَبَةٖ مُّؤۡمِنَةٖۖ فَمَن لَّمۡ يَجِدۡ فَصِيَامُ شَهۡرَيۡنِ مُتَتَابِعَيۡنِ تَوۡبَةٗ مِّنَ ٱللَّهِۗ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمٗا",
+        why: "It is not for a believer to kill a believer, except by mistake. Whoever kills a believer by mistake must free a believing slave and pay compensation to the family, unless they give it up as charity. If the dead man was a believer from a people at war with you, then freeing a believing slave; if from a people with whom you have a treaty, then compensation to his family and freeing a believing slave. Whoever cannot find one must fast two consecutive months, as repentance from Allah. Allah is Knowing, Wise.\n\nThe verse opens by closing the door: killing a believer is not something a believer does. Then it deals with the accident, and it does not let even a mistake pass lightly: a life was lost, so a slave is freed and the family is compensated.\n\nThe family may forgive the payment, and the verse calls that charity. And whoever cannot free a slave fasts two consecutive months — the same fast Al-Mujadilah sets as an expiation (58:4).",
+        whyAr: "﴿وَمَا كَانَ لِمُؤۡمِنٍ أَن يَقۡتُلَ مُؤۡمِنًا إِلَّا خَطَـٔٗاۚ وَمَن قَتَلَ مُؤۡمِنًا خَطَـٔٗا فَتَحۡرِيرُ رَقَبَةٖ مُّؤۡمِنَةٖ وَدِيَةٞ مُّسَلَّمَةٌ إِلَىٰٓ أَهۡلِهِۦٓ إِلَّآ أَن يَصَّدَّقُواْۚ فَإِن كَانَ مِن قَوۡمٍ عَدُوّٖ لَّكُمۡ وَهُوَ مُؤۡمِنٞ فَتَحۡرِيرُ رَقَبَةٖ مُّؤۡمِنَةٖۖ وَإِن كَانَ مِن قَوۡمِۭ بَيۡنَكُمۡ وَبَيۡنَهُم مِّيثَٰقٞ فَدِيَةٞ مُّسَلَّمَةٌ إِلَىٰٓ أَهۡلِهِۦ وَتَحۡرِيرُ رَقَبَةٖ مُّؤۡمِنَةٖۖ فَمَن لَّمۡ يَجِدۡ فَصِيَامُ شَهۡرَيۡنِ مُتَتَابِعَيۡنِ تَوۡبَةٗ مِّنَ ٱللَّهِۗ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمٗا﴾.\n\nتبدأ الآيةُ بإغلاق الباب: قتلُ المؤمن ليس من شأن المؤمن. ثم تعالج الخطأ، ولا تجعله يمرّ بخفّة: نفسٌ ذهبت، فتُعتق رقبةٌ ويُعوَّض أهلُ القتيل.\n\nولأهله أن يعفوا عن الدية، والآيةُ تسمّي ذلك صدقة: ﴿إِلَّآ أَن يَصَّدَّقُواْۚ﴾. ومن لم يجد رقبةً صام شهرين متتابعين، وهو الصومُ نفسه الذي تجعله سورةُ المجادلة كفّارة (المجادلة ٤).",
+        plain: "The verse opens by closing the door: killing a believer is not something a believer does. Then it deals with the accident, and does not let even a mistake pass lightly: a life was lost, so a slave is freed and the family is compensated. The family may forgive the payment, and the verse calls that charity. Whoever cannot free a slave fasts two consecutive months — the same fast Al-Mujadilah sets as an expiation (58:4).",
+        plainAr: "تبدأ الآيةُ بإغلاق الباب: قتلُ المؤمن ليس من شأن المؤمن. ثم تعالج الخطأ، ولا تجعله يمرّ بخفّة: نفسٌ ذهبت، فتُعتق رقبةٌ ويُعوَّض أهلُ القتيل. ولأهله أن يعفوا عن الدية، والآيةُ تسمّي ذلك صدقة. ومن لم يجد رقبةً صام شهرين متتابعين، وهو الصومُ نفسه الذي تجعله سورةُ المجادلة كفّارة (المجادلة ٤).",
+        links: [
+          {
+            ref: "Surah Al-Mujadila (58:4)",
+            ar: "فَمَن لَّمۡ يَجِدۡ فَصِيَامُ شَهۡرَيۡنِ مُتَتَابِعَيۡنِ مِن قَبۡلِ أَن يَتَمَآسَّاۖ فَمَن لَّمۡ يَسۡتَطِعۡ فَإِطۡعَامُ سِتِّينَ مِسۡكِينٗاۚ ذَٰلِكَ لِتُؤۡمِنُواْ بِٱللَّهِ وَرَسُولِهِۦۚ وَتِلۡكَ حُدُودُ ٱللَّهِۗ وَلِلۡكَٰفِرِينَ عَذَابٌ أَلِيمٌ",
+            en: "And he who does not find [a slave] - then a fast for two months consecutively before they touch one another; and he who is unable - then the feeding of sixty poor persons. That is for you to believe [completely] in Allah and His Messenger; and those are the limits [set by] Allah. And for the disbelievers is a painful punishment.",
+            how: "The same fast in Al-Mujadilah: whoever cannot find a slave fasts two consecutive months.",
+            howAr: "والصومُ نفسُه في سورة المجادلة: ﴿فَمَن لَّمۡ يَجِدۡ فَصِيَامُ شَهۡرَيۡنِ مُتَتَابِعَيۡنِ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:93)",
+            ar: "وَمَن يَقۡتُلۡ مُؤۡمِنٗا مُّتَعَمِّدٗا فَجَزَآؤُهُۥ جَهَنَّمُ خَٰلِدٗا فِيهَا وَغَضِبَ ٱللَّهُ عَلَيۡهِ وَلَعَنَهُۥ وَأَعَدَّ لَهُۥ عَذَابًا عَظِيمٗا",
+            en: "But whoever kills a believer intentionally - his recompense is Hell, wherein he will abide eternally, and Allah has become angry with him and has cursed him and has prepared for him a great punishment.",
+            how: "The next verse: whoever kills a believer deliberately, his reward is Hell.",
+            howAr: "والآيةُ التالية: ﴿وَمَن يَقۡتُلۡ مُؤۡمِنٗا مُّتَعَمِّدٗا فَجَزَآؤُهُۥ جَهَنَّمُ﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:92), read with 4:93 and 58:4",
+        refAr: "سورة النساء، الآية ٩٢، مع الآية ٩٣ وسورة المجادلة ٤",
+        strength: "quran"
+      },
+      {
+        n: 93,
+        ar: "وَمَن يَقۡتُلۡ مُؤۡمِنٗا مُّتَعَمِّدٗا فَجَزَآؤُهُۥ جَهَنَّمُ خَٰلِدٗا فِيهَا وَغَضِبَ ٱللَّهُ عَلَيۡهِ وَلَعَنَهُۥ وَأَعَدَّ لَهُۥ عَذَابًا عَظِيمٗا",
+        why: "Whoever kills a believer deliberately, his reward is Hell, to remain in it; Allah is angry with him, has cursed him, and has prepared for him a great punishment.\n\nAfter the killing by mistake (4:92) comes the killing on purpose, and the verse gathers four things against it: Hell, Allah's anger, His curse, and a great punishment.\n\nThe Companions differed over whether such a killer can repent. Sa'id ibn Jubair asked Ibn Abbas, who said this was the last verse revealed on it and nothing abrogated it (al-Bukhari 4590). Ibn Kathir says the majority of scholars hold that his repentance between him and his Lord is accepted, and cites Al-Furqan: except whoever repents, believes and does good (25:70).",
+        whyAr: "﴿وَمَن يَقۡتُلۡ مُؤۡمِنٗا مُّتَعَمِّدٗا فَجَزَآؤُهُۥ جَهَنَّمُ خَٰلِدٗا فِيهَا وَغَضِبَ ٱللَّهُ عَلَيۡهِ وَلَعَنَهُۥ وَأَعَدَّ لَهُۥ عَذَابًا عَظِيمٗا﴾.\n\nبعد القتل خطأً (النساء ٩٢) يأتي القتلُ عمدًا، وتجمع الآيةُ عليه أربعة أمور: جهنّم، وغضبَ الله، ولعنتَه، وعذابًا عظيمًا.\n\nواختلف الصحابةُ في توبة هذا القاتل. فسأل سعيدُ بن جبير ابنَ عبّاس، فقال إنّها آخرُ ما نزل في ذلك ولم ينسخها شيء (البخاري ٤٥٩٠). ويذكر ابنُ كثير أنّ جمهورَ العلماء على أنّ توبته فيما بينه وبين ربّه مقبولة، ويستدلّ بسورة الفرقان: ﴿إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلٗا صَٰلِحٗا﴾.",
+        plain: "After the killing by mistake (4:92) comes the killing on purpose, and the verse gathers four things against it: Hell, Allah's anger, His curse, and a great punishment. The Companions differed over whether such a killer can repent. Ibn Abbas told Sa'id ibn Jubair that this was the last verse revealed on it and nothing abrogated it (al-Bukhari 4590). Ibn Kathir says the majority of scholars hold that his repentance between him and his Lord is accepted, citing Al-Furqan: except whoever repents, believes and does good (25:70).",
+        plainAr: "بعد القتل خطأً (النساء ٩٢) يأتي القتلُ عمدًا، وتجمع الآيةُ عليه أربعة أمور: جهنّم، وغضبَ الله، ولعنتَه، وعذابًا عظيمًا. واختلف الصحابةُ في توبة هذا القاتل: قال ابنُ عبّاس لسعيد بن جبير إنّها آخرُ ما نزل في ذلك ولم ينسخها شيء (البخاري ٤٥٩٠). ويذكر ابنُ كثير أنّ جمهورَ العلماء على أنّ توبته فيما بينه وبين ربّه مقبولة، ويستدلّ بسورة الفرقان: يُستثنى من رجع إلى الله تائبًا مؤمنًا وأحسن العمل (الفرقان ٧٠).",
+        links: [
+          {
+            ref: "Surah An-Nisa (4:92)",
+            ar: "وَمَا كَانَ لِمُؤۡمِنٍ أَن يَقۡتُلَ مُؤۡمِنًا إِلَّا خَطَـٔٗاۚ وَمَن قَتَلَ مُؤۡمِنًا خَطَـٔٗا فَتَحۡرِيرُ رَقَبَةٖ مُّؤۡمِنَةٖ وَدِيَةٞ مُّسَلَّمَةٌ إِلَىٰٓ أَهۡلِهِۦٓ إِلَّآ أَن يَصَّدَّقُواْۚ فَإِن كَانَ مِن قَوۡمٍ عَدُوّٖ لَّكُمۡ وَهُوَ مُؤۡمِنٞ فَتَحۡرِيرُ رَقَبَةٖ مُّؤۡمِنَةٖۖ وَإِن كَانَ مِن قَوۡمِۭ بَيۡنَكُمۡ وَبَيۡنَهُم مِّيثَٰقٞ فَدِيَةٞ مُّسَلَّمَةٌ إِلَىٰٓ أَهۡلِهِۦ وَتَحۡرِيرُ رَقَبَةٖ مُّؤۡمِنَةٖۖ فَمَن لَّمۡ يَجِدۡ فَصِيَامُ شَهۡرَيۡنِ مُتَتَابِعَيۡنِ تَوۡبَةٗ مِّنَ ٱللَّهِۗ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمٗا",
+            en: "And never is it for a believer to kill a believer except by mistake. And whoever kills a believer by mistake - then the freeing of a believing slave and a compensation payment presented to the deceased's family [is required] unless they give [up their right as] charity. But if the deceased was from a people at war with you and he was a believer - then [only] the freeing of a believing slave; and if he was from a people with whom you have a treaty - then a compensation payment presented to his family and the freeing of a believing slave. And whoever does not find [one or cannot afford to buy one] - then [instead], a fast for two months consecutively, [seeking] acceptance of repentance from Allah. And Allah is ever Knowing and Wise.",
+            how: "The verse before: it is not for a believer to kill a believer, except by mistake.",
+            howAr: "والآيةُ التي قبلها: ﴿وَمَا كَانَ لِمُؤۡمِنٍ أَن يَقۡتُلَ مُؤۡمِنًا إِلَّا خَطَـٔٗاۚ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:70)",
+            ar: "إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلٗا صَٰلِحٗا فَأُوْلَٰٓئِكَ يُبَدِّلُ ٱللَّهُ سَيِّـَٔاتِهِمۡ حَسَنَٰتٖۗ وَكَانَ ٱللَّهُ غَفُورٗا رَّحِيمٗا",
+            en: "Except for those who repent, believe and do righteous work. For them Allah will replace their evil deeds with good. And ever is Allah Forgiving and Merciful.",
+            how: "The door of repentance in Al-Furqan: except whoever repents, believes and does righteous work.",
+            howAr: "وبابُ التوبة في سورة الفرقان: ﴿إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلٗا صَٰلِحٗا﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:93), with Ibn Kathir's tafsir; read with 4:92 and 25:70; Sahih al-Bukhari 4590 (Sa'id ibn Jubair, from Ibn Abbas)",
+        refAr: "سورة النساء، الآية ٩٣، مع تفسير ابن كثير؛ ومع الآية ٩٢ وسورة الفرقان ٧٠؛ صحيح البخاري ٤٥٩٠ عن سعيد بن جبير عن ابن عبّاس",
+        strength: "ikhtilaf"
+      },
+      {
+        n: 59,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ أَطِيعُواْ ٱللَّهَ وَأَطِيعُواْ ٱلرَّسُولَ وَأُوْلِي ٱلۡأَمۡرِ مِنكُمۡۖ فَإِن تَنَٰزَعۡتُمۡ فِي شَيۡءٖ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمۡ تُؤۡمِنُونَ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ ذَٰلِكَ خَيۡرٞ وَأَحۡسَنُ تَأۡوِيلًا",
+        why: "O you who believe, obey Allah, obey the Messenger and those in authority among you. If you dispute over anything, refer it to Allah and the Messenger, if you believe in Allah and the Last Day. That is better and best in outcome.\n\nIbn Abbas said it was revealed about Abdullah ibn Hudhafah, when the Prophet ﷺ sent him at the head of a detachment (al-Bukhari 4584). The verse repeats 'obey' for Allah and for the Messenger, and not for those in authority: their obedience follows the first two.\n\nThen it settles every dispute: refer it to Allah and the Messenger. Ibn Kathir reports from Mujahid that this means the Book of Allah and the Sunnah of His Messenger. The verse before commands rulers to judge with justice (4:58).",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ أَطِيعُواْ ٱللَّهَ وَأَطِيعُواْ ٱلرَّسُولَ وَأُوْلِي ٱلۡأَمۡرِ مِنكُمۡۖ فَإِن تَنَٰزَعۡتُمۡ فِي شَيۡءٖ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمۡ تُؤۡمِنُونَ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ ذَٰلِكَ خَيۡرٞ وَأَحۡسَنُ تَأۡوِيلًا﴾.\n\nقال ابنُ عبّاس إنّها نزلت في عبد الله بن حذافة، حين بعثه النبيُّ ﷺ أميرًا على سريّة (البخاري ٤٥٨٤). والآيةُ تكرّر الأمرَ بالطاعة لله وللرسول، ولا تكرّره لأولي الأمر: فطاعتُهم تابعةٌ للطاعتين الأوليين.\n\nثم تحسم كلَّ خلاف: ﴿فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ﴾. وينقل ابنُ كثير عن مجاهد أنّ معناه كتابُ الله وسنّةُ رسوله. والآيةُ التي قبلها تأمر الحكّامَ بالعدل (النساء ٥٨).",
+        plain: "Ibn Abbas said it was revealed about Abdullah ibn Hudhafah, when the Prophet ﷺ sent him at the head of a detachment (al-Bukhari 4584). The verse repeats 'obey' for Allah and for the Messenger, and not for those in authority: their obedience follows the first two. Then it settles every dispute: refer it to Allah and the Messenger. Ibn Kathir reports from Mujahid that this means the Book of Allah and the Sunnah of His Messenger. The verse before commands rulers to judge with justice (4:58).",
+        plainAr: "قال ابنُ عبّاس إنّها نزلت في عبد الله بن حذافة، حين بعثه النبيُّ ﷺ أميرًا على سريّة (البخاري ٤٥٨٤). والآيةُ تكرّر الأمرَ بالطاعة لله وللرسول، ولا تكرّره لأولي الأمر: فطاعتُهم تابعةٌ للطاعتين الأوليين. ثم تحسم كلَّ خلاف: يرجع المختلفون فيه إلى أمر ربّهم وأمر نبيّه ﷺ. وينقل ابنُ كثير عن مجاهد أنّ معناه كتابُ الله وسنّةُ رسوله. والآيةُ التي قبلها تأمر الحكّامَ بالعدل (النساء ٥٨).",
+        links: [
+          {
+            ref: "Surah An-Nisa (4:58)",
+            ar: "۞ إِنَّ ٱللَّهَ يَأۡمُرُكُمۡ أَن تُؤَدُّواْ ٱلۡأَمَٰنَٰتِ إِلَىٰٓ أَهۡلِهَا وَإِذَا حَكَمۡتُم بَيۡنَ ٱلنَّاسِ أَن تَحۡكُمُواْ بِٱلۡعَدۡلِۚ إِنَّ ٱللَّهَ نِعِمَّا يَعِظُكُم بِهِۦٓۗ إِنَّ ٱللَّهَ كَانَ سَمِيعَۢا بَصِيرٗا",
+            en: "Indeed, Allah commands you to render trusts to whom they are due and when you judge between people to judge with justice. Excellent is that which Allah instructs you. Indeed, Allah is ever Hearing and Seeing.",
+            how: "The verse before: when you judge between people, judge with justice.",
+            howAr: "والآيةُ التي قبلها: ﴿وَإِذَا حَكَمۡتُم بَيۡنَ ٱلنَّاسِ أَن تَحۡكُمُواْ بِٱلۡعَدۡلِۚ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:65)",
+            ar: "فَلَا وَرَبِّكَ لَا يُؤۡمِنُونَ حَتَّىٰ يُحَكِّمُوكَ فِيمَا شَجَرَ بَيۡنَهُمۡ ثُمَّ لَا يَجِدُواْ فِيٓ أَنفُسِهِمۡ حَرَجٗا مِّمَّا قَضَيۡتَ وَيُسَلِّمُواْ تَسۡلِيمٗا",
+            en: "But no, by your Lord, they will not [truly] believe until they make you, [O Muhammad], judge concerning that over which they dispute among themselves and then find within themselves no discomfort from what you have judged and submit in [full, willing] submission.",
+            how: "Six verses later: they do not truly believe until they make you judge in what they dispute.",
+            howAr: "وبعدها بستّ آيات: ﴿فَلَا وَرَبِّكَ لَا يُؤۡمِنُونَ حَتَّىٰ يُحَكِّمُوكَ فِيمَا شَجَرَ بَيۡنَهُمۡ﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:59), with Ibn Kathir's tafsir; read with 4:58; Sahih al-Bukhari 4584 (Ibn Abbas)",
+        refAr: "سورة النساء، الآية ٥٩، مع تفسير ابن كثير؛ ومع الآية ٥٨؛ صحيح البخاري ٤٥٨٤ عن ابن عبّاس",
+        strength: "tafsir"
       }
     ]
   },
@@ -11522,6 +11719,13 @@ const TADABBUR = {
             en: "[Some] faces, that Day, will be radiant, Looking at their Lord.",
             how: "Al-Qiyamah gives the promise for the Hereafter: faces that Day radiant, looking at their Lord.",
             howAr: "القيامةُ تذكر الوعدَ في الآخرة: ﴿إِلَىٰ رَبِّهَا نَاظِرَةٞ﴾."
+          },
+          {
+            ref: "Surah An-Najm (53:11)",
+            ar: "مَا كَذَبَ ٱلۡفُؤَادُ مَا رَأَىٰٓ",
+            en: "The heart did not lie [about] what it saw.",
+            how: "A'ishah recited this verse when asked about An-Najm: the heart did not lie about what it saw.",
+            howAr: "وقرأت عائشةُ هذه الآيةَ حين سُئلت عن سورة النجم: ﴿مَا كَذَبَ ٱلۡفُؤَادُ مَا رَأَىٰٓ﴾."
           }
         ],
         ref: "Surah Al-An'am (6:103), read with Al-Qiyamah (75:22-23) and Al-A'raf (7:143); 'as you see this moon': Sahih al-Bukhari 554, from Jarir ibn 'Abdullah; 'A'ishah: Sahih al-Bukhari 4855; Ibn Abbas: Sahih Muslim 176",
@@ -14579,6 +14783,67 @@ const TADABBUR = {
         ],
         ref: "Surah An-Najm (53:17), read with 53:11 and 53:18",
         refAr: "سورة النجم، الآية ١٧، مع الآيتين ١١ و١٨",
+        strength: "quran"
+      },
+      {
+        n: 11,
+        ar: "مَا كَذَبَ ٱلۡفُؤَادُ مَا رَأَىٰٓ",
+        why: "The heart did not lie about what it saw.\n\nWhat the Prophet ﷺ saw, his heart confirmed; it was no illusion. Later in the surah the same is said of his eyes: the sight did not swerve, nor did it go too far (53:17).\n\nThe Companions differed over what he saw. Ibn Abbas said of this verse and of 53:13: he saw Him with his heart twice (Muslim, Book of Faith). A'ishah told Masruq that whoever says Muhammad ﷺ saw his Lord has lied, and recited: vision does not reach Him (al-Bukhari 4855, reciting 6:103).",
+        whyAr: "﴿مَا كَذَبَ ٱلۡفُؤَادُ مَا رَأَىٰٓ﴾.\n\nفما رآه النبيُّ ﷺ صدّقه قلبُه، ولم يكن وهمًا. وبعدُ في السورة يُقال الشيءُ نفسه عن عينيه: ﴿مَا زَاغَ ٱلۡبَصَرُ وَمَا طَغَىٰ﴾.\n\nواختلف الصحابةُ فيما رأى. فقال ابنُ عبّاس في هذه الآية وفي الآية ١٣: رآه بقلبه مرّتين (صحيح مسلم، كتاب الإيمان). وقالت عائشةُ لمسروق إنّ من حدّثه أنّ محمّدًا ﷺ رأى ربَّه فقد كذب، وقرأت: ﴿لَّا تُدۡرِكُهُ ٱلۡأَبۡصَٰرُ﴾ (البخاري ٤٨٥٥).",
+        plain: "What the Prophet ﷺ saw, his heart confirmed; it was no illusion. Later in the surah the same is said of his eyes: the sight did not swerve, nor did it go too far (53:17). The Companions differed over what he saw. Ibn Abbas said of this verse and of 53:13: he saw Him with his heart twice (Muslim, Book of Faith). A'ishah told Masruq that whoever says Muhammad ﷺ saw his Lord has lied, and recited: vision does not reach Him (al-Bukhari 4855, reciting 6:103).",
+        plainAr: "ما رآه النبيُّ ﷺ صدّقه قلبُه، ولم يكن وهمًا. وبعدُ في السورة يُقال الشيءُ نفسه عن عينيه (النجم ١٧): لم يَزِغ بصرُه ولم يتجاوز. واختلف الصحابةُ فيما رأى: قال ابنُ عبّاس في هذه الآية وفي الآية ١٣: رآه بقلبه مرّتين (صحيح مسلم، كتاب الإيمان). وقالت عائشةُ لمسروق إنّ من حدّثه أنّ محمّدًا ﷺ رأى ربَّه فقد كذب، وقرأت آيةَ الأنعام في أنّ الأبصار لا تدركه (البخاري ٤٨٥٥، والأنعام ١٠٣).",
+        links: [
+          {
+            ref: "Surah An-Najm (53:17)",
+            ar: "مَا زَاغَ ٱلۡبَصَرُ وَمَا طَغَىٰ",
+            en: "The sight [of the Prophet] did not swerve, nor did it transgress [its limit].",
+            how: "The same of his eyes: the sight did not swerve, nor did it go too far.",
+            howAr: "والشيءُ نفسُه في عينيه: ﴿مَا زَاغَ ٱلۡبَصَرُ وَمَا طَغَىٰ﴾."
+          },
+          {
+            ref: "Surah An-Najm (53:12)",
+            ar: "أَفَتُمَٰرُونَهُۥ عَلَىٰ مَا يَرَىٰ",
+            en: "So will you dispute with him over what he saw?",
+            how: "The next verse: will you then dispute with him over what he sees?",
+            howAr: "والآيةُ التالية: ﴿أَفَتُمَٰرُونَهُۥ عَلَىٰ مَا يَرَىٰ﴾."
+          },
+          {
+            ref: "Surah Al-An'am (6:103)",
+            ar: "لَّا تُدۡرِكُهُ ٱلۡأَبۡصَٰرُ وَهُوَ يُدۡرِكُ ٱلۡأَبۡصَٰرَۖ وَهُوَ ٱللَّطِيفُ ٱلۡخَبِيرُ",
+            en: "Vision perceives Him not, but He perceives [all] vision; and He is the Subtle, the Acquainted.",
+            how: "The verse A'ishah recited: vision does not reach Him, and He reaches all vision.",
+            howAr: "والآيةُ التي قرأتها عائشة: ﴿لَّا تُدۡرِكُهُ ٱلۡأَبۡصَٰرُ وَهُوَ يُدۡرِكُ ٱلۡأَبۡصَٰرَۖ﴾."
+          }
+        ],
+        ref: "Surah An-Najm (53:11), read with 53:12-13, 53:17 and 6:103; Sahih Muslim, Book of Faith (Ibn Abbas); Sahih al-Bukhari 4855 (Masruq, from A'ishah)",
+        refAr: "سورة النجم، الآية ١١، مع الآيات ١٢ و١٣ و١٧ وسورة الأنعام ١٠٣؛ صحيح مسلم، كتاب الإيمان، عن ابن عبّاس؛ صحيح البخاري ٤٨٥٥ عن مسروق عن عائشة",
+        strength: "ikhtilaf"
+      },
+      {
+        n: 12,
+        ar: "أَفَتُمَٰرُونَهُۥ عَلَىٰ مَا يَرَىٰ",
+        why: "Will you then dispute with him over what he sees?\n\nThe verse turns to the people of Makkah: the heart of the Prophet ﷺ did not lie about what it saw (53:11), so on what ground do they argue with an eyewitness?\n\nAnd the next verse adds a second sighting: he certainly saw him in another descent (53:13).",
+        whyAr: "﴿أَفَتُمَٰرُونَهُۥ عَلَىٰ مَا يَرَىٰ﴾.\n\nتلتفت الآيةُ إلى أهل مكّة: قلبُ النبيّ ﷺ لم يكذب فيما رأى، فبأيّ حجّةٍ يجادلون شاهدًا رأى بعينه؟\n\nوالآيةُ التالية تضيف رؤيةً ثانية: ﴿وَلَقَدۡ رَءَاهُ نَزۡلَةً أُخۡرَىٰ﴾.",
+        plain: "The verse turns to the people of Makkah: the heart of the Prophet ﷺ did not lie about what it saw (53:11), so on what ground do they argue with an eyewitness? And the next verse adds a second sighting: he certainly saw him in another descent (53:13).",
+        plainAr: "تلتفت الآيةُ إلى أهل مكّة: قلبُ النبيّ ﷺ لم يكذب فيما رأى (النجم ١١)، فبأيّ حجّةٍ يجادلون شاهدًا رأى بعينه؟ والآيةُ التالية تضيف رؤيةً ثانية (النجم ١٣): رآه مرّةً أخرى.",
+        links: [
+          {
+            ref: "Surah An-Najm (53:11)",
+            ar: "مَا كَذَبَ ٱلۡفُؤَادُ مَا رَأَىٰٓ",
+            en: "The heart did not lie [about] what it saw.",
+            how: "The verse before: the heart did not lie about what it saw.",
+            howAr: "والآيةُ التي قبلها: ﴿مَا كَذَبَ ٱلۡفُؤَادُ مَا رَأَىٰٓ﴾."
+          },
+          {
+            ref: "Surah An-Najm (53:13)",
+            ar: "وَلَقَدۡ رَءَاهُ نَزۡلَةً أُخۡرَىٰ",
+            en: "And he certainly saw him in another descent",
+            how: "The next verse: he certainly saw him in another descent.",
+            howAr: "والآيةُ التالية: ﴿وَلَقَدۡ رَءَاهُ نَزۡلَةً أُخۡرَىٰ﴾."
+          }
+        ],
+        ref: "Surah An-Najm (53:12), read with 53:11 and 53:13",
+        refAr: "سورة النجم، الآية ١٢، مع الآيتين ١١ و١٣",
         strength: "quran"
       }
     ]
