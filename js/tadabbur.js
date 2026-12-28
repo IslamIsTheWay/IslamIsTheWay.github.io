@@ -1632,6 +1632,13 @@ const TADABBUR = {
             en: "O mankind, worship your Lord, who created you and those before you, that you may become righteous -",
             how: "The verse before: O people, worship your Lord who created you and those before you.",
             howAr: "والآيةُ التي قبلها: ﴿يَٰٓأَيُّهَا ٱلنَّاسُ ٱعۡبُدُواْ رَبَّكُمُ ٱلَّذِي خَلَقَكُمۡ وَٱلَّذِينَ مِن قَبۡلِكُمۡ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:29)",
+            ar: "هُوَ ٱلَّذِي خَلَقَ لَكُم مَّا فِي ٱلۡأَرۡضِ جَمِيعٗا ثُمَّ ٱسۡتَوَىٰٓ إِلَى ٱلسَّمَآءِ فَسَوَّىٰهُنَّ سَبۡعَ سَمَٰوَٰتٖۚ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٞ",
+            en: "It is He who created for you all of that which is on the earth. Then He directed Himself to the heaven, [His being above all creation], and made them seven heavens, and He is Knowing of all things.",
+            how: "The same favour later: He is the One who created for you all that is on the earth.",
+            howAr: "والنعمةُ نفسُها بعدُ: ﴿هُوَ ٱلَّذِي خَلَقَ لَكُم مَّا فِي ٱلۡأَرۡضِ جَمِيعٗا﴾."
           }
         ]
       },
@@ -1683,6 +1690,13 @@ const TADABBUR = {
             en: "“Indeed, those you invoke besides Allah will never create a fly, even if they gathered together for it.”",
             how: "The same method, used against the same objection: the argument is built on the smallest creature to hand, because the smallest is enough to settle it.",
             howAr: "الطريقةُ نفسُها في وجه الاعتراض نفسه: تُبنى الحجّةُ على أصغر خلقٍ حاضر، لأنّ الأصغر كافٍ في الحسم."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:27)",
+            ar: "ٱلَّذِينَ يَنقُضُونَ عَهۡدَ ٱللَّهِ مِنۢ بَعۡدِ مِيثَٰقِهِۦ وَيَقۡطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفۡسِدُونَ فِي ٱلۡأَرۡضِۚ أُوْلَٰٓئِكَ هُمُ ٱلۡخَٰسِرُونَ",
+            en: "Who break the covenant of Allah after contracting it and sever that which Allah has ordered to be joined and cause corruption on earth. It is those who are the losers.",
+            how: "The verse after describes the disobedient: those who break Allah's covenant after its pledge.",
+            howAr: "والآيةُ التي بعدها تصف الفاسقين: ﴿ٱلَّذِينَ يَنقُضُونَ عَهۡدَ ٱللَّهِ مِنۢ بَعۡدِ مِيثَٰقِهِۦ﴾."
           }
         ]
       },
@@ -3740,6 +3754,101 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Baqarah (2:239), read with 2:238 and 4:102",
         refAr: "سورة البقرة، الآية ٢٣٩، مع الآية ٢٣٨ وسورة النساء ١٠٢",
+        strength: "quran"
+      },
+      {
+        n: 27,
+        ar: "ٱلَّذِينَ يَنقُضُونَ عَهۡدَ ٱللَّهِ مِنۢ بَعۡدِ مِيثَٰقِهِۦ وَيَقۡطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفۡسِدُونَ فِي ٱلۡأَرۡضِۚ أُوْلَٰٓئِكَ هُمُ ٱلۡخَٰسِرُونَ",
+        why: "Those who break Allah's covenant after its pledge, cut what Allah commanded to be joined, and spread corruption in the land — it is they who are the losers.\n\nThe verse before said that Allah misleads by the parable only the defiantly disobedient (2:26). This verse describes them by three acts: breaking the covenant, cutting what should be joined, and corruption in the land.\n\nAr-Ra'd describes the same three acts in nearly the same words, as the opposite of the people of understanding (13:25).",
+        whyAr: "﴿ٱلَّذِينَ يَنقُضُونَ عَهۡدَ ٱللَّهِ مِنۢ بَعۡدِ مِيثَٰقِهِۦ وَيَقۡطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفۡسِدُونَ فِي ٱلۡأَرۡضِۚ أُوْلَٰٓئِكَ هُمُ ٱلۡخَٰسِرُونَ﴾.\n\nذكرت الآيةُ قبلها أنّ الضالّين بالمثل هم الخارجون عن طاعة الله (البقرة ٢٦). وهذه الآيةُ تصفهم بثلاثة أفعال: نقضُ العهد، وقطعُ ما يجب وصلُه، والإفسادُ في الأرض.\n\nوسورةُ الرعد تذكر الأفعالَ الثلاثة بكلماتٍ قريبة، في مقابل أولي الألباب (الرعد ٢٥).",
+        plain: "The verse before said that Allah misleads by the parable only the defiantly disobedient (2:26). This verse describes them by three acts: breaking the covenant, cutting what should be joined, and corruption in the land. Ar-Ra'd describes the same three acts in nearly the same words, as the opposite of the people of understanding (13:25).",
+        plainAr: "ذكرت الآيةُ قبلها أنّ الضالّين بالمثل هم الخارجون عن طاعة الله (البقرة ٢٦). وهذه الآيةُ تصفهم بثلاثة أفعال: نقضُ العهد، وقطعُ ما يجب وصلُه، والإفسادُ في الأرض. وسورةُ الرعد تذكر الأفعالَ الثلاثة بكلماتٍ قريبة، في مقابل أولي الألباب (الرعد ٢٥).",
+        links: [
+          {
+            ref: "Surah Ar-Ra'd (13:25)",
+            ar: "وَٱلَّذِينَ يَنقُضُونَ عَهۡدَ ٱللَّهِ مِنۢ بَعۡدِ مِيثَٰقِهِۦ وَيَقۡطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفۡسِدُونَ فِي ٱلۡأَرۡضِ أُوْلَٰٓئِكَ لَهُمُ ٱللَّعۡنَةُ وَلَهُمۡ سُوٓءُ ٱلدَّارِ",
+            en: "But those who break the covenant of Allah after contracting it and sever that which Allah has ordered to be joined and spread corruption on earth - for them is the curse, and they will have the worst home.",
+            how: "The same three acts in Ar-Ra'd: theirs is the curse, and theirs is the evil home.",
+            howAr: "والأفعالُ الثلاثة في سورة الرعد: ﴿أُوْلَٰٓئِكَ لَهُمُ ٱللَّعۡنَةُ وَلَهُمۡ سُوٓءُ ٱلدَّارِ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:26)",
+            ar: "۞ إِنَّ ٱللَّهَ لَا يَسۡتَحۡيِۦٓ أَن يَضۡرِبَ مَثَلٗا مَّا بَعُوضَةٗ فَمَا فَوۡقَهَاۚ فَأَمَّا ٱلَّذِينَ ءَامَنُواْ فَيَعۡلَمُونَ أَنَّهُ ٱلۡحَقُّ مِن رَّبِّهِمۡۖ وَأَمَّا ٱلَّذِينَ كَفَرُواْ فَيَقُولُونَ مَاذَآ أَرَادَ ٱللَّهُ بِهَٰذَا مَثَلٗاۘ يُضِلُّ بِهِۦ كَثِيرٗا وَيَهۡدِي بِهِۦ كَثِيرٗاۚ وَمَا يُضِلُّ بِهِۦٓ إِلَّا ٱلۡفَٰسِقِينَ",
+            en: "Indeed, Allah is not timid to present an example - that of a mosquito or what is smaller than it. And those who have believed know that it is the truth from their Lord. But as for those who disbelieve, they say, \"What did Allah intend by this as an example?\" He misleads many thereby and guides many thereby. And He misleads not except the defiantly disobedient,",
+            how: "The verse before: by it He misleads only the defiantly disobedient.",
+            howAr: "والآيةُ التي قبلها: ﴿وَمَا يُضِلُّ بِهِۦٓ إِلَّا ٱلۡفَٰسِقِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:28)",
+            ar: "كَيۡفَ تَكۡفُرُونَ بِٱللَّهِ وَكُنتُمۡ أَمۡوَٰتٗا فَأَحۡيَٰكُمۡۖ ثُمَّ يُمِيتُكُمۡ ثُمَّ يُحۡيِيكُمۡ ثُمَّ إِلَيۡهِ تُرۡجَعُونَ",
+            en: "How can you disbelieve in Allah when you were lifeless and He brought you to life; then He will cause you to die, then He will bring you [back] to life, and then to Him you will be returned.",
+            how: "The verse after: how can you disbelieve in Allah, when you were dead and He gave you life?",
+            howAr: "والآيةُ التي بعدها: ﴿كَيۡفَ تَكۡفُرُونَ بِٱللَّهِ وَكُنتُمۡ أَمۡوَٰتٗا فَأَحۡيَٰكُمۡۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:27), read with 2:26 and 13:25",
+        refAr: "سورة البقرة، الآية ٢٧، مع الآية ٢٦ وسورة الرعد ٢٥",
+        strength: "quran"
+      },
+      {
+        n: 28,
+        ar: "كَيۡفَ تَكۡفُرُونَ بِٱللَّهِ وَكُنتُمۡ أَمۡوَٰتٗا فَأَحۡيَٰكُمۡۖ ثُمَّ يُمِيتُكُمۡ ثُمَّ يُحۡيِيكُمۡ ثُمَّ إِلَيۡهِ تُرۡجَعُونَ",
+        why: "How can you disbelieve in Allah, when you were dead and He gave you life; then He will cause you to die, then give you life again, then to Him you will be returned?\n\nThe verse asks a question that answers itself: your whole existence is in His hand, from nothing to life, from life to death, from death to life, and back to Him.\n\nIbn Kathir reads it with Ghafir, where the people of the Fire say: our Lord, You caused us to die twice and gave us life twice (40:11).",
+        whyAr: "﴿كَيۡفَ تَكۡفُرُونَ بِٱللَّهِ وَكُنتُمۡ أَمۡوَٰتٗا فَأَحۡيَٰكُمۡۖ ثُمَّ يُمِيتُكُمۡ ثُمَّ يُحۡيِيكُمۡ ثُمَّ إِلَيۡهِ تُرۡجَعُونَ﴾.\n\nتطرح الآيةُ سؤالًا يحمل جوابه: وجودُك كلُّه بيده، من العدم إلى الحياة، ومن الحياة إلى الموت، ومن الموت إلى الحياة، ثم الرجوعُ إليه.\n\nويقرنها ابنُ كثير بسورة غافر، حيث يقول أهلُ النار: ﴿رَبَّنَآ أَمَتَّنَا ٱثۡنَتَيۡنِ وَأَحۡيَيۡتَنَا ٱثۡنَتَيۡنِ﴾.",
+        plain: "The verse asks a question that answers itself: your whole existence is in His hand, from nothing to life, from life to death, from death to life, and back to Him. Ibn Kathir reads it with Ghafir, where the people of the Fire say: our Lord, You caused us to die twice and gave us life twice (40:11).",
+        plainAr: "تطرح الآيةُ سؤالًا يحمل جوابه: وجودُك كلُّه بيده، من العدم إلى الحياة، ومن الحياة إلى الموت، ومن الموت إلى الحياة، ثم الرجوعُ إليه. ويقرنها ابنُ كثير بسورة غافر، حيث يعترف أهلُ النار بموتتين وحياتين (غافر ١١).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:27)",
+            ar: "ٱلَّذِينَ يَنقُضُونَ عَهۡدَ ٱللَّهِ مِنۢ بَعۡدِ مِيثَٰقِهِۦ وَيَقۡطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفۡسِدُونَ فِي ٱلۡأَرۡضِۚ أُوْلَٰٓئِكَ هُمُ ٱلۡخَٰسِرُونَ",
+            en: "Who break the covenant of Allah after contracting it and sever that which Allah has ordered to be joined and cause corruption on earth. It is those who are the losers.",
+            how: "The verse before: those who break Allah's covenant are the losers.",
+            howAr: "والآيةُ التي قبلها: ﴿ٱلَّذِينَ يَنقُضُونَ عَهۡدَ ٱللَّهِ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:29)",
+            ar: "هُوَ ٱلَّذِي خَلَقَ لَكُم مَّا فِي ٱلۡأَرۡضِ جَمِيعٗا ثُمَّ ٱسۡتَوَىٰٓ إِلَى ٱلسَّمَآءِ فَسَوَّىٰهُنَّ سَبۡعَ سَمَٰوَٰتٖۚ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٞ",
+            en: "It is He who created for you all of that which is on the earth. Then He directed Himself to the heaven, [His being above all creation], and made them seven heavens, and He is Knowing of all things.",
+            how: "The verse after: He is the One who created for you all that is on the earth.",
+            howAr: "والآيةُ التي بعدها: ﴿هُوَ ٱلَّذِي خَلَقَ لَكُم مَّا فِي ٱلۡأَرۡضِ جَمِيعٗا﴾."
+          },
+          {
+            ref: "Surah Ghafir (40:11)",
+            ar: "قَالُواْ رَبَّنَآ أَمَتَّنَا ٱثۡنَتَيۡنِ وَأَحۡيَيۡتَنَا ٱثۡنَتَيۡنِ فَٱعۡتَرَفۡنَا بِذُنُوبِنَا فَهَلۡ إِلَىٰ خُرُوجٖ مِّن سَبِيلٖ",
+            en: "They will say, \"Our Lord, You made us lifeless twice and gave us life twice, and we have confessed our sins. So is there to an exit any way?\"",
+            how: "The same two deaths and two lives in Ghafir.",
+            howAr: "والموتتان والحياتان في سورة غافر: ﴿رَبَّنَآ أَمَتَّنَا ٱثۡنَتَيۡنِ وَأَحۡيَيۡتَنَا ٱثۡنَتَيۡنِ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:28), with Ibn Kathir's tafsir; read with 2:27, 2:29 and 40:11",
+        refAr: "سورة البقرة، الآية ٢٨، مع تفسير ابن كثير؛ ومع الآيتين ٢٧ و٢٩ وسورة غافر ١١",
+        strength: "tafsir"
+      },
+      {
+        n: 29,
+        ar: "هُوَ ٱلَّذِي خَلَقَ لَكُم مَّا فِي ٱلۡأَرۡضِ جَمِيعٗا ثُمَّ ٱسۡتَوَىٰٓ إِلَى ٱلسَّمَآءِ فَسَوَّىٰهُنَّ سَبۡعَ سَمَٰوَٰتٖۚ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٞ",
+        why: "He is the One who created for you all that is on the earth; then He rose over the heaven and made them seven heavens. And He knows all things.\n\nAfter the question 'how can you disbelieve?' (2:28) comes a second reason: everything on the earth was created for you.\n\nEarlier in the surah, the same favour: He made the earth a bed for you and the sky a canopy (2:22).",
+        whyAr: "﴿هُوَ ٱلَّذِي خَلَقَ لَكُم مَّا فِي ٱلۡأَرۡضِ جَمِيعٗا ثُمَّ ٱسۡتَوَىٰٓ إِلَى ٱلسَّمَآءِ فَسَوَّىٰهُنَّ سَبۡعَ سَمَٰوَٰتٖۚ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٞ﴾.\n\nبعد السؤال: كيف تكفرون (البقرة ٢٨)، يأتي سببٌ ثانٍ: خيراتُ الأرض كلُّها مخلوقةٌ لأجلكم.\n\nوقبلُ في السورة النعمةُ نفسها: ﴿ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ فِرَٰشٗا وَٱلسَّمَآءَ بِنَآءٗ﴾.",
+        plain: "After the question 'how can you disbelieve?' (2:28) comes a second reason: everything on the earth was created for you. Earlier in the surah, the same favour: He made the earth a bed for you and the sky a canopy (2:22).",
+        plainAr: "بعد السؤال: كيف تكفرون (البقرة ٢٨)، يأتي سببٌ ثانٍ: خيراتُ الأرض كلُّها مخلوقةٌ لأجلكم. وقبلُ في السورة النعمةُ نفسها (البقرة ٢٢): مهّد الأرضَ وبنى فوقكم السماء.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:28)",
+            ar: "كَيۡفَ تَكۡفُرُونَ بِٱللَّهِ وَكُنتُمۡ أَمۡوَٰتٗا فَأَحۡيَٰكُمۡۖ ثُمَّ يُمِيتُكُمۡ ثُمَّ يُحۡيِيكُمۡ ثُمَّ إِلَيۡهِ تُرۡجَعُونَ",
+            en: "How can you disbelieve in Allah when you were lifeless and He brought you to life; then He will cause you to die, then He will bring you [back] to life, and then to Him you will be returned.",
+            how: "The verse before: how can you disbelieve in Allah, when you were dead and He gave you life?",
+            howAr: "والآيةُ التي قبلها: ﴿كَيۡفَ تَكۡفُرُونَ بِٱللَّهِ وَكُنتُمۡ أَمۡوَٰتٗا فَأَحۡيَٰكُمۡۖ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:22)",
+            ar: "ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ فِرَٰشٗا وَٱلسَّمَآءَ بِنَآءٗ وَأَنزَلَ مِنَ ٱلسَّمَآءِ مَآءٗ فَأَخۡرَجَ بِهِۦ مِنَ ٱلثَّمَرَٰتِ رِزۡقٗا لَّكُمۡۖ فَلَا تَجۡعَلُواْ لِلَّهِ أَندَادٗا وَأَنتُمۡ تَعۡلَمُونَ",
+            en: "[He] who made for you the earth a bed [spread out] and the sky a ceiling and sent down from the sky, rain and brought forth thereby fruits as provision for you. So do not attribute to Allah equals while you know [that there is nothing similar to Him].",
+            how: "The same favour earlier: He made the earth a bed for you and the sky a canopy.",
+            howAr: "والنعمةُ نفسُها قبلُ: ﴿ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ فِرَٰشٗا وَٱلسَّمَآءَ بِنَآءٗ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:29), read with 2:22 and 2:28",
+        refAr: "سورة البقرة، الآية ٢٩، مع الآيتين ٢٢ و٢٨",
         strength: "quran"
       }
     ]
@@ -16828,6 +16937,13 @@ const TADABBUR = {
             en: "Race toward forgiveness from your Lord and a Garden whose width is like the width of the heavens and earth, prepared for those who believed in Allah and His messengers. That is the bounty of Allah which He gives to whom He wills, and Allah is the possessor of great bounty.",
             how: "The next verse gives the race worth running: race to forgiveness from your Lord, and a Garden as wide as the heaven and the earth.",
             howAr: "والآيةُ التالية تذكر السباقَ الذي يستحقّ: ﴿سَابِقُوٓاْ إِلَىٰ مَغۡفِرَةٖ مِّن رَّبِّكُمۡ وَجَنَّةٍ عَرۡضُهَا كَعَرۡضِ ٱلسَّمَآءِ وَٱلۡأَرۡضِ﴾."
+          },
+          {
+            ref: "Surah Ar-Ra'd (13:26)",
+            ar: "ٱللَّهُ يَبۡسُطُ ٱلرِّزۡقَ لِمَن يَشَآءُ وَيَقۡدِرُۚ وَفَرِحُواْ بِٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا فِي ٱلۡأٓخِرَةِ إِلَّا مَتَٰعٞ",
+            en: "Allah extends provision for whom He wills and restricts [it]. And they rejoice in the worldly life, while the worldly life is not, compared to the Hereafter, except [brief] enjoyment.",
+            how: "The same measure in Ar-Ra'd: the life of this world, beside the Hereafter, is only a brief enjoyment.",
+            howAr: "والميزانُ نفسُه في سورة الرعد: ﴿وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا فِي ٱلۡأٓخِرَةِ إِلَّا مَتَٰعٞ﴾."
           }
         ],
         ref: "Surah Al-Hadid (57:20), read with Al-Kahf (18:46) and Al-'Imran (3:185)",
@@ -16923,6 +17039,13 @@ const TADABBUR = {
             en: "Know that the life of this world is but amusement and diversion and adornment and boasting to one another and competition in increase of wealth and children - like the example of a rain whose [resulting] plant growth pleases the tillers; then it dries and you see it turned yellow; then it becomes [scattered] debris. And in the Hereafter is severe punishment and forgiveness from Allah and approval. And what is the worldly life except the enjoyment of delusion.",
             how: "The verse before is the race not worth running: the life of this world is play, distraction and adornment.",
             howAr: "والآيةُ التي قبلها هي السباقُ الذي لا يستحقّ: ﴿ٱعۡلَمُوٓاْ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞ وَزِينَةٞ﴾."
+          },
+          {
+            ref: "Surah Al-Mutaffifin (83:26)",
+            ar: "خِتَٰمُهُۥ مِسۡكٞۚ وَفِي ذَٰلِكَ فَلۡيَتَنَافَسِ ٱلۡمُتَنَٰفِسُونَ",
+            en: "The last of it is musk. So for this let the competitors compete.",
+            how: "The same race in Al-Mutaffifin: for this let those who compete, compete.",
+            howAr: "والسباقُ نفسُه في سورة المطفّفين: ﴿وَفِي ذَٰلِكَ فَلۡيَتَنَافَسِ ٱلۡمُتَنَٰفِسُونَ﴾."
           }
         ],
         ref: "Surah Al-Hadid (57:21), read with 57:20 and Al 'Imran (3:133); the poor Emigrants: Sahih Muslim 595, from Abu Hurayrah",
@@ -20048,6 +20171,13 @@ const TADABBUR = {
             en: "O you who have believed, remember Allah with much remembrance",
             how: "Al-Ahzab asks for remembrance without limit: O you who believe, remember Allah with much remembrance.",
             howAr: "والأحزابُ تطلب الذكرَ بلا حدّ: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱذۡكُرُواْ ٱللَّهَ ذِكۡرٗا كَثِيرٗا﴾."
+          },
+          {
+            ref: "Surah Ar-Ra'd (13:29)",
+            ar: "ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ طُوبَىٰ لَهُمۡ وَحُسۡنُ مَـَٔابٖ",
+            en: "Those who have believed and done righteous deeds - a good state is theirs and a good return.",
+            how: "The verse after: those who believe and do righteous deeds — tuba is theirs, and a good place of return.",
+            howAr: "والآيةُ التي بعدها: ﴿ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ طُوبَىٰ لَهُمۡ وَحُسۡنُ مَـَٔابٖ﴾."
           }
         ],
         plain: "In plain words: hearts were made to settle by one thing. Anything else quiets them for a while and then wears off.",
@@ -20289,6 +20419,46 @@ const TADABBUR = {
         ref: "Surah Ar-Ra'd (13:25), read with 13:20-22 and 2:27",
         refAr: "سورة الرعد، الآية ٢٥، مع الآيات ٢٠ إلى ٢٢ وسورة البقرة ٢٧",
         strength: "quran"
+      },
+      {
+        n: 26,
+        ar: "ٱللَّهُ يَبۡسُطُ ٱلرِّزۡقَ لِمَن يَشَآءُ وَيَقۡدِرُۚ وَفَرِحُواْ بِٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا فِي ٱلۡأٓخِرَةِ إِلَّا مَتَٰعٞ",
+        why: "Allah gives provision abundantly to whom He wills, and gives it in measure. They rejoice in the life of this world, yet the life of this world, beside the Hereafter, is only a brief enjoyment.\n\nWide or narrow, provision is from Allah. Their mistake was to rejoice in this world as if it were everything.\n\nAl-Hadid gives the same measure: the life of this world is play and amusement and adornment and boasting, and in the Hereafter is severe punishment and forgiveness (57:20).",
+        whyAr: "﴿ٱللَّهُ يَبۡسُطُ ٱلرِّزۡقَ لِمَن يَشَآءُ وَيَقۡدِرُۚ وَفَرِحُواْ بِٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا فِي ٱلۡأٓخِرَةِ إِلَّا مَتَٰعٞ﴾.\n\nواسعًا كان الرزقُ أو ضيّقًا، فهو من الله. وخطؤهم أنّهم فرحوا بالدنيا كأنّها كلُّ شيء.\n\nوسورةُ الحديد تذكر الميزانَ نفسه: ﴿ٱعۡلَمُوٓاْ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞ وَزِينَةٞ وَتَفَاخُرُۢ بَيۡنَكُمۡ﴾.",
+        plain: "Wide or narrow, provision is from Allah. Their mistake was to rejoice in this world as if it were everything. Al-Hadid gives the same measure: the life of this world is play and amusement and adornment and boasting (57:20).",
+        plainAr: "واسعًا كان الرزقُ أو ضيّقًا، فهو من الله. وخطؤهم أنّهم فرحوا بالدنيا كأنّها كلُّ شيء. وسورةُ الحديد تذكر الميزانَ نفسه (الحديد ٢٠): الدنيا لهوٌ وزخرفٌ ومفاخرة.",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:20)",
+            ar: "ٱعۡلَمُوٓاْ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞ وَزِينَةٞ وَتَفَاخُرُۢ بَيۡنَكُمۡ وَتَكَاثُرٞ فِي ٱلۡأَمۡوَٰلِ وَٱلۡأَوۡلَٰدِۖ كَمَثَلِ غَيۡثٍ أَعۡجَبَ ٱلۡكُفَّارَ نَبَاتُهُۥ ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصۡفَرّٗا ثُمَّ يَكُونُ حُطَٰمٗاۖ وَفِي ٱلۡأٓخِرَةِ عَذَابٞ شَدِيدٞ وَمَغۡفِرَةٞ مِّنَ ٱللَّهِ وَرِضۡوَٰنٞۚ وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَآ إِلَّا مَتَٰعُ ٱلۡغُرُورِ",
+            en: "Know that the life of this world is but amusement and diversion and adornment and boasting to one another and competition in increase of wealth and children - like the example of a rain whose [resulting] plant growth pleases the tillers; then it dries and you see it turned yellow; then it becomes [scattered] debris. And in the Hereafter is severe punishment and forgiveness from Allah and approval. And what is the worldly life except the enjoyment of delusion.",
+            how: "The same measure in Al-Hadid: the life of this world is play and amusement and adornment and boasting.",
+            howAr: "والميزانُ نفسُه في سورة الحديد: ﴿ٱعۡلَمُوٓاْ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞ وَزِينَةٞ وَتَفَاخُرُۢ بَيۡنَكُمۡ﴾."
+          }
+        ],
+        ref: "Surah Ar-Ra'd (13:26), read with 57:20",
+        refAr: "سورة الرعد، الآية ٢٦، مع سورة الحديد ٢٠",
+        strength: "quran"
+      },
+      {
+        n: 29,
+        ar: "ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ طُوبَىٰ لَهُمۡ وَحُسۡنُ مَـَٔابٖ",
+        why: "Those who believe and do righteous deeds — tuba is theirs, and a good place of return.\n\nIbn Kathir reports several meanings of tuba: from Ibn Abbas, joy and delight; from others, 'how excellent is what they have'; and some said it is a tree in Paradise. All of them are good news.\n\nThe verse before named the heart's rest: hearts find rest in the remembrance of Allah (13:28). This one names the reward of those whose hearts found it.",
+        whyAr: "﴿ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ طُوبَىٰ لَهُمۡ وَحُسۡنُ مَـَٔابٖ﴾.\n\nينقل ابنُ كثير لطوبى معانيَ عدّة: عن ابن عبّاس الفرحُ وقرّةُ العين، وعن غيره: نِعمَ ما لهم، وقال بعضُهم إنّها شجرةٌ في الجنّة. وكلُّها بشارة.\n\nوالآيةُ التي قبلها ذكرت راحةَ القلب: ﴿أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ﴾. وهذه تذكر جزاءَ من وجدها.",
+        plain: "Ibn Kathir reports several meanings of tuba: from Ibn Abbas, joy and delight; from others, 'how excellent is what they have'; and some said it is a tree in Paradise. All of them are good news. The verse before named the heart's rest: hearts find rest in the remembrance of Allah (13:28). This one names the reward of those whose hearts found it.",
+        plainAr: "ينقل ابنُ كثير لطوبى معانيَ عدّة: عن ابن عبّاس الفرحُ وقرّةُ العين، وعن غيره: نِعمَ ما لهم، وقال بعضُهم إنّها شجرةٌ في الجنّة. وكلُّها بشارة. والآيةُ التي قبلها ذكرت راحةَ القلب (الرعد ٢٨): القلوبُ تسكن بذكر الله. وهذه تذكر جزاءَ من وجدها.",
+        links: [
+          {
+            ref: "Surah Ar-Ra'd (13:28)",
+            ar: "ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ",
+            en: "Those who have believed and whose hearts are assured by the remembrance of Allah. Unquestionably, by the remembrance of Allah hearts are assured.\"",
+            how: "The verse before: in the remembrance of Allah hearts find rest.",
+            howAr: "والآيةُ التي قبلها: ﴿أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ﴾."
+          }
+        ],
+        ref: "Surah Ar-Ra'd (13:29), with Ibn Kathir's tafsir; read with 13:28",
+        refAr: "سورة الرعد، الآية ٢٩، مع تفسير ابن كثير؛ ومع الآية ٢٨",
+        strength: "tafsir"
       }
     ]
   },
@@ -27587,6 +27757,13 @@ const TADABBUR = {
             en: "No! Indeed, from their Lord, that Day, they will be partitioned.",
             how: "The other side, in Al-Mutaffifin: on that Day they will be veiled from their Lord.",
             howAr: "والجانبُ الآخر في سورة المطفّفين: ﴿كـَلَّآ إِنَّهُمۡ عَن رَّبِّهِمۡ يَوۡمَئِذٖ لَّمَحۡجُوبُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mutaffifin (83:24)",
+            ar: "تَعۡرِفُ فِي وُجُوهِهِمۡ نَضۡرَةَ ٱلنَّعِيمِ",
+            en: "You will recognize in their faces the radiance of pleasure.",
+            how: "The same faces in Al-Mutaffifin: you will recognise in their faces the radiance of bliss.",
+            howAr: "والوجوهُ نفسُها في سورة المطفّفين: ﴿تَعۡرِفُ فِي وُجُوهِهِمۡ نَضۡرَةَ ٱلنَّعِيمِ﴾."
           }
         ],
         ref: "Surah Al-Qiyamah (75:22-23) · “You will see your Lord”: Sahih al-Bukhari 554 and Sahih Muslim — Jarir ibn Abdullah",
@@ -28775,6 +28952,94 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Mutaffifin (83:34), read with 83:29 and 83:35",
         refAr: "سورة المطففين، الآية ٣٤، مع الآيتين ٢٩ و٣٥",
+        strength: "quran"
+      },
+      {
+        n: 22,
+        ar: "إِنَّ ٱلۡأَبۡرَارَ لَفِي نَعِيمٍ",
+        why: "The righteous will be in bliss.\n\nAfter the record of the wicked (83:7-17) comes the record of the righteous (83:18-21), and then their state in four words: in bliss. The next verses describe it: on couches, looking on (83:23); you will recognise in their faces the radiance of bliss (83:24).\n\nAl-Infitar says the same, in the same words (82:13).",
+        whyAr: "﴿إِنَّ ٱلۡأَبۡرَارَ لَفِي نَعِيمٍ﴾.\n\nبعد كتاب الفجّار (المطففين ٧-١٧) يأتي كتابُ الأبرار (المطففين ١٨-٢١)، ثم حالُهم بأربع كلمات. والآياتُ التالية تصفها: على السرر ينظرون (المطففين ٢٣)، وتعرف في وجوههم بهجةَ النعيم (المطففين ٢٤).\n\nوسورةُ الانفطار تقول ذلك بالكلمات نفسها (الانفطار ١٣).",
+        plain: "After the record of the wicked (83:7-17) comes the record of the righteous (83:18-21), and then their state in four words. The next verses describe it: on couches, looking on (83:23); you will recognise in their faces the radiance of bliss (83:24). Al-Infitar says the same, in the same words (82:13).",
+        plainAr: "بعد كتاب الفجّار (المطففين ٧-١٧) يأتي كتابُ الأبرار (المطففين ١٨-٢١)، ثم حالُهم بأربع كلمات. والآياتُ التالية تصفها: على السرر ينظرون (المطففين ٢٣)، وتعرف في وجوههم بهجةَ النعيم (المطففين ٢٤). وسورةُ الانفطار تقول ذلك بالكلمات نفسها (الانفطار ١٣).",
+        links: [
+          {
+            ref: "Surah Al-Mutaffifin (83:24)",
+            ar: "تَعۡرِفُ فِي وُجُوهِهِمۡ نَضۡرَةَ ٱلنَّعِيمِ",
+            en: "You will recognize in their faces the radiance of pleasure.",
+            how: "Two verses after: you will recognise in their faces the radiance of bliss.",
+            howAr: "وبعدها بآيتين: ﴿تَعۡرِفُ فِي وُجُوهِهِمۡ نَضۡرَةَ ٱلنَّعِيمِ﴾."
+          },
+          {
+            ref: "Surah Al-Infitar (82:13)",
+            ar: "إِنَّ ٱلۡأَبۡرَارَ لَفِي نَعِيمٖ",
+            en: "Indeed, the righteous will be in pleasure,",
+            how: "The same words in Al-Infitar: the righteous will be in bliss.",
+            howAr: "والكلماتُ نفسُها في سورة الانفطار: ﴿إِنَّ ٱلۡأَبۡرَارَ لَفِي نَعِيمٖ﴾."
+          }
+        ],
+        ref: "Surah Al-Mutaffifin (83:22), read with 83:7-24 and 82:13",
+        refAr: "سورة المطففين، الآية ٢٢، مع الآيات ٧ إلى ٢٤ وسورة الانفطار ١٣",
+        strength: "quran"
+      },
+      {
+        n: 24,
+        ar: "تَعۡرِفُ فِي وُجُوهِهِمۡ نَضۡرَةَ ٱلنَّعِيمِ",
+        why: "You will recognise in their faces the radiance of bliss.\n\nTheir bliss (83:22) shows on them: it can be seen in their faces.\n\nAl-Qiyamah describes the same faces: radiant on that Day, looking at their Lord (75:22-23). And two verses later comes the call: for this let those who compete, compete (83:26).",
+        whyAr: "﴿تَعۡرِفُ فِي وُجُوهِهِمۡ نَضۡرَةَ ٱلنَّعِيمِ﴾.\n\nنعيمُهم (المطففين ٢٢) يظهر عليهم: يُرى في وجوههم.\n\nوسورةُ القيامة تصف الوجوهَ نفسها: ﴿وُجُوهٞ يَوۡمَئِذٖ نَّاضِرَةٌ﴾. وبعد آيتين يأتي النداء: ﴿وَفِي ذَٰلِكَ فَلۡيَتَنَافَسِ ٱلۡمُتَنَٰفِسُونَ﴾.",
+        plain: "Their bliss (83:22) shows on them: it can be seen in their faces. Al-Qiyamah describes the same faces: radiant on that Day, looking at their Lord (75:22-23). And two verses later comes the call: for this let those who compete, compete (83:26).",
+        plainAr: "نعيمُهم (المطففين ٢٢) يظهر عليهم: يُرى في وجوههم. وسورةُ القيامة تصف الوجوهَ نفسها (القيامة ٢٢-٢٣): مشرقةٌ تنظر إلى ربّها. وبعد آيتين يأتي النداء (المطففين ٢٦): في هذا فليتسابق المتسابقون.",
+        links: [
+          {
+            ref: "Surah Al-Mutaffifin (83:22)",
+            ar: "إِنَّ ٱلۡأَبۡرَارَ لَفِي نَعِيمٍ",
+            en: "Indeed, the righteous will be in pleasure",
+            how: "Two verses before: the righteous will be in bliss.",
+            howAr: "وقبلها بآيتين: ﴿إِنَّ ٱلۡأَبۡرَارَ لَفِي نَعِيمٍ﴾."
+          },
+          {
+            ref: "Surah Al-Mutaffifin (83:26)",
+            ar: "خِتَٰمُهُۥ مِسۡكٞۚ وَفِي ذَٰلِكَ فَلۡيَتَنَافَسِ ٱلۡمُتَنَٰفِسُونَ",
+            en: "The last of it is musk. So for this let the competitors compete.",
+            how: "Two verses after: for this let those who compete, compete.",
+            howAr: "وبعدها بآيتين: ﴿وَفِي ذَٰلِكَ فَلۡيَتَنَافَسِ ٱلۡمُتَنَٰفِسُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Qiyamah (75:22)",
+            ar: "وُجُوهٞ يَوۡمَئِذٖ نَّاضِرَةٌ",
+            en: "[Some] faces, that Day, will be radiant,",
+            how: "The same faces in Al-Qiyamah: faces that Day radiant.",
+            howAr: "والوجوهُ نفسُها في سورة القيامة: ﴿وُجُوهٞ يَوۡمَئِذٖ نَّاضِرَةٌ﴾."
+          }
+        ],
+        ref: "Surah Al-Mutaffifin (83:24), read with 83:22, 83:26 and 75:22-23",
+        refAr: "سورة المطففين، الآية ٢٤، مع الآيتين ٢٢ و٢٦ وسورة القيامة ٢٢ و٢٣",
+        strength: "quran"
+      },
+      {
+        n: 26,
+        ar: "خِتَٰمُهُۥ مِسۡكٞۚ وَفِي ذَٰلِكَ فَلۡيَتَنَافَسِ ٱلۡمُتَنَٰفِسُونَ",
+        why: "Its seal is musk. For this let those who compete, compete.\n\nThe drink of the righteous is sealed, and its seal is musk (83:25-26). Then comes the one line that turns description into instruction: for this let those who compete, compete.\n\nPeople compete over this world's goods; the verse names what is worth the race. Al-Hadid says the same: race to forgiveness from your Lord and a garden as wide as the heaven and the earth (57:21).",
+        whyAr: "﴿خِتَٰمُهُۥ مِسۡكٞۚ وَفِي ذَٰلِكَ فَلۡيَتَنَافَسِ ٱلۡمُتَنَٰفِسُونَ﴾.\n\nشرابُ الأبرار مختوم، وختامُه مسك (المطففين ٢٥-٢٦). ثم يأتي السطرُ الوحيد الذي يحوّل الوصفَ إلى توجيه: ﴿وَفِي ذَٰلِكَ فَلۡيَتَنَافَسِ ٱلۡمُتَنَٰفِسُونَ﴾.\n\nيتنافس الناسُ في متاع الدنيا، والآيةُ تسمّي ما يستحقّ السباق. وسورةُ الحديد تقول ذلك: ﴿سَابِقُوٓاْ إِلَىٰ مَغۡفِرَةٖ مِّن رَّبِّكُمۡ وَجَنَّةٍ عَرۡضُهَا كَعَرۡضِ ٱلسَّمَآءِ وَٱلۡأَرۡضِ﴾.",
+        plain: "The drink of the righteous is sealed, and its seal is musk (83:25-26). Then comes the one line that turns description into instruction: for this let those who compete, compete. Al-Hadid says the same: race to forgiveness from your Lord and a garden as wide as the heaven and the earth (57:21).",
+        plainAr: "شرابُ الأبرار مختوم، وختامُه مسك (المطففين ٢٥-٢٦). ثم يأتي السطرُ الوحيد الذي يحوّل الوصفَ إلى توجيه: في هذا فليتسابق المتسابقون. وسورةُ الحديد تقول ذلك (الحديد ٢١): المسارعةُ إلى عفو الله وجنّةٍ واسعةٍ سعةَ السماء والأرض.",
+        links: [
+          {
+            ref: "Surah Al-Mutaffifin (83:24)",
+            ar: "تَعۡرِفُ فِي وُجُوهِهِمۡ نَضۡرَةَ ٱلنَّعِيمِ",
+            en: "You will recognize in their faces the radiance of pleasure.",
+            how: "Two verses before: you will recognise in their faces the radiance of bliss.",
+            howAr: "وقبلها بآيتين: ﴿تَعۡرِفُ فِي وُجُوهِهِمۡ نَضۡرَةَ ٱلنَّعِيمِ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:21)",
+            ar: "سَابِقُوٓاْ إِلَىٰ مَغۡفِرَةٖ مِّن رَّبِّكُمۡ وَجَنَّةٍ عَرۡضُهَا كَعَرۡضِ ٱلسَّمَآءِ وَٱلۡأَرۡضِ أُعِدَّتۡ لِلَّذِينَ ءَامَنُواْ بِٱللَّهِ وَرُسُلِهِۦۚ ذَٰلِكَ فَضۡلُ ٱللَّهِ يُؤۡتِيهِ مَن يَشَآءُۚ وَٱللَّهُ ذُو ٱلۡفَضۡلِ ٱلۡعَظِيمِ",
+            en: "Race toward forgiveness from your Lord and a Garden whose width is like the width of the heavens and earth, prepared for those who believed in Allah and His messengers. That is the bounty of Allah which He gives to whom He wills, and Allah is the possessor of great bounty.",
+            how: "The same race in Al-Hadid: race to forgiveness from your Lord and a garden as wide as the heaven and the earth.",
+            howAr: "والسباقُ نفسُه في سورة الحديد: ﴿سَابِقُوٓاْ إِلَىٰ مَغۡفِرَةٖ مِّن رَّبِّكُمۡ وَجَنَّةٍ عَرۡضُهَا كَعَرۡضِ ٱلسَّمَآءِ وَٱلۡأَرۡضِ﴾."
+          }
+        ],
+        ref: "Surah Al-Mutaffifin (83:26), read with 83:24-25 and 57:21",
+        refAr: "سورة المطففين، الآية ٢٦، مع الآيتين ٢٤ و٢٥ وسورة الحديد ٢١",
         strength: "quran"
       }
     ]

@@ -8609,6 +8609,12 @@ the home count 578 → 666, runs counted in full):**
     and on 13:21 (kinship ties). Return links added in 83:14, 75:22,
     13:22). Home 1170. paritycheck flagged one plainAr as 'ARABIC LONG
     1.02' — shortened the Arabic, in js/tadabbur.js and the set file.
+75. 2:27 (pointed at) and 2:28, 2:29, 83:22, 83:24, 83:26, 13:26, 13:29
+    (Monday fill 28 December 2026, night; Ibn Kathir pairing 2:28 with
+    40:11, and on tuba (13:29). Return links added in 2:26, 2:22, 75:22,
+    57:21, 57:20, 13:28). Home 1178. Trap: qscan exits 0 even when it
+    flags, so 'qscan && run' applied a set with one flag — read qscan's
+    output before running the set (fixed in both files afterwards).
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
