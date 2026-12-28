@@ -8754,6 +8754,10 @@ caught two retellings (16:116 'افترى على الله الكذب', 16:63).
 Then Friends 15→20 (3:118, 17:73-74, 41:25, 50:27, 74:45 — Quran only;
 the musk-seller hadith is already in Friends) — home 1010 verses in 35
 areas. Script: life_friends3.py. The builder passed it first time.
+Then Your tongue 16→21 (9:65-66, 24:17, 3:167 with al-Bukhari 33 — Abu
+Hurairah, the three signs of a hypocrite, 16:105, 2:42) — home 1016
+verses in 35 areas. Script: life_tongue2.py. The builder caught three
+retellings that closed on the Mushaf's own words (24:17, 3:167, 16:105).
 
 ## The Monday fill task (scheduled 4 December 2026)
 
