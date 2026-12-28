@@ -8659,6 +8659,11 @@ the home count 578 → 666, runs counted in full):**
     Companions; 'we hear and we obey', then 2:285-286); Ibn Kathir on
     3:145. Return links added in 2:271, 2:276, 2:278, 2:285, 2:286,
     18:46, 3:185, 3:159, 64:13). Home 1242.
+84. 3:15, 3:144 (pointed at) and 3:19, 3:186, 4:28, 4:36, 4:40, 4:110
+    (Monday fill 29 December 2026, night; al-Bukhari 3668 (A'ishah: Abu
+    Bakr's words on the day of the Prophet's death, quoted in «» from the
+    edition), 6014 (A'ishah: Jibril and the neighbour). Return links added
+    in 3:85, 2:155, 2:185, 17:23, 99:7, 6:160, 39:53). Home 1250.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

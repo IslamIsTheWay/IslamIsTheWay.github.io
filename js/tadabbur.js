@@ -1513,6 +1513,13 @@ const TADABBUR = {
             en: "[Fasting for] a limited number of days. So whoever among you is ill or on a journey [during them] - then an equal number of days [are to be made up]. And upon those who are able [to fast, but with hardship] - a ransom [as substitute] of feeding a poor person [each day]. And whoever volunteers excess - it is better for him. But to fast is best for you, if you only knew.",
             how: "The verse before gives the counted days, the make-up for the ill and the traveller, and the ransom the Companions differed over.",
             howAr: "والآيةُ التي قبلها تذكر الأيّامَ المعدودة، والقضاءَ للمريض والمسافر، والفديةَ التي اختلف فيها الصحابة: ﴿وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدۡيَةٞ طَعَامُ مِسۡكِينٖۖ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:28)",
+            ar: "يُرِيدُ ٱللَّهُ أَن يُخَفِّفَ عَنكُمۡۚ وَخُلِقَ ٱلۡإِنسَٰنُ ضَعِيفٗا",
+            en: "And Allah wants to lighten for you [your difficulties]; and mankind was created weak.",
+            how: "The same in An-Nisa: Allah wants to lighten your burden, and man was created weak.",
+            howAr: "والأمرُ نفسُه في سورة النساء: ﴿يُرِيدُ ٱللَّهُ أَن يُخَفِّفَ عَنكُمۡۚ وَخُلِقَ ٱلۡإِنسَٰنُ ضَعِيفٗا﴾."
           }
         ],
         ref: "Surah Al-Baqarah (2:185)",
@@ -2870,6 +2877,13 @@ const TADABBUR = {
             en: "Do the people think that they will be left to say, \"We believe\" and they will not be tried?",
             how: "Al-'Ankabut asks the same thing as a question: do people think they will be left to say 'we believe' and not be tested?",
             howAr: "والعنكبوتُ تقول الشيءَ نفسه سؤالًا: ﴿أَحَسِبَ ٱلنَّاسُ أَن يُتۡرَكُوٓاْ أَن يَقُولُوٓاْ ءَامَنَّا وَهُمۡ لَا يُفۡتَنُونَ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:186)",
+            ar: "۞ لَتُبۡلَوُنَّ فِيٓ أَمۡوَٰلِكُمۡ وَأَنفُسِكُمۡ وَلَتَسۡمَعُنَّ مِنَ ٱلَّذِينَ أُوتُواْ ٱلۡكِتَٰبَ مِن قَبۡلِكُمۡ وَمِنَ ٱلَّذِينَ أَشۡرَكُوٓاْ أَذٗى كَثِيرٗاۚ وَإِن تَصۡبِرُواْ وَتَتَّقُواْ فَإِنَّ ذَٰلِكَ مِنۡ عَزۡمِ ٱلۡأُمُورِ",
+            en: "You will surely be tested in your possessions and in yourselves. And you will surely hear from those who were given the Scripture before you and from those who associate others with Allah much abuse. But if you are patient and fear Allah - indeed, that is of the matters [worthy] of determination.",
+            how: "The same testing in Al Imran: you will certainly be tested in your wealth and in yourselves.",
+            howAr: "والابتلاءُ نفسُه في سورة آل عمران: ﴿لَتُبۡلَوُنَّ فِيٓ أَمۡوَٰلِكُمۡ وَأَنفُسِكُمۡ﴾."
           }
         ],
         ref: "Surah Al-Baqarah (2:155), read with 2:154, 2:156 and Al-'Ankabut (29:2); the small 'something': az-Zamakhshari, al-Kashshaf; 'how wonderful is the believer's affair': Sahih Muslim 2999, from Suhayb",
@@ -10631,6 +10645,13 @@ const TADABBUR = {
             en: "Abraham was neither a Jew nor a Christian, but he was one inclining toward truth, a Muslim [submitting to Allah]. And he was not of the polytheists.",
             how: "A few verses earlier the surah says what islam meant for Ibrahim: he was neither a Jew nor a Christian, but upright, submitting to Allah.",
             howAr: "وقبل آياتٍ تقول السورةُ ما كان الإسلامُ عند إبراهيم: ﴿مَا كَانَ إِبۡرَٰهِيمُ يَهُودِيّٗا وَلَا نَصۡرَانِيّٗا وَلَٰكِن كَانَ حَنِيفٗا مُّسۡلِمٗا﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:19)",
+            ar: "إِنَّ ٱلدِّينَ عِندَ ٱللَّهِ ٱلۡإِسۡلَٰمُۗ وَمَا ٱخۡتَلَفَ ٱلَّذِينَ أُوتُواْ ٱلۡكِتَٰبَ إِلَّا مِنۢ بَعۡدِ مَا جَآءَهُمُ ٱلۡعِلۡمُ بَغۡيَۢا بَيۡنَهُمۡۗ وَمَن يَكۡفُرۡ بِـَٔايَٰتِ ٱللَّهِ فَإِنَّ ٱللَّهَ سَرِيعُ ٱلۡحِسَابِ",
+            en: "Indeed, the religion in the sight of Allah is Islam. And those who were given the Scripture did not differ except after knowledge had come to them - out of jealous animosity between themselves. And whoever disbelieves in the verses of Allah, then indeed, Allah is swift in [taking] account.",
+            how: "The same earlier in Al Imran: the religion with Allah is Islam.",
+            howAr: "والأمرُ نفسُه قبلُ في سورة آل عمران: ﴿إِنَّ ٱلدِّينَ عِندَ ٱللَّهِ ٱلۡإِسۡلَٰمُۗ﴾."
           }
         ],
         ref: "Surah Al 'Imran (3:85), read with 3:67, 3:84 and Al-Baqarah (2:62)",
@@ -11330,6 +11351,86 @@ const TADABBUR = {
         ],
         ref: "Surah Al Imran (3:160), read with 3:159 and 64:13",
         refAr: "سورة آل عمران، الآية ١٦٠، مع الآية ١٥٩ وسورة التغابن ١٣",
+        strength: "quran"
+      },
+      {
+        n: 15,
+        ar: "۞ قُلۡ أَؤُنَبِّئُكُم بِخَيۡرٖ مِّن ذَٰلِكُمۡۖ لِلَّذِينَ ٱتَّقَوۡاْ عِندَ رَبِّهِمۡ جَنَّٰتٞ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَا وَأَزۡوَٰجٞ مُّطَهَّرَةٞ وَرِضۡوَٰنٞ مِّنَ ٱللَّهِۗ وَٱللَّهُ بَصِيرُۢ بِٱلۡعِبَادِ",
+        why: "Say: shall I tell you of something better than all that? For those who are mindful of Allah, with their Lord are gardens with rivers flowing beneath, remaining in them forever, and pure spouses, and pleasure from Allah. And Allah sees His servants.\n\nThe verse before listed what people love in this world: spouses, children, gold, horses, cattle and land (3:14). This verse names something better: gardens, pure spouses, and forever instead of a short enjoyment.\n\nAnd above it all: pleasure from Allah. It is the last gift named, and the greatest.",
+        whyAr: "﴿۞ قُلۡ أَؤُنَبِّئُكُم بِخَيۡرٖ مِّن ذَٰلِكُمۡۖ لِلَّذِينَ ٱتَّقَوۡاْ عِندَ رَبِّهِمۡ جَنَّٰتٞ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَا وَأَزۡوَٰجٞ مُّطَهَّرَةٞ وَرِضۡوَٰنٞ مِّنَ ٱللَّهِۗ وَٱللَّهُ بَصِيرُۢ بِٱلۡعِبَادِ﴾.\n\nعدّدت الآيةُ قبلها ما يحبّه الناسُ في الدنيا: النساء والبنين والذهب والخيل والأنعام والحرث (آل عمران ١٤). وهذه تذكر ما هو خيرٌ منه: جنّاتٍ، وأزواجًا مطهّرة، وخلودًا بدل متاعٍ قصير.\n\nوفوق ذلك كلّه: رضوانٌ من الله، وهو آخرُ عطيّةٍ تُذكر وأعظمُها.",
+        plain: "The verse before listed what people love in this world: spouses, children, gold, horses, cattle and land (3:14). This verse names something better: gardens, pure spouses, and forever instead of a short enjoyment. And above it all: pleasure from Allah. It is the last gift named, and the greatest.",
+        plainAr: "عدّدت الآيةُ قبلها ما يحبّه الناسُ في الدنيا: النساء والبنين والذهب والخيل والأنعام والحرث (آل عمران ١٤). وهذه تذكر ما هو خيرٌ منه: جنّاتٍ، وأزواجًا مطهّرة، وخلودًا بدل متاعٍ قصير. وفوق ذلك كلّه رضا الله، وهو آخرُ عطيّةٍ تُذكر وأعظمُها.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:14)",
+            ar: "زُيِّنَ لِلنَّاسِ حُبُّ ٱلشَّهَوَٰتِ مِنَ ٱلنِّسَآءِ وَٱلۡبَنِينَ وَٱلۡقَنَٰطِيرِ ٱلۡمُقَنطَرَةِ مِنَ ٱلذَّهَبِ وَٱلۡفِضَّةِ وَٱلۡخَيۡلِ ٱلۡمُسَوَّمَةِ وَٱلۡأَنۡعَٰمِ وَٱلۡحَرۡثِۗ ذَٰلِكَ مَتَٰعُ ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۖ وَٱللَّهُ عِندَهُۥ حُسۡنُ ٱلۡمَـَٔابِ",
+            en: "Beautified for people is the love of that which they desire - of women and sons, heaped-up sums of gold and silver, fine branded horses, and cattle and tilled land. That is the enjoyment of worldly life, but Allah has with Him the best return.",
+            how: "The verse before: made attractive to people is the love of desires.",
+            howAr: "والآيةُ التي قبلها: ﴿زُيِّنَ لِلنَّاسِ حُبُّ ٱلشَّهَوَٰتِ﴾."
+          }
+        ],
+        ref: "Surah Al Imran (3:15), read with 3:14",
+        refAr: "سورة آل عمران، الآية ١٥، مع الآية ١٤",
+        strength: "quran"
+      },
+      {
+        n: 144,
+        ar: "وَمَا مُحَمَّدٌ إِلَّا رَسُولٞ قَدۡ خَلَتۡ مِن قَبۡلِهِ ٱلرُّسُلُۚ أَفَإِيْن مَّاتَ أَوۡ قُتِلَ ٱنقَلَبۡتُمۡ عَلَىٰٓ أَعۡقَٰبِكُمۡۚ وَمَن يَنقَلِبۡ عَلَىٰ عَقِبَيۡهِ فَلَن يَضُرَّ ٱللَّهَ شَيۡـٔٗاۚ وَسَيَجۡزِي ٱللَّهُ ٱلشَّٰكِرِينَ",
+        why: "Muhammad is only a messenger; messengers have passed away before him. If he dies or is killed, will you turn back on your heels? Whoever turns back on his heels will not harm Allah at all; and Allah will reward the grateful.\n\nAt Uhud the rumour spread that the Prophet ﷺ had been killed, and some lost heart. The verse taught them that the message does not die with the messenger.\n\nA'ishah narrates that on the day the Prophet ﷺ died, Abu Bakr said: whoever worshipped Muhammad, Muhammad has died; and whoever worshipped Allah, Allah is alive and does not die — and he recited this verse (al-Bukhari 3668).",
+        whyAr: "﴿وَمَا مُحَمَّدٌ إِلَّا رَسُولٞ قَدۡ خَلَتۡ مِن قَبۡلِهِ ٱلرُّسُلُۚ أَفَإِيْن مَّاتَ أَوۡ قُتِلَ ٱنقَلَبۡتُمۡ عَلَىٰٓ أَعۡقَٰبِكُمۡۚ وَمَن يَنقَلِبۡ عَلَىٰ عَقِبَيۡهِ فَلَن يَضُرَّ ٱللَّهَ شَيۡـٔٗاۚ وَسَيَجۡزِي ٱللَّهُ ٱلشَّٰكِرِينَ﴾.\n\nيومَ أُحد شاعت إشاعةُ مقتل النبيّ ﷺ، فضعف بعضُهم. فعلّمتهم الآيةُ أنّ الرسالةَ لا تموت بموت الرسول.\n\nوروت عائشةُ أنّ أبا بكرٍ خطب يومَ مات النبيُّ ﷺ فقال: «أَلاَ مَنْ كَانَ يَعْبُدُ مُحَمَّدًا صلى الله عليه وسلم فَإِنَّ مُحَمَّدًا قَدْ مَاتَ، وَمَنْ كَانَ يَعْبُدُ اللَّهَ فَإِنَّ اللَّهَ حَىٌّ لاَ يَمُوتُ». ثم تلا هذه الآية (البخاري ٣٦٦٨).",
+        plain: "At Uhud the rumour spread that the Prophet ﷺ had been killed, and some lost heart. The verse taught them that the message does not die with the messenger. A'ishah narrates that on the day the Prophet ﷺ died, Abu Bakr said: whoever worshipped Muhammad, Muhammad has died; and whoever worshipped Allah, Allah is alive and does not die — and he recited this verse (al-Bukhari 3668).",
+        plainAr: "يومَ أُحد شاعت إشاعةُ مقتل النبيّ ﷺ، فضعف بعضُهم. فعلّمتهم الآيةُ أنّ الرسالةَ لا تموت بموت الرسول. وروت عائشةُ أنّ أبا بكرٍ خطب يومَ مات النبيُّ ﷺ فقال: «أَلاَ مَنْ كَانَ يَعْبُدُ مُحَمَّدًا صلى الله عليه وسلم فَإِنَّ مُحَمَّدًا قَدْ مَاتَ، وَمَنْ كَانَ يَعْبُدُ اللَّهَ فَإِنَّ اللَّهَ حَىٌّ لاَ يَمُوتُ». ثم تلا هذه الآية (البخاري ٣٦٦٨).",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:145)",
+            ar: "وَمَا كَانَ لِنَفۡسٍ أَن تَمُوتَ إِلَّا بِإِذۡنِ ٱللَّهِ كِتَٰبٗا مُّؤَجَّلٗاۗ وَمَن يُرِدۡ ثَوَابَ ٱلدُّنۡيَا نُؤۡتِهِۦ مِنۡهَا وَمَن يُرِدۡ ثَوَابَ ٱلۡأٓخِرَةِ نُؤۡتِهِۦ مِنۡهَاۚ وَسَنَجۡزِي ٱلشَّٰكِرِينَ",
+            en: "And it is not [possible] for one to die except by permission of Allah at a decree determined. And whoever desires the reward of this world - We will give him thereof; and whoever desires the reward of the Hereafter - We will give him thereof. And we will reward the grateful.",
+            how: "The verse after: no soul can die except by Allah's leave, at a term written down.",
+            howAr: "والآيةُ التي بعدها: ﴿وَمَا كَانَ لِنَفۡسٍ أَن تَمُوتَ إِلَّا بِإِذۡنِ ٱللَّهِ كِتَٰبٗا مُّؤَجَّلٗاۗ﴾."
+          }
+        ],
+        ref: "Surah Al Imran (3:144), read with 3:145; Sahih al-Bukhari 3668 (A'ishah)",
+        refAr: "سورة آل عمران، الآية ١٤٤، مع الآية ١٤٥؛ صحيح البخاري ٣٦٦٨ عن عائشة",
+        strength: "hadith"
+      },
+      {
+        n: 19,
+        ar: "إِنَّ ٱلدِّينَ عِندَ ٱللَّهِ ٱلۡإِسۡلَٰمُۗ وَمَا ٱخۡتَلَفَ ٱلَّذِينَ أُوتُواْ ٱلۡكِتَٰبَ إِلَّا مِنۢ بَعۡدِ مَا جَآءَهُمُ ٱلۡعِلۡمُ بَغۡيَۢا بَيۡنَهُمۡۗ وَمَن يَكۡفُرۡ بِـَٔايَٰتِ ٱللَّهِ فَإِنَّ ٱللَّهَ سَرِيعُ ٱلۡحِسَابِ",
+        why: "The religion with Allah is Islam. Those who were given the Book did not differ until after knowledge had come to them, out of rivalry among themselves. Whoever disbelieves in Allah's signs — Allah is swift in reckoning.\n\nThe verse names the one religion Allah accepts: submission to Him. And it gives the real cause of division among those given scripture: not lack of knowledge, but rivalry after knowledge came.\n\nAl Imran says it again later: whoever seeks a religion other than Islam, it will not be accepted from him (3:85).",
+        whyAr: "﴿إِنَّ ٱلدِّينَ عِندَ ٱللَّهِ ٱلۡإِسۡلَٰمُۗ وَمَا ٱخۡتَلَفَ ٱلَّذِينَ أُوتُواْ ٱلۡكِتَٰبَ إِلَّا مِنۢ بَعۡدِ مَا جَآءَهُمُ ٱلۡعِلۡمُ بَغۡيَۢا بَيۡنَهُمۡۗ وَمَن يَكۡفُرۡ بِـَٔايَٰتِ ٱللَّهِ فَإِنَّ ٱللَّهَ سَرِيعُ ٱلۡحِسَابِ﴾.\n\nتذكر الآيةُ الدينَ الواحد الذي يقبله الله: الاستسلامَ له. وتذكر السببَ الحقيقيّ لتفرّق أهل الكتاب: ليس نقصَ العلم، بل التنافسَ والبغيَ بعد أن جاءهم العلم.\n\nوسورةُ آل عمران تقول ذلك مرّةً أخرى بعدُ: ﴿وَمَن يَبۡتَغِ غَيۡرَ ٱلۡإِسۡلَٰمِ دِينٗا فَلَن يُقۡبَلَ مِنۡهُ﴾.",
+        plain: "The verse names the one religion Allah accepts: submission to Him. And it gives the real cause of division among those given scripture: not lack of knowledge, but rivalry after knowledge came. Al Imran says it again later: whoever seeks a religion other than Islam, it will not be accepted from him (3:85).",
+        plainAr: "تذكر الآيةُ الدينَ الواحد الذي يقبله الله: الاستسلامَ له. وتذكر السببَ الحقيقيّ لتفرّق أهل الكتاب: ليس نقصَ العلم، بل التنافسَ والبغيَ بعد أن جاءهم العلم. وسورةُ آل عمران تقول ذلك مرّةً أخرى بعدُ (آل عمران ٨٥): من طلب دينًا غيرَ الإسلام لم يُقبل منه.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:85)",
+            ar: "وَمَن يَبۡتَغِ غَيۡرَ ٱلۡإِسۡلَٰمِ دِينٗا فَلَن يُقۡبَلَ مِنۡهُ وَهُوَ فِي ٱلۡأٓخِرَةِ مِنَ ٱلۡخَٰسِرِينَ",
+            en: "And whoever desires other than Islam as religion - never will it be accepted from him, and he, in the Hereafter, will be among the losers.",
+            how: "The same in 3:85: whoever seeks a religion other than Islam, it will not be accepted from him.",
+            howAr: "والأمرُ نفسُه في الآية ٨٥: ﴿وَمَن يَبۡتَغِ غَيۡرَ ٱلۡإِسۡلَٰمِ دِينٗا فَلَن يُقۡبَلَ مِنۡهُ﴾."
+          }
+        ],
+        ref: "Surah Al Imran (3:19), read with 3:85",
+        refAr: "سورة آل عمران، الآية ١٩، مع الآية ٨٥",
+        strength: "quran"
+      },
+      {
+        n: 186,
+        ar: "۞ لَتُبۡلَوُنَّ فِيٓ أَمۡوَٰلِكُمۡ وَأَنفُسِكُمۡ وَلَتَسۡمَعُنَّ مِنَ ٱلَّذِينَ أُوتُواْ ٱلۡكِتَٰبَ مِن قَبۡلِكُمۡ وَمِنَ ٱلَّذِينَ أَشۡرَكُوٓاْ أَذٗى كَثِيرٗاۚ وَإِن تَصۡبِرُواْ وَتَتَّقُواْ فَإِنَّ ذَٰلِكَ مِنۡ عَزۡمِ ٱلۡأُمُورِ",
+        why: "You will certainly be tested in your wealth and in yourselves, and you will certainly hear much hurtful talk from those given the Book before you and from those who associate partners with Allah. But if you are patient and mindful of Allah, that is a matter of firm resolve.\n\nThe verse tells the believers in advance what will come: loss of wealth, harm to themselves, and many hurtful words.\n\nAnd it gives the answer in two words: patience and mindfulness of Allah. Al-Baqarah makes the same promise of testing, and gives good news to the patient (2:155).",
+        whyAr: "﴿۞ لَتُبۡلَوُنَّ فِيٓ أَمۡوَٰلِكُمۡ وَأَنفُسِكُمۡ وَلَتَسۡمَعُنَّ مِنَ ٱلَّذِينَ أُوتُواْ ٱلۡكِتَٰبَ مِن قَبۡلِكُمۡ وَمِنَ ٱلَّذِينَ أَشۡرَكُوٓاْ أَذٗى كَثِيرٗاۚ وَإِن تَصۡبِرُواْ وَتَتَّقُواْ فَإِنَّ ذَٰلِكَ مِنۡ عَزۡمِ ٱلۡأُمُورِ﴾.\n\nتخبر الآيةُ المؤمنين مقدّمًا بما سيأتي: نقصِ المال، والأذى في النفس، وكلامٍ مؤذٍ كثير.\n\nوتذكر الجوابَ في كلمتين: الصبر والتقوى. وسورةُ البقرة تعد بالابتلاء نفسه، وتبشّر الصابرين: ﴿وَلَنَبۡلُوَنَّكُم بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ﴾.",
+        plain: "The verse tells the believers in advance what will come: loss of wealth, harm to themselves, and many hurtful words. And it gives the answer in two words: patience and mindfulness of Allah. Al-Baqarah makes the same promise of testing, and gives good news to the patient (2:155).",
+        plainAr: "تخبر الآيةُ المؤمنين مقدّمًا بما سيأتي: نقصِ المال، والأذى في النفس، وكلامٍ مؤذٍ كثير. وتذكر الجوابَ في كلمتين: الصبر والتقوى. وسورةُ البقرة تعد بالابتلاء نفسه، وتبشّر الصابرين (البقرة ١٥٥).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:155)",
+            ar: "وَلَنَبۡلُوَنَّكُم بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّٰبِرِينَ",
+            en: "And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient,",
+            how: "The same testing in Al-Baqarah: We will certainly test you with some fear and hunger.",
+            howAr: "والابتلاءُ نفسُه في سورة البقرة: ﴿وَلَنَبۡلُوَنَّكُم بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ﴾."
+          }
+        ],
+        ref: "Surah Al Imran (3:186), read with 2:155",
+        refAr: "سورة آل عمران، الآية ١٨٦، مع سورة البقرة ١٥٥",
         strength: "quran"
       }
     ]
@@ -12257,6 +12358,93 @@ const TADABBUR = {
         ],
         ref: "Surah An-Nisa (4:102), read with 2:239",
         refAr: "سورة النساء، الآية ١٠٢، مع سورة البقرة ٢٣٩",
+        strength: "quran"
+      },
+      {
+        n: 28,
+        ar: "يُرِيدُ ٱللَّهُ أَن يُخَفِّفَ عَنكُمۡۚ وَخُلِقَ ٱلۡإِنسَٰنُ ضَعِيفٗا",
+        why: "Allah wants to lighten your burden, and man was created weak.\n\nAllah's laws are made for a weak creature, and He knows it.\n\nAl-Baqarah says the same in the verses of fasting: Allah wants ease for you, and does not want hardship for you (2:185).",
+        whyAr: "﴿يُرِيدُ ٱللَّهُ أَن يُخَفِّفَ عَنكُمۡۚ وَخُلِقَ ٱلۡإِنسَٰنُ ضَعِيفٗا﴾.\n\nشرائعُ الله موضوعةٌ لمخلوقٍ ضعيف، وهو يعلم ذلك.\n\nوسورةُ البقرة تقول ذلك في آيات الصيام: ﴿يُرِيدُ ٱللَّهُ بِكُمُ ٱلۡيُسۡرَ وَلَا يُرِيدُ بِكُمُ ٱلۡعُسۡرَ﴾.",
+        plain: "Allah's laws are made for a weak creature, and He knows it. Al-Baqarah says the same in the verses of fasting: Allah wants ease for you, and does not want hardship for you (2:185).",
+        plainAr: "شرائعُ الله موضوعةٌ لمخلوقٍ ضعيف، وهو يعلم ذلك. وسورةُ البقرة تقول ذلك في آيات الصيام (البقرة ١٨٥): اللهُ يريد التيسيرَ لا التعسير.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:185)",
+            ar: "شَهۡرُ رَمَضَانَ ٱلَّذِيٓ أُنزِلَ فِيهِ ٱلۡقُرۡءَانُ هُدٗى لِّلنَّاسِ وَبَيِّنَٰتٖ مِّنَ ٱلۡهُدَىٰ وَٱلۡفُرۡقَانِۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهۡرَ فَلۡيَصُمۡهُۖ وَمَن كَانَ مَرِيضًا أَوۡ عَلَىٰ سَفَرٖ فَعِدَّةٞ مِّنۡ أَيَّامٍ أُخَرَۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلۡيُسۡرَ وَلَا يُرِيدُ بِكُمُ ٱلۡعُسۡرَ وَلِتُكۡمِلُواْ ٱلۡعِدَّةَ وَلِتُكَبِّرُواْ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمۡ وَلَعَلَّكُمۡ تَشۡكُرُونَ",
+            en: "The month of Ramadhan [is that] in which was revealed the Qur'an, a guidance for the people and clear proofs of guidance and criterion. So whoever sights [the new moon of] the month, let him fast it; and whoever is ill or on a journey - then an equal number of other days. Allah intends for you ease and does not intend for you hardship and [wants] for you to complete the period and to glorify Allah for that [to] which He has guided you; and perhaps you will be grateful.",
+            how: "The same in the verses of fasting: Allah wants ease for you, and does not want hardship for you.",
+            howAr: "والأمرُ نفسُه في آيات الصيام: ﴿يُرِيدُ ٱللَّهُ بِكُمُ ٱلۡيُسۡرَ وَلَا يُرِيدُ بِكُمُ ٱلۡعُسۡرَ﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:28), read with 2:185",
+        refAr: "سورة النساء، الآية ٢٨، مع سورة البقرة ١٨٥",
+        strength: "quran"
+      },
+      {
+        n: 36,
+        ar: "۞ وَٱعۡبُدُواْ ٱللَّهَ وَلَا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗا وَبِذِي ٱلۡقُرۡبَىٰ وَٱلۡيَتَٰمَىٰ وَٱلۡمَسَٰكِينِ وَٱلۡجَارِ ذِي ٱلۡقُرۡبَىٰ وَٱلۡجَارِ ٱلۡجُنُبِ وَٱلصَّاحِبِ بِٱلۡجَنۢبِ وَٱبۡنِ ٱلسَّبِيلِ وَمَا مَلَكَتۡ أَيۡمَٰنُكُمۡۗ إِنَّ ٱللَّهَ لَا يُحِبُّ مَن كَانَ مُخۡتَالٗا فَخُورًا",
+        why: "Worship Allah and associate nothing with Him; and be good to parents, relatives, orphans, the poor, the neighbour who is near and the neighbour who is a stranger, the companion at your side, the traveller, and those your right hands possess. Allah does not love the arrogant and boastful.\n\nAfter worshipping Allah alone comes a list of nine kinds of people, starting from the closest — parents — and widening to the traveller passing through. Each one is owed kindness.\n\nA'ishah narrates that the Prophet ﷺ said: Jibril kept urging me to treat the neighbour well until I thought he would make him an heir (al-Bukhari 6014).",
+        whyAr: "﴿۞ وَٱعۡبُدُواْ ٱللَّهَ وَلَا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗا وَبِذِي ٱلۡقُرۡبَىٰ وَٱلۡيَتَٰمَىٰ وَٱلۡمَسَٰكِينِ وَٱلۡجَارِ ذِي ٱلۡقُرۡبَىٰ وَٱلۡجَارِ ٱلۡجُنُبِ وَٱلصَّاحِبِ بِٱلۡجَنۢبِ وَٱبۡنِ ٱلسَّبِيلِ وَمَا مَلَكَتۡ أَيۡمَٰنُكُمۡۗ إِنَّ ٱللَّهَ لَا يُحِبُّ مَن كَانَ مُخۡتَالٗا فَخُورًا﴾.\n\nبعد عبادة الله وحده تأتي قائمةٌ بتسعة أصناف من الناس، تبدأ بالأقرب، الوالدين، وتتّسع حتى عابر السبيل. ولكلٍّ منهم حقٌّ في الإحسان.\n\nوروت عائشةُ أنّ النبيّ ﷺ قال: ما زال جبريلُ يوصيني بالجار حتى ظننت أنّه سيورّثه (البخاري ٦٠١٤).",
+        plain: "After worshipping Allah alone comes a list of nine kinds of people, starting from the closest — parents — and widening to the traveller passing through. Each one is owed kindness. A'ishah narrates that the Prophet ﷺ said: Jibril kept urging me to treat the neighbour well until I thought he would make him an heir (al-Bukhari 6014).",
+        plainAr: "بعد عبادة الله وحده تأتي قائمةٌ بتسعة أصناف من الناس، تبدأ بالأقرب، الوالدين، وتتّسع حتى عابر السبيل. ولكلٍّ منهم حقٌّ في الإحسان. وروت عائشةُ أنّ النبيّ ﷺ قال: ما زال جبريلُ يوصيني بالجار حتى ظننت أنّه سيورّثه (البخاري ٦٠١٤).",
+        links: [
+          {
+            ref: "Surah Al-Isra (17:23)",
+            ar: "۞ وَقَضَىٰ رَبُّكَ أَلَّا تَعۡبُدُوٓاْ إِلَّآ إِيَّاهُ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنًاۚ إِمَّا يَبۡلُغَنَّ عِندَكَ ٱلۡكِبَرَ أَحَدُهُمَآ أَوۡ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفّٖ وَلَا تَنۡهَرۡهُمَا وَقُل لَّهُمَا قَوۡلٗا كَرِيمٗا",
+            en: "And your Lord has decreed that you not worship except Him, and to parents, good treatment. Whether one or both of them reach old age [while] with you, say not to them [so much as], \"uff,\" and do not repel them but speak to them a noble word.",
+            how: "The same order in Al-Isra: worship none but Him, and be good to parents.",
+            howAr: "والترتيبُ نفسُه في سورة الإسراء: ﴿وَقَضَىٰ رَبُّكَ أَلَّا تَعۡبُدُوٓاْ إِلَّآ إِيَّاهُ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنًاۚ﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:36), read with 17:23; Sahih al-Bukhari 6014 (A'ishah)",
+        refAr: "سورة النساء، الآية ٣٦، مع سورة الإسراء ٢٣؛ صحيح البخاري ٦٠١٤ عن عائشة",
+        strength: "hadith"
+      },
+      {
+        n: 40,
+        ar: "إِنَّ ٱللَّهَ لَا يَظۡلِمُ مِثۡقَالَ ذَرَّةٖۖ وَإِن تَكُ حَسَنَةٗ يُضَٰعِفۡهَا وَيُؤۡتِ مِن لَّدُنۡهُ أَجۡرًا عَظِيمٗا",
+        why: "Allah does not wrong anyone by the weight of a speck; and if it is a good deed, He multiplies it, and gives from Himself a great reward.\n\nTwo promises: no injustice even by a speck's weight, and every good deed multiplied, with a reward from Him beyond that.\n\nAz-Zalzalah says the same of the smallest deed: whoever does a speck's weight of good will see it (99:7). And Al-An'am names the multiplying: a good deed is repaid tenfold (6:160).",
+        whyAr: "﴿إِنَّ ٱللَّهَ لَا يَظۡلِمُ مِثۡقَالَ ذَرَّةٖۖ وَإِن تَكُ حَسَنَةٗ يُضَٰعِفۡهَا وَيُؤۡتِ مِن لَّدُنۡهُ أَجۡرًا عَظِيمٗا﴾.\n\nوعدان: لا ظلمَ ولو بوزن ذرّة، وكلُّ حسنةٍ تُضاعف، ومعها أجرٌ من عنده فوق ذلك.\n\nوسورةُ الزلزلة تقول ذلك عن أصغر العمل: ﴿فَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٍ خَيۡرٗا يَرَهُۥ﴾. وسورةُ الأنعام تذكر المضاعفة: ﴿مَن جَآءَ بِٱلۡحَسَنَةِ فَلَهُۥ عَشۡرُ أَمۡثَالِهَاۖ﴾.",
+        plain: "Two promises: no injustice even by a speck's weight, and every good deed multiplied, with a reward from Him beyond that. Az-Zalzalah says the same of the smallest deed: whoever does a speck's weight of good will see it (99:7). And Al-An'am names the multiplying: a good deed is repaid tenfold (6:160).",
+        plainAr: "وعدان: لا ظلمَ ولو بوزن ذرّة، وكلُّ حسنةٍ تُضاعف، ومعها أجرٌ من عنده فوق ذلك. وسورةُ الزلزلة تقول ذلك عن أصغر العمل (الزلزلة ٧). وسورةُ الأنعام تذكر المضاعفة (الأنعام ١٦٠): الحسنةُ بعشر أمثالها.",
+        links: [
+          {
+            ref: "Surah Az-Zalzalah (99:7)",
+            ar: "فَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٍ خَيۡرٗا يَرَهُۥ",
+            en: "So whoever does an atom's weight of good will see it,",
+            how: "The smallest deed in Az-Zalzalah: whoever does a speck's weight of good will see it.",
+            howAr: "وأصغرُ العمل في سورة الزلزلة: ﴿فَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٍ خَيۡرٗا يَرَهُۥ﴾."
+          },
+          {
+            ref: "Surah Al-An'am (6:160)",
+            ar: "مَن جَآءَ بِٱلۡحَسَنَةِ فَلَهُۥ عَشۡرُ أَمۡثَالِهَاۖ وَمَن جَآءَ بِٱلسَّيِّئَةِ فَلَا يُجۡزَىٰٓ إِلَّا مِثۡلَهَا وَهُمۡ لَا يُظۡلَمُونَ",
+            en: "Whoever comes [on the Day of Judgement] with a good deed will have ten times the like thereof [to his credit], and whoever comes with an evil deed will not be recompensed except the like thereof; and they will not be wronged.",
+            how: "The multiplying in Al-An'am: whoever brings a good deed will have ten like it.",
+            howAr: "والمضاعفةُ في سورة الأنعام: ﴿مَن جَآءَ بِٱلۡحَسَنَةِ فَلَهُۥ عَشۡرُ أَمۡثَالِهَاۖ﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:40), read with 99:7 and 6:160",
+        refAr: "سورة النساء، الآية ٤٠، مع سورة الزلزلة ٧ وسورة الأنعام ١٦٠",
+        strength: "quran"
+      },
+      {
+        n: 110,
+        ar: "وَمَن يَعۡمَلۡ سُوٓءًا أَوۡ يَظۡلِمۡ نَفۡسَهُۥ ثُمَّ يَسۡتَغۡفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورٗا رَّحِيمٗا",
+        why: "Whoever does wrong or wrongs himself, then asks Allah's forgiveness, will find Allah Forgiving, Merciful.\n\nTwo kinds of sin are named — wrong done to others, and wrong done to oneself — and one way back for both: asking Allah's forgiveness. The promise is not that he might find forgiveness, but that he will find Allah Forgiving.\n\nAz-Zumar opens the same door to everyone: do not despair of Allah's mercy; Allah forgives all sins (39:53).",
+        whyAr: "﴿وَمَن يَعۡمَلۡ سُوٓءًا أَوۡ يَظۡلِمۡ نَفۡسَهُۥ ثُمَّ يَسۡتَغۡفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورٗا رَّحِيمٗا﴾.\n\nيُذكر نوعان من الذنب، ظلمُ الآخرين وظلمُ النفس، وطريقُ رجوعٍ واحد لهما: الاستغفار. والوعدُ ليس أنّه قد يجد المغفرة، بل أنّه سيجد اللهَ غفورًا.\n\nوسورةُ الزمر تفتح البابَ نفسه للجميع: ﴿لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ﴾.",
+        plain: "Two kinds of sin are named — wrong done to others, and wrong done to oneself — and one way back for both: asking Allah's forgiveness. The promise is not that he might find forgiveness, but that he will find Allah Forgiving. Az-Zumar opens the same door to everyone: do not despair of Allah's mercy; Allah forgives all sins (39:53).",
+        plainAr: "يُذكر نوعان من الذنب، ظلمُ الآخرين وظلمُ النفس، وطريقُ رجوعٍ واحد لهما: الاستغفار. والوعدُ ليس أنّه قد يجد المغفرة، بل أنّه سيجد اللهَ غفورًا. وسورةُ الزمر تفتح البابَ نفسه للجميع (الزمر ٥٣): لا قنوطَ من رحمته، فهو يغفر الذنوبَ كلَّها.",
+        links: [
+          {
+            ref: "Surah Az-Zumar (39:53)",
+            ar: "۞ قُلۡ يَٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُواْ عَلَىٰٓ أَنفُسِهِمۡ لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ",
+            en: "Say, \"O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Indeed, it is He who is the Forgiving, the Merciful.\"",
+            how: "The same door in Az-Zumar: do not despair of Allah's mercy; Allah forgives all sins.",
+            howAr: "والبابُ نفسُه في سورة الزمر: ﴿لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:110), read with 39:53",
+        refAr: "سورة النساء، الآية ١١٠، مع سورة الزمر ٥٣",
         strength: "quran"
       }
     ]
@@ -13406,6 +13594,13 @@ const TADABBUR = {
             en: "The example of those who spend their wealth in the way of Allah is like a seed [of grain] which grows seven spikes; in each spike is a hundred grains. And Allah multiplies [His reward] for whom He wills. And Allah is all-Encompassing and Knowing.",
             how: "Al-Baqarah gives the upper reach of the multiplying: a grain that grows seven ears, in each ear a hundred grains — and Allah multiplies for whom He wills.",
             howAr: "البقرةُ تذكر أعلى ما تبلغه المضاعفة: ﴿كَمَثَلِ حَبَّةٍ أَنۢبَتَتۡ سَبۡعَ سَنَابِلَ فِي كُلِّ سُنۢبُلَةٖ مِّاْئَةُ حَبَّةٖۗ وَٱللَّهُ يُضَٰعِفُ لِمَن يَشَآءُۚ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:40)",
+            ar: "إِنَّ ٱللَّهَ لَا يَظۡلِمُ مِثۡقَالَ ذَرَّةٖۖ وَإِن تَكُ حَسَنَةٗ يُضَٰعِفۡهَا وَيُؤۡتِ مِن لَّدُنۡهُ أَجۡرًا عَظِيمٗا",
+            en: "Indeed, Allah does not do injustice, [even] as much as an atom's weight; while if there is a good deed, He multiplies it and gives from Himself a great reward.",
+            how: "The same multiplying in An-Nisa: if it is a good deed, He multiplies it.",
+            howAr: "والمضاعفةُ نفسُها في سورة النساء: ﴿وَإِن تَكُ حَسَنَةٗ يُضَٰعِفۡهَا﴾."
           }
         ],
         ref: "Surah Al-An'am (6:160), read with Al-Baqarah (2:261); how good and bad deeds are written: Sahih al-Bukhari 6491, from Ibn Abbas",
@@ -24440,6 +24635,13 @@ const TADABBUR = {
             en: "Except for those who repent, believe and do righteous work. For them Allah will replace their evil deeds with good. And ever is Allah Forgiving and Merciful.",
             how: "Az-Zumar says all sins are forgiven; Al-Furqan says what happens to them for the one who repents and does good: Allah changes their bad deeds into good deeds.",
             howAr: "الزمرُ تقول إنّ الذنوب كلَّها تُغفر، والفرقانُ تقول ماذا يحدث لها عند التائب العامل للصالحات: ﴿فَأُوْلَٰٓئِكَ يُبَدِّلُ ٱللَّهُ سَيِّـَٔاتِهِمۡ حَسَنَٰتٖۗ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:110)",
+            ar: "وَمَن يَعۡمَلۡ سُوٓءًا أَوۡ يَظۡلِمۡ نَفۡسَهُۥ ثُمَّ يَسۡتَغۡفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورٗا رَّحِيمٗا",
+            en: "And whoever does a wrong or wrongs himself but then seeks forgiveness of Allah will find Allah Forgiving and Merciful.",
+            how: "The same door in An-Nisa: whoever does wrong, then asks Allah's forgiveness, will find Allah Forgiving.",
+            howAr: "والبابُ نفسُه في سورة النساء: ﴿وَمَن يَعۡمَلۡ سُوٓءًا أَوۡ يَظۡلِمۡ نَفۡسَهُۥ ثُمَّ يَسۡتَغۡفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورٗا رَّحِيمٗا﴾."
           }
         ],
         ref: "Surah Az-Zumar (39:53), read with 39:54",
@@ -28490,6 +28692,13 @@ const TADABBUR = {
             en: "Say, \"Come, I will recite what your Lord has prohibited to you. [He commands] that you not associate anything with Him, and to parents, good treatment, and do not kill your children out of poverty; We will provide for you and them. And do not approach immoralities - what is apparent of them and what is concealed. And do not kill the soul which Allah has forbidden [to be killed] except by [legal] right. This has He instructed you that you may use reason.\"",
             how: "The same start in Al-An'am: associate nothing with Him, and be good to parents.",
             howAr: "والبدايةُ نفسُها في سورة الأنعام: ﴿أَلَّا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗاۖ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:36)",
+            ar: "۞ وَٱعۡبُدُواْ ٱللَّهَ وَلَا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗا وَبِذِي ٱلۡقُرۡبَىٰ وَٱلۡيَتَٰمَىٰ وَٱلۡمَسَٰكِينِ وَٱلۡجَارِ ذِي ٱلۡقُرۡبَىٰ وَٱلۡجَارِ ٱلۡجُنُبِ وَٱلصَّاحِبِ بِٱلۡجَنۢبِ وَٱبۡنِ ٱلسَّبِيلِ وَمَا مَلَكَتۡ أَيۡمَٰنُكُمۡۗ إِنَّ ٱللَّهَ لَا يُحِبُّ مَن كَانَ مُخۡتَالٗا فَخُورًا",
+            en: "Worship Allah and associate nothing with Him, and to parents do good, and to relatives, orphans, the needy, the near neighbor, the neighbor farther away, the companion at your side, the traveler, and those whom your right hands possess. Indeed, Allah does not like those who are self-deluding and boastful.",
+            how: "The same order in An-Nisa: worship Allah and associate nothing with Him, and be good to parents.",
+            howAr: "والترتيبُ نفسُه في سورة النساء: ﴿وَٱعۡبُدُواْ ٱللَّهَ وَلَا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗا﴾."
           }
         ],
         plain: "In plain words: the line is not drawn at shouting. It is drawn at the small tired sound — and the words you use with them are supposed to be noble, not merely civil.",
@@ -32770,7 +32979,14 @@ const TADABBUR = {
           en: "“[And Luqman said], \"O my son, indeed if wrong should be the weight of a mustard seed and should be within a rock or [anywhere] in the heavens or in the earth, Allah will bring it forth. Indeed, Allah is Subtle and Acquainted.”",
           how: "A father had already told his son this. Luqman names the weight of a mustard seed, sealed inside a rock or anywhere in the heavens or the earth, and says Allah will bring it out. Az-Zalzalah reports it as what happens on the Day. The advice and the event are the same statement — one given to a boy to live by, one describing the moment it is carried out.",
           howAr: "وقد قال أبٌ هذا لابنه من قبل. فلقمانُ يُسمّي ﴿مِثۡقَالَ حَبَّةٖ مِّنۡ خَرۡدَلٖ فَتَكُن فِي صَخۡرَةٍ أَوۡ فِي ٱلسَّمَٰوَٰتِ أَوۡ فِي ٱلۡأَرۡضِ﴾، ويقول إنّ الله يأتي بها. والزلزلةُ تُخبر به عمّا يقع يوم القيامة. فالوصيّةُ والحدثُ خبرٌ واحد: أُعطي مرّةً لغلامٍ ليعيش به، ووُصف مرّةً في الساعة التي يُنفَّذ فيها."
-        }
+        },
+          {
+            ref: "Surah An-Nisa (4:40)",
+            ar: "إِنَّ ٱللَّهَ لَا يَظۡلِمُ مِثۡقَالَ ذَرَّةٖۖ وَإِن تَكُ حَسَنَةٗ يُضَٰعِفۡهَا وَيُؤۡتِ مِن لَّدُنۡهُ أَجۡرًا عَظِيمٗا",
+            en: "Indeed, Allah does not do injustice, [even] as much as an atom's weight; while if there is a good deed, He multiplies it and gives from Himself a great reward.",
+            how: "The same in An-Nisa: Allah does not wrong anyone by the weight of a speck.",
+            howAr: "والأمرُ نفسُه في سورة النساء: ﴿إِنَّ ٱللَّهَ لَا يَظۡلِمُ مِثۡقَالَ ذَرَّةٖۖ﴾."
+          }
         ],
         ref: "Surah Az-Zalzalah (99:7-8)",
         strength: "lugha"
