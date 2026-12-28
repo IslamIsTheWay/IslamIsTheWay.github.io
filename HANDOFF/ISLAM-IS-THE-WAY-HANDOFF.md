@@ -8772,6 +8772,9 @@ Then Your tongue 16→21 (9:65-66, 24:17, 3:167 with al-Bukhari 33 — Abu
 Hurairah, the three signs of a hypocrite, 16:105, 2:42) — home 1016
 verses in 35 areas. Script: life_tongue2.py. The builder caught three
 retellings that closed on the Mushaf's own words (24:17, 3:167, 16:105).
+Then Your mind 16→21 (47:24, 7:179, 67:10, 2:269, 30:8 — Quran only;
+al-Bukhari 73 is already in Envy) — home 1021 verses in 35 areas.
+Script: life_mind2.py. The builder caught 7:179 and 'من يشاء من عباده'.
 
 ## The Monday fill task (scheduled 4 December 2026)
 
