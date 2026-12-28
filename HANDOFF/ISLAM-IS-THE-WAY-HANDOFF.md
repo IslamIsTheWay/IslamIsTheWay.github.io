@@ -8578,6 +8578,12 @@ the home count 578 → 666, runs counted in full):**
     25:63). Home 1130. check-counts caught a one-way link (17:31 → 17:33,
     both new across two sets): a new entry that links an entry of an
     EARLIER set of the same run needs a RETURNS line too.
+70. 2:238, 25:72, 81:22 (pointed at) and 2:239, 25:73, 25:64, 23:10,
+    23:11 (Monday fill 28 December 2026, night; Muslim 628 (Ibn Mas'ud:
+    'the middle prayer, the 'Asr prayer'), al-Bukhari 4534 (Zayd ibn
+    Arqam: no more talking in the prayer), 2790 (Abu Hurairah: ask for
+    al-Firdaws); Ibn Kathir on 'witnessing falsehood' (25:72). Return
+    links added in 25:63, 8:2, 32:16, 51:17, 68:1, 23:9, 18:107). Home 1138.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

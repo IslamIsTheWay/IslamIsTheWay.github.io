@@ -3687,6 +3687,60 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:251), read with 2:250 and 22:40",
         refAr: "سورة البقرة، الآية ٢٥١، مع الآية ٢٥٠ وسورة الحج ٤٠",
         strength: "quran"
+      },
+      {
+        n: 238,
+        ar: "حَٰفِظُواْ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلۡوُسۡطَىٰ وَقُومُواْ لِلَّهِ قَٰنِتِينَ",
+        why: "Keep up the prayers, and the middle prayer, and stand before Allah in devotion.\n\nThe middle prayer is singled out by name. Abdullah ibn Mas'ud narrates that on the day the idolaters kept the Prophet ﷺ from the 'Asr prayer until the sun reddened, he said: they kept us from the middle prayer, the 'Asr prayer (Muslim 628). Ibn Kathir holds that it is 'Asr for this reason.\n\n'Devotion' changed how Muslims prayed. Zayd ibn Arqam said they used to speak to one another in the prayer until this verse came down, and then they were commanded to be silent (al-Bukhari 4534).",
+        whyAr: "﴿حَٰفِظُواْ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلۡوُسۡطَىٰ وَقُومُواْ لِلَّهِ قَٰنِتِينَ﴾.\n\nوتُفرد الصلاةُ الوسطى باسمها. روى عبدُ الله بن مسعود أنّ المشركين حبسوا النبيَّ ﷺ عن صلاة العصر حتى احمرّت الشمس، فقال: شغلونا عن الصلاة الوسطى، صلاة العصر (مسلم ٦٢٨). ولهذا يرجّح ابنُ كثير أنّها العصر.\n\nوكلمةُ القنوت غيّرت صلاةَ المسلمين. قال زيدُ بن أرقم إنّهم كانوا يكلّم بعضُهم بعضًا في الصلاة حتى نزلت هذه الآية، فأُمروا بالسكوت (البخاري ٤٥٣٤).",
+        plain: "The middle prayer is singled out by name. Abdullah ibn Mas'ud narrates that on the day the idolaters kept the Prophet ﷺ from the 'Asr prayer until the sun reddened, he said: they kept us from the middle prayer, the 'Asr prayer (Muslim 628). Ibn Kathir holds that it is 'Asr for this reason. 'Devotion' changed how Muslims prayed: Zayd ibn Arqam said they used to speak to one another in the prayer until this verse came down, and then they were commanded to be silent (al-Bukhari 4534).",
+        plainAr: "تُفرد الصلاةُ الوسطى باسمها. روى عبدُ الله بن مسعود أنّ المشركين حبسوا النبيَّ ﷺ عن صلاة العصر حتى احمرّت الشمس، فقال: شغلونا عن الصلاة الوسطى، صلاة العصر (مسلم ٦٢٨). ولهذا يرجّح ابنُ كثير أنّها العصر. وكلمةُ القنوت غيّرت صلاةَ المسلمين: قال زيدُ بن أرقم إنّهم كانوا يكلّم بعضُهم بعضًا في الصلاة حتى نزلت هذه الآية، فأُمروا بالسكوت (البخاري ٤٥٣٤).",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:9)",
+            ar: "وَٱلَّذِينَ هُمۡ عَلَىٰ صَلَوَٰتِهِمۡ يُحَافِظُونَ",
+            en: "And they who carefully maintain their prayers -",
+            how: "The successful believers in Al-Mu'minun: those who keep up their prayers.",
+            howAr: "والمؤمنون المفلحون في سورة المؤمنون: ﴿وَٱلَّذِينَ هُمۡ عَلَىٰ صَلَوَٰتِهِمۡ يُحَافِظُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:239)",
+            ar: "فَإِنۡ خِفۡتُمۡ فَرِجَالًا أَوۡ رُكۡبَانٗاۖ فَإِذَآ أَمِنتُمۡ فَٱذۡكُرُواْ ٱللَّهَ كَمَا عَلَّمَكُم مَّا لَمۡ تَكُونُواْ تَعۡلَمُونَ",
+            en: "And if you fear [an enemy, then pray] on foot or riding. But when you are secure, then remember Allah [in prayer], as He has taught you that which you did not [previously] know.",
+            how: "The verse after: if you are in fear, pray on foot or riding.",
+            howAr: "والآيةُ التي بعدها: ﴿فَإِنۡ خِفۡتُمۡ فَرِجَالًا أَوۡ رُكۡبَانٗاۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:238), with Ibn Kathir's tafsir; Sahih Muslim 628 (Abdullah ibn Mas'ud); Sahih al-Bukhari 4534 (Zayd ibn Arqam)",
+        refAr: "سورة البقرة، الآية ٢٣٨، مع تفسير ابن كثير؛ صحيح مسلم ٦٢٨ عن عبد الله بن مسعود؛ صحيح البخاري ٤٥٣٤ عن زيد بن أرقم",
+        strength: "hadith"
+      },
+      {
+        n: 239,
+        ar: "فَإِنۡ خِفۡتُمۡ فَرِجَالًا أَوۡ رُكۡبَانٗاۖ فَإِذَآ أَمِنتُمۡ فَٱذۡكُرُواْ ٱللَّهَ كَمَا عَلَّمَكُم مَّا لَمۡ تَكُونُواْ تَعۡلَمُونَ",
+        why: "If you are in fear, then pray on foot or riding. And when you are safe, remember Allah as He taught you what you did not know.\n\nThe verse before commanded keeping up the prayers (2:238); this one shows how far that goes. Even in fear and in battle the prayer is not dropped: it is prayed walking or riding, as far as one can.\n\nThen, when safety returns, the prayer returns to its full form. And the reason given is a reminder of a gift: Allah taught you what you did not know.",
+        whyAr: "﴿فَإِنۡ خِفۡتُمۡ فَرِجَالًا أَوۡ رُكۡبَانٗاۖ فَإِذَآ أَمِنتُمۡ فَٱذۡكُرُواْ ٱللَّهَ كَمَا عَلَّمَكُم مَّا لَمۡ تَكُونُواْ تَعۡلَمُونَ﴾.\n\nأمرت الآيةُ قبلها بالمحافظة على الصلوات (البقرة ٢٣٨)، وهذه تبيّن إلى أيّ حدٍّ يبلغ ذلك. فحتى في الخوف والقتال لا تُترك الصلاة: تُصلّى مشيًا أو ركوبًا، بقدر الاستطاعة.\n\nثم حين يعود الأمن تعود الصلاةُ إلى صورتها الكاملة. والسببُ المذكور تذكيرٌ بنعمة: ﴿كَمَا عَلَّمَكُم مَّا لَمۡ تَكُونُواْ تَعۡلَمُونَ﴾.",
+        plain: "The verse before commanded keeping up the prayers (2:238); this one shows how far that goes. Even in fear and in battle the prayer is not dropped: it is prayed walking or riding, as far as one can. Then, when safety returns, the prayer returns to its full form. And the reason given is a reminder of a gift: Allah taught you what you did not know.",
+        plainAr: "أمرت الآيةُ قبلها بالمحافظة على الصلوات (البقرة ٢٣٨)، وهذه تبيّن إلى أيّ حدٍّ يبلغ ذلك. فحتى في الخوف والقتال لا تُترك الصلاة: تُصلّى مشيًا أو ركوبًا، بقدر الاستطاعة. ثم حين يعود الأمن تعود الصلاةُ إلى صورتها الكاملة. والسببُ المذكور تذكيرٌ بنعمة: أنّ الله علّمكم ما كنتم تجهلون.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:238)",
+            ar: "حَٰفِظُواْ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلۡوُسۡطَىٰ وَقُومُواْ لِلَّهِ قَٰنِتِينَ",
+            en: "Maintain with care the [obligatory] prayers and [in particular] the middle prayer and stand before Allah, devoutly obedient.",
+            how: "The verse before: keep up the prayers, and the middle prayer.",
+            howAr: "والآيةُ التي قبلها: ﴿حَٰفِظُواْ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلۡوُسۡطَىٰ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:102)",
+            ar: "وَإِذَا كُنتَ فِيهِمۡ فَأَقَمۡتَ لَهُمُ ٱلصَّلَوٰةَ فَلۡتَقُمۡ طَآئِفَةٞ مِّنۡهُم مَّعَكَ وَلۡيَأۡخُذُوٓاْ أَسۡلِحَتَهُمۡۖ فَإِذَا سَجَدُواْ فَلۡيَكُونُواْ مِن وَرَآئِكُمۡ وَلۡتَأۡتِ طَآئِفَةٌ أُخۡرَىٰ لَمۡ يُصَلُّواْ فَلۡيُصَلُّواْ مَعَكَ وَلۡيَأۡخُذُواْ حِذۡرَهُمۡ وَأَسۡلِحَتَهُمۡۗ وَدَّ ٱلَّذِينَ كَفَرُواْ لَوۡ تَغۡفُلُونَ عَنۡ أَسۡلِحَتِكُمۡ وَأَمۡتِعَتِكُمۡ فَيَمِيلُونَ عَلَيۡكُم مَّيۡلَةٗ وَٰحِدَةٗۚ وَلَا جُنَاحَ عَلَيۡكُمۡ إِن كَانَ بِكُمۡ أَذٗى مِّن مَّطَرٍ أَوۡ كُنتُم مَّرۡضَىٰٓ أَن تَضَعُوٓاْ أَسۡلِحَتَكُمۡۖ وَخُذُواْ حِذۡرَكُمۡۗ إِنَّ ٱللَّهَ أَعَدَّ لِلۡكَٰفِرِينَ عَذَابٗا مُّهِينٗا",
+            en: "And when you are among them and lead them in prayer, let a group of them stand [in prayer] with you and let them carry their arms. And when they have prostrated, let them be [in position] behind you and have the other group come forward which has not [yet] prayed and let them pray with you, taking precaution and carrying their arms. Those who disbelieve wish that you would neglect your weapons and your baggage so they could come down upon you in one [single] attack. But there is no blame upon you, if you are troubled by rain or are ill, for putting down your arms, but take precaution. Indeed, Allah has prepared for the disbelievers a humiliating punishment.",
+            how: "The prayer in fear, in An-Nisa: when you are among them and lead them in prayer, let a group of them stand with you.",
+            howAr: "وصلاةُ الخوف في سورة النساء: ﴿وَإِذَا كُنتَ فِيهِمۡ فَأَقَمۡتَ لَهُمُ ٱلصَّلَوٰةَ فَلۡتَقُمۡ طَآئِفَةٞ مِّنۡهُم مَّعَكَ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:239), read with 2:238 and 4:102",
+        refAr: "سورة البقرة، الآية ٢٣٩، مع الآية ٢٣٨ وسورة النساء ١٠٢",
+        strength: "quran"
       }
     ]
   },
@@ -4030,6 +4084,13 @@ const TADABBUR = {
             en: "Wherein they abide eternally. They will not desire from it any transfer.",
             how: "The next verse: they will remain there forever, and will not wish to move from it.",
             howAr: "والآيةُ التالية: ﴿خَٰلِدِينَ فِيهَا لَا يَبۡغُونَ عَنۡهَا حِوَلٗا﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:11)",
+            ar: "ٱلَّذِينَ يَرِثُونَ ٱلۡفِرۡدَوۡسَ هُمۡ فِيهَا خَٰلِدُونَ",
+            en: "Who will inherit al-Firdaus. They will abide therein eternally.",
+            how: "The same garden in Al-Mu'minun: who will inherit al-Firdaws, remaining in it forever.",
+            howAr: "والجنّةُ نفسُها في سورة المؤمنون: ﴿ٱلَّذِينَ يَرِثُونَ ٱلۡفِرۡدَوۡسَ هُمۡ فِيهَا خَٰلِدُونَ﴾."
           }
         ],
         ref: "Surah Al-Kahf (18:107), read with 18:103-106 and 18:108; Sahih al-Bukhari 2790 (Abu Hurairah)",
@@ -6357,11 +6418,72 @@ const TADABBUR = {
             en: "Maintain with care the [obligatory] prayers and [in particular] the middle prayer and stand before Allah, devoutly obedient.",
             how: "The same command in Al-Baqarah: keep up the prayers, and the middle prayer.",
             howAr: "والأمرُ نفسُه في سورة البقرة: ﴿حَٰفِظُواْ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلۡوُسۡطَىٰ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:10)",
+            ar: "أُوْلَٰٓئِكَ هُمُ ٱلۡوَٰرِثُونَ",
+            en: "Those are the inheritors",
+            how: "The verse after: those are the inheritors.",
+            howAr: "والآيةُ التي بعدها: ﴿أُوْلَٰٓئِكَ هُمُ ٱلۡوَٰرِثُونَ﴾."
           }
         ],
         ref: "Surah Al-Mu'minun (23:9), read with 23:2, 23:8 and 2:238",
         refAr: "سورة المؤمنون، الآية ٩، مع الآيتين ٢ و٨ وسورة البقرة ٢٣٨",
         strength: "quran"
+      },
+      {
+        n: 10,
+        ar: "أُوْلَٰٓئِكَ هُمُ ٱلۡوَٰرِثُونَ",
+        why: "Those are the inheritors.\n\nAfter the list of qualities (23:1-9) comes the reward, and it is given a striking name: inheritance. An heir receives what he did not buy; it comes to him by right of who he is.\n\nThe next verse names what they inherit: al-Firdaws, where they will remain forever (23:11).",
+        whyAr: "﴿أُوْلَٰٓئِكَ هُمُ ٱلۡوَٰرِثُونَ﴾.\n\nبعد قائمة الصفات (المؤمنون ١-٩) يأتي الجزاء، ويُعطى اسمًا لافتًا: الميراث. فالوارثُ يأخذ ما لم يشترِه، ويصل إليه بحقّ صفته.\n\nوالآيةُ التالية تذكر ما يرثون: ﴿ٱلَّذِينَ يَرِثُونَ ٱلۡفِرۡدَوۡسَ هُمۡ فِيهَا خَٰلِدُونَ﴾.",
+        plain: "After the list of qualities (23:1-9) comes the reward, and it is given a striking name: inheritance. An heir receives what he did not buy; it comes to him by right of who he is. The next verse names what they inherit: al-Firdaws, where they will remain forever (23:11).",
+        plainAr: "بعد قائمة الصفات (المؤمنون ١-٩) يأتي الجزاء، ويُعطى اسمًا لافتًا: الميراث. فالوارثُ يأخذ ما لم يشترِه، ويصل إليه بحقّ صفته. والآيةُ التالية تذكر ما يرثون (المؤمنون ١١): الفردوسَ، خالدين فيه.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:9)",
+            ar: "وَٱلَّذِينَ هُمۡ عَلَىٰ صَلَوَٰتِهِمۡ يُحَافِظُونَ",
+            en: "And they who carefully maintain their prayers -",
+            how: "The last quality before it: those who keep up their prayers.",
+            howAr: "وآخرُ صفةٍ قبلها: ﴿وَٱلَّذِينَ هُمۡ عَلَىٰ صَلَوَٰتِهِمۡ يُحَافِظُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:11)",
+            ar: "ٱلَّذِينَ يَرِثُونَ ٱلۡفِرۡدَوۡسَ هُمۡ فِيهَا خَٰلِدُونَ",
+            en: "Who will inherit al-Firdaus. They will abide therein eternally.",
+            how: "The verse after: who will inherit al-Firdaws, remaining in it forever.",
+            howAr: "والآيةُ التي بعدها: ﴿ٱلَّذِينَ يَرِثُونَ ٱلۡفِرۡدَوۡسَ هُمۡ فِيهَا خَٰلِدُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:10), read with 23:1-9 and 23:11",
+        refAr: "سورة المؤمنون، الآية ١٠، مع الآيات ١ إلى ٩ والآية ١١",
+        strength: "quran"
+      },
+      {
+        n: 11,
+        ar: "ٱلَّذِينَ يَرِثُونَ ٱلۡفِرۡدَوۡسَ هُمۡ فِيهَا خَٰلِدُونَ",
+        why: "Who will inherit al-Firdaws, remaining in it forever.\n\nThe inheritance of the verse before (23:10) is named: al-Firdaws. Abu Hurairah narrates that the Prophet ﷺ said Paradise has a hundred levels, and: when you ask Allah, ask Him for al-Firdaws, for it is the middle of Paradise and its highest part (al-Bukhari 2790).\n\nAl-Kahf gives the same garden as a welcome for those who believe and do righteous deeds (18:107).",
+        whyAr: "﴿ٱلَّذِينَ يَرِثُونَ ٱلۡفِرۡدَوۡسَ هُمۡ فِيهَا خَٰلِدُونَ﴾.\n\nيُسمّى ميراثُ الآية قبلها (المؤمنون ١٠): الفردوس. روى أبو هريرة أنّ النبيَّ ﷺ قال إنّ في الجنّة مئةَ درجة، وقال: إذا سألتم اللهَ فاسألوه الفردوس، فإنّه أوسطُ الجنّة وأعلاها (البخاري ٢٧٩٠).\n\nوسورةُ الكهف تجعل الجنّةَ نفسها نُزُلًا للمؤمنين العاملين: ﴿إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ كَانَتۡ لَهُمۡ جَنَّٰتُ ٱلۡفِرۡدَوۡسِ نُزُلًا﴾.",
+        plain: "The inheritance of the verse before (23:10) is named: al-Firdaws. Abu Hurairah narrates that the Prophet ﷺ said Paradise has a hundred levels, and: when you ask Allah, ask Him for al-Firdaws, for it is the middle of Paradise and its highest part (al-Bukhari 2790). Al-Kahf gives the same garden as a welcome for those who believe and do righteous deeds (18:107).",
+        plainAr: "يُسمّى ميراثُ الآية قبلها (المؤمنون ١٠): الفردوس. روى أبو هريرة أنّ النبيَّ ﷺ قال إنّ في الجنّة مئةَ درجة، وقال: إذا سألتم اللهَ فاسألوه الفردوس، فإنّه أوسطُ الجنّة وأعلاها (البخاري ٢٧٩٠). وسورةُ الكهف تجعل الجنّةَ نفسها نُزُلًا للمؤمنين العاملين (الكهف ١٠٧).",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:10)",
+            ar: "أُوْلَٰٓئِكَ هُمُ ٱلۡوَٰرِثُونَ",
+            en: "Those are the inheritors",
+            how: "The verse before: those are the inheritors.",
+            howAr: "والآيةُ التي قبلها: ﴿أُوْلَٰٓئِكَ هُمُ ٱلۡوَٰرِثُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Kahf (18:107)",
+            ar: "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ كَانَتۡ لَهُمۡ جَنَّٰتُ ٱلۡفِرۡدَوۡسِ نُزُلًا",
+            en: "Indeed, those who have believed and done righteous deeds - they will have the Gardens of Paradise as a lodging,",
+            how: "The same garden in Al-Kahf: the gardens of al-Firdaws as a welcome.",
+            howAr: "والجنّةُ نفسُها في سورة الكهف: ﴿إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ كَانَتۡ لَهُمۡ جَنَّٰتُ ٱلۡفِرۡدَوۡسِ نُزُلًا﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:11), read with 23:10 and 18:107; Sahih al-Bukhari 2790 (Abu Hurairah)",
+        refAr: "سورة المؤمنون، الآية ١١، مع الآية ١٠ وسورة الكهف ١٠٧؛ صحيح البخاري ٢٧٩٠ عن أبي هريرة",
+        strength: "hadith"
       }
     ]
   },
@@ -6696,6 +6818,20 @@ const TADABBUR = {
             en: "And do not walk upon the earth exultantly. Indeed, you will never tear the earth [apart], and you will never reach the mountains in height.",
             how: "The opposite walk, in Al-Isra: do not walk on the earth in arrogance.",
             howAr: "والمشيةُ المقابلة في سورة الإسراء: ﴿وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:64)",
+            ar: "وَٱلَّذِينَ يَبِيتُونَ لِرَبِّهِمۡ سُجَّدٗا وَقِيَٰمٗا",
+            en: "And those who spend [part of] the night to their Lord prostrating and standing [in prayer]",
+            how: "The verse after: those who spend the night prostrating and standing for their Lord.",
+            howAr: "والآيةُ التي بعدها: ﴿وَٱلَّذِينَ يَبِيتُونَ لِرَبِّهِمۡ سُجَّدٗا وَقِيَٰمٗا﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:72)",
+            ar: "وَٱلَّذِينَ لَا يَشۡهَدُونَ ٱلزُّورَ وَإِذَا مَرُّواْ بِٱللَّغۡوِ مَرُّواْ كِرَامٗا",
+            en: "And [they are] those who do not testify to falsehood, and when they pass near ill speech, they pass by with dignity.",
+            how: "Later in the passage: those who do not witness falsehood, and pass by idle talk with dignity.",
+            howAr: "وبعدُ في المقطع: ﴿وَٱلَّذِينَ لَا يَشۡهَدُونَ ٱلزُّورَ وَإِذَا مَرُّواْ بِٱللَّغۡوِ مَرُّواْ كِرَامٗا﴾."
           }
         ],
         ref: "Surah Al-Furqan (25:63) · Al-Mufradat, Ar-Raghib al-Isfahani, entry h-w-n",
@@ -6904,6 +7040,101 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Furqan (25:3), read with 25:2 and Al-Hajj (22:73)",
         refAr: "سورة الفرقان، الآية ٣، مع الآية ٢ وسورة الحجّ ٧٣",
+        strength: "quran"
+      },
+      {
+        n: 72,
+        ar: "وَٱلَّذِينَ لَا يَشۡهَدُونَ ٱلزُّورَ وَإِذَا مَرُّواْ بِٱللَّغۡوِ مَرُّواْ كِرَامٗا",
+        why: "And those who do not witness falsehood, and when they pass by idle talk, they pass by with dignity.\n\nIbn Kathir reports two meanings of 'do not witness falsehood': they do not give false testimony, and they do not attend gatherings of falsehood — he cites, among others, the festivals of the idolaters. The word holds both.\n\nThen, when idle talk comes their way, they neither join it nor make a scene: they pass by with dignity. Al-Mu'minun names the same quality: those who turn away from idle talk (23:3).",
+        whyAr: "﴿وَٱلَّذِينَ لَا يَشۡهَدُونَ ٱلزُّورَ وَإِذَا مَرُّواْ بِٱللَّغۡوِ مَرُّواْ كِرَامٗا﴾.\n\nينقل ابنُ كثير لشهادة الزور معنيين: لا يشهدون شهادةَ الكذب، ولا يحضرون مجالسَ الباطل، ويذكر منها أعيادَ المشركين. والكلمةُ تتّسع للمعنيين.\n\nثم إذا مرّ بهم الكلامُ الفارغ لم يشاركوا فيه ولم يُحدثوا ضجّة: يمرّون مرورَ الكرام. وسورةُ المؤمنون تذكر الصفةَ نفسها: ﴿وَٱلَّذِينَ هُمۡ عَنِ ٱللَّغۡوِ مُعۡرِضُونَ﴾.",
+        plain: "Ibn Kathir reports two meanings of 'do not witness falsehood': they do not give false testimony, and they do not attend gatherings of falsehood — he cites, among others, the festivals of the idolaters. The word holds both. Then, when idle talk comes their way, they neither join it nor make a scene: they pass by with dignity. Al-Mu'minun names the same quality: those who turn away from idle talk (23:3).",
+        plainAr: "ينقل ابنُ كثير لشهادة الزور معنيين: لا يشهدون شهادةَ الكذب، ولا يحضرون مجالسَ الباطل، ويذكر منها أعيادَ المشركين. والكلمةُ تتّسع للمعنيين. ثم إذا مرّ بهم الكلامُ الفارغ لم يشاركوا فيه ولم يُحدثوا ضجّة: يمرّون مرورَ الكرام. وسورةُ المؤمنون تذكر الصفةَ نفسها (المؤمنون ٣): الإعراضَ عن الكلام الفارغ.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:3)",
+            ar: "وَٱلَّذِينَ هُمۡ عَنِ ٱللَّغۡوِ مُعۡرِضُونَ",
+            en: "And they who turn away from ill speech",
+            how: "The same quality in Al-Mu'minun: those who turn away from idle talk.",
+            howAr: "والصفةُ نفسُها في سورة المؤمنون: ﴿وَٱلَّذِينَ هُمۡ عَنِ ٱللَّغۡوِ مُعۡرِضُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:73)",
+            ar: "وَٱلَّذِينَ إِذَا ذُكِّرُواْ بِـَٔايَٰتِ رَبِّهِمۡ لَمۡ يَخِرُّواْ عَلَيۡهَا صُمّٗا وَعُمۡيَانٗا",
+            en: "And those who, when reminded of the verses of their Lord, do not fall upon them deaf and blind.",
+            how: "The verse after: when reminded of their Lord's verses, they do not fall upon them deaf and blind.",
+            howAr: "والآيةُ التي بعدها: ﴿وَٱلَّذِينَ إِذَا ذُكِّرُواْ بِـَٔايَٰتِ رَبِّهِمۡ لَمۡ يَخِرُّواْ عَلَيۡهَا صُمّٗا وَعُمۡيَانٗا﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:63)",
+            ar: "وَعِبَادُ ٱلرَّحۡمَٰنِ ٱلَّذِينَ يَمۡشُونَ عَلَى ٱلۡأَرۡضِ هَوۡنٗا وَإِذَا خَاطَبَهُمُ ٱلۡجَٰهِلُونَ قَالُواْ سَلَٰمٗا",
+            en: "And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them [harshly], they say [words of] peace,",
+            how: "How the passage began: the servants of the Most Merciful walk on the earth gently.",
+            howAr: "وبدايةُ المقطع: ﴿وَعِبَادُ ٱلرَّحۡمَٰنِ ٱلَّذِينَ يَمۡشُونَ عَلَى ٱلۡأَرۡضِ هَوۡنٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Furqan (25:72), with Ibn Kathir's tafsir; read with 25:63, 25:73 and 23:3",
+        refAr: "سورة الفرقان، الآية ٧٢، مع تفسير ابن كثير؛ ومع الآيتين ٦٣ و٧٣ وسورة المؤمنون ٣",
+        strength: "tafsir"
+      },
+      {
+        n: 73,
+        ar: "وَٱلَّذِينَ إِذَا ذُكِّرُواْ بِـَٔايَٰتِ رَبِّهِمۡ لَمۡ يَخِرُّواْ عَلَيۡهَا صُمّٗا وَعُمۡيَانٗا",
+        why: "And those who, when reminded of their Lord's verses, do not fall upon them deaf and blind.\n\nThe picture is of someone who falls upon the verses deaf and blind — hearing nothing of them, seeing nothing in them. The servants of the Most Merciful are the opposite: they meet the verses with open ears and open eyes.\n\nAl-Anfal describes the believers' response: when His verses are recited to them, it increases them in faith (8:2).",
+        whyAr: "﴿وَٱلَّذِينَ إِذَا ذُكِّرُواْ بِـَٔايَٰتِ رَبِّهِمۡ لَمۡ يَخِرُّواْ عَلَيۡهَا صُمّٗا وَعُمۡيَانٗا﴾.\n\nالصورةُ صورةُ من يُقبل على الآيات أصمَّ أعمى: لا يسمع منها شيئًا، ولا يرى فيها شيئًا. وعبادُ الرحمن على العكس: يستقبلونها بآذانٍ مصغية وعيونٍ مبصرة.\n\nوسورةُ الأنفال تصف استجابةَ المؤمنين: ﴿وَإِذَا تُلِيَتۡ عَلَيۡهِمۡ ءَايَٰتُهُۥ زَادَتۡهُمۡ إِيمَٰنٗا﴾.",
+        plain: "The picture is of someone who falls upon the verses deaf and blind — hearing nothing of them, seeing nothing in them. The servants of the Most Merciful are the opposite: they meet the verses with open ears and open eyes. Al-Anfal describes the believers' response: when His verses are recited to them, it increases them in faith (8:2).",
+        plainAr: "الصورةُ صورةُ من يُقبل على الآيات أصمَّ أعمى: لا يسمع منها شيئًا، ولا يرى فيها شيئًا. وعبادُ الرحمن على العكس: يستقبلونها بآذانٍ مصغية وعيونٍ مبصرة. وسورةُ الأنفال تصف استجابةَ المؤمنين (الأنفال ٢): كلّما سمعوا آياته ازداد إيمانُهم.",
+        links: [
+          {
+            ref: "Surah Al-Furqan (25:72)",
+            ar: "وَٱلَّذِينَ لَا يَشۡهَدُونَ ٱلزُّورَ وَإِذَا مَرُّواْ بِٱللَّغۡوِ مَرُّواْ كِرَامٗا",
+            en: "And [they are] those who do not testify to falsehood, and when they pass near ill speech, they pass by with dignity.",
+            how: "The verse before: those who do not witness falsehood, and pass by idle talk with dignity.",
+            howAr: "والآيةُ التي قبلها: ﴿وَٱلَّذِينَ لَا يَشۡهَدُونَ ٱلزُّورَ وَإِذَا مَرُّواْ بِٱللَّغۡوِ مَرُّواْ كِرَامٗا﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:2)",
+            ar: "إِنَّمَا ٱلۡمُؤۡمِنُونَ ٱلَّذِينَ إِذَا ذُكِرَ ٱللَّهُ وَجِلَتۡ قُلُوبُهُمۡ وَإِذَا تُلِيَتۡ عَلَيۡهِمۡ ءَايَٰتُهُۥ زَادَتۡهُمۡ إِيمَٰنٗا وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ",
+            en: "The believers are only those who, when Allah is mentioned, their hearts become fearful, and when His verses are recited to them, it increases them in faith; and upon their Lord they rely -",
+            how: "The believers' response in Al-Anfal: when His verses are recited to them, it increases them in faith.",
+            howAr: "واستجابةُ المؤمنين في سورة الأنفال: ﴿وَإِذَا تُلِيَتۡ عَلَيۡهِمۡ ءَايَٰتُهُۥ زَادَتۡهُمۡ إِيمَٰنٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Furqan (25:73), read with 25:72 and 8:2",
+        refAr: "سورة الفرقان، الآية ٧٣، مع الآية ٧٢ وسورة الأنفال ٢",
+        strength: "quran"
+      },
+      {
+        n: 64,
+        ar: "وَٱلَّذِينَ يَبِيتُونَ لِرَبِّهِمۡ سُجَّدٗا وَقِيَٰمٗا",
+        why: "And those who spend the night prostrating and standing for their Lord.\n\nBy day the servants of the Most Merciful walk gently and answer the ignorant with peace (25:63); by night they stand before their Lord. Prostration is named before standing.\n\nAs-Sajdah draws the same night: their sides leave their beds as they call on their Lord in fear and hope (32:16). And Adh-Dhariyat: they used to sleep little of the night (51:17).",
+        whyAr: "﴿وَٱلَّذِينَ يَبِيتُونَ لِرَبِّهِمۡ سُجَّدٗا وَقِيَٰمٗا﴾.\n\nفي النهار يمشي عبادُ الرحمن بهدوء ويقابلون الجاهلين بالسلام (الفرقان ٦٣)، وفي الليل يقفون بين يدي ربّهم. ويُذكر السجودُ قبل القيام.\n\nوسورةُ السجدة ترسم الليلَ نفسه: ﴿تَتَجَافَىٰ جُنُوبُهُمۡ عَنِ ٱلۡمَضَاجِعِ يَدۡعُونَ رَبَّهُمۡ خَوۡفٗا وَطَمَعٗا﴾. وسورةُ الذاريات: ﴿كَانُواْ قَلِيلٗا مِّنَ ٱلَّيۡلِ مَا يَهۡجَعُونَ﴾.",
+        plain: "By day the servants of the Most Merciful walk gently and answer the ignorant with peace (25:63); by night they stand before their Lord. Prostration is named before standing. As-Sajdah draws the same night: their sides leave their beds as they call on their Lord in fear and hope (32:16). And Adh-Dhariyat: they used to sleep little of the night (51:17).",
+        plainAr: "في النهار يمشي عبادُ الرحمن بهدوء ويقابلون الجاهلين بالسلام (الفرقان ٦٣)، وفي الليل يقفون بين يدي ربّهم. ويُذكر السجودُ قبل القيام. وسورةُ السجدة ترسم الليلَ نفسه (السجدة ١٦): يتركون فرشهم ويدعون ربّهم خائفين راجين. وسورةُ الذاريات (الذاريات ١٧): كانوا قليلي النوم بالليل.",
+        links: [
+          {
+            ref: "Surah Al-Furqan (25:63)",
+            ar: "وَعِبَادُ ٱلرَّحۡمَٰنِ ٱلَّذِينَ يَمۡشُونَ عَلَى ٱلۡأَرۡضِ هَوۡنٗا وَإِذَا خَاطَبَهُمُ ٱلۡجَٰهِلُونَ قَالُواْ سَلَٰمٗا",
+            en: "And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them [harshly], they say [words of] peace,",
+            how: "The verse before: the servants of the Most Merciful walk on the earth gently.",
+            howAr: "والآيةُ التي قبلها: ﴿وَعِبَادُ ٱلرَّحۡمَٰنِ ٱلَّذِينَ يَمۡشُونَ عَلَى ٱلۡأَرۡضِ هَوۡنٗا﴾."
+          },
+          {
+            ref: "Surah As-Sajdah (32:16)",
+            ar: "تَتَجَافَىٰ جُنُوبُهُمۡ عَنِ ٱلۡمَضَاجِعِ يَدۡعُونَ رَبَّهُمۡ خَوۡفٗا وَطَمَعٗا وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ",
+            en: "They arise from [their] beds; they supplicate their Lord in fear and aspiration, and from what We have provided them, they spend.",
+            how: "The same night in As-Sajdah: their sides leave their beds as they call on their Lord in fear and hope.",
+            howAr: "والليلُ نفسُه في سورة السجدة: ﴿تَتَجَافَىٰ جُنُوبُهُمۡ عَنِ ٱلۡمَضَاجِعِ يَدۡعُونَ رَبَّهُمۡ خَوۡفٗا وَطَمَعٗا﴾."
+          },
+          {
+            ref: "Surah Adh-Dhariyat (51:17)",
+            ar: "كَانُواْ قَلِيلٗا مِّنَ ٱلَّيۡلِ مَا يَهۡجَعُونَ",
+            en: "They used to sleep but little of the night,",
+            how: "Adh-Dhariyat: they used to sleep little of the night.",
+            howAr: "وسورةُ الذاريات: ﴿كَانُواْ قَلِيلٗا مِّنَ ٱلَّيۡلِ مَا يَهۡجَعُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Furqan (25:64), read with 25:63, 32:16 and 51:17",
+        refAr: "سورة الفرقان، الآية ٦٤، مع الآية ٦٣ وسورة السجدة ١٦ وسورة الذاريات ١٧",
         strength: "quran"
       }
     ]
@@ -13372,6 +13603,13 @@ const TADABBUR = {
             en: "The ones who establish prayer, and from what We have provided them, they spend.",
             how: "The next verse adds the two outer qualities: those who establish prayer and spend from what We provided them.",
             howAr: "والآيةُ التالية تضيف الصفتين في العمل: ﴿ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:73)",
+            ar: "وَٱلَّذِينَ إِذَا ذُكِّرُواْ بِـَٔايَٰتِ رَبِّهِمۡ لَمۡ يَخِرُّواْ عَلَيۡهَا صُمّٗا وَعُمۡيَانٗا",
+            en: "And those who, when reminded of the verses of their Lord, do not fall upon them deaf and blind.",
+            how: "The opposite picture in Al-Furqan: when reminded of their Lord's verses, they do not fall upon them deaf and blind.",
+            howAr: "والصورةُ المقابلة في سورة الفرقان: ﴿وَٱلَّذِينَ إِذَا ذُكِّرُواْ بِـَٔايَٰتِ رَبِّهِمۡ لَمۡ يَخِرُّواْ عَلَيۡهَا صُمّٗا وَعُمۡيَانٗا﴾."
           }
         ],
         ref: "Surah Al-Anfal (8:2)",
@@ -18136,6 +18374,13 @@ const TADABBUR = {
             en: "And indeed, those who disbelieve would almost make you slip with their eyes when they hear the message, and they say, \"Indeed, he is mad.\" But it is not except a reminder to the worlds.",
             how: "The surah opens by telling him he is not mad; its last verses show them saying it anyway, with their eyes almost striking him down — and the only answer given is: it is nothing but a reminder to the worlds.",
             howAr: "تُفتتح السورةُ بأنه ليس بمجنون، وتُختم بهم يقولونها رغم ذلك، ثم لا يأتي جوابٌ إلا: ﴿وَمَا هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ﴾."
+          },
+          {
+            ref: "Surah At-Takwir (81:22)",
+            ar: "وَمَا صَاحِبُكُم بِمَجۡنُونٖ",
+            en: "And your companion is not [at all] mad.",
+            how: "The same answer in At-Takwir: your companion is not mad.",
+            howAr: "والجوابُ نفسُه في سورة التكوير: ﴿وَمَا صَاحِبُكُم بِمَجۡنُونٖ﴾."
           }
         ],
         ref: "Surah Al-Qalam (68:1-3)",
@@ -19695,6 +19940,13 @@ const TADABBUR = {
             en: "And cause not corruption upon the earth after its reformation. And invoke Him in fear and aspiration. Indeed, the mercy of Allah is near to the doers of good.",
             how: "Al-A'raf gives the same pair as a command, with a promise: call on Him in fear and in hope — Allah's mercy is near to those who do good.",
             howAr: "والأعرافُ تجعل الاثنين أمرًا، مع وعد: ﴿وَٱدۡعُوهُ خَوۡفٗا وَطَمَعًاۚ إِنَّ رَحۡمَتَ ٱللَّهِ قَرِيبٞ مِّنَ ٱلۡمُحۡسِنِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:64)",
+            ar: "وَٱلَّذِينَ يَبِيتُونَ لِرَبِّهِمۡ سُجَّدٗا وَقِيَٰمٗا",
+            en: "And those who spend [part of] the night to their Lord prostrating and standing [in prayer]",
+            how: "The same night in Al-Furqan: those who spend the night prostrating and standing for their Lord.",
+            howAr: "والليلُ نفسُه في سورة الفرقان: ﴿وَٱلَّذِينَ يَبِيتُونَ لِرَبِّهِمۡ سُجَّدٗا وَقِيَٰمٗا﴾."
           }
         ]
       },
@@ -24006,6 +24258,13 @@ const TADABBUR = {
             en: "They arise from [their] beds; they supplicate their Lord in fear and aspiration, and from what We have provided them, they spend.",
             how: "As-Sajdah describes the same people: their sides leave their beds as they call their Lord in fear and in hope.",
             howAr: "السجدةُ تصف القومَ أنفسهم: ﴿تَتَجَافَىٰ جُنُوبُهُمۡ عَنِ ٱلۡمَضَاجِعِ يَدۡعُونَ رَبَّهُمۡ خَوۡفٗا وَطَمَعٗا﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:64)",
+            ar: "وَٱلَّذِينَ يَبِيتُونَ لِرَبِّهِمۡ سُجَّدٗا وَقِيَٰمٗا",
+            en: "And those who spend [part of] the night to their Lord prostrating and standing [in prayer]",
+            how: "The same night in Al-Furqan: those who spend the night prostrating and standing for their Lord.",
+            howAr: "والليلُ نفسُه في سورة الفرقان: ﴿وَٱلَّذِينَ يَبِيتُونَ لِرَبِّهِمۡ سُجَّدٗا وَقِيَٰمٗا﴾."
           }
         ],
         ref: "Surah Adh-Dhariyat (51:17), read with 51:18 and As-Sajdah (32:16); the descent in the last third of the night: Sahih al-Bukhari 1145, from Abu Hurayrah",
@@ -27267,6 +27526,33 @@ const TADABBUR = {
         ref: "Surah At-Takwir (81:23), read with 81:19-22 and 53:13; Sahih Muslim, Book of Faith (Masruq, from A'ishah)",
         refAr: "سورة التكوير، الآية ٢٣، مع الآيات ١٩ إلى ٢٢ وسورة النجم ١٣؛ صحيح مسلم، كتاب الإيمان، عن مسروق عن عائشة",
         strength: "hadith"
+      },
+      {
+        n: 22,
+        ar: "وَمَا صَاحِبُكُم بِمَجۡنُونٖ",
+        why: "And your companion is not mad.\n\n'Your companion' — the Quraysh had lived beside him for forty years and knew his truthfulness and his mind. The oath of the verses before (81:15-21) ends here: the one who brings the message is sound.\n\nThe next verse gives his witness: he saw him on the clear horizon (81:23). Al-Qalam answers the same charge: by the grace of your Lord, you are not mad (68:2).",
+        whyAr: "﴿وَمَا صَاحِبُكُم بِمَجۡنُونٖ﴾.\n\nصاحبُكم: عاش قريشٌ بجانبه أربعين سنة، وعرفوا صدقَه وعقله. والقسمُ في الآيات قبلها (التكوير ١٥-٢١) ينتهي هنا: الذي جاء بالرسالة سليمُ العقل.\n\nوالآيةُ التالية تذكر شهادته: ﴿وَلَقَدۡ رَءَاهُ بِٱلۡأُفُقِ ٱلۡمُبِينِ﴾. وسورةُ القلم تردّ التهمةَ نفسها: ﴿مَآ أَنتَ بِنِعۡمَةِ رَبِّكَ بِمَجۡنُونٖ﴾.",
+        plain: "'Your companion' — the Quraysh had lived beside him for forty years and knew his truthfulness and his mind. The oath of the verses before (81:15-21) ends here: the one who brings the message is sound. The next verse gives his witness: he saw him on the clear horizon (81:23). Al-Qalam answers the same charge: by the grace of your Lord, you are not mad (68:2).",
+        plainAr: "صاحبُكم: عاش قريشٌ بجانبه أربعين سنة، وعرفوا صدقَه وعقله. والقسمُ في الآيات قبلها (التكوير ١٥-٢١) ينتهي هنا: الذي جاء بالرسالة سليمُ العقل. والآيةُ التالية تذكر شهادته (التكوير ٢٣): رأى جبريلَ في الأفق الواضح. وسورةُ القلم تردّ التهمةَ نفسها (القلم ٢): بنعمة ربّه ليس مجنونًا.",
+        links: [
+          {
+            ref: "Surah At-Takwir (81:23)",
+            ar: "وَلَقَدۡ رَءَاهُ بِٱلۡأُفُقِ ٱلۡمُبِينِ",
+            en: "And he has already seen Gabriel in the clear horizon.",
+            how: "The verse after: he certainly saw him on the clear horizon.",
+            howAr: "والآيةُ التي بعدها: ﴿وَلَقَدۡ رَءَاهُ بِٱلۡأُفُقِ ٱلۡمُبِينِ﴾."
+          },
+          {
+            ref: "Surah Al-Qalam (68:2)",
+            ar: "مَآ أَنتَ بِنِعۡمَةِ رَبِّكَ بِمَجۡنُونٖ",
+            en: "You are not, [O Muhammad], by the favor of your Lord, a madman.",
+            how: "The same answer in Al-Qalam: by the grace of your Lord, you are not mad.",
+            howAr: "والجوابُ نفسُه في سورة القلم: ﴿مَآ أَنتَ بِنِعۡمَةِ رَبِّكَ بِمَجۡنُونٖ﴾."
+          }
+        ],
+        ref: "Surah At-Takwir (81:22), read with 81:15-23 and 68:2",
+        refAr: "سورة التكوير، الآية ٢٢، مع الآيات ١٥ إلى ٢٣ وسورة القلم ٢",
+        strength: "quran"
       }
     ]
   },
