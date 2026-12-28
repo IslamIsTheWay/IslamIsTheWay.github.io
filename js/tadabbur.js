@@ -1618,6 +1618,13 @@ const TADABBUR = {
             en: "“And We made the sky a protected ceiling.”",
             how: "Built here, guarded there. Put the two words together and the sky is not scenery: it is a structure with a job.",
             howAr: "بناءٌ هنا، ومحفوظٌ هناك. فإذا جمعت الوصفين لم تكن السماءُ منظرًا، بل بناءً له وظيفة."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:21)",
+            ar: "يَٰٓأَيُّهَا ٱلنَّاسُ ٱعۡبُدُواْ رَبَّكُمُ ٱلَّذِي خَلَقَكُمۡ وَٱلَّذِينَ مِن قَبۡلِكُمۡ لَعَلَّكُمۡ تَتَّقُونَ",
+            en: "O mankind, worship your Lord, who created you and those before you, that you may become righteous -",
+            how: "The verse before: O people, worship your Lord who created you and those before you.",
+            howAr: "والآيةُ التي قبلها: ﴿يَٰٓأَيُّهَا ٱلنَّاسُ ٱعۡبُدُواْ رَبَّكُمُ ٱلَّذِي خَلَقَكُمۡ وَٱلَّذِينَ مِن قَبۡلِكُمۡ﴾."
           }
         ]
       },
@@ -3584,6 +3591,26 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Baqarah (2:236), read with 2:235 and 2:237",
         refAr: "سورة البقرة، الآية ٢٣٦، مع الآيتين ٢٣٥ و٢٣٧",
+        strength: "quran"
+      },
+      {
+        n: 21,
+        ar: "يَٰٓأَيُّهَا ٱلنَّاسُ ٱعۡبُدُواْ رَبَّكُمُ ٱلَّذِي خَلَقَكُمۡ وَٱلَّذِينَ مِن قَبۡلِكُمۡ لَعَلَّكُمۡ تَتَّقُونَ",
+        why: "O people, worship your Lord who created you and those before you, so that you may be mindful of Him.\n\nAfter describing the believers, the disbelievers and the hypocrites (2:2-20), the surah turns to all people at once, with one command and one reason: worship Him, because He created you — and those before you.\n\nThe next verse continues the reason: He made the earth a bed and the sky a canopy, and sent down rain to bring out fruits — so do not set up rivals to Allah while you know (2:22).",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلنَّاسُ ٱعۡبُدُواْ رَبَّكُمُ ٱلَّذِي خَلَقَكُمۡ وَٱلَّذِينَ مِن قَبۡلِكُمۡ لَعَلَّكُمۡ تَتَّقُونَ﴾.\n\nبعد أن وصفت السورةُ المؤمنين والكافرين والمنافقين، تلتفت إلى الناس جميعًا بأمرٍ واحدٍ وسببٍ واحد: اعبدوه لأنّه خلقكم، وخلق من كان قبلكم.\n\nوالآيةُ التالية تكمل السبب: ﴿ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ فِرَٰشٗا وَٱلسَّمَآءَ بِنَآءٗ﴾، ثم تنهى: ﴿فَلَا تَجۡعَلُواْ لِلَّهِ أَندَادٗا وَأَنتُمۡ تَعۡلَمُونَ﴾.",
+        plain: "After describing the believers, the disbelievers and the hypocrites (2:2-20), the surah turns to all people at once, with one command and one reason: worship Him, because He created you — and those before you. The next verse continues the reason: He made the earth a bed and the sky a canopy, and sent down rain to bring out fruits — so do not set up rivals to Allah while you know (2:22).",
+        plainAr: "بعد أن وصفت السورةُ المؤمنين والكافرين والمنافقين (البقرة ٢-٢٠)، تلتفت إلى الناس جميعًا بأمرٍ واحدٍ وسببٍ واحد: اعبدوه لأنّه خلقكم، وخلق من كان قبلكم. والآيةُ التالية تكمل السبب: جعل الأرضَ ممهَّدة والسماءَ سقفًا، وأنزل المطرَ فأخرج الثمرات، فلا تجعلوا له شركاءَ وأنتم تعلمون (البقرة ٢٢).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:22)",
+            ar: "ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ فِرَٰشٗا وَٱلسَّمَآءَ بِنَآءٗ وَأَنزَلَ مِنَ ٱلسَّمَآءِ مَآءٗ فَأَخۡرَجَ بِهِۦ مِنَ ٱلثَّمَرَٰتِ رِزۡقٗا لَّكُمۡۖ فَلَا تَجۡعَلُواْ لِلَّهِ أَندَادٗا وَأَنتُمۡ تَعۡلَمُونَ",
+            en: "[He] who made for you the earth a bed [spread out] and the sky a ceiling and sent down from the sky, rain and brought forth thereby fruits as provision for you. So do not attribute to Allah equals while you know [that there is nothing similar to Him].",
+            how: "The next verse: He made the earth a bed for you and the sky a canopy; so do not set up rivals to Allah while you know.",
+            howAr: "والآيةُ التالية: ﴿ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ فِرَٰشٗا وَٱلسَّمَآءَ بِنَآءٗ﴾، ﴿فَلَا تَجۡعَلُواْ لِلَّهِ أَندَادٗا وَأَنتُمۡ تَعۡلَمُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:21), read with 2:2-20 and 2:22",
+        refAr: "سورة البقرة، الآية ٢١، مع الآيات ٢ إلى ٢٠ والآية ٢٢",
         strength: "quran"
       }
     ]
@@ -7415,6 +7442,33 @@ const TADABBUR = {
         ref: "Surah Al-'Ankabut (29:64), read with Al-Hadid (57:20) and Al-Fajr (89:24); the true life: Tafsir Ibn Kathir on 29:64; the finger in the sea: Sahih Muslim 2858, from al-Mustawrid",
         refAr: "سورة العنكبوت، الآية ٦٤، مع سورة الحديد ٢٠ وسورة الفجر ٢٤؛ ومعنى الحيوان: تفسير ابن كثير عند الآية. والإصبعُ في اليمّ: صحيح مسلم ٢٨٥٨، عن المستورد رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 57,
+        ar: "كُلُّ نَفۡسٖ ذَآئِقَةُ ٱلۡمَوۡتِۖ ثُمَّ إِلَيۡنَا تُرۡجَعُونَ",
+        why: "Every soul will taste death; then to Us you will be returned.\n\nIt comes right after a call to the believers who were persecuted for their faith: My earth is wide, so worship Me alone (29:56). Whatever place you leave, and whatever you fear losing, death comes to every soul anyway — and the return is to Allah.\n\nThe same words open a verse in Al Imran, which adds: you will be paid your wages in full on the Day of Resurrection (3:185). And the verse after promises those who believe and do good lofty dwellings in Paradise (29:58).",
+        whyAr: "﴿كُلُّ نَفۡسٖ ذَآئِقَةُ ٱلۡمَوۡتِۖ ثُمَّ إِلَيۡنَا تُرۡجَعُونَ﴾.\n\nوتأتي بعد نداءٍ للمؤمنين الذين أوذوا في دينهم: ﴿يَٰعِبَادِيَ ٱلَّذِينَ ءَامَنُوٓاْ إِنَّ أَرۡضِي وَٰسِعَةٞ فَإِيَّٰيَ فَٱعۡبُدُونِ﴾. فأيًّا كان المكانُ الذي تتركه، وأيًّا كان ما تخاف فقدَه، فالموتُ آتٍ لكلّ نفسٍ على كلّ حال، والرجوعُ إلى الله.\n\nوالكلماتُ نفسُها تفتتح آيةً في سورة آل عمران تزيد: ﴿وَإِنَّمَا تُوَفَّوۡنَ أُجُورَكُمۡ يَوۡمَ ٱلۡقِيَٰمَةِۖ﴾. والآيةُ التي بعدها تعد المؤمنين العاملين منازلَ عاليةً في الجنّة.",
+        plain: "It comes right after a call to the believers persecuted for their faith: My earth is wide, so worship Me alone (29:56). Whatever place you leave and whatever you fear losing, death comes to every soul anyway — and the return is to Allah. The same words open a verse in Al Imran, which adds: you will be paid your wages in full on the Day of Resurrection (3:185). The verse after promises those who believe and do good lofty dwellings in Paradise (29:58).",
+        plainAr: "تأتي بعد نداءٍ للمؤمنين الذين أوذوا في دينهم (العنكبوت ٥٦): الأرضُ فسيحة، فاعبدوا ربَّكم وحده. فأيًّا كان المكانُ الذي تتركه، وأيًّا كان ما تخاف فقدَه، فالموتُ آتٍ لكلّ نفسٍ على كلّ حال، والرجوعُ إلى الله. والكلماتُ نفسُها تفتتح آيةً في سورة آل عمران تزيد أنّ الجزاءَ يُعطى تامًّا في يوم البعث (آل عمران ١٨٥). والآيةُ التي بعدها تعد المؤمنين العاملين منازلَ عاليةً في الجنّة (العنكبوت ٥٨).",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:185)",
+            ar: "كُلُّ نَفۡسٖ ذَآئِقَةُ ٱلۡمَوۡتِۗ وَإِنَّمَا تُوَفَّوۡنَ أُجُورَكُمۡ يَوۡمَ ٱلۡقِيَٰمَةِۖ فَمَن زُحۡزِحَ عَنِ ٱلنَّارِ وَأُدۡخِلَ ٱلۡجَنَّةَ فَقَدۡ فَازَۗ وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَآ إِلَّا مَتَٰعُ ٱلۡغُرُورِ",
+            en: "Every soul will taste death, and you will only be given your [full] compensation on the Day of Resurrection. So he who is drawn away from the Fire and admitted to Paradise has attained [his desire]. And what is the life of this world except the enjoyment of delusion.",
+            how: "The same words in Al Imran: every soul will taste death, and you will be paid your wages in full on the Day of Resurrection.",
+            howAr: "والكلماتُ نفسُها في سورة آل عمران: ﴿كُلُّ نَفۡسٖ ذَآئِقَةُ ٱلۡمَوۡتِۗ وَإِنَّمَا تُوَفَّوۡنَ أُجُورَكُمۡ يَوۡمَ ٱلۡقِيَٰمَةِۖ﴾."
+          },
+          {
+            ref: "Surah Al-Ankabut (29:58)",
+            ar: "وَٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ لَنُبَوِّئَنَّهُم مِّنَ ٱلۡجَنَّةِ غُرَفٗا تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَاۚ نِعۡمَ أَجۡرُ ٱلۡعَٰمِلِينَ",
+            en: "And those who have believed and done righteous deeds - We will surely assign to them of Paradise [elevated] chambers beneath which rivers flow, wherein they abide eternally. Excellent is the reward of the [righteous] workers",
+            how: "The verse after: those who believe and do good, We will settle them in lofty dwellings of Paradise.",
+            howAr: "والآيةُ التي بعدها: ﴿وَٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ لَنُبَوِّئَنَّهُم مِّنَ ٱلۡجَنَّةِ غُرَفٗا﴾."
+          }
+        ],
+        ref: "Surah Al-'Ankabut (29:57), read with 29:56, 29:58 and 3:185",
+        refAr: "سورة العنكبوت، الآية ٥٧، مع الآيتين ٥٦ و٥٨ وسورة آل عمران ١٨٥",
+        strength: "quran"
       }
     ]
   },
@@ -7811,6 +7865,13 @@ const TADABBUR = {
             en: "Know that the life of this world is but amusement and diversion and adornment and boasting to one another and competition in increase of wealth and children - like the example of a rain whose [resulting] plant growth pleases the tillers; then it dries and you see it turned yellow; then it becomes [scattered] debris. And in the Hereafter is severe punishment and forgiveness from Allah and approval. And what is the worldly life except the enjoyment of delusion.",
             how: "Both end on the same words — the life of this world is only the enjoyment of delusion. Al-'Imran reaches them through death; Al-Hadid through a whole life drawn as one season of rain.",
             howAr: "الآيتان تنتهيان بالكلمات نفسِها: ﴿وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَآ إِلَّا مَتَٰعُ ٱلۡغُرُورِ﴾. آلُ عمران تصل إليها من باب الموت، والحديدُ ترسم العمرَ كلَّه موسمَ مطرٍ واحدًا."
+          },
+          {
+            ref: "Surah Al-Ankabut (29:57)",
+            ar: "كُلُّ نَفۡسٖ ذَآئِقَةُ ٱلۡمَوۡتِۖ ثُمَّ إِلَيۡنَا تُرۡجَعُونَ",
+            en: "Every soul will taste death. Then to Us will you be returned.",
+            how: "The same words in Al-'Ankabut: every soul will taste death; then to Us you will be returned.",
+            howAr: "والكلماتُ نفسُها في سورة العنكبوت: ﴿كُلُّ نَفۡسٖ ذَآئِقَةُ ٱلۡمَوۡتِۖ ثُمَّ إِلَيۡنَا تُرۡجَعُونَ﴾."
           }
         ],
         ref: "Surah Aal-Imran (3:185)",
@@ -14337,6 +14398,33 @@ const TADABBUR = {
         ref: "Surah Ar-Rahman (55:46), read with 55:43-45 and 79:40-41; Sahih al-Bukhari 4878 (Abu Musa al-Ash'ari)",
         refAr: "سورة الرحمن، الآية ٤٦، مع الآيات ٤٣ إلى ٤٥ وسورة النازعات ٤٠ و٤١؛ صحيح البخاري ٤٨٧٨ عن أبي موسى الأشعري",
         strength: "quran"
+      },
+      {
+        n: 26,
+        ar: "كُلُّ مَنۡ عَلَيۡهَا فَانٖ",
+        why: "Everyone on it will pass away.\n\nThree words that end every story on earth: kings and the poor, the strong and the weak, all that lives on it. Before this, the surah listed the creation of man, the jinn, the two seas and the ships (55:14-24).\n\nAnd the very next verse names what remains: and the Face of your Lord remains, full of majesty and honour (55:27). Al-Qasas says it too: everything will perish except His Face (28:88).",
+        whyAr: "﴿كُلُّ مَنۡ عَلَيۡهَا فَانٖ﴾.\n\nثلاثُ كلماتٍ تُنهي كلَّ قصّةٍ على الأرض: الملوكُ والفقراء، والأقوياءُ والضعفاء، وكلُّ حيٍّ عليها. وقبل ذلك عدّت السورةُ خلقَ الإنسان والجانّ والبحرين والسفن.\n\nوالآيةُ التالية مباشرةً تذكر ما يبقى: ﴿وَيَبۡقَىٰ وَجۡهُ رَبِّكَ ذُو ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ﴾. وسورةُ القصص تقولها أيضًا: ﴿كُلُّ شَيۡءٍ هَالِكٌ إِلَّا وَجۡهَهُۥۚ﴾.",
+        plain: "Three words that end every story on earth: kings and the poor, the strong and the weak, all that lives on it. Before this the surah listed the creation of man, the jinn, the two seas and the ships (55:14-24). The very next verse names what remains: the Face of your Lord, full of majesty and honour (55:27). Al-Qasas says it too: everything will perish except His Face (28:88).",
+        plainAr: "ثلاثُ كلماتٍ تُنهي كلَّ قصّةٍ على الأرض: الملوكُ والفقراء، والأقوياءُ والضعفاء، وكلُّ حيٍّ عليها. وقبل ذلك عدّت السورةُ خلقَ الإنسان والجانّ والبحرين والسفن (الرحمن ١٤-٢٤). والآيةُ التالية مباشرةً تذكر ما يبقى: وجهُ الربّ العظيم الكريم (الرحمن ٢٧). وسورةُ القصص تقولها أيضًا: كلُّ شيءٍ يفنى إلا وجهَه (القصص ٨٨).",
+        links: [
+          {
+            ref: "Surah Ar-Rahman (55:27)",
+            ar: "وَيَبۡقَىٰ وَجۡهُ رَبِّكَ ذُو ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ",
+            en: "And there will remain the Face of your Lord, Owner of Majesty and Honor.",
+            how: "The next verse: and the Face of your Lord remains, full of majesty and honour.",
+            howAr: "والآيةُ التالية: ﴿وَيَبۡقَىٰ وَجۡهُ رَبِّكَ ذُو ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:88)",
+            ar: "وَلَا تَدۡعُ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَۘ لَآ إِلَٰهَ إِلَّا هُوَۚ كُلُّ شَيۡءٍ هَالِكٌ إِلَّا وَجۡهَهُۥۚ لَهُ ٱلۡحُكۡمُ وَإِلَيۡهِ تُرۡجَعُونَ",
+            en: "And do not invoke with Allah another deity. There is no deity except Him. Everything will be destroyed except His Face. His is the judgement, and to Him you will be returned.",
+            how: "Al-Qasas: everything will perish except His Face; His is the judgement, and to Him you will be returned.",
+            howAr: "وسورةُ القصص: ﴿كُلُّ شَيۡءٍ هَالِكٌ إِلَّا وَجۡهَهُۥۚ لَهُ ٱلۡحُكۡمُ وَإِلَيۡهِ تُرۡجَعُونَ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rahman (55:26), read with 55:27 and 28:88",
+        refAr: "سورة الرحمن، الآية ٢٦، مع الآية ٢٧ وسورة القصص ٨٨",
+        strength: "quran"
       }
     ]
   },
@@ -15119,6 +15207,13 @@ const TADABBUR = {
             en: "And to Allah belong the best names, so invoke Him by them. And leave [the company of] those who practice deviation concerning His names. They will be recompensed for what they have been doing.",
             how: "Al-A'raf tells you what to do with the names: to Allah belong the most beautiful names, so call on Him by them.",
             howAr: "والأعرافُ تذكر ما تصنع بالأسماء: ﴿وَلِلَّهِ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰ فَٱدۡعُوهُ بِهَاۖ﴾."
+          },
+          {
+            ref: "Surah Al-Hashr (59:23)",
+            ar: "هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ",
+            en: "He is Allah, other than whom there is no deity, the Sovereign, the Pure, the Perfection, the Bestower of Faith, the Overseer, the Exalted in Might, the Compeller, the Superior. Exalted is Allah above whatever they associate with Him.",
+            how: "The verse after: the King, the Most Holy, the Source of Peace, the Giver of Safety, the Watchful Guardian.",
+            howAr: "والآيةُ التي بعدها: ﴿ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ﴾."
           }
         ],
         ref: "Surah Al-Hashr (59:22), read with 59:21 and 59:24; the ninety-nine names: Sahih al-Bukhari 7392, from Abu Hurayrah",
@@ -15153,6 +15248,13 @@ const TADABBUR = {
             en: "Whatever is in the heavens and whatever is on the earth exalts Allah, and He is the Exalted in Might, the Wise.",
             how: "The first verse of the surah opens with the same glorification this one closes with.",
             howAr: "وأوّلُ آيةٍ في السورة تبدأ بالتسبيح الذي تُختم به هذه: ﴿سَبَّحَ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ﴾."
+          },
+          {
+            ref: "Surah Al-Hashr (59:23)",
+            ar: "هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ",
+            en: "He is Allah, other than whom there is no deity, the Sovereign, the Pure, the Perfection, the Bestower of Faith, the Overseer, the Exalted in Might, the Compeller, the Superior. Exalted is Allah above whatever they associate with Him.",
+            how: "The verse before: the Almighty, the Compeller, the Supreme in Greatness; glory be to Allah above what they associate.",
+            howAr: "والآيةُ التي قبلها: ﴿ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ﴾."
           }
         ],
         ref: "Surah Al-Hashr (59:24), read with 59:1 and Al-A'raf (7:180)",
@@ -15205,6 +15307,33 @@ const TADABBUR = {
         ref: "Surah Al-Hashr (59:2), read with 59:1; 'Surat an-Nadir': Sahih al-Bukhari 4883, from Ibn Abbas",
         refAr: "سورة الحشر، الآية ٢، مع الآية ١؛ وسورةُ النضير: صحيح البخاري ٤٨٨٣، عن ابن عبّاس",
         strength: "hadith"
+      },
+      {
+        n: 23,
+        ar: "هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ",
+        why: "He is Allah — there is no god but Him — the King, the Most Holy, the Source of Peace, the Giver of Safety, the Watchful Guardian, the Almighty, the Compeller, the Supreme in Greatness. Glory be to Allah, above whatever they associate with Him.\n\nThis is the middle of three verses that close Al-Hashr with Allah's names. The verse before names Him as Knower of the unseen and the seen, the Most Merciful (59:22); the verse after as Creator, Maker and Shaper, to whom belong the most beautiful names (59:24).\n\nHere the names are of rule and greatness: He owns everything, is free of every fault, gives safety and watches over all. The verse ends by turning away every partner people give Him: none shares in any of these.",
+        whyAr: "﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ﴾.\n\nهذه الوسطى من ثلاث آياتٍ تختم بها سورةُ الحشر بأسماء الله. والتي قبلها تسمّيه ﴿عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ﴾، والتي بعدها ﴿ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ﴾.\n\nوالأسماءُ هنا أسماءُ مُلكٍ وعظمة: يملك كلَّ شيء، ومنزّهٌ عن كلّ عيب، ويعطي الأمان، ويرقب كلَّ شيء. وتنتهي الآيةُ بنفي كلّ شريكٍ يجعله الناسُ له: لا يشاركه أحدٌ في شيءٍ من ذلك.",
+        plain: "This is the middle of three verses that close Al-Hashr with Allah's names. The verse before names Him Knower of the unseen and the seen, the Most Merciful (59:22); the verse after, Creator, Maker and Shaper, with the most beautiful names (59:24). Here the names are of rule and greatness: He owns everything, is free of every fault, gives safety and watches over all. It ends by turning away every partner people give Him: none shares in any of these.",
+        plainAr: "هذه الوسطى من ثلاث آياتٍ تختم بها سورةُ الحشر بأسماء الله. والتي قبلها تصفه بعلم ما غاب وما ظهر، وبالرحمة (الحشر ٢٢)، والتي بعدها الخالقَ المصوِّرَ صاحبَ الأسماء الحسنى (الحشر ٢٤). والأسماءُ هنا أسماءُ مُلكٍ وعظمة: يملك كلَّ شيء، ومنزّهٌ عن كلّ عيب، ويعطي الأمان، ويرقب كلَّ شيء. وتنتهي بنفي كلّ شريكٍ يجعله الناسُ له: لا يشاركه أحدٌ في شيءٍ من ذلك.",
+        links: [
+          {
+            ref: "Surah Al-Hashr (59:22)",
+            ar: "هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ",
+            en: "He is Allah, other than whom there is no deity, Knower of the unseen and the witnessed. He is the Entirely Merciful, the Especially Merciful.",
+            how: "The verse before: He is Allah, Knower of the unseen and the seen; He is the Most Merciful, the Ever-Merciful.",
+            howAr: "والآيةُ التي قبلها: ﴿عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ﴾."
+          },
+          {
+            ref: "Surah Al-Hashr (59:24)",
+            ar: "هُوَ ٱللَّهُ ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+            en: "He is Allah, the Creator, the Inventor, the Fashioner; to Him belong the best names. Whatever is in the heavens and earth is exalting Him. And He is the Exalted in Might, the Wise.",
+            how: "The verse after: He is Allah, the Creator, the Maker, the Shaper; His are the most beautiful names.",
+            howAr: "والآيةُ التي بعدها: ﴿هُوَ ٱللَّهُ ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Hashr (59:23), read with 59:22 and 59:24",
+        refAr: "سورة الحشر، الآية ٢٣، مع الآيتين ٢٢ و٢٤",
+        strength: "quran"
       }
     ]
   },
@@ -23808,6 +23937,80 @@ const TADABBUR = {
         ref: "Surah Al-Isra (17:1), read with 53:18 and 21:71",
         refAr: "سورة الإسراء، الآية ١، مع سورة النجم ١٨ والأنبياء ٧١",
         strength: "quran"
+      },
+      {
+        n: 70,
+        ar: "۞ وَلَقَدۡ كَرَّمۡنَا بَنِيٓ ءَادَمَ وَحَمَلۡنَٰهُمۡ فِي ٱلۡبَرِّ وَٱلۡبَحۡرِ وَرَزَقۡنَٰهُم مِّنَ ٱلطَّيِّبَٰتِ وَفَضَّلۡنَٰهُمۡ عَلَىٰ كَثِيرٖ مِّمَّنۡ خَلَقۡنَا تَفۡضِيلٗا",
+        why: "We have honoured the children of Adam, carried them on land and sea, provided them with good things, and favoured them greatly over much of what We created.\n\nThe verse speaks of all the children of Adam, not one people: the honour is given to the human being as such. Then it names four gifts: honour, travel by land and sea, good provision, and a place above much of creation.\n\nAt-Tin says the same of how man was made: We created the human being in the finest form (95:4). The next verse turns to the Day when every people will be called with its leader (17:71) — honour given here is answered for there.",
+        whyAr: "﴿۞ وَلَقَدۡ كَرَّمۡنَا بَنِيٓ ءَادَمَ وَحَمَلۡنَٰهُمۡ فِي ٱلۡبَرِّ وَٱلۡبَحۡرِ وَرَزَقۡنَٰهُم مِّنَ ٱلطَّيِّبَٰتِ وَفَضَّلۡنَٰهُمۡ عَلَىٰ كَثِيرٖ مِّمَّنۡ خَلَقۡنَا تَفۡضِيلٗا﴾.\n\nفالآيةُ تتكلّم عن بني آدم كلّهم، لا عن قومٍ واحد: الكرامةُ معطاةٌ للإنسان لأنّه إنسان. ثم تذكر أربعَ عطايا: التكريم، والتنقّلَ على اليابسة وفي البحار، والرزقَ الطيّب، ومنزلةً فوق كثيرٍ من الخلق.\n\nوسورةُ التين تقول ذلك في خلقه: ﴿لَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ فِيٓ أَحۡسَنِ تَقۡوِيمٖ﴾. والآيةُ التالية تنتقل إلى يومٍ يُدعى فيه كلُّ قومٍ بإمامهم، فالكرامةُ المعطاة هنا يُسأل عنها هناك.",
+        plain: "The verse speaks of all the children of Adam, not one people: the honour is given to the human being as such. Then it names four gifts: honour, travel by land and sea, good provision, and a place above much of creation. At-Tin says the same of how man was made: in the finest form (95:4). The next verse turns to the Day when every people will be called with its leader (17:71) — honour given here is answered for there.",
+        plainAr: "تتكلّم الآيةُ عن بني آدم كلّهم، لا عن قومٍ واحد: الكرامةُ معطاةٌ للإنسان لأنّه إنسان. ثم تذكر أربعَ عطايا: التكريم، والتنقّلَ على اليابسة وفي البحار، والرزقَ الطيّب، ومنزلةً فوق كثيرٍ من الخلق. وسورةُ التين تقول ذلك في خلقه: في أحسن صورة (التين ٤). والآيةُ التالية تنتقل إلى يومٍ يُدعى فيه كلُّ قومٍ بإمامهم (الإسراء ٧١)، فالكرامةُ المعطاة هنا يُسأل عنها هناك.",
+        links: [
+          {
+            ref: "Surah At-Tin (95:4)",
+            ar: "لَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ فِيٓ أَحۡسَنِ تَقۡوِيمٖ",
+            en: "We have certainly created man in the best of stature;",
+            how: "At-Tin: We created the human being in the finest form.",
+            howAr: "وسورةُ التين: ﴿لَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ فِيٓ أَحۡسَنِ تَقۡوِيمٖ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:71)",
+            ar: "يَوۡمَ نَدۡعُواْ كُلَّ أُنَاسِۭ بِإِمَٰمِهِمۡۖ فَمَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ فَأُوْلَٰٓئِكَ يَقۡرَءُونَ كِتَٰبَهُمۡ وَلَا يُظۡلَمُونَ فَتِيلٗا",
+            en: "[Mention, O Muhammad], the Day We will call forth every people with their record [of deeds]. Then whoever is given his record in his right hand - those will read their records, and injustice will not be done to them, [even] as much as a thread [inside the date seed].",
+            how: "The next verse: the Day We will call every people with their leader.",
+            howAr: "والآيةُ التالية: ﴿يَوۡمَ نَدۡعُواْ كُلَّ أُنَاسِۭ بِإِمَٰمِهِمۡۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Isra (17:70), read with 17:71 and 95:4",
+        refAr: "سورة الإسراء، الآية ٧٠، مع الآية ٧١ وسورة التين ٤",
+        strength: "quran"
+      },
+      {
+        n: 81,
+        ar: "وَقُلۡ جَآءَ ٱلۡحَقُّ وَزَهَقَ ٱلۡبَٰطِلُۚ إِنَّ ٱلۡبَٰطِلَ كَانَ زَهُوقٗا",
+        why: "And say: the truth has come, and falsehood has vanished. Falsehood is bound to vanish.\n\nAbdullah ibn Mas'ud narrates that when the Prophet ﷺ entered Makkah in the year of the Conquest there were three hundred and sixty idols around the Ka'bah, and he struck them with a stick in his hand, reciting this verse (al-Bukhari 4720).\n\nThe verse before is a du'a taught to him: my Lord, let me enter a truthful entering and leave a truthful leaving, and give me from You a helping authority (17:80). Al-Anbiya gives the same law: We hurl the truth against falsehood, and it crushes it (21:18).",
+        whyAr: "﴿وَقُلۡ جَآءَ ٱلۡحَقُّ وَزَهَقَ ٱلۡبَٰطِلُۚ إِنَّ ٱلۡبَٰطِلَ كَانَ زَهُوقٗا﴾.\n\nروى عبدُ الله بنُ مسعود أنّ النبيَّ ﷺ دخل مكّةَ عامَ الفتح وحول الكعبة ثلاثُمئةٍ وستّون صنمًا، فجعل يضربها بعودٍ في يده ويقرأ هذه الآية (البخاري ٤٧٢٠).\n\nوالآيةُ التي قبلها دعاءٌ عُلّمه: ﴿رَّبِّ أَدۡخِلۡنِي مُدۡخَلَ صِدۡقٖ وَأَخۡرِجۡنِي مُخۡرَجَ صِدۡقٖ﴾. وسورةُ الأنبياء تذكر السنّةَ نفسها: ﴿بَلۡ نَقۡذِفُ بِٱلۡحَقِّ عَلَى ٱلۡبَٰطِلِ فَيَدۡمَغُهُۥ فَإِذَا هُوَ زَاهِقٞۚ﴾.",
+        plain: "Abdullah ibn Mas'ud narrates that when the Prophet ﷺ entered Makkah in the year of the Conquest there were 360 idols around the Ka'bah, and he struck them with a stick in his hand, reciting this verse (al-Bukhari 4720). The verse before is a du'a taught to him: let me enter a truthful entering and leave a truthful leaving (17:80). Al-Anbiya gives the same law: We hurl the truth against falsehood, and it crushes it (21:18).",
+        plainAr: "روى عبدُ الله بنُ مسعود أنّ النبيَّ ﷺ دخل مكّةَ عامَ الفتح وحول الكعبة ٣٦٠ صنمًا، فجعل يضربها بعودٍ في يده ويقرأ هذه الآية (البخاري ٤٧٢٠). والآيةُ التي قبلها دعاءٌ عُلّمه (الإسراء ٨٠): أن يكون دخولُه وخروجُه صادقين. وسورةُ الأنبياء تذكر السنّةَ نفسها (الأنبياء ١٨): الحقُّ يُرمى به على الباطل فيُذهبه.",
+        links: [
+          {
+            ref: "Surah Al-Isra (17:80)",
+            ar: "وَقُل رَّبِّ أَدۡخِلۡنِي مُدۡخَلَ صِدۡقٖ وَأَخۡرِجۡنِي مُخۡرَجَ صِدۡقٖ وَٱجۡعَل لِّي مِن لَّدُنكَ سُلۡطَٰنٗا نَّصِيرٗا",
+            en: "And say, \"My Lord, cause me to enter a sound entrance and to exit a sound exit and grant me from Yourself a supporting authority.\"",
+            how: "The verse before: my Lord, let me enter a truthful entering and leave a truthful leaving.",
+            howAr: "والآيةُ التي قبلها: ﴿رَّبِّ أَدۡخِلۡنِي مُدۡخَلَ صِدۡقٖ وَأَخۡرِجۡنِي مُخۡرَجَ صِدۡقٖ﴾."
+          },
+          {
+            ref: "Surah Al-Anbiya (21:18)",
+            ar: "بَلۡ نَقۡذِفُ بِٱلۡحَقِّ عَلَى ٱلۡبَٰطِلِ فَيَدۡمَغُهُۥ فَإِذَا هُوَ زَاهِقٞۚ وَلَكُمُ ٱلۡوَيۡلُ مِمَّا تَصِفُونَ",
+            en: "Rather, We dash the truth upon falsehood, and it destroys it, and thereupon it departs. And for you is destruction from that which you describe.",
+            how: "The same law in Al-Anbiya: We hurl the truth against falsehood, and it crushes it, and it is gone.",
+            howAr: "والسنّةُ نفسُها في سورة الأنبياء: ﴿بَلۡ نَقۡذِفُ بِٱلۡحَقِّ عَلَى ٱلۡبَٰطِلِ فَيَدۡمَغُهُۥ فَإِذَا هُوَ زَاهِقٞۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Isra (17:81), read with 17:80 and 21:18; Sahih al-Bukhari 4720 (Abdullah ibn Mas'ud)",
+        refAr: "سورة الإسراء، الآية ٨١، مع الآية ٨٠ وسورة الأنبياء ١٨؛ صحيح البخاري ٤٧٢٠ عن عبد الله بن مسعود",
+        strength: "quran"
+      },
+      {
+        n: 80,
+        ar: "وَقُل رَّبِّ أَدۡخِلۡنِي مُدۡخَلَ صِدۡقٖ وَأَخۡرِجۡنِي مُخۡرَجَ صِدۡقٖ وَٱجۡعَل لِّي مِن لَّدُنكَ سُلۡطَٰنٗا نَّصِيرٗا",
+        why: "And say: my Lord, let me enter a truthful entering and leave a truthful leaving, and give me from You a helping authority.\n\nA du'a for every beginning and every ending: entering a house, a job, a city, a marriage — and leaving them. The request is not for an easy entrance, but a truthful one: entered rightly, and left rightly.\n\nAnd then: give me from You a helping authority — strength that comes from Allah, not from people. The next verse is its answer: the truth has come and falsehood has vanished (17:81).",
+        whyAr: "﴿وَقُل رَّبِّ أَدۡخِلۡنِي مُدۡخَلَ صِدۡقٖ وَأَخۡرِجۡنِي مُخۡرَجَ صِدۡقٖ وَٱجۡعَل لِّي مِن لَّدُنكَ سُلۡطَٰنٗا نَّصِيرٗا﴾.\n\nدعاءٌ لكلّ بداية وكلّ نهاية: دخولِ بيتٍ أو عملٍ أو مدينةٍ أو زواج، والخروجِ منها. والطلبُ ليس دخولًا سهلًا، بل دخولًا صادقًا: يُدخَل فيه بحقّ، ويُخرَج منه بحقّ.\n\nثم: ﴿وَٱجۡعَل لِّي مِن لَّدُنكَ سُلۡطَٰنٗا نَّصِيرٗا﴾، قوّةً مصدرُها ربُّه لا البشر. والآيةُ التالية جوابُه: ﴿جَآءَ ٱلۡحَقُّ وَزَهَقَ ٱلۡبَٰطِلُۚ﴾.",
+        plain: "A du'a for every beginning and every ending: entering a house, a job, a city, a marriage — and leaving them. The request is not for an easy entrance but a truthful one: entered rightly, and left rightly. Then: give me from You a helping authority — strength that comes from Allah, not from people. The next verse is its answer: the truth has come and falsehood has vanished (17:81).",
+        plainAr: "دعاءٌ لكلّ بداية وكلّ نهاية: دخولِ بيتٍ أو عملٍ أو مدينةٍ أو زواج، والخروجِ منها. والطلبُ ليس دخولًا سهلًا بل دخولًا صادقًا: يُدخَل فيه بحقّ، ويُخرَج منه بحقّ. ثم يطلب قوّةً مصدرُها ربُّه لا البشر. والآيةُ التالية جوابُه (الإسراء ٨١): جاء الحقُّ وذهب الباطل.",
+        links: [
+          {
+            ref: "Surah Al-Isra (17:81)",
+            ar: "وَقُلۡ جَآءَ ٱلۡحَقُّ وَزَهَقَ ٱلۡبَٰطِلُۚ إِنَّ ٱلۡبَٰطِلَ كَانَ زَهُوقٗا",
+            en: "And say, \"Truth has come, and falsehood has departed. Indeed is falsehood, [by nature], ever bound to depart.\"",
+            how: "The next verse: say, the truth has come and falsehood has vanished; falsehood is bound to vanish.",
+            howAr: "والآيةُ التالية: ﴿وَقُلۡ جَآءَ ٱلۡحَقُّ وَزَهَقَ ٱلۡبَٰطِلُۚ إِنَّ ٱلۡبَٰطِلَ كَانَ زَهُوقٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Isra (17:80), read with 17:81",
+        refAr: "سورة الإسراء، الآية ٨٠، مع الآية ٨١",
+        strength: "quran"
       }
     ]
   },
@@ -26144,6 +26347,13 @@ const TADABBUR = {
             en: "Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend from what Allah has given him. Allah does not charge a soul except [according to] what He has given it. Allah will bring about, after hardship, ease.",
             how: "At-Talaq gives the same promise in another form, at the end of a verse about spending when money is tight: Allah will bring ease after hardship.",
             howAr: "الطلاقُ تعطي الوعدَ نفسَه بصيغةٍ أخرى، في آخر آيةٍ عن الإنفاق في الضيق: ﴿سَيَجۡعَلُ ٱللَّهُ بَعۡدَ عُسۡرٖ يُسۡرٗا﴾."
+          },
+          {
+            ref: "Surah Ash-Sharh (94:6)",
+            ar: "إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرٗا",
+            en: "Indeed, with hardship [will be] ease.",
+            how: "The verse after repeats it: indeed, with hardship comes ease.",
+            howAr: "والآيةُ التي بعدها تعيده: ﴿إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرٗا﴾."
           }
         ],
         ref: "Surah Ash-Sharh (94:5-6)",
@@ -26165,7 +26375,16 @@ const TADABBUR = {
           }
         ],
         plain: "In plain words: after the promise that ease comes with hardship, the instruction is not to rest but to start the next thing.",
-        plainAr: "بعبارة أخرى: بعد الوعد بأنّ مع العسر يسرًا، لم يكن الأمر بالراحة، وإنما بالشروع فيما بعده."
+        plainAr: "بعبارة أخرى: بعد الوعد بأنّ مع العسر يسرًا، لم يكن الأمر بالراحة، وإنما بالشروع فيما بعده.",
+        links: [
+          {
+            ref: "Surah Ash-Sharh (94:6)",
+            ar: "إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرٗا",
+            en: "Indeed, with hardship [will be] ease.",
+            how: "The promise just before it: indeed, with hardship comes ease.",
+            howAr: "والوعدُ قبلها مباشرة: ﴿إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرٗا﴾."
+          }
+        ]
       },
 
       {
@@ -26243,6 +26462,33 @@ const TADABBUR = {
         ],
         ref: "Surah Ash-Sharh (94:4)",
         strength: "quran"
+      },
+      {
+        n: 6,
+        ar: "إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرٗا",
+        why: "Indeed, with hardship comes ease.\n\nThe verse repeats the one before it word for word: so, with hardship comes ease (94:5). The promise is said twice, to a Prophet ﷺ who carried a heavy load, so that it settles in the heart.\n\nIt does not say 'after hardship' but 'with' it: the ease is already there inside the hardship. And the surah then says what to do with it: when you are free, stand up in worship, and to your Lord turn your longing (94:7-8).",
+        whyAr: "﴿إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرٗا﴾.\n\nفالآيةُ تعيد التي قبلها حرفًا بحرف: ﴿فَإِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا﴾. والوعدُ يُقال مرّتين لنبيٍّ ﷺ حمل حِملًا ثقيلًا، حتى يستقرّ في القلب.\n\nوهي لا تقول «بعد العسر» بل «معه»: اليسرُ موجودٌ داخلَ العسر نفسه. ثم تقول السورةُ ماذا يُفعل به: ﴿فَإِذَا فَرَغۡتَ فَٱنصَبۡ﴾.",
+        plain: "The verse repeats the one before it word for word: so, with hardship comes ease (94:5). The promise is said twice, to a Prophet ﷺ who carried a heavy load, so that it settles in the heart. It does not say 'after hardship' but 'with' it: the ease is already there inside the hardship. And the surah then says what to do: when you are free, stand up in worship, and turn your longing to your Lord (94:7-8).",
+        plainAr: "تعيد الآيةُ التي قبلها حرفًا بحرف (الشرح ٥). والوعدُ يُقال مرّتين لنبيٍّ ﷺ حمل حِملًا ثقيلًا، حتى يستقرّ في القلب. وهي لا تقول «بعد» بل «مع»: اليسرُ موجودٌ داخلَ الشدّة نفسها. ثم تقول السورةُ ماذا يُفعل: إذا انتهيت من شغلك فقم للعبادة، واجعل رغبتك إلى ربّك (الشرح ٧-٨).",
+        links: [
+          {
+            ref: "Surah Ash-Sharh (94:5)",
+            ar: "فَإِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا",
+            en: "For indeed, with hardship [will be] ease.",
+            how: "The verse before, the same words: so, with hardship comes ease.",
+            howAr: "والآيةُ التي قبلها، بالكلمات نفسها: ﴿فَإِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا﴾."
+          },
+          {
+            ref: "Surah Ash-Sharh (94:7)",
+            ar: "فَإِذَا فَرَغۡتَ فَٱنصَبۡ",
+            en: "So when you have finished [your duties], then stand up [for worship].",
+            how: "What follows: when you are free, stand up in worship.",
+            howAr: "وما يأتي بعدها: ﴿فَإِذَا فَرَغۡتَ فَٱنصَبۡ﴾."
+          }
+        ],
+        ref: "Surah Ash-Sharh (94:6), read with 94:5 and 94:7-8",
+        refAr: "سورة الشرح، الآية ٦، مع الآية ٥ والآيتين ٧ و٨",
+        strength: "quran"
       }
     ]
   },
@@ -26282,6 +26528,13 @@ const TADABBUR = {
             en: "Who perfected everything which He created and began the creation of man from clay.",
             how: "At-Tin says man was made in the best of forms; As-Sajdah widens it to everything: He made excellent everything He created — and began the creation of man from clay.",
             howAr: "التينُ تقول إنّ الإنسان خُلق في أحسن تقويم، والسجدةُ توسّع ذلك إلى كلّ شيء: ﴿ٱلَّذِيٓ أَحۡسَنَ كُلَّ شَيۡءٍ خَلَقَهُۥۖ وَبَدَأَ خَلۡقَ ٱلۡإِنسَٰنِ مِن طِينٖ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:70)",
+            ar: "۞ وَلَقَدۡ كَرَّمۡنَا بَنِيٓ ءَادَمَ وَحَمَلۡنَٰهُمۡ فِي ٱلۡبَرِّ وَٱلۡبَحۡرِ وَرَزَقۡنَٰهُم مِّنَ ٱلطَّيِّبَٰتِ وَفَضَّلۡنَٰهُمۡ عَلَىٰ كَثِيرٖ مِّمَّنۡ خَلَقۡنَا تَفۡضِيلٗا",
+            en: "And We have certainly honored the children of Adam and carried them on the land and sea and provided for them of the good things and preferred them over much of what We have created, with [definite] preference.",
+            how: "Al-Isra on the same honour: We have honoured the children of Adam.",
+            howAr: "وسورةُ الإسراء في التكريم نفسه: ﴿وَلَقَدۡ كَرَّمۡنَا بَنِيٓ ءَادَمَ﴾."
           }
         ],
         ref: "Surah At-Tin (95:4-6)",

@@ -8524,6 +8524,12 @@ the home count 578 → 666, runs counted in full):**
     now also writes the ar/ twins (tools/arpages.py --check). That emptied
     the pointed-at list again; well-known verses still unexplained (checked
     28 Dec): 59:23, 2:21, 55:26, 29:57, 17:70, 94:6, 17:81.
+61. 59:23, 2:21, 55:26, 29:57, 17:70, 94:6, 17:81, 17:80 (well-known, none
+    pointed at; Monday fill 28 December 2026, evening; al-Bukhari 4720 —
+    Ibn Mas'ud, the 360 idols at the Conquest. Return links added in 59:22,
+    59:24, 2:22, 3:185, 95:4, 94:5, 94:7). Home 1066. Since the ar/ twins
+    exist, also run functest arabic_pages_have_their_own_address and
+    leakaudit one ar/verse page.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
