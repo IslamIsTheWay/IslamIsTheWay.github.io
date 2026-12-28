@@ -8727,6 +8727,9 @@ another name 14→19 (9:37 with al-Bukhari 4662 — Abu Bakrah, the twelve
 months; 7:28; 16:116; 10:59; 16:63) — home 1004 verses in 35 areas.
 Script: life_names2.py in C:\Users\User\iitw-monday-sets. The builder
 caught two retellings (16:116 'افترى على الله الكذب', 16:63).
+Then Friends 15→20 (3:118, 17:73-74, 41:25, 50:27, 74:45 — Quran only;
+the musk-seller hadith is already in Friends) — home 1010 verses in 35
+areas. Script: life_friends3.py. The builder passed it first time.
 
 ## The Monday fill task (scheduled 4 December 2026)
 
