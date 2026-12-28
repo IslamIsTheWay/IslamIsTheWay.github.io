@@ -15361,6 +15361,13 @@ const TADABBUR = {
             en: "Certainly was Allah pleased with the believers when they pledged allegiance to you, [O Muhammad], under the tree, and He knew what was in their hearts, so He sent down tranquillity upon them and rewarded them with an imminent conquest",
             how: "Al-Fath uses the same verb for the people of the pledge under the tree — one of the answers to who the forerunners were: Allah was pleased with the believers.",
             howAr: "الفتحُ تستعمل الفعلَ نفسه لأهل بيعة الشجرة — وهم أحدُ الأقوال في السابقين: ﴿لَّقَدۡ رَضِيَ ٱللَّهُ عَنِ ٱلۡمُؤۡمِنِينَ إِذۡ يُبَايِعُونَكَ تَحۡتَ ٱلشَّجَرَةِ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:10)",
+            ar: "وَمَا لَكُمۡ أَلَّا تُنفِقُواْ فِي سَبِيلِ ٱللَّهِ وَلِلَّهِ مِيرَٰثُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ لَا يَسۡتَوِي مِنكُم مَّنۡ أَنفَقَ مِن قَبۡلِ ٱلۡفَتۡحِ وَقَٰتَلَۚ أُوْلَٰٓئِكَ أَعۡظَمُ دَرَجَةٗ مِّنَ ٱلَّذِينَ أَنفَقُواْ مِنۢ بَعۡدُ وَقَٰتَلُواْۚ وَكُلّٗا وَعَدَ ٱللَّهُ ٱلۡحُسۡنَىٰۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ",
+            en: "And why do you not spend in the cause of Allah while to Allah belongs the heritage of the heavens and the earth? Not equal among you are those who spent before the conquest [of Makkah] and fought [and those who did so after it]. Those are greater in degree than they who spent afterwards and fought. But to all Allah has promised the best [reward]. And Allah, with what you do, is Acquainted.",
+            how: "The same rank in Al-Hadid: those who spent and fought before the Conquest are greater in rank.",
+            howAr: "والمنزلةُ نفسُها في سورة الحديد: ﴿لَا يَسۡتَوِي مِنكُم مَّنۡ أَنفَقَ مِن قَبۡلِ ٱلۡفَتۡحِ وَقَٰتَلَۚ أُوْلَٰٓئِكَ أَعۡظَمُ دَرَجَةٗ﴾."
           }
         ],
         ref: "Surah At-Tawbah (9:100), read with Al-Hashr (59:8-10); the four places of mutual pleasure: 5:119, 9:100, 58:22, 98:8; who the forerunners were: Tafsir Ibn Kathir on 9:100",
@@ -17135,6 +17142,13 @@ const TADABBUR = {
             en: "and We are closer to him than [his] jugular vein",
             how: "Al-Hadid gives the reach — wherever you are. Qaf gives the distance, and it is measured against a vein inside your own neck.",
             howAr: "الحديدُ يذكر السَّعة: أينما كنتم. وقٓ يذكر القرب، ومقياسُه عِرقٌ في عنقك أنت."
+          },
+          {
+            ref: "Surah Al-Hadid (57:3)",
+            ar: "هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ",
+            en: "He is the First and the Last, the Ascendant and the Intimate, and He is, of all things, Knowing.",
+            how: "The verse before: He is the First and the Last, the Manifest and the Hidden.",
+            howAr: "والآيةُ التي قبلها: ﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ﴾."
           }
         ],
         plain: "In plain words: the same verse says He is above the Throne and with you wherever you go, and then explains itself — He sees what you do.",
@@ -17365,6 +17379,13 @@ const TADABBUR = {
             en: "Indeed, the men who practice charity and the women who practice charity and [they who] have loaned Allah a goodly loan - it will be multiplied for them, and they will have a noble reward.",
             how: "The same loan later in the surah: it will be multiplied for them, and theirs is a generous reward.",
             howAr: "والقرضُ نفسُه بعدُ في السورة: ﴿يُضَٰعَفُ لَهُمۡ وَلَهُمۡ أَجۡرٞ كَرِيمٞ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:7)",
+            ar: "ءَامِنُواْ بِٱللَّهِ وَرَسُولِهِۦ وَأَنفِقُواْ مِمَّا جَعَلَكُم مُّسۡتَخۡلَفِينَ فِيهِۖ فَٱلَّذِينَ ءَامَنُواْ مِنكُمۡ وَأَنفَقُواْ لَهُمۡ أَجۡرٞ كَبِيرٞ",
+            en: "Believe in Allah and His Messenger and spend out of that in which He has made you successors. For those who have believed among you and spent, there will be a great reward.",
+            how: "Four verses before: spend from what He has made you trustees of.",
+            howAr: "وقبلها بأربع آيات: ﴿وَأَنفِقُواْ مِمَّا جَعَلَكُم مُّسۡتَخۡلَفِينَ فِيهِۖ﴾."
           }
         ],
         ref: "Surah Al-Hadid (57:11), read with 2:245 and 64:17",
@@ -17392,6 +17413,13 @@ const TADABBUR = {
             en: "O you who have believed, repent to Allah with sincere repentance. Perhaps your Lord will remove from you your misdeeds and admit you into gardens beneath which rivers flow [on] the Day when Allah will not disgrace the Prophet and those who believed with him. Their light will proceed before them and on their right; they will say, \"Our Lord, perfect for us our light and forgive us. Indeed, You are over all things competent.\"",
             how: "The same light in At-Tahrim: our Lord, perfect our light for us, and forgive us.",
             howAr: "والنورُ نفسُه في سورة التحريم: ﴿رَبَّنَآ أَتۡمِمۡ لَنَا نُورَنَا وَٱغۡفِرۡ لَنَآۖ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:28)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَءَامِنُواْ بِرَسُولِهِۦ يُؤۡتِكُمۡ كِفۡلَيۡنِ مِن رَّحۡمَتِهِۦ وَيَجۡعَل لَّكُمۡ نُورٗا تَمۡشُونَ بِهِۦ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ غَفُورٞ رَّحِيمٞ",
+            en: "O you who have believed, fear Allah and believe in His Messenger; He will [then] give you a double portion of His mercy and make for you a light by which you will walk and forgive you; and Allah is Forgiving and Merciful.",
+            how: "The same light later in the surah: He will make for you a light to walk by.",
+            howAr: "والنورُ نفسُه بعدُ في السورة: ﴿وَيَجۡعَل لَّكُمۡ نُورٗا تَمۡشُونَ بِهِۦ﴾."
           }
         ],
         ref: "Surah Al-Hadid (57:12), read with 57:13 and 66:8",
@@ -17504,6 +17532,147 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Hadid (57:19), read with 57:12, 57:18 and 4:69",
         refAr: "سورة الحديد، الآية ١٩، مع الآيتين ١٢ و١٨ وسورة النساء ٦٩",
+        strength: "quran"
+      },
+      {
+        n: 14,
+        ar: "يُنَادُونَهُمۡ أَلَمۡ نَكُن مَّعَكُمۡۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمۡ فَتَنتُمۡ أَنفُسَكُمۡ وَتَرَبَّصۡتُمۡ وَٱرۡتَبۡتُمۡ وَغَرَّتۡكُمُ ٱلۡأَمَانِيُّ حَتَّىٰ جَآءَ أَمۡرُ ٱللَّهِ وَغَرَّكُم بِٱللَّهِ ٱلۡغَرُورُ",
+        why: "They will call out to them: were we not with you? They will say: yes, but you tempted yourselves, you waited, you doubted, and wishful thinking deceived you until Allah's command came; and the Deceiver deceived you about Allah.\n\nThe hypocrites had stood in the same rows as the believers. The answer lists, one by one, what separated them: tempting themselves, waiting for misfortune to strike the believers, doubting, and living on hopes.\n\nAnd behind it all was the Deceiver. The next verse closes the scene: today no ransom will be accepted from you (57:15).",
+        whyAr: "﴿يُنَادُونَهُمۡ أَلَمۡ نَكُن مَّعَكُمۡۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمۡ فَتَنتُمۡ أَنفُسَكُمۡ وَتَرَبَّصۡتُمۡ وَٱرۡتَبۡتُمۡ وَغَرَّتۡكُمُ ٱلۡأَمَانِيُّ حَتَّىٰ جَآءَ أَمۡرُ ٱللَّهِ وَغَرَّكُم بِٱللَّهِ ٱلۡغَرُورُ﴾.\n\nوقف المنافقون في الصفوف نفسها مع المؤمنين. والجوابُ يعدّد واحدًا واحدًا ما فرّق بينهم: فتنةُ النفس، وانتظارُ المصائب للمؤمنين، والشكّ، والعيشُ على الأماني.\n\nووراء ذلك كلّه الشيطانُ المخادع. والآيةُ التالية تختم المشهد: ﴿فَٱلۡيَوۡمَ لَا يُؤۡخَذُ مِنكُمۡ فِدۡيَةٞ﴾.",
+        plain: "The hypocrites had stood in the same rows as the believers. The answer lists, one by one, what separated them: tempting themselves, waiting for misfortune to strike the believers, doubting, and living on hopes. And behind it all was the Deceiver. The next verse closes the scene: today no ransom will be accepted from you (57:15).",
+        plainAr: "وقف المنافقون في الصفوف نفسها مع المؤمنين. والجوابُ يعدّد واحدًا واحدًا ما فرّق بينهم: فتنةُ النفس، وانتظارُ المصائب للمؤمنين، والشكّ، والعيشُ على الأماني. ووراء ذلك كلّه الشيطانُ المخادع. والآيةُ التالية تختم المشهد (الحديد ١٥): لا فديةَ تُقبل منهم.",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:13)",
+            ar: "يَوۡمَ يَقُولُ ٱلۡمُنَٰفِقُونَ وَٱلۡمُنَٰفِقَٰتُ لِلَّذِينَ ءَامَنُواْ ٱنظُرُونَا نَقۡتَبِسۡ مِن نُّورِكُمۡ قِيلَ ٱرۡجِعُواْ وَرَآءَكُمۡ فَٱلۡتَمِسُواْ نُورٗاۖ فَضُرِبَ بَيۡنَهُم بِسُورٖ لَّهُۥ بَابُۢ بَاطِنُهُۥ فِيهِ ٱلرَّحۡمَةُ وَظَٰهِرُهُۥ مِن قِبَلِهِ ٱلۡعَذَابُ",
+            en: "On the [same] Day the hypocrite men and hypocrite women will say to those who believed, \"Wait for us that we may acquire some of your light.\" It will be said, \"Go back behind you and seek light.\" And a wall will be placed between them with a door, its interior containing mercy, but on the outside of it is torment.",
+            how: "The verse before: wait for us, so we may take some of your light.",
+            howAr: "والآيةُ التي قبلها: ﴿ٱنظُرُونَا نَقۡتَبِسۡ مِن نُّورِكُمۡ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:15)",
+            ar: "فَٱلۡيَوۡمَ لَا يُؤۡخَذُ مِنكُمۡ فِدۡيَةٞ وَلَا مِنَ ٱلَّذِينَ كَفَرُواْۚ مَأۡوَىٰكُمُ ٱلنَّارُۖ هِيَ مَوۡلَىٰكُمۡۖ وَبِئۡسَ ٱلۡمَصِيرُ",
+            en: "So today no ransom will be taken from you or from those who disbelieved. Your refuge is the Fire. It is most worthy of you, and wretched is the destination.",
+            how: "The verse after: today no ransom will be accepted from you.",
+            howAr: "والآيةُ التي بعدها: ﴿فَٱلۡيَوۡمَ لَا يُؤۡخَذُ مِنكُمۡ فِدۡيَةٞ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:14), read with 57:13 and 57:15",
+        refAr: "سورة الحديد، الآية ١٤، مع الآيتين ١٣ و١٥",
+        strength: "quran"
+      },
+      {
+        n: 15,
+        ar: "فَٱلۡيَوۡمَ لَا يُؤۡخَذُ مِنكُمۡ فِدۡيَةٞ وَلَا مِنَ ٱلَّذِينَ كَفَرُواْۚ مَأۡوَىٰكُمُ ٱلنَّارُۖ هِيَ مَوۡلَىٰكُمۡۖ وَبِئۡسَ ٱلۡمَصِيرُ",
+        why: "So today no ransom will be accepted from you, nor from those who disbelieved. Your refuge is the Fire; it is your companion, and what an evil destination.\n\nThe hypocrites and the open disbelievers, who lived apart in this world, end in one place. Nothing can be paid to change it.\n\nThe verse before gave the reasons: you tempted yourselves, waited, doubted, and were deceived (57:14).",
+        whyAr: "﴿فَٱلۡيَوۡمَ لَا يُؤۡخَذُ مِنكُمۡ فِدۡيَةٞ وَلَا مِنَ ٱلَّذِينَ كَفَرُواْۚ مَأۡوَىٰكُمُ ٱلنَّارُۖ هِيَ مَوۡلَىٰكُمۡۖ وَبِئۡسَ ٱلۡمَصِيرُ﴾.\n\nالمنافقون والكافرون المعلنون، الذين عاشوا متفرّقين في الدنيا، ينتهون إلى مكانٍ واحد. ولا يمكن دفعُ شيءٍ لتغييره.\n\nوالآيةُ قبلها ذكرت الأسباب: فتنةُ النفس، والانتظار، والشكّ، والخداع (الحديد ١٤).",
+        plain: "The hypocrites and the open disbelievers, who lived apart in this world, end in one place. Nothing can be paid to change it. The verse before gave the reasons: you tempted yourselves, waited, doubted, and were deceived (57:14).",
+        plainAr: "المنافقون والكافرون المعلنون، الذين عاشوا متفرّقين في الدنيا، ينتهون إلى مكانٍ واحد. ولا يمكن دفعُ شيءٍ لتغييره. والآيةُ قبلها ذكرت الأسباب: فتنةُ النفس، والانتظار، والشكّ، والخداع (الحديد ١٤).",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:14)",
+            ar: "يُنَادُونَهُمۡ أَلَمۡ نَكُن مَّعَكُمۡۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمۡ فَتَنتُمۡ أَنفُسَكُمۡ وَتَرَبَّصۡتُمۡ وَٱرۡتَبۡتُمۡ وَغَرَّتۡكُمُ ٱلۡأَمَانِيُّ حَتَّىٰ جَآءَ أَمۡرُ ٱللَّهِ وَغَرَّكُم بِٱللَّهِ ٱلۡغَرُورُ",
+            en: "The hypocrites will call to the believers, \"Were we not with you?\" They will say, \"Yes, but you afflicted yourselves and awaited [misfortune for us] and doubted, and wishful thinking deluded you until there came the command of Allah. And the Deceiver deceived you concerning Allah.",
+            how: "The verse before: you tempted yourselves, waited, doubted, and wishful thinking deceived you.",
+            howAr: "والآيةُ التي قبلها: ﴿وَلَٰكِنَّكُمۡ فَتَنتُمۡ أَنفُسَكُمۡ وَتَرَبَّصۡتُمۡ وَٱرۡتَبۡتُمۡ وَغَرَّتۡكُمُ ٱلۡأَمَانِيُّ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:15), read with 57:14",
+        refAr: "سورة الحديد، الآية ١٥، مع الآية ١٤",
+        strength: "quran"
+      },
+      {
+        n: 3,
+        ar: "هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ",
+        why: "He is the First and the Last, the Manifest and the Hidden, and He knows all things.\n\nFour names in pairs: nothing before Him and nothing after Him; nothing above Him and nothing beneath Him.\n\nAbu Hurairah narrates that the Prophet ﷺ taught a du'a for bedtime in which he explained these four names himself: You are the First, there is nothing before You; the Last, there is nothing after You; the Manifest, there is nothing above You; the Hidden, there is nothing beneath You (Muslim, Book of Remembrance and Du'a).",
+        whyAr: "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾.\n\nأربعةُ أسماءٍ في أزواج: لا شيءَ قبله ولا شيءَ بعده، ولا شيءَ فوقه ولا شيءَ دونه.\n\nوروى أبو هريرة أنّ النبيّ ﷺ علّم دعاءً عند النوم شرح فيه هذه الأسماءَ الأربعة بنفسه: «أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَىْءٌ وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَىْءٌ وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَىْءٌ وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَىْءٌ» (صحيح مسلم، كتاب الذكر والدعاء).",
+        plain: "Four names in pairs: nothing before Him and nothing after Him; nothing above Him and nothing beneath Him. Abu Hurairah narrates that the Prophet ﷺ taught a du'a for bedtime in which he explained these four names himself: You are the First, there is nothing before You; the Last, there is nothing after You; the Manifest, there is nothing above You; the Hidden, there is nothing beneath You (Muslim, Book of Remembrance and Du'a).",
+        plainAr: "أربعةُ أسماءٍ في أزواج: لا شيءَ قبله ولا شيءَ بعده، ولا شيءَ فوقه ولا شيءَ دونه. وروى أبو هريرة أنّ النبيّ ﷺ علّم دعاءً عند النوم شرح فيه هذه الأسماءَ الأربعة بنفسه: «أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَىْءٌ وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَىْءٌ وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَىْءٌ وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَىْءٌ» (صحيح مسلم، كتاب الذكر والدعاء).",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:4)",
+            ar: "هُوَ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ فِي سِتَّةِ أَيَّامٖ ثُمَّ ٱسۡتَوَىٰ عَلَى ٱلۡعَرۡشِۖ يَعۡلَمُ مَا يَلِجُ فِي ٱلۡأَرۡضِ وَمَا يَخۡرُجُ مِنۡهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَآءِ وَمَا يَعۡرُجُ فِيهَاۖ وَهُوَ مَعَكُمۡ أَيۡنَ مَا كُنتُمۡۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٞ",
+            en: "It is He who created the heavens and earth in six days and then established Himself above the Throne. He knows what penetrates into the earth and what emerges from it and what descends from the heaven and what ascends therein; and He is with you wherever you are. And Allah, of what you do, is Seeing.",
+            how: "The verse after: He is with you wherever you are.",
+            howAr: "والآيةُ التي بعدها: ﴿وَهُوَ مَعَكُمۡ أَيۡنَ مَا كُنتُمۡۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:3), read with 57:4; Sahih Muslim, Book of Remembrance and Du'a (Abu Hurairah)",
+        refAr: "سورة الحديد، الآية ٣، مع الآية ٤؛ صحيح مسلم، كتاب الذكر والدعاء، عن أبي هريرة",
+        strength: "hadith"
+      },
+      {
+        n: 7,
+        ar: "ءَامِنُواْ بِٱللَّهِ وَرَسُولِهِۦ وَأَنفِقُواْ مِمَّا جَعَلَكُم مُّسۡتَخۡلَفِينَ فِيهِۖ فَٱلَّذِينَ ءَامَنُواْ مِنكُمۡ وَأَنفَقُواْ لَهُمۡ أَجۡرٞ كَبِيرٞ",
+        why: "Believe in Allah and His Messenger, and spend from what He has made you trustees of. Those of you who believe and spend will have a great reward.\n\nThe verse changes how a person sees his money: he has been made a trustee over it. Ibn Kathir explains that it was in the hands of those before you, and then came to you.\n\nThree verses later it asks: why do you not spend in Allah's way, when the inheritance of the heavens and the earth belongs to Allah? (57:10).",
+        whyAr: "﴿ءَامِنُواْ بِٱللَّهِ وَرَسُولِهِۦ وَأَنفِقُواْ مِمَّا جَعَلَكُم مُّسۡتَخۡلَفِينَ فِيهِۖ فَٱلَّذِينَ ءَامَنُواْ مِنكُمۡ وَأَنفَقُواْ لَهُمۡ أَجۡرٞ كَبِيرٞ﴾.\n\nتغيّر الآيةُ نظرةَ الإنسان إلى ماله: هو مستخلَفٌ فيه. ويوضّح ابنُ كثير أنّ هذا المالَ كان بأيدي السابقين، ثم انتقل إليكم.\n\nوبعد ثلاث آياتٍ تسأل: ﴿وَمَا لَكُمۡ أَلَّا تُنفِقُواْ فِي سَبِيلِ ٱللَّهِ وَلِلَّهِ مِيرَٰثُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ﴾.",
+        plain: "The verse changes how a person sees his money: he has been made a trustee over it. Ibn Kathir explains that it was in the hands of those before you, and then came to you. Three verses later it asks: why do you not spend in Allah's way, when the inheritance of the heavens and the earth belongs to Allah? (57:10).",
+        plainAr: "تغيّر الآيةُ نظرةَ الإنسان إلى ماله: هو مستخلَفٌ فيه. ويوضّح ابنُ كثير أنّ هذا المالَ كان بأيدي السابقين، ثم انتقل إليكم. وبعد ثلاث آياتٍ تسأل (الحديد ١٠): ما الذي يمنعكم من الإنفاق، وميراثُ الكون كلّه لله؟",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:10)",
+            ar: "وَمَا لَكُمۡ أَلَّا تُنفِقُواْ فِي سَبِيلِ ٱللَّهِ وَلِلَّهِ مِيرَٰثُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ لَا يَسۡتَوِي مِنكُم مَّنۡ أَنفَقَ مِن قَبۡلِ ٱلۡفَتۡحِ وَقَٰتَلَۚ أُوْلَٰٓئِكَ أَعۡظَمُ دَرَجَةٗ مِّنَ ٱلَّذِينَ أَنفَقُواْ مِنۢ بَعۡدُ وَقَٰتَلُواْۚ وَكُلّٗا وَعَدَ ٱللَّهُ ٱلۡحُسۡنَىٰۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ",
+            en: "And why do you not spend in the cause of Allah while to Allah belongs the heritage of the heavens and the earth? Not equal among you are those who spent before the conquest [of Makkah] and fought [and those who did so after it]. Those are greater in degree than they who spent afterwards and fought. But to all Allah has promised the best [reward]. And Allah, with what you do, is Acquainted.",
+            how: "Three verses later: why do you not spend in Allah's way, when the inheritance of the heavens and the earth is Allah's?",
+            howAr: "وبعد ثلاث آيات: ﴿وَمَا لَكُمۡ أَلَّا تُنفِقُواْ فِي سَبِيلِ ٱللَّهِ وَلِلَّهِ مِيرَٰثُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:11)",
+            ar: "مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥ وَلَهُۥٓ أَجۡرٞ كَرِيمٞ",
+            en: "Who is it that would loan Allah a goodly loan so He will multiply it for him and he will have a noble reward?",
+            how: "Four verses later: who will lend Allah a goodly loan?",
+            howAr: "وبعد أربع آيات: ﴿مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:7), with Ibn Kathir's tafsir; read with 57:10",
+        refAr: "سورة الحديد، الآية ٧، مع تفسير ابن كثير؛ ومع الآية ١٠",
+        strength: "tafsir"
+      },
+      {
+        n: 10,
+        ar: "وَمَا لَكُمۡ أَلَّا تُنفِقُواْ فِي سَبِيلِ ٱللَّهِ وَلِلَّهِ مِيرَٰثُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ لَا يَسۡتَوِي مِنكُم مَّنۡ أَنفَقَ مِن قَبۡلِ ٱلۡفَتۡحِ وَقَٰتَلَۚ أُوْلَٰٓئِكَ أَعۡظَمُ دَرَجَةٗ مِّنَ ٱلَّذِينَ أَنفَقُواْ مِنۢ بَعۡدُ وَقَٰتَلُواْۚ وَكُلّٗا وَعَدَ ٱللَّهُ ٱلۡحُسۡنَىٰۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ",
+        why: "Why do you not spend in Allah's way, when to Allah belongs the inheritance of the heavens and the earth? Those of you who spent and fought before the Conquest are not equal to others; they are greater in rank than those who spent and fought afterwards. Yet to each Allah has promised the best; and Allah is aware of what you do.\n\nGiving when Islam was weak and its future uncertain is weighed more heavily than giving after victory. Abu Sa'id narrates that the Prophet ﷺ said: do not abuse my Companions — if one of you spent gold like Mount Uhud, it would not reach a handful of theirs, nor half of it (al-Bukhari 3673).\n\nAnd yet the verse closes the door on contempt: to each Allah has promised the best. At-Tawbah praises the first forerunners in the same spirit (9:100).",
+        whyAr: "﴿وَمَا لَكُمۡ أَلَّا تُنفِقُواْ فِي سَبِيلِ ٱللَّهِ وَلِلَّهِ مِيرَٰثُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ لَا يَسۡتَوِي مِنكُم مَّنۡ أَنفَقَ مِن قَبۡلِ ٱلۡفَتۡحِ وَقَٰتَلَۚ أُوْلَٰٓئِكَ أَعۡظَمُ دَرَجَةٗ مِّنَ ٱلَّذِينَ أَنفَقُواْ مِنۢ بَعۡدُ وَقَٰتَلُواْۚ وَكُلّٗا وَعَدَ ٱللَّهُ ٱلۡحُسۡنَىٰۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ﴾.\n\nالعطاءُ حين كان الإسلامُ ضعيفًا ومستقبلُه مجهولًا يُوزن أثقلَ من العطاء بعد النصر. وروى أبو سعيد أنّ النبيّ ﷺ قال: لا تسبّوا أصحابي، فلو أنفق أحدُكم مثلَ جبل أُحدٍ ذهبًا ما بلغ مُدَّ أحدهم ولا نصفَه (البخاري ٣٦٧٣).\n\nومع ذلك تُغلق الآيةُ بابَ الاحتقار: ﴿وَكُلّٗا وَعَدَ ٱللَّهُ ٱلۡحُسۡنَىٰۚ﴾. وسورةُ التوبة تمدح السابقين الأوّلين بالروح نفسها (التوبة ١٠٠).",
+        plain: "Giving when Islam was weak and its future uncertain is weighed more heavily than giving after victory. Abu Sa'id narrates that the Prophet ﷺ said: do not abuse my Companions — if one of you spent gold like Mount Uhud, it would not reach a handful of theirs, nor half of it (al-Bukhari 3673). And yet the verse closes the door on contempt: to each Allah has promised the best. At-Tawbah praises the first forerunners in the same spirit (9:100).",
+        plainAr: "العطاءُ حين كان الإسلامُ ضعيفًا ومستقبلُه مجهولًا يُوزن أثقلَ من العطاء بعد النصر. وروى أبو سعيد أنّ النبيّ ﷺ قال: لا تسبّوا أصحابي، فلو أنفق أحدُكم مثلَ جبل أُحدٍ ذهبًا ما بلغ مُدَّ أحدهم ولا نصفَه (البخاري ٣٦٧٣). ومع ذلك تُغلق الآيةُ بابَ الاحتقار: لكلٍّ منهم وعدٌ بالحسنى. وسورةُ التوبة تمدح السابقين الأوّلين بالروح نفسها (التوبة ١٠٠).",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:7)",
+            ar: "ءَامِنُواْ بِٱللَّهِ وَرَسُولِهِۦ وَأَنفِقُواْ مِمَّا جَعَلَكُم مُّسۡتَخۡلَفِينَ فِيهِۖ فَٱلَّذِينَ ءَامَنُواْ مِنكُمۡ وَأَنفَقُواْ لَهُمۡ أَجۡرٞ كَبِيرٞ",
+            en: "Believe in Allah and His Messenger and spend out of that in which He has made you successors. For those who have believed among you and spent, there will be a great reward.",
+            how: "Three verses before: spend from what He has made you trustees of.",
+            howAr: "وقبلها بثلاث آيات: ﴿وَأَنفِقُواْ مِمَّا جَعَلَكُم مُّسۡتَخۡلَفِينَ فِيهِۖ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:100)",
+            ar: "وَٱلسَّٰبِقُونَ ٱلۡأَوَّلُونَ مِنَ ٱلۡمُهَٰجِرِينَ وَٱلۡأَنصَارِ وَٱلَّذِينَ ٱتَّبَعُوهُم بِإِحۡسَٰنٖ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُواْ عَنۡهُ وَأَعَدَّ لَهُمۡ جَنَّٰتٖ تَجۡرِي تَحۡتَهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدٗاۚ ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ",
+            en: "And the first forerunners [in the faith] among the Muhajireen and the Ansar and those who followed them with good conduct - Allah is pleased with them and they are pleased with Him, and He has prepared for them gardens beneath which rivers flow, wherein they will abide forever. That is the great attainment.",
+            how: "The first forerunners in At-Tawbah: Allah is pleased with them, and they with Him.",
+            howAr: "والسابقون الأوّلون في سورة التوبة: ﴿وَٱلسَّٰبِقُونَ ٱلۡأَوَّلُونَ مِنَ ٱلۡمُهَٰجِرِينَ وَٱلۡأَنصَارِ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:10), read with 57:7 and 9:100; Sahih al-Bukhari 3673 (Abu Sa'id al-Khudri)",
+        refAr: "سورة الحديد، الآية ١٠، مع الآية ٧ وسورة التوبة ١٠٠؛ صحيح البخاري ٣٦٧٣ عن أبي سعيد الخدريّ",
+        strength: "hadith"
+      },
+      {
+        n: 28,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَءَامِنُواْ بِرَسُولِهِۦ يُؤۡتِكُمۡ كِفۡلَيۡنِ مِن رَّحۡمَتِهِۦ وَيَجۡعَل لَّكُمۡ نُورٗا تَمۡشُونَ بِهِۦ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ غَفُورٞ رَّحِيمٞ",
+        why: "Believers, be mindful of Allah and believe in His Messenger; He will give you a double share of His mercy, make for you a light to walk by, and forgive you. Allah is Forgiving, Merciful.\n\nThree gifts are promised for mindfulness and faith: a double share of mercy, a light to walk by, and forgiveness.\n\nThe light echoes the scene earlier in the surah, where the believers' light runs ahead of them on the Day (57:12).",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَءَامِنُواْ بِرَسُولِهِۦ يُؤۡتِكُمۡ كِفۡلَيۡنِ مِن رَّحۡمَتِهِۦ وَيَجۡعَل لَّكُمۡ نُورٗا تَمۡشُونَ بِهِۦ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ غَفُورٞ رَّحِيمٞ﴾.\n\nثلاثُ عطايا تُوعد على التقوى والإيمان: نصيبان من الرحمة، ونورٌ يُمشى به، ومغفرة.\n\nوالنورُ يذكّر بمشهدٍ قبلُ في السورة، حيث يسعى نورُ المؤمنين أمامهم يومَ القيامة (الحديد ١٢).",
+        plain: "Three gifts are promised for mindfulness and faith: a double share of mercy, a light to walk by, and forgiveness. The light echoes the scene earlier in the surah, where the believers' light runs ahead of them on the Day (57:12).",
+        plainAr: "ثلاثُ عطايا تُوعد على التقوى والإيمان: نصيبان من الرحمة، ونورٌ يُمشى به، ومغفرة. والنورُ يذكّر بمشهدٍ قبلُ في السورة، حيث يسعى نورُ المؤمنين أمامهم يومَ القيامة (الحديد ١٢).",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:12)",
+            ar: "يَوۡمَ تَرَى ٱلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِ يَسۡعَىٰ نُورُهُم بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَٰنِهِمۖ بُشۡرَىٰكُمُ ٱلۡيَوۡمَ جَنَّٰتٞ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَاۚ ذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ",
+            en: "On the Day you see the believing men and believing women, their light proceeding before them and on their right, [it will be said], \"Your good tidings today are [of] gardens beneath which rivers flow, wherein you will abide eternally.\" That is what is the great attainment.",
+            how: "The light earlier in the surah: their light running ahead of them and on their right.",
+            howAr: "والنورُ قبلُ في السورة: ﴿يَسۡعَىٰ نُورُهُم بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَٰنِهِمۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:28), read with 57:12",
+        refAr: "سورة الحديد، الآية ٢٨، مع الآية ١٢",
         strength: "quran"
       }
     ]
@@ -17959,6 +18128,13 @@ const TADABBUR = {
             en: "He is Allah, other than whom there is no deity, the Sovereign, the Pure, the Perfection, the Bestower of Faith, the Overseer, the Exalted in Might, the Compeller, the Superior. Exalted is Allah above whatever they associate with Him.",
             how: "The verse after: the King, the Most Holy, the Source of Peace, the Giver of Safety, the Watchful Guardian.",
             howAr: "والآيةُ التي بعدها: ﴿ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:18)",
+            ar: "عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+            en: "Knower of the unseen and the witnessed, the Exalted in Might, the Wise.",
+            how: "The same name in At-Taghabun: Knower of the unseen and the seen, the Almighty, the Wise.",
+            howAr: "والاسمُ نفسُه في سورة التغابن: ﴿عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾."
           }
         ],
         ref: "Surah Al-Hashr (59:22), read with 59:21 and 59:24; the ninety-nine names: Sahih al-Bukhari 7392, from Abu Hurayrah",
@@ -18985,6 +19161,13 @@ const TADABBUR = {
             en: "It is He who created you, and among you is the disbeliever, and among you is the believer. And Allah, of what you do, is Seeing.",
             how: "The verse after: He created you, and some of you disbelieve and some believe.",
             howAr: "والآيةُ التي بعدها: ﴿هُوَ ٱلَّذِي خَلَقَكُمۡ فَمِنكُمۡ كَافِرٞ وَمِنكُم مُّؤۡمِنٞۚ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:18)",
+            ar: "عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+            en: "Knower of the unseen and the witnessed, the Exalted in Might, the Wise.",
+            how: "How the surah ends: Knower of the unseen and the seen, the Almighty, the Wise.",
+            howAr: "وخاتمةُ السورة: ﴿عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾."
           }
         ],
         ref: "Surah At-Taghabun (64:1), read with 64:2",
@@ -19037,6 +19220,53 @@ const TADABBUR = {
         ref: "Surah At-Taghabun (64:9), with Ibn Kathir's tafsir (from Ibn Abbas); read with 3:185",
         refAr: "سورة التغابن، الآية ٩، مع تفسير ابن كثير عن ابن عبّاس؛ ومع سورة آل عمران ١٨٥",
         strength: "tafsir"
+      },
+      {
+        n: 13,
+        ar: "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ",
+        why: "Allah — there is no god but Him. So in Allah let the believers put their trust.\n\nThe verse draws the conclusion straight from belief in One God: if there is no god but Him, then there is no one else to rely on.\n\nAt-Talaq gives the promise that goes with it: whoever puts his trust in Allah, He is enough for him (65:3).",
+        whyAr: "﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ﴾.\n\nتستخرج الآيةُ النتيجةَ مباشرةً من التوحيد: ما دام لا معبودَ بحقٍّ سواه، فلا أحدَ سواه يُعتمد عليه.\n\nوسورةُ الطلاق تذكر الوعدَ الذي يرافق ذلك: ﴿وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ﴾.",
+        plain: "The verse draws the conclusion straight from belief in One God: if there is no god but Him, then there is no one else to rely on. At-Talaq gives the promise that goes with it: whoever puts his trust in Allah, He is enough for him (65:3).",
+        plainAr: "تستخرج الآيةُ النتيجةَ مباشرةً من التوحيد: ما دام لا معبودَ بحقٍّ سواه، فلا أحدَ سواه يُعتمد عليه. وسورةُ الطلاق تذكر الوعدَ الذي يرافق ذلك (الطلاق ٣): من اعتمد على الله كفاه.",
+        links: [
+          {
+            ref: "Surah At-Talaq (65:3)",
+            ar: "وَيَرۡزُقۡهُ مِنۡ حَيۡثُ لَا يَحۡتَسِبُۚ وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمۡرِهِۦۚ قَدۡ جَعَلَ ٱللَّهُ لِكُلِّ شَيۡءٖ قَدۡرٗا",
+            en: "And will provide for him from where he does not expect. And whoever relies upon Allah - then He is sufficient for him. Indeed, Allah will accomplish His purpose. Allah has already set for everything a [decreed] extent.",
+            how: "The promise in At-Talaq: whoever puts his trust in Allah, He is enough for him.",
+            howAr: "والوعدُ في سورة الطلاق: ﴿وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ﴾."
+          }
+        ],
+        ref: "Surah At-Taghabun (64:13), read with 65:3",
+        refAr: "سورة التغابن، الآية ١٣، مع سورة الطلاق ٣",
+        strength: "quran"
+      },
+      {
+        n: 18,
+        ar: "عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+        why: "Knower of the unseen and the seen, the Almighty, the Wise.\n\nThe surah closes with three names. It began with all creation glorifying Him (64:1), and it ends with His knowledge of all that is hidden and all that is seen.\n\nAl-Hashr names Him with the same words: He is Allah, there is no god but Him, Knower of the unseen and the seen (59:22).",
+        whyAr: "﴿عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾.\n\nتُختم السورةُ بثلاثة أسماء. بدأت بتسبيح الخلق كلّه له (التغابن ١)، وتنتهي بعلمه بكلّ ما خفي وكلّ ما ظهر.\n\nوسورةُ الحشر تذكره بالكلمات نفسها: ﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ﴾.",
+        plain: "The surah closes with three names. It began with all creation glorifying Him (64:1), and it ends with His knowledge of all that is hidden and all that is seen. Al-Hashr names Him with the same words: He is Allah, there is no god but Him, Knower of the unseen and the seen (59:22).",
+        plainAr: "تُختم السورةُ بثلاثة أسماء. بدأت بتسبيح الخلق كلّه له (التغابن ١)، وتنتهي بعلمه بكلّ ما خفي وكلّ ما ظهر. وسورةُ الحشر تذكره بالكلمات نفسها (الحشر ٢٢).",
+        links: [
+          {
+            ref: "Surah At-Taghabun (64:1)",
+            ar: "يُسَبِّحُ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ لَهُ ٱلۡمُلۡكُ وَلَهُ ٱلۡحَمۡدُۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ",
+            en: "Whatever is in the heavens and whatever is on the earth is exalting Allah. To Him belongs dominion, and to Him belongs [all] praise, and He is over all things competent.",
+            how: "How the surah began: everything in the heavens and on the earth glorifies Allah.",
+            howAr: "وبدايةُ السورة: ﴿يُسَبِّحُ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ﴾."
+          },
+          {
+            ref: "Surah Al-Hashr (59:22)",
+            ar: "هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ",
+            en: "He is Allah, other than whom there is no deity, Knower of the unseen and the witnessed. He is the Entirely Merciful, the Especially Merciful.",
+            how: "The same words in Al-Hashr: He is Allah, there is no god but Him, Knower of the unseen and the seen.",
+            howAr: "والكلماتُ نفسُها في سورة الحشر: ﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ﴾."
+          }
+        ],
+        ref: "Surah At-Taghabun (64:18), read with 64:1 and 59:22",
+        refAr: "سورة التغابن، الآية ١٨، مع الآية ١ وسورة الحشر ٢٢",
+        strength: "quran"
       }
     ]
   },
@@ -19097,6 +19327,13 @@ const TADABBUR = {
             en: "Who have been patient and upon their Lord rely.",
             how: "Al-'Ankabut names the people of reliance: those who were patient, and rely on their Lord.",
             howAr: "وسورةُ العنكبوت تسمّي أهلَ التوكّل: ﴿ٱلَّذِينَ صَبَرُواْ وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:13)",
+            ar: "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ",
+            en: "Allah - there is no deity except Him. And upon Allah let the believers rely.",
+            how: "The same trust in At-Taghabun: in Allah let the believers put their trust.",
+            howAr: "والتوكّلُ نفسُه في سورة التغابن: ﴿وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ﴾."
           }
         ],
         ref: "Surah At-Talaq (65:2-3)",

@@ -8635,6 +8635,13 @@ the home count 578 → 666, runs counted in full):**
     softened after hardness, like dead earth revived). Return links added
     in 66:8, 57:16, 30:50, 57:11, 4:69, 2:249). Home 1210. The banned-word
     grep caught 'فلمّا' in a whyAr whose plainAr already said 'فحين'.
+80. 57:14 (pointed at) and 57:15, 57:3, 57:7, 57:10, 57:28, 64:13, 64:18
+    (Monday fill 29 December 2026, night; Muslim 2713.01 (edition 6889,
+    book 48: Abu Salih from Abu Hurairah, the bedtime du'a explaining the
+    First, Last, Manifest and Hidden — cited by book, quoted in «»),
+    al-Bukhari 3673 (Abu Sa'id: Uhud in gold would not reach their
+    handful); Ibn Kathir on 'trustees' (57:7). Return links added in 57:4,
+    57:11, 9:100, 57:12, 65:3, 64:1, 59:22). Home 1218.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
