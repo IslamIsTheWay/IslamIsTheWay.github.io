@@ -727,6 +727,13 @@ const TADABBUR = {
             en: "Whoever comes [on the Day of Judgement] with a good deed will have ten times the like thereof [to his credit], and whoever comes with an evil deed will not be recompensed except the like thereof; and they will not be wronged.",
             how: "Al-Baqarah gives the upper reach of the multiplying; Al-An'am gives the floor of it, for every good deed: whoever comes with a good deed will have ten like it.",
             howAr: "البقرةُ تذكر أعلى المضاعفة، والأنعامُ تذكر أدناها لكلّ حسنة: ﴿مَن جَآءَ بِٱلۡحَسَنَةِ فَلَهُۥ عَشۡرُ أَمۡثَالِهَاۖ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:262)",
+            ar: "ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُمۡ فِي سَبِيلِ ٱللَّهِ ثُمَّ لَا يُتۡبِعُونَ مَآ أَنفَقُواْ مَنّٗا وَلَآ أَذٗى لَّهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+            en: "Those who spend their wealth in the way of Allah and then do not follow up what they have spent with reminders [of it] or [other] injury will have their reward with their Lord, and there will be no fear concerning them, nor will they grieve.",
+            how: "The verse after: those who do not follow what they spent with reminders of favour or hurt.",
+            howAr: "والآيةُ التي بعدها: ﴿ثُمَّ لَا يُتۡبِعُونَ مَآ أَنفَقُواْ مَنّٗا وَلَآ أَذٗى﴾."
           }
         ],
         ref: "Surah Al-Baqarah (2:261) · The sheep: at-Tirmidhi 2470 — outside the two Sahihs, authenticated by al-Albani",
@@ -1519,7 +1526,21 @@ const TADABBUR = {
           en: "“Indeed, [O Muhammad], you do not guide whom you like, but Allah guides whom He wills. And He is most knowing of the [rightly] guided.”",
           how: "The same relief, said to the Prophet ﷺ about the person he most wanted guided. There it is “you do not guide whom you love”; here it is “their guidance is not upon you”, and the verse goes on to detach your giving from their response. One removes the burden, the other removes the lever.",
           howAr: "التخفيفُ نفسه، قيل للنبيّ ﷺ في أحبّ من كان يودّ هدايته. فهناك ﴿إِنَّكَ لَا تَهۡدِي مَنۡ أَحۡبَبۡتَ﴾، وهنا ﴿لَّيۡسَ عَلَيۡكَ هُدَىٰهُمۡ﴾، ثم مضت الآيةُ تفصل بذلك عن جوابهم. فتلك ترفع الحِمل، وهذه تنزع الأداة."
-        }
+        },
+          {
+            ref: "Surah Al-Baqarah (2:271)",
+            ar: "إِن تُبۡدُواْ ٱلصَّدَقَٰتِ فَنِعِمَّا هِيَۖ وَإِن تُخۡفُوهَا وَتُؤۡتُوهَا ٱلۡفُقَرَآءَ فَهُوَ خَيۡرٞ لَّكُمۡۚ وَيُكَفِّرُ عَنكُم مِّن سَيِّـَٔاتِكُمۡۗ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ",
+            en: "If you disclose your charitable expenditures, they are good; but if you conceal them and give them to the poor, it is better for you, and He will remove from you some of your misdeeds [thereby]. And Allah, with what you do, is [fully] Acquainted.",
+            how: "The verse before: if you hide your charity and give it to the poor, that is better for you.",
+            howAr: "والآيةُ التي قبلها: ﴿وَإِن تُخۡفُوهَا وَتُؤۡتُوهَا ٱلۡفُقَرَآءَ فَهُوَ خَيۡرٞ لَّكُمۡۚ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:273)",
+            ar: "لِلۡفُقَرَآءِ ٱلَّذِينَ أُحۡصِرُواْ فِي سَبِيلِ ٱللَّهِ لَا يَسۡتَطِيعُونَ ضَرۡبٗا فِي ٱلۡأَرۡضِ يَحۡسَبُهُمُ ٱلۡجَاهِلُ أَغۡنِيَآءَ مِنَ ٱلتَّعَفُّفِ تَعۡرِفُهُم بِسِيمَٰهُمۡ لَا يَسۡـَٔلُونَ ٱلنَّاسَ إِلۡحَافٗاۗ وَمَا تُنفِقُواْ مِنۡ خَيۡرٖ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌ",
+            en: "[Charity is] for the poor who have been restricted for the cause of Allah, unable to move about in the land. An ignorant [person] would think them self-sufficient because of their restraint, but you will know them by their [characteristic] sign. They do not ask people persistently [or at all]. And whatever you spend of good - indeed, Allah is Knowing of it.",
+            how: "The verse after: the poor who are held back in Allah's way.",
+            howAr: "والآيةُ التي بعدها: ﴿لِلۡفُقَرَآءِ ٱلَّذِينَ أُحۡصِرُواْ فِي سَبِيلِ ٱللَّهِ﴾."
+          }
         ],
         ref: "Surah Al-Baqarah (2:272)",
         strength: "quran"
@@ -2235,6 +2256,13 @@ const TADABBUR = {
             en: "“It is He who sent among the unlettered a messenger from themselves, reciting to them His verses, purifying them, and teaching them the Book and the wisdom.”",
             how: "Al-Baqarah says wisdom is given to whom Allah wills; al-Jumu'ah says how it reached this community — through a man who recited, purified and taught. The giving is Allah's; the route was a teacher.",
             howAr: "قالت البقرةُ إنّ الحكمة تُؤتى من يشاء الله، وقالت الجمعةُ كيف بلغت هذه الأمّة: برجلٍ يتلو ويزكّي ويعلّم. فالإيتاءُ من الله، والطريقُ معلّم."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:268)",
+            ar: "ٱلشَّيۡطَٰنُ يَعِدُكُمُ ٱلۡفَقۡرَ وَيَأۡمُرُكُم بِٱلۡفَحۡشَآءِۖ وَٱللَّهُ يَعِدُكُم مَّغۡفِرَةٗ مِّنۡهُ وَفَضۡلٗاۗ وَٱللَّهُ وَٰسِعٌ عَلِيمٞ",
+            en: "Satan threatens you with poverty and orders you to immorality, while Allah promises you forgiveness from Him and bounty. And Allah is all-Encompassing and Knowing.",
+            how: "The verse before: Satan promises you poverty, while Allah promises forgiveness and bounty.",
+            howAr: "والآيةُ التي قبلها: ﴿ٱلشَّيۡطَٰنُ يَعِدُكُمُ ٱلۡفَقۡرَ وَيَأۡمُرُكُم بِٱلۡفَحۡشَآءِۖ وَٱللَّهُ يَعِدُكُم مَّغۡفِرَةٗ مِّنۡهُ وَفَضۡلٗاۗ﴾."
           }
         ]
       },
@@ -3971,6 +3999,250 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Baqarah (2:248), read with 2:247 and 2:249",
         refAr: "سورة البقرة، الآية ٢٤٨، مع الآيتين ٢٤٧ و٢٤٩",
+        strength: "quran"
+      },
+      {
+        n: 262,
+        ar: "ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُمۡ فِي سَبِيلِ ٱللَّهِ ثُمَّ لَا يُتۡبِعُونَ مَآ أَنفَقُواْ مَنّٗا وَلَآ أَذٗى لَّهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+        why: "Those who spend their wealth in Allah's way, then do not follow what they spent with reminders of their favour or with hurt — their reward is with their Lord; no fear will be on them, nor will they grieve.\n\nThe verse before gave the parable of the grain that grows seven ears (2:261). This verse adds a condition: the giving must not be followed by reminding the receiver of it, or hurting him.\n\nAbu Dharr narrates that the Prophet ﷺ named three whom Allah will not speak to, look at or purify on the Day of Resurrection, and one of them is the one who reminds others of what he gave (Muslim, Book of Faith).",
+        whyAr: "﴿ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُمۡ فِي سَبِيلِ ٱللَّهِ ثُمَّ لَا يُتۡبِعُونَ مَآ أَنفَقُواْ مَنّٗا وَلَآ أَذٗى لَّهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ﴾.\n\nضربت الآيةُ قبلها مثلَ الحبّة التي تُنبت سبعَ سنابل (البقرة ٢٦١). وهذه تضيف شرطًا: ألّا يُتبَع العطاءُ بتذكير الآخذ به، ولا بإيذائه.\n\nوروى أبو ذرّ أنّ النبيّ ﷺ ذكر ثلاثةً يُحرمون يومَ الحساب من أن يكلّمهم ربُّهم أو ينظر إليهم أو يطهّرهم، ومنهم المنّان الذي يذكّر الناسَ بما أعطاهم (صحيح مسلم، كتاب الإيمان).",
+        plain: "The verse before gave the parable of the grain that grows seven ears (2:261). This verse adds a condition: the giving must not be followed by reminding the receiver of it, or hurting him. Abu Dharr narrates that the Prophet ﷺ named three whom Allah will not speak to, look at or purify on the Day of Resurrection, and one of them is the one who reminds others of what he gave (Muslim, Book of Faith).",
+        plainAr: "ضربت الآيةُ قبلها مثلَ الحبّة التي تُنبت سبعَ سنابل (البقرة ٢٦١). وهذه تضيف شرطًا: ألّا يُتبَع العطاءُ بتذكير الآخذ به، ولا بإيذائه. وروى أبو ذرّ أنّ النبيّ ﷺ ذكر ثلاثةً يُحرمون يومَ الحساب من أن يكلّمهم ربُّهم أو ينظر إليهم أو يطهّرهم، ومنهم المنّان الذي يذكّر الناسَ بما أعطاهم (صحيح مسلم، كتاب الإيمان).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:261)",
+            ar: "مَّثَلُ ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُمۡ فِي سَبِيلِ ٱللَّهِ كَمَثَلِ حَبَّةٍ أَنۢبَتَتۡ سَبۡعَ سَنَابِلَ فِي كُلِّ سُنۢبُلَةٖ مِّاْئَةُ حَبَّةٖۗ وَٱللَّهُ يُضَٰعِفُ لِمَن يَشَآءُۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ",
+            en: "The example of those who spend their wealth in the way of Allah is like a seed [of grain] which grows seven spikes; in each spike is a hundred grains. And Allah multiplies [His reward] for whom He wills. And Allah is all-Encompassing and Knowing.",
+            how: "The verse before: like a grain that grows seven ears, in every ear a hundred grains.",
+            howAr: "والآيةُ التي قبلها: ﴿كَمَثَلِ حَبَّةٍ أَنۢبَتَتۡ سَبۡعَ سَنَابِلَ فِي كُلِّ سُنۢبُلَةٖ مِّاْئَةُ حَبَّةٖۗ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:263)",
+            ar: "۞ قَوۡلٞ مَّعۡرُوفٞ وَمَغۡفِرَةٌ خَيۡرٞ مِّن صَدَقَةٖ يَتۡبَعُهَآ أَذٗىۗ وَٱللَّهُ غَنِيٌّ حَلِيمٞ",
+            en: "Kind speech and forgiveness are better than charity followed by injury. And Allah is Free of need and Forbearing.",
+            how: "The verse after: a kind word and forgiveness are better than charity followed by hurt.",
+            howAr: "والآيةُ التي بعدها: ﴿قَوۡلٞ مَّعۡرُوفٞ وَمَغۡفِرَةٌ خَيۡرٞ مِّن صَدَقَةٖ يَتۡبَعُهَآ أَذٗىۗ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:264)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُبۡطِلُواْ صَدَقَٰتِكُم بِٱلۡمَنِّ وَٱلۡأَذَىٰ كَٱلَّذِي يُنفِقُ مَالَهُۥ رِئَآءَ ٱلنَّاسِ وَلَا يُؤۡمِنُ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۖ فَمَثَلُهُۥ كَمَثَلِ صَفۡوَانٍ عَلَيۡهِ تُرَابٞ فَأَصَابَهُۥ وَابِلٞ فَتَرَكَهُۥ صَلۡدٗاۖ لَّا يَقۡدِرُونَ عَلَىٰ شَيۡءٖ مِّمَّا كَسَبُواْۗ وَٱللَّهُ لَا يَهۡدِي ٱلۡقَوۡمَ ٱلۡكَٰفِرِينَ",
+            en: "O you who have believed, do not invalidate your charities with reminders or injury as does one who spends his wealth [only] to be seen by the people and does not believe in Allah and the Last Day. His example is like that of a [large] smooth stone upon which is dust and is hit by a downpour that leaves it bare. They are unable [to keep] anything of what they have earned. And Allah does not guide the disbelieving people.",
+            how: "Two verses after: do not cancel your charity with reminders of favour and hurt.",
+            howAr: "وبعدها بآيتين: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُبۡطِلُواْ صَدَقَٰتِكُم بِٱلۡمَنِّ وَٱلۡأَذَىٰ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:274)",
+            ar: "ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُم بِٱلَّيۡلِ وَٱلنَّهَارِ سِرّٗا وَعَلَانِيَةٗ فَلَهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+            en: "Those who spend their wealth [in Allah 's way] by night and by day, secretly and publicly - they will have their reward with their Lord. And no fear will there be concerning them, nor will they grieve.",
+            how: "The same promise at the end of the passage, for those who spend by night and by day.",
+            howAr: "والوعدُ نفسُه في آخر المقطع، لمن ينفق ليلًا ونهارًا: ﴿ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُم بِٱلَّيۡلِ وَٱلنَّهَارِ سِرّٗا وَعَلَانِيَةٗ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:262), read with 2:261 and 2:263-264; Sahih Muslim, Book of Faith (Abu Dharr)",
+        refAr: "سورة البقرة، الآية ٢٦٢، مع الآية ٢٦١ والآيتين ٢٦٣ و٢٦٤؛ صحيح مسلم، كتاب الإيمان، عن أبي ذرّ",
+        strength: "hadith"
+      },
+      {
+        n: 263,
+        ar: "۞ قَوۡلٞ مَّعۡرُوفٞ وَمَغۡفِرَةٌ خَيۡرٞ مِّن صَدَقَةٖ يَتۡبَعُهَآ أَذٗىۗ وَٱللَّهُ غَنِيٌّ حَلِيمٞ",
+        why: "A kind word and forgiveness are better than charity followed by hurt; and Allah is Self-Sufficient, Forbearing.\n\nIf you cannot give, or must refuse, a kind word and overlooking the asker's insistence are better than a gift that comes with humiliation.\n\nThe verse ends with two names: Self-Sufficient — Allah does not need the gift; Forbearing — He does not hasten to punish the one who spoils it. The next verse warns: do not cancel your charity with reminders and hurt (2:264).",
+        whyAr: "﴿۞ قَوۡلٞ مَّعۡرُوفٞ وَمَغۡفِرَةٌ خَيۡرٞ مِّن صَدَقَةٖ يَتۡبَعُهَآ أَذٗىۗ وَٱللَّهُ غَنِيٌّ حَلِيمٞ﴾.\n\nإن لم تستطع العطاء، أو اضطُررت إلى الرفض، فكلمةٌ طيّبة وتجاوزٌ عن إلحاح السائل خيرٌ من عطيّةٍ معها إذلال.\n\nوتُختم الآيةُ باسمين: الغنيّ، فاللهُ لا يحتاج إلى العطيّة، والحليم، فلا يعجل بعقوبة من يُفسدها. والآيةُ التالية تحذّر: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُبۡطِلُواْ صَدَقَٰتِكُم بِٱلۡمَنِّ وَٱلۡأَذَىٰ﴾.",
+        plain: "If you cannot give, or must refuse, a kind word and overlooking the asker's insistence are better than a gift that comes with humiliation. The verse ends with two names: Self-Sufficient — Allah does not need the gift; Forbearing — He does not hasten to punish the one who spoils it. The next verse warns: do not cancel your charity with reminders and hurt (2:264).",
+        plainAr: "إن لم تستطع العطاء، أو اضطُررت إلى الرفض، فكلمةٌ طيّبة وتجاوزٌ عن إلحاح السائل خيرٌ من عطيّةٍ معها إذلال. وتُختم الآيةُ باسمين: الغنيّ، فاللهُ لا يحتاج إلى العطيّة، والحليم، فلا يعجل بعقوبة من يُفسدها. والآيةُ التالية تحذّر من إبطال الصدقة بالمنّ والأذى (البقرة ٢٦٤).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:262)",
+            ar: "ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُمۡ فِي سَبِيلِ ٱللَّهِ ثُمَّ لَا يُتۡبِعُونَ مَآ أَنفَقُواْ مَنّٗا وَلَآ أَذٗى لَّهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+            en: "Those who spend their wealth in the way of Allah and then do not follow up what they have spent with reminders [of it] or [other] injury will have their reward with their Lord, and there will be no fear concerning them, nor will they grieve.",
+            how: "The verse before: those who do not follow what they spent with reminders of favour or hurt.",
+            howAr: "والآيةُ التي قبلها: ﴿ثُمَّ لَا يُتۡبِعُونَ مَآ أَنفَقُواْ مَنّٗا وَلَآ أَذٗى﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:264)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُبۡطِلُواْ صَدَقَٰتِكُم بِٱلۡمَنِّ وَٱلۡأَذَىٰ كَٱلَّذِي يُنفِقُ مَالَهُۥ رِئَآءَ ٱلنَّاسِ وَلَا يُؤۡمِنُ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۖ فَمَثَلُهُۥ كَمَثَلِ صَفۡوَانٍ عَلَيۡهِ تُرَابٞ فَأَصَابَهُۥ وَابِلٞ فَتَرَكَهُۥ صَلۡدٗاۖ لَّا يَقۡدِرُونَ عَلَىٰ شَيۡءٖ مِّمَّا كَسَبُواْۗ وَٱللَّهُ لَا يَهۡدِي ٱلۡقَوۡمَ ٱلۡكَٰفِرِينَ",
+            en: "O you who have believed, do not invalidate your charities with reminders or injury as does one who spends his wealth [only] to be seen by the people and does not believe in Allah and the Last Day. His example is like that of a [large] smooth stone upon which is dust and is hit by a downpour that leaves it bare. They are unable [to keep] anything of what they have earned. And Allah does not guide the disbelieving people.",
+            how: "The verse after: do not cancel your charity with reminders of favour and hurt.",
+            howAr: "والآيةُ التي بعدها: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُبۡطِلُواْ صَدَقَٰتِكُم بِٱلۡمَنِّ وَٱلۡأَذَىٰ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:263), read with 2:262 and 2:264",
+        refAr: "سورة البقرة، الآية ٢٦٣، مع الآيتين ٢٦٢ و٢٦٤",
+        strength: "quran"
+      },
+      {
+        n: 264,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُبۡطِلُواْ صَدَقَٰتِكُم بِٱلۡمَنِّ وَٱلۡأَذَىٰ كَٱلَّذِي يُنفِقُ مَالَهُۥ رِئَآءَ ٱلنَّاسِ وَلَا يُؤۡمِنُ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۖ فَمَثَلُهُۥ كَمَثَلِ صَفۡوَانٍ عَلَيۡهِ تُرَابٞ فَأَصَابَهُۥ وَابِلٞ فَتَرَكَهُۥ صَلۡدٗاۖ لَّا يَقۡدِرُونَ عَلَىٰ شَيۡءٖ مِّمَّا كَسَبُواْۗ وَٱللَّهُ لَا يَهۡدِي ٱلۡقَوۡمَ ٱلۡكَٰفِرِينَ",
+        why: "Believers, do not cancel your charity with reminders of favour and hurt, like one who spends his wealth to be seen by people and does not believe in Allah and the Last Day. His likeness is a smooth rock with soil on it; a heavy rain falls and leaves it bare. They have no power over anything they earned; and Allah does not guide the disbelieving people.\n\nThe picture is exact: a thin layer of soil on a smooth rock looks fertile, until the rain washes it off and nothing is left to grow. So is charity given with reminders, hurt, or for show.\n\nThe verses before set the rule (2:262-263); the verse after gives the opposite parable: a garden on high ground that gives double its fruit (2:265).",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُبۡطِلُواْ صَدَقَٰتِكُم بِٱلۡمَنِّ وَٱلۡأَذَىٰ كَٱلَّذِي يُنفِقُ مَالَهُۥ رِئَآءَ ٱلنَّاسِ وَلَا يُؤۡمِنُ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۖ فَمَثَلُهُۥ كَمَثَلِ صَفۡوَانٍ عَلَيۡهِ تُرَابٞ فَأَصَابَهُۥ وَابِلٞ فَتَرَكَهُۥ صَلۡدٗاۖ لَّا يَقۡدِرُونَ عَلَىٰ شَيۡءٖ مِّمَّا كَسَبُواْۗ وَٱللَّهُ لَا يَهۡدِي ٱلۡقَوۡمَ ٱلۡكَٰفِرِينَ﴾.\n\nالصورةُ دقيقة: طبقةٌ رقيقة من التراب على صخرةٍ ملساء تبدو صالحةً للزرع، حتى يجرفها المطر فلا يبقى شيءٌ يُنبت. وكذلك الصدقةُ التي يرافقها المنّ أو الأذى أو الرياء.\n\nوالآيتان قبلها وضعتا القاعدة (البقرة ٢٦٢-٢٦٣)، والآيةُ بعدها تضرب المثلَ المقابل: بستانٌ على مرتفعٍ يؤتي ثمرَه مضاعفًا (البقرة ٢٦٥).",
+        plain: "The picture is exact: a thin layer of soil on a smooth rock looks fertile, until the rain washes it off and nothing is left to grow. So is charity given with reminders, hurt, or for show. The verses before set the rule (2:262-263); the verse after gives the opposite parable: a garden on high ground that gives double its fruit (2:265).",
+        plainAr: "الصورةُ دقيقة: طبقةٌ رقيقة من التراب على صخرةٍ ملساء تبدو صالحةً للزرع، حتى يجرفها المطر فلا يبقى شيءٌ يُنبت. وكذلك الصدقةُ التي يرافقها المنّ أو الأذى أو الرياء. والآيتان قبلها وضعتا القاعدة (البقرة ٢٦٢-٢٦٣)، والآيةُ بعدها تضرب المثلَ المقابل: بستانٌ على مرتفعٍ يؤتي ثمرَه مضاعفًا (البقرة ٢٦٥).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:262)",
+            ar: "ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُمۡ فِي سَبِيلِ ٱللَّهِ ثُمَّ لَا يُتۡبِعُونَ مَآ أَنفَقُواْ مَنّٗا وَلَآ أَذٗى لَّهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+            en: "Those who spend their wealth in the way of Allah and then do not follow up what they have spent with reminders [of it] or [other] injury will have their reward with their Lord, and there will be no fear concerning them, nor will they grieve.",
+            how: "Two verses before: those who do not follow what they spent with reminders of favour or hurt.",
+            howAr: "وقبلها بآيتين: ﴿ثُمَّ لَا يُتۡبِعُونَ مَآ أَنفَقُواْ مَنّٗا وَلَآ أَذٗى﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:263)",
+            ar: "۞ قَوۡلٞ مَّعۡرُوفٞ وَمَغۡفِرَةٌ خَيۡرٞ مِّن صَدَقَةٖ يَتۡبَعُهَآ أَذٗىۗ وَٱللَّهُ غَنِيٌّ حَلِيمٞ",
+            en: "Kind speech and forgiveness are better than charity followed by injury. And Allah is Free of need and Forbearing.",
+            how: "The verse before: a kind word and forgiveness are better than charity followed by hurt.",
+            howAr: "والآيةُ التي قبلها: ﴿قَوۡلٞ مَّعۡرُوفٞ وَمَغۡفِرَةٌ خَيۡرٞ مِّن صَدَقَةٖ يَتۡبَعُهَآ أَذٗىۗ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:265)",
+            ar: "وَمَثَلُ ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُمُ ٱبۡتِغَآءَ مَرۡضَاتِ ٱللَّهِ وَتَثۡبِيتٗا مِّنۡ أَنفُسِهِمۡ كَمَثَلِ جَنَّةِۭ بِرَبۡوَةٍ أَصَابَهَا وَابِلٞ فَـَٔاتَتۡ أُكُلَهَا ضِعۡفَيۡنِ فَإِن لَّمۡ يُصِبۡهَا وَابِلٞ فَطَلّٞۗ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٌ",
+            en: "And the example of those who spend their wealth seeking means to the approval of Allah and assuring [reward for] themselves is like a garden on high ground which is hit by a downpour - so it yields its fruits in double. And [even] if it is not hit by a downpour, then a drizzle [is sufficient]. And Allah, of what you do, is Seeing.",
+            how: "The opposite parable: a garden on high ground, which gives double its fruit.",
+            howAr: "والمثلُ المقابل: ﴿كَمَثَلِ جَنَّةِۭ بِرَبۡوَةٍ أَصَابَهَا وَابِلٞ فَـَٔاتَتۡ أُكُلَهَا ضِعۡفَيۡنِ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:264), read with 2:262-263 and 2:265",
+        refAr: "سورة البقرة، الآية ٢٦٤، مع الآيتين ٢٦٢ و٢٦٣ والآية ٢٦٥",
+        strength: "quran"
+      },
+      {
+        n: 267,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ أَنفِقُواْ مِن طَيِّبَٰتِ مَا كَسَبۡتُمۡ وَمِمَّآ أَخۡرَجۡنَا لَكُم مِّنَ ٱلۡأَرۡضِۖ وَلَا تَيَمَّمُواْ ٱلۡخَبِيثَ مِنۡهُ تُنفِقُونَ وَلَسۡتُم بِـَٔاخِذِيهِ إِلَّآ أَن تُغۡمِضُواْ فِيهِۚ وَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ غَنِيٌّ حَمِيدٌ",
+        why: "Believers, spend from the good things you have earned and from what We brought out of the earth for you; and do not aim for the bad part of it to give away, when you yourselves would not take it except with your eyes half closed. And know that Allah is Self-Sufficient, Praiseworthy.\n\nThe test is simple: would you accept this yourself? If you would only take it with your eyes half shut, it is not fit to give in Allah's name.\n\nAl Imran sets the higher bar: you will not attain righteousness until you spend from what you love (3:92). And the next verse names who argues against giving: Satan promises you poverty (2:268).",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ أَنفِقُواْ مِن طَيِّبَٰتِ مَا كَسَبۡتُمۡ وَمِمَّآ أَخۡرَجۡنَا لَكُم مِّنَ ٱلۡأَرۡضِۖ وَلَا تَيَمَّمُواْ ٱلۡخَبِيثَ مِنۡهُ تُنفِقُونَ وَلَسۡتُم بِـَٔاخِذِيهِ إِلَّآ أَن تُغۡمِضُواْ فِيهِۚ وَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ غَنِيٌّ حَمِيدٌ﴾.\n\nالاختبارُ بسيط: أتقبل هذا لنفسك؟ فإن كنت لا تأخذه إلا مغمضَ العينين، فليس صالحًا لأن تعطيه باسم الله.\n\nوسورةُ آل عمران تضع المعيارَ الأعلى: ﴿لَن تَنَالُواْ ٱلۡبِرَّ حَتَّىٰ تُنفِقُواْ مِمَّا تُحِبُّونَۚ﴾. والآيةُ التالية تذكر من يجادل ضدّ العطاء: ﴿ٱلشَّيۡطَٰنُ يَعِدُكُمُ ٱلۡفَقۡرَ﴾.",
+        plain: "The test is simple: would you accept this yourself? If you would only take it with your eyes half shut, it is not fit to give in Allah's name. Al Imran sets the higher bar: you will not attain righteousness until you spend from what you love (3:92). And the next verse names who argues against giving: Satan promises you poverty (2:268).",
+        plainAr: "الاختبارُ بسيط: أتقبل هذا لنفسك؟ فإن كنت لا تأخذه إلا مغمضَ العينين، فليس صالحًا لأن تعطيه باسم الله. وسورةُ آل عمران تضع المعيارَ الأعلى (آل عمران ٩٢): لا يُنال البرُّ إلا بالإنفاق ممّا تحبّ. والآيةُ التالية تذكر من يجادل ضدّ العطاء (البقرة ٢٦٨): الشيطانُ يخوّفكم الفقر.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:92)",
+            ar: "لَن تَنَالُواْ ٱلۡبِرَّ حَتَّىٰ تُنفِقُواْ مِمَّا تُحِبُّونَۚ وَمَا تُنفِقُواْ مِن شَيۡءٖ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٞ",
+            en: "Never will you attain the good [reward] until you spend [in the way of Allah] from that which you love. And whatever you spend - indeed, Allah is Knowing of it.",
+            how: "The higher bar in Al Imran: you will not attain righteousness until you spend from what you love.",
+            howAr: "والمعيارُ الأعلى في سورة آل عمران: ﴿لَن تَنَالُواْ ٱلۡبِرَّ حَتَّىٰ تُنفِقُواْ مِمَّا تُحِبُّونَۚ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:268)",
+            ar: "ٱلشَّيۡطَٰنُ يَعِدُكُمُ ٱلۡفَقۡرَ وَيَأۡمُرُكُم بِٱلۡفَحۡشَآءِۖ وَٱللَّهُ يَعِدُكُم مَّغۡفِرَةٗ مِّنۡهُ وَفَضۡلٗاۗ وَٱللَّهُ وَٰسِعٌ عَلِيمٞ",
+            en: "Satan threatens you with poverty and orders you to immorality, while Allah promises you forgiveness from Him and bounty. And Allah is all-Encompassing and Knowing.",
+            how: "The verse after: Satan promises you poverty.",
+            howAr: "والآيةُ التي بعدها: ﴿ٱلشَّيۡطَٰنُ يَعِدُكُمُ ٱلۡفَقۡرَ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:267), read with 2:268 and 3:92",
+        refAr: "سورة البقرة، الآية ٢٦٧، مع الآية ٢٦٨ وسورة آل عمران ٩٢",
+        strength: "quran"
+      },
+      {
+        n: 268,
+        ar: "ٱلشَّيۡطَٰنُ يَعِدُكُمُ ٱلۡفَقۡرَ وَيَأۡمُرُكُم بِٱلۡفَحۡشَآءِۖ وَٱللَّهُ يَعِدُكُم مَّغۡفِرَةٗ مِّنۡهُ وَفَضۡلٗاۗ وَٱللَّهُ وَٰسِعٌ عَلِيمٞ",
+        why: "Satan promises you poverty and commands you to indecency, while Allah promises you forgiveness from Him and bounty; and Allah is All-Encompassing, All-Knowing.\n\nTwo voices speak at the moment of giving. One says: if you give, you will be poor. The other promises forgiveness and more bounty. The verse names who is speaking in each.\n\nThe next verse adds a gift greater than wealth: He gives wisdom to whom He wills, and whoever is given wisdom has been given much good (2:269).",
+        whyAr: "﴿ٱلشَّيۡطَٰنُ يَعِدُكُمُ ٱلۡفَقۡرَ وَيَأۡمُرُكُم بِٱلۡفَحۡشَآءِۖ وَٱللَّهُ يَعِدُكُم مَّغۡفِرَةٗ مِّنۡهُ وَفَضۡلٗاۗ وَٱللَّهُ وَٰسِعٌ عَلِيمٞ﴾.\n\nصوتان يتكلّمان لحظةَ العطاء. أحدُهما يقول: إن أعطيت افتقرت. والآخرُ يعد بالمغفرة وبالمزيد من الفضل. والآيةُ تسمّي المتكلّمَ في كلٍّ منهما.\n\nوالآيةُ التالية تضيف عطيّةً أعظمَ من المال: ﴿يُؤۡتِي ٱلۡحِكۡمَةَ مَن يَشَآءُۚ وَمَن يُؤۡتَ ٱلۡحِكۡمَةَ فَقَدۡ أُوتِيَ خَيۡرٗا كَثِيرٗاۗ﴾.",
+        plain: "Two voices speak at the moment of giving. One says: if you give, you will be poor. The other promises forgiveness and more bounty. The verse names who is speaking in each. The next verse adds a gift greater than wealth: He gives wisdom to whom He wills, and whoever is given wisdom has been given much good (2:269).",
+        plainAr: "صوتان يتكلّمان لحظةَ العطاء. أحدُهما يقول: إن أعطيت افتقرت. والآخرُ يعد بالمغفرة وبالمزيد من الفضل. والآيةُ تسمّي المتكلّمَ في كلٍّ منهما. والآيةُ التالية تضيف عطيّةً أعظمَ من المال (البقرة ٢٦٩): الحكمة، ومن أُعطيها فقد أُعطي خيرًا كثيرًا.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:267)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ أَنفِقُواْ مِن طَيِّبَٰتِ مَا كَسَبۡتُمۡ وَمِمَّآ أَخۡرَجۡنَا لَكُم مِّنَ ٱلۡأَرۡضِۖ وَلَا تَيَمَّمُواْ ٱلۡخَبِيثَ مِنۡهُ تُنفِقُونَ وَلَسۡتُم بِـَٔاخِذِيهِ إِلَّآ أَن تُغۡمِضُواْ فِيهِۚ وَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ غَنِيٌّ حَمِيدٌ",
+            en: "O you who have believed, spend from the good things which you have earned and from that which We have produced for you from the earth. And do not aim toward the defective therefrom, spending [from that] while you would not take it [yourself] except with closed eyes. And know that Allah is Free of need and Praiseworthy.",
+            how: "The verse before: spend from the good things you have earned.",
+            howAr: "والآيةُ التي قبلها: ﴿أَنفِقُواْ مِن طَيِّبَٰتِ مَا كَسَبۡتُمۡ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:269)",
+            ar: "يُؤۡتِي ٱلۡحِكۡمَةَ مَن يَشَآءُۚ وَمَن يُؤۡتَ ٱلۡحِكۡمَةَ فَقَدۡ أُوتِيَ خَيۡرٗا كَثِيرٗاۗ وَمَا يَذَّكَّرُ إِلَّآ أُوْلُواْ ٱلۡأَلۡبَٰبِ",
+            en: "He gives wisdom to whom He wills, and whoever has been given wisdom has certainly been given much good. And none will remember except those of understanding.",
+            how: "The verse after: whoever is given wisdom has been given much good.",
+            howAr: "والآيةُ التي بعدها: ﴿وَمَن يُؤۡتَ ٱلۡحِكۡمَةَ فَقَدۡ أُوتِيَ خَيۡرٗا كَثِيرٗاۗ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:268), read with 2:267 and 2:269",
+        refAr: "سورة البقرة، الآية ٢٦٨، مع الآيتين ٢٦٧ و٢٦٩",
+        strength: "quran"
+      },
+      {
+        n: 271,
+        ar: "إِن تُبۡدُواْ ٱلصَّدَقَٰتِ فَنِعِمَّا هِيَۖ وَإِن تُخۡفُوهَا وَتُؤۡتُوهَا ٱلۡفُقَرَآءَ فَهُوَ خَيۡرٞ لَّكُمۡۚ وَيُكَفِّرُ عَنكُم مِّن سَيِّـَٔاتِكُمۡۗ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ",
+        why: "If you give charity openly, that is good; but if you hide it and give it to the poor, that is better for you, and He will wipe away some of your bad deeds; and Allah is aware of what you do.\n\nBoth ways are good, but hidden giving to the poor is named better.\n\nAbu Hurairah narrates that among the seven whom Allah will shade on the Day when there is no shade but His, the Prophet ﷺ named a man who gives charity so secretly that his left hand does not know what his right hand gave (al-Bukhari 1423).",
+        whyAr: "﴿إِن تُبۡدُواْ ٱلصَّدَقَٰتِ فَنِعِمَّا هِيَۖ وَإِن تُخۡفُوهَا وَتُؤۡتُوهَا ٱلۡفُقَرَآءَ فَهُوَ خَيۡرٞ لَّكُمۡۚ وَيُكَفِّرُ عَنكُم مِّن سَيِّـَٔاتِكُمۡۗ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ﴾.\n\nكلا الطريقين خير، لكنّ إخفاءَ العطاء للفقراء هو الأفضل.\n\nوروى أبو هريرة أنّ النبيّ ﷺ ذكر السبعةَ الذين يظلّهم اللهُ في ظلّه يومَ لا ظلَّ إلا ظلّه. ومنهم رجلٌ تصدّق فأخفى صدقته حتى لا تعلم شمالُه ما أنفقت يمينُه (البخاري ١٤٢٣).",
+        plain: "Both ways are good, but hidden giving to the poor is named better. Abu Hurairah narrates that among the seven whom Allah will shade on the Day when there is no shade but His, the Prophet ﷺ named a man who gives charity so secretly that his left hand does not know what his right hand gave (al-Bukhari 1423).",
+        plainAr: "كلا الطريقين خير، لكنّ إخفاءَ العطاء للفقراء هو الأفضل. وروى أبو هريرة أنّ النبيّ ﷺ ذكر السبعةَ الذين يظلّهم اللهُ في ظلّه يومَ لا ظلَّ إلا ظلّه. ومنهم رجلٌ تصدّق فأخفى صدقته حتى لا تعلم شمالُه ما أنفقت يمينُه (البخاري ١٤٢٣).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:272)",
+            ar: "۞ لَّيۡسَ عَلَيۡكَ هُدَىٰهُمۡ وَلَٰكِنَّ ٱللَّهَ يَهۡدِي مَن يَشَآءُۗ وَمَا تُنفِقُواْ مِنۡ خَيۡرٖ فَلِأَنفُسِكُمۡۚ وَمَا تُنفِقُونَ إِلَّا ٱبۡتِغَآءَ وَجۡهِ ٱللَّهِۚ وَمَا تُنفِقُواْ مِنۡ خَيۡرٖ يُوَفَّ إِلَيۡكُمۡ وَأَنتُمۡ لَا تُظۡلَمُونَ",
+            en: "Not upon you, [O Muhammad], is [responsibility for] their guidance, but Allah guides whom He wills. And whatever good you [believers] spend is for yourselves, and you do not spend except seeking the countenance of Allah. And whatever you spend of good - it will be fully repaid to you, and you will not be wronged.",
+            how: "The verse after: whatever good you spend is for yourselves.",
+            howAr: "والآيةُ التي بعدها: ﴿وَمَا تُنفِقُواْ مِنۡ خَيۡرٖ فَلِأَنفُسِكُمۡۚ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:274)",
+            ar: "ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُم بِٱلَّيۡلِ وَٱلنَّهَارِ سِرّٗا وَعَلَانِيَةٗ فَلَهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+            en: "Those who spend their wealth [in Allah 's way] by night and by day, secretly and publicly - they will have their reward with their Lord. And no fear will there be concerning them, nor will they grieve.",
+            how: "Three verses after: those who spend by night and by day, secretly and openly.",
+            howAr: "وبعدها بثلاث آيات: ﴿ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُم بِٱلَّيۡلِ وَٱلنَّهَارِ سِرّٗا وَعَلَانِيَةٗ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:271), read with 2:272 and 2:274; Sahih al-Bukhari 1423 (Abu Hurairah)",
+        refAr: "سورة البقرة، الآية ٢٧١، مع الآيتين ٢٧٢ و٢٧٤؛ صحيح البخاري ١٤٢٣ عن أبي هريرة",
+        strength: "hadith"
+      },
+      {
+        n: 273,
+        ar: "لِلۡفُقَرَآءِ ٱلَّذِينَ أُحۡصِرُواْ فِي سَبِيلِ ٱللَّهِ لَا يَسۡتَطِيعُونَ ضَرۡبٗا فِي ٱلۡأَرۡضِ يَحۡسَبُهُمُ ٱلۡجَاهِلُ أَغۡنِيَآءَ مِنَ ٱلتَّعَفُّفِ تَعۡرِفُهُم بِسِيمَٰهُمۡ لَا يَسۡـَٔلُونَ ٱلنَّاسَ إِلۡحَافٗاۗ وَمَا تُنفِقُواْ مِنۡ خَيۡرٖ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌ",
+        why: "Charity is for the poor who are held back in Allah's way, unable to travel the land to earn. The one who does not know them thinks them rich because of their restraint; you will recognise them by their mark; they do not ask people insistently. And whatever good you spend, Allah knows it.\n\nThe verse points to the poor who are easiest to miss: those too dignified to ask.\n\nAbu Hurairah narrates that the Prophet ﷺ said: the poor one is not the one who goes round the people for a mouthful or two, but the one who does not have enough, whose need is not noticed so that he is given charity, and who does not ask people (al-Bukhari 1479).",
+        whyAr: "﴿لِلۡفُقَرَآءِ ٱلَّذِينَ أُحۡصِرُواْ فِي سَبِيلِ ٱللَّهِ لَا يَسۡتَطِيعُونَ ضَرۡبٗا فِي ٱلۡأَرۡضِ يَحۡسَبُهُمُ ٱلۡجَاهِلُ أَغۡنِيَآءَ مِنَ ٱلتَّعَفُّفِ تَعۡرِفُهُم بِسِيمَٰهُمۡ لَا يَسۡـَٔلُونَ ٱلنَّاسَ إِلۡحَافٗاۗ وَمَا تُنفِقُواْ مِنۡ خَيۡرٖ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌ﴾.\n\nتشير الآيةُ إلى الفقراء الذين يسهل أن يُغفل عنهم: الذين يمنعهم الحياءُ من السؤال.\n\nوروى أبو هريرة أنّ النبيّ ﷺ قال إنّ المسكينَ ليس الذي يطوف على الناس فتردّه اللقمةُ واللقمتان. ولكنّه الذي لا يجد ما يكفيه، ولا يُفطن له فيُتصدّق عليه، ولا يسأل الناس (البخاري ١٤٧٩).",
+        plain: "The verse points to the poor who are easiest to miss: those too dignified to ask. Abu Hurairah narrates that the Prophet ﷺ said: the poor one is not the one who goes round the people for a mouthful or two, but the one who does not have enough, whose need is not noticed so that he is given charity, and who does not ask people (al-Bukhari 1479).",
+        plainAr: "تشير الآيةُ إلى الفقراء الذين يسهل أن يُغفل عنهم: الذين يمنعهم الحياءُ من السؤال. وروى أبو هريرة أنّ النبيّ ﷺ قال إنّ المسكينَ ليس الذي يطوف على الناس فتردّه اللقمةُ واللقمتان. ولكنّه الذي لا يجد ما يكفيه، ولا يُفطن له فيُتصدّق عليه، ولا يسأل الناس (البخاري ١٤٧٩).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:272)",
+            ar: "۞ لَّيۡسَ عَلَيۡكَ هُدَىٰهُمۡ وَلَٰكِنَّ ٱللَّهَ يَهۡدِي مَن يَشَآءُۗ وَمَا تُنفِقُواْ مِنۡ خَيۡرٖ فَلِأَنفُسِكُمۡۚ وَمَا تُنفِقُونَ إِلَّا ٱبۡتِغَآءَ وَجۡهِ ٱللَّهِۚ وَمَا تُنفِقُواْ مِنۡ خَيۡرٖ يُوَفَّ إِلَيۡكُمۡ وَأَنتُمۡ لَا تُظۡلَمُونَ",
+            en: "Not upon you, [O Muhammad], is [responsibility for] their guidance, but Allah guides whom He wills. And whatever good you [believers] spend is for yourselves, and you do not spend except seeking the countenance of Allah. And whatever you spend of good - it will be fully repaid to you, and you will not be wronged.",
+            how: "The verse before: whatever good you spend will be repaid to you in full.",
+            howAr: "والآيةُ التي قبلها: ﴿وَمَا تُنفِقُواْ مِنۡ خَيۡرٖ يُوَفَّ إِلَيۡكُمۡ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:274)",
+            ar: "ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُم بِٱلَّيۡلِ وَٱلنَّهَارِ سِرّٗا وَعَلَانِيَةٗ فَلَهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+            en: "Those who spend their wealth [in Allah 's way] by night and by day, secretly and publicly - they will have their reward with their Lord. And no fear will there be concerning them, nor will they grieve.",
+            how: "The verse after: those who spend by night and by day, secretly and openly.",
+            howAr: "والآيةُ التي بعدها: ﴿ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُم بِٱلَّيۡلِ وَٱلنَّهَارِ سِرّٗا وَعَلَانِيَةٗ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:273), read with 2:272 and 2:274; Sahih al-Bukhari 1479 (Abu Hurairah)",
+        refAr: "سورة البقرة، الآية ٢٧٣، مع الآيتين ٢٧٢ و٢٧٤؛ صحيح البخاري ١٤٧٩ عن أبي هريرة",
+        strength: "hadith"
+      },
+      {
+        n: 274,
+        ar: "ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُم بِٱلَّيۡلِ وَٱلنَّهَارِ سِرّٗا وَعَلَانِيَةٗ فَلَهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+        why: "Those who spend their wealth by night and by day, secretly and openly — their reward is with their Lord; no fear will be on them, nor will they grieve.\n\nThe charity passage closes with giving at every hour and in every way: night and day, hidden and seen.\n\nIts promise repeats, word for word, the promise at the start of the passage to those who give without reminders or hurt (2:262).",
+        whyAr: "﴿ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُم بِٱلَّيۡلِ وَٱلنَّهَارِ سِرّٗا وَعَلَانِيَةٗ فَلَهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ﴾.\n\nيُختم مقطعُ الإنفاق بالعطاء في كلّ وقتٍ وبكلّ طريقة: ليلًا ونهارًا، خفيةً وعلنًا.\n\nووعدُها يكرّر حرفيًّا الوعدَ في بداية المقطع لمن يعطي دون أن يمنّ أو يؤذي (البقرة ٢٦٢).",
+        plain: "The charity passage closes with giving at every hour and in every way: night and day, hidden and seen. Its promise repeats, word for word, the promise at the start of the passage to those who give without reminders or hurt (2:262).",
+        plainAr: "يُختم مقطعُ الإنفاق بالعطاء في كلّ وقتٍ وبكلّ طريقة: ليلًا ونهارًا، خفيةً وعلنًا. ووعدُها يكرّر حرفيًّا الوعدَ في بداية المقطع لمن يعطي دون أن يمنّ أو يؤذي (البقرة ٢٦٢).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:271)",
+            ar: "إِن تُبۡدُواْ ٱلصَّدَقَٰتِ فَنِعِمَّا هِيَۖ وَإِن تُخۡفُوهَا وَتُؤۡتُوهَا ٱلۡفُقَرَآءَ فَهُوَ خَيۡرٞ لَّكُمۡۚ وَيُكَفِّرُ عَنكُم مِّن سَيِّـَٔاتِكُمۡۗ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ",
+            en: "If you disclose your charitable expenditures, they are good; but if you conceal them and give them to the poor, it is better for you, and He will remove from you some of your misdeeds [thereby]. And Allah, with what you do, is [fully] Acquainted.",
+            how: "Hidden giving, three verses before: if you hide it and give it to the poor, that is better for you.",
+            howAr: "والإخفاءُ قبلها بثلاث آيات: ﴿وَإِن تُخۡفُوهَا وَتُؤۡتُوهَا ٱلۡفُقَرَآءَ فَهُوَ خَيۡرٞ لَّكُمۡۚ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:273)",
+            ar: "لِلۡفُقَرَآءِ ٱلَّذِينَ أُحۡصِرُواْ فِي سَبِيلِ ٱللَّهِ لَا يَسۡتَطِيعُونَ ضَرۡبٗا فِي ٱلۡأَرۡضِ يَحۡسَبُهُمُ ٱلۡجَاهِلُ أَغۡنِيَآءَ مِنَ ٱلتَّعَفُّفِ تَعۡرِفُهُم بِسِيمَٰهُمۡ لَا يَسۡـَٔلُونَ ٱلنَّاسَ إِلۡحَافٗاۗ وَمَا تُنفِقُواْ مِنۡ خَيۡرٖ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌ",
+            en: "[Charity is] for the poor who have been restricted for the cause of Allah, unable to move about in the land. An ignorant [person] would think them self-sufficient because of their restraint, but you will know them by their [characteristic] sign. They do not ask people persistently [or at all]. And whatever you spend of good - indeed, Allah is Knowing of it.",
+            how: "The verse before: the poor who do not ask people insistently.",
+            howAr: "والآيةُ التي قبلها: ﴿لَا يَسۡـَٔلُونَ ٱلنَّاسَ إِلۡحَافٗاۗ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:262)",
+            ar: "ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُمۡ فِي سَبِيلِ ٱللَّهِ ثُمَّ لَا يُتۡبِعُونَ مَآ أَنفَقُواْ مَنّٗا وَلَآ أَذٗى لَّهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+            en: "Those who spend their wealth in the way of Allah and then do not follow up what they have spent with reminders [of it] or [other] injury will have their reward with their Lord, and there will be no fear concerning them, nor will they grieve.",
+            how: "The same promise at the start of the passage: their reward is with their Lord.",
+            howAr: "والوعدُ نفسُه في بداية المقطع: ﴿لَّهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:274), read with 2:262, 2:271 and 2:273",
+        refAr: "سورة البقرة، الآية ٢٧٤، مع الآيات ٢٦٢ و٢٧١ و٢٧٣",
         strength: "quran"
       }
     ]
@@ -9405,6 +9677,13 @@ const TADABBUR = {
             en: "The example of those who spend their wealth in the way of Allah",
             how: "Aal-Imran sets the condition; Al-Baqarah shows the return. A thing given from what you love is the one the multiplying is promised on.",
             howAr: "آل عمران تضع الشرط، والبقرة تُري العائد. وما أُخرج ممّا تحبّ هو الذي وُعد فيه التضعيف."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:267)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ أَنفِقُواْ مِن طَيِّبَٰتِ مَا كَسَبۡتُمۡ وَمِمَّآ أَخۡرَجۡنَا لَكُم مِّنَ ٱلۡأَرۡضِۖ وَلَا تَيَمَّمُواْ ٱلۡخَبِيثَ مِنۡهُ تُنفِقُونَ وَلَسۡتُم بِـَٔاخِذِيهِ إِلَّآ أَن تُغۡمِضُواْ فِيهِۚ وَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ غَنِيٌّ حَمِيدٌ",
+            en: "O you who have believed, spend from the good things which you have earned and from that which We have produced for you from the earth. And do not aim toward the defective therefrom, spending [from that] while you would not take it [yourself] except with closed eyes. And know that Allah is Free of need and Praiseworthy.",
+            how: "The same giving in Al-Baqarah: spend from the good things you have earned.",
+            howAr: "والإنفاقُ نفسُه في سورة البقرة: ﴿أَنفِقُواْ مِن طَيِّبَٰتِ مَا كَسَبۡتُمۡ﴾."
           }
         ],
         ref: "Surah Aal-Imran (3:92) · Abu Talhah and Bayruha: Sahih al-Bukhari 1461 and Sahih Muslim — Anas ibn Malik",

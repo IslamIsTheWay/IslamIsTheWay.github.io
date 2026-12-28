@@ -8645,6 +8645,13 @@ the home count 578 → 666, runs counted in full):**
 81. 57:2, 57:5, 57:6, 57:8, 57:9, 57:29, 64:10, 64:12 (Monday fill 29
     December 2026, night; Quran only. Return links added in 57:3, 64:4,
     57:7, 2:257, 57:28, 64:9, 64:13, 4:59). Home 1226.
+82. 2:262, 2:263, 2:264, 2:267, 2:268, 2:271, 2:273, 2:274 — the charity
+    passage (Monday fill 29 December 2026, night; Muslim 106.01 (edition
+    293, Abu Dharr: the one who reminds of his gift — cited by book),
+    al-Bukhari 1423 (the seven in the shade: the hidden right hand), 1479
+    (the poor who does not ask). Return links added in 2:261, 3:92, 2:269,
+    2:272, 2:262). Home 1234. A 2:274 → 2:262 link inside the set needed
+    its return line (fix82.py).
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
