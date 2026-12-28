@@ -8480,6 +8480,12 @@ the home count 578 → 666, runs counted in full):**
     ({ n: N, fixed: true, en: "verses explained in depth" }); and from 1000
     on, ar_phrase writes the Arabic number in digits ('و١٠٠٢ آية') —
     'ألف وآيتان' fails paritycheck, which wants اثن… for the 2.
+54. 2:229, 5:18, 5:68, 5:75, 8:72, 9:12, 9:37, 16:124 (all already pointed
+    at; Monday fill 28 December 2026, evening; al-Bukhari 5273 (Thabit ibn
+    Qays's wife, Ibn Abbas), 4662 (Abu Bakrah, the twelve months), 876 (Abu
+    Hurairah, Friday). Return link added in 62:9). Home 1010. paritycheck
+    flags '١٢' in the Arabic when the English spells 'twelve' — write the
+    digits in both (qscan flags 'اثنا عشر شهرا' as Mushaf words).
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
