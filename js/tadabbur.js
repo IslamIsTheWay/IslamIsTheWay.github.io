@@ -5959,6 +5959,13 @@ const TADABBUR = {
             en: "And, [O Muhammad], say, \"My Lord, forgive and have mercy, and You are the best of the merciful.\"",
             how: "How the surah closes: my Lord, forgive and have mercy.",
             howAr: "وخاتمةُ السورة: ﴿وَقُل رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:117)",
+            ar: "وَمَن يَدۡعُ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ لَا بُرۡهَٰنَ لَهُۥ بِهِۦ فَإِنَّمَا حِسَابُهُۥ عِندَ رَبِّهِۦٓۚ إِنَّهُۥ لَا يُفۡلِحُ ٱلۡكَٰفِرُونَ",
+            en: "And whoever invokes besides Allah another deity for which he has no proof - then his account is only with his Lord. Indeed, the disbelievers will not succeed.",
+            how: "The reverse, near the surah's end: the disbelievers will not succeed.",
+            howAr: "والعكسُ قربَ آخر السورة: ﴿إِنَّهُۥ لَا يُفۡلِحُ ٱلۡكَٰفِرُونَ﴾."
           }
         ],
         plain: "In plain words: the word for success here has digging inside it. It is what you reach by breaking through, not what falls to you.",
@@ -6513,6 +6520,13 @@ const TADABBUR = {
             en: "And say, \"My Lord, I seek refuge in You from the incitements of the devils,",
             how: "The verse after: say, my Lord, I seek refuge in You from the promptings of the devils.",
             howAr: "والآيةُ التي بعدها: ﴿وَقُل رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ﴾."
+          },
+          {
+            ref: "Surah Ar-Ra'd (13:22)",
+            ar: "وَٱلَّذِينَ صَبَرُواْ ٱبۡتِغَآءَ وَجۡهِ رَبِّهِمۡ وَأَقَامُواْ ٱلصَّلَوٰةَ وَأَنفَقُواْ مِمَّا رَزَقۡنَٰهُمۡ سِرّٗا وَعَلَانِيَةٗ وَيَدۡرَءُونَ بِٱلۡحَسَنَةِ ٱلسَّيِّئَةَ أُوْلَٰٓئِكَ لَهُمۡ عُقۡبَى ٱلدَّارِ",
+            en: "And those who are patient, seeking the countenance of their Lord, and establish prayer and spend from what We have provided for them secretly and publicly and prevent evil with good - those will have the good consequence of [this] home -",
+            how: "The same way with evil in Ar-Ra'd: they push back evil with good.",
+            howAr: "والطريقةُ نفسُها مع السيّئة في سورة الرعد: ﴿وَيَدۡرَءُونَ بِٱلۡحَسَنَةِ ٱلسَّيِّئَةَ﴾."
           }
         ],
         ref: "Surah Al-Mu'minun (23:96), read with 23:97 and 41:34",
@@ -6574,10 +6588,159 @@ const TADABBUR = {
             en: "Indeed, there was a party of My servants who said, 'Our Lord, we have believed, so forgive us and have mercy upon us, and You are the best of the merciful.'",
             how: "The same du'a earlier in the surah: our Lord, we have believed, so forgive us and have mercy on us.",
             howAr: "والدعاءُ نفسُه قبلُ في السورة: ﴿رَبَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَا وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:117)",
+            ar: "وَمَن يَدۡعُ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ لَا بُرۡهَٰنَ لَهُۥ بِهِۦ فَإِنَّمَا حِسَابُهُۥ عِندَ رَبِّهِۦٓۚ إِنَّهُۥ لَا يُفۡلِحُ ٱلۡكَٰفِرُونَ",
+            en: "And whoever invokes besides Allah another deity for which he has no proof - then his account is only with his Lord. Indeed, the disbelievers will not succeed.",
+            how: "The verse before: the disbelievers will not succeed.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّهُۥ لَا يُفۡلِحُ ٱلۡكَٰفِرُونَ﴾."
           }
         ],
         ref: "Surah Al-Mu'minun (23:118), read with 23:1 and 23:109",
         refAr: "سورة المؤمنون، الآية ١١٨، مع الآيتين ١ و١٠٩",
+        strength: "quran"
+      },
+      {
+        n: 98,
+        ar: "وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ",
+        why: "And I seek refuge in You, my Lord, from their coming near me.\n\nThe verse before sought refuge from the devils' promptings (23:97); this one goes further, and asks that they not even be present.\n\nAn-Nas teaches the same refuge from the whisperer who withdraws (114:4).",
+        whyAr: "﴿وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ﴾.\n\nاستعاذت الآيةُ قبلها من نزغات الشياطين (المؤمنون ٩٧)، وهذه تذهب أبعد: تسأل ألّا يحضروا أصلًا.\n\nوسورةُ الناس تعلّم الاستعاذةَ نفسها: ﴿مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ﴾.",
+        plain: "The verse before sought refuge from the devils' promptings (23:97); this one goes further, and asks that they not even be present. An-Nas teaches the same refuge from the whisperer who withdraws (114:4).",
+        plainAr: "استعاذت الآيةُ قبلها من نزغات الشياطين (المؤمنون ٩٧)، وهذه تذهب أبعد: تسأل ألّا يحضروا أصلًا. وسورةُ الناس تعلّم الاستعاذةَ نفسها من الموسوس الذي يختفي (الناس ٤).",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:97)",
+            ar: "وَقُل رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ",
+            en: "And say, \"My Lord, I seek refuge in You from the incitements of the devils,",
+            how: "The verse before: my Lord, I seek refuge in You from the promptings of the devils.",
+            howAr: "والآيةُ التي قبلها: ﴿وَقُل رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ﴾."
+          },
+          {
+            ref: "Surah An-Nas (114:4)",
+            ar: "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ",
+            en: "From the evil of the retreating whisperer -",
+            how: "The same refuge in An-Nas: from the evil of the whisperer who withdraws.",
+            howAr: "والاستعاذةُ نفسُها في سورة الناس: ﴿مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:98), read with 23:97 and 114:4",
+        refAr: "سورة المؤمنون، الآية ٩٨، مع الآية ٩٧ وسورة الناس ٤",
+        strength: "quran"
+      },
+      {
+        n: 109,
+        ar: "إِنَّهُۥ كَانَ فَرِيقٞ مِّنۡ عِبَادِي يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَا وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ",
+        why: "There was a group of My servants who used to say: our Lord, we have believed, so forgive us and have mercy on us, and You are the best of those who show mercy.\n\nAllah addresses the people of the Fire and reminds them of these believers and their du'a. The next verse says what the disbelievers did with them: they mocked them (23:110).\n\nThe surah closes by giving the Prophet ﷺ the same du'a in nearly the same words: my Lord, forgive and have mercy (23:118).",
+        whyAr: "﴿إِنَّهُۥ كَانَ فَرِيقٞ مِّنۡ عِبَادِي يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَا وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ﴾.\n\nيخاطب اللهُ أهلَ النار ويذكّرهم بهؤلاء المؤمنين ودعائهم. والآيةُ التالية تذكر ما فعله الكافرون بهم: سخروا منهم (المؤمنون ١١٠).\n\nوتُختم السورةُ بإعطاء النبيّ ﷺ الدعاءَ نفسه بكلماتٍ قريبة: ﴿وَقُل رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ﴾.",
+        plain: "Allah addresses the people of the Fire and reminds them of these believers and their du'a. The next verse says what the disbelievers did with them: they mocked them (23:110). The surah closes by giving the Prophet ﷺ the same du'a in nearly the same words: my Lord, forgive and have mercy (23:118).",
+        plainAr: "يخاطب اللهُ أهلَ النار ويذكّرهم بهؤلاء المؤمنين ودعائهم. والآيةُ التالية تذكر ما فعله الكافرون بهم: سخروا منهم (المؤمنون ١١٠). وتُختم السورةُ بإعطاء النبيّ ﷺ الدعاءَ نفسه بكلماتٍ قريبة (المؤمنون ١١٨): طلبَ المغفرة والرحمة.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:118)",
+            ar: "وَقُل رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ",
+            en: "And, [O Muhammad], say, \"My Lord, forgive and have mercy, and You are the best of the merciful.\"",
+            how: "The surah's last verse: my Lord, forgive and have mercy, and You are the best of those who show mercy.",
+            howAr: "وآخرُ آيةٍ في السورة: ﴿وَقُل رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:110)",
+            ar: "فَٱتَّخَذۡتُمُوهُمۡ سِخۡرِيًّا حَتَّىٰٓ أَنسَوۡكُمۡ ذِكۡرِي وَكُنتُم مِّنۡهُمۡ تَضۡحَكُونَ",
+            en: "But you took them in mockery to the point that they made you forget My remembrance, and you used to laugh at them.",
+            how: "The verse after: you took them as a joke, until it made you forget My remembrance.",
+            howAr: "والآيةُ التي بعدها: ﴿فَٱتَّخَذۡتُمُوهُمۡ سِخۡرِيًّا حَتَّىٰٓ أَنسَوۡكُمۡ ذِكۡرِي﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:109), read with 23:110 and 23:118",
+        refAr: "سورة المؤمنون، الآية ١٠٩، مع الآيتين ١١٠ و١١٨",
+        strength: "quran"
+      },
+      {
+        n: 110,
+        ar: "فَٱتَّخَذۡتُمُوهُمۡ سِخۡرِيًّا حَتَّىٰٓ أَنسَوۡكُمۡ ذِكۡرِي وَكُنتُم مِّنۡهُمۡ تَضۡحَكُونَ",
+        why: "But you took them as a joke, until that made you forget My remembrance, and you used to laugh at them.\n\nMocking the believers was not a harmless pastime: it filled the mockers' hearts until there was no room left for the remembrance of Allah.\n\nAl-Mutaffifin describes the same laughter: the criminals used to laugh at those who believed (83:29). And the next verse shows the outcome: the mocked are the winners (23:111).",
+        whyAr: "﴿فَٱتَّخَذۡتُمُوهُمۡ سِخۡرِيًّا حَتَّىٰٓ أَنسَوۡكُمۡ ذِكۡرِي وَكُنتُم مِّنۡهُمۡ تَضۡحَكُونَ﴾.\n\nلم تكن السخريةُ من المؤمنين تسليةً بريئة: ملأت قلوبَ الساخرين حتى لم يبقَ فيها مكانٌ لذكر الله.\n\nوسورةُ المطفّفين تصف الضحكَ نفسه: ﴿إِنَّ ٱلَّذِينَ أَجۡرَمُواْ كَانُواْ مِنَ ٱلَّذِينَ ءَامَنُواْ يَضۡحَكُونَ﴾. والآيةُ التالية تبيّن العاقبة: الذين سُخر منهم هم الفائزون (المؤمنون ١١١).",
+        plain: "Mocking the believers was not a harmless pastime: it filled the mockers' hearts until there was no room left for the remembrance of Allah. Al-Mutaffifin describes the same laughter: the criminals used to laugh at those who believed (83:29). And the next verse shows the outcome: the mocked are the winners (23:111).",
+        plainAr: "لم تكن السخريةُ من المؤمنين تسليةً بريئة: ملأت قلوبَ الساخرين حتى لم يبقَ فيها مكانٌ لذكر الله. وسورةُ المطفّفين تصف الضحكَ نفسه (المطففين ٢٩): كان المجرمون يضحكون من المؤمنين. والآيةُ التالية تبيّن العاقبة: الذين سُخر منهم هم الفائزون (المؤمنون ١١١).",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:109)",
+            ar: "إِنَّهُۥ كَانَ فَرِيقٞ مِّنۡ عِبَادِي يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَا وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ",
+            en: "Indeed, there was a party of My servants who said, 'Our Lord, we have believed, so forgive us and have mercy upon us, and You are the best of the merciful.'",
+            how: "The verse before: a group of My servants used to say, our Lord, we have believed, so forgive us.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّهُۥ كَانَ فَرِيقٞ مِّنۡ عِبَادِي يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:111)",
+            ar: "إِنِّي جَزَيۡتُهُمُ ٱلۡيَوۡمَ بِمَا صَبَرُوٓاْ أَنَّهُمۡ هُمُ ٱلۡفَآئِزُونَ",
+            en: "Indeed, I have rewarded them this Day for their patient endurance - that they are the attainers [of success].\"",
+            how: "The verse after: I have rewarded them today for their patience; they are the winners.",
+            howAr: "والآيةُ التي بعدها: ﴿إِنِّي جَزَيۡتُهُمُ ٱلۡيَوۡمَ بِمَا صَبَرُوٓاْ أَنَّهُمۡ هُمُ ٱلۡفَآئِزُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mutaffifin (83:29)",
+            ar: "إِنَّ ٱلَّذِينَ أَجۡرَمُواْ كَانُواْ مِنَ ٱلَّذِينَ ءَامَنُواْ يَضۡحَكُونَ",
+            en: "Indeed, those who committed crimes used to laugh at those who believed.",
+            how: "The same laughter in Al-Mutaffifin: the criminals used to laugh at those who believed.",
+            howAr: "والضحكُ نفسُه في سورة المطفّفين: ﴿إِنَّ ٱلَّذِينَ أَجۡرَمُواْ كَانُواْ مِنَ ٱلَّذِينَ ءَامَنُواْ يَضۡحَكُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:110), read with 23:109, 23:111 and 83:29",
+        refAr: "سورة المؤمنون، الآية ١١٠، مع الآيتين ١٠٩ و١١١ وسورة المطففين ٢٩",
+        strength: "quran"
+      },
+      {
+        n: 111,
+        ar: "إِنِّي جَزَيۡتُهُمُ ٱلۡيَوۡمَ بِمَا صَبَرُوٓاْ أَنَّهُمۡ هُمُ ٱلۡفَآئِزُونَ",
+        why: "I have rewarded them today for their patience: they are the winners.\n\nThe ones who were laughed at (23:110) are named the winners, and the reason given is one word: their patience. They bore the mockery and did not leave their du'a.\n\nAl-Furqan gives the servants of the Most Merciful their reward for the same reason: they will be rewarded with the high chamber for their patience (25:75).",
+        whyAr: "﴿إِنِّي جَزَيۡتُهُمُ ٱلۡيَوۡمَ بِمَا صَبَرُوٓاْ أَنَّهُمۡ هُمُ ٱلۡفَآئِزُونَ﴾.\n\nالذين ضُحك منهم (المؤمنون ١١٠) يُسمَّون الفائزين، والسببُ كلمةٌ واحدة: صبرُهم. احتملوا السخريةَ ولم يتركوا دعاءهم.\n\nوسورةُ الفرقان تجزي عبادَ الرحمن للسبب نفسه: ﴿أُوْلَٰٓئِكَ يُجۡزَوۡنَ ٱلۡغُرۡفَةَ بِمَا صَبَرُواْ﴾.",
+        plain: "The ones who were laughed at (23:110) are named the winners, and the reason given is one word: their patience. They bore the mockery and did not leave their du'a. Al-Furqan gives the servants of the Most Merciful their reward for the same reason: they will be rewarded with the high chamber for their patience (25:75).",
+        plainAr: "الذين ضُحك منهم (المؤمنون ١١٠) يُسمَّون الفائزين، والسببُ كلمةٌ واحدة: صبرُهم. احتملوا السخريةَ ولم يتركوا دعاءهم. وسورةُ الفرقان تجزي عبادَ الرحمن للسبب نفسه (الفرقان ٧٥): يُجزون المنزلةَ العالية بصبرهم.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:110)",
+            ar: "فَٱتَّخَذۡتُمُوهُمۡ سِخۡرِيًّا حَتَّىٰٓ أَنسَوۡكُمۡ ذِكۡرِي وَكُنتُم مِّنۡهُمۡ تَضۡحَكُونَ",
+            en: "But you took them in mockery to the point that they made you forget My remembrance, and you used to laugh at them.",
+            how: "The verse before: you took them as a joke, and you used to laugh at them.",
+            howAr: "والآيةُ التي قبلها: ﴿فَٱتَّخَذۡتُمُوهُمۡ سِخۡرِيًّا حَتَّىٰٓ أَنسَوۡكُمۡ ذِكۡرِي وَكُنتُم مِّنۡهُمۡ تَضۡحَكُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:75)",
+            ar: "أُوْلَٰٓئِكَ يُجۡزَوۡنَ ٱلۡغُرۡفَةَ بِمَا صَبَرُواْ وَيُلَقَّوۡنَ فِيهَا تَحِيَّةٗ وَسَلَٰمًا",
+            en: "Those will be awarded the Chamber for what they patiently endured, and they will be received therein with greetings and [words of] peace.",
+            how: "The same reason in Al-Furqan: they will be rewarded with the high chamber for their patience.",
+            howAr: "والسببُ نفسُه في سورة الفرقان: ﴿أُوْلَٰٓئِكَ يُجۡزَوۡنَ ٱلۡغُرۡفَةَ بِمَا صَبَرُواْ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:111), read with 23:110 and 25:75",
+        refAr: "سورة المؤمنون، الآية ١١١، مع الآية ١١٠ وسورة الفرقان ٧٥",
+        strength: "quran"
+      },
+      {
+        n: 117,
+        ar: "وَمَن يَدۡعُ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ لَا بُرۡهَٰنَ لَهُۥ بِهِۦ فَإِنَّمَا حِسَابُهُۥ عِندَ رَبِّهِۦٓۚ إِنَّهُۥ لَا يُفۡلِحُ ٱلۡكَٰفِرُونَ",
+        why: "Whoever calls on another god besides Allah, for which he has no proof — his reckoning is with his Lord. The disbelievers will not succeed.\n\nEvery other god is dismissed in one phrase: he has no proof for it. Worship without evidence is the whole case against him.\n\nAnd the surah that opened with 'the believers have succeeded' (23:1) ends its argument with the reverse: the disbelievers will not succeed. The last verse then gives the du'a: my Lord, forgive and have mercy (23:118).",
+        whyAr: "﴿وَمَن يَدۡعُ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ لَا بُرۡهَٰنَ لَهُۥ بِهِۦ فَإِنَّمَا حِسَابُهُۥ عِندَ رَبِّهِۦٓۚ إِنَّهُۥ لَا يُفۡلِحُ ٱلۡكَٰفِرُونَ﴾.\n\nتُردّ كلُّ الآلهة الأخرى بعبارةٍ واحدة: ﴿لَا بُرۡهَٰنَ لَهُۥ بِهِۦ﴾. فالعبادةُ بلا دليل هي القضيّةُ كلُّها ضدّه.\n\nوالسورةُ التي بدأت بقوله: ﴿قَدۡ أَفۡلَحَ ٱلۡمُؤۡمِنُونَ﴾، تُنهي حجّتها بالعكس: ﴿إِنَّهُۥ لَا يُفۡلِحُ ٱلۡكَٰفِرُونَ﴾. ثم تعطي الآيةُ الأخيرة الدعاء (المؤمنون ١١٨).",
+        plain: "Every other god is dismissed in one phrase: he has no proof for it. Worship without evidence is the whole case against him. And the surah that opened with 'the believers have succeeded' (23:1) ends its argument with the reverse: the disbelievers will not succeed. The last verse then gives the du'a: my Lord, forgive and have mercy (23:118).",
+        plainAr: "تُردّ كلُّ الآلهة الأخرى بعبارةٍ واحدة: لا دليلَ له عليه. فالعبادةُ بلا دليل هي القضيّةُ كلُّها ضدّه. والسورةُ التي بدأت بفلاح المؤمنين (المؤمنون ١) تُنهي حجّتها بالعكس: أنّ الكافرين لا يفلحون. ثم تعطي الآيةُ الأخيرة الدعاء (المؤمنون ١١٨).",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:1)",
+            ar: "قَدۡ أَفۡلَحَ ٱلۡمُؤۡمِنُونَ",
+            en: "Certainly will the believers have succeeded:",
+            how: "How the surah opened: the believers have succeeded.",
+            howAr: "وبدايةُ السورة: ﴿قَدۡ أَفۡلَحَ ٱلۡمُؤۡمِنُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:118)",
+            ar: "وَقُل رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ",
+            en: "And, [O Muhammad], say, \"My Lord, forgive and have mercy, and You are the best of the merciful.\"",
+            how: "The verse after: my Lord, forgive and have mercy.",
+            howAr: "والآيةُ التي بعدها: ﴿وَقُل رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:117), read with 23:1 and 23:118",
+        refAr: "سورة المؤمنون، الآية ١١٧، مع الآيتين ١ و١١٨",
         strength: "quran"
       }
     ]
@@ -7403,6 +7566,13 @@ const TADABBUR = {
             en: "And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them [harshly], they say [words of] peace,",
             how: "Where the description began: the servants of the Most Merciful walk on the earth gently.",
             howAr: "وحيث بدأ الوصف: ﴿وَعِبَادُ ٱلرَّحۡمَٰنِ ٱلَّذِينَ يَمۡشُونَ عَلَى ٱلۡأَرۡضِ هَوۡنٗا﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:111)",
+            ar: "إِنِّي جَزَيۡتُهُمُ ٱلۡيَوۡمَ بِمَا صَبَرُوٓاْ أَنَّهُمۡ هُمُ ٱلۡفَآئِزُونَ",
+            en: "Indeed, I have rewarded them this Day for their patient endurance - that they are the attainers [of success].\"",
+            how: "The same reason in Al-Mu'minun: I have rewarded them today for their patience.",
+            howAr: "والسببُ نفسُه في سورة المؤمنون: ﴿إِنِّي جَزَيۡتُهُمُ ٱلۡيَوۡمَ بِمَا صَبَرُوٓاْ﴾."
           }
         ],
         ref: "Surah Al-Furqan (25:75), read with 25:63-76 and 13:24",
@@ -15513,6 +15683,13 @@ const TADABBUR = {
             en: "Our Lord, and admit them to gardens of perpetual residence which You have promised them and whoever was righteous among their fathers, their spouses and their offspring. Indeed, it is You who is the Exalted in Might, the Wise.",
             how: "Ghafir gives the angels asking for this joining: admit them, and those who were righteous among their fathers, wives and offspring.",
             howAr: "وغافرُ تذكر الملائكةَ يسألون هذا الإلحاق: ﴿وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۚ﴾."
+          },
+          {
+            ref: "Surah Ar-Ra'd (13:23)",
+            ar: "جَنَّٰتُ عَدۡنٖ يَدۡخُلُونَهَا وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۖ وَٱلۡمَلَٰٓئِكَةُ يَدۡخُلُونَ عَلَيۡهِم مِّن كُلِّ بَابٖ",
+            en: "Gardens of perpetual residence; they will enter them with whoever were righteous among their fathers, their spouses and their descendants. And the angels will enter upon them from every gate, [saying],",
+            how: "The same in Ar-Ra'd: gardens of permanence, entered with the righteous of their fathers, spouses and children.",
+            howAr: "والأمرُ نفسُه في سورة الرعد: ﴿جَنَّٰتُ عَدۡنٖ يَدۡخُلُونَهَا وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۖ﴾."
           }
         ],
         ref: "Surah At-Tur (52:21)",
@@ -19908,6 +20085,94 @@ const TADABBUR = {
         ],
         ref: "Surah Ar-Ra'd (13:4), read with Al-An'am (6:99) and Fatir (35:27)",
         refAr: "سورة الرعد، الآية ٤، مع سورة الأنعام ٩٩ وسورة فاطر ٢٧",
+        strength: "quran"
+      },
+      {
+        n: 22,
+        ar: "وَٱلَّذِينَ صَبَرُواْ ٱبۡتِغَآءَ وَجۡهِ رَبِّهِمۡ وَأَقَامُواْ ٱلصَّلَوٰةَ وَأَنفَقُواْ مِمَّا رَزَقۡنَٰهُمۡ سِرّٗا وَعَلَانِيَةٗ وَيَدۡرَءُونَ بِٱلۡحَسَنَةِ ٱلسَّيِّئَةَ أُوْلَٰٓئِكَ لَهُمۡ عُقۡبَى ٱلدَّارِ",
+        why: "And those who are patient, seeking their Lord's face, establish the prayer, spend from what We provided them, secretly and openly, and push back evil with good — theirs is the final home.\n\nTheir patience has one aim: their Lord's face, not people's praise. Their spending is both hidden and open. And their way with evil is to push it back with good.\n\nAl-Mu'minun gives the same command: repel evil with what is best (23:96). And the next verse describes the home: gardens of permanence, entered with the righteous of their families (13:23).",
+        whyAr: "﴿وَٱلَّذِينَ صَبَرُواْ ٱبۡتِغَآءَ وَجۡهِ رَبِّهِمۡ وَأَقَامُواْ ٱلصَّلَوٰةَ وَأَنفَقُواْ مِمَّا رَزَقۡنَٰهُمۡ سِرّٗا وَعَلَانِيَةٗ وَيَدۡرَءُونَ بِٱلۡحَسَنَةِ ٱلسَّيِّئَةَ أُوْلَٰٓئِكَ لَهُمۡ عُقۡبَى ٱلدَّارِ﴾.\n\nلصبرهم غايةٌ واحدة: وجهُ ربّهم، لا ثناءُ الناس. وإنفاقُهم في الخفاء وفي العلن. وطريقتُهم مع السيّئة أن يدفعوها بالحسنة.\n\nوسورةُ المؤمنون تذكر الأمرَ نفسه: ﴿ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ ٱلسَّيِّئَةَۚ﴾. والآيةُ التالية تصف الدار: ﴿جَنَّٰتُ عَدۡنٖ يَدۡخُلُونَهَا وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۖ﴾.",
+        plain: "Their patience has one aim: their Lord's face, not people's praise. Their spending is both hidden and open. And their way with evil is to push it back with good. Al-Mu'minun gives the same command: repel evil with what is best (23:96). And the next verse describes the home: gardens of permanence, entered with the righteous of their families (13:23).",
+        plainAr: "لصبرهم غايةٌ واحدة: وجهُ ربّهم، لا ثناءُ الناس. وإنفاقُهم في الخفاء وفي العلن. وطريقتُهم مع السيّئة أن يدفعوها بالحسنة. وسورةُ المؤمنون تذكر الأمرَ نفسه (المؤمنون ٩٦): ردَّ السيّئة بالأحسن. والآيةُ التالية تصف الدار (الرعد ٢٣): جنّاتٌ دائمة، يدخلونها مع الصالحين من أهلهم.",
+        links: [
+          {
+            ref: "Surah Ar-Ra'd (13:23)",
+            ar: "جَنَّٰتُ عَدۡنٖ يَدۡخُلُونَهَا وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۖ وَٱلۡمَلَٰٓئِكَةُ يَدۡخُلُونَ عَلَيۡهِم مِّن كُلِّ بَابٖ",
+            en: "Gardens of perpetual residence; they will enter them with whoever were righteous among their fathers, their spouses and their descendants. And the angels will enter upon them from every gate, [saying],",
+            how: "The verse after: gardens of permanence, which they enter with the righteous of their fathers, spouses and children.",
+            howAr: "والآيةُ التي بعدها: ﴿جَنَّٰتُ عَدۡنٖ يَدۡخُلُونَهَا وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۖ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:96)",
+            ar: "ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ ٱلسَّيِّئَةَۚ نَحۡنُ أَعۡلَمُ بِمَا يَصِفُونَ",
+            en: "Repel, by [means of] what is best, [their] evil. We are most knowing of what they describe.",
+            how: "The same way with evil in Al-Mu'minun: repel evil with what is best.",
+            howAr: "والطريقةُ نفسُها مع السيّئة في سورة المؤمنون: ﴿ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ ٱلسَّيِّئَةَۚ﴾."
+          }
+        ],
+        ref: "Surah Ar-Ra'd (13:22), read with 13:23 and 23:96",
+        refAr: "سورة الرعد، الآية ٢٢، مع الآية ٢٣ وسورة المؤمنون ٩٦",
+        strength: "quran"
+      },
+      {
+        n: 23,
+        ar: "جَنَّٰتُ عَدۡنٖ يَدۡخُلُونَهَا وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۖ وَٱلۡمَلَٰٓئِكَةُ يَدۡخُلُونَ عَلَيۡهِم مِّن كُلِّ بَابٖ",
+        why: "Gardens of permanence, which they enter together with the righteous among their fathers, their spouses and their children; and the angels enter upon them from every gate.\n\nParadise is not entered alone: the righteous of a person's family are brought with him.\n\nAt-Tur says the same of children who followed their parents in faith: We join their children with them (52:21). And the next verse gives the angels' greeting: peace be upon you for your patience (13:24).",
+        whyAr: "﴿جَنَّٰتُ عَدۡنٖ يَدۡخُلُونَهَا وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۖ وَٱلۡمَلَٰٓئِكَةُ يَدۡخُلُونَ عَلَيۡهِم مِّن كُلِّ بَابٖ﴾.\n\nلا تُدخل الجنّةُ فرادى: يُلحق بالإنسان الصالحون من أهله.\n\nوسورةُ الطور تقول ذلك عن الأولاد الذين تبعوا آباءهم في الإيمان: ﴿أَلۡحَقۡنَا بِهِمۡ ذُرِّيَّتَهُمۡ﴾. والآيةُ التالية تذكر تحيّةَ الملائكة: ﴿سَلَٰمٌ عَلَيۡكُم بِمَا صَبَرۡتُمۡۚ﴾.",
+        plain: "Paradise is not entered alone: the righteous of a person's family are brought with him. At-Tur says the same of children who followed their parents in faith: We join their children with them (52:21). And the next verse gives the angels' greeting: peace be upon you for your patience (13:24).",
+        plainAr: "لا تُدخل الجنّةُ فرادى: يُلحق بالإنسان الصالحون من أهله. وسورةُ الطور تقول ذلك عن الأولاد الذين تبعوا آباءهم في الإيمان (الطور ٢١): يُلحَقون بهم. والآيةُ التالية تذكر تحيّةَ الملائكة (الرعد ٢٤): السلامُ عليهم جزاءَ صبرهم.",
+        links: [
+          {
+            ref: "Surah Ar-Ra'd (13:22)",
+            ar: "وَٱلَّذِينَ صَبَرُواْ ٱبۡتِغَآءَ وَجۡهِ رَبِّهِمۡ وَأَقَامُواْ ٱلصَّلَوٰةَ وَأَنفَقُواْ مِمَّا رَزَقۡنَٰهُمۡ سِرّٗا وَعَلَانِيَةٗ وَيَدۡرَءُونَ بِٱلۡحَسَنَةِ ٱلسَّيِّئَةَ أُوْلَٰٓئِكَ لَهُمۡ عُقۡبَى ٱلدَّارِ",
+            en: "And those who are patient, seeking the countenance of their Lord, and establish prayer and spend from what We have provided for them secretly and publicly and prevent evil with good - those will have the good consequence of [this] home -",
+            how: "The verse before: those who are patient, seeking their Lord's face, and push back evil with good.",
+            howAr: "والآيةُ التي قبلها: ﴿وَٱلَّذِينَ صَبَرُواْ ٱبۡتِغَآءَ وَجۡهِ رَبِّهِمۡ﴾."
+          },
+          {
+            ref: "Surah Ar-Ra'd (13:24)",
+            ar: "سَلَٰمٌ عَلَيۡكُم بِمَا صَبَرۡتُمۡۚ فَنِعۡمَ عُقۡبَى ٱلدَّارِ",
+            en: "\"Peace be upon you for what you patiently endured. And excellent is the final home.\"",
+            how: "The verse after: peace be upon you for your patience; how excellent is the final home.",
+            howAr: "والآيةُ التي بعدها: ﴿سَلَٰمٌ عَلَيۡكُم بِمَا صَبَرۡتُمۡۚ فَنِعۡمَ عُقۡبَى ٱلدَّارِ﴾."
+          },
+          {
+            ref: "Surah At-Tur (52:21)",
+            ar: "وَٱلَّذِينَ ءَامَنُواْ وَٱتَّبَعَتۡهُمۡ ذُرِّيَّتُهُم بِإِيمَٰنٍ أَلۡحَقۡنَا بِهِمۡ ذُرِّيَّتَهُمۡ وَمَآ أَلَتۡنَٰهُم مِّنۡ عَمَلِهِم مِّن شَيۡءٖۚ كُلُّ ٱمۡرِيِٕۭ بِمَا كَسَبَ رَهِينٞ",
+            en: "And those who believed and whose descendants followed them in faith - We will join with them their descendants, and We will not deprive them of anything of their deeds. Every person, for what he earned, is retained.",
+            how: "The same in At-Tur: those who believed, and whose children followed them in faith — We join their children with them.",
+            howAr: "والأمرُ نفسُه في سورة الطور: ﴿وَٱلَّذِينَ ءَامَنُواْ وَٱتَّبَعَتۡهُمۡ ذُرِّيَّتُهُم بِإِيمَٰنٍ أَلۡحَقۡنَا بِهِمۡ ذُرِّيَّتَهُمۡ﴾."
+          }
+        ],
+        ref: "Surah Ar-Ra'd (13:23), read with 13:22, 13:24 and 52:21",
+        refAr: "سورة الرعد، الآية ٢٣، مع الآيتين ٢٢ و٢٤ وسورة الطور ٢١",
+        strength: "quran"
+      },
+      {
+        n: 24,
+        ar: "سَلَٰمٌ عَلَيۡكُم بِمَا صَبَرۡتُمۡۚ فَنِعۡمَ عُقۡبَى ٱلدَّارِ",
+        why: "Peace be upon you for your patience. How excellent is the final home!\n\nThese are the angels' words as they enter upon the people of Paradise from every gate (13:23). The first word of the welcome is peace, and the reason is patience — the same patience that opened the description (13:22).\n\nAl-Furqan gives the same welcome: they will be met in it with greeting and peace (25:75).",
+        whyAr: "﴿سَلَٰمٌ عَلَيۡكُم بِمَا صَبَرۡتُمۡۚ فَنِعۡمَ عُقۡبَى ٱلدَّارِ﴾.\n\nهذه كلماتُ الملائكة وهم يدخلون على أهل الجنّة من أبوابها كلّها (الرعد ٢٣). وأوّلُ كلمةٍ في الاستقبال السلام، والسببُ الصبر، وهو الصبرُ نفسه الذي بدأ به الوصف (الرعد ٢٢).\n\nوسورةُ الفرقان تذكر الاستقبالَ نفسه: ﴿وَيُلَقَّوۡنَ فِيهَا تَحِيَّةٗ وَسَلَٰمًا﴾.",
+        plain: "These are the angels' words as they enter upon the people of Paradise from every gate (13:23). The first word of the welcome is peace, and the reason is patience — the same patience that opened the description (13:22). Al-Furqan gives the same welcome: they will be met in it with greeting and peace (25:75).",
+        plainAr: "هذه كلماتُ الملائكة وهم يدخلون على أهل الجنّة من أبوابها كلّها (الرعد ٢٣). وأوّلُ كلمةٍ في الاستقبال السلام، والسببُ الصبر، وهو الصبرُ نفسه الذي بدأ به الوصف (الرعد ٢٢). وسورةُ الفرقان تذكر الاستقبالَ نفسه (الفرقان ٧٥): التحيّةَ والسلام.",
+        links: [
+          {
+            ref: "Surah Ar-Ra'd (13:23)",
+            ar: "جَنَّٰتُ عَدۡنٖ يَدۡخُلُونَهَا وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۖ وَٱلۡمَلَٰٓئِكَةُ يَدۡخُلُونَ عَلَيۡهِم مِّن كُلِّ بَابٖ",
+            en: "Gardens of perpetual residence; they will enter them with whoever were righteous among their fathers, their spouses and their descendants. And the angels will enter upon them from every gate, [saying],",
+            how: "The verse before: the angels enter upon them from every gate.",
+            howAr: "والآيةُ التي قبلها: ﴿وَٱلۡمَلَٰٓئِكَةُ يَدۡخُلُونَ عَلَيۡهِم مِّن كُلِّ بَابٖ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:75)",
+            ar: "أُوْلَٰٓئِكَ يُجۡزَوۡنَ ٱلۡغُرۡفَةَ بِمَا صَبَرُواْ وَيُلَقَّوۡنَ فِيهَا تَحِيَّةٗ وَسَلَٰمًا",
+            en: "Those will be awarded the Chamber for what they patiently endured, and they will be received therein with greetings and [words of] peace.",
+            how: "The same welcome in Al-Furqan: they will be met in it with greeting and peace.",
+            howAr: "والاستقبالُ نفسُه في سورة الفرقان: ﴿وَيُلَقَّوۡنَ فِيهَا تَحِيَّةٗ وَسَلَٰمًا﴾."
+          }
+        ],
+        ref: "Surah Ar-Ra'd (13:24), read with 13:22-23 and 25:75",
+        refAr: "سورة الرعد، الآية ٢٤، مع الآيتين ٢٢ و٢٣ وسورة الفرقان ٧٥",
         strength: "quran"
       }
     ]
@@ -31462,6 +31727,13 @@ const TADABBUR = {
             en: "Indeed, those who fear Allah - when an impulse touches them from Satan, they remember [Him] and at once they have insight.",
             how: "Al-A'raf shows how the God-fearing deal with the whisperer: when a passing touch from Satan reaches them, they remember — and at once they see.",
             howAr: "الأعرافُ تُريك كيف يتعامل المتّقون مع الوسواس: ﴿إِنَّ ٱلَّذِينَ ٱتَّقَوۡاْ إِذَا مَسَّهُمۡ طَٰٓئِفٞ مِّنَ ٱلشَّيۡطَٰنِ تَذَكَّرُواْ فَإِذَا هُم مُّبۡصِرُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:98)",
+            ar: "وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ",
+            en: "And I seek refuge in You, my Lord, lest they be present with me.\"",
+            how: "The same refuge in Al-Mu'minun: I seek refuge in You, my Lord, from their coming near me.",
+            howAr: "والاستعاذةُ نفسُها في سورة المؤمنون: ﴿وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ﴾."
           }
         ]
       }

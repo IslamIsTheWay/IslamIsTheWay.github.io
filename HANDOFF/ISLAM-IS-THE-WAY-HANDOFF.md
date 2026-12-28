@@ -8599,6 +8599,9 @@ the home count 578 → 666, runs counted in full):**
     7:200, 23:1, 25:76). Home 1154. The one-way trap again, inside one set:
     25:77 linked 25:76 (both new) — every link between two NEW entries
     must be written in both entries' links.
+73. 13:24, 23:98, 23:109 (pointed at) and 23:110, 23:111, 23:117, 13:22,
+    13:23 (Monday fill 28 December 2026, night; Quran only. Return links
+    added in 114:4, 25:75, 23:118, 23:1, 23:96, 52:21). Home 1162.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
