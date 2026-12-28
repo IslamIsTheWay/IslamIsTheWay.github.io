@@ -8608,6 +8608,12 @@ Monday fill, 21 December 2026: Your time 15→20 (23:112-114, 36:68,
 2:148) — home 974 verses in 34 areas. Script: life_time2.py in
 C:\Users\User\iitw-monday-sets. The builder caught 'يومًا أو بعضَ يوم'
 (2:259) and 'على كلّ شيءٍ قدير' in retellings.
+Monday fill, 28 December 2026: Neighbours 15→20 (11:69, 15:68-69, 12:59,
+24:29, 24:62 — Quran only) — home 980 verses in 34 areas. Script:
+life_neighbours2.py in C:\Users\User\iitw-monday-sets. Found and fixed:
+`--set-counts` did not know the new home page's inline Arabic
+('٩٧٤ آيةً في ٣٤ بابًا' in index.html) — paritycheck caught it; the claim
+is now in count_claims.
 
 ## The Monday fill task (scheduled 4 December 2026)
 

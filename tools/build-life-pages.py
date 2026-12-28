@@ -677,7 +677,10 @@ def count_claims(sections, fix=False):
             seen.update((s, a) for a in range(a1, a2 + 1))
     want = (len(seen), len(sections))
     west = lambda t: int(t.translate(str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")))
+    # index.html also carries the Arabic inline (the home page's ar-only
+    # span, since the new home page) — it went stale at 974 until 28 Dec 2026.
     claims = [("index.html", r"(\d+) verses across (\d+) areas of life"),
+              ("index.html", r"([٠-٩]+) آيةً في ([٠-٩]+) بابًا"),
               ("js/i18n.js", r"(\d+) verses across (\d+) areas of life"),
               ("js/i18n.js", r"([٠-٩]+) آيةً في ([٠-٩]+) بابًا"),
               ("build-recent.py", r"(\d+) verses in (\d+) sections"),
