@@ -6935,6 +6935,13 @@ const TADABBUR = {
             en: "But whoever kills a believer intentionally - his recompense is Hell, wherein he will abide eternally, and Allah has become angry with him and has cursed him and has prepared for him a great punishment.",
             how: "The warning this verse answers: whoever kills a believer deliberately, his reward is Hell.",
             howAr: "والوعيدُ الذي تجيبه هذه الآية: ﴿وَمَن يَقۡتُلۡ مُؤۡمِنٗا مُّتَعَمِّدٗا فَجَزَآؤُهُۥ جَهَنَّمُ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:68)",
+            ar: "وَٱلَّذِينَ لَا يَدۡعُونَ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ وَلَا يَقۡتُلُونَ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّ وَلَا يَزۡنُونَۚ وَمَن يَفۡعَلۡ ذَٰلِكَ يَلۡقَ أَثَامٗا",
+            en: "And those who do not invoke with Allah another deity or kill the soul which Allah has forbidden [to be killed], except by right, and do not commit unlawful sexual intercourse. And whoever should do that will meet a penalty.",
+            how: "The sins it answers, two verses before: calling on another god, killing, zina.",
+            howAr: "والذنوبُ التي تجيبها، قبلها بآيتين: ﴿وَٱلَّذِينَ لَا يَدۡعُونَ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ﴾."
           }
         ],
         ref: "Surah Al-Furqan (25:70), read with 25:68-71 and Az-Zumar (39:53); the man whose sins were changed: Sahih Muslim 190, from Abu Dharr",
@@ -7131,11 +7138,99 @@ const TADABBUR = {
             en: "They used to sleep but little of the night,",
             how: "Adh-Dhariyat: they used to sleep little of the night.",
             howAr: "وسورةُ الذاريات: ﴿كَانُواْ قَلِيلٗا مِّنَ ٱلَّيۡلِ مَا يَهۡجَعُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:65)",
+            ar: "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا ٱصۡرِفۡ عَنَّا عَذَابَ جَهَنَّمَۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا",
+            en: "And those who say, \"Our Lord, avert from us the punishment of Hell. Indeed, its punishment is ever adhering;",
+            how: "The verse after: our Lord, turn away from us the punishment of Hell.",
+            howAr: "والآيةُ التي بعدها: ﴿رَبَّنَا ٱصۡرِفۡ عَنَّا عَذَابَ جَهَنَّمَۖ﴾."
           }
         ],
         ref: "Surah Al-Furqan (25:64), read with 25:63, 32:16 and 51:17",
         refAr: "سورة الفرقان، الآية ٦٤، مع الآية ٦٣ وسورة السجدة ١٦ وسورة الذاريات ١٧",
         strength: "quran"
+      },
+      {
+        n: 65,
+        ar: "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا ٱصۡرِفۡ عَنَّا عَذَابَ جَهَنَّمَۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا",
+        why: "And those who say: our Lord, turn away from us the punishment of Hell; its punishment is a lasting torment.\n\nThe servants of the Most Merciful pray through the night (25:64), and still they are afraid. Their worship does not make them feel safe; it makes them ask.\n\nIbn Kathir explains the word gharam as what clings to a person and does not leave him. The next verse adds: it is an evil place to settle and to stay (25:66).",
+        whyAr: "﴿وَٱلَّذِينَ يَقُولُونَ رَبَّنَا ٱصۡرِفۡ عَنَّا عَذَابَ جَهَنَّمَۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا﴾.\n\nعبادُ الرحمن يقومون الليل (الفرقان ٦٤)، ومع ذلك يخافون. فعبادتُهم لا تُشعرهم بالأمان، بل تدفعهم إلى السؤال.\n\nويفسّر ابنُ كثير الغرامَ بما يلزم صاحبَه ولا يفارقه. والآيةُ التالية تضيف: ﴿إِنَّهَا سَآءَتۡ مُسۡتَقَرّٗا وَمُقَامٗا﴾.",
+        plain: "The servants of the Most Merciful pray through the night (25:64), and still they are afraid. Their worship does not make them feel safe; it makes them ask. Ibn Kathir explains the word gharam as what clings to a person and does not leave him. The next verse adds: it is an evil place to settle and to stay (25:66).",
+        plainAr: "عبادُ الرحمن يقومون الليل (الفرقان ٦٤)، ومع ذلك يخافون. فعبادتُهم لا تُشعرهم بالأمان، بل تدفعهم إلى السؤال. ويفسّر ابنُ كثير الغرامَ بما يلزم صاحبَه ولا يفارقه. والآيةُ التالية تضيف (الفرقان ٦٦): ساءت النارُ منزلًا ومقامًا.",
+        links: [
+          {
+            ref: "Surah Al-Furqan (25:64)",
+            ar: "وَٱلَّذِينَ يَبِيتُونَ لِرَبِّهِمۡ سُجَّدٗا وَقِيَٰمٗا",
+            en: "And those who spend [part of] the night to their Lord prostrating and standing [in prayer]",
+            how: "The verse before: those who spend the night prostrating and standing for their Lord.",
+            howAr: "والآيةُ التي قبلها: ﴿وَٱلَّذِينَ يَبِيتُونَ لِرَبِّهِمۡ سُجَّدٗا وَقِيَٰمٗا﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:66)",
+            ar: "إِنَّهَا سَآءَتۡ مُسۡتَقَرّٗا وَمُقَامٗا",
+            en: "Indeed, it is evil as a settlement and residence.\"",
+            how: "The verse after: it is an evil place to settle and to stay.",
+            howAr: "والآيةُ التي بعدها: ﴿إِنَّهَا سَآءَتۡ مُسۡتَقَرّٗا وَمُقَامٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Furqan (25:65), with Ibn Kathir's tafsir; read with 25:64 and 25:66",
+        refAr: "سورة الفرقان، الآية ٦٥، مع تفسير ابن كثير؛ ومع الآيتين ٦٤ و٦٦",
+        strength: "tafsir"
+      },
+      {
+        n: 66,
+        ar: "إِنَّهَا سَآءَتۡ مُسۡتَقَرّٗا وَمُقَامٗا",
+        why: "It is an evil place to settle and to stay.\n\nTheir du'a continues (25:65): Hell is evil as a place to settle for a while, and evil as a place to stay forever.\n\nAt the end of the passage the opposite is said, in the same two words, of Paradise: remaining in it, excellent as a place to settle and to stay (25:76).",
+        whyAr: "﴿إِنَّهَا سَآءَتۡ مُسۡتَقَرّٗا وَمُقَامٗا﴾.\n\nيكمل دعاؤهم (الفرقان ٦٥): النارُ سيّئةٌ مكانًا لإقامةٍ قصيرة، وسيّئةٌ مكانًا لإقامةٍ دائمة.\n\nوفي آخر المقطع يُقال العكسُ عن الجنّة بالكلمتين نفسيهما: ﴿خَٰلِدِينَ فِيهَاۚ حَسُنَتۡ مُسۡتَقَرّٗا وَمُقَامٗا﴾.",
+        plain: "Their du'a continues (25:65): Hell is evil as a place to settle for a while, and evil as a place to stay forever. At the end of the passage the opposite is said, in the same two words, of Paradise: remaining in it, excellent as a place to settle and to stay (25:76).",
+        plainAr: "يكمل دعاؤهم (الفرقان ٦٥): النارُ سيّئةٌ مكانًا لإقامةٍ قصيرة، وسيّئةٌ مكانًا لإقامةٍ دائمة. وفي آخر المقطع يُقال العكسُ عن الجنّة بالكلمتين نفسيهما (الفرقان ٧٦): خالدين فيها، وحسُنت منزلًا ومقامًا.",
+        links: [
+          {
+            ref: "Surah Al-Furqan (25:65)",
+            ar: "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا ٱصۡرِفۡ عَنَّا عَذَابَ جَهَنَّمَۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا",
+            en: "And those who say, \"Our Lord, avert from us the punishment of Hell. Indeed, its punishment is ever adhering;",
+            how: "The du'a it completes: our Lord, turn away from us the punishment of Hell.",
+            howAr: "والدعاءُ الذي تكمله: ﴿رَبَّنَا ٱصۡرِفۡ عَنَّا عَذَابَ جَهَنَّمَۖ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:76)",
+            ar: "خَٰلِدِينَ فِيهَاۚ حَسُنَتۡ مُسۡتَقَرّٗا وَمُقَامٗا",
+            en: "Abiding eternally therein. Good is the settlement and residence.",
+            how: "The opposite, at the end of the passage: excellent as a place to settle and to stay.",
+            howAr: "والعكسُ في آخر المقطع: ﴿خَٰلِدِينَ فِيهَاۚ حَسُنَتۡ مُسۡتَقَرّٗا وَمُقَامٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Furqan (25:66), read with 25:65 and 25:76",
+        refAr: "سورة الفرقان، الآية ٦٦، مع الآيتين ٦٥ و٧٦",
+        strength: "quran"
+      },
+      {
+        n: 68,
+        ar: "وَٱلَّذِينَ لَا يَدۡعُونَ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ وَلَا يَقۡتُلُونَ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّ وَلَا يَزۡنُونَۚ وَمَن يَفۡعَلۡ ذَٰلِكَ يَلۡقَ أَثَامٗا",
+        why: "And those who do not call on another god besides Allah, nor kill the soul Allah has made sacred except by right, nor commit zina. Whoever does that will meet the penalty.\n\nAbdullah ibn Mas'ud asked the Prophet ﷺ which sin is greatest. He said: to set up a rival to Allah when He created you; then to kill your child for fear he will eat with you; then to commit zina with your neighbour's wife. And this verse came down confirming it (al-Bukhari 4761).\n\nTwo verses later the door stays open: except whoever repents, believes and does righteous work (25:70). Al-An'am names the same sins among its commands (6:151).",
+        whyAr: "﴿وَٱلَّذِينَ لَا يَدۡعُونَ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ وَلَا يَقۡتُلُونَ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّ وَلَا يَزۡنُونَۚ وَمَن يَفۡعَلۡ ذَٰلِكَ يَلۡقَ أَثَامٗا﴾.\n\nسأل عبدُ الله بن مسعود النبيَّ ﷺ: أيُّ الذنب أعظم؟ فقال: أن تجعل لله ندًّا وهو خلقك، ثم أن تقتل ولدك خشيةَ أن يأكل معك، ثم أن تزني بزوجة جارك. ونزلت هذه الآيةُ تصديقًا لذلك (البخاري ٤٧٦١).\n\nوبعدها بآيتين يبقى البابُ مفتوحًا: ﴿إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلٗا صَٰلِحٗا﴾. وسورةُ الأنعام تذكر الذنوبَ نفسها بين أوامرها (الأنعام ١٥١).",
+        plain: "Abdullah ibn Mas'ud asked the Prophet ﷺ which sin is greatest. He said: to set up a rival to Allah when He created you; then to kill your child for fear he will eat with you; then to commit zina with your neighbour's wife. And this verse came down confirming it (al-Bukhari 4761). Two verses later the door stays open: except whoever repents, believes and does righteous work (25:70). Al-An'am names the same sins among its commands (6:151).",
+        plainAr: "سأل عبدُ الله بن مسعود النبيَّ ﷺ: أيُّ الذنب أعظم؟ فقال: أن تجعل لله ندًّا وهو خلقك، ثم أن تقتل ولدك خشيةَ أن يأكل معك، ثم أن تزني بزوجة جارك. ونزلت هذه الآيةُ تصديقًا لذلك (البخاري ٤٧٦١). وبعدها بآيتين يبقى البابُ مفتوحًا (الفرقان ٧٠): لمن رجع إلى الله تائبًا مؤمنًا وأحسن العمل. وسورةُ الأنعام تذكر الذنوبَ نفسها بين أوامرها (الأنعام ١٥١).",
+        links: [
+          {
+            ref: "Surah Al-Furqan (25:70)",
+            ar: "إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلٗا صَٰلِحٗا فَأُوْلَٰٓئِكَ يُبَدِّلُ ٱللَّهُ سَيِّـَٔاتِهِمۡ حَسَنَٰتٖۗ وَكَانَ ٱللَّهُ غَفُورٗا رَّحِيمٗا",
+            en: "Except for those who repent, believe and do righteous work. For them Allah will replace their evil deeds with good. And ever is Allah Forgiving and Merciful.",
+            how: "Two verses later: except whoever repents, believes and does righteous work.",
+            howAr: "وبعدها بآيتين: ﴿إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلٗا صَٰلِحٗا﴾."
+          },
+          {
+            ref: "Surah Al-An'am (6:151)",
+            ar: "۞ قُلۡ تَعَالَوۡاْ أَتۡلُ مَا حَرَّمَ رَبُّكُمۡ عَلَيۡكُمۡۖ أَلَّا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗاۖ وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُم مِّنۡ إِمۡلَٰقٖ نَّحۡنُ نَرۡزُقُكُمۡ وَإِيَّاهُمۡۖ وَلَا تَقۡرَبُواْ ٱلۡفَوَٰحِشَ مَا ظَهَرَ مِنۡهَا وَمَا بَطَنَۖ وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۚ ذَٰلِكُمۡ وَصَّىٰكُم بِهِۦ لَعَلَّكُمۡ تَعۡقِلُونَ",
+            en: "Say, \"Come, I will recite what your Lord has prohibited to you. [He commands] that you not associate anything with Him, and to parents, good treatment, and do not kill your children out of poverty; We will provide for you and them. And do not approach immoralities - what is apparent of them and what is concealed. And do not kill the soul which Allah has forbidden [to be killed] except by [legal] right. This has He instructed you that you may use reason.\"",
+            how: "The same sins in Al-An'am: associate nothing with Him, do not kill, do not approach indecencies.",
+            howAr: "والذنوبُ نفسُها في سورة الأنعام: ﴿أَلَّا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Furqan (25:68), read with 25:70 and 6:151; Sahih al-Bukhari 4761 (Abdullah ibn Mas'ud)",
+        refAr: "سورة الفرقان، الآية ٦٨، مع الآية ٧٠ وسورة الأنعام ١٥١؛ صحيح البخاري ٤٧٦١ عن عبد الله بن مسعود",
+        strength: "hadith"
       }
     ]
   },
@@ -10932,6 +11027,26 @@ const TADABBUR = {
         ref: "Surah An-Nisa (4:65), read with 4:59 and 24:51; Sahih al-Bukhari 4585 (Urwa, from az-Zubair)",
         refAr: "سورة النساء، الآية ٦٥، مع الآية ٥٩ وسورة النور ٥١؛ صحيح البخاري ٤٥٨٥ عن عروة عن الزبير",
         strength: "hadith"
+      },
+      {
+        n: 102,
+        ar: "وَإِذَا كُنتَ فِيهِمۡ فَأَقَمۡتَ لَهُمُ ٱلصَّلَوٰةَ فَلۡتَقُمۡ طَآئِفَةٞ مِّنۡهُم مَّعَكَ وَلۡيَأۡخُذُوٓاْ أَسۡلِحَتَهُمۡۖ فَإِذَا سَجَدُواْ فَلۡيَكُونُواْ مِن وَرَآئِكُمۡ وَلۡتَأۡتِ طَآئِفَةٌ أُخۡرَىٰ لَمۡ يُصَلُّواْ فَلۡيُصَلُّواْ مَعَكَ وَلۡيَأۡخُذُواْ حِذۡرَهُمۡ وَأَسۡلِحَتَهُمۡۗ وَدَّ ٱلَّذِينَ كَفَرُواْ لَوۡ تَغۡفُلُونَ عَنۡ أَسۡلِحَتِكُمۡ وَأَمۡتِعَتِكُمۡ فَيَمِيلُونَ عَلَيۡكُم مَّيۡلَةٗ وَٰحِدَةٗۚ وَلَا جُنَاحَ عَلَيۡكُمۡ إِن كَانَ بِكُمۡ أَذٗى مِّن مَّطَرٍ أَوۡ كُنتُم مَّرۡضَىٰٓ أَن تَضَعُوٓاْ أَسۡلِحَتَكُمۡۖ وَخُذُواْ حِذۡرَكُمۡۗ إِنَّ ٱللَّهَ أَعَدَّ لِلۡكَٰفِرِينَ عَذَابٗا مُّهِينٗا",
+        why: "When you are among them and lead them in prayer, let one group of them stand with you, carrying their weapons; when they have prostrated, let them move behind you, and let the other group, who have not prayed, come and pray with you, on guard and armed. The disbelievers wish you would neglect your weapons and your baggage, so they could fall on you in one assault. There is no blame on you if rain troubles you or you are ill, to lay down your weapons — but stay on guard. Allah has prepared a humiliating punishment for the disbelievers.\n\nThe verse teaches the prayer in fear in detail: the army divides, one group prays while the other guards, then they change places. Even facing the enemy, the prayer is prayed in congregation and behind the Prophet ﷺ.\n\nAl-Baqarah gave the general rule: if you are in fear, pray on foot or riding (2:239). This verse shows the form when the army can still stand in rows.",
+        whyAr: "﴿وَإِذَا كُنتَ فِيهِمۡ فَأَقَمۡتَ لَهُمُ ٱلصَّلَوٰةَ فَلۡتَقُمۡ طَآئِفَةٞ مِّنۡهُم مَّعَكَ وَلۡيَأۡخُذُوٓاْ أَسۡلِحَتَهُمۡۖ فَإِذَا سَجَدُواْ فَلۡيَكُونُواْ مِن وَرَآئِكُمۡ وَلۡتَأۡتِ طَآئِفَةٌ أُخۡرَىٰ لَمۡ يُصَلُّواْ فَلۡيُصَلُّواْ مَعَكَ وَلۡيَأۡخُذُواْ حِذۡرَهُمۡ وَأَسۡلِحَتَهُمۡۗ وَدَّ ٱلَّذِينَ كَفَرُواْ لَوۡ تَغۡفُلُونَ عَنۡ أَسۡلِحَتِكُمۡ وَأَمۡتِعَتِكُمۡ فَيَمِيلُونَ عَلَيۡكُم مَّيۡلَةٗ وَٰحِدَةٗۚ وَلَا جُنَاحَ عَلَيۡكُمۡ إِن كَانَ بِكُمۡ أَذٗى مِّن مَّطَرٍ أَوۡ كُنتُم مَّرۡضَىٰٓ أَن تَضَعُوٓاْ أَسۡلِحَتَكُمۡۖ وَخُذُواْ حِذۡرَكُمۡۗ إِنَّ ٱللَّهَ أَعَدَّ لِلۡكَٰفِرِينَ عَذَابٗا مُّهِينٗا﴾.\n\nتعلّم الآيةُ صلاةَ الخوف بالتفصيل: ينقسم الجيش، فتصلّي طائفةٌ وتحرس الأخرى، ثم تتبادلان المكان. فحتى أمامَ العدوّ تُصلّى الصلاةُ جماعةً خلف النبيّ ﷺ.\n\nوسورةُ البقرة ذكرت القاعدةَ العامّة: ﴿فَإِنۡ خِفۡتُمۡ فَرِجَالًا أَوۡ رُكۡبَانٗاۖ﴾. وهذه الآيةُ تبيّن الصورةَ حين يقدر الجيشُ على الوقوف صفوفًا.",
+        plain: "The verse teaches the prayer in fear in detail: the army divides, one group prays while the other guards, then they change places. Even facing the enemy, the prayer is prayed in congregation and behind the Prophet ﷺ. Al-Baqarah gave the general rule: if you are in fear, pray on foot or riding (2:239). This verse shows the form when the army can still stand in rows.",
+        plainAr: "تعلّم الآيةُ صلاةَ الخوف بالتفصيل: ينقسم الجيش، فتصلّي طائفةٌ وتحرس الأخرى، ثم تتبادلان المكان. فحتى أمامَ العدوّ تُصلّى الصلاةُ جماعةً خلف النبيّ ﷺ. وسورةُ البقرة ذكرت القاعدةَ العامّة (البقرة ٢٣٩): من خاف صلّى ماشيًا أو راكبًا. وهذه الآيةُ تبيّن الصورةَ حين يقدر الجيشُ على الوقوف صفوفًا.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:239)",
+            ar: "فَإِنۡ خِفۡتُمۡ فَرِجَالًا أَوۡ رُكۡبَانٗاۖ فَإِذَآ أَمِنتُمۡ فَٱذۡكُرُواْ ٱللَّهَ كَمَا عَلَّمَكُم مَّا لَمۡ تَكُونُواْ تَعۡلَمُونَ",
+            en: "And if you fear [an enemy, then pray] on foot or riding. But when you are secure, then remember Allah [in prayer], as He has taught you that which you did not [previously] know.",
+            how: "The general rule in Al-Baqarah: if you are in fear, pray on foot or riding.",
+            howAr: "والقاعدةُ العامّة في سورة البقرة: ﴿فَإِنۡ خِفۡتُمۡ فَرِجَالًا أَوۡ رُكۡبَانٗاۖ﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:102), read with 2:239",
+        refAr: "سورة النساء، الآية ١٠٢، مع سورة البقرة ٢٣٩",
+        strength: "quran"
       }
     ]
   },
@@ -12400,6 +12515,13 @@ const TADABBUR = {
             en: "And do not kill your children for fear of poverty. We provide for them and for you. Indeed, their killing is ever a great sin.",
             how: "The same command in Al-Isra: do not kill your children for fear of poverty; We provide for them and for you.",
             howAr: "والأمرُ نفسُه في سورة الإسراء: ﴿وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُمۡ خَشۡيَةَ إِمۡلَٰقٖۖ نَّحۡنُ نَرۡزُقُهُمۡ وَإِيَّاكُمۡۚ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:68)",
+            ar: "وَٱلَّذِينَ لَا يَدۡعُونَ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ وَلَا يَقۡتُلُونَ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّ وَلَا يَزۡنُونَۚ وَمَن يَفۡعَلۡ ذَٰلِكَ يَلۡقَ أَثَامٗا",
+            en: "And those who do not invoke with Allah another deity or kill the soul which Allah has forbidden [to be killed], except by right, and do not commit unlawful sexual intercourse. And whoever should do that will meet a penalty.",
+            how: "The same sins in Al-Furqan: those who do not call on another god besides Allah, nor kill, nor commit zina.",
+            howAr: "والذنوبُ نفسُها في سورة الفرقان: ﴿وَٱلَّذِينَ لَا يَدۡعُونَ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ وَلَا يَقۡتُلُونَ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّ وَلَا يَزۡنُونَۚ﴾."
           }
         ],
         ref: "Surah Al-An'am (6:151), read with 6:152-153 and 17:23-33",
@@ -18442,6 +18564,13 @@ const TADABBUR = {
             en: "And they say, \"O you upon whom the message has been sent down, indeed you are mad.",
             how: "Al-Hijr gives the same charge, joined to the same word: O you to whom the Reminder has been sent down, you are surely mad.",
             howAr: "الحِجرُ تذكر التهمةَ نفسها مقرونةً بالكلمة نفسها: ﴿وَقَالُواْ يَٰٓأَيُّهَا ٱلَّذِي نُزِّلَ عَلَيۡهِ ٱلذِّكۡرُ إِنَّكَ لَمَجۡنُونٞ﴾."
+          },
+          {
+            ref: "Surah At-Takwir (81:27)",
+            ar: "إِنۡ هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ",
+            en: "It is not except a reminder to the worlds",
+            how: "At-Takwir says the same: it is nothing but a reminder for all the worlds.",
+            howAr: "وسورةُ التكوير تقول ذلك: ﴿إِنۡ هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ﴾."
           }
         ],
         ref: "Surah Al-Qalam (68:51-52)",
@@ -27436,6 +27565,13 @@ const TADABBUR = {
             en: "“And never say of anything: I am going to do that tomorrow.”",
             how: "At-Takwir states the fact — you do not will unless Allah wills. Al-Kahf turns the fact into a rule for how a man speaks about tomorrow, and adds what to do when he forgets it.",
             howAr: "قرّرت التكويرُ الحقيقة: لا تشاؤون إلّا أن يشاء الله. وحوّلت الكهفُ الحقيقةَ إلى أدبٍ في الكلام عن الغد، وزادت ما يُصنع إذا نسيه المرء."
+          },
+          {
+            ref: "Surah At-Takwir (81:28)",
+            ar: "لِمَن شَآءَ مِنكُمۡ أَن يَسۡتَقِيمَ",
+            en: "For whoever wills among you to take a right course.",
+            how: "The verse before: for whoever of you wills to go straight.",
+            howAr: "والآيةُ التي قبلها: ﴿لِمَن شَآءَ مِنكُمۡ أَن يَسۡتَقِيمَ﴾."
           }
         ]
       },
@@ -27521,6 +27657,13 @@ const TADABBUR = {
             en: "And your companion is not [at all] mad.",
             how: "The verse before: your companion is not mad.",
             howAr: "والآيةُ التي قبلها: ﴿وَمَا صَاحِبُكُم بِمَجۡنُونٖ﴾."
+          },
+          {
+            ref: "Surah At-Takwir (81:24)",
+            ar: "وَمَا هُوَ عَلَى ٱلۡغَيۡبِ بِضَنِينٖ",
+            en: "And Muhammad is not a withholder of [knowledge of] the unseen.",
+            how: "The verse after: and he does not withhold the unseen.",
+            howAr: "والآيةُ التي بعدها: ﴿وَمَا هُوَ عَلَى ٱلۡغَيۡبِ بِضَنِينٖ﴾."
           }
         ],
         ref: "Surah At-Takwir (81:23), read with 81:19-22 and 53:13; Sahih Muslim, Book of Faith (Masruq, from A'ishah)",
@@ -27548,10 +27691,125 @@ const TADABBUR = {
             en: "You are not, [O Muhammad], by the favor of your Lord, a madman.",
             how: "The same answer in Al-Qalam: by the grace of your Lord, you are not mad.",
             howAr: "والجوابُ نفسُه في سورة القلم: ﴿مَآ أَنتَ بِنِعۡمَةِ رَبِّكَ بِمَجۡنُونٖ﴾."
+          },
+          {
+            ref: "Surah At-Takwir (81:24)",
+            ar: "وَمَا هُوَ عَلَى ٱلۡغَيۡبِ بِضَنِينٖ",
+            en: "And Muhammad is not a withholder of [knowledge of] the unseen.",
+            how: "Two verses after: and he does not withhold the unseen.",
+            howAr: "وبعدها بآيتين: ﴿وَمَا هُوَ عَلَى ٱلۡغَيۡبِ بِضَنِينٖ﴾."
           }
         ],
         ref: "Surah At-Takwir (81:22), read with 81:15-23 and 68:2",
         refAr: "سورة التكوير، الآية ٢٢، مع الآيات ١٥ إلى ٢٣ وسورة القلم ٢",
+        strength: "quran"
+      },
+      {
+        n: 24,
+        ar: "وَمَا هُوَ عَلَى ٱلۡغَيۡبِ بِضَنِينٖ",
+        why: "And he does not withhold the unseen.\n\nWhatever of the unseen was revealed to the Prophet ﷺ, he did not keep it back: he passed it on to everyone.\n\nIt comes right after the two answers to the Quraysh: your companion is not mad (81:22), and he certainly saw Jibril on the clear horizon (81:23).",
+        whyAr: "﴿وَمَا هُوَ عَلَى ٱلۡغَيۡبِ بِضَنِينٖ﴾.\n\nما نزل على رسول الله ﷺ من علم الغيب لم يحبسه: بلّغه للناس كلّهم.\n\nوتأتي بعد جوابين لقريش: ﴿وَمَا صَاحِبُكُم بِمَجۡنُونٖ﴾، و﴿وَلَقَدۡ رَءَاهُ بِٱلۡأُفُقِ ٱلۡمُبِينِ﴾.",
+        plain: "Whatever of the unseen was revealed to the Prophet ﷺ, he did not keep it back: he passed it on to everyone. It comes right after the two answers to the Quraysh: your companion is not mad (81:22), and he certainly saw Jibril on the clear horizon (81:23).",
+        plainAr: "ما نزل على رسول الله ﷺ من علم الغيب لم يحبسه: بلّغه للناس كلّهم. وتأتي بعد جوابين لقريش: صاحبُكم ليس مجنونًا (التكوير ٢٢)، وقد رأى جبريلَ في الأفق الواضح (التكوير ٢٣).",
+        links: [
+          {
+            ref: "Surah At-Takwir (81:23)",
+            ar: "وَلَقَدۡ رَءَاهُ بِٱلۡأُفُقِ ٱلۡمُبِينِ",
+            en: "And he has already seen Gabriel in the clear horizon.",
+            how: "The verse before: he certainly saw him on the clear horizon.",
+            howAr: "والآيةُ التي قبلها: ﴿وَلَقَدۡ رَءَاهُ بِٱلۡأُفُقِ ٱلۡمُبِينِ﴾."
+          },
+          {
+            ref: "Surah At-Takwir (81:22)",
+            ar: "وَمَا صَاحِبُكُم بِمَجۡنُونٖ",
+            en: "And your companion is not [at all] mad.",
+            how: "Two verses before: your companion is not mad.",
+            howAr: "وقبلها بآيتين: ﴿وَمَا صَاحِبُكُم بِمَجۡنُونٖ﴾."
+          }
+        ],
+        ref: "Surah At-Takwir (81:24), read with 81:22-23",
+        refAr: "سورة التكوير، الآية ٢٤، مع الآيتين ٢٢ و٢٣",
+        strength: "quran"
+      },
+      {
+        n: 26,
+        ar: "فَأَيۡنَ تَذۡهَبُونَ",
+        why: "So where are you going?\n\nTwo words, a question to everyone who turns away. After the oaths, the proofs and the witness (81:15-25), the surah stops and asks: having heard all this, where will you go?\n\nThe next verse answers: it is nothing but a reminder for all the worlds (81:27).",
+        whyAr: "﴿فَأَيۡنَ تَذۡهَبُونَ﴾.\n\nكلمتان، سؤالٌ لكلّ معرض. فبعد الأقسام والحجج والشهادة (التكوير ١٥-٢٥) تتوقّف السورةُ وتسأل: بعد أن سمعتم هذا كلَّه، إلى أين تذهبون؟\n\nوالآيةُ التالية تجيب: ﴿إِنۡ هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ﴾.",
+        plain: "Two words, a question to everyone who turns away. After the oaths, the proofs and the witness (81:15-25), the surah stops and asks: having heard all this, where will you go? The next verse answers: it is nothing but a reminder for all the worlds (81:27).",
+        plainAr: "كلمتان، سؤالٌ لكلّ معرض. فبعد الأقسام والحجج والشهادة (التكوير ١٥-٢٥) تتوقّف السورةُ وتسأل: بعد أن سمعتم هذا كلَّه، إلى أين تذهبون؟ والآيةُ التالية تجيب (التكوير ٢٧): إنّه تذكيرٌ للعالمين كلّهم.",
+        links: [
+          {
+            ref: "Surah At-Takwir (81:27)",
+            ar: "إِنۡ هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ",
+            en: "It is not except a reminder to the worlds",
+            how: "The verse after: it is nothing but a reminder for all the worlds.",
+            howAr: "والآيةُ التي بعدها: ﴿إِنۡ هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ﴾."
+          }
+        ],
+        ref: "Surah At-Takwir (81:26), read with 81:15-27",
+        refAr: "سورة التكوير، الآية ٢٦، مع الآيات ١٥ إلى ٢٧",
+        strength: "quran"
+      },
+      {
+        n: 27,
+        ar: "إِنۡ هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ",
+        why: "It is nothing but a reminder for all the worlds.\n\nThe answer to 'where are you going?' (81:26): the Quran is not for one tribe or one age; it is a reminder for all the worlds.\n\nAl-Qalam closes with nearly the same words (68:52). And the next verse says who benefits: whoever of you wills to go straight (81:28).",
+        whyAr: "﴿إِنۡ هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ﴾.\n\nوهي جوابُ السؤال: إلى أين تذهبون (التكوير ٢٦)؟ فالقرآنُ ليس لقبيلةٍ واحدة ولا لعصرٍ واحد، بل تذكيرٌ للعالمين كلّهم.\n\nوسورةُ القلم تُختم بكلماتٍ قريبة: ﴿وَمَا هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ﴾. والآيةُ التالية تذكر من ينتفع: ﴿لِمَن شَآءَ مِنكُمۡ أَن يَسۡتَقِيمَ﴾.",
+        plain: "The answer to 'where are you going?' (81:26): the Quran is not for one tribe or one age; it is a reminder for all the worlds. Al-Qalam closes with nearly the same words (68:52). And the next verse says who benefits: whoever of you wills to go straight (81:28).",
+        plainAr: "جوابُ السؤال: إلى أين تذهبون (التكوير ٢٦)؟ فالقرآنُ ليس لقبيلةٍ واحدة ولا لعصرٍ واحد، بل تذكيرٌ للعالمين كلّهم. وسورةُ القلم تُختم بكلماتٍ قريبة (القلم ٥٢). والآيةُ التالية تذكر من ينتفع (التكوير ٢٨): من أراد منكم الاستقامة.",
+        links: [
+          {
+            ref: "Surah At-Takwir (81:26)",
+            ar: "فَأَيۡنَ تَذۡهَبُونَ",
+            en: "So where are you going?",
+            how: "The question it answers: so where are you going?",
+            howAr: "والسؤالُ الذي تجيبه: ﴿فَأَيۡنَ تَذۡهَبُونَ﴾."
+          },
+          {
+            ref: "Surah At-Takwir (81:28)",
+            ar: "لِمَن شَآءَ مِنكُمۡ أَن يَسۡتَقِيمَ",
+            en: "For whoever wills among you to take a right course.",
+            how: "The verse after: for whoever of you wills to go straight.",
+            howAr: "والآيةُ التي بعدها: ﴿لِمَن شَآءَ مِنكُمۡ أَن يَسۡتَقِيمَ﴾."
+          },
+          {
+            ref: "Surah Al-Qalam (68:52)",
+            ar: "وَمَا هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ",
+            en: "But it is not except a reminder to the worlds.",
+            how: "Al-Qalam closes the same way: it is nothing but a reminder for all the worlds.",
+            howAr: "وخاتمةُ سورة القلم: ﴿وَمَا هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ﴾."
+          }
+        ],
+        ref: "Surah At-Takwir (81:27), read with 81:26, 81:28 and 68:52",
+        refAr: "سورة التكوير، الآية ٢٧، مع الآيتين ٢٦ و٢٨ وسورة القلم ٥٢",
+        strength: "quran"
+      },
+      {
+        n: 28,
+        ar: "لِمَن شَآءَ مِنكُمۡ أَن يَسۡتَقِيمَ",
+        why: "For whoever of you wills to go straight.\n\nThe reminder is for all the worlds (81:27), but it benefits the one who wants to go straight. The choice is placed in the person's own will.\n\nAnd the last verse of the surah sets that will in its place: you do not will unless Allah wills, the Lord of the worlds (81:29).",
+        whyAr: "﴿لِمَن شَآءَ مِنكُمۡ أَن يَسۡتَقِيمَ﴾.\n\nالتذكيرُ للعالمين كلّهم (التكوير ٢٧)، لكنّ الذي ينتفع به هو من يريد الاستقامة. فالاختيارُ موضوعٌ في إرادة الإنسان نفسه.\n\nوآخرُ آيةٍ في السورة تضع هذه الإرادةَ في موضعها: ﴿وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّ ٱلۡعَٰلَمِينَ﴾.",
+        plain: "The reminder is for all the worlds (81:27), but it benefits the one who wants to go straight. The choice is placed in the person's own will. And the last verse of the surah sets that will in its place: you do not will unless Allah wills, the Lord of the worlds (81:29).",
+        plainAr: "التذكيرُ للعالمين كلّهم (التكوير ٢٧)، لكنّ الذي ينتفع به هو من يريد الاستقامة. فالاختيارُ موضوعٌ في إرادة الإنسان نفسه. وآخرُ آيةٍ في السورة تضع هذه الإرادةَ في موضعها (التكوير ٢٩): مشيئةُ الإنسان تابعةٌ لمشيئة ربّه.",
+        links: [
+          {
+            ref: "Surah At-Takwir (81:27)",
+            ar: "إِنۡ هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ",
+            en: "It is not except a reminder to the worlds",
+            how: "The verse before: it is nothing but a reminder for all the worlds.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنۡ هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ﴾."
+          },
+          {
+            ref: "Surah At-Takwir (81:29)",
+            ar: "وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّ ٱلۡعَٰلَمِينَ",
+            en: "And you do not will except that Allah wills - Lord of the worlds.",
+            how: "The verse after: you do not will unless Allah wills, the Lord of the worlds.",
+            howAr: "والآيةُ التي بعدها: ﴿وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّ ٱلۡعَٰلَمِينَ﴾."
+          }
+        ],
+        ref: "Surah At-Takwir (81:28), read with 81:27 and 81:29",
+        refAr: "سورة التكوير، الآية ٢٨، مع الآيتين ٢٧ و٢٩",
         strength: "quran"
       }
     ]

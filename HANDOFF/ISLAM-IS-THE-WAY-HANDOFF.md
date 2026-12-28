@@ -8584,6 +8584,13 @@ the home count 578 → 666, runs counted in full):**
     Arqam: no more talking in the prayer), 2790 (Abu Hurairah: ask for
     al-Firdaws); Ibn Kathir on 'witnessing falsehood' (25:72). Return
     links added in 25:63, 8:2, 32:16, 51:17, 68:1, 23:9, 18:107). Home 1138.
+71. 4:102 (pointed at) and 81:24, 81:26, 81:27, 81:28, 25:65, 25:66,
+    25:68 (Monday fill 28 December 2026, night; al-Bukhari 4761 (Ibn
+    Mas'ud: the greatest sins, and 25:68 came down confirming it); Ibn
+    Kathir on gharam (25:65). Return links added in 81:23, 81:22, 68:51,
+    81:29, 25:64, 25:70, 6:151). Home 1146. reader_live_this_verse timed
+    out once on Page.goto (30 s) and passed on two re-runs — a load
+    timeout, not a fault; re-run before deciding.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
