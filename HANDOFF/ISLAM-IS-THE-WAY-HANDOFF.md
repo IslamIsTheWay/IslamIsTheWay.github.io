@@ -8701,6 +8701,11 @@ al-Bukhari 4547 — told without «», because its wording repeats 3:7) —
 home 999 verses in 35 areas. Script: life_differ2.py. The builder caught
 eight retellings that kept the Mushaf's order (2:213, 6:159, 42:13, 3:7).
 The banned-word grep flags 'قطّعوا' for قطّ — a different word, left.
+Monday fill, 28 December 2026, night: When the forbidden is called by
+another name 14→19 (9:37 with al-Bukhari 4662 — Abu Bakrah, the twelve
+months; 7:28; 16:116; 10:59; 16:63) — home 1004 verses in 35 areas.
+Script: life_names2.py in C:\Users\User\iitw-monday-sets. The builder
+caught two retellings (16:116 'افترى على الله الكذب', 16:63).
 
 ## The Monday fill task (scheduled 4 December 2026)
 
