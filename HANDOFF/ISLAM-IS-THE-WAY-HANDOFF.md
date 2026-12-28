@@ -8549,6 +8549,11 @@ the home count 578 → 666, runs counted in full):**
     added in 42:40, 3:191, 2:249). Home 1098. Sets 54-65 ran in one
     evening while the owner's own session also used the 5-hour window:
     5-hour went 6% → about 80%, weekly 56% → 66%.
+66. 2:251, 3:193, 37:10, 53:17, 58:4 (pointed at) and 3:194, 3:195, 37:9
+    (Monday fill 28 December 2026, evening; Quran only. Return links
+    added in 37:8 and 16:97). Home 1106. The run stopped here on the
+    5-hour rule (84% before this set). Pointed-at verses left for the
+    next run: 22:40, 53:11, 4:92 (and whatever this set's links add).
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

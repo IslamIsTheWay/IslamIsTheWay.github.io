@@ -3646,6 +3646,33 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:250), read with 2:249 and 2:251",
         refAr: "سورة البقرة، الآية ٢٥٠، مع الآيتين ٢٤٩ و٢٥١",
         strength: "quran"
+      },
+      {
+        n: 251,
+        ar: "فَهَزَمُوهُم بِإِذۡنِ ٱللَّهِ وَقَتَلَ دَاوُۥدُ جَالُوتَ وَءَاتَىٰهُ ٱللَّهُ ٱلۡمُلۡكَ وَٱلۡحِكۡمَةَ وَعَلَّمَهُۥ مِمَّا يَشَآءُۗ وَلَوۡلَا دَفۡعُ ٱللَّهِ ٱلنَّاسَ بَعۡضَهُم بِبَعۡضٖ لَّفَسَدَتِ ٱلۡأَرۡضُ وَلَٰكِنَّ ٱللَّهَ ذُو فَضۡلٍ عَلَى ٱلۡعَٰلَمِينَ",
+        why: "So they defeated them by Allah's leave, and Dawud killed Jalut, and Allah gave him kingship and wisdom and taught him what He willed. Were it not for Allah repelling some people by means of others, the earth would be ruined; but Allah is full of grace to all the worlds.\n\nThe du'a of the verse before — patience, firm feet, victory (2:250) — is answered here. And the young Dawud, not the king, is the one who kills Jalut; then he is given kingship and wisdom.\n\nThe verse ends with a law of history: Allah checks some people by others, or corruption would fill the earth. Al-Hajj says the same: were it not for that, monasteries, churches, synagogues and mosques where Allah's name is often mentioned would have been destroyed (22:40).",
+        whyAr: "﴿فَهَزَمُوهُم بِإِذۡنِ ٱللَّهِ وَقَتَلَ دَاوُۥدُ جَالُوتَ وَءَاتَىٰهُ ٱللَّهُ ٱلۡمُلۡكَ وَٱلۡحِكۡمَةَ وَعَلَّمَهُۥ مِمَّا يَشَآءُۗ وَلَوۡلَا دَفۡعُ ٱللَّهِ ٱلنَّاسَ بَعۡضَهُم بِبَعۡضٖ لَّفَسَدَتِ ٱلۡأَرۡضُ وَلَٰكِنَّ ٱللَّهَ ذُو فَضۡلٍ عَلَى ٱلۡعَٰلَمِينَ﴾.\n\nفدعاءُ الآية قبلها، الصبرُ وثباتُ الأقدام والنصر، يُستجاب هنا. وداود، لا الملك، هو الذي يقتل جالوت، ثم يُعطى المُلكَ والحكمة.\n\nوتختم الآيةُ بسنّةٍ من سنن التاريخ: يكفّ اللهُ بعضَ الناس ببعض، وإلا عمّ الفسادُ الأرض. وسورةُ الحجّ تقول ذلك: ﴿وَلَوۡلَا دَفۡعُ ٱللَّهِ ٱلنَّاسَ بَعۡضَهُم بِبَعۡضٖ لَّهُدِّمَتۡ صَوَٰمِعُ وَبِيَعٞ وَصَلَوَٰتٞ وَمَسَٰجِدُ يُذۡكَرُ فِيهَا ٱسۡمُ ٱللَّهِ كَثِيرٗاۗ﴾.",
+        plain: "The du'a of the verse before — patience, firm feet, victory (2:250) — is answered here. And Dawud, not the king, is the one who kills Jalut; then he is given kingship and wisdom. The verse ends with a law of history: Allah checks some people by others, or corruption would fill the earth. Al-Hajj says the same: without it, monasteries, churches, synagogues and mosques where Allah's name is often mentioned would be destroyed (22:40).",
+        plainAr: "دعاءُ الآية قبلها، الصبرُ وثباتُ الأقدام والنصر (البقرة ٢٥٠)، يُستجاب هنا. وداود، لا الملك، هو الذي يقتل جالوت، ثم يُعطى المُلكَ والحكمة. وتختم الآيةُ بسنّةٍ من سنن التاريخ: يكفّ اللهُ بعضَ الناس ببعض، وإلا عمّ الفسادُ الأرض. وسورةُ الحجّ تقول ذلك (الحج ٤٠): لولا هذا الدفع لهُدمت أماكنُ العبادة التي يُذكر فيها اللهُ كثيرًا.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:250)",
+            ar: "وَلَمَّا بَرَزُواْ لِجَالُوتَ وَجُنُودِهِۦ قَالُواْ رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ",
+            en: "And when they went forth to [face] Goliath and his soldiers, they said, \"Our Lord, pour upon us patience and plant firmly our feet and give us victory over the disbelieving people.\"",
+            how: "The verse before: our Lord, pour patience upon us, make our feet firm, and help us against the disbelieving people.",
+            howAr: "والآيةُ التي قبلها: ﴿رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Hajj (22:40)",
+            ar: "ٱلَّذِينَ أُخۡرِجُواْ مِن دِيَٰرِهِم بِغَيۡرِ حَقٍّ إِلَّآ أَن يَقُولُواْ رَبُّنَا ٱللَّهُۗ وَلَوۡلَا دَفۡعُ ٱللَّهِ ٱلنَّاسَ بَعۡضَهُم بِبَعۡضٖ لَّهُدِّمَتۡ صَوَٰمِعُ وَبِيَعٞ وَصَلَوَٰتٞ وَمَسَٰجِدُ يُذۡكَرُ فِيهَا ٱسۡمُ ٱللَّهِ كَثِيرٗاۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓۚ إِنَّ ٱللَّهَ لَقَوِيٌّ عَزِيزٌ",
+            en: "[They are] those who have been evicted from their homes without right - only because they say, \"Our Lord is Allah.\" And were it not that Allah checks the people, some by means of others, there would have been demolished monasteries, churches, synagogues, and mosques in which the name of Allah is much mentioned. And Allah will surely support those who support Him. Indeed, Allah is Powerful and Exalted in Might.",
+            how: "The same law in Al-Hajj: were it not for Allah repelling some people by others, places of worship would have been destroyed.",
+            howAr: "والسنّةُ نفسُها في سورة الحجّ: ﴿وَلَوۡلَا دَفۡعُ ٱللَّهِ ٱلنَّاسَ بَعۡضَهُم بِبَعۡضٖ لَّهُدِّمَتۡ صَوَٰمِعُ وَبِيَعٞ وَصَلَوَٰتٞ وَمَسَٰجِدُ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:251), read with 2:250 and 22:40",
+        refAr: "سورة البقرة، الآية ٢٥١، مع الآية ٢٥٠ وسورة الحج ٤٠",
+        strength: "quran"
       }
     ]
   },
@@ -9352,6 +9379,87 @@ const TADABBUR = {
         ref: "Surah Al Imran (3:192), read with 3:191 and 3:193",
         refAr: "سورة آل عمران، الآية ١٩٢، مع الآيتين ١٩١ و١٩٣",
         strength: "quran"
+      },
+      {
+        n: 193,
+        ar: "رَّبَّنَآ إِنَّنَا سَمِعۡنَا مُنَادِيٗا يُنَادِي لِلۡإِيمَٰنِ أَنۡ ءَامِنُواْ بِرَبِّكُمۡ فَـَٔامَنَّاۚ رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ",
+        why: "Our Lord, we have heard a caller calling to faith — 'believe in your Lord' — and we believed. Our Lord, forgive us our sins, wipe away our bad deeds, and take us at death with the righteous.\n\nThe people of understanding (3:190-191) did not reach faith by reflection alone: they heard a caller, and answered. Their du'a then asks three things: forgiveness of sins, the wiping away of bad deeds, and a good end among the righteous.\n\nThe verse before is their fear: whoever You admit into the Fire, You have disgraced him (3:192). The verse after is their hope: grant us what You promised us through Your messengers (3:194).",
+        whyAr: "﴿رَّبَّنَآ إِنَّنَا سَمِعۡنَا مُنَادِيٗا يُنَادِي لِلۡإِيمَٰنِ أَنۡ ءَامِنُواْ بِرَبِّكُمۡ فَـَٔامَنَّاۚ رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ﴾.\n\nفأولو الألباب لم يصلوا إلى الإيمان بالتفكّر وحده: سمعوا داعيًا، فأجابوه. ثم يطلب دعاؤهم ثلاثةَ أمور: مغفرةَ الذنوب، ومحوَ السيّئات، وخاتمةً حسنةً مع الصالحين.\n\nوالآيةُ التي قبلها خوفُهم: ﴿رَبَّنَآ إِنَّكَ مَن تُدۡخِلِ ٱلنَّارَ فَقَدۡ أَخۡزَيۡتَهُۥۖ﴾. والآيةُ التي بعدها رجاؤهم: ﴿رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ﴾.",
+        plain: "The people of understanding (3:190-191) did not reach faith by reflection alone: they heard a caller, and answered. Their du'a then asks three things: forgiveness of sins, the wiping away of bad deeds, and a good end among the righteous. The verse before is their fear: whoever You admit into the Fire, You have disgraced him (3:192). The verse after is their hope: grant us what You promised us through Your messengers (3:194).",
+        plainAr: "أولو الألباب (آل عمران ١٩٠-١٩١) لم يصلوا إلى الإيمان بالتفكّر وحده: سمعوا داعيًا، فأجابوه. ثم يطلب دعاؤهم ثلاثةَ أمور: مغفرةَ الذنوب، ومحوَ السيّئات، وخاتمةً حسنةً مع الصالحين. والآيةُ التي قبلها خوفُهم (آل عمران ١٩٢): من دخل النارَ فقد خُذل. والآيةُ التي بعدها رجاؤهم (آل عمران ١٩٤): أن يُعطَوا ما وُعدوا به على ألسنة الرسل.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:192)",
+            ar: "رَبَّنَآ إِنَّكَ مَن تُدۡخِلِ ٱلنَّارَ فَقَدۡ أَخۡزَيۡتَهُۥۖ وَمَا لِلظَّٰلِمِينَ مِنۡ أَنصَارٖ",
+            en: "Our Lord, indeed whoever You admit to the Fire - You have disgraced him, and for the wrongdoers there are no helpers.",
+            how: "The verse before: our Lord, whoever You admit into the Fire, You have disgraced him.",
+            howAr: "والآيةُ التي قبلها: ﴿رَبَّنَآ إِنَّكَ مَن تُدۡخِلِ ٱلنَّارَ فَقَدۡ أَخۡزَيۡتَهُۥۖ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:194)",
+            ar: "رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخۡزِنَا يَوۡمَ ٱلۡقِيَٰمَةِۖ إِنَّكَ لَا تُخۡلِفُ ٱلۡمِيعَادَ",
+            en: "Our Lord, and grant us what You promised us through Your messengers and do not disgrace us on the Day of Resurrection. Indeed, You do not fail in [Your] promise.\"",
+            how: "The verse after: our Lord, grant us what You promised us through Your messengers.",
+            howAr: "والآيةُ التي بعدها: ﴿رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ﴾."
+          }
+        ],
+        ref: "Surah Al Imran (3:193), read with 3:190-192 and 3:194",
+        refAr: "سورة آل عمران، الآية ١٩٣، مع الآيات ١٩٠ إلى ١٩٢ والآية ١٩٤",
+        strength: "quran"
+      },
+      {
+        n: 194,
+        ar: "رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخۡزِنَا يَوۡمَ ٱلۡقِيَٰمَةِۖ إِنَّكَ لَا تُخۡلِفُ ٱلۡمِيعَادَ",
+        why: "Our Lord, grant us what You promised us through Your messengers, and do not disgrace us on the Day of Resurrection. You never break Your promise.\n\nThe last line of their du'a turns to hope: the promise brought by the messengers. And they ask not to be disgraced — the same word they feared at the start (3:192).\n\nThen comes the answer: their Lord responded — I will not let the work of any of you be lost, male or female; you are of one another (3:195).",
+        whyAr: "﴿رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخۡزِنَا يَوۡمَ ٱلۡقِيَٰمَةِۖ إِنَّكَ لَا تُخۡلِفُ ٱلۡمِيعَادَ﴾.\n\nآخرُ دعائهم يتّجه إلى الرجاء: وعدِ الله الذي بلّغه رسلُه. ويسألون ألّا يُخزَوا، وهي الكلمةُ نفسها التي خافوها في أوّل الدعاء.\n\nثم يأتي الجواب: ﴿فَٱسۡتَجَابَ لَهُمۡ رَبُّهُمۡ أَنِّي لَآ أُضِيعُ عَمَلَ عَٰمِلٖ مِّنكُم مِّن ذَكَرٍ أَوۡ أُنثَىٰۖ بَعۡضُكُم مِّنۢ بَعۡضٖۖ﴾.",
+        plain: "The last line of their du'a turns to hope: the promise brought by the messengers. And they ask not to be disgraced — the same word they feared at the start (3:192). Then comes the answer: their Lord responded — I will not let the work of any of you be lost, male or female; you are of one another (3:195).",
+        plainAr: "آخرُ دعائهم يتّجه إلى الرجاء: وعدِ الله الذي بلّغه رسلُه. ويسألون ألّا يُخزَوا، وهي الكلمةُ نفسها التي خافوها في أوّل الدعاء (آل عمران ١٩٢). ثم يأتي الجواب (آل عمران ١٩٥): استجاب ربُّهم، فلا يضيع عملُ أحدٍ منهم، رجلًا كان أو امرأة.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:193)",
+            ar: "رَّبَّنَآ إِنَّنَا سَمِعۡنَا مُنَادِيٗا يُنَادِي لِلۡإِيمَٰنِ أَنۡ ءَامِنُواْ بِرَبِّكُمۡ فَـَٔامَنَّاۚ رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ",
+            en: "Our Lord, indeed we have heard a caller calling to faith, [saying], 'Believe in your Lord,' and we have believed. Our Lord, so forgive us our sins and remove from us our misdeeds and cause us to die with the righteous.",
+            how: "The verse before: our Lord, we heard a caller calling to faith, and we believed; forgive us our sins.",
+            howAr: "والآيةُ التي قبلها: ﴿رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:195)",
+            ar: "فَٱسۡتَجَابَ لَهُمۡ رَبُّهُمۡ أَنِّي لَآ أُضِيعُ عَمَلَ عَٰمِلٖ مِّنكُم مِّن ذَكَرٍ أَوۡ أُنثَىٰۖ بَعۡضُكُم مِّنۢ بَعۡضٖۖ فَٱلَّذِينَ هَاجَرُواْ وَأُخۡرِجُواْ مِن دِيَٰرِهِمۡ وَأُوذُواْ فِي سَبِيلِي وَقَٰتَلُواْ وَقُتِلُواْ لَأُكَفِّرَنَّ عَنۡهُمۡ سَيِّـَٔاتِهِمۡ وَلَأُدۡخِلَنَّهُمۡ جَنَّٰتٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ ثَوَابٗا مِّنۡ عِندِ ٱللَّهِۚ وَٱللَّهُ عِندَهُۥ حُسۡنُ ٱلثَّوَابِ",
+            en: "And their Lord responded to them, \"Never will I allow to be lost the work of [any] worker among you, whether male or female; you are of one another. So those who emigrated or were evicted from their homes or were harmed in My cause or fought or were killed - I will surely remove from them their misdeeds, and I will surely admit them to gardens beneath which rivers flow as reward from Allah, and Allah has with Him the best reward.\"",
+            how: "The answer: their Lord responded — I will not let the work of any of you be lost, male or female.",
+            howAr: "والجواب: ﴿فَٱسۡتَجَابَ لَهُمۡ رَبُّهُمۡ أَنِّي لَآ أُضِيعُ عَمَلَ عَٰمِلٖ مِّنكُم مِّن ذَكَرٍ أَوۡ أُنثَىٰۖ﴾."
+          }
+        ],
+        ref: "Surah Al Imran (3:194), read with 3:192, 3:193 and 3:195",
+        refAr: "سورة آل عمران، الآية ١٩٤، مع الآيات ١٩٢ و١٩٣ و١٩٥",
+        strength: "quran"
+      },
+      {
+        n: 195,
+        ar: "فَٱسۡتَجَابَ لَهُمۡ رَبُّهُمۡ أَنِّي لَآ أُضِيعُ عَمَلَ عَٰمِلٖ مِّنكُم مِّن ذَكَرٍ أَوۡ أُنثَىٰۖ بَعۡضُكُم مِّنۢ بَعۡضٖۖ فَٱلَّذِينَ هَاجَرُواْ وَأُخۡرِجُواْ مِن دِيَٰرِهِمۡ وَأُوذُواْ فِي سَبِيلِي وَقَٰتَلُواْ وَقُتِلُواْ لَأُكَفِّرَنَّ عَنۡهُمۡ سَيِّـَٔاتِهِمۡ وَلَأُدۡخِلَنَّهُمۡ جَنَّٰتٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ ثَوَابٗا مِّنۡ عِندِ ٱللَّهِۚ وَٱللَّهُ عِندَهُۥ حُسۡنُ ٱلثَّوَابِ",
+        why: "Their Lord answered them: I will not let the work of any worker among you be lost, male or female — you are of one another. Those who emigrated, were driven from their homes, were harmed in My way, fought and were killed — I will wipe away their bad deeds and admit them to gardens with rivers flowing beneath, a reward from Allah; and with Allah is the best reward.\n\nThe long du'a of the people of understanding (3:191-194) receives a direct reply: their Lord answered. And the answer begins with equality: no work is lost, whether a man's or a woman's.\n\nAn-Nahl gives the same promise: whoever does good, male or female, and is a believer, We will give a good life (16:97). The verse then honours those who paid most for their faith: driven out, harmed, killed.",
+        whyAr: "﴿فَٱسۡتَجَابَ لَهُمۡ رَبُّهُمۡ أَنِّي لَآ أُضِيعُ عَمَلَ عَٰمِلٖ مِّنكُم مِّن ذَكَرٍ أَوۡ أُنثَىٰۖ بَعۡضُكُم مِّنۢ بَعۡضٖۖ فَٱلَّذِينَ هَاجَرُواْ وَأُخۡرِجُواْ مِن دِيَٰرِهِمۡ وَأُوذُواْ فِي سَبِيلِي وَقَٰتَلُواْ وَقُتِلُواْ لَأُكَفِّرَنَّ عَنۡهُمۡ سَيِّـَٔاتِهِمۡ وَلَأُدۡخِلَنَّهُمۡ جَنَّٰتٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ ثَوَابٗا مِّنۡ عِندِ ٱللَّهِۚ وَٱللَّهُ عِندَهُۥ حُسۡنُ ٱلثَّوَابِ﴾.\n\nفالدعاءُ الطويل لأولي الألباب يتلقّى ردًّا مباشرًا: ﴿فَٱسۡتَجَابَ لَهُمۡ رَبُّهُمۡ﴾. والجوابُ يبدأ بالمساواة: لا يضيع عمل، رجلًا كان صاحبُه أو امرأة.\n\nوسورةُ النحل تذكر الوعدَ نفسه: ﴿مَنۡ عَمِلَ صَٰلِحٗا مِّن ذَكَرٍ أَوۡ أُنثَىٰ وَهُوَ مُؤۡمِنٞ فَلَنُحۡيِيَنَّهُۥ حَيَوٰةٗ طَيِّبَةٗۖ﴾. ثم تكرّم الآيةُ من دفعوا أغلى ثمنٍ لإيمانهم: من أُخرجوا وأُوذوا وقُتلوا.",
+        plain: "The long du'a of the people of understanding (3:191-194) receives a direct reply: their Lord answered. And the answer begins with equality: no work is lost, whether a man's or a woman's. An-Nahl gives the same promise: whoever does good, male or female, and is a believer, will be given a good life (16:97). The verse then honours those who paid most for their faith: driven out, harmed, killed.",
+        plainAr: "الدعاءُ الطويل لأولي الألباب (آل عمران ١٩١-١٩٤) يتلقّى ردًّا مباشرًا: استجاب لهم ربُّهم. والجوابُ يبدأ بالمساواة: لا يضيع عمل، رجلًا كان صاحبُه أو امرأة. وسورةُ النحل تذكر الوعدَ نفسه (النحل ٩٧): حياةٌ طيّبة لكلّ مؤمنٍ يعمل الخير، رجلًا كان أو امرأة. ثم تكرّم الآيةُ من دفعوا أغلى ثمنٍ لإيمانهم: من أُخرجوا وأُوذوا وقُتلوا.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:194)",
+            ar: "رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخۡزِنَا يَوۡمَ ٱلۡقِيَٰمَةِۖ إِنَّكَ لَا تُخۡلِفُ ٱلۡمِيعَادَ",
+            en: "Our Lord, and grant us what You promised us through Your messengers and do not disgrace us on the Day of Resurrection. Indeed, You do not fail in [Your] promise.\"",
+            how: "The du'a it answers: our Lord, grant us what You promised us through Your messengers.",
+            howAr: "والدعاءُ الذي تجيبه: ﴿رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ﴾."
+          },
+          {
+            ref: "Surah An-Nahl (16:97)",
+            ar: "مَنۡ عَمِلَ صَٰلِحٗا مِّن ذَكَرٍ أَوۡ أُنثَىٰ وَهُوَ مُؤۡمِنٞ فَلَنُحۡيِيَنَّهُۥ حَيَوٰةٗ طَيِّبَةٗۖ وَلَنَجۡزِيَنَّهُمۡ أَجۡرَهُم بِأَحۡسَنِ مَا كَانُواْ يَعۡمَلُونَ",
+            en: "Whoever does righteousness, whether male or female, while he is a believer - We will surely cause him to live a good life, and We will surely give them their reward [in the Hereafter] according to the best of what they used to do.",
+            how: "The same promise in An-Nahl: whoever does good, male or female, and is a believer, We will give a good life.",
+            howAr: "والوعدُ نفسُه في سورة النحل: ﴿مَنۡ عَمِلَ صَٰلِحٗا مِّن ذَكَرٍ أَوۡ أُنثَىٰ وَهُوَ مُؤۡمِنٞ فَلَنُحۡيِيَنَّهُۥ حَيَوٰةٗ طَيِّبَةٗۖ﴾."
+          }
+        ],
+        ref: "Surah Al Imran (3:195), read with 3:191-194 and 16:97",
+        refAr: "سورة آل عمران، الآية ١٩٥، مع الآيات ١٩١ إلى ١٩٤ وسورة النحل ٩٧",
+        strength: "quran"
       }
     ]
   },
@@ -14445,6 +14553,33 @@ const TADABBUR = {
         ref: "Surah An-Najm (53:16), read with 53:14-15 and 53:17",
         refAr: "سورة النجم، الآية ١٦، مع الآيتين ١٤ و١٥ والآية ١٧",
         strength: "quran"
+      },
+      {
+        n: 17,
+        ar: "مَا زَاغَ ٱلۡبَصَرُ وَمَا طَغَىٰ",
+        why: "The sight did not swerve, nor did it go too far.\n\nTwo failures are denied: the eye did not turn aside from what it was shown, and it did not reach beyond what it was permitted. The Prophet's ﷺ sight that night was exact.\n\nEarlier in the surah the same is said of his heart: the heart did not lie about what it saw (53:11). Eye and heart agreed; and the next verse says what they saw: some of the greatest signs of his Lord (53:18).",
+        whyAr: "﴿مَا زَاغَ ٱلۡبَصَرُ وَمَا طَغَىٰ﴾.\n\nيُنفى فيها خطآن: العينُ لم تَمِل عمّا أُريته، ولم تتجاوز ما أُذن لها فيه. فبصرُ النبيّ ﷺ تلك الليلة كان دقيقًا.\n\nوقبلُ في السورة يُقال الشيءُ نفسه عن قلبه: ﴿مَا كَذَبَ ٱلۡفُؤَادُ مَا رَأَىٰٓ﴾. فاتّفقت العينُ والقلب، والآيةُ التالية تذكر ما رأيا: ﴿لَقَدۡ رَأَىٰ مِنۡ ءَايَٰتِ رَبِّهِ ٱلۡكُبۡرَىٰٓ﴾.",
+        plain: "Two failures are denied: the eye did not turn aside from what it was shown, and it did not reach beyond what it was permitted. The Prophet's ﷺ sight that night was exact. Earlier in the surah the same is said of his heart: the heart did not lie about what it saw (53:11). Eye and heart agreed; and the next verse says what they saw: some of the greatest signs of his Lord (53:18).",
+        plainAr: "يُنفى فيها خطآن: العينُ لم تَمِل عمّا أُريته، ولم تتجاوز ما أُذن لها فيه. فبصرُ النبيّ ﷺ تلك الليلة كان دقيقًا. وقبلُ في السورة يُقال الشيءُ نفسه عن قلبه (النجم ١١): لم يكذب الفؤادُ فيما رأى. فاتّفقت العينُ والقلب، والآيةُ التالية تذكر ما رأيا (النجم ١٨): شيئًا من أعظم علامات ربّه.",
+        links: [
+          {
+            ref: "Surah An-Najm (53:16)",
+            ar: "إِذۡ يَغۡشَى ٱلسِّدۡرَةَ مَا يَغۡشَىٰ",
+            en: "When there covered the Lote Tree that which covered [it].",
+            how: "The verse before: when there covered the Lote Tree what covered it.",
+            howAr: "والآيةُ التي قبلها: ﴿إِذۡ يَغۡشَى ٱلسِّدۡرَةَ مَا يَغۡشَىٰ﴾."
+          },
+          {
+            ref: "Surah An-Najm (53:11)",
+            ar: "مَا كَذَبَ ٱلۡفُؤَادُ مَا رَأَىٰٓ",
+            en: "The heart did not lie [about] what it saw.",
+            how: "The same of his heart: the heart did not lie about what it saw.",
+            howAr: "والشيءُ نفسُه في قلبه: ﴿مَا كَذَبَ ٱلۡفُؤَادُ مَا رَأَىٰٓ﴾."
+          }
+        ],
+        ref: "Surah An-Najm (53:17), read with 53:11 and 53:18",
+        refAr: "سورة النجم، الآية ١٧، مع الآيتين ١١ و١٨",
+        strength: "quran"
       }
     ]
   },
@@ -15496,6 +15631,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Mujadilah (58:3), read with 58:2 and 58:4",
         refAr: "سورة المجادلة، الآية ٣، مع الآيتين ٢ و٤",
+        strength: "quran"
+      },
+      {
+        n: 4,
+        ar: "فَمَن لَّمۡ يَجِدۡ فَصِيَامُ شَهۡرَيۡنِ مُتَتَابِعَيۡنِ مِن قَبۡلِ أَن يَتَمَآسَّاۖ فَمَن لَّمۡ يَسۡتَطِعۡ فَإِطۡعَامُ سِتِّينَ مِسۡكِينٗاۚ ذَٰلِكَ لِتُؤۡمِنُواْ بِٱللَّهِ وَرَسُولِهِۦۚ وَتِلۡكَ حُدُودُ ٱللَّهِۗ وَلِلۡكَٰفِرِينَ عَذَابٌ أَلِيمٌ",
+        why: "Whoever cannot find a slave must fast two consecutive months before the two touch; and whoever cannot do that must feed sixty poor people. That is so you believe in Allah and His Messenger. These are Allah's limits; and for the disbelievers is a painful punishment.\n\nThe expiation steps down by what a person can do: freeing a slave (58:3), then fasting, then feeding the poor. No one is left without a way back to his wife; and every step benefits someone or disciplines the self.\n\nAn-Nisa sets the same fast of two consecutive months as expiation for killing a believer by mistake, for whoever cannot free a slave (4:92).",
+        whyAr: "﴿فَمَن لَّمۡ يَجِدۡ فَصِيَامُ شَهۡرَيۡنِ مُتَتَابِعَيۡنِ مِن قَبۡلِ أَن يَتَمَآسَّاۖ فَمَن لَّمۡ يَسۡتَطِعۡ فَإِطۡعَامُ سِتِّينَ مِسۡكِينٗاۚ ذَٰلِكَ لِتُؤۡمِنُواْ بِٱللَّهِ وَرَسُولِهِۦۚ وَتِلۡكَ حُدُودُ ٱللَّهِۗ وَلِلۡكَٰفِرِينَ عَذَابٌ أَلِيمٌ﴾.\n\nفالكفّارةُ تتدرّج بحسب القدرة: عتقُ رقبة، ثم الصوم، ثم إطعامُ الفقراء. فلا يُترك أحدٌ بلا طريقٍ للرجوع إلى زوجته، وكلُّ درجةٍ تنفع إنسانًا أو تهذّب النفس.\n\nوسورةُ النساء تجعل الصومَ نفسه، شهرين متتابعين، كفّارةً لقتل المؤمن خطأً لمن لم يجد رقبة: ﴿فَمَن لَّمۡ يَجِدۡ فَصِيَامُ شَهۡرَيۡنِ مُتَتَابِعَيۡنِ تَوۡبَةٗ مِّنَ ٱللَّهِۗ﴾.",
+        plain: "The expiation steps down by what a person can do: freeing a slave (58:3), then fasting, then feeding the poor. No one is left without a way back to his wife, and every step benefits someone or disciplines the self. An-Nisa sets the same fast of two consecutive months as expiation for killing a believer by mistake, for whoever cannot free a slave (4:92).",
+        plainAr: "الكفّارةُ تتدرّج بحسب القدرة: عتقُ رقبة (المجادلة ٣)، ثم الصوم، ثم إطعامُ الفقراء. فلا يُترك أحدٌ بلا طريقٍ للرجوع إلى زوجته، وكلُّ درجةٍ تنفع إنسانًا أو تهذّب النفس. وسورةُ النساء تجعل الصومَ نفسه، شهرين متتابعين، كفّارةً لقتل المؤمن خطأً لمن لم يجد رقبة (النساء ٩٢).",
+        links: [
+          {
+            ref: "Surah Al-Mujadila (58:3)",
+            ar: "وَٱلَّذِينَ يُظَٰهِرُونَ مِن نِّسَآئِهِمۡ ثُمَّ يَعُودُونَ لِمَا قَالُواْ فَتَحۡرِيرُ رَقَبَةٖ مِّن قَبۡلِ أَن يَتَمَآسَّاۚ ذَٰلِكُمۡ تُوعَظُونَ بِهِۦۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ",
+            en: "And those who pronounce thihar from their wives and then [wish to] go back on what they said - then [there must be] the freeing of a slave before they touch one another. That is what you are admonished thereby; and Allah is Acquainted with what you do.",
+            how: "The verse before: those who declare it and then wish to go back must free a slave before they touch.",
+            howAr: "والآيةُ التي قبلها: ﴿فَتَحۡرِيرُ رَقَبَةٖ مِّن قَبۡلِ أَن يَتَمَآسَّاۚ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:92)",
+            ar: "وَمَا كَانَ لِمُؤۡمِنٍ أَن يَقۡتُلَ مُؤۡمِنًا إِلَّا خَطَـٔٗاۚ وَمَن قَتَلَ مُؤۡمِنًا خَطَـٔٗا فَتَحۡرِيرُ رَقَبَةٖ مُّؤۡمِنَةٖ وَدِيَةٞ مُّسَلَّمَةٌ إِلَىٰٓ أَهۡلِهِۦٓ إِلَّآ أَن يَصَّدَّقُواْۚ فَإِن كَانَ مِن قَوۡمٍ عَدُوّٖ لَّكُمۡ وَهُوَ مُؤۡمِنٞ فَتَحۡرِيرُ رَقَبَةٖ مُّؤۡمِنَةٖۖ وَإِن كَانَ مِن قَوۡمِۭ بَيۡنَكُمۡ وَبَيۡنَهُم مِّيثَٰقٞ فَدِيَةٞ مُّسَلَّمَةٌ إِلَىٰٓ أَهۡلِهِۦ وَتَحۡرِيرُ رَقَبَةٖ مُّؤۡمِنَةٖۖ فَمَن لَّمۡ يَجِدۡ فَصِيَامُ شَهۡرَيۡنِ مُتَتَابِعَيۡنِ تَوۡبَةٗ مِّنَ ٱللَّهِۗ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمٗا",
+            en: "And never is it for a believer to kill a believer except by mistake. And whoever kills a believer by mistake - then the freeing of a believing slave and a compensation payment presented to the deceased's family [is required] unless they give [up their right as] charity. But if the deceased was from a people at war with you and he was a believer - then [only] the freeing of a believing slave; and if he was from a people with whom you have a treaty - then a compensation payment presented to his family and the freeing of a believing slave. And whoever does not find [one or cannot afford to buy one] - then [instead], a fast for two months consecutively, [seeking] acceptance of repentance from Allah. And Allah is ever Knowing and Wise.",
+            how: "The same fast in An-Nisa: whoever cannot find a slave fasts two consecutive months, as repentance from Allah.",
+            howAr: "والصومُ نفسُه في سورة النساء: ﴿فَمَن لَّمۡ يَجِدۡ فَصِيَامُ شَهۡرَيۡنِ مُتَتَابِعَيۡنِ تَوۡبَةٗ مِّنَ ٱللَّهِۗ﴾."
+          }
+        ],
+        ref: "Surah Al-Mujadilah (58:4), read with 58:3 and 4:92",
+        refAr: "سورة المجادلة، الآية ٤، مع الآية ٣ وسورة النساء ٩٢",
         strength: "quran"
       }
     ]
@@ -20422,10 +20584,71 @@ const TADABBUR = {
             en: "Except one who snatches [some words] by theft, but they are pursued by a burning flame, piercing [in brightness].",
             how: "Two verses later: except one who snatches a fragment — he is followed by a piercing flame.",
             howAr: "وبعدها بآيتين: ﴿إِلَّا مَنۡ خَطِفَ ٱلۡخَطۡفَةَ فَأَتۡبَعَهُۥ شِهَابٞ ثَاقِبٞ﴾."
+          },
+          {
+            ref: "Surah As-Saffat (37:9)",
+            ar: "دُحُورٗاۖ وَلَهُمۡ عَذَابٞ وَاصِبٌ",
+            en: "Repelled; and for them is a constant punishment,",
+            how: "The verse after: driven away — and theirs is a lasting punishment.",
+            howAr: "والآيةُ التي بعدها: ﴿دُحُورٗاۖ وَلَهُمۡ عَذَابٞ وَاصِبٌ﴾."
           }
         ],
         ref: "Surah As-Saffat (37:8), read with 37:6-7, 37:10 and 72:9",
         refAr: "سورة الصافات، الآية ٨، مع الآيات ٦ و٧ و١٠ وسورة الجن ٩",
+        strength: "quran"
+      },
+      {
+        n: 9,
+        ar: "دُحُورٗاۖ وَلَهُمۡ عَذَابٞ وَاصِبٌ",
+        why: "Driven away — and theirs is a lasting punishment.\n\nIt completes the verse before: the devils cannot listen in on the exalted assembly and are pelted from every side (37:8) — driven off, and with a punishment that remains for them.\n\nThe next verse names the one exception: whoever snatches a fragment is followed by a piercing flame (37:10).",
+        whyAr: "﴿دُحُورٗاۖ وَلَهُمۡ عَذَابٞ وَاصِبٌ﴾.\n\nوهي تكمل الآيةَ التي قبلها: الشياطينُ لا تستطيع استراقَ ما في الملأ الأعلى، وتُرمى من كلّ ناحية، مطرودةً، ولها عذابٌ يبقى.\n\nوالآيةُ التالية تذكر الاستثناءَ الوحيد: ﴿إِلَّا مَنۡ خَطِفَ ٱلۡخَطۡفَةَ فَأَتۡبَعَهُۥ شِهَابٞ ثَاقِبٞ﴾.",
+        plain: "It completes the verse before: the devils cannot listen in on the exalted assembly and are pelted from every side (37:8) — driven off, and with a punishment that remains for them. The next verse names the one exception: whoever snatches a fragment is followed by a piercing flame (37:10).",
+        plainAr: "تكمل الآيةَ التي قبلها (الصافات ٨): الشياطينُ لا تستطيع استراقَ ما في الملأ الأعلى، وتُرمى من كلّ ناحية، مطرودةً، ولها عذابٌ يبقى. والآيةُ التالية تذكر الاستثناءَ الوحيد (الصافات ١٠): من اختطف شيئًا لحقه شهابٌ نافذ.",
+        links: [
+          {
+            ref: "Surah As-Saffat (37:8)",
+            ar: "لَّا يَسَّمَّعُونَ إِلَى ٱلۡمَلَإِ ٱلۡأَعۡلَىٰ وَيُقۡذَفُونَ مِن كُلِّ جَانِبٖ",
+            en: "[So] they may not listen to the exalted assembly [of angels] and are pelted from every side,",
+            how: "The verse before: they cannot listen in on the exalted assembly, and are pelted from every side.",
+            howAr: "والآيةُ التي قبلها: ﴿لَّا يَسَّمَّعُونَ إِلَى ٱلۡمَلَإِ ٱلۡأَعۡلَىٰ وَيُقۡذَفُونَ مِن كُلِّ جَانِبٖ﴾."
+          },
+          {
+            ref: "Surah As-Saffat (37:10)",
+            ar: "إِلَّا مَنۡ خَطِفَ ٱلۡخَطۡفَةَ فَأَتۡبَعَهُۥ شِهَابٞ ثَاقِبٞ",
+            en: "Except one who snatches [some words] by theft, but they are pursued by a burning flame, piercing [in brightness].",
+            how: "The next verse: except one who snatches a fragment — he is followed by a piercing flame.",
+            howAr: "والآيةُ التالية: ﴿إِلَّا مَنۡ خَطِفَ ٱلۡخَطۡفَةَ فَأَتۡبَعَهُۥ شِهَابٞ ثَاقِبٞ﴾."
+          }
+        ],
+        ref: "Surah As-Saffat (37:9), read with 37:8 and 37:10",
+        refAr: "سورة الصافات، الآية ٩، مع الآيتين ٨ و١٠",
+        strength: "quran"
+      },
+      {
+        n: 10,
+        ar: "إِلَّا مَنۡ خَطِفَ ٱلۡخَطۡفَةَ فَأَتۡبَعَهُۥ شِهَابٞ ثَاقِبٞ",
+        why: "Except one who snatches a fragment — he is followed by a piercing flame.\n\nThe guard is not described as perfect silence but as pursuit: a devil may snatch a fragment, and a piercing flame follows him at once. The verses before said they are pelted from every side and driven away (37:8-9).\n\nThe jinn describe the same from their side: whoever listens now finds a flame lying in wait for him (72:9).",
+        whyAr: "﴿إِلَّا مَنۡ خَطِفَ ٱلۡخَطۡفَةَ فَأَتۡبَعَهُۥ شِهَابٞ ثَاقِبٞ﴾.\n\nفالحراسةُ لا تُوصف بصمتٍ تامّ بل بالملاحقة: قد يختطف شيطانٌ كلمة، فيلحقه شهابٌ نافذٌ في الحال. والآيتان قبلها قالتا إنّهم يُرمَون من كلّ ناحيةٍ ويُطردون.\n\nوالجنُّ تصف الأمرَ نفسه من جهتها: ﴿فَمَن يَسۡتَمِعِ ٱلۡأٓنَ يَجِدۡ لَهُۥ شِهَابٗا رَّصَدٗا﴾.",
+        plain: "The guard is not described as perfect silence but as pursuit: a devil may snatch a fragment, and a piercing flame follows him at once. The verses before said they are pelted from every side and driven away (37:8-9). The jinn describe the same from their side: whoever listens now finds a flame lying in wait for him (72:9).",
+        plainAr: "الحراسةُ لا تُوصف بصمتٍ تامّ بل بالملاحقة: قد يختطف شيطانٌ كلمة، فيلحقه شهابٌ نافذٌ في الحال. والآيتان قبلها قالتا إنّهم يُرمَون من كلّ ناحيةٍ ويُطردون (الصافات ٨-٩). والجنُّ تصف الأمرَ نفسه من جهتها (الجن ٩): من يحاول الاستماعَ الآن يجد شهابًا ينتظره.",
+        links: [
+          {
+            ref: "Surah As-Saffat (37:8)",
+            ar: "لَّا يَسَّمَّعُونَ إِلَى ٱلۡمَلَإِ ٱلۡأَعۡلَىٰ وَيُقۡذَفُونَ مِن كُلِّ جَانِبٖ",
+            en: "[So] they may not listen to the exalted assembly [of angels] and are pelted from every side,",
+            how: "Two verses before: they cannot listen in on the exalted assembly, and are pelted from every side.",
+            howAr: "وقبلها بآيتين: ﴿لَّا يَسَّمَّعُونَ إِلَى ٱلۡمَلَإِ ٱلۡأَعۡلَىٰ وَيُقۡذَفُونَ مِن كُلِّ جَانِبٖ﴾."
+          },
+          {
+            ref: "Surah As-Saffat (37:9)",
+            ar: "دُحُورٗاۖ وَلَهُمۡ عَذَابٞ وَاصِبٌ",
+            en: "Repelled; and for them is a constant punishment,",
+            how: "The verse before: driven away — and theirs is a lasting punishment.",
+            howAr: "والآيةُ التي قبلها: ﴿دُحُورٗاۖ وَلَهُمۡ عَذَابٞ وَاصِبٌ﴾."
+          }
+        ],
+        ref: "Surah As-Saffat (37:10), read with 37:8-9 and 72:9",
+        refAr: "سورة الصافات، الآية ١٠، مع الآيتين ٨ و٩ وسورة الجن ٩",
         strength: "quran"
       }
     ]
@@ -23804,6 +24027,13 @@ const TADABBUR = {
             en: "O you who have believed, respond to Allah and to the Messenger when he calls you to that which gives you life. And know that Allah intervenes between a man and his heart and that to Him you will be gathered.",
             how: "An-Nahl promises a good life; Al-Anfal says where it starts: answer Allah and the Messenger when he calls you to what gives you life.",
             howAr: "النحلُ تَعِد بالحياة الطيّبة، والأنفالُ تقول من أين تبدأ: ﴿ٱسۡتَجِيبُواْ لِلَّهِ وَلِلرَّسُولِ إِذَا دَعَاكُمۡ لِمَا يُحۡيِيكُمۡۖ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:195)",
+            ar: "فَٱسۡتَجَابَ لَهُمۡ رَبُّهُمۡ أَنِّي لَآ أُضِيعُ عَمَلَ عَٰمِلٖ مِّنكُم مِّن ذَكَرٍ أَوۡ أُنثَىٰۖ بَعۡضُكُم مِّنۢ بَعۡضٖۖ فَٱلَّذِينَ هَاجَرُواْ وَأُخۡرِجُواْ مِن دِيَٰرِهِمۡ وَأُوذُواْ فِي سَبِيلِي وَقَٰتَلُواْ وَقُتِلُواْ لَأُكَفِّرَنَّ عَنۡهُمۡ سَيِّـَٔاتِهِمۡ وَلَأُدۡخِلَنَّهُمۡ جَنَّٰتٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ ثَوَابٗا مِّنۡ عِندِ ٱللَّهِۚ وَٱللَّهُ عِندَهُۥ حُسۡنُ ٱلثَّوَابِ",
+            en: "And their Lord responded to them, \"Never will I allow to be lost the work of [any] worker among you, whether male or female; you are of one another. So those who emigrated or were evicted from their homes or were harmed in My cause or fought or were killed - I will surely remove from them their misdeeds, and I will surely admit them to gardens beneath which rivers flow as reward from Allah, and Allah has with Him the best reward.\"",
+            how: "The same promise in Al Imran: I will not let the work of any of you be lost, male or female.",
+            howAr: "والوعدُ نفسُه في سورة آل عمران: ﴿أَنِّي لَآ أُضِيعُ عَمَلَ عَٰمِلٖ مِّنكُم مِّن ذَكَرٍ أَوۡ أُنثَىٰۖ﴾."
           }
         ],
         plain: "In plain words: the good life promised here is not a better situation. It is a cleaner one, and it starts before the reward does.",
