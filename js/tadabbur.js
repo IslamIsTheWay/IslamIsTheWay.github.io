@@ -2121,6 +2121,13 @@ const TADABBUR = {
             en: "“So do not weaken and do not grieve, for you will be the uppermost, if you are believers.”",
             how: "The same arithmetic answered from the other side. Al-Baqarah reports a small company saying numbers are not the measure; Aal-Imran says it to a community that had just lost a battle, and attaches it to one condition — if you are believers.",
             howAr: "الحسابُ نفسُه مُجابًا من الجهة الأخرى. حكت البقرةُ فئةً قليلةً تقول إنّ العدد ليس هو الميزان، وقالتها آلُ عمران لأمّةٍ خرجت لتوّها من هزيمة، وعلّقتها بشرطٍ واحد: إن كنتم مؤمنين."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:250)",
+            ar: "وَلَمَّا بَرَزُواْ لِجَالُوتَ وَجُنُودِهِۦ قَالُواْ رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ",
+            en: "And when they went forth to [face] Goliath and his soldiers, they said, \"Our Lord, pour upon us patience and plant firmly our feet and give us victory over the disbelieving people.\"",
+            how: "Their du'a as they went out: our Lord, pour patience upon us and make our feet firm.",
+            howAr: "ودعاؤهم وهم يخرجون: ﴿رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَثَبِّتۡ أَقۡدَامَنَا﴾."
           }
         ]
       },
@@ -3611,6 +3618,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Baqarah (2:21), read with 2:2-20 and 2:22",
         refAr: "سورة البقرة، الآية ٢١، مع الآيات ٢ إلى ٢٠ والآية ٢٢",
+        strength: "quran"
+      },
+      {
+        n: 250,
+        ar: "وَلَمَّا بَرَزُواْ لِجَالُوتَ وَجُنُودِهِۦ قَالُواْ رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ",
+        why: "When they went out to face Jalut and his armies, they said: our Lord, pour patience upon us, make our feet firm, and help us against the disbelieving people.\n\nA small army, already thinned by tests (2:249), faces a much larger one. Their du'a asks for three things in order: patience in the heart, firmness in the feet, and then victory.\n\nThe next verse gives the answer: they defeated them by Allah's leave, and Dawud killed Jalut, and Allah gave him kingship and wisdom (2:251). The few who said 'how many a small group has overcome a large one by Allah's leave' (2:249) were proven right.",
+        whyAr: "﴿وَلَمَّا بَرَزُواْ لِجَالُوتَ وَجُنُودِهِۦ قَالُواْ رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ﴾.\n\nجيشٌ صغير، قلّ عددُه بعد الابتلاءات، يواجه جيشًا أكبرَ بكثير. ودعاؤهم يطلب ثلاثةَ أمورٍ بالترتيب: الصبرَ في القلب، والثباتَ في الأقدام، ثم النصر.\n\nوالآيةُ التالية تذكر الجواب: ﴿فَهَزَمُوهُم بِإِذۡنِ ٱللَّهِ وَقَتَلَ دَاوُۥدُ جَالُوتَ﴾. فالقلّةُ التي قالت إنّ الفئةَ القليلة تغلب الكثيرةَ بإذن الله صدقت.",
+        plain: "A small army, already thinned by tests (2:249), faces a much larger one. Their du'a asks for three things in order: patience in the heart, firmness in the feet, and then victory. The next verse gives the answer: they defeated them by Allah's leave, and Dawud killed Jalut (2:251). The few who said a small group can overcome a large one by Allah's leave (2:249) were proven right.",
+        plainAr: "جيشٌ صغير، قلّ عددُه بعد الابتلاءات (البقرة ٢٤٩)، يواجه جيشًا أكبرَ بكثير. ودعاؤهم يطلب ثلاثةَ أمورٍ بالترتيب: الصبرَ في القلب، والثباتَ في الأقدام، ثم النصر. والآيةُ التالية تذكر الجواب (البقرة ٢٥١): انتصروا بإذن الله، وكان مقتلُ جالوت على يد داود. فالقلّةُ التي قالت إنّ الفئةَ القليلة تغلب الكثيرةَ بإذن الله (البقرة ٢٤٩) صدقت.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:249)",
+            ar: "فَلَمَّا فَصَلَ طَالُوتُ بِٱلۡجُنُودِ قَالَ إِنَّ ٱللَّهَ مُبۡتَلِيكُم بِنَهَرٖ فَمَن شَرِبَ مِنۡهُ فَلَيۡسَ مِنِّي وَمَن لَّمۡ يَطۡعَمۡهُ فَإِنَّهُۥ مِنِّيٓ إِلَّا مَنِ ٱغۡتَرَفَ غُرۡفَةَۢ بِيَدِهِۦۚ فَشَرِبُواْ مِنۡهُ إِلَّا قَلِيلٗا مِّنۡهُمۡۚ فَلَمَّا جَاوَزَهُۥ هُوَ وَٱلَّذِينَ ءَامَنُواْ مَعَهُۥ قَالُواْ لَا طَاقَةَ لَنَا ٱلۡيَوۡمَ بِجَالُوتَ وَجُنُودِهِۦۚ قَالَ ٱلَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَٰقُواْ ٱللَّهِ كَم مِّن فِئَةٖ قَلِيلَةٍ غَلَبَتۡ فِئَةٗ كَثِيرَةَۢ بِإِذۡنِ ٱللَّهِۗ وَٱللَّهُ مَعَ ٱلصَّٰبِرِينَ",
+            en: "And when Saul went forth with the soldiers, he said, \"Indeed, Allah will be testing you with a river. So whoever drinks from it is not of me, and whoever does not taste it is indeed of me, excepting one who takes [from it] in the hollow of his hand.\" But they drank from it, except a [very] few of them. Then when he had crossed it along with those who believed with him, they said, \"There is no power for us today against Goliath and his soldiers.\" But those who were certain that they would meet Allah said, \"How many a small company has overcome a large company by permission of Allah. And Allah is with the patient.\"",
+            how: "The verse before: how many a small group has overcome a large group by Allah's leave; Allah is with the patient.",
+            howAr: "والآيةُ التي قبلها: ﴿كَم مِّن فِئَةٖ قَلِيلَةٍ غَلَبَتۡ فِئَةٗ كَثِيرَةَۢ بِإِذۡنِ ٱللَّهِۗ وَٱللَّهُ مَعَ ٱلصَّٰبِرِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:251)",
+            ar: "فَهَزَمُوهُم بِإِذۡنِ ٱللَّهِ وَقَتَلَ دَاوُۥدُ جَالُوتَ وَءَاتَىٰهُ ٱللَّهُ ٱلۡمُلۡكَ وَٱلۡحِكۡمَةَ وَعَلَّمَهُۥ مِمَّا يَشَآءُۗ وَلَوۡلَا دَفۡعُ ٱللَّهِ ٱلنَّاسَ بَعۡضَهُم بِبَعۡضٖ لَّفَسَدَتِ ٱلۡأَرۡضُ وَلَٰكِنَّ ٱللَّهَ ذُو فَضۡلٍ عَلَى ٱلۡعَٰلَمِينَ",
+            en: "So they defeated them by permission of Allah, and David killed Goliath, and Allah gave him the kingship and prophethood and taught him from that which He willed. And if it were not for Allah checking [some] people by means of others, the earth would have been corrupted, but Allah is full of bounty to the worlds.",
+            how: "The next verse: they defeated them by Allah's leave, and Dawud killed Jalut.",
+            howAr: "والآيةُ التالية: ﴿فَهَزَمُوهُم بِإِذۡنِ ٱللَّهِ وَقَتَلَ دَاوُۥدُ جَالُوتَ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:250), read with 2:249 and 2:251",
+        refAr: "سورة البقرة، الآية ٢٥٠، مع الآيتين ٢٤٩ و٢٥١",
         strength: "quran"
       }
     ]
@@ -7665,6 +7699,26 @@ const TADABBUR = {
         ref: "Surah Al-'Ankabut (29:59), read with 29:56, 29:58 and 65:3",
         refAr: "سورة العنكبوت، الآية ٥٩، مع الآيتين ٥٦ و٥٨ وسورة الطلاق ٣",
         strength: "quran"
+      },
+      {
+        n: 60,
+        ar: "وَكَأَيِّن مِّن دَآبَّةٖ لَّا تَحۡمِلُ رِزۡقَهَا ٱللَّهُ يَرۡزُقُهَا وَإِيَّاكُمۡۚ وَهُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ",
+        why: "How many a creature does not carry its own provision! Allah provides for it, and for you. He is the All-Hearing, the All-Knowing.\n\nIt comes in the passage to believers who feared leaving their homes for their faith (29:56): if you worry how you will live, look at the creatures around you that store nothing, and are fed every day.\n\nHud says the same of every creature: there is none on earth whose provision is not upon Allah (11:6). The verse places you beside them: Allah provides for it, and for you.",
+        whyAr: "﴿وَكَأَيِّن مِّن دَآبَّةٖ لَّا تَحۡمِلُ رِزۡقَهَا ٱللَّهُ يَرۡزُقُهَا وَإِيَّاكُمۡۚ وَهُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ﴾.\n\nوتأتي في المقطع الموجّه إلى المؤمنين الذين خافوا ترك ديارهم من أجل دينهم: إن قلقتَ كيف تعيش، فانظر إلى المخلوقات حولك، لا تدّخر شيئًا، وتُطعم كلَّ يوم.\n\nوسورةُ هود تقول ذلك في كلّ دابّة: ﴿وَمَا مِن دَآبَّةٖ فِي ٱلۡأَرۡضِ إِلَّا عَلَى ٱللَّهِ رِزۡقُهَا﴾. والآيةُ تضعك بجانبها: يرزقها ويرزقكم.",
+        plain: "It comes in the passage to believers who feared leaving their homes for their faith (29:56): if you worry how you will live, look at the creatures around you that store nothing, and are fed every day. Hud says the same of every creature: there is none on earth whose provision is not upon Allah (11:6). The verse places you beside them: Allah provides for it, and for you.",
+        plainAr: "تأتي في المقطع الموجّه إلى المؤمنين الذين خافوا ترك ديارهم من أجل دينهم (العنكبوت ٥٦): إن قلقتَ كيف تعيش، فانظر إلى المخلوقات حولك، لا تدّخر شيئًا، وتُطعم كلَّ يوم. وسورةُ هود تقول ذلك في كلّ دابّة (هود ٦): رزقُها على الله. والآيةُ تضعك بجانبها: يرزقها ويرزقكم.",
+        links: [
+          {
+            ref: "Surah Hud (11:6)",
+            ar: "۞ وَمَا مِن دَآبَّةٖ فِي ٱلۡأَرۡضِ إِلَّا عَلَى ٱللَّهِ رِزۡقُهَا وَيَعۡلَمُ مُسۡتَقَرَّهَا وَمُسۡتَوۡدَعَهَاۚ كُلّٞ فِي كِتَٰبٖ مُّبِينٖ",
+            en: "And there is no creature on earth but that upon Allah is its provision, and He knows its place of dwelling and place of storage. All is in a clear register.",
+            how: "Hud: there is no creature on earth whose provision is not upon Allah.",
+            howAr: "وسورةُ هود: ﴿وَمَا مِن دَآبَّةٖ فِي ٱلۡأَرۡضِ إِلَّا عَلَى ٱللَّهِ رِزۡقُهَا﴾."
+          }
+        ],
+        ref: "Surah Al-'Ankabut (29:60), read with 29:56 and 11:6",
+        refAr: "سورة العنكبوت، الآية ٦٠، مع الآية ٥٦ وسورة هود ٦",
+        strength: "quran"
       }
     ]
   },
@@ -8360,6 +8414,13 @@ const TADABBUR = {
             en: "Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding.",
             how: "The verse before: in the creation of the heavens and the earth, and the alternation of night and day, are signs for people of understanding.",
             howAr: "والآيةُ التي قبلها: ﴿إِنَّ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَٱخۡتِلَٰفِ ٱلَّيۡلِ وَٱلنَّهَارِ لَأٓيَٰتٖ لِّأُوْلِي ٱلۡأَلۡبَٰبِ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:192)",
+            ar: "رَبَّنَآ إِنَّكَ مَن تُدۡخِلِ ٱلنَّارَ فَقَدۡ أَخۡزَيۡتَهُۥۖ وَمَا لِلظَّٰلِمِينَ مِنۡ أَنصَارٖ",
+            en: "Our Lord, indeed whoever You admit to the Fire - You have disgraced him, and for the wrongdoers there are no helpers.",
+            how: "The du'a continues: our Lord, whoever You admit into the Fire, You have disgraced him.",
+            howAr: "ويستمرّ الدعاء: ﴿رَبَّنَآ إِنَّكَ مَن تُدۡخِلِ ٱلنَّارَ فَقَدۡ أَخۡزَيۡتَهُۥۖ﴾."
           }
         ]
       },
@@ -9263,6 +9324,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al Imran (3:190), read with 3:191; Sahih al-Bukhari 4569 (Ibn Abbas)",
         refAr: "سورة آل عمران، الآية ١٩٠، مع الآية ١٩١؛ صحيح البخاري ٤٥٦٩ عن ابن عبّاس",
+        strength: "quran"
+      },
+      {
+        n: 192,
+        ar: "رَبَّنَآ إِنَّكَ مَن تُدۡخِلِ ٱلنَّارَ فَقَدۡ أَخۡزَيۡتَهُۥۖ وَمَا لِلظَّٰلِمِينَ مِنۡ أَنصَارٖ",
+        why: "Our Lord, whoever You admit into the Fire, You have disgraced him; and the wrongdoers will have no helpers.\n\nThese are the words of the people of understanding, who remember Allah standing, sitting and on their sides, and reflect on creation (3:191). Their reflection ends not in pride at what they understood, but in fear and du'a.\n\nThe next verse continues their du'a: our Lord, we heard a caller calling to faith — believe in your Lord — and we believed; so forgive us our sins (3:193). Thinking about creation leads them to their Lord, and to asking His forgiveness.",
+        whyAr: "﴿رَبَّنَآ إِنَّكَ مَن تُدۡخِلِ ٱلنَّارَ فَقَدۡ أَخۡزَيۡتَهُۥۖ وَمَا لِلظَّٰلِمِينَ مِنۡ أَنصَارٖ﴾.\n\nهذا كلامُ أولي الألباب، أهلِ الذكر الدائم في كلّ أحوالهم ويتفكّرون في الخلق. وتفكّرُهم لا ينتهي بالإعجاب بما فهموا، بل بالخوف والدعاء.\n\nوالآيةُ التالية تكمل دعاءهم: ﴿رَّبَّنَآ إِنَّنَا سَمِعۡنَا مُنَادِيٗا يُنَادِي لِلۡإِيمَٰنِ أَنۡ ءَامِنُواْ بِرَبِّكُمۡ فَـَٔامَنَّاۚ﴾. فالتفكّرُ في الخلق يقودهم إلى ربّهم، وإلى طلب مغفرته.",
+        plain: "These are the words of the people of understanding, who remember Allah standing, sitting and on their sides, and reflect on creation (3:191). Their reflection ends not in pride at what they understood, but in fear and du'a. The next verse continues it: our Lord, we heard a caller calling to faith, and we believed; so forgive us our sins (3:193). Thinking about creation leads them to their Lord, and to asking His forgiveness.",
+        plainAr: "هذا كلامُ أولي الألباب، أهلِ الذكر الدائم في كلّ أحوالهم ويتفكّرون في الخلق (آل عمران ١٩١). وتفكّرُهم لا ينتهي بالإعجاب بما فهموا، بل بالخوف والدعاء. والآيةُ التالية تكمل دعاءهم (آل عمران ١٩٣): سمعوا داعيَ الإيمان فآمنوا، وسألوا المغفرة. فالتفكّرُ في الخلق يقودهم إلى ربّهم، وإلى طلب مغفرته.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:191)",
+            ar: "ٱلَّذِينَ يَذۡكُرُونَ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِهِمۡ وَيَتَفَكَّرُونَ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ رَبَّنَا مَا خَلَقۡتَ هَٰذَا بَٰطِلٗا سُبۡحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ",
+            en: "Who remember Allah while standing or sitting or [lying] on their sides and give thought to the creation of the heavens and the earth, [saying], \"Our Lord, You did not create this aimlessly; exalted are You [above such a thing]; then protect us from the punishment of the Fire.",
+            how: "The verse before: those who remember Allah standing, sitting and on their sides, and say, our Lord, You did not create this in vain.",
+            howAr: "والآيةُ التي قبلها: ﴿رَبَّنَا مَا خَلَقۡتَ هَٰذَا بَٰطِلٗا سُبۡحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:193)",
+            ar: "رَّبَّنَآ إِنَّنَا سَمِعۡنَا مُنَادِيٗا يُنَادِي لِلۡإِيمَٰنِ أَنۡ ءَامِنُواْ بِرَبِّكُمۡ فَـَٔامَنَّاۚ رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ",
+            en: "Our Lord, indeed we have heard a caller calling to faith, [saying], 'Believe in your Lord,' and we have believed. Our Lord, so forgive us our sins and remove from us our misdeeds and cause us to die with the righteous.",
+            how: "The next verse: our Lord, we heard a caller calling to faith, and we believed; so forgive us our sins.",
+            howAr: "والآيةُ التالية: ﴿رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ﴾."
+          }
+        ],
+        ref: "Surah Al Imran (3:192), read with 3:191 and 3:193",
+        refAr: "سورة آل عمران، الآية ١٩٢، مع الآيتين ١٩١ و١٩٣",
         strength: "quran"
       }
     ]
@@ -14330,6 +14418,33 @@ const TADABBUR = {
         ref: "Surah An-Najm (53:15), read with 53:14 and 53:16",
         refAr: "سورة النجم، الآية ١٥، مع الآيتين ١٤ و١٦",
         strength: "quran"
+      },
+      {
+        n: 16,
+        ar: "إِذۡ يَغۡشَى ٱلسِّدۡرَةَ مَا يَغۡشَىٰ",
+        why: "When there covered the Lote Tree what covered it.\n\nThe Quran does not name what covered the tree; it leaves it with a word that says only: something great, beyond description. The verses before placed the tree at the farthest boundary, beside the Garden of Refuge (53:14-15).\n\nAnd the next verse speaks of the Prophet's ﷺ sight in that moment: it did not swerve, nor did it go too far (53:17). He saw what was there, no more and no less.",
+        whyAr: "﴿إِذۡ يَغۡشَى ٱلسِّدۡرَةَ مَا يَغۡشَىٰ﴾.\n\nلا يسمّي القرآنُ ما غشي الشجرة، بل يتركه بكلمةٍ تقول فقط: شيءٌ عظيمٌ فوق الوصف. والآيتان قبلها وضعتا الشجرةَ عند الحدّ الأقصى، بجوار جنّة المأوى.\n\nوالآيةُ التالية تذكر بصرَ النبيّ ﷺ في تلك اللحظة: ﴿مَا زَاغَ ٱلۡبَصَرُ وَمَا طَغَىٰ﴾. فقد رأى ما هناك، لا أكثر ولا أقلّ.",
+        plain: "The Quran does not name what covered the tree; it leaves it with a phrase that says only: something great, beyond description. The verses before placed the tree at the farthest boundary, beside the Garden of Refuge (53:14-15). And the next verse speaks of the Prophet's ﷺ sight in that moment: it did not swerve, nor did it go too far (53:17). He saw what was there, no more and no less.",
+        plainAr: "لا يسمّي القرآنُ ما غشي الشجرة، بل يتركه بعبارةٍ تقول فقط: شيءٌ عظيمٌ فوق الوصف. والآيتان قبلها وضعتا الشجرةَ عند الحدّ الأقصى، بجوار جنّة المأوى (النجم ١٤-١٥). والآيةُ التالية تذكر بصرَ النبيّ ﷺ في تلك اللحظة (النجم ١٧): لم يَمِل ولم يتجاوز. فقد رأى ما هناك، لا أكثر ولا أقلّ.",
+        links: [
+          {
+            ref: "Surah An-Najm (53:15)",
+            ar: "عِندَهَا جَنَّةُ ٱلۡمَأۡوَىٰٓ",
+            en: "Near it is the Garden of Refuge -",
+            how: "The verse before: near it is the Garden of Refuge.",
+            howAr: "والآيةُ التي قبلها: ﴿عِندَهَا جَنَّةُ ٱلۡمَأۡوَىٰٓ﴾."
+          },
+          {
+            ref: "Surah An-Najm (53:17)",
+            ar: "مَا زَاغَ ٱلۡبَصَرُ وَمَا طَغَىٰ",
+            en: "The sight [of the Prophet] did not swerve, nor did it transgress [its limit].",
+            how: "The next verse: the sight did not swerve, nor did it go too far.",
+            howAr: "والآيةُ التالية: ﴿مَا زَاغَ ٱلۡبَصَرُ وَمَا طَغَىٰ﴾."
+          }
+        ],
+        ref: "Surah An-Najm (53:16), read with 53:14-15 and 53:17",
+        refAr: "سورة النجم، الآية ١٦، مع الآيتين ١٤ و١٥ والآية ١٧",
+        strength: "quran"
       }
     ]
   },
@@ -15354,6 +15469,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Mujadilah (58:2), read with 58:3 and 33:4",
         refAr: "سورة المجادلة، الآية ٢، مع الآية ٣ وسورة الأحزاب ٤",
+        strength: "quran"
+      },
+      {
+        n: 3,
+        ar: "وَٱلَّذِينَ يُظَٰهِرُونَ مِن نِّسَآئِهِمۡ ثُمَّ يَعُودُونَ لِمَا قَالُواْ فَتَحۡرِيرُ رَقَبَةٖ مِّن قَبۡلِ أَن يَتَمَآسَّاۚ ذَٰلِكُمۡ تُوعَظُونَ بِهِۦۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ",
+        why: "Those who declare their wives to be like their mothers and then wish to take back what they said must free a slave before the two touch each other. This is what you are advised to do; and Allah is aware of what you do.\n\nThe verse before called the saying wrong and false (58:2). This one makes it costly: before the man may return to his wife, he must free a slave — turning a harmful word into the freedom of another person.\n\nThe next verse gives what follows for whoever cannot: fasting two consecutive months before they touch; and whoever cannot do that, feeding sixty poor people (58:4).",
+        whyAr: "﴿وَٱلَّذِينَ يُظَٰهِرُونَ مِن نِّسَآئِهِمۡ ثُمَّ يَعُودُونَ لِمَا قَالُواْ فَتَحۡرِيرُ رَقَبَةٖ مِّن قَبۡلِ أَن يَتَمَآسَّاۚ ذَٰلِكُمۡ تُوعَظُونَ بِهِۦۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ﴾.\n\nالآيةُ التي قبلها سمّت ذلك القولَ منكرًا وكذبًا. وهذه تجعله مكلفًا: قبل أن يرجع الرجلُ إلى زوجته يعتق رقبة، فتتحوّل الكلمةُ الضارّة إلى حرّيّة إنسانٍ آخر.\n\nوالآيةُ التالية تذكر ما بعده لمن لا يقدر: ﴿فَصِيَامُ شَهۡرَيۡنِ مُتَتَابِعَيۡنِ مِن قَبۡلِ أَن يَتَمَآسَّاۖ﴾، ثم إطعامُ ٦٠ فقيرًا لمن عجز عن الصوم.",
+        plain: "The verse before called the saying wrong and false (58:2). This one makes it costly: before the man may return to his wife, he must free a slave — turning a harmful word into the freedom of another person. The next verse gives what follows for whoever cannot: fasting two consecutive months before they touch; and whoever cannot do that, feeding 60 poor people (58:4).",
+        plainAr: "الآيةُ التي قبلها سمّت ذلك القولَ منكرًا وكذبًا (المجادلة ٢). وهذه تجعله مكلفًا: قبل أن يرجع الرجلُ إلى زوجته يعتق رقبة، فتتحوّل الكلمةُ الضارّة إلى حرّيّة إنسانٍ آخر. والآيةُ التالية تذكر ما بعده لمن لا يقدر (المجادلة ٤): صومُ شهرين متتابعين قبل المسّ، فإن عجز فإطعامُ ٦٠ فقيرًا.",
+        links: [
+          {
+            ref: "Surah Al-Mujadila (58:2)",
+            ar: "ٱلَّذِينَ يُظَٰهِرُونَ مِنكُم مِّن نِّسَآئِهِم مَّا هُنَّ أُمَّهَٰتِهِمۡۖ إِنۡ أُمَّهَٰتُهُمۡ إِلَّا ٱلَّٰٓـِٔي وَلَدۡنَهُمۡۚ وَإِنَّهُمۡ لَيَقُولُونَ مُنكَرٗا مِّنَ ٱلۡقَوۡلِ وَزُورٗاۚ وَإِنَّ ٱللَّهَ لَعَفُوٌّ غَفُورٞ",
+            en: "Those who pronounce thihar among you [to separate] from their wives - they are not [consequently] their mothers. Their mothers are none but those who gave birth to them. And indeed, they are saying an objectionable statement and a falsehood. But indeed, Allah is Pardoning and Forgiving.",
+            how: "The verse before: they are not their mothers; their mothers are only those who gave birth to them.",
+            howAr: "والآيةُ التي قبلها: ﴿مَّا هُنَّ أُمَّهَٰتِهِمۡۖ إِنۡ أُمَّهَٰتُهُمۡ إِلَّا ٱلَّٰٓـِٔي وَلَدۡنَهُمۡۚ﴾."
+          },
+          {
+            ref: "Surah Al-Mujadila (58:4)",
+            ar: "فَمَن لَّمۡ يَجِدۡ فَصِيَامُ شَهۡرَيۡنِ مُتَتَابِعَيۡنِ مِن قَبۡلِ أَن يَتَمَآسَّاۖ فَمَن لَّمۡ يَسۡتَطِعۡ فَإِطۡعَامُ سِتِّينَ مِسۡكِينٗاۚ ذَٰلِكَ لِتُؤۡمِنُواْ بِٱللَّهِ وَرَسُولِهِۦۚ وَتِلۡكَ حُدُودُ ٱللَّهِۗ وَلِلۡكَٰفِرِينَ عَذَابٌ أَلِيمٌ",
+            en: "And he who does not find [a slave] - then a fast for two months consecutively before they touch one another; and he who is unable - then the feeding of sixty poor persons. That is for you to believe [completely] in Allah and His Messenger; and those are the limits [set by] Allah. And for the disbelievers is a painful punishment.",
+            how: "The next verse: whoever cannot find a slave fasts two consecutive months before they touch.",
+            howAr: "والآيةُ التالية: ﴿فَمَن لَّمۡ يَجِدۡ فَصِيَامُ شَهۡرَيۡنِ مُتَتَابِعَيۡنِ مِن قَبۡلِ أَن يَتَمَآسَّاۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Mujadilah (58:3), read with 58:2 and 58:4",
+        refAr: "سورة المجادلة، الآية ٣، مع الآيتين ٢ و٤",
         strength: "quran"
       }
     ]
@@ -20258,6 +20400,33 @@ const TADABBUR = {
         ref: "Surah As-Saffat (37:7), read with 37:6 and 37:8",
         refAr: "سورة الصافات، الآية ٧، مع الآيتين ٦ و٨",
         strength: "quran"
+      },
+      {
+        n: 8,
+        ar: "لَّا يَسَّمَّعُونَ إِلَى ٱلۡمَلَإِ ٱلۡأَعۡلَىٰ وَيُقۡذَفُونَ مِن كُلِّ جَانِبٖ",
+        why: "They cannot listen in on the exalted assembly, and they are pelted from every side.\n\nThe verses before name the stars as adornment and protection (37:6-7). This one says what is protected: the exalted assembly, the gathering of the angels, whose words the devils cannot steal.\n\nTwo verses later the exception is named: whoever snatches a fragment is followed by a piercing flame (37:10). The jinn describe the same: whoever listens now finds a flame lying in wait (72:9).",
+        whyAr: "﴿لَّا يَسَّمَّعُونَ إِلَى ٱلۡمَلَإِ ٱلۡأَعۡلَىٰ وَيُقۡذَفُونَ مِن كُلِّ جَانِبٖ﴾.\n\nالآيتان قبلها تجعلان النجومَ زينةً وحفظًا. وهذه تذكر ما يُحفظ: الملأُ الأعلى، مجلسُ الملائكة، الذي لا تستطيع الشياطينُ سرقةَ كلامه.\n\nوبعدها بآيتين يُذكر الاستثناء: ﴿إِلَّا مَنۡ خَطِفَ ٱلۡخَطۡفَةَ فَأَتۡبَعَهُۥ شِهَابٞ ثَاقِبٞ﴾. والجنُّ تصف الأمرَ نفسه: ﴿فَمَن يَسۡتَمِعِ ٱلۡأٓنَ يَجِدۡ لَهُۥ شِهَابٗا رَّصَدٗا﴾.",
+        plain: "The verses before name the stars as adornment and protection (37:6-7). This one says what is protected: the exalted assembly, the gathering of the angels, whose words the devils cannot steal. Two verses later the exception is named: whoever snatches a fragment is followed by a piercing flame (37:10). The jinn describe the same: whoever listens now finds a flame lying in wait (72:9).",
+        plainAr: "الآيتان قبلها تجعلان النجومَ زينةً وحفظًا (الصافات ٦-٧). وهذه تذكر ما يُحفظ: الملأُ الأعلى، مجلسُ الملائكة، الذي لا تستطيع الشياطينُ سرقةَ كلامه. وبعدها بآيتين يُذكر الاستثناء (الصافات ١٠): من اختطف شيئًا لحقه شهابٌ نافذ. والجنُّ تصف الأمرَ نفسه (الجن ٩): من يحاول الاستماعَ الآن يجد شهابًا ينتظره.",
+        links: [
+          {
+            ref: "Surah As-Saffat (37:7)",
+            ar: "وَحِفۡظٗا مِّن كُلِّ شَيۡطَٰنٖ مَّارِدٖ",
+            en: "And as protection against every rebellious devil",
+            how: "The verse before: and as a protection against every rebellious devil.",
+            howAr: "والآيةُ التي قبلها: ﴿وَحِفۡظٗا مِّن كُلِّ شَيۡطَٰنٖ مَّارِدٖ﴾."
+          },
+          {
+            ref: "Surah As-Saffat (37:10)",
+            ar: "إِلَّا مَنۡ خَطِفَ ٱلۡخَطۡفَةَ فَأَتۡبَعَهُۥ شِهَابٞ ثَاقِبٞ",
+            en: "Except one who snatches [some words] by theft, but they are pursued by a burning flame, piercing [in brightness].",
+            how: "Two verses later: except one who snatches a fragment — he is followed by a piercing flame.",
+            howAr: "وبعدها بآيتين: ﴿إِلَّا مَنۡ خَطِفَ ٱلۡخَطۡفَةَ فَأَتۡبَعَهُۥ شِهَابٞ ثَاقِبٞ﴾."
+          }
+        ],
+        ref: "Surah As-Saffat (37:8), read with 37:6-7, 37:10 and 72:9",
+        refAr: "سورة الصافات، الآية ٨، مع الآيات ٦ و٧ و١٠ وسورة الجن ٩",
+        strength: "quran"
       }
     ]
   },
@@ -21418,6 +21587,13 @@ const TADABBUR = {
             en: "And not equal are the good deed and the bad. Repel [evil] by that [deed] which is better; and thereupon the one whom between you and him is enmity [will become] as though he was a devoted friend.",
             how: "Ash-Shura allows an equal answer and praises pardon; Fussilat shows how far pardon can go when it turns into kindness — the enemy ends up like a close friend.",
             howAr: "الشورى تبيح الجزاءَ بالمثل وتمدح العفو، وفصّلت تُريك إلى أين يصل العفوُ إذا صار إحسانًا: ﴿فَإِذَا ٱلَّذِي بَيۡنَكَ وَبَيۡنَهُۥ عَدَٰوَةٞ كَأَنَّهُۥ وَلِيٌّ حَمِيمٞ﴾."
+          },
+          {
+            ref: "Surah An-Nahl (16:126)",
+            ar: "وَإِنۡ عَاقَبۡتُمۡ فَعَاقِبُواْ بِمِثۡلِ مَا عُوقِبۡتُم بِهِۦۖ وَلَئِن صَبَرۡتُمۡ لَهُوَ خَيۡرٞ لِّلصَّٰبِرِينَ",
+            en: "And if you punish [an enemy, O believers], punish with an equivalent of that with which you were harmed. But if you are patient - it is better for those who are patient.",
+            how: "An-Nahl gives the same order: respond only in equal measure; but patience is better for those who are patient.",
+            howAr: "وسورةُ النحل تضع الترتيبَ نفسه: ﴿وَلَئِن صَبَرۡتُمۡ لَهُوَ خَيۡرٞ لِّلصَّٰبِرِينَ﴾."
           }
         ],
         ref: "Surah Ash-Shura (42:40)",
@@ -24123,6 +24299,60 @@ const TADABBUR = {
         ],
         ref: "Surah An-Nahl (16:128), read with 16:126-127",
         refAr: "سورة النحل، الآية ١٢٨، مع الآيتين ١٢٦ و١٢٧",
+        strength: "quran"
+      },
+      {
+        n: 126,
+        ar: "وَإِنۡ عَاقَبۡتُمۡ فَعَاقِبُواْ بِمِثۡلِ مَا عُوقِبۡتُم بِهِۦۖ وَلَئِن صَبَرۡتُمۡ لَهُوَ خَيۡرٞ لِّلصَّٰبِرِينَ",
+        why: "If you respond to a wrong, respond only in equal measure to what was done to you. But if you are patient, that is better for those who are patient.\n\nThe verse allows a response, and limits it at once: no more than the harm received. Then it points to something higher than the permitted: patience.\n\nAsh-Shura gives the same order: the recompense of a wrong is a wrong like it, but whoever pardons and makes peace, his reward is with Allah (42:40). The next verse turns the advice to the Prophet ﷺ himself: be patient, and your patience is only by Allah (16:127).",
+        whyAr: "﴿وَإِنۡ عَاقَبۡتُمۡ فَعَاقِبُواْ بِمِثۡلِ مَا عُوقِبۡتُم بِهِۦۖ وَلَئِن صَبَرۡتُمۡ لَهُوَ خَيۡرٞ لِّلصَّٰبِرِينَ﴾.\n\nفالآيةُ تسمح بالردّ، ثم تضع له حدًّا في الحال: لا يزيد على الأذى الذي وقع. ثم تشير إلى ما هو أعلى من المباح: الصبر.\n\nوسورةُ الشورى تضع الترتيبَ نفسه: ﴿وَجَزَٰٓؤُاْ سَيِّئَةٖ سَيِّئَةٞ مِّثۡلُهَاۖ فَمَنۡ عَفَا وَأَصۡلَحَ فَأَجۡرُهُۥ عَلَى ٱللَّهِۚ﴾. والآيةُ التالية توجّه النصيحةَ إلى النبيّ ﷺ نفسه: ﴿وَٱصۡبِرۡ وَمَا صَبۡرُكَ إِلَّا بِٱللَّهِۚ﴾.",
+        plain: "The verse allows a response and limits it at once: no more than the harm received. Then it points to something higher than the permitted: patience. Ash-Shura gives the same order: the recompense of a wrong is a wrong like it, but whoever pardons and makes peace, his reward is with Allah (42:40). The next verse turns the advice to the Prophet ﷺ himself: be patient, and your patience is only by Allah (16:127).",
+        plainAr: "تسمح الآيةُ بالردّ، ثم تضع له حدًّا في الحال: لا يزيد على الأذى الذي وقع. ثم تشير إلى ما هو أعلى من المباح: الصبر. وسورةُ الشورى تضع الترتيبَ نفسه (الشورى ٤٠): الردُّ بالمثل جائز، والعافي المصلحُ ثوابُه على ربّه. والآيةُ التالية توجّه النصيحةَ إلى النبيّ ﷺ نفسه (النحل ١٢٧): أن يصبر، وصبرُه بعون الله.",
+        links: [
+          {
+            ref: "Surah An-Nahl (16:127)",
+            ar: "وَٱصۡبِرۡ وَمَا صَبۡرُكَ إِلَّا بِٱللَّهِۚ وَلَا تَحۡزَنۡ عَلَيۡهِمۡ وَلَا تَكُ فِي ضَيۡقٖ مِّمَّا يَمۡكُرُونَ",
+            en: "And be patient, [O Muhammad], and your patience is not but through Allah. And do not grieve over them and do not be in distress over what they conspire.",
+            how: "The next verse: be patient, and your patience is only by Allah.",
+            howAr: "والآيةُ التالية: ﴿وَٱصۡبِرۡ وَمَا صَبۡرُكَ إِلَّا بِٱللَّهِۚ﴾."
+          },
+          {
+            ref: "Surah Ash-Shuraa (42:40)",
+            ar: "وَجَزَٰٓؤُاْ سَيِّئَةٖ سَيِّئَةٞ مِّثۡلُهَاۖ فَمَنۡ عَفَا وَأَصۡلَحَ فَأَجۡرُهُۥ عَلَى ٱللَّهِۚ إِنَّهُۥ لَا يُحِبُّ ٱلظَّٰلِمِينَ",
+            en: "And the retribution for an evil act is an evil one like it, but whoever pardons and makes reconciliation - his reward is [due] from Allah. Indeed, He does not like wrongdoers.",
+            how: "The same order in Ash-Shura: the recompense of a wrong is a wrong like it, but whoever pardons and makes peace, his reward is with Allah.",
+            howAr: "والترتيبُ نفسُه في سورة الشورى: ﴿وَجَزَٰٓؤُاْ سَيِّئَةٖ سَيِّئَةٞ مِّثۡلُهَاۖ فَمَنۡ عَفَا وَأَصۡلَحَ فَأَجۡرُهُۥ عَلَى ٱللَّهِۚ﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:126), read with 16:127 and 42:40",
+        refAr: "سورة النحل، الآية ١٢٦، مع الآية ١٢٧ وسورة الشورى ٤٠",
+        strength: "quran"
+      },
+      {
+        n: 127,
+        ar: "وَٱصۡبِرۡ وَمَا صَبۡرُكَ إِلَّا بِٱللَّهِۚ وَلَا تَحۡزَنۡ عَلَيۡهِمۡ وَلَا تَكُ فِي ضَيۡقٖ مِّمَّا يَمۡكُرُونَ",
+        why: "Be patient — and your patience is only by Allah. Do not grieve over them, and do not be distressed by what they plot.\n\nThe command to be patient comes with its source: patience itself is given by Allah. A person is not left to find it alone; he asks for it.\n\nAnd it guards the heart from two weights: grief over those who turn away, and distress at their plotting. The next verse names the reward: Allah is with those who are mindful of Him and those who do good (16:128).",
+        whyAr: "﴿وَٱصۡبِرۡ وَمَا صَبۡرُكَ إِلَّا بِٱللَّهِۚ وَلَا تَحۡزَنۡ عَلَيۡهِمۡ وَلَا تَكُ فِي ضَيۡقٖ مِّمَّا يَمۡكُرُونَ﴾.\n\nفالأمرُ بالصبر يأتي مع مصدره: الصبرُ نفسُه عطيّةٌ من الله. فالإنسانُ لا يُترك ليجده وحده، بل يسأله.\n\nوتحرس الآيةُ القلبَ من ثقلين: الحزنِ على المعرضين، والضيقِ من كيدهم. والآيةُ التالية تذكر الجزاء: ﴿إِنَّ ٱللَّهَ مَعَ ٱلَّذِينَ ٱتَّقَواْ وَّٱلَّذِينَ هُم مُّحۡسِنُونَ﴾.",
+        plain: "The command to be patient comes with its source: patience itself is given by Allah. A person is not left to find it alone; he asks for it. And it guards the heart from two weights: grief over those who turn away, and distress at their plotting. The next verse names the reward: Allah is with those who are mindful of Him and those who do good (16:128).",
+        plainAr: "الأمرُ بالصبر يأتي مع مصدره: الصبرُ نفسُه عطيّةٌ من الله. فالإنسانُ لا يُترك ليجده وحده، بل يسأله. وتحرس الآيةُ القلبَ من ثقلين: الحزنِ على المعرضين، والضيقِ من كيدهم. والآيةُ التالية تذكر الجزاء (النحل ١٢٨): معيّةُ الله لأهل التقوى والإحسان.",
+        links: [
+          {
+            ref: "Surah An-Nahl (16:128)",
+            ar: "إِنَّ ٱللَّهَ مَعَ ٱلَّذِينَ ٱتَّقَواْ وَّٱلَّذِينَ هُم مُّحۡسِنُونَ",
+            en: "Indeed, Allah is with those who fear Him and those who are doers of good.",
+            how: "The next verse: Allah is with those who are mindful of Him, and those who do good.",
+            howAr: "والآيةُ التالية: ﴿إِنَّ ٱللَّهَ مَعَ ٱلَّذِينَ ٱتَّقَواْ وَّٱلَّذِينَ هُم مُّحۡسِنُونَ﴾."
+          },
+          {
+            ref: "Surah An-Nahl (16:126)",
+            ar: "وَإِنۡ عَاقَبۡتُمۡ فَعَاقِبُواْ بِمِثۡلِ مَا عُوقِبۡتُم بِهِۦۖ وَلَئِن صَبَرۡتُمۡ لَهُوَ خَيۡرٞ لِّلصَّٰبِرِينَ",
+            en: "And if you punish [an enemy, O believers], punish with an equivalent of that with which you were harmed. But if you are patient - it is better for those who are patient.",
+            how: "The verse before: respond only in equal measure; but patience is better for those who are patient.",
+            howAr: "والآيةُ التي قبلها: ﴿وَلَئِن صَبَرۡتُمۡ لَهُوَ خَيۡرٞ لِّلصَّٰبِرِينَ﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:127), read with 16:126 and 16:128",
+        refAr: "سورة النحل، الآية ١٢٧، مع الآيتين ١٢٦ و١٢٨",
         strength: "quran"
       }
     ]

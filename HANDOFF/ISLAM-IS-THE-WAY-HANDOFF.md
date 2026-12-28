@@ -8544,6 +8544,11 @@ the home count 578 → 666, runs counted in full):**
     (Monday fill 28 December 2026, evening; Quran only. Return links
     added in 55:3 and 7:187). Home 1090. Still unexplained and well known
     (checked 28 Dec): 3:192, 2:250.
+65. 16:127, 29:60, 37:8, 53:16, 58:3 (pointed at) and 16:126, 3:192, 2:250
+    (Monday fill 28 December 2026, evening; Quran only. Return links
+    added in 42:40, 3:191, 2:249). Home 1098. Sets 54-65 ran in one
+    evening while the owner's own session also used the 5-hour window:
+    5-hour went 6% → about 80%, weekly 56% → 66%.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
