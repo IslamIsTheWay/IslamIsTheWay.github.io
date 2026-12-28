@@ -8666,6 +8666,11 @@ right over you'; 9:108; 4:43 with al-Bukhari 335; 16:66 with al-Bukhari
 holds no Quran words; 2:60) — home 985 verses in 34 areas. Script:
 life_health2.py. The builder caught 'ومن كان مريضا أو' (2:185) in a
 retelling of 4:43.
+Then When people differ 15→20 (2:213, 6:159, 42:13, 22:68-69, 3:7 with
+al-Bukhari 4547 — told without «», because its wording repeats 3:7) —
+home 999 verses in 35 areas. Script: life_differ2.py. The builder caught
+eight retellings that kept the Mushaf's order (2:213, 6:159, 42:13, 3:7).
+The banned-word grep flags 'قطّعوا' for قطّ — a different word, left.
 
 ## The Monday fill task (scheduled 4 December 2026)
 
