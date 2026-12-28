@@ -8570,6 +8570,14 @@ the home count 578 → 666, runs counted in full):**
     book; 53:13 is ikhtilaf with Ibn Abbas); Ibn Kathir on the heir's
     excess (17:33) and on humility (23:2). Return links added in 53:14,
     24:51, 17:23, 6:152, 1:6, 23:1, 2:45, 5:32, 83:1, 4:59). Home 1122.
+69. 81:23 (pointed at) and 23:3, 23:4, 23:5, 23:8, 23:9, 17:31, 17:37
+    (Monday fill 28 December 2026, night; Muslim 177.01 again for 81:23;
+    Ibn Kathir on 23:4 (zakah of wealth, or purifying the soul — ikhtilaf)
+    and on 17:31 vs 6:151 (whose provision is named first). Return links
+    added in 81:19, 23:2, 91:9, 24:30, 4:58, 6:151, 17:32, 17:33, 31:18,
+    25:63). Home 1130. check-counts caught a one-way link (17:31 → 17:33,
+    both new across two sets): a new entry that links an entry of an
+    EARLIER set of the same run needs a RETURNS line too.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

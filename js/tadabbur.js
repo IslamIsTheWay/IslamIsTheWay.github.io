@@ -6187,11 +6187,181 @@ const TADABBUR = {
             en: "And seek help through patience and prayer, and indeed, it is difficult except for the humbly submissive [to Allah]",
             how: "Prayer in Al-Baqarah: it is heavy, except for the humble.",
             howAr: "والصلاةُ في سورة البقرة: ﴿وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلۡخَٰشِعِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:3)",
+            ar: "وَٱلَّذِينَ هُمۡ عَنِ ٱللَّغۡوِ مُعۡرِضُونَ",
+            en: "And they who turn away from ill speech",
+            how: "The verse after: those who turn away from idle talk.",
+            howAr: "والآيةُ التي بعدها: ﴿وَٱلَّذِينَ هُمۡ عَنِ ٱللَّغۡوِ مُعۡرِضُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:9)",
+            ar: "وَٱلَّذِينَ هُمۡ عَلَىٰ صَلَوَٰتِهِمۡ يُحَافِظُونَ",
+            en: "And they who carefully maintain their prayers -",
+            how: "The list closes as it began, with the prayer: those who keep up their prayers.",
+            howAr: "وتُختم القائمةُ بالصلاة كما بدأت: ﴿وَٱلَّذِينَ هُمۡ عَلَىٰ صَلَوَٰتِهِمۡ يُحَافِظُونَ﴾."
           }
         ],
         ref: "Surah Al-Mu'minun (23:2), with Ibn Kathir's tafsir; read with 23:1 and 2:45",
         refAr: "سورة المؤمنون، الآية ٢، مع تفسير ابن كثير؛ ومع الآية ١ وسورة البقرة ٤٥",
         strength: "tafsir"
+      },
+      {
+        n: 3,
+        ar: "وَٱلَّذِينَ هُمۡ عَنِ ٱللَّغۡوِ مُعۡرِضُونَ",
+        why: "And those who turn away from idle talk.\n\nSecond in the list of the successful believers (23:1), after humility in prayer (23:2). The prayer comes first, and right after it the tongue and the ear.\n\nThey do not only avoid idle talk; they turn away from it. Al-Furqan describes the servants of the Most Merciful the same way: when they pass by idle talk, they pass by with dignity (25:72).",
+        whyAr: "﴿وَٱلَّذِينَ هُمۡ عَنِ ٱللَّغۡوِ مُعۡرِضُونَ﴾.\n\nوهي الثانيةُ في صفات المؤمنين المفلحين (المؤمنون ١)، بعد الخشوع في الصلاة (المؤمنون ٢). فالصلاةُ أوّلًا، وبعدها مباشرةً اللسانُ والسمع.\n\nولا يكتفون بتجنّب الكلام الفارغ، بل يُعرضون عنه. وسورةُ الفرقان تصف عبادَ الرحمن بذلك: ﴿وَإِذَا مَرُّواْ بِٱللَّغۡوِ مَرُّواْ كِرَامٗا﴾.",
+        plain: "Second in the list of the successful believers (23:1), after humility in prayer (23:2). The prayer comes first, and right after it the tongue and the ear. They do not only avoid idle talk; they turn away from it. Al-Furqan describes the servants of the Most Merciful the same way: when they pass by idle talk, they pass by with dignity (25:72).",
+        plainAr: "الثانيةُ في صفات المؤمنين المفلحين (المؤمنون ١)، بعد الخشوع في الصلاة (المؤمنون ٢). فالصلاةُ أوّلًا، وبعدها مباشرةً اللسانُ والسمع. ولا يكتفون بتجنّب الكلام الفارغ، بل يُعرضون عنه. وسورةُ الفرقان تصف عبادَ الرحمن بذلك (الفرقان ٧٢): يمرّون بالكلام الباطل مرورَ الكرام.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:2)",
+            ar: "ٱلَّذِينَ هُمۡ فِي صَلَاتِهِمۡ خَٰشِعُونَ",
+            en: "They who are during their prayer humbly submissive",
+            how: "The verse before: those who are humble in their prayer.",
+            howAr: "والآيةُ التي قبلها: ﴿ٱلَّذِينَ هُمۡ فِي صَلَاتِهِمۡ خَٰشِعُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:4)",
+            ar: "وَٱلَّذِينَ هُمۡ لِلزَّكَوٰةِ فَٰعِلُونَ",
+            en: "And they who are observant of zakah",
+            how: "The verse after: those who give the zakah.",
+            howAr: "والآيةُ التي بعدها: ﴿وَٱلَّذِينَ هُمۡ لِلزَّكَوٰةِ فَٰعِلُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:72)",
+            ar: "وَٱلَّذِينَ لَا يَشۡهَدُونَ ٱلزُّورَ وَإِذَا مَرُّواْ بِٱللَّغۡوِ مَرُّواْ كِرَامٗا",
+            en: "And [they are] those who do not testify to falsehood, and when they pass near ill speech, they pass by with dignity.",
+            how: "The same in Al-Furqan: when they pass by idle talk, they pass by with dignity.",
+            howAr: "والصفةُ نفسُها في سورة الفرقان: ﴿وَإِذَا مَرُّواْ بِٱللَّغۡوِ مَرُّواْ كِرَامٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:3), read with 23:1-2 and 25:72",
+        refAr: "سورة المؤمنون، الآية ٣، مع الآيتين ١ و٢ وسورة الفرقان ٧٢",
+        strength: "quran"
+      },
+      {
+        n: 4,
+        ar: "وَٱلَّذِينَ هُمۡ لِلزَّكَوٰةِ فَٰعِلُونَ",
+        why: "And those who give the zakah.\n\nIbn Kathir says most scholars take it as the zakah of wealth, even though the surah is Makkan and the detailed amounts came later in Madinah. He adds that it may mean purifying the soul from shirk and filth, as in: he has succeeded who purifies it (91:9).\n\nEither way the word 'doers' is chosen: zakah is something they do, constantly, not something they only believe in.",
+        whyAr: "﴿وَٱلَّذِينَ هُمۡ لِلزَّكَوٰةِ فَٰعِلُونَ﴾.\n\nيذكر ابنُ كثير أنّ أكثر العلماء على أنّها زكاةُ المال، مع أنّ السورة مكّيّة وأنّ مقاديرها فُصّلت لاحقًا في المدينة. ويضيف أنّه يحتمل أن يُراد بها تزكيةُ النفس من الشرك والدنس، كما في: ﴿قَدۡ أَفۡلَحَ مَن زَكَّىٰهَا﴾.\n\nوعلى القولين اختيرت كلمةُ الفعل: فالزكاةُ شيءٌ يفعلونه دائمًا، لا شيءٌ يؤمنون به فقط.",
+        plain: "Ibn Kathir says most scholars take it as the zakah of wealth, even though the surah is Makkan and the detailed amounts came later in Madinah. He adds that it may mean purifying the soul from shirk and filth, as in: he has succeeded who purifies it (91:9). Either way the word 'doers' is chosen: zakah is something they do, constantly, not something they only believe in.",
+        plainAr: "يذكر ابنُ كثير أنّ أكثر العلماء على أنّها زكاةُ المال، مع أنّ السورة مكّيّة وأنّ مقاديرها فُصّلت لاحقًا في المدينة. ويضيف أنّه يحتمل أن يُراد بها تزكيةُ النفس من الشرك والدنس، كما في سورة الشمس (الشمس ٩). وعلى القولين اختيرت كلمةُ الفعل: فالزكاةُ شيءٌ يفعلونه دائمًا، لا شيءٌ يؤمنون به فقط.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:3)",
+            ar: "وَٱلَّذِينَ هُمۡ عَنِ ٱللَّغۡوِ مُعۡرِضُونَ",
+            en: "And they who turn away from ill speech",
+            how: "The verse before: those who turn away from idle talk.",
+            howAr: "والآيةُ التي قبلها: ﴿وَٱلَّذِينَ هُمۡ عَنِ ٱللَّغۡوِ مُعۡرِضُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:5)",
+            ar: "وَٱلَّذِينَ هُمۡ لِفُرُوجِهِمۡ حَٰفِظُونَ",
+            en: "And they who guard their private parts",
+            how: "The verse after: those who guard their chastity.",
+            howAr: "والآيةُ التي بعدها: ﴿وَٱلَّذِينَ هُمۡ لِفُرُوجِهِمۡ حَٰفِظُونَ﴾."
+          },
+          {
+            ref: "Surah Ash-Shams (91:9)",
+            ar: "قَدۡ أَفۡلَحَ مَن زَكَّىٰهَا",
+            en: "He has succeeded who purifies it,",
+            how: "The other meaning, in Ash-Shams: he has succeeded who purifies it.",
+            howAr: "والمعنى الآخر في سورة الشمس: ﴿قَدۡ أَفۡلَحَ مَن زَكَّىٰهَا﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:4), with Ibn Kathir's tafsir; read with 23:3, 23:5 and 91:9",
+        refAr: "سورة المؤمنون، الآية ٤، مع تفسير ابن كثير؛ ومع الآيتين ٣ و٥ وسورة الشمس ٩",
+        strength: "ikhtilaf"
+      },
+      {
+        n: 5,
+        ar: "وَٱلَّذِينَ هُمۡ لِفُرُوجِهِمۡ حَٰفِظُونَ",
+        why: "And those who guard their chastity.\n\nAfter the prayer, the tongue and the wealth comes the body. The word is 'guard': chastity is a trust kept watch over, not only a line not crossed.\n\nAn-Nur gives the way to guard it: tell the believing men to lower their gaze and guard their chastity; that is purer for them (24:30). The next verses name the lawful exception, marriage, and call whoever seeks beyond it a transgressor (23:6-7).",
+        whyAr: "﴿وَٱلَّذِينَ هُمۡ لِفُرُوجِهِمۡ حَٰفِظُونَ﴾.\n\nبعد الصلاة واللسان والمال يأتي الجسد. والكلمةُ هي الحفظ: فالعفّةُ أمانةٌ تُحرس، لا حدٌّ لا يُتجاوز فقط.\n\nوسورةُ النور تذكر طريقَ حفظها: ﴿قُل لِّلۡمُؤۡمِنِينَ يَغُضُّواْ مِنۡ أَبۡصَٰرِهِمۡ وَيَحۡفَظُواْ فُرُوجَهُمۡۚ ذَٰلِكَ أَزۡكَىٰ لَهُمۡۚ﴾. والآيتان التاليتان تذكران الاستثناءَ الحلال، الزواج، وتسمّيان من طلب غيرَه معتديًا (المؤمنون ٦-٧).",
+        plain: "After the prayer, the tongue and the wealth comes the body. The word is 'guard': chastity is a trust kept watch over, not only a line not crossed. An-Nur gives the way to guard it: tell the believing men to lower their gaze and guard their chastity; that is purer for them (24:30). The next verses name the lawful exception, marriage, and call whoever seeks beyond it a transgressor (23:6-7).",
+        plainAr: "بعد الصلاة واللسان والمال يأتي الجسد. والكلمةُ هي الحفظ: فالعفّةُ أمانةٌ تُحرس، لا حدٌّ لا يُتجاوز فقط. وسورةُ النور تذكر طريقَ حفظها (النور ٣٠): غضُّ البصر وحفظُ الفرج، وذلك أطهرُ للنفس. والآيتان التاليتان تذكران الاستثناءَ الحلال، الزواج، وتسمّيان من طلب غيرَه معتديًا (المؤمنون ٦-٧).",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:4)",
+            ar: "وَٱلَّذِينَ هُمۡ لِلزَّكَوٰةِ فَٰعِلُونَ",
+            en: "And they who are observant of zakah",
+            how: "The verse before: those who give the zakah.",
+            howAr: "والآيةُ التي قبلها: ﴿وَٱلَّذِينَ هُمۡ لِلزَّكَوٰةِ فَٰعِلُونَ﴾."
+          },
+          {
+            ref: "Surah An-Nur (24:30)",
+            ar: "قُل لِّلۡمُؤۡمِنِينَ يَغُضُّواْ مِنۡ أَبۡصَٰرِهِمۡ وَيَحۡفَظُواْ فُرُوجَهُمۡۚ ذَٰلِكَ أَزۡكَىٰ لَهُمۡۚ إِنَّ ٱللَّهَ خَبِيرُۢ بِمَا يَصۡنَعُونَ",
+            en: "Tell the believing men to reduce [some] of their vision and guard their private parts. That is purer for them. Indeed, Allah is Acquainted with what they do.",
+            how: "The way to guard it, in An-Nur: tell the believing men to lower their gaze and guard their chastity.",
+            howAr: "وطريقُ حفظها في سورة النور: ﴿قُل لِّلۡمُؤۡمِنِينَ يَغُضُّواْ مِنۡ أَبۡصَٰرِهِمۡ وَيَحۡفَظُواْ فُرُوجَهُمۡۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:5), read with 23:4, 23:6-7 and 24:30",
+        refAr: "سورة المؤمنون، الآية ٥، مع الآيات ٤ و٦ و٧ وسورة النور ٣٠",
+        strength: "quran"
+      },
+      {
+        n: 8,
+        ar: "وَٱلَّذِينَ هُمۡ لِأَمَٰنَٰتِهِمۡ وَعَهۡدِهِمۡ رَٰعُونَ",
+        why: "And those who look after their trusts and their promises.\n\n'Trusts' is plural: whatever was placed in their hands — money, a secret, a job, a family — and they tend it like a shepherd tends his flock. The word in the verse is the shepherd's word.\n\nAn-Nisa gives the command in full: Allah commands you to render trusts to whom they are due (4:58). And the next verse returns to the prayer, as the list began (23:9).",
+        whyAr: "﴿وَٱلَّذِينَ هُمۡ لِأَمَٰنَٰتِهِمۡ وَعَهۡدِهِمۡ رَٰعُونَ﴾.\n\nوالأماناتُ جمع: كلُّ ما وُضع في أيديهم، مالٌ أو سرٌّ أو عملٌ أو أسرة، يرعونه كما يرعى الراعي غنمَه. والكلمةُ في الآية كلمةُ الراعي.\n\nوسورةُ النساء تذكر الأمرَ كاملًا: ﴿إِنَّ ٱللَّهَ يَأۡمُرُكُمۡ أَن تُؤَدُّواْ ٱلۡأَمَٰنَٰتِ إِلَىٰٓ أَهۡلِهَا﴾. والآيةُ التالية تعود إلى الصلاة، كما بدأت القائمة (المؤمنون ٩).",
+        plain: "'Trusts' is plural: whatever was placed in their hands — money, a secret, a job, a family — and they tend it like a shepherd tends his flock. The word in the verse is the shepherd's word. An-Nisa gives the command in full: Allah commands you to render trusts to whom they are due (4:58). And the next verse returns to the prayer, as the list began (23:9).",
+        plainAr: "الأماناتُ جمع: كلُّ ما وُضع في أيديهم، مالٌ أو سرٌّ أو عملٌ أو أسرة، يرعونه كما يرعى الراعي غنمَه. والكلمةُ في الآية كلمةُ الراعي. وسورةُ النساء تذكر الأمرَ كاملًا (النساء ٥٨): أن تُؤدّى الأماناتُ إلى أصحابها. والآيةُ التالية تعود إلى الصلاة، كما بدأت القائمة (المؤمنون ٩).",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:9)",
+            ar: "وَٱلَّذِينَ هُمۡ عَلَىٰ صَلَوَٰتِهِمۡ يُحَافِظُونَ",
+            en: "And they who carefully maintain their prayers -",
+            how: "The verse after: those who keep up their prayers.",
+            howAr: "والآيةُ التي بعدها: ﴿وَٱلَّذِينَ هُمۡ عَلَىٰ صَلَوَٰتِهِمۡ يُحَافِظُونَ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:58)",
+            ar: "۞ إِنَّ ٱللَّهَ يَأۡمُرُكُمۡ أَن تُؤَدُّواْ ٱلۡأَمَٰنَٰتِ إِلَىٰٓ أَهۡلِهَا وَإِذَا حَكَمۡتُم بَيۡنَ ٱلنَّاسِ أَن تَحۡكُمُواْ بِٱلۡعَدۡلِۚ إِنَّ ٱللَّهَ نِعِمَّا يَعِظُكُم بِهِۦٓۗ إِنَّ ٱللَّهَ كَانَ سَمِيعَۢا بَصِيرٗا",
+            en: "Indeed, Allah commands you to render trusts to whom they are due and when you judge between people to judge with justice. Excellent is that which Allah instructs you. Indeed, Allah is ever Hearing and Seeing.",
+            how: "The command in An-Nisa: Allah commands you to render trusts to whom they are due.",
+            howAr: "والأمرُ في سورة النساء: ﴿إِنَّ ٱللَّهَ يَأۡمُرُكُمۡ أَن تُؤَدُّواْ ٱلۡأَمَٰنَٰتِ إِلَىٰٓ أَهۡلِهَا﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:8), read with 23:9 and 4:58",
+        refAr: "سورة المؤمنون، الآية ٨، مع الآية ٩ وسورة النساء ٥٨",
+        strength: "quran"
+      },
+      {
+        n: 9,
+        ar: "وَٱلَّذِينَ هُمۡ عَلَىٰ صَلَوَٰتِهِمۡ يُحَافِظُونَ",
+        why: "And those who keep up their prayers.\n\nThe list of the successful opened with the prayer — humility in it (23:2) — and closes with the prayer: keeping it up, on time and in full. Between the two stand the tongue, the wealth, the body and the trusts.\n\nAl-Baqarah gives the same command: keep up the prayers, and the middle prayer (2:238).",
+        whyAr: "﴿وَٱلَّذِينَ هُمۡ عَلَىٰ صَلَوَٰتِهِمۡ يُحَافِظُونَ﴾.\n\nبدأت قائمةُ المفلحين بالصلاة، بالخشوع فيها (المؤمنون ٢)، وتُختم بالصلاة: المحافظةِ عليها في وقتها وتمامها. وبين الطرفين اللسانُ والمالُ والجسدُ والأمانات.\n\nوسورةُ البقرة تذكر الأمرَ نفسه: ﴿حَٰفِظُواْ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلۡوُسۡطَىٰ﴾.",
+        plain: "The list of the successful opened with the prayer — humility in it (23:2) — and closes with the prayer: keeping it up, on time and in full. Between the two stand the tongue, the wealth, the body and the trusts. Al-Baqarah gives the same command: keep up the prayers, and the middle prayer (2:238).",
+        plainAr: "بدأت قائمةُ المفلحين بالصلاة، بالخشوع فيها (المؤمنون ٢)، وتُختم بالصلاة: المحافظةِ عليها في وقتها وتمامها. وبين الطرفين اللسانُ والمالُ والجسدُ والأمانات. وسورةُ البقرة تذكر الأمرَ نفسه (البقرة ٢٣٨): المحافظةَ على الصلوات، والصلاةِ الوسطى.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:8)",
+            ar: "وَٱلَّذِينَ هُمۡ لِأَمَٰنَٰتِهِمۡ وَعَهۡدِهِمۡ رَٰعُونَ",
+            en: "And they who are to their trusts and their promises attentive",
+            how: "The verse before: those who look after their trusts and their promises.",
+            howAr: "والآيةُ التي قبلها: ﴿وَٱلَّذِينَ هُمۡ لِأَمَٰنَٰتِهِمۡ وَعَهۡدِهِمۡ رَٰعُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:2)",
+            ar: "ٱلَّذِينَ هُمۡ فِي صَلَاتِهِمۡ خَٰشِعُونَ",
+            en: "They who are during their prayer humbly submissive",
+            how: "Where the list began: those who are humble in their prayer.",
+            howAr: "وحيث بدأت القائمة: ﴿ٱلَّذِينَ هُمۡ فِي صَلَاتِهِمۡ خَٰشِعُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:238)",
+            ar: "حَٰفِظُواْ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلۡوُسۡطَىٰ وَقُومُواْ لِلَّهِ قَٰنِتِينَ",
+            en: "Maintain with care the [obligatory] prayers and [in particular] the middle prayer and stand before Allah, devoutly obedient.",
+            how: "The same command in Al-Baqarah: keep up the prayers, and the middle prayer.",
+            howAr: "والأمرُ نفسُه في سورة البقرة: ﴿حَٰفِظُواْ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلۡوُسۡطَىٰ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:9), read with 23:2, 23:8 and 2:238",
+        refAr: "سورة المؤمنون، الآية ٩، مع الآيتين ٢ و٨ وسورة البقرة ٢٣٨",
+        strength: "quran"
       }
     ]
   },
@@ -6224,6 +6394,13 @@ const TADABBUR = {
             en: "He knows that which deceives the eyes and what the breasts conceal.",
             how: "An-Nur commands the believers to lower their gaze; Ghafir says why the command reaches even a glance no one else saw: He knows the treachery of the eyes, and what the breasts conceal.",
             howAr: "النورُ تأمر بغضّ البصر، وغافرٌ تقول لماذا يبلغ الأمرُ نظرةً لم يرها أحد: ﴿يَعۡلَمُ خَآئِنَةَ ٱلۡأَعۡيُنِ وَمَا تُخۡفِي ٱلصُّدُورُ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:5)",
+            ar: "وَٱلَّذِينَ هُمۡ لِفُرُوجِهِمۡ حَٰفِظُونَ",
+            en: "And they who guard their private parts",
+            how: "The successful believers in Al-Mu'minun: those who guard their chastity.",
+            howAr: "والمؤمنون المفلحون في سورة المؤمنون: ﴿وَٱلَّذِينَ هُمۡ لِفُرُوجِهِمۡ حَٰفِظُونَ﴾."
           }
         ],
         ref: "Surah An-Nur (24:30), read with 24:31",
@@ -6512,6 +6689,13 @@ const TADABBUR = {
             en: "And be moderate in your pace and lower your voice; indeed, the most disagreeable of sounds is the voice of donkeys.\"",
             how: "Al-Furqan says the servants of ar-Rahman walk gently; Luqman tells his son how: be moderate in your pace, and lower your voice.",
             howAr: "الفرقانُ تقول إنّ عبادَ الرحمن يمشون هونًا، ولقمانُ يقول لابنه كيف: ﴿وَٱقۡصِدۡ فِي مَشۡيِكَ وَٱغۡضُضۡ مِن صَوۡتِكَۚ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:37)",
+            ar: "وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ إِنَّكَ لَن تَخۡرِقَ ٱلۡأَرۡضَ وَلَن تَبۡلُغَ ٱلۡجِبَالَ طُولٗا",
+            en: "And do not walk upon the earth exultantly. Indeed, you will never tear the earth [apart], and you will never reach the mountains in height.",
+            how: "The opposite walk, in Al-Isra: do not walk on the earth in arrogance.",
+            howAr: "والمشيةُ المقابلة في سورة الإسراء: ﴿وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ﴾."
           }
         ],
         ref: "Surah Al-Furqan (25:63) · Al-Mufradat, Ar-Raghib al-Isfahani, entry h-w-n",
@@ -9663,6 +9847,13 @@ const TADABBUR = {
             en: "O you who have believed, obey Allah and obey the Messenger and those in authority among you. And if you disagree over anything, refer it to Allah and the Messenger, if you should believe in Allah and the Last Day. That is the best [way] and best in result.",
             how: "The verse after: obey Allah, obey the Messenger and those in authority among you.",
             howAr: "والآيةُ التي بعدها: ﴿أَطِيعُواْ ٱللَّهَ وَأَطِيعُواْ ٱلرَّسُولَ وَأُوْلِي ٱلۡأَمۡرِ مِنكُمۡۖ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:8)",
+            ar: "وَٱلَّذِينَ هُمۡ لِأَمَٰنَٰتِهِمۡ وَعَهۡدِهِمۡ رَٰعُونَ",
+            en: "And they who are to their trusts and their promises attentive",
+            how: "The successful believers in Al-Mu'minun: those who look after their trusts and their promises.",
+            howAr: "والمؤمنون المفلحون في سورة المؤمنون: ﴿وَٱلَّذِينَ هُمۡ لِأَمَٰنَٰتِهِمۡ وَعَهۡدِهِمۡ رَٰعُونَ﴾."
           }
         ],
         ref: "Surah An-Nisa (4:58) · The key of the Ka'bah: reported in the books of tafsir and sira — historical report, not in the two Sahihs",
@@ -11971,6 +12162,13 @@ const TADABBUR = {
             en: "And do not kill the soul which Allah has forbidden, except by right. And whoever is killed unjustly - We have given his heir authority, but let him not exceed limits in [the matter of] taking life. Indeed, he has been supported [by the law].",
             how: "The same command in Al-Isra: do not kill the soul Allah has made sacred, except by right.",
             howAr: "والأمرُ نفسُه في سورة الإسراء: ﴿وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۗ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:31)",
+            ar: "وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُمۡ خَشۡيَةَ إِمۡلَٰقٖۖ نَّحۡنُ نَرۡزُقُهُمۡ وَإِيَّاكُمۡۚ إِنَّ قَتۡلَهُمۡ كَانَ خِطۡـٔٗا كَبِيرٗا",
+            en: "And do not kill your children for fear of poverty. We provide for them and for you. Indeed, their killing is ever a great sin.",
+            how: "The same command in Al-Isra: do not kill your children for fear of poverty; We provide for them and for you.",
+            howAr: "والأمرُ نفسُه في سورة الإسراء: ﴿وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُمۡ خَشۡيَةَ إِمۡلَٰقٖۖ نَّحۡنُ نَرۡزُقُهُمۡ وَإِيَّاكُمۡۚ﴾."
           }
         ],
         ref: "Surah Al-An'am (6:151), read with 6:152-153 and 17:23-33",
@@ -19160,6 +19358,13 @@ const TADABBUR = {
             en: "And be moderate in your pace and lower your voice; indeed, the most disagreeable of sounds is the voice of donkeys.\"",
             how: "This verse forbids the proud walk; the next completes the advice: be moderate in your pace, and lower your voice.",
             howAr: "هذه الآيةُ تنهى عن مشية الكبر، والتي تليها تتمّ الوصيّة: ﴿وَٱقۡصِدۡ فِي مَشۡيِكَ وَٱغۡضُضۡ مِن صَوۡتِكَۚ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:37)",
+            ar: "وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ إِنَّكَ لَن تَخۡرِقَ ٱلۡأَرۡضَ وَلَن تَبۡلُغَ ٱلۡجِبَالَ طُولٗا",
+            en: "And do not walk upon the earth exultantly. Indeed, you will never tear the earth [apart], and you will never reach the mountains in height.",
+            how: "The same in Al-Isra: do not walk on the earth in arrogance; you will never tear the earth apart.",
+            howAr: "والنهيُ نفسُه في سورة الإسراء: ﴿وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ إِنَّكَ لَن تَخۡرِقَ ٱلۡأَرۡضَ﴾."
           }
         ]
       },
@@ -25113,6 +25318,13 @@ const TADABBUR = {
             en: "Tell the believing men to reduce [some] of their vision and guard their private parts. That is purer for them. Indeed, Allah is Acquainted with what they do.",
             how: "Al-Isra says do not go near zina; An-Nur names the first step of going near it and closes it — lower your gaze, and guard your private parts.",
             howAr: "الإسراءُ تقول: ﴿وَلَا تَقۡرَبُواْ ٱلزِّنَىٰٓۖ﴾، والنورُ تسمّي أوّلَ خطوةٍ في الاقتراب منه وتغلقها: ﴿يَغُضُّواْ مِنۡ أَبۡصَٰرِهِمۡ وَيَحۡفَظُواْ فُرُوجَهُمۡۚ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:31)",
+            ar: "وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُمۡ خَشۡيَةَ إِمۡلَٰقٖۖ نَّحۡنُ نَرۡزُقُهُمۡ وَإِيَّاكُمۡۚ إِنَّ قَتۡلَهُمۡ كَانَ خِطۡـٔٗا كَبِيرٗا",
+            en: "And do not kill your children for fear of poverty. We provide for them and for you. Indeed, their killing is ever a great sin.",
+            how: "The verse before: do not kill your children for fear of poverty.",
+            howAr: "والآيةُ التي قبلها: ﴿وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُمۡ خَشۡيَةَ إِمۡلَٰقٖۖ﴾."
           }
         ]
       },
@@ -25688,6 +25900,13 @@ const TADABBUR = {
             en: "Because of that, We decreed upon the Children of Israel that whoever kills a soul unless for a soul or for corruption [done] in the land - it is as if he had slain mankind entirely. And whoever saves one - it is as if he had saved mankind entirely. And our messengers had certainly come to them with clear proofs. Then indeed many of them, [even] after that, throughout the land, were transgressors.",
             how: "One soul in Al-Ma'idah: whoever kills a soul, it is as if he has killed all people.",
             howAr: "والنفسُ الواحدة في سورة المائدة: ﴿مَن قَتَلَ نَفۡسَۢا بِغَيۡرِ نَفۡسٍ أَوۡ فَسَادٖ فِي ٱلۡأَرۡضِ فَكَأَنَّمَا قَتَلَ ٱلنَّاسَ جَمِيعٗا﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:31)",
+            ar: "وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُمۡ خَشۡيَةَ إِمۡلَٰقٖۖ نَّحۡنُ نَرۡزُقُهُمۡ وَإِيَّاكُمۡۚ إِنَّ قَتۡلَهُمۡ كَانَ خِطۡـٔٗا كَبِيرٗا",
+            en: "And do not kill your children for fear of poverty. We provide for them and for you. Indeed, their killing is ever a great sin.",
+            how: "Two verses before: do not kill your children for fear of poverty; killing them is a great sin.",
+            howAr: "وقبلها بآيتين: ﴿وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُمۡ خَشۡيَةَ إِمۡلَٰقٖۖ﴾، ﴿إِنَّ قَتۡلَهُمۡ كَانَ خِطۡـٔٗا كَبِيرٗا﴾."
           }
         ],
         ref: "Surah Al-Isra (17:33), with Ibn Kathir's tafsir; read with 6:151 and 5:32",
@@ -25753,6 +25972,67 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Isra (17:35), read with 17:34, 83:1 and 4:59",
         refAr: "سورة الإسراء، الآية ٣٥، مع الآية ٣٤ وسورة المطففين ١ وسورة النساء ٥٩",
+        strength: "quran"
+      },
+      {
+        n: 31,
+        ar: "وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُمۡ خَشۡيَةَ إِمۡلَٰقٖۖ نَّحۡنُ نَرۡزُقُهُمۡ وَإِيَّاكُمۡۚ إِنَّ قَتۡلَهُمۡ كَانَ خِطۡـٔٗا كَبِيرٗا",
+        why: "Do not kill your children for fear of poverty; We provide for them and for you. Killing them is a great sin.\n\nAl-An'am gives the same command with a difference: 'out of poverty — We provide for you and for them' (6:151). Ibn Kathir explains: there the parents are already poor, so their own provision is named first; here they fear poverty to come, so the children's provision is named first, to reassure them about the children.\n\nThe verse after forbids approaching zina (17:32), and the one after that forbids killing any soul Allah made sacred (17:33).",
+        whyAr: "﴿وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُمۡ خَشۡيَةَ إِمۡلَٰقٖۖ نَّحۡنُ نَرۡزُقُهُمۡ وَإِيَّاكُمۡۚ إِنَّ قَتۡلَهُمۡ كَانَ خِطۡـٔٗا كَبِيرٗا﴾.\n\nوسورةُ الأنعام تذكر الأمرَ نفسه بفرق: ﴿مِّنۡ إِمۡلَٰقٖ نَّحۡنُ نَرۡزُقُكُمۡ وَإِيَّاهُمۡۖ﴾. ويشرح ابنُ كثير: هناك الآباءُ فقراءُ فعلًا، فقُدّم رزقُهم. وهنا يخافون فقرًا قادمًا، فقُدّم رزقُ الأولاد ليطمئنّوا عليهم.\n\nوالآيةُ التي بعدها تنهى عن الاقتراب من الزنا (الإسراء ٣٢)، والتي تليها تنهى عن قتل النفس التي حرّمها الله (الإسراء ٣٣).",
+        plain: "Al-An'am gives the same command with a difference: 'out of poverty — We provide for you and for them' (6:151). Ibn Kathir explains: there the parents are already poor, so their own provision is named first; here they fear poverty to come, so the children's provision is named first, to reassure them about the children. The verse after forbids approaching zina (17:32), and the one after that forbids killing any soul Allah made sacred (17:33).",
+        plainAr: "سورةُ الأنعام تذكر الأمرَ نفسه بفرق (الأنعام ١٥١): من فقرٍ واقع، ورزقُ الآباء مذكورٌ أوّلًا. ويشرح ابنُ كثير: هناك الآباءُ فقراءُ فعلًا، فقُدّم رزقُهم. وهنا يخافون فقرًا قادمًا، فقُدّم رزقُ الأولاد ليطمئنّوا عليهم. والآيةُ التي بعدها تنهى عن الاقتراب من الزنا (الإسراء ٣٢)، والتي تليها تنهى عن قتل النفس التي حرّمها الله (الإسراء ٣٣).",
+        links: [
+          {
+            ref: "Surah Al-An'am (6:151)",
+            ar: "۞ قُلۡ تَعَالَوۡاْ أَتۡلُ مَا حَرَّمَ رَبُّكُمۡ عَلَيۡكُمۡۖ أَلَّا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗاۖ وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُم مِّنۡ إِمۡلَٰقٖ نَّحۡنُ نَرۡزُقُكُمۡ وَإِيَّاهُمۡۖ وَلَا تَقۡرَبُواْ ٱلۡفَوَٰحِشَ مَا ظَهَرَ مِنۡهَا وَمَا بَطَنَۖ وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۚ ذَٰلِكُمۡ وَصَّىٰكُم بِهِۦ لَعَلَّكُمۡ تَعۡقِلُونَ",
+            en: "Say, \"Come, I will recite what your Lord has prohibited to you. [He commands] that you not associate anything with Him, and to parents, good treatment, and do not kill your children out of poverty; We will provide for you and them. And do not approach immoralities - what is apparent of them and what is concealed. And do not kill the soul which Allah has forbidden [to be killed] except by [legal] right. This has He instructed you that you may use reason.\"",
+            how: "The same command in Al-An'am: out of poverty — We provide for you and for them.",
+            howAr: "والأمرُ نفسُه في سورة الأنعام: ﴿وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُم مِّنۡ إِمۡلَٰقٖ نَّحۡنُ نَرۡزُقُكُمۡ وَإِيَّاهُمۡۖ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:32)",
+            ar: "وَلَا تَقۡرَبُواْ ٱلزِّنَىٰٓۖ إِنَّهُۥ كَانَ فَٰحِشَةٗ وَسَآءَ سَبِيلٗا",
+            en: "And do not approach unlawful sexual intercourse. Indeed, it is ever an immorality and is evil as a way.",
+            how: "The verse after: do not come near zina.",
+            howAr: "والآيةُ التي بعدها: ﴿وَلَا تَقۡرَبُواْ ٱلزِّنَىٰٓۖ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:33)",
+            ar: "وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۗ وَمَن قُتِلَ مَظۡلُومٗا فَقَدۡ جَعَلۡنَا لِوَلِيِّهِۦ سُلۡطَٰنٗا فَلَا يُسۡرِف فِّي ٱلۡقَتۡلِۖ إِنَّهُۥ كَانَ مَنصُورٗا",
+            en: "And do not kill the soul which Allah has forbidden, except by right. And whoever is killed unjustly - We have given his heir authority, but let him not exceed limits in [the matter of] taking life. Indeed, he has been supported [by the law].",
+            how: "Two verses after: do not kill the soul Allah has made sacred, except by right.",
+            howAr: "وبعدها بآيتين: ﴿وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۗ﴾."
+          }
+        ],
+        ref: "Surah Al-Isra (17:31), with Ibn Kathir's tafsir; read with 6:151 and 17:32-33",
+        refAr: "سورة الإسراء، الآية ٣١، مع تفسير ابن كثير؛ ومع سورة الأنعام ١٥١ والآيتين ٣٢ و٣٣",
+        strength: "tafsir"
+      },
+      {
+        n: 37,
+        ar: "وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ إِنَّكَ لَن تَخۡرِقَ ٱلۡأَرۡضَ وَلَن تَبۡلُغَ ٱلۡجِبَالَ طُولٗا",
+        why: "Do not walk on the earth in arrogance; you will never tear the earth apart, nor reach the mountains in height.\n\nThe verse answers arrogance with size: however hard the proud man stamps, the earth does not split under him; however tall he stands, the mountains are taller.\n\nLuqman gives his son the same advice: do not walk on the earth in arrogance; Allah does not love the proud boaster (31:18). And Al-Furqan shows the opposite walk: the servants of the Most Merciful walk on the earth gently (25:63).",
+        whyAr: "﴿وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ إِنَّكَ لَن تَخۡرِقَ ٱلۡأَرۡضَ وَلَن تَبۡلُغَ ٱلۡجِبَالَ طُولٗا﴾.\n\nتجيب الآيةُ الكِبرَ بالحجم: مهما ضرب المتكبّرُ الأرضَ بقدميه فلن تنشقّ تحته، ومهما تطاول فالجبالُ أطولُ منه.\n\nولقمانُ يوصي ابنه الوصيّةَ نفسها: ﴿وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخۡتَالٖ فَخُورٖ﴾. وسورةُ الفرقان تذكر المشيةَ المقابلة: ﴿وَعِبَادُ ٱلرَّحۡمَٰنِ ٱلَّذِينَ يَمۡشُونَ عَلَى ٱلۡأَرۡضِ هَوۡنٗا﴾.",
+        plain: "The verse answers arrogance with size: however hard the proud man stamps, the earth does not split under him; however tall he stands, the mountains are taller. Luqman gives his son the same advice: do not walk on the earth in arrogance; Allah does not love the proud boaster (31:18). And Al-Furqan shows the opposite walk: the servants of the Most Merciful walk on the earth gently (25:63).",
+        plainAr: "تجيب الآيةُ الكِبرَ بالحجم: مهما ضرب المتكبّرُ الأرضَ بقدميه فلن تنشقّ تحته، ومهما تطاول فالجبالُ أطولُ منه. ولقمانُ يوصي ابنه الوصيّةَ نفسها (لقمان ١٨): ألّا يمشي متبخترًا، فالله لا يحبّ المتكبّر المتفاخر. وسورةُ الفرقان تذكر المشيةَ المقابلة (الفرقان ٦٣): عبادُ الرحمن يمشون بهدوءٍ وتواضع.",
+        links: [
+          {
+            ref: "Surah Luqman (31:18)",
+            ar: "وَلَا تُصَعِّرۡ خَدَّكَ لِلنَّاسِ وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخۡتَالٖ فَخُورٖ",
+            en: "And do not turn your cheek [in contempt] toward people and do not walk through the earth exultantly. Indeed, Allah does not like everyone self-deluded and boastful.",
+            how: "Luqman's advice: do not walk on the earth in arrogance; Allah does not love the proud boaster.",
+            howAr: "ووصيّةُ لقمان: ﴿وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخۡتَالٖ فَخُورٖ﴾."
+          },
+          {
+            ref: "Surah Al-Furqan (25:63)",
+            ar: "وَعِبَادُ ٱلرَّحۡمَٰنِ ٱلَّذِينَ يَمۡشُونَ عَلَى ٱلۡأَرۡضِ هَوۡنٗا وَإِذَا خَاطَبَهُمُ ٱلۡجَٰهِلُونَ قَالُواْ سَلَٰمٗا",
+            en: "And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them [harshly], they say [words of] peace,",
+            how: "The opposite walk, in Al-Furqan: the servants of the Most Merciful walk on the earth gently.",
+            howAr: "والمشيةُ المقابلة في سورة الفرقان: ﴿وَعِبَادُ ٱلرَّحۡمَٰنِ ٱلَّذِينَ يَمۡشُونَ عَلَى ٱلۡأَرۡضِ هَوۡنٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Isra (17:37), read with 31:18 and 25:63",
+        refAr: "سورة الإسراء، الآية ٣٧، مع سورة لقمان ١٨ وسورة الفرقان ٦٣",
         strength: "quran"
       }
     ]
@@ -26921,6 +27201,13 @@ const TADABBUR = {
             en: "[Who is] possessed of power and with the Owner of the Throne, secure [in position],",
             how: "The next verse describes the messenger: possessing strength, with standing before the Owner of the Throne.",
             howAr: "والآيةُ التالية تصف الرسول: ﴿ذِي قُوَّةٍ عِندَ ذِي ٱلۡعَرۡشِ مَكِينٖ﴾."
+          },
+          {
+            ref: "Surah At-Takwir (81:23)",
+            ar: "وَلَقَدۡ رَءَاهُ بِٱلۡأُفُقِ ٱلۡمُبِينِ",
+            en: "And he has already seen Gabriel in the clear horizon.",
+            how: "Later in the surah: he certainly saw him on the clear horizon.",
+            howAr: "وبعدُ في السورة: ﴿وَلَقَدۡ رَءَاهُ بِٱلۡأُفُقِ ٱلۡمُبِينِ﴾."
           }
         ],
         ref: "Surah At-Takwir (81:19), read with 81:20-21 and Al-Haqqah (69:40-41); who the messenger is in each: Tafsir Ibn Kathir on 81:19 and 69:40",
@@ -26946,6 +27233,40 @@ const TADABBUR = {
         ref: "Surah At-Takwir (81:20), read with 81:19 and 81:21-22; the messenger as Jibril: Ibn Kathir",
         refAr: "سورة التكوير، الآية ٢٠، مع الآية ١٩ والآيتين ٢١–٢٢؛ والرسولُ جبريل: ابن كثير",
         strength: "tafsir"
+      },
+      {
+        n: 23,
+        ar: "وَلَقَدۡ رَءَاهُ بِٱلۡأُفُقِ ٱلۡمُبِينِ",
+        why: "And he certainly saw him on the clear horizon.\n\nAt-Takwir swears that the Quran is the word of a noble messenger (81:19), and that your companion is not mad (81:22). Then it adds the proof of an eyewitness: he saw him, on the open horizon.\n\nA'ishah was asked about this verse and 53:13, and said she was the first of this community to ask the Prophet ﷺ about them. He said it was Jibril, seen in the form he was created in only on these two occasions (Muslim, Book of Faith).",
+        whyAr: "﴿وَلَقَدۡ رَءَاهُ بِٱلۡأُفُقِ ٱلۡمُبِينِ﴾.\n\nتُقسم سورةُ التكوير أنّ القرآن قولُ رسولٍ كريم (التكوير ١٩)، وأنّ صاحبكم ليس مجنونًا (التكوير ٢٢). ثم تضيف شهادةَ من رأى بعينه: رآه في الأفق الواضح.\n\nوسُئلت عائشةُ عن هذه الآية وعن آية النجم ١٣، فقالت إنّها أوّلُ هذه الأمّة سأل النبيَّ ﷺ عنهما. فقال إنّه جبريل، لم يره على صورته التي خُلق عليها إلا في هاتين المرّتين (صحيح مسلم، كتاب الإيمان).",
+        plain: "At-Takwir swears that the Quran is the word of a noble messenger (81:19), and that your companion is not mad (81:22). Then it adds the proof of an eyewitness: he saw him, on the open horizon. A'ishah was asked about this verse and 53:13, and said she was the first of this community to ask the Prophet ﷺ about them. He said it was Jibril, seen in the form he was created in only on these two occasions (Muslim, Book of Faith).",
+        plainAr: "تُقسم سورةُ التكوير أنّ القرآن قولُ رسولٍ كريم (التكوير ١٩)، وأنّ صاحبكم ليس مجنونًا (التكوير ٢٢). ثم تضيف شهادةَ من رأى بعينه: رآه في الأفق الواضح. وسُئلت عائشةُ عن هذه الآية وعن آية النجم ١٣، فقالت إنّها أوّلُ هذه الأمّة سأل النبيَّ ﷺ عنهما. فقال إنّه جبريل، لم يره على صورته التي خُلق عليها إلا في هاتين المرّتين (صحيح مسلم، كتاب الإيمان).",
+        links: [
+          {
+            ref: "Surah An-Najm (53:13)",
+            ar: "وَلَقَدۡ رَءَاهُ نَزۡلَةً أُخۡرَىٰ",
+            en: "And he certainly saw him in another descent",
+            how: "The second sighting, in An-Najm: he certainly saw him in another descent.",
+            howAr: "والرؤيةُ الثانية في سورة النجم: ﴿وَلَقَدۡ رَءَاهُ نَزۡلَةً أُخۡرَىٰ﴾."
+          },
+          {
+            ref: "Surah At-Takwir (81:19)",
+            ar: "إِنَّهُۥ لَقَوۡلُ رَسُولٖ كَرِيمٖ",
+            en: "[That] indeed, the Qur'an is a word [conveyed by] a noble messenger",
+            how: "The oath it completes: it is the word of a noble messenger.",
+            howAr: "والقسمُ الذي تكمله: ﴿إِنَّهُۥ لَقَوۡلُ رَسُولٖ كَرِيمٖ﴾."
+          },
+          {
+            ref: "Surah At-Takwir (81:22)",
+            ar: "وَمَا صَاحِبُكُم بِمَجۡنُونٖ",
+            en: "And your companion is not [at all] mad.",
+            how: "The verse before: your companion is not mad.",
+            howAr: "والآيةُ التي قبلها: ﴿وَمَا صَاحِبُكُم بِمَجۡنُونٖ﴾."
+          }
+        ],
+        ref: "Surah At-Takwir (81:23), read with 81:19-22 and 53:13; Sahih Muslim, Book of Faith (Masruq, from A'ishah)",
+        refAr: "سورة التكوير، الآية ٢٣، مع الآيات ١٩ إلى ٢٢ وسورة النجم ١٣؛ صحيح مسلم، كتاب الإيمان، عن مسروق عن عائشة",
+        strength: "hadith"
       }
     ]
   },
@@ -27758,6 +28079,13 @@ const TADABBUR = {
             en: "Have you not seen those who claim themselves to be pure? Rather, Allah purifies whom He wills, and injustice is not done to them, [even] as much as a thread [inside a date seed].",
             how: "Ash-Shams says success is for the one who purifies himself; An-Nisa warns against the claim that would spoil it: have you not seen those who declare themselves pure?",
             howAr: "الشمسُ تجعل الفلاحَ لمن طهّر نفسه، والنساءُ تحذّر من الدعوى التي تُفسده: ﴿أَلَمۡ تَرَ إِلَى ٱلَّذِينَ يُزَكُّونَ أَنفُسَهُمۚ بَلِ ٱللَّهُ يُزَكِّي مَن يَشَآءُ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:4)",
+            ar: "وَٱلَّذِينَ هُمۡ لِلزَّكَوٰةِ فَٰعِلُونَ",
+            en: "And they who are observant of zakah",
+            how: "One reading of Al-Mu'minun: those who give the zakah — purifying the soul.",
+            howAr: "وأحدُ القولين في سورة المؤمنون: ﴿وَٱلَّذِينَ هُمۡ لِلزَّكَوٰةِ فَٰعِلُونَ﴾."
           }
         ],
         ref: "Surah Ash-Shams (91:9-10), read with 91:8",
