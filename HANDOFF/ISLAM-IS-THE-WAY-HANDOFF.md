@@ -8499,6 +8499,11 @@ the home count 578 → 666, runs counted in full):**
     wife, A'ishah), 1280 (Umm Habibah's mourning, via Zaynab bint Abi
     Salamah). Return links added in 7:96 and 9:5). Home 1026. The banned-word
     grep also catches 'لِما' (لما + space) — reword it ('لما هم عليه').
+57. 20:69, 21:20, 21:70, 37:166, 55:45, 72:9, 67:23, 2:81 (all already
+    pointed at; Monday fill 28 December 2026, evening; al-Bukhari 4921 (Ibn
+    Abbas, the jinn and the guarded sky); Ibn Kathir from Ibn Abbas and
+    Mujahid on the 'evil' of 2:81 as shirk. 21:20 and 37:166, both new,
+    link each other). Home 1034.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

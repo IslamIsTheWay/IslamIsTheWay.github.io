@@ -3423,6 +3423,33 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:234), read with 2:235 and 65:4; Sahih al-Bukhari 1280 (Zaynab bint Abi Salamah, from Umm Habibah)",
         refAr: "سورة البقرة، الآية ٢٣٤، مع الآية ٢٣٥ وسورة الطلاق ٤؛ صحيح البخاري ١٢٨٠ عن زينب بنت أبي سلمة عن أمّ حبيبة",
         strength: "quran"
+      },
+      {
+        n: 81,
+        ar: "بَلَىٰۚ مَن كَسَبَ سَيِّئَةٗ وَأَحَٰطَتۡ بِهِۦ خَطِيٓـَٔتُهُۥ فَأُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلنَّارِۖ هُمۡ فِيهَا خَٰلِدُونَ",
+        why: "No — whoever earns evil and is surrounded by his sin, those are the people of the Fire; they will remain in it forever.\n\nIt answers the claim of the verse before, that the Fire would touch them only for a few days (2:80). The rule does not depend on lineage or a group's name, but on what a person earns.\n\nIbn Kathir reports from Ibn Abbas, Mujahid and others that the 'evil' here is associating partners with Allah. And the next verse gives the other side of the rule: those who believe and do good are the people of Paradise; they will remain in it forever (2:82).",
+        whyAr: "﴿بَلَىٰۚ مَن كَسَبَ سَيِّئَةٗ وَأَحَٰطَتۡ بِهِۦ خَطِيٓـَٔتُهُۥ فَأُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلنَّارِۖ هُمۡ فِيهَا خَٰلِدُونَ﴾.\n\nوهي ردٌّ على دعوى الآية التي قبلها، أنّ النار لن تصيبهم إلا أيّامًا قليلة. فالقاعدةُ لا تتعلّق بالنسب ولا باسم الجماعة، بل بما يكسبه الإنسان.\n\nوينقل ابنُ كثير عن ابن عبّاس ومجاهد وغيرهما أنّ السيّئةَ هنا هي الشرك بالله. والآيةُ التالية تذكر الجانبَ الآخر من القاعدة: ﴿وَٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ أُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلۡجَنَّةِۖ هُمۡ فِيهَا خَٰلِدُونَ﴾.",
+        plain: "It answers the claim of the verse before, that the Fire would touch them only for a few days (2:80): the rule does not depend on lineage or a group's name, but on what a person earns. Ibn Kathir reports from Ibn Abbas, Mujahid and others that the 'evil' here is associating partners with Allah. And the next verse gives the other side: those who believe and do good are the people of Paradise, forever (2:82).",
+        plainAr: "هي ردٌّ على دعوى الآية التي قبلها، أنّ النار لن تصيبهم إلا أيّامًا قليلة (البقرة ٨٠): فالقاعدةُ لا تتعلّق بالنسب ولا باسم الجماعة، بل بما يكسبه الإنسان. وينقل ابنُ كثير عن ابن عبّاس ومجاهد وغيرهما أنّ السيّئةَ هنا هي الشرك بالله. والآيةُ التالية تذكر الجانبَ الآخر: المؤمنون العاملون للخير أهلُ الجنّة، باقون فيها أبدًا (البقرة ٨٢).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:80)",
+            ar: "وَقَالُواْ لَن تَمَسَّنَا ٱلنَّارُ إِلَّآ أَيَّامٗا مَّعۡدُودَةٗۚ قُلۡ أَتَّخَذۡتُمۡ عِندَ ٱللَّهِ عَهۡدٗا فَلَن يُخۡلِفَ ٱللَّهُ عَهۡدَهُۥٓۖ أَمۡ تَقُولُونَ عَلَى ٱللَّهِ مَا لَا تَعۡلَمُونَ",
+            en: "And they say, \"Never will the Fire touch us, except for a few days.\" Say, \"Have you taken a covenant with Allah? For Allah will never break His covenant. Or do you say about Allah that which you do not know?\"",
+            how: "The claim it answers: they said, the Fire will touch us only for a number of days.",
+            howAr: "والدعوى التي تردّ عليها: ﴿وَقَالُواْ لَن تَمَسَّنَا ٱلنَّارُ إِلَّآ أَيَّامٗا مَّعۡدُودَةٗۚ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:82)",
+            ar: "وَٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ أُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلۡجَنَّةِۖ هُمۡ فِيهَا خَٰلِدُونَ",
+            en: "But they who believe and do righteous deeds - those are the companions of Paradise; they will abide therein eternally.",
+            how: "The next verse: those who believe and do good deeds are the people of Paradise; they will remain in it forever.",
+            howAr: "والآيةُ التالية: ﴿وَٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ أُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلۡجَنَّةِۖ هُمۡ فِيهَا خَٰلِدُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:81), with Ibn Kathir's tafsir; read with 2:80 and 2:82",
+        refAr: "سورة البقرة، الآية ٨١، مع تفسير ابن كثير؛ ومع الآيتين ٨٠ و٨٢",
+        strength: "quran"
       }
     ]
   },
@@ -4428,6 +4455,33 @@ const TADABBUR = {
         ref: "Surah Ta-Ha (20:64), read with 20:69, 20:70 and 87:14",
         refAr: "سورة طه، الآية ٦٤، مع الآيتين ٦٩ و٧٠ وسورة الأعلى ١٤",
         strength: "quran"
+      },
+      {
+        n: 69,
+        ar: "وَأَلۡقِ مَا فِي يَمِينِكَ تَلۡقَفۡ مَا صَنَعُوٓاْۖ إِنَّمَا صَنَعُواْ كَيۡدُ سَٰحِرٖۖ وَلَا يُفۡلِحُ ٱلسَّاحِرُ حَيۡثُ أَتَىٰ",
+        why: "Throw what is in your right hand: it will swallow what they have made. What they have made is only a magician's trick, and the magician does not succeed, wherever he comes.\n\nMusa felt fear when he saw their ropes and staffs seem to move. The answer did not argue with the trick; it named it: a trick, made by hand, that cannot last. Truth needed only to be thrown down.\n\nThe magicians had said: whoever wins today has succeeded (20:64). The verse answers: the magician does not succeed. And the very next verse shows it: the magicians were thrown down in prostration, saying, we believe in the Lord of Harun and Musa (20:70).",
+        whyAr: "﴿وَأَلۡقِ مَا فِي يَمِينِكَ تَلۡقَفۡ مَا صَنَعُوٓاْۖ إِنَّمَا صَنَعُواْ كَيۡدُ سَٰحِرٖۖ وَلَا يُفۡلِحُ ٱلسَّاحِرُ حَيۡثُ أَتَىٰ﴾.\n\nشعر موسى بالخوف حين رأى حبالَهم وعصيَّهم كأنّها تتحرّك. والجوابُ لم يجادل الحيلة، بل سمّاها: حيلةٌ مصنوعةٌ باليد لا تدوم. والحقُّ لم يحتج إلا أن يُلقى.\n\nوكان السحرةُ قد قالوا: ﴿وَقَدۡ أَفۡلَحَ ٱلۡيَوۡمَ مَنِ ٱسۡتَعۡلَىٰ﴾. والآيةُ تجيب: الساحرُ لا يفلح. والآيةُ التالية تُريه واقعًا: ﴿فَأُلۡقِيَ ٱلسَّحَرَةُ سُجَّدٗا قَالُوٓاْ ءَامَنَّا بِرَبِّ هَٰرُونَ وَمُوسَىٰ﴾.",
+        plain: "Musa felt fear when he saw their ropes and staffs seem to move. The answer did not argue with the trick; it named it — a trick made by hand that cannot last — and truth needed only to be thrown down. The magicians had said whoever wins today has succeeded (20:64); the verse answers that the magician does not succeed. And the very next verse shows it: the magicians fell down in prostration, believing in the Lord of Harun and Musa (20:70).",
+        plainAr: "شعر موسى بالخوف حين رأى حبالَهم وعصيَّهم كأنّها تتحرّك. والجوابُ لم يجادل الحيلة، بل سمّاها حيلةً مصنوعةً باليد لا تدوم، والحقُّ لم يحتج إلا أن يُلقى. وكان السحرةُ قد قالوا إنّ الفائزَ من غلب في ذلك اليوم (طه ٦٤)، والآيةُ تجيب بأنّ الساحرَ لا يفوز. والآيةُ التالية تُريه واقعًا: سجد السحرةُ وأعلنوا إيمانَهم (طه ٧٠).",
+        links: [
+          {
+            ref: "Surah Ta-Ha (20:64)",
+            ar: "فَأَجۡمِعُواْ كَيۡدَكُمۡ ثُمَّ ٱئۡتُواْ صَفّٗاۚ وَقَدۡ أَفۡلَحَ ٱلۡيَوۡمَ مَنِ ٱسۡتَعۡلَىٰ",
+            en: "So resolve upon your plan and then come [forward] in line. And he has succeeded today who overcomes.\"",
+            how: "What the magicians had said: gather your plan, come in one line; whoever wins today has succeeded.",
+            howAr: "وما قاله السحرة: ﴿فَأَجۡمِعُواْ كَيۡدَكُمۡ ثُمَّ ٱئۡتُواْ صَفّٗاۚ وَقَدۡ أَفۡلَحَ ٱلۡيَوۡمَ مَنِ ٱسۡتَعۡلَىٰ﴾."
+          },
+          {
+            ref: "Surah Ta-Ha (20:70)",
+            ar: "فَأُلۡقِيَ ٱلسَّحَرَةُ سُجَّدٗا قَالُوٓاْ ءَامَنَّا بِرَبِّ هَٰرُونَ وَمُوسَىٰ",
+            en: "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\"",
+            how: "The next verse: the magicians were thrown down in prostration, saying, we believe in the Lord of Harun and Musa.",
+            howAr: "والآيةُ التالية: ﴿فَأُلۡقِيَ ٱلسَّحَرَةُ سُجَّدٗا قَالُوٓاْ ءَامَنَّا بِرَبِّ هَٰرُونَ وَمُوسَىٰ﴾."
+          }
+        ],
+        ref: "Surah Ta-Ha (20:69), read with 20:64, 20:67 and 20:70",
+        refAr: "سورة طه، الآية ٦٩، مع الآيات ٦٤ و٦٧ و٧٠",
+        strength: "quran"
       }
     ]
   },
@@ -4896,6 +4950,67 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Anbiya (21:19), read with 21:20 and 37:164",
         refAr: "سورة الأنبياء، الآية ١٩، مع الآية ٢٠ وسورة الصافات ١٦٤",
+        strength: "quran"
+      },
+      {
+        n: 20,
+        ar: "يُسَبِّحُونَ ٱلَّيۡلَ وَٱلنَّهَارَ لَا يَفۡتُرُونَ",
+        why: "They glorify Him night and day, and they do not slacken.\n\nThe verse before speaks of those who are with Allah: they are not too proud to worship Him, nor do they grow weary (21:19). This verse says how: their glorification has no gap, by night or by day.\n\nFussilat says it again of those with your Lord: they glorify Him night and day and never tire (41:38). And in As-Saffat the angels say of themselves: we are the ones who glorify (37:166).",
+        whyAr: "﴿يُسَبِّحُونَ ٱلَّيۡلَ وَٱلنَّهَارَ لَا يَفۡتُرُونَ﴾.\n\nوالآيةُ التي قبلها تتكلّم عمّن عند الله: لا يمنعهم كِبرٌ عن العبادة ولا يصيبهم تعب. وهذه الآيةُ تقول كيف: تسبيحُهم لا ينقطع، ليلًا ولا نهارًا.\n\nوسورةُ فصّلت تقولها مرّةً أخرى فيمن عند ربّك: ﴿يُسَبِّحُونَ لَهُۥ بِٱلَّيۡلِ وَٱلنَّهَارِ وَهُمۡ لَا يَسۡـَٔمُونَ۩﴾. وفي سورة الصافّات تقول الملائكةُ عن نفسها: ﴿وَإِنَّا لَنَحۡنُ ٱلۡمُسَبِّحُونَ﴾.",
+        plain: "The verse before speaks of those who are with Allah: they are not too proud to worship Him, nor do they grow weary (21:19). This verse says how: their glorification has no gap, by night or by day. Fussilat says it again of those with your Lord: they glorify Him night and day and never tire (41:38). And in As-Saffat the angels say of themselves: we are the ones who glorify (37:166).",
+        plainAr: "الآيةُ التي قبلها تتكلّم عمّن عند الله: لا يمنعهم كِبرٌ عن العبادة ولا يصيبهم تعب (الأنبياء ١٩). وهذه الآيةُ تقول كيف: تسبيحُهم لا ينقطع، ليلًا ولا نهارًا. وسورةُ فصّلت تقولها مرّةً أخرى فيمن عند ربّك (فصلت ٣٨): تسبيحٌ دائم بلا ملل. وفي سورة الصافّات تقول الملائكةُ عن نفسها إنّهم أهلُ التسبيح (الصافات ١٦٦).",
+        links: [
+          {
+            ref: "Surah Al-Anbiya (21:19)",
+            ar: "وَلَهُۥ مَن فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَمَنۡ عِندَهُۥ لَا يَسۡتَكۡبِرُونَ عَنۡ عِبَادَتِهِۦ وَلَا يَسۡتَحۡسِرُونَ",
+            en: "To Him belongs whoever is in the heavens and the earth. And those near Him are not prevented by arrogance from His worship, nor do they tire.",
+            how: "The verse before: those who are with Him are not too proud to worship Him, nor do they grow weary.",
+            howAr: "والآيةُ التي قبلها: ﴿وَمَنۡ عِندَهُۥ لَا يَسۡتَكۡبِرُونَ عَنۡ عِبَادَتِهِۦ وَلَا يَسۡتَحۡسِرُونَ﴾."
+          },
+          {
+            ref: "Surah As-Saffat (37:166)",
+            ar: "وَإِنَّا لَنَحۡنُ ٱلۡمُسَبِّحُونَ",
+            en: "And indeed, we are those who exalt Allah.\"",
+            how: "The angels say of themselves: and we are the ones who glorify.",
+            howAr: "والملائكةُ تقول عن نفسها: ﴿وَإِنَّا لَنَحۡنُ ٱلۡمُسَبِّحُونَ﴾."
+          },
+          {
+            ref: "Surah Fussilat (41:38)",
+            ar: "فَإِنِ ٱسۡتَكۡبَرُواْ فَٱلَّذِينَ عِندَ رَبِّكَ يُسَبِّحُونَ لَهُۥ بِٱلَّيۡلِ وَٱلنَّهَارِ وَهُمۡ لَا يَسۡـَٔمُونَ۩",
+            en: "But if they are arrogant - then those who are near your Lord exalt Him by night and by day, and they do not become weary.",
+            how: "Fussilat on the same: those with your Lord glorify Him night and day and never tire.",
+            howAr: "وسورةُ فصّلت في المعنى نفسه: ﴿فَٱلَّذِينَ عِندَ رَبِّكَ يُسَبِّحُونَ لَهُۥ بِٱلَّيۡلِ وَٱلنَّهَارِ وَهُمۡ لَا يَسۡـَٔمُونَ۩﴾."
+          }
+        ],
+        ref: "Surah Al-Anbiya (21:20), read with 21:19, 41:38 and 37:166",
+        refAr: "سورة الأنبياء، الآية ٢٠، مع الآية ١٩ وسورة فصلت ٣٨ والصافات ١٦٦",
+        strength: "quran"
+      },
+      {
+        n: 70,
+        ar: "وَأَرَادُواْ بِهِۦ كَيۡدٗا فَجَعَلۡنَٰهُمُ ٱلۡأَخۡسَرِينَ",
+        why: "They wanted to plot against him, but We made them the greatest losers.\n\nTheir plan was the fire; the verse before tells what became of it: Allah told it to be cool and safe for Ibrahim (21:69). The fire that was meant to end him became the sign that saved him.\n\nAs-Saffat tells the same end, but calls them 'the lowest' (37:98). The next verse tells where Ibrahim went: Allah saved him, and Lut, to the land He had blessed for all people (21:71).",
+        whyAr: "﴿وَأَرَادُواْ بِهِۦ كَيۡدٗا فَجَعَلۡنَٰهُمُ ٱلۡأَخۡسَرِينَ﴾.\n\nكانت خطّتُهم النار، والآيةُ التي قبلها تخبر بما صارت إليه: ﴿قُلۡنَا يَٰنَارُ كُونِي بَرۡدٗا وَسَلَٰمًا عَلَىٰٓ إِبۡرَٰهِيمَ﴾. فالنارُ التي أُريد بها هلاكُه صارت آيةَ نجاته.\n\nوسورةُ الصافّات تذكر النهايةَ نفسها، لكنّها تسمّيهم ﴿ٱلۡأَسۡفَلِينَ﴾. والآيةُ التالية تخبر أين ذهب إبراهيم: نجّاه اللهُ مع لوط إلى أرضٍ جعلها مباركةً للناس.",
+        plain: "Their plan was the fire; the verse before tells what became of it: Allah told it to be cool and safe for Ibrahim (21:69). The fire meant to end him became the sign that saved him. As-Saffat tells the same end but calls them 'the lowest' (37:98). The next verse tells where Ibrahim went: Allah saved him, and Lut, to the land He had blessed for all people (21:71).",
+        plainAr: "كانت خطّتُهم النار، والآيةُ التي قبلها تخبر بما صارت إليه (الأنبياء ٦٩): أمر اللهُ النارَ أن تكون بردًا وأمانًا لإبراهيم. فالنارُ التي أُريد بها هلاكُه صارت آيةَ نجاته. وسورةُ الصافّات تذكر النهايةَ نفسها لكنّها تسمّيهم الأذلّين (الصافات ٩٨). والآيةُ التالية تخبر أين ذهب إبراهيم: نجّاه اللهُ هو ولوطًا إلى أرضٍ مباركة للناس (الأنبياء ٧١).",
+        links: [
+          {
+            ref: "Surah As-Saffat (37:98)",
+            ar: "فَأَرَادُواْ بِهِۦ كَيۡدٗا فَجَعَلۡنَٰهُمُ ٱلۡأَسۡفَلِينَ",
+            en: "And they intended for him a plan, but We made them the most debased.",
+            how: "The same end in As-Saffat: they wanted to plot against him, but We made them the lowest.",
+            howAr: "والنهايةُ نفسها في سورة الصافّات: ﴿فَأَرَادُواْ بِهِۦ كَيۡدٗا فَجَعَلۡنَٰهُمُ ٱلۡأَسۡفَلِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Anbiya (21:71)",
+            ar: "وَنَجَّيۡنَٰهُ وَلُوطًا إِلَى ٱلۡأَرۡضِ ٱلَّتِي بَٰرَكۡنَا فِيهَا لِلۡعَٰلَمِينَ",
+            en: "And We delivered him and Lot to the land which We had blessed for the worlds.",
+            how: "The next verse: We saved him and Lut to the land We blessed for all people.",
+            howAr: "والآيةُ التالية: ﴿وَنَجَّيۡنَٰهُ وَلُوطًا إِلَى ٱلۡأَرۡضِ ٱلَّتِي بَٰرَكۡنَا فِيهَا لِلۡعَٰلَمِينَ﴾."
+          }
+        ],
+        ref: "Surah Al-Anbiya (21:70), read with 21:69, 21:71 and 37:98",
+        refAr: "سورة الأنبياء، الآية ٧٠، مع الآيتين ٦٩ و٧١ وسورة الصافات ٩٨",
         strength: "quran"
       }
     ]
@@ -13783,6 +13898,33 @@ const TADABBUR = {
         ref: "Surah Ar-Rahman (55:44), with Ibn Kathir's tafsir; read with 55:43 and 55:45",
         refAr: "سورة الرحمن، الآية ٤٤، مع تفسير ابن كثير؛ ومع الآيتين ٤٣ و٤٥",
         strength: "quran"
+      },
+      {
+        n: 45,
+        ar: "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+        why: "So which of your Lord's favours will you two deny?\n\nThe surah's refrain comes here right after Hell and its boiling water (55:43-44). A warning is counted among the favours: it comes while there is still time to turn back.\n\nAnd the very next verse opens the other door: for whoever fears standing before his Lord there are two gardens (55:46). The same question follows the fire and the gardens alike; both are mercy for those who hear in time. The refrain is first asked after the creation of the earth and its fruits (55:13).",
+        whyAr: "﴿فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ﴾.\n\nتأتي لازمةُ السورة هنا بعد جهنّم ومائها الحارّ مباشرة. فالتحذيرُ معدودٌ من النِّعَم، لأنّه يأتي والوقتُ باقٍ للرجوع.\n\nوالآيةُ التالية تفتح البابَ الآخر: ﴿وَلِمَنۡ خَافَ مَقَامَ رَبِّهِۦ جَنَّتَانِ﴾. والسؤالُ نفسه يأتي بعد النار وبعد الجنّتين، فكلاهما رحمةٌ لمن سمع في وقته. وأوّلُ ما يُطرح هذا السؤالُ بعد خلق الأرض وثمارها.",
+        plain: "The surah's refrain comes here right after Hell and its boiling water (55:43-44). A warning is counted among the favours: it comes while there is still time to turn back. The very next verse opens the other door: for whoever fears standing before his Lord there are two gardens (55:46). The same question follows the fire and the gardens alike; both are mercy for those who hear in time. It is first asked after the creation of the earth and its fruits (55:13).",
+        plainAr: "تأتي لازمةُ السورة هنا بعد جهنّم ومائها الحارّ مباشرة (الرحمن ٤٣-٤٤). فالتحذيرُ معدودٌ من النِّعَم، لأنّه يأتي والوقتُ باقٍ للرجوع. والآيةُ التالية تفتح البابَ الآخر: جنّتان لمن خاف الوقوفَ بين يدي ربّه (الرحمن ٤٦). والسؤالُ نفسه يأتي بعد النار وبعد الجنّتين، فكلاهما رحمةٌ لمن سمع في وقته. وأوّلُ ما يُطرح بعد خلق الأرض وثمارها (الرحمن ١٣).",
+        links: [
+          {
+            ref: "Surah Ar-Rahman (55:44)",
+            ar: "يَطُوفُونَ بَيۡنَهَا وَبَيۡنَ حَمِيمٍ ءَانٖ",
+            en: "They will go around between it and scalding water, heated [to the utmost degree].",
+            how: "The verse before: they go round between it and boiling water at its utmost heat.",
+            howAr: "والآيةُ التي قبلها: ﴿يَطُوفُونَ بَيۡنَهَا وَبَيۡنَ حَمِيمٍ ءَانٖ﴾."
+          },
+          {
+            ref: "Surah Ar-Rahman (55:46)",
+            ar: "وَلِمَنۡ خَافَ مَقَامَ رَبِّهِۦ جَنَّتَانِ",
+            en: "But for he who has feared the position of his Lord are two gardens -",
+            how: "The next verse: for whoever fears standing before his Lord, there are two gardens.",
+            howAr: "والآيةُ التالية: ﴿وَلِمَنۡ خَافَ مَقَامَ رَبِّهِۦ جَنَّتَانِ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rahman (55:45), read with 55:43-44, 55:46 and 55:13",
+        refAr: "سورة الرحمن، الآية ٤٥، مع الآيات ٤٣ و٤٤ و٤٦ و١٣",
+        strength: "quran"
       }
     ]
   },
@@ -15819,6 +15961,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Mulk (67:13), read with 67:14 and Qaf (50:16)",
         refAr: "سورة الملك، الآية ١٣، مع الآية ١٤ وسورة ق ١٦",
+        strength: "quran"
+      },
+      {
+        n: 23,
+        ar: "قُلۡ هُوَ ٱلَّذِيٓ أَنشَأَكُمۡ وَجَعَلَ لَكُمُ ٱلسَّمۡعَ وَٱلۡأَبۡصَٰرَ وَٱلۡأَفۡـِٔدَةَۚ قَلِيلٗا مَّا تَشۡكُرُونَ",
+        why: "Say: it is He who brought you into being, and made for you hearing, sight and hearts. Little are you grateful.\n\nThe verse names three gifts that every person uses every moment, and then the sad measure: little gratitude. An-Nahl gives the same three gifts with the hope that people will be grateful (16:78).\n\nThe next verse adds where it ends: it is He who spread you over the earth, and to Him you will be gathered (67:24). The gifts are given here, and their use is asked about there.",
+        whyAr: "﴿قُلۡ هُوَ ٱلَّذِيٓ أَنشَأَكُمۡ وَجَعَلَ لَكُمُ ٱلسَّمۡعَ وَٱلۡأَبۡصَٰرَ وَٱلۡأَفۡـِٔدَةَۚ قَلِيلٗا مَّا تَشۡكُرُونَ﴾.\n\nفالآيةُ تذكر ثلاثَ عطايا يستعملها كلُّ إنسانٍ في كلّ لحظة، ثم المقياسَ المؤسف: شكرٌ قليل. وسورةُ النحل تذكر العطايا الثلاث نفسَها، مع رجاء أن يشكر الناس: ﴿وَجَعَلَ لَكُمُ ٱلسَّمۡعَ وَٱلۡأَبۡصَٰرَ وَٱلۡأَفۡـِٔدَةَ لَعَلَّكُمۡ تَشۡكُرُونَ﴾.\n\nوالآيةُ التالية تضيف إلى أين ينتهي ذلك: ﴿قُلۡ هُوَ ٱلَّذِي ذَرَأَكُمۡ فِي ٱلۡأَرۡضِ وَإِلَيۡهِ تُحۡشَرُونَ﴾. فالعطايا تُعطى هنا، ويُسأل عن استعمالها هناك.",
+        plain: "The verse names three gifts that every person uses every moment, and then the sad measure: little gratitude. An-Nahl gives the same three gifts with the hope that people will be grateful (16:78). The next verse adds where it ends: He spread you over the earth, and to Him you will be gathered (67:24). The gifts are given here, and their use is asked about there.",
+        plainAr: "تذكر الآيةُ ثلاثَ عطايا يستعملها كلُّ إنسانٍ في كلّ لحظة، ثم المقياسَ المؤسف: شكرٌ قليل. وسورةُ النحل تذكر العطايا الثلاث نفسَها مع رجاء أن يشكر الناس (النحل ٧٨). والآيةُ التالية تضيف إلى أين ينتهي ذلك (الملك ٢٤): نشرَهم في الأرض، وإليه يُجمعون. فالعطايا تُعطى هنا، ويُسأل عن استعمالها هناك.",
+        links: [
+          {
+            ref: "Surah An-Nahl (16:78)",
+            ar: "وَٱللَّهُ أَخۡرَجَكُم مِّنۢ بُطُونِ أُمَّهَٰتِكُمۡ لَا تَعۡلَمُونَ شَيۡـٔٗا وَجَعَلَ لَكُمُ ٱلسَّمۡعَ وَٱلۡأَبۡصَٰرَ وَٱلۡأَفۡـِٔدَةَ لَعَلَّكُمۡ تَشۡكُرُونَ",
+            en: "And Allah has extracted you from the wombs of your mothers not knowing a thing, and He made for you hearing and vision and intellect that perhaps you would be grateful.",
+            how: "An-Nahl on the same gifts: Allah brought you out of your mothers' wombs knowing nothing, and gave you hearing, sight and hearts, so that you may be grateful.",
+            howAr: "وسورةُ النحل في العطايا نفسها: ﴿وَجَعَلَ لَكُمُ ٱلسَّمۡعَ وَٱلۡأَبۡصَٰرَ وَٱلۡأَفۡـِٔدَةَ لَعَلَّكُمۡ تَشۡكُرُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mulk (67:24)",
+            ar: "قُلۡ هُوَ ٱلَّذِي ذَرَأَكُمۡ فِي ٱلۡأَرۡضِ وَإِلَيۡهِ تُحۡشَرُونَ",
+            en: "Say, \"It is He who has multiplied you throughout the earth, and to Him you will be gathered.\"",
+            how: "The next verse: it is He who spread you over the earth, and to Him you will be gathered.",
+            howAr: "والآيةُ التالية: ﴿قُلۡ هُوَ ٱلَّذِي ذَرَأَكُمۡ فِي ٱلۡأَرۡضِ وَإِلَيۡهِ تُحۡشَرُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Mulk (67:23), read with 67:24 and 16:78",
+        refAr: "سورة الملك، الآية ٢٣، مع الآية ٢٤ وسورة النحل ٧٨",
         strength: "quran"
       }
     ]
@@ -18783,6 +18952,33 @@ const TADABBUR = {
         ],
         ref: "Surah As-Saffat (37:165), read with 37:164 and 37:166; Sahih Muslim 430 (Jabir ibn Samurah)",
         refAr: "سورة الصافات، الآية ١٦٥، مع الآيتين ١٦٤ و١٦٦؛ صحيح مسلم ٤٣٠ عن جابر بن سمرة",
+        strength: "quran"
+      },
+      {
+        n: 166,
+        ar: "وَإِنَّا لَنَحۡنُ ٱلۡمُسَبِّحُونَ",
+        why: "And we are the ones who glorify.\n\nThe angels end their answer with what they do: after 'each of us has a known place' and 'we stand in rows' (37:164-165), they say: we glorify Him. Their whole description is service, never a claim to share in His rule.\n\nAl-Anbiya describes the same glorification: night and day, without slackening (21:20). And the surah closes on the same word: glory be to your Lord, the Lord of might, above what they describe (37:180).",
+        whyAr: "﴿وَإِنَّا لَنَحۡنُ ٱلۡمُسَبِّحُونَ﴾.\n\nتختم الملائكةُ جوابَها بما تفعله: بعد أن ذكرت أنّ لكلٍّ منها مكانًا معلومًا وأنّها تقف صفوفًا، تقول إنّها تسبّح. فوصفُها كلُّه خدمة، لا ادّعاءَ شراكةٍ في ملكه.\n\nوسورةُ الأنبياء تصف هذا التسبيح: ﴿يُسَبِّحُونَ ٱلَّيۡلَ وَٱلنَّهَارَ لَا يَفۡتُرُونَ﴾. والسورةُ تُختم بالكلمة نفسها: ﴿سُبۡحَٰنَ رَبِّكَ رَبِّ ٱلۡعِزَّةِ عَمَّا يَصِفُونَ﴾.",
+        plain: "The angels end their answer with what they do: after 'each of us has a known place' and 'we stand in rows' (37:164-165), they say: we glorify Him. Their whole description is service, never a claim to share in His rule. Al-Anbiya describes the same glorification: night and day, without slackening (21:20). And the surah closes on the same word: glory be to your Lord, the Lord of might, above what they describe (37:180).",
+        plainAr: "تختم الملائكةُ جوابَها بما تفعله: بعد أن ذكرت أنّ لكلٍّ منها مكانًا معلومًا وأنّها تقف صفوفًا (الصافات ١٦٤-١٦٥)، تقول إنّها تسبّح. فوصفُها كلُّه خدمة، لا ادّعاءَ شراكةٍ في ملكه. وسورةُ الأنبياء تصف هذا التسبيح: ليلًا ونهارًا بلا انقطاع (الأنبياء ٢٠). والسورةُ تُختم بالكلمة نفسها (الصافات ١٨٠): تنزيهُ الربّ العزيز عمّا ينسبونه إليه.",
+        links: [
+          {
+            ref: "Surah As-Saffat (37:165)",
+            ar: "وَإِنَّا لَنَحۡنُ ٱلصَّآفُّونَ",
+            en: "And indeed, we are those who line up [for prayer].",
+            how: "The verse before: and we are the ones who stand in rows.",
+            howAr: "والآيةُ التي قبلها: ﴿وَإِنَّا لَنَحۡنُ ٱلصَّآفُّونَ﴾."
+          },
+          {
+            ref: "Surah Al-Anbiya (21:20)",
+            ar: "يُسَبِّحُونَ ٱلَّيۡلَ وَٱلنَّهَارَ لَا يَفۡتُرُونَ",
+            en: "They exalt [Him] night and day [and] do not slacken.",
+            how: "The same glorification in Al-Anbiya: they glorify Him night and day, and do not slacken.",
+            howAr: "والتسبيحُ نفسُه في سورة الأنبياء: ﴿يُسَبِّحُونَ ٱلَّيۡلَ وَٱلنَّهَارَ لَا يَفۡتُرُونَ﴾."
+          }
+        ],
+        ref: "Surah As-Saffat (37:166), read with 37:164-165, 37:180 and 21:20",
+        refAr: "سورة الصافات، الآية ١٦٦، مع الآيتين ١٦٤ و١٦٥ والآية ١٨٠ وسورة الأنبياء ٢٠",
         strength: "quran"
       }
     ]
@@ -23258,6 +23454,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Jinn (72:10), with Ibn Kathir's tafsir; read with 72:9, 38:41 and 26:80",
         refAr: "سورة الجن، الآية ١٠، مع تفسير ابن كثير؛ ومع الآية ٩ وسورة ص ٤١ والشعراء ٨٠",
+        strength: "quran"
+      },
+      {
+        n: 9,
+        ar: "وَأَنَّا كُنَّا نَقۡعُدُ مِنۡهَا مَقَٰعِدَ لِلسَّمۡعِۖ فَمَن يَسۡتَمِعِ ٱلۡأٓنَ يَجِدۡ لَهُۥ شِهَابٗا رَّصَدٗا",
+        why: "We used to sit there in places to listen; but whoever listens now finds a flame lying in wait for him.\n\nThe jinn describe a change: before, some of them could steal a hearing from the heavens; now the sky is guarded. The verse before says they found it filled with strong guards and flames (72:8).\n\nIbn Abbas narrates that this happened when the Prophet ﷺ was sent: the devils were barred from the news of heaven and flames were sent against them, so they travelled east and west to find the reason, and found him leading his companions in the dawn prayer (al-Bukhari 4921). The next verse is their reaction: we do not know whether harm is intended for those on earth, or good guidance (72:10).",
+        whyAr: "﴿وَأَنَّا كُنَّا نَقۡعُدُ مِنۡهَا مَقَٰعِدَ لِلسَّمۡعِۖ فَمَن يَسۡتَمِعِ ٱلۡأٓنَ يَجِدۡ لَهُۥ شِهَابٗا رَّصَدٗا﴾.\n\nيصف الجنُّ تغيّرًا: كان بعضُهم من قبل يسترق السمعَ من السماء، وصارت الآن محروسة. والآيةُ التي قبلها تقول إنّهم وجدوها ﴿مُلِئَتۡ حَرَسٗا شَدِيدٗا وَشُهُبٗا﴾.\n\nوروى ابنُ عبّاس أنّ ذلك وقع حين بُعث النبيُّ ﷺ: حِيل بين الشياطين وخبرِ السماء، وأُرسلت عليهم الشهب. فساروا في المشارق والمغارب يبحثون عن السبب، فوجدوه يصلّي بأصحابه الفجر (البخاري ٤٩٢١). والآيةُ التالية ردُّ فعلهم: ﴿وَأَنَّا لَا نَدۡرِيٓ أَشَرٌّ أُرِيدَ بِمَن فِي ٱلۡأَرۡضِ أَمۡ أَرَادَ بِهِمۡ رَبُّهُمۡ رَشَدٗا﴾.",
+        plain: "The jinn describe a change: before, some of them could steal a hearing from the heavens; now the sky is guarded, filled with strong guards and flames (72:8). Ibn Abbas narrates that this happened when the Prophet ﷺ was sent: the devils were barred from the news of heaven, travelled east and west to find the reason, and found him leading his companions in the dawn prayer (al-Bukhari 4921). The next verse is their reaction: they do not know whether harm or good guidance is intended for those on earth (72:10).",
+        plainAr: "يصف الجنُّ تغيّرًا: كان بعضُهم من قبل يسترق السمعَ من السماء، وصارت الآن محروسةً بحرّاسٍ أشدّاء وشهب (الجن ٨). وروى ابنُ عبّاس أنّ ذلك وقع حين بُعث النبيُّ ﷺ: حِيل بين الشياطين وخبرِ السماء، فساروا في المشارق والمغارب يبحثون عن السبب، فوجدوه يصلّي بأصحابه الفجر (البخاري ٤٩٢١). والآيةُ التالية ردُّ فعلهم: لا يعرفون أشرٌّ أُريد بأهل الأرض أم هدايةٌ (الجن ١٠).",
+        links: [
+          {
+            ref: "Surah Al-Jinn (72:10)",
+            ar: "وَأَنَّا لَا نَدۡرِيٓ أَشَرٌّ أُرِيدَ بِمَن فِي ٱلۡأَرۡضِ أَمۡ أَرَادَ بِهِمۡ رَبُّهُمۡ رَشَدٗا",
+            en: "And we do not know [therefore] whether evil is intended for those on earth or whether their Lord intends for them a right course.",
+            how: "The next verse: we do not know whether harm is intended for those on earth, or whether their Lord intends good guidance for them.",
+            howAr: "والآيةُ التالية: ﴿وَأَنَّا لَا نَدۡرِيٓ أَشَرٌّ أُرِيدَ بِمَن فِي ٱلۡأَرۡضِ أَمۡ أَرَادَ بِهِمۡ رَبُّهُمۡ رَشَدٗا﴾."
+          },
+          {
+            ref: "Surah Al-Jinn (72:8)",
+            ar: "وَأَنَّا لَمَسۡنَا ٱلسَّمَآءَ فَوَجَدۡنَٰهَا مُلِئَتۡ حَرَسٗا شَدِيدٗا وَشُهُبٗا",
+            en: "And we have sought [to reach] the heaven but found it filled with powerful guards and burning flames.",
+            how: "The verse before: we touched the heaven and found it filled with strong guards and flames.",
+            howAr: "والآيةُ التي قبلها: ﴿وَأَنَّا لَمَسۡنَا ٱلسَّمَآءَ فَوَجَدۡنَٰهَا مُلِئَتۡ حَرَسٗا شَدِيدٗا وَشُهُبٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Jinn (72:9), read with 72:8 and 72:10; Sahih al-Bukhari 4921 (Ibn Abbas)",
+        refAr: "سورة الجن، الآية ٩، مع الآيتين ٨ و١٠؛ صحيح البخاري ٤٩٢١ عن ابن عبّاس",
         strength: "quran"
       }
     ]
