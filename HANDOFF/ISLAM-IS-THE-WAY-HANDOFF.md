@@ -8537,6 +8537,9 @@ the home count 578 → 666, runs counted in full):**
     book of deeds (Ibn Abbas), and prefers the book. Return link added in
     69:19). Home 1074. Pushed after a second rejection (the owner's new
     Life section landed); reset and re-run, as step 13 says.
+63. 17:72, 20:76, 21:16, 29:59, 33:4, 37:6, 53:14, 55:78 (all already
+    pointed at; Monday fill 28 December 2026, evening; Quran only. Return
+    links added in 22:46, 87:14, 44:38, 65:3). Home 1082.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

@@ -4799,6 +4799,33 @@ const TADABBUR = {
         ref: "Surah Ta-Ha (20:75), read with 20:73, 20:74 and 20:76",
         refAr: "سورة طه، الآية ٧٥، مع الآيات ٧٣ و٧٤ و٧٦",
         strength: "quran"
+      },
+      {
+        n: 76,
+        ar: "جَنَّٰتُ عَدۡنٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَاۚ وَذَٰلِكَ جَزَآءُ مَن تَزَكَّىٰ",
+        why: "Gardens of permanence with rivers flowing beneath them, to remain in forever. That is the reward of whoever purifies himself.\n\nIt describes 'the highest ranks' promised in the verse before to whoever comes to his Lord a believer who did good (20:75). And it gives the whole of that path one name: purifying oneself.\n\nAl-A'la uses the same word for success: he has succeeded who purifies himself (87:14). The magicians who said these words had, that very morning, believed after a life of magic — purification can begin at any hour.",
+        whyAr: "﴿جَنَّٰتُ عَدۡنٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَاۚ وَذَٰلِكَ جَزَآءُ مَن تَزَكَّىٰ﴾.\n\nوهي تصف الدرجاتِ العلى التي وُعد بها في الآية قبلها من جاء ربَّه مؤمنًا عاملًا للخير. وتعطي ذلك الطريقَ كلَّه اسمًا واحدًا: تزكيةُ النفس.\n\nوسورةُ الأعلى تستعمل الكلمةَ نفسها للفلاح: ﴿قَدۡ أَفۡلَحَ مَن تَزَكَّىٰ﴾. والسحرةُ الذين قالوا هذا الكلام آمنوا في صباح ذلك اليوم نفسه بعد عمرٍ في السحر، فالتزكيةُ يمكن أن تبدأ في أيّ ساعة.",
+        plain: "It describes 'the highest ranks' promised in the verse before to whoever comes to his Lord a believer who did good (20:75), and gives that whole path one name: purifying oneself. Al-A'la uses the same word for success: he has succeeded who purifies himself (87:14). The magicians who said these words had believed that very morning after a life of magic — purification can begin at any hour.",
+        plainAr: "تصف الدرجاتِ العلى التي وُعد بها في الآية قبلها من جاء ربَّه مؤمنًا عاملًا للخير (طه ٧٥)، وتعطي ذلك الطريقَ كلَّه اسمًا واحدًا: تزكيةُ النفس. وسورةُ الأعلى تستعمل الكلمةَ نفسها للفلاح (الأعلى ١٤): الفائزُ من طهّر نفسه. والسحرةُ الذين قالوا هذا الكلام آمنوا في صباح ذلك اليوم نفسه بعد عمرٍ في السحر، فالتزكيةُ يمكن أن تبدأ في أيّ ساعة.",
+        links: [
+          {
+            ref: "Surah Ta-Ha (20:75)",
+            ar: "وَمَن يَأۡتِهِۦ مُؤۡمِنٗا قَدۡ عَمِلَ ٱلصَّٰلِحَٰتِ فَأُوْلَٰٓئِكَ لَهُمُ ٱلدَّرَجَٰتُ ٱلۡعُلَىٰ",
+            en: "But whoever comes to Him as a believer having done righteous deeds - for those will be the highest degrees [in position]:",
+            how: "The verse before: whoever comes to Him a believer who has done good deeds, for them are the highest ranks.",
+            howAr: "والآيةُ التي قبلها: ﴿وَمَن يَأۡتِهِۦ مُؤۡمِنٗا قَدۡ عَمِلَ ٱلصَّٰلِحَٰتِ فَأُوْلَٰٓئِكَ لَهُمُ ٱلدَّرَجَٰتُ ٱلۡعُلَىٰ﴾."
+          },
+          {
+            ref: "Surah Al-A'la (87:14)",
+            ar: "قَدۡ أَفۡلَحَ مَن تَزَكَّىٰ",
+            en: "He has certainly succeeded who purifies himself",
+            how: "The same word in Al-A'la: he has succeeded who purifies himself.",
+            howAr: "والكلمةُ نفسُها في سورة الأعلى: ﴿قَدۡ أَفۡلَحَ مَن تَزَكَّىٰ﴾."
+          }
+        ],
+        ref: "Surah Ta-Ha (20:76), read with 20:75 and 87:14",
+        refAr: "سورة طه، الآية ٧٦، مع الآية ٧٥ وسورة الأعلى ١٤",
+        strength: "quran"
       }
     ]
   },
@@ -5383,6 +5410,33 @@ const TADABBUR = {
         ref: "Surah Al-Anbiya (21:18), read with 21:16 and 17:81",
         refAr: "سورة الأنبياء، الآية ١٨، مع الآية ١٦ وسورة الإسراء ٨١",
         strength: "quran"
+      },
+      {
+        n: 16,
+        ar: "وَمَا خَلَقۡنَا ٱلسَّمَآءَ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَا لَٰعِبِينَ",
+        why: "And We did not create the heaven and the earth and what is between them in play.\n\nEverything — the sky, the earth, and all between — was made for a purpose. If creation has a purpose, then a person's life within it has one too, and will be asked about.\n\nAd-Dukhan says it in nearly the same words (44:38). And two verses later the purpose shows itself: We hurl the truth against falsehood, and it crushes it (21:18).",
+        whyAr: "﴿وَمَا خَلَقۡنَا ٱلسَّمَآءَ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَا لَٰعِبِينَ﴾.\n\nفالكونُ كلُّه، علويُّه وسفليُّه، خُلق لغاية. وإن كان للخلق غاية، فلحياة الإنسان فيه غايةٌ أيضًا، وسيُسأل عنها.\n\nوسورةُ الدخان تقولها بكلماتٍ قريبة: ﴿وَمَا خَلَقۡنَا ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَا لَٰعِبِينَ﴾. وبعدها بآيتين تظهر الغاية: ﴿بَلۡ نَقۡذِفُ بِٱلۡحَقِّ عَلَى ٱلۡبَٰطِلِ فَيَدۡمَغُهُۥ﴾.",
+        plain: "Everything — the sky, the earth and all between — was made for a purpose. If creation has a purpose, then a person's life within it has one too, and will be asked about. Ad-Dukhan says it in nearly the same words (44:38). And two verses later the purpose shows itself: We hurl the truth against falsehood, and it crushes it (21:18).",
+        plainAr: "الكونُ كلُّه، علويُّه وسفليُّه، خُلق لغاية. وإن كان للخلق غاية، فلحياة الإنسان فيه غايةٌ أيضًا، وسيُسأل عنها. وسورةُ الدخان تقولها بكلماتٍ قريبة (الدخان ٣٨). وبعدها بآيتين تظهر الغاية (الأنبياء ١٨): الحقُّ يُرمى به على الباطل فيُذهبه.",
+        links: [
+          {
+            ref: "Surah Al-Anbiya (21:18)",
+            ar: "بَلۡ نَقۡذِفُ بِٱلۡحَقِّ عَلَى ٱلۡبَٰطِلِ فَيَدۡمَغُهُۥ فَإِذَا هُوَ زَاهِقٞۚ وَلَكُمُ ٱلۡوَيۡلُ مِمَّا تَصِفُونَ",
+            en: "Rather, We dash the truth upon falsehood, and it destroys it, and thereupon it departs. And for you is destruction from that which you describe.",
+            how: "Two verses later: We hurl the truth against falsehood, and it crushes it, and it is gone.",
+            howAr: "وبعدها بآيتين: ﴿بَلۡ نَقۡذِفُ بِٱلۡحَقِّ عَلَى ٱلۡبَٰطِلِ فَيَدۡمَغُهُۥ فَإِذَا هُوَ زَاهِقٞۚ﴾."
+          },
+          {
+            ref: "Surah Ad-Dukhan (44:38)",
+            ar: "وَمَا خَلَقۡنَا ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَا لَٰعِبِينَ",
+            en: "And We did not create the heavens and earth and that between them in play.",
+            how: "Ad-Dukhan in nearly the same words: We did not create the heavens and the earth and what is between them in play.",
+            howAr: "وسورةُ الدخان بكلماتٍ قريبة: ﴿وَمَا خَلَقۡنَا ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَا لَٰعِبِينَ﴾."
+          }
+        ],
+        ref: "Surah Al-Anbiya (21:16), read with 21:18 and 44:38",
+        refAr: "سورة الأنبياء، الآية ١٦، مع الآية ١٨ وسورة الدخان ٣٨",
+        strength: "quran"
       }
     ]
   },
@@ -5420,6 +5474,13 @@ const TADABBUR = {
             en: "Indeed in that is a reminder for whoever has a heart or who listens while he is present [in mind].",
             how: "Al-Hajj says the blindness is in the hearts; Qaf says who the reminder reaches: whoever has a heart, or gives ear while he is present.",
             howAr: "الحجُّ تقول إنّ العمى في القلوب، وسورةُ ق تقول من تبلغه الذكرى: ﴿لِمَن كَانَ لَهُۥ قَلۡبٌ أَوۡ أَلۡقَى ٱلسَّمۡعَ وَهُوَ شَهِيدٞ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:72)",
+            ar: "وَمَن كَانَ فِي هَٰذِهِۦٓ أَعۡمَىٰ فَهُوَ فِي ٱلۡأٓخِرَةِ أَعۡمَىٰ وَأَضَلُّ سَبِيلٗا",
+            en: "And whoever is blind in this [life] will be blind in the Hereafter and more astray in way.",
+            how: "Al-Isra on the result: whoever is blind in this life will be blind in the Hereafter.",
+            howAr: "وسورةُ الإسراء في النتيجة: ﴿وَمَن كَانَ فِي هَٰذِهِۦٓ أَعۡمَىٰ فَهُوَ فِي ٱلۡأٓخِرَةِ أَعۡمَىٰ﴾."
           }
         ],
         ref: "Surah Al-Hajj (22:46)",
@@ -7576,6 +7637,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-'Ankabut (29:58), read with 29:56, 29:57 and 29:59",
         refAr: "سورة العنكبوت، الآية ٥٨، مع الآيات ٥٦ و٥٧ و٥٩",
+        strength: "quran"
+      },
+      {
+        n: 59,
+        ar: "ٱلَّذِينَ صَبَرُواْ وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ",
+        why: "Those who were patient, and who rely on their Lord.\n\nIt names the people promised the high rooms of Paradise in the verse before (29:58) by two qualities. Patience — with what they suffered for their faith, and what they left behind (29:56). And reliance — trusting their Lord with what was ahead.\n\nAt-Talaq gives the promise to the second: whoever relies on Allah, He is enough for him (65:3). Patience looks back on what was lost; reliance looks forward to what is coming.",
+        whyAr: "﴿ٱلَّذِينَ صَبَرُواْ وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ﴾.\n\nتسمّي الآيةُ الموعودين بالغرف العالية في الآية قبلها بصفتين: الصبر على الأذى الذي لقوه في دينهم وما تركوه خلفهم، والتوكّل على ربّهم فيما هو آتٍ.\n\nوسورةُ الطلاق تذكر الوعدَ للثانية: ﴿وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ﴾. فالصبرُ ينظر إلى ما فات، والتوكّلُ ينظر إلى ما سيأتي.",
+        plain: "It names the people promised the high rooms of Paradise in the verse before (29:58) by two qualities: patience with what they suffered for their faith and what they left behind (29:56), and reliance — trusting their Lord with what was ahead. At-Talaq gives the promise to the second: whoever relies on Allah, He is enough for him (65:3). Patience looks back on what was lost; reliance looks forward to what is coming.",
+        plainAr: "تسمّي الآيةُ الموعودين بالغرف العالية في الآية قبلها (العنكبوت ٥٨) بصفتين: الصبر على الأذى الذي لقوه في دينهم وما تركوه خلفهم (العنكبوت ٥٦)، والتوكّل على ربّهم فيما هو آتٍ. وسورةُ الطلاق تذكر الوعدَ للثانية (الطلاق ٣): من اعتمد على الله كفاه. فالصبرُ ينظر إلى ما فات، والتوكّلُ ينظر إلى ما سيأتي.",
+        links: [
+          {
+            ref: "Surah Al-Ankabut (29:58)",
+            ar: "وَٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ لَنُبَوِّئَنَّهُم مِّنَ ٱلۡجَنَّةِ غُرَفٗا تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَاۚ نِعۡمَ أَجۡرُ ٱلۡعَٰمِلِينَ",
+            en: "And those who have believed and done righteous deeds - We will surely assign to them of Paradise [elevated] chambers beneath which rivers flow, wherein they abide eternally. Excellent is the reward of the [righteous] workers",
+            how: "The verse before: those who believe and do good, We will settle them in high rooms of Paradise.",
+            howAr: "والآيةُ التي قبلها: ﴿وَٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ لَنُبَوِّئَنَّهُم مِّنَ ٱلۡجَنَّةِ غُرَفٗا﴾."
+          },
+          {
+            ref: "Surah At-Talaq (65:3)",
+            ar: "وَيَرۡزُقۡهُ مِنۡ حَيۡثُ لَا يَحۡتَسِبُۚ وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمۡرِهِۦۚ قَدۡ جَعَلَ ٱللَّهُ لِكُلِّ شَيۡءٖ قَدۡرٗا",
+            en: "And will provide for him from where he does not expect. And whoever relies upon Allah - then He is sufficient for him. Indeed, Allah will accomplish His purpose. Allah has already set for everything a [decreed] extent.",
+            how: "The promise to those who rely: whoever relies on Allah, He is enough for him.",
+            howAr: "والوعدُ للمتوكّلين: ﴿وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ﴾."
+          }
+        ],
+        ref: "Surah Al-'Ankabut (29:59), read with 29:56, 29:58 and 65:3",
+        refAr: "سورة العنكبوت، الآية ٥٩، مع الآيتين ٥٦ و٥٨ وسورة الطلاق ٣",
         strength: "quran"
       }
     ]
@@ -14181,6 +14269,33 @@ const TADABBUR = {
         ref: "Surah An-Najm (53:18), read with 53:13-17 and 17:1; Sahih al-Bukhari 4858 (Abdullah ibn Mas'ud)",
         refAr: "سورة النجم، الآية ١٨، مع الآيات ١٣ إلى ١٧ وسورة الإسراء ١؛ صحيح البخاري ٤٨٥٨ عن عبد الله بن مسعود",
         strength: "quran"
+      },
+      {
+        n: 14,
+        ar: "عِندَ سِدۡرَةِ ٱلۡمُنتَهَىٰ",
+        why: "At the Lote Tree of the farthest boundary.\n\nThe verse names the place of the second sight told in the verse before (53:13): a tree at the farthest limit. The verse after places it further: near it is the Garden of Refuge (53:15).\n\nWhat the Prophet ﷺ saw there is summed up a few verses later: he saw some of the greatest signs of his Lord (53:18).",
+        whyAr: "﴿عِندَ سِدۡرَةِ ٱلۡمُنتَهَىٰ﴾.\n\nتسمّي الآيةُ مكانَ الرؤية الثانية المذكورة في الآية قبلها: شجرةٌ عند الحدّ الأقصى. والآيةُ التي بعدها تزيد مكانَها بيانًا: ﴿عِندَهَا جَنَّةُ ٱلۡمَأۡوَىٰٓ﴾.\n\nوما رآه النبيُّ ﷺ هناك يُجمَل بعد آياتٍ قليلة: ﴿لَقَدۡ رَأَىٰ مِنۡ ءَايَٰتِ رَبِّهِ ٱلۡكُبۡرَىٰٓ﴾.",
+        plain: "The verse names the place of the second sight told in the verse before (53:13): a tree at the farthest limit. The verse after places it further: near it is the Garden of Refuge (53:15). What the Prophet ﷺ saw there is summed up a few verses later: he saw some of the greatest signs of his Lord (53:18).",
+        plainAr: "تسمّي الآيةُ مكانَ الرؤية الثانية المذكورة في الآية قبلها (النجم ١٣): شجرةٌ عند الحدّ الأقصى. والآيةُ التي بعدها تزيد مكانَها بيانًا (النجم ١٥): بقربها الجنّةُ التي يأوي إليها المؤمنون. وما رآه النبيُّ ﷺ هناك يُجمَل بعد آياتٍ قليلة (النجم ١٨): رأى من أعظم آيات ربّه.",
+        links: [
+          {
+            ref: "Surah An-Najm (53:18)",
+            ar: "لَقَدۡ رَأَىٰ مِنۡ ءَايَٰتِ رَبِّهِ ٱلۡكُبۡرَىٰٓ",
+            en: "He certainly saw of the greatest signs of his Lord.",
+            how: "What he saw there: he certainly saw some of the greatest signs of his Lord.",
+            howAr: "وما رآه هناك: ﴿لَقَدۡ رَأَىٰ مِنۡ ءَايَٰتِ رَبِّهِ ٱلۡكُبۡرَىٰٓ﴾."
+          },
+          {
+            ref: "Surah An-Najm (53:15)",
+            ar: "عِندَهَا جَنَّةُ ٱلۡمَأۡوَىٰٓ",
+            en: "Near it is the Garden of Refuge -",
+            how: "The next verse: near it is the Garden of Refuge.",
+            howAr: "والآيةُ التالية: ﴿عِندَهَا جَنَّةُ ٱلۡمَأۡوَىٰٓ﴾."
+          }
+        ],
+        ref: "Surah An-Najm (53:14), read with 53:13, 53:15 and 53:18",
+        refAr: "سورة النجم، الآية ١٤، مع الآيات ١٣ و١٥ و١٨",
+        strength: "quran"
       }
     ]
   },
@@ -14593,6 +14708,33 @@ const TADABBUR = {
         ],
         ref: "Surah Ar-Rahman (55:27), read with 55:26, 55:78 and 28:88",
         refAr: "سورة الرحمن، الآية ٢٧، مع الآيتين ٢٦ و٧٨ وسورة القصص ٨٨",
+        strength: "quran"
+      },
+      {
+        n: 78,
+        ar: "تَبَٰرَكَ ٱسۡمُ رَبِّكَ ذِي ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ",
+        why: "Blessed is the name of your Lord, full of majesty and honour.\n\nThe surah that opened with one name — the Most Merciful (55:1) — closes by blessing the name of the Lord. Between them it counted His favours, each followed by the question: which of them will you deny?\n\nThe closing words repeat those said of His Face, which alone remains when everyone on earth passes away: full of majesty and honour (55:27). Majesty that is feared, and honour that is hoped for.",
+        whyAr: "﴿تَبَٰرَكَ ٱسۡمُ رَبِّكَ ذِي ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ﴾.\n\nالسورةُ التي افتُتحت باسمٍ واحد، ﴿ٱلرَّحۡمَٰنُ﴾، تُختم بتعظيم اسم الربّ. وبينهما عدّت نِعَمه، يتبع كلًّا منها السؤالُ: أيُّها تُنكرون؟\n\nوكلماتُ الختام تعيد ما قيل في وجهه الذي يبقى وحده حين يفنى كلُّ من على الأرض: ﴿وَيَبۡقَىٰ وَجۡهُ رَبِّكَ ذُو ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ﴾. جلالٌ يُخشى، وإكرامٌ يُرجى.",
+        plain: "The surah that opened with one name — the Most Merciful (55:1) — closes by blessing the name of the Lord. Between them it counted His favours, each followed by the question: which of them will you deny? The closing words repeat those said of His Face, which alone remains when everyone on earth passes away: full of majesty and honour (55:27). Majesty that is feared, and honour that is hoped for.",
+        plainAr: "السورةُ التي افتُتحت باسمٍ واحد (الرحمن ١)، تُختم بتعظيم اسم الربّ. وبينهما عدّت نِعَمه، يتبع كلًّا منها السؤالُ: أيُّها تُنكرون؟ وكلماتُ الختام تعيد ما قيل في وجهه الذي يبقى وحده حين يفنى كلُّ من على الأرض (الرحمن ٢٧). جلالٌ يُخشى، وإكرامٌ يُرجى.",
+        links: [
+          {
+            ref: "Surah Ar-Rahman (55:27)",
+            ar: "وَيَبۡقَىٰ وَجۡهُ رَبِّكَ ذُو ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ",
+            en: "And there will remain the Face of your Lord, Owner of Majesty and Honor.",
+            how: "The same words earlier in the surah: and the Face of your Lord remains, full of majesty and honour.",
+            howAr: "والكلماتُ نفسُها قبلُ في السورة: ﴿وَيَبۡقَىٰ وَجۡهُ رَبِّكَ ذُو ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ﴾."
+          },
+          {
+            ref: "Surah Ar-Rahman (55:1)",
+            ar: "ٱلرَّحۡمَٰنُ",
+            en: "The Most Merciful",
+            how: "The surah's first word: the Most Merciful.",
+            howAr: "وأوّلُ كلمةٍ في السورة: ﴿ٱلرَّحۡمَٰنُ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rahman (55:78), read with 55:1 and 55:27",
+        refAr: "سورة الرحمن، الآية ٧٨، مع الآيتين ١ و٢٧",
         strength: "quran"
       }
     ]
@@ -16297,6 +16439,13 @@ const TADABBUR = {
             en: "Those to whom hypocrites said, \"Indeed, the people have gathered against you, so fear them.\" But it [merely] increased them in faith, and they said, \"Sufficient for us is Allah, and [He is] the best Disposer of affairs.\"",
             how: "At-Talaq promises that Allah is enough for whoever relies on Him; Al 'Imran shows people who said it, wounded, and were not touched by harm.",
             howAr: "الطلاقُ تَعِد بأنّ الله حسبُ من توكّل عليه، وآلُ عمران تُريك قومًا قالوها وهم جرحى فلم يمسسهم سوء: ﴿حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ﴾."
+          },
+          {
+            ref: "Surah Al-Ankabut (29:59)",
+            ar: "ٱلَّذِينَ صَبَرُواْ وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ",
+            en: "Who have been patient and upon their Lord rely.",
+            how: "Al-'Ankabut names the people of reliance: those who were patient, and rely on their Lord.",
+            howAr: "وسورةُ العنكبوت تسمّي أهلَ التوكّل: ﴿ٱلَّذِينَ صَبَرُواْ وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ﴾."
           }
         ],
         ref: "Surah At-Talaq (65:2-3)",
@@ -18869,6 +19018,33 @@ const TADABBUR = {
         ref: "Surah Al-Ahzab (33:5), read with 33:4 and 33:40; Sahih al-Bukhari 4782 (Ibn Umar)",
         refAr: "سورة الأحزاب، الآية ٥، مع الآيتين ٤ و٤٠؛ صحيح البخاري ٤٧٨٢ عن ابن عمر",
         strength: "quran"
+      },
+      {
+        n: 4,
+        ar: "مَّا جَعَلَ ٱللَّهُ لِرَجُلٖ مِّن قَلۡبَيۡنِ فِي جَوۡفِهِۦۚ وَمَا جَعَلَ أَزۡوَٰجَكُمُ ٱلَّٰٓـِٔي تُظَٰهِرُونَ مِنۡهُنَّ أُمَّهَٰتِكُمۡۚ وَمَا جَعَلَ أَدۡعِيَآءَكُمۡ أَبۡنَآءَكُمۡۚ ذَٰلِكُمۡ قَوۡلُكُم بِأَفۡوَٰهِكُمۡۖ وَٱللَّهُ يَقُولُ ٱلۡحَقَّ وَهُوَ يَهۡدِي ٱلسَّبِيلَ",
+        why: "Allah has not put two hearts inside any man. He has not made your wives whom you declare to be like your mothers your mothers, nor your adopted sons your sons. That is only what you say with your mouths; Allah speaks the truth, and He guides to the way.\n\nThe verse sets three things side by side. A man has one heart. A wife does not become a mother because a husband says she is like his mother. And an adopted son does not become a son because he is called one.\n\nWords do not change what is real. The next verse gives the rule: call them by their fathers; that is more just with Allah (33:5). Al-Mujadilah repeats it of the wives: their mothers are only those who gave birth to them (58:2).",
+        whyAr: "﴿مَّا جَعَلَ ٱللَّهُ لِرَجُلٖ مِّن قَلۡبَيۡنِ فِي جَوۡفِهِۦۚ وَمَا جَعَلَ أَزۡوَٰجَكُمُ ٱلَّٰٓـِٔي تُظَٰهِرُونَ مِنۡهُنَّ أُمَّهَٰتِكُمۡۚ وَمَا جَعَلَ أَدۡعِيَآءَكُمۡ أَبۡنَآءَكُمۡۚ ذَٰلِكُمۡ قَوۡلُكُم بِأَفۡوَٰهِكُمۡۖ وَٱللَّهُ يَقُولُ ٱلۡحَقَّ وَهُوَ يَهۡدِي ٱلسَّبِيلَ﴾.\n\nفالآيةُ تضع ثلاثةَ أمورٍ جنبًا إلى جنب: للرجل قلبٌ واحد. والزوجةُ لا تصير أمًّا لأنّ زوجها قال إنّها كأمّه. والولدُ بالتبنّي لا يصير ابنًا لأنّه سُمّي ابنًا.\n\nفالكلامُ لا يغيّر الحقيقة. والآيةُ التالية تضع الحكم: ﴿ٱدۡعُوهُمۡ لِأٓبَآئِهِمۡ هُوَ أَقۡسَطُ عِندَ ٱللَّهِۚ﴾. وسورةُ المجادلة تعيده في الزوجات: ﴿إِنۡ أُمَّهَٰتُهُمۡ إِلَّا ٱلَّٰٓـِٔي وَلَدۡنَهُمۡۚ﴾.",
+        plain: "The verse sets three things side by side: a man has one heart; a wife does not become a mother because her husband says she is like his mother; and an adopted son does not become a son because he is called one. Words do not change what is real. The next verse gives the rule: call them by their fathers; that is more just with Allah (33:5). Al-Mujadilah repeats it of the wives: their mothers are only those who gave birth to them (58:2).",
+        plainAr: "تضع الآيةُ ثلاثةَ أمورٍ جنبًا إلى جنب: للرجل قلبٌ واحد، والزوجةُ لا تصير أمًّا لأنّ زوجها قال إنّها كأمّه، والولدُ بالتبنّي لا يصير ابنًا لأنّه سُمّي ابنًا. فالكلامُ لا يغيّر الحقيقة. والآيةُ التالية تضع الحكم (الأحزاب ٥): أن يُنسبوا إلى آبائهم، فذلك أعدل. وسورةُ المجادلة تعيده في الزوجات (المجادلة ٢): الأمُّ هي التي ولدت فقط.",
+        links: [
+          {
+            ref: "Surah Al-Ahzab (33:5)",
+            ar: "ٱدۡعُوهُمۡ لِأٓبَآئِهِمۡ هُوَ أَقۡسَطُ عِندَ ٱللَّهِۚ فَإِن لَّمۡ تَعۡلَمُوٓاْ ءَابَآءَهُمۡ فَإِخۡوَٰنُكُمۡ فِي ٱلدِّينِ وَمَوَٰلِيكُمۡۚ وَلَيۡسَ عَلَيۡكُمۡ جُنَاحٞ فِيمَآ أَخۡطَأۡتُم بِهِۦ وَلَٰكِن مَّا تَعَمَّدَتۡ قُلُوبُكُمۡۚ وَكَانَ ٱللَّهُ غَفُورٗا رَّحِيمًا",
+            en: "Call them by [the names of] their fathers; it is more just in the sight of Allah. But if you do not know their fathers - then they are [still] your brothers in religion and those entrusted to you. And there is no blame upon you for that in which you have erred but [only for] what your hearts intended. And ever is Allah Forgiving and Merciful.",
+            how: "The next verse: call them by their fathers; that is more just with Allah.",
+            howAr: "والآيةُ التالية: ﴿ٱدۡعُوهُمۡ لِأٓبَآئِهِمۡ هُوَ أَقۡسَطُ عِندَ ٱللَّهِۚ﴾."
+          },
+          {
+            ref: "Surah Al-Mujadila (58:2)",
+            ar: "ٱلَّذِينَ يُظَٰهِرُونَ مِنكُم مِّن نِّسَآئِهِم مَّا هُنَّ أُمَّهَٰتِهِمۡۖ إِنۡ أُمَّهَٰتُهُمۡ إِلَّا ٱلَّٰٓـِٔي وَلَدۡنَهُمۡۚ وَإِنَّهُمۡ لَيَقُولُونَ مُنكَرٗا مِّنَ ٱلۡقَوۡلِ وَزُورٗاۚ وَإِنَّ ٱللَّهَ لَعَفُوٌّ غَفُورٞ",
+            en: "Those who pronounce thihar among you [to separate] from their wives - they are not [consequently] their mothers. Their mothers are none but those who gave birth to them. And indeed, they are saying an objectionable statement and a falsehood. But indeed, Allah is Pardoning and Forgiving.",
+            how: "Al-Mujadilah of the wives: their mothers are only those who gave birth to them.",
+            howAr: "وسورةُ المجادلة في الزوجات: ﴿مَّا هُنَّ أُمَّهَٰتِهِمۡۖ إِنۡ أُمَّهَٰتُهُمۡ إِلَّا ٱلَّٰٓـِٔي وَلَدۡنَهُمۡۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Ahzab (33:4), read with 33:5 and 58:2",
+        refAr: "سورة الأحزاب، الآية ٤، مع الآية ٥ وسورة المجادلة ٢",
+        strength: "quran"
       }
     ]
   },
@@ -19858,6 +20034,33 @@ const TADABBUR = {
         ],
         ref: "Surah As-Saffat (37:166), read with 37:164-165, 37:180 and 21:20",
         refAr: "سورة الصافات، الآية ١٦٦، مع الآيتين ١٦٤ و١٦٥ والآية ١٨٠ وسورة الأنبياء ٢٠",
+        strength: "quran"
+      },
+      {
+        n: 6,
+        ar: "إِنَّا زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنۡيَا بِزِينَةٍ ٱلۡكَوَاكِبِ",
+        why: "We have adorned the nearest heaven with an adornment: the stars.\n\nThe surah opens its argument for the One God with the sky every person can see: the stars are an adornment, made beautiful on purpose. The next verse adds their second purpose: a protection against every rebellious devil (37:7).\n\nAl-Mulk joins the two purposes in one verse: We adorned the nearest heaven with lamps and made them missiles against the devils (67:5).",
+        whyAr: "﴿إِنَّا زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنۡيَا بِزِينَةٍ ٱلۡكَوَاكِبِ﴾.\n\nتفتتح السورةُ حجّتها على وحدانيّة الله بالسماء التي يراها كلُّ إنسان: النجومُ زينة، جُمّلت عن قصد. والآيةُ التالية تضيف غايتها الثانية: ﴿وَحِفۡظٗا مِّن كُلِّ شَيۡطَٰنٖ مَّارِدٖ﴾.\n\nوسورةُ الملك تجمع الغايتين في آيةٍ واحدة: ﴿وَلَقَدۡ زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنۡيَا بِمَصَٰبِيحَ وَجَعَلۡنَٰهَا رُجُومٗا لِّلشَّيَٰطِينِۖ﴾.",
+        plain: "The surah opens its argument for the One God with the sky every person can see: the stars are an adornment, made beautiful on purpose. The next verse adds their second purpose: a protection against every rebellious devil (37:7). Al-Mulk joins the two purposes in one verse: the nearest heaven adorned with lamps, made missiles against the devils (67:5).",
+        plainAr: "تفتتح السورةُ حجّتها على وحدانيّة الله بالسماء التي يراها كلُّ إنسان: النجومُ زينة، جُمّلت عن قصد. والآيةُ التالية تضيف غايتها الثانية (الصافات ٧): حمايةٌ من الشياطين المتمرّدين. وسورةُ الملك تجمع الغايتين في آيةٍ واحدة (الملك ٥): مصابيحُ تزيّن، وتُرمى بها الشياطين.",
+        links: [
+          {
+            ref: "Surah Al-Mulk (67:5)",
+            ar: "وَلَقَدۡ زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنۡيَا بِمَصَٰبِيحَ وَجَعَلۡنَٰهَا رُجُومٗا لِّلشَّيَٰطِينِۖ وَأَعۡتَدۡنَا لَهُمۡ عَذَابَ ٱلسَّعِيرِ",
+            en: "And We have certainly beautified the nearest heaven with stars and have made [from] them what is thrown at the devils and have prepared for them the punishment of the Blaze.",
+            how: "Al-Mulk: We adorned the nearest heaven with lamps, and made them missiles against the devils.",
+            howAr: "وسورةُ الملك: ﴿وَلَقَدۡ زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنۡيَا بِمَصَٰبِيحَ وَجَعَلۡنَٰهَا رُجُومٗا لِّلشَّيَٰطِينِۖ﴾."
+          },
+          {
+            ref: "Surah As-Saffat (37:7)",
+            ar: "وَحِفۡظٗا مِّن كُلِّ شَيۡطَٰنٖ مَّارِدٖ",
+            en: "And as protection against every rebellious devil",
+            how: "The next verse: and as protection against every rebellious devil.",
+            howAr: "والآيةُ التالية: ﴿وَحِفۡظٗا مِّن كُلِّ شَيۡطَٰنٖ مَّارِدٖ﴾."
+          }
+        ],
+        ref: "Surah As-Saffat (37:6), read with 37:7 and 67:5",
+        refAr: "سورة الصافات، الآية ٦، مع الآية ٧ وسورة الملك ٥",
         strength: "quran"
       }
     ]
@@ -21283,6 +21486,13 @@ const TADABBUR = {
             en: "Then did you think that We created you uselessly and that to Us you would not be returned?\"",
             how: "Ad-Dukhan says the heavens and the earth were not made in play; Al-Mu'minun says the same of you: you were not created in vain, and you will be returned.",
             howAr: "الدخانُ تقول إنّ السماوات والأرض لم تُخلق لعبًا، والمؤمنون تقولها فيك أنت: ﴿أَفَحَسِبۡتُمۡ أَنَّمَا خَلَقۡنَٰكُمۡ عَبَثٗا﴾؟"
+          },
+          {
+            ref: "Surah Al-Anbiya (21:16)",
+            ar: "وَمَا خَلَقۡنَا ٱلسَّمَآءَ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَا لَٰعِبِينَ",
+            en: "And We did not create the heaven and earth and that between them in play.",
+            how: "Al-Anbiya in nearly the same words: We did not create the heaven and the earth and what is between them in play.",
+            howAr: "وسورةُ الأنبياء بكلماتٍ قريبة: ﴿وَمَا خَلَقۡنَا ٱلسَّمَآءَ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَا لَٰعِبِينَ﴾."
           }
         ],
         ref: "Surah Ad-Dukhan (44:38), read with 44:39",
@@ -24248,6 +24458,33 @@ const TADABBUR = {
         ref: "Surah Al-Isra (17:71), with Ibn Kathir's tafsir; read with 17:72 and 69:19",
         refAr: "سورة الإسراء، الآية ٧١، مع تفسير ابن كثير؛ ومع الآية ٧٢ وسورة الحاقة ١٩",
         strength: "ikhtilaf"
+      },
+      {
+        n: 72,
+        ar: "وَمَن كَانَ فِي هَٰذِهِۦٓ أَعۡمَىٰ فَهُوَ فِي ٱلۡأٓخِرَةِ أَعۡمَىٰ وَأَضَلُّ سَبِيلٗا",
+        why: "And whoever is blind in this life will be blind in the Hereafter, and further astray from the way.\n\nThe blindness meant is not of the eyes. Al-Hajj says it plainly: it is not the eyes that go blind, but the hearts within the breasts (22:46). A heart that refused to see the truth here meets the result there.\n\nIt follows the verse about the Day when every people is called, and those given their book in the right hand read it (17:71). Sight in the next life is the fruit of insight in this one.",
+        whyAr: "﴿وَمَن كَانَ فِي هَٰذِهِۦٓ أَعۡمَىٰ فَهُوَ فِي ٱلۡأٓخِرَةِ أَعۡمَىٰ وَأَضَلُّ سَبِيلٗا﴾.\n\nوالعمى المقصود ليس عمى العيون. وسورةُ الحجّ تقولها بوضوح: ﴿فَإِنَّهَا لَا تَعۡمَى ٱلۡأَبۡصَٰرُ وَلَٰكِن تَعۡمَى ٱلۡقُلُوبُ ٱلَّتِي فِي ٱلصُّدُورِ﴾. فالقلبُ الذي رفض أن يرى الحقَّ هنا يلقى النتيجةَ هناك.\n\nوتأتي بعد الآية عن اليوم الذي يُدعى فيه كلُّ قوم، ويقرأ أصحابُ اليمين كتبَهم. فالبصرُ في الآخرة ثمرةُ البصيرة في الدنيا.",
+        plain: "The blindness meant is not of the eyes. Al-Hajj says it plainly: it is not the eyes that go blind, but the hearts within the breasts (22:46). A heart that refused to see the truth here meets the result there. It follows the verse about the Day when every people is called, and those given their book in the right hand read it (17:71). Sight in the next life is the fruit of insight in this one.",
+        plainAr: "العمى المقصود ليس عمى العيون. وسورةُ الحجّ تقولها بوضوح (الحج ٤٦): العمى الحقيقيّ عمى القلوب. فالقلبُ الذي رفض أن يرى الحقَّ هنا يلقى النتيجةَ هناك. وتأتي بعد الآية عن اليوم الذي يُدعى فيه كلُّ قوم، ويقرأ أصحابُ اليمين كتبَهم (الإسراء ٧١). فالبصرُ في الآخرة ثمرةُ البصيرة في الدنيا.",
+        links: [
+          {
+            ref: "Surah Al-Isra (17:71)",
+            ar: "يَوۡمَ نَدۡعُواْ كُلَّ أُنَاسِۭ بِإِمَٰمِهِمۡۖ فَمَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ فَأُوْلَٰٓئِكَ يَقۡرَءُونَ كِتَٰبَهُمۡ وَلَا يُظۡلَمُونَ فَتِيلٗا",
+            en: "[Mention, O Muhammad], the Day We will call forth every people with their record [of deeds]. Then whoever is given his record in his right hand - those will read their records, and injustice will not be done to them, [even] as much as a thread [inside the date seed].",
+            how: "The verse before: the Day We call every people by their imam; whoever is given his book in his right hand will read it.",
+            howAr: "والآيةُ التي قبلها: ﴿يَوۡمَ نَدۡعُواْ كُلَّ أُنَاسِۭ بِإِمَٰمِهِمۡۖ فَمَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ﴾."
+          },
+          {
+            ref: "Surah Al-Hajj (22:46)",
+            ar: "أَفَلَمۡ يَسِيرُواْ فِي ٱلۡأَرۡضِ فَتَكُونَ لَهُمۡ قُلُوبٞ يَعۡقِلُونَ بِهَآ أَوۡ ءَاذَانٞ يَسۡمَعُونَ بِهَاۖ فَإِنَّهَا لَا تَعۡمَى ٱلۡأَبۡصَٰرُ وَلَٰكِن تَعۡمَى ٱلۡقُلُوبُ ٱلَّتِي فِي ٱلصُّدُورِ",
+            en: "So have they not traveled through the earth and have hearts by which to reason and ears by which to hear? For indeed, it is not eyes that are blinded, but blinded are the hearts which are within the breasts.",
+            how: "What blindness is: it is not the eyes that go blind, but the hearts within the breasts.",
+            howAr: "وما العمى: ﴿فَإِنَّهَا لَا تَعۡمَى ٱلۡأَبۡصَٰرُ وَلَٰكِن تَعۡمَى ٱلۡقُلُوبُ ٱلَّتِي فِي ٱلصُّدُورِ﴾."
+          }
+        ],
+        ref: "Surah Al-Isra (17:72), read with 17:71 and 22:46",
+        refAr: "سورة الإسراء، الآية ٧٢، مع الآية ٧١ وسورة الحج ٤٦",
+        strength: "quran"
       }
     ]
   },
@@ -25852,6 +26089,13 @@ const TADABBUR = {
             en: "So resolve upon your plan and then come [forward] in line. And he has succeeded today who overcomes.\"",
             how: "The same two words, qad aflaha, appear four times in the Quran. Three times Allah says who has succeeded. The fourth time it is Pharaoh's camp before the contest: success is whoever comes out on top today. A few verses later the magicians fell down in prostration. The wrong definition of success is allowed to be spoken, and then the story answers it.",
             howAr: "جاءت الكلمتان ﴿قَدۡ أَفۡلَحَ﴾ في القرآن أربع مرّات. ثلاثٌ منها يقول اللهُ فيها من المفلح. والرابعةُ على لسان قوم فرعون قبل المباراة: ﴿وَقَدۡ أَفۡلَحَ ٱلۡيَوۡمَ مَنِ ٱسۡتَعۡلَىٰ﴾ — فالفلاحُ عندهم أن تغلب اليوم. وبعد آياتٍ قليلةٍ خرّ السحرةُ سجّدًا. فقد تُرك التعريفُ الخاطئ للفلاح يُقال، ثم أجابت عنه القصّة."
+          },
+          {
+            ref: "Surah Ta-Ha (20:76)",
+            ar: "جَنَّٰتُ عَدۡنٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَاۚ وَذَٰلِكَ جَزَآءُ مَن تَزَكَّىٰ",
+            en: "Gardens of perpetual residence beneath which rivers flow, wherein they abide eternally. And that is the reward of one who purifies himself.",
+            how: "The same word in Ta-Ha: gardens of permanence — that is the reward of whoever purifies himself.",
+            howAr: "والكلمةُ نفسُها في سورة طه: ﴿وَذَٰلِكَ جَزَآءُ مَن تَزَكَّىٰ﴾."
           }
         ]
       },
