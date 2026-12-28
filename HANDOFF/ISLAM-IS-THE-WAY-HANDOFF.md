@@ -8492,8 +8492,13 @@ the home count 578 → 666, runs counted in full):**
     65:4 is ikhtilaf: Ibn Abbas held the longer of the two terms); Muslim
     430 (edition 968, Jabir ibn Samurah, rows like the angels, quoted via
     hexact); Ibn Kathir on 'aan' (55:44) and the jinn's manners (72:10)).
-    Home 1018. That emptied the list of pointed-at verses; later sets pick
-    well-known verses with no explanation.
+    Home 1018. Each set's own links make the next list of pointed-at verses
+    (14 after set 55).
+56. 2:80, 2:230, 2:234, 5:66, 5:73, 8:73, 9:11, 16:78 (all already pointed
+    at; Monday fill 28 December 2026, evening; al-Bukhari 5260 (Rifa'ah's
+    wife, A'ishah), 1280 (Umm Habibah's mourning, via Zaynab bint Abi
+    Salamah). Return links added in 7:96 and 9:5). Home 1026. The banned-word
+    grep also catches 'لِما' (لما + space) — reword it ('لما هم عليه').
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

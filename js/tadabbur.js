@@ -3342,6 +3342,87 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:229), read with 2:228 and 2:230; Sahih al-Bukhari 5273 (Ibn Abbas)",
         refAr: "سورة البقرة، الآية ٢٢٩، مع الآيتين ٢٢٨ و٢٣٠؛ صحيح البخاري ٥٢٧٣ عن ابن عبّاس",
         strength: "quran"
+      },
+      {
+        n: 80,
+        ar: "وَقَالُواْ لَن تَمَسَّنَا ٱلنَّارُ إِلَّآ أَيَّامٗا مَّعۡدُودَةٗۚ قُلۡ أَتَّخَذۡتُمۡ عِندَ ٱللَّهِ عَهۡدٗا فَلَن يُخۡلِفَ ٱللَّهُ عَهۡدَهُۥٓۖ أَمۡ تَقُولُونَ عَلَى ٱللَّهِ مَا لَا تَعۡلَمُونَ",
+        why: "They said: the Fire will touch us only for a number of days. Say: have you taken a promise from Allah — for Allah never breaks His promise — or do you say about Allah what you do not know?\n\nThe verse answers a comfortable belief with one question: where is your proof? A promise from Allah would be kept; but if there is none, then it is a claim made about Allah without knowledge.\n\nThe next verse gives the rule that replaces their claim: whoever earns evil and is surrounded by his sin, those are the people of the Fire (2:81). In Al-Ma'idah the same people claim to be Allah's beloved, and are asked: then why does He punish you for your sins? (5:18).",
+        whyAr: "﴿وَقَالُواْ لَن تَمَسَّنَا ٱلنَّارُ إِلَّآ أَيَّامٗا مَّعۡدُودَةٗۚ قُلۡ أَتَّخَذۡتُمۡ عِندَ ٱللَّهِ عَهۡدٗا فَلَن يُخۡلِفَ ٱللَّهُ عَهۡدَهُۥٓۖ أَمۡ تَقُولُونَ عَلَى ٱللَّهِ مَا لَا تَعۡلَمُونَ﴾.\n\nفالآيةُ تردّ على اعتقادٍ مريح بسؤالٍ واحد: أين دليلُكم؟ لو كان عندكم وعدٌ من الله لوفى به، وإن لم يكن فهو كلامٌ يُنسب إلى الله دون دليل.\n\nوالآيةُ التالية تضع القاعدةَ مكان دعواهم: ﴿بَلَىٰۚ مَن كَسَبَ سَيِّئَةٗ وَأَحَٰطَتۡ بِهِۦ خَطِيٓـَٔتُهُۥ فَأُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلنَّارِۖ﴾. وفي سورة المائدة يدّعي القومُ أنفسُهم أنّهم أحبّاءُ الله، فيُسألون: ﴿فَلِمَ يُعَذِّبُكُم بِذُنُوبِكُمۖ﴾.",
+        plain: "The verse answers a comfortable belief with one question: where is your proof? A promise from Allah would be kept; if there is none, it is a claim made about Allah without knowledge. The next verse gives the rule that replaces it: whoever earns evil and is surrounded by his sin belongs to the Fire (2:81). In Al-Ma'idah the same people claim to be Allah's beloved and are asked why, then, He punishes them for their sins (5:18).",
+        plainAr: "تردّ الآيةُ على اعتقادٍ مريح بسؤالٍ واحد: أين دليلُكم؟ لو كان عندكم وعدٌ من الله لوفى به، وإن لم يكن فهو كلامٌ يُنسب إلى الله دون دليل. والآيةُ التالية تضع القاعدةَ مكانه (البقرة ٨١): من عمل السوءَ وأحاط به ذنبُه فمصيرُه النار. وفي سورة المائدة يدّعي القومُ أنفسُهم أنّهم أحبّاءُ الله، فيُسألون لماذا يعذّبهم إذن على ذنوبهم (المائدة ١٨).",
+        links: [
+          {
+            ref: "Surah Al-Ma'idah (5:18)",
+            ar: "وَقَالَتِ ٱلۡيَهُودُ وَٱلنَّصَٰرَىٰ نَحۡنُ أَبۡنَٰٓؤُاْ ٱللَّهِ وَأَحِبَّٰٓؤُهُۥۚ قُلۡ فَلِمَ يُعَذِّبُكُم بِذُنُوبِكُمۖ بَلۡ أَنتُم بَشَرٞ مِّمَّنۡ خَلَقَۚ يَغۡفِرُ لِمَن يَشَآءُ وَيُعَذِّبُ مَن يَشَآءُۚ وَلِلَّهِ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَمَا بَيۡنَهُمَاۖ وَإِلَيۡهِ ٱلۡمَصِيرُ",
+            en: "But the Jews and the Christians say, \"We are the children of Allah and His beloved.\" Say, \"Then why does He punish you for your sins?\" Rather, you are human beings from among those He has created. He forgives whom He wills, and He punishes whom He wills. And to Allah belongs the dominion of the heavens and the earth and whatever is between them, and to Him is the [final] destination.",
+            how: "The same claim in another form: we are the sons of Allah and His beloved — then why does He punish you for your sins?",
+            howAr: "والدعوى نفسها بصورةٍ أخرى: ﴿نَحۡنُ أَبۡنَٰٓؤُاْ ٱللَّهِ وَأَحِبَّٰٓؤُهُۥۚ قُلۡ فَلِمَ يُعَذِّبُكُم بِذُنُوبِكُمۖ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:81)",
+            ar: "بَلَىٰۚ مَن كَسَبَ سَيِّئَةٗ وَأَحَٰطَتۡ بِهِۦ خَطِيٓـَٔتُهُۥ فَأُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلنَّارِۖ هُمۡ فِيهَا خَٰلِدُونَ",
+            en: "Yes, whoever earns evil and his sin has encompassed him - those are the companions of the Fire; they will abide therein eternally.",
+            how: "The next verse, the rule: whoever earns evil and is surrounded by his sin, those are the people of the Fire.",
+            howAr: "والآيةُ التالية، القاعدة: ﴿بَلَىٰۚ مَن كَسَبَ سَيِّئَةٗ وَأَحَٰطَتۡ بِهِۦ خَطِيٓـَٔتُهُۥ فَأُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلنَّارِۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:80), read with 2:81 and 5:18",
+        refAr: "سورة البقرة، الآية ٨٠، مع الآية ٨١ وسورة المائدة ١٨",
+        strength: "quran"
+      },
+      {
+        n: 230,
+        ar: "فَإِن طَلَّقَهَا فَلَا تَحِلُّ لَهُۥ مِنۢ بَعۡدُ حَتَّىٰ تَنكِحَ زَوۡجًا غَيۡرَهُۥۗ فَإِن طَلَّقَهَا فَلَا جُنَاحَ عَلَيۡهِمَآ أَن يَتَرَاجَعَآ إِن ظَنَّآ أَن يُقِيمَا حُدُودَ ٱللَّهِۗ وَتِلۡكَ حُدُودُ ٱللَّهِ يُبَيِّنُهَا لِقَوۡمٖ يَعۡلَمُونَ",
+        why: "If he divorces her a third time, she is not lawful for him afterwards until she marries another husband. If that husband divorces her, there is no blame on the two of them for coming back together, if they think they can keep within Allah's limits. These are Allah's limits, which He makes clear for people who know.\n\nAfter two divorces that can be taken back (2:229), the third closes the door. It can open again only through a real marriage to someone else that ends in its own time.\n\nA'ishah narrates that the wife of Rifa'ah al-Qurazi, whom he had divorced finally, married Abdur-Rahman ibn az-Zubayr and wanted to go back to Rifa'ah; the Prophet ﷺ told her she could not until the second marriage had truly been lived (al-Bukhari 5260). The next verse warns against keeping a wife only to harm her (2:231).",
+        whyAr: "﴿فَإِن طَلَّقَهَا فَلَا تَحِلُّ لَهُۥ مِنۢ بَعۡدُ حَتَّىٰ تَنكِحَ زَوۡجًا غَيۡرَهُۥۗ فَإِن طَلَّقَهَا فَلَا جُنَاحَ عَلَيۡهِمَآ أَن يَتَرَاجَعَآ إِن ظَنَّآ أَن يُقِيمَا حُدُودَ ٱللَّهِۗ وَتِلۡكَ حُدُودُ ٱللَّهِ يُبَيِّنُهَا لِقَوۡمٖ يَعۡلَمُونَ﴾.\n\nفبعد طلقتين يُرجَع فيهما، تُغلق الطلقةُ الثالثة الباب. ولا يُفتح من جديد إلا بزواجٍ حقيقيّ من غيره ينتهي في وقته.\n\nروت عائشةُ أنّ امرأةَ رفاعة القُرَظي، وقد طلّقها طلاقًا نهائيًّا، تزوّجت عبدَ الرحمن بن الزبير، ثم أرادت الرجوعَ إلى رفاعة. فأخبرها النبيُّ ﷺ أنّها لا ترجع حتى يكون الزواجُ الثاني زواجًا حقيقيًّا (البخاري ٥٢٦٠). والآيةُ التالية تحذّر من إمساك الزوجة للإضرار بها: ﴿وَلَا تُمۡسِكُوهُنَّ ضِرَارٗا لِّتَعۡتَدُواْۚ﴾.",
+        plain: "After two divorces that can be taken back (2:229), the third closes the door; it opens again only through a real marriage to someone else that ends in its own time. The wife of Rifa'ah al-Qurazi wanted to return to him after marrying another, and the Prophet ﷺ told her she could not until the second marriage had truly been lived (al-Bukhari 5260, from A'ishah). The next verse warns against keeping a wife only to harm her (2:231).",
+        plainAr: "بعد طلقتين يُرجَع فيهما (البقرة ٢٢٩) تُغلق الطلقةُ الثالثة الباب، ولا يُفتح إلا بزواجٍ حقيقيّ من غيره ينتهي في وقته. وأرادت امرأةُ رفاعة القُرَظي الرجوعَ إليه بعد زواجها من غيره، فأخبرها النبيُّ ﷺ أنّها لا ترجع حتى يكون الزواجُ الثاني زواجًا حقيقيًّا (البخاري ٥٢٦٠، عن عائشة). والآيةُ التالية تحذّر من إمساك الزوجة للإضرار بها (البقرة ٢٣١).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:229)",
+            ar: "ٱلطَّلَٰقُ مَرَّتَانِۖ فَإِمۡسَاكُۢ بِمَعۡرُوفٍ أَوۡ تَسۡرِيحُۢ بِإِحۡسَٰنٖۗ وَلَا يَحِلُّ لَكُمۡ أَن تَأۡخُذُواْ مِمَّآ ءَاتَيۡتُمُوهُنَّ شَيۡـًٔا إِلَّآ أَن يَخَافَآ أَلَّا يُقِيمَا حُدُودَ ٱللَّهِۖ فَإِنۡ خِفۡتُمۡ أَلَّا يُقِيمَا حُدُودَ ٱللَّهِ فَلَا جُنَاحَ عَلَيۡهِمَا فِيمَا ٱفۡتَدَتۡ بِهِۦۗ تِلۡكَ حُدُودُ ٱللَّهِ فَلَا تَعۡتَدُوهَاۚ وَمَن يَتَعَدَّ حُدُودَ ٱللَّهِ فَأُوْلَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+            en: "Divorce is twice. Then, either keep [her] in an acceptable manner or release [her] with good treatment. And it is not lawful for you to take anything of what you have given them unless both fear that they will not be able to keep [within] the limits of Allah. But if you fear that they will not keep [within] the limits of Allah, then there is no blame upon either of them concerning that by which she ransoms herself. These are the limits of Allah, so do not transgress them. And whoever transgresses the limits of Allah - it is those who are the wrongdoers.",
+            how: "The verse before: divorce is twice; then keep her fairly or let her go with kindness.",
+            howAr: "والآيةُ التي قبلها: ﴿ٱلطَّلَٰقُ مَرَّتَانِۖ فَإِمۡسَاكُۢ بِمَعۡرُوفٍ أَوۡ تَسۡرِيحُۢ بِإِحۡسَٰنٖۗ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:231)",
+            ar: "وَإِذَا طَلَّقۡتُمُ ٱلنِّسَآءَ فَبَلَغۡنَ أَجَلَهُنَّ فَأَمۡسِكُوهُنَّ بِمَعۡرُوفٍ أَوۡ سَرِّحُوهُنَّ بِمَعۡرُوفٖۚ وَلَا تُمۡسِكُوهُنَّ ضِرَارٗا لِّتَعۡتَدُواْۚ وَمَن يَفۡعَلۡ ذَٰلِكَ فَقَدۡ ظَلَمَ نَفۡسَهُۥۚ وَلَا تَتَّخِذُوٓاْ ءَايَٰتِ ٱللَّهِ هُزُوٗاۚ وَٱذۡكُرُواْ نِعۡمَتَ ٱللَّهِ عَلَيۡكُمۡ وَمَآ أَنزَلَ عَلَيۡكُم مِّنَ ٱلۡكِتَٰبِ وَٱلۡحِكۡمَةِ يَعِظُكُم بِهِۦۚ وَٱتَّقُواْ ٱللَّهَ وَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ بِكُلِّ شَيۡءٍ عَلِيمٞ",
+            en: "And when you divorce women and they have [nearly] fulfilled their term, either retain them according to acceptable terms or release them according to acceptable terms, and do not keep them, intending harm, to transgress [against them]. And whoever does that has certainly wronged himself. And do not take the verses of Allah in jest. And remember the favor of Allah upon you and what has been revealed to you of the Book and wisdom by which He instructs you. And fear Allah and know that Allah is Knowing of all things.",
+            how: "The verse after: do not keep them to harm them and so transgress; whoever does that has wronged himself.",
+            howAr: "والآيةُ التي بعدها: ﴿وَلَا تُمۡسِكُوهُنَّ ضِرَارٗا لِّتَعۡتَدُواْۚ وَمَن يَفۡعَلۡ ذَٰلِكَ فَقَدۡ ظَلَمَ نَفۡسَهُۥۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:230), read with 2:229 and 2:231; Sahih al-Bukhari 5260 (A'ishah)",
+        refAr: "سورة البقرة، الآية ٢٣٠، مع الآيتين ٢٢٩ و٢٣١؛ صحيح البخاري ٥٢٦٠ عن عائشة",
+        strength: "quran"
+      },
+      {
+        n: 234,
+        ar: "وَٱلَّذِينَ يُتَوَفَّوۡنَ مِنكُمۡ وَيَذَرُونَ أَزۡوَٰجٗا يَتَرَبَّصۡنَ بِأَنفُسِهِنَّ أَرۡبَعَةَ أَشۡهُرٖ وَعَشۡرٗاۖ فَإِذَا بَلَغۡنَ أَجَلَهُنَّ فَلَا جُنَاحَ عَلَيۡكُمۡ فِيمَا فَعَلۡنَ فِيٓ أَنفُسِهِنَّ بِٱلۡمَعۡرُوفِۗ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ",
+        why: "Those of you who die and leave wives behind — the wives wait four months and ten days. When they have completed their term, there is no blame on you for what they do with themselves in a fair way. Allah is aware of what you do.\n\nThe verse gives the widow a fixed time of mourning, and then frees her: after it, her choices are her own, and no one may stop her from remarrying in a fair way.\n\nZaynab bint Abi Salamah narrates that when news came of her father's death, Umm Habibah put on perfume on the third day and said she heard the Prophet ﷺ say: a woman who believes in Allah and the Last Day may not mourn anyone more than three days, except a husband — four months and ten days (al-Bukhari 1280). For a pregnant widow, At-Talaq says her term ends when she gives birth (65:4).",
+        whyAr: "﴿وَٱلَّذِينَ يُتَوَفَّوۡنَ مِنكُمۡ وَيَذَرُونَ أَزۡوَٰجٗا يَتَرَبَّصۡنَ بِأَنفُسِهِنَّ أَرۡبَعَةَ أَشۡهُرٖ وَعَشۡرٗاۖ فَإِذَا بَلَغۡنَ أَجَلَهُنَّ فَلَا جُنَاحَ عَلَيۡكُمۡ فِيمَا فَعَلۡنَ فِيٓ أَنفُسِهِنَّ بِٱلۡمَعۡرُوفِۗ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ﴾.\n\nفالآيةُ تعطي الأرملةَ مدّةَ حدادٍ محدّدة، ثم تطلقها: بعدها يكون أمرُها بيدها، ولا يمنعها أحدٌ من الزواج بالمعروف.\n\nروت زينبُ بنتُ أبي سلمة أنّ أمَّ حبيبة، حين جاءها خبرُ موت أبيها، تطيّبت في اليوم الثالث. وقالت إنّها سمعت النبيَّ ﷺ يقول: لا يحلّ للمرأة المؤمنة أن تُحِدّ على ميّتٍ فوق ثلاثة أيّام، إلا على زوجها، أربعةَ أشهرٍ وعشرةَ أيّام (البخاري ١٢٨٠). وللحامل تجعل سورةُ الطلاق نهايةَ عِدّتها الولادة: ﴿وَأُوْلَٰتُ ٱلۡأَحۡمَالِ أَجَلُهُنَّ أَن يَضَعۡنَ حَمۡلَهُنَّۚ﴾.",
+        plain: "The verse gives the widow a fixed time of mourning, and then frees her: after it her choices are her own, and no one may stop her from remarrying in a fair way. Umm Habibah heard the Prophet ﷺ say that a believing woman may not mourn anyone more than three days, except a husband — four months and ten days (al-Bukhari 1280, from Zaynab bint Abi Salamah). For a pregnant widow, At-Talaq says her term ends when she gives birth (65:4).",
+        plainAr: "تعطي الآيةُ الأرملةَ مدّةَ حدادٍ محدّدة، ثم تطلقها: بعدها يكون أمرُها بيدها، ولا يمنعها أحدٌ من الزواج بالمعروف. وسمعت أمُّ حبيبة النبيَّ ﷺ يقول إنّ المؤمنة لا تُحِدّ على ميّتٍ فوق ثلاثة أيّام، إلا على زوجها، أربعةَ أشهرٍ وعشرةَ أيّام (البخاري ١٢٨٠، عن زينب بنت أبي سلمة). وللحامل تجعل سورةُ الطلاق نهايةَ عِدّتها الولادة (الطلاق ٤).",
+        links: [
+          {
+            ref: "Surah At-Talaq (65:4)",
+            ar: "وَٱلَّٰٓـِٔي يَئِسۡنَ مِنَ ٱلۡمَحِيضِ مِن نِّسَآئِكُمۡ إِنِ ٱرۡتَبۡتُمۡ فَعِدَّتُهُنَّ ثَلَٰثَةُ أَشۡهُرٖ وَٱلَّٰٓـِٔي لَمۡ يَحِضۡنَۚ وَأُوْلَٰتُ ٱلۡأَحۡمَالِ أَجَلُهُنَّ أَن يَضَعۡنَ حَمۡلَهُنَّۚ وَمَن يَتَّقِ ٱللَّهَ يَجۡعَل لَّهُۥ مِنۡ أَمۡرِهِۦ يُسۡرٗا",
+            en: "And those who no longer expect menstruation among your women - if you doubt, then their period is three months, and [also for] those who have not menstruated. And for those who are pregnant, their term is until they give birth. And whoever fears Allah - He will make for him of his matter ease.",
+            how: "The pregnant woman's term in At-Talaq: it ends when she gives birth.",
+            howAr: "وعِدّةُ الحامل في سورة الطلاق: ﴿وَأُوْلَٰتُ ٱلۡأَحۡمَالِ أَجَلُهُنَّ أَن يَضَعۡنَ حَمۡلَهُنَّۚ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:235)",
+            ar: "وَلَا جُنَاحَ عَلَيۡكُمۡ فِيمَا عَرَّضۡتُم بِهِۦ مِنۡ خِطۡبَةِ ٱلنِّسَآءِ أَوۡ أَكۡنَنتُمۡ فِيٓ أَنفُسِكُمۡۚ عَلِمَ ٱللَّهُ أَنَّكُمۡ سَتَذۡكُرُونَهُنَّ وَلَٰكِن لَّا تُوَاعِدُوهُنَّ سِرًّا إِلَّآ أَن تَقُولُواْ قَوۡلٗا مَّعۡرُوفٗاۚ وَلَا تَعۡزِمُواْ عُقۡدَةَ ٱلنِّكَاحِ حَتَّىٰ يَبۡلُغَ ٱلۡكِتَٰبُ أَجَلَهُۥۚ وَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ يَعۡلَمُ مَا فِيٓ أَنفُسِكُمۡ فَٱحۡذَرُوهُۚ وَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ غَفُورٌ حَلِيمٞ",
+            en: "There is no blame upon you for that to which you [indirectly] allude concerning a proposal to women or for what you conceal within yourselves. Allah knows that you will have them in mind. But do not promise them secretly except for saying a proper saying. And do not determine to undertake a marriage contract until the decreed period reaches its end. And know that Allah knows what is within yourselves, so beware of Him. And know that Allah is Forgiving and Forbearing.",
+            how: "The verse after: there is no blame on you in hinting at a proposal to such women, but do not make a secret promise.",
+            howAr: "والآيةُ التي بعدها: ﴿وَلَا جُنَاحَ عَلَيۡكُمۡ فِيمَا عَرَّضۡتُم بِهِۦ مِنۡ خِطۡبَةِ ٱلنِّسَآءِ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:234), read with 2:235 and 65:4; Sahih al-Bukhari 1280 (Zaynab bint Abi Salamah, from Umm Habibah)",
+        refAr: "سورة البقرة، الآية ٢٣٤، مع الآية ٢٣٥ وسورة الطلاق ٤؛ صحيح البخاري ١٢٨٠ عن زينب بنت أبي سلمة عن أمّ حبيبة",
+        strength: "quran"
       }
     ]
   },
@@ -9865,6 +9946,60 @@ const TADABBUR = {
         ref: "Surah Al-Ma'idah (5:75), with Ibn Kathir's tafsir; read with 5:77 and 5:73",
         refAr: "سورة المائدة، الآية ٧٥، مع تفسير ابن كثير؛ ومع الآيتين ٧٧ و٧٣",
         strength: "quran"
+      },
+      {
+        n: 66,
+        ar: "وَلَوۡ أَنَّهُمۡ أَقَامُواْ ٱلتَّوۡرَىٰةَ وَٱلۡإِنجِيلَ وَمَآ أُنزِلَ إِلَيۡهِم مِّن رَّبِّهِمۡ لَأَكَلُواْ مِن فَوۡقِهِمۡ وَمِن تَحۡتِ أَرۡجُلِهِمۚ مِّنۡهُمۡ أُمَّةٞ مُّقۡتَصِدَةٞۖ وَكَثِيرٞ مِّنۡهُمۡ سَآءَ مَا يَعۡمَلُونَ",
+        why: "Had they upheld the Torah, the Gospel and what was sent down to them from their Lord, they would have eaten from above them and from beneath their feet. Among them is a balanced community, but many of them — evil is what they do.\n\nThe verse ties provision to obedience: living by what Allah sent down brings blessing from the sky and from the earth. Al-A'raf says the same of every town: had its people believed and been mindful, Allah would have opened blessings on them from the heaven and the earth (7:96).\n\nAnd the verse is fair to them: it does not judge them all alike. 'Among them is a balanced community' — then it speaks of the many. Two verses later they are told they stand on nothing until they uphold their books (5:68).",
+        whyAr: "﴿وَلَوۡ أَنَّهُمۡ أَقَامُواْ ٱلتَّوۡرَىٰةَ وَٱلۡإِنجِيلَ وَمَآ أُنزِلَ إِلَيۡهِم مِّن رَّبِّهِمۡ لَأَكَلُواْ مِن فَوۡقِهِمۡ وَمِن تَحۡتِ أَرۡجُلِهِمۚ مِّنۡهُمۡ أُمَّةٞ مُّقۡتَصِدَةٞۖ وَكَثِيرٞ مِّنۡهُمۡ سَآءَ مَا يَعۡمَلُونَ﴾.\n\nفالآيةُ تربط الرزقَ بالطاعة: العملُ بالوحي يجلب الخيرَ والزيادة. وسورةُ الأعراف تقول ذلك في كلّ بلد: ﴿وَلَوۡ أَنَّ أَهۡلَ ٱلۡقُرَىٰٓ ءَامَنُواْ وَٱتَّقَوۡاْ لَفَتَحۡنَا عَلَيۡهِم بَرَكَٰتٖ مِّنَ ٱلسَّمَآءِ وَٱلۡأَرۡضِ﴾.\n\nوالآيةُ منصفةٌ لهم، لا تحكم عليهم جميعًا حكمًا واحدًا: ﴿مِّنۡهُمۡ أُمَّةٞ مُّقۡتَصِدَةٞۖ﴾، ثم تتكلّم عن الكثير منهم. وبعدها بآيتين يُقال لهم إنّ دينَهم لا قيمةَ له ما لم يعملوا بكتبهم.",
+        plain: "The verse ties provision to obedience: living by what Allah sent down brings blessing from the sky and the earth. Al-A'raf says the same of every town: had its people believed and been mindful, blessings would have opened on them from heaven and earth (7:96). And it is fair to them, not judging them all alike: 'among them is a balanced community' — then it speaks of the many. Two verses later they are told they stand on nothing until they uphold their books (5:68).",
+        plainAr: "تربط الآيةُ الرزقَ بالطاعة: العملُ بالوحي يجلب الخيرَ والزيادة. وسورةُ الأعراف تقول ذلك في كلّ بلد (الأعراف ٩٦): لو آمن أهلُها واتّقوا لفُتحت عليهم البركات. والآيةُ منصفةٌ لهم، لا تحكم عليهم جميعًا حكمًا واحدًا: فيهم جماعةٌ معتدلة، ثم تتكلّم عن الكثير منهم. وبعدها بآيتين يُقال لهم إنّ دينَهم لا قيمةَ له ما لم يعملوا بكتبهم (المائدة ٦٨).",
+        links: [
+          {
+            ref: "Surah Al-Ma'idah (5:68)",
+            ar: "قُلۡ يَٰٓأَهۡلَ ٱلۡكِتَٰبِ لَسۡتُمۡ عَلَىٰ شَيۡءٍ حَتَّىٰ تُقِيمُواْ ٱلتَّوۡرَىٰةَ وَٱلۡإِنجِيلَ وَمَآ أُنزِلَ إِلَيۡكُم مِّن رَّبِّكُمۡۗ وَلَيَزِيدَنَّ كَثِيرٗا مِّنۡهُم مَّآ أُنزِلَ إِلَيۡكَ مِن رَّبِّكَ طُغۡيَٰنٗا وَكُفۡرٗاۖ فَلَا تَأۡسَ عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ",
+            en: "Say, \"O People of the Scripture, you are [standing] on nothing until you uphold [the law of] the Torah, the Gospel, and what has been revealed to you from your Lord.\" And that which has been revealed to you from your Lord will surely increase many of them in transgression and disbelief. So do not grieve over the disbelieving people.",
+            how: "Two verses later: you stand on nothing until you uphold the Torah, the Gospel and what was sent down to you.",
+            howAr: "وبعدها بآيتين: ﴿لَسۡتُمۡ عَلَىٰ شَيۡءٍ حَتَّىٰ تُقِيمُواْ ٱلتَّوۡرَىٰةَ وَٱلۡإِنجِيلَ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:96)",
+            ar: "وَلَوۡ أَنَّ أَهۡلَ ٱلۡقُرَىٰٓ ءَامَنُواْ وَٱتَّقَوۡاْ لَفَتَحۡنَا عَلَيۡهِم بَرَكَٰتٖ مِّنَ ٱلسَّمَآءِ وَٱلۡأَرۡضِ وَلَٰكِن كَذَّبُواْ فَأَخَذۡنَٰهُم بِمَا كَانُواْ يَكۡسِبُونَ",
+            en: "And if only the people of the cities had believed and feared Allah, We would have opened upon them blessings from the heaven and the earth; but they denied [the messengers], so We seized them for what they were earning.\"",
+            how: "The same law for every town: had they believed and been mindful, We would have opened blessings on them from the heaven and the earth.",
+            howAr: "والسنّةُ نفسُها في كلّ بلد: ﴿وَلَوۡ أَنَّ أَهۡلَ ٱلۡقُرَىٰٓ ءَامَنُواْ وَٱتَّقَوۡاْ لَفَتَحۡنَا عَلَيۡهِم بَرَكَٰتٖ مِّنَ ٱلسَّمَآءِ وَٱلۡأَرۡضِ﴾."
+          }
+        ],
+        ref: "Surah Al-Ma'idah (5:66), read with 5:68 and 7:96",
+        refAr: "سورة المائدة، الآية ٦٦، مع الآية ٦٨ وسورة الأعراف ٩٦",
+        strength: "quran"
+      },
+      {
+        n: 73,
+        ar: "لَّقَدۡ كَفَرَ ٱلَّذِينَ قَالُوٓاْ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٖۘ وَمَا مِنۡ إِلَٰهٍ إِلَّآ إِلَٰهٞ وَٰحِدٞۚ وَإِن لَّمۡ يَنتَهُواْ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُواْ مِنۡهُمۡ عَذَابٌ أَلِيمٌ",
+        why: "They have disbelieved who say Allah is the third of three. There is no god but One God. If they do not stop what they are saying, a painful punishment will touch those of them who disbelieve.\n\nThe verse states the oneness of Allah as plainly as words can: no god but One God. And the verse before it gives the answer from the Messiah's own mouth: O Children of Israel, worship Allah, my Lord and your Lord (5:72).\n\nEven in warning, the door stays open: the next verse asks, will they not turn to Allah and ask His forgiveness? Allah is Forgiving, Merciful (5:74). Two verses later the Messiah is described as a messenger who, with his mother, ate food (5:75).",
+        whyAr: "﴿لَّقَدۡ كَفَرَ ٱلَّذِينَ قَالُوٓاْ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٖۘ وَمَا مِنۡ إِلَٰهٍ إِلَّآ إِلَٰهٞ وَٰحِدٞۚ وَإِن لَّمۡ يَنتَهُواْ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُواْ مِنۡهُمۡ عَذَابٌ أَلِيمٌ﴾.\n\nفالآيةُ تقرّر وحدانيّةَ الله بأوضح عبارة: ﴿وَمَا مِنۡ إِلَٰهٍ إِلَّآ إِلَٰهٞ وَٰحِدٞۚ﴾. والآيةُ التي قبلها تأتي بالجواب على لسان المسيح نفسه: ﴿يَٰبَنِيٓ إِسۡرَٰٓءِيلَ ٱعۡبُدُواْ ٱللَّهَ رَبِّي وَرَبَّكُمۡۖ﴾.\n\nوحتى مع التحذير يبقى البابُ مفتوحًا، فالآيةُ التالية تسأل: ﴿أَفَلَا يَتُوبُونَ إِلَى ٱللَّهِ وَيَسۡتَغۡفِرُونَهُۥۚ وَٱللَّهُ غَفُورٞ رَّحِيمٞ﴾. وبعدها بآيتين يُوصف المسيحُ بأنّه رسولٌ كان يأكل الطعامَ هو وأمُّه.",
+        plain: "The verse states the oneness of Allah as plainly as words can: no god but One God. The verse before gives the answer from the Messiah's own mouth: O Children of Israel, worship Allah, my Lord and your Lord (5:72). Even in warning the door stays open: the next verse asks, will they not turn to Allah and seek His forgiveness? (5:74). Two verses later the Messiah is described as a messenger who, with his mother, ate food (5:75).",
+        plainAr: "تقرّر الآيةُ وحدانيّةَ الله بأوضح عبارة: اللهُ وحده هو المعبود بحقّ. والآيةُ التي قبلها تأتي بالجواب على لسان المسيح نفسه (المائدة ٧٢): أن يعبدوا اللهَ ربَّه وربَّهم. وحتى مع التحذير يبقى البابُ مفتوحًا، فالآيةُ التالية تسأل: ألا يرجعون إلى الله ويطلبون مغفرته؟ (المائدة ٧٤). وبعدها بآيتين يُوصف المسيحُ بأنّه رسولٌ كان يأكل الطعامَ هو وأمُّه (المائدة ٧٥).",
+        links: [
+          {
+            ref: "Surah Al-Ma'idah (5:75)",
+            ar: "مَّا ٱلۡمَسِيحُ ٱبۡنُ مَرۡيَمَ إِلَّا رَسُولٞ قَدۡ خَلَتۡ مِن قَبۡلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٞۖ كَانَا يَأۡكُلَانِ ٱلطَّعَامَۗ ٱنظُرۡ كَيۡفَ نُبَيِّنُ لَهُمُ ٱلۡأٓيَٰتِ ثُمَّ ٱنظُرۡ أَنَّىٰ يُؤۡفَكُونَ",
+            en: "The Messiah, son of Mary, was not but a messenger; [other] messengers have passed on before him. And his mother was a supporter of truth. They both used to eat food. Look how We make clear to them the signs; then look how they are deluded.",
+            how: "Two verses later: the Messiah, son of Mary, was only a messenger; he and his mother both ate food.",
+            howAr: "وبعدها بآيتين: ﴿مَّا ٱلۡمَسِيحُ ٱبۡنُ مَرۡيَمَ إِلَّا رَسُولٞ﴾، ﴿كَانَا يَأۡكُلَانِ ٱلطَّعَامَۗ﴾."
+          },
+          {
+            ref: "Surah Al-Ma'idah (5:72)",
+            ar: "لَقَدۡ كَفَرَ ٱلَّذِينَ قَالُوٓاْ إِنَّ ٱللَّهَ هُوَ ٱلۡمَسِيحُ ٱبۡنُ مَرۡيَمَۖ وَقَالَ ٱلۡمَسِيحُ يَٰبَنِيٓ إِسۡرَٰٓءِيلَ ٱعۡبُدُواْ ٱللَّهَ رَبِّي وَرَبَّكُمۡۖ إِنَّهُۥ مَن يُشۡرِكۡ بِٱللَّهِ فَقَدۡ حَرَّمَ ٱللَّهُ عَلَيۡهِ ٱلۡجَنَّةَ وَمَأۡوَىٰهُ ٱلنَّارُۖ وَمَا لِلظَّٰلِمِينَ مِنۡ أَنصَارٖ",
+            en: "They have certainly disbelieved who say, \"Allah is the Messiah, the son of Mary\" while the Messiah has said, \"O Children of Israel, worship Allah, my Lord and your Lord.\" Indeed, he who associates others with Allah - Allah has forbidden him Paradise, and his refuge is the Fire. And there are not for the wrongdoers any helpers.",
+            how: "The verse before, in the Messiah's own words: O Children of Israel, worship Allah, my Lord and your Lord.",
+            howAr: "والآيةُ التي قبلها، بكلام المسيح نفسه: ﴿يَٰبَنِيٓ إِسۡرَٰٓءِيلَ ٱعۡبُدُواْ ٱللَّهَ رَبِّي وَرَبَّكُمۡۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Ma'idah (5:73), read with 5:72, 5:74 and 5:75",
+        refAr: "سورة المائدة، الآية ٧٣، مع الآيات ٧٢ و٧٤ و٧٥",
+        strength: "quran"
       }
     ]
   },
@@ -10821,6 +10956,13 @@ const TADABBUR = {
             en: "“Seek forgiveness of your Lord; indeed He is ever Forgiving. He will send the sky upon you in showers, and increase you in wealth and children, and make for you gardens and rivers.”",
             how: "Nuh makes the same connection to his people, and puts it the other way round: not what would have been opened, but what will be — rain, wealth, children, gardens — attached to one act, seeking forgiveness.",
             howAr: "عقد نوحٌ الصلةَ نفسها مع قومه، وأخرجها في الجهة الأخرى: لا ما كان يُفتح، بل ما سيكون — مطرٌ ومالٌ وبنونٌ وجنّات — معلَّقًا بعملٍ واحد: الاستغفار."
+          },
+          {
+            ref: "Surah Al-Ma'idah (5:66)",
+            ar: "وَلَوۡ أَنَّهُمۡ أَقَامُواْ ٱلتَّوۡرَىٰةَ وَٱلۡإِنجِيلَ وَمَآ أُنزِلَ إِلَيۡهِم مِّن رَّبِّهِمۡ لَأَكَلُواْ مِن فَوۡقِهِمۡ وَمِن تَحۡتِ أَرۡجُلِهِمۚ مِّنۡهُمۡ أُمَّةٞ مُّقۡتَصِدَةٞۖ وَكَثِيرٞ مِّنۡهُمۡ سَآءَ مَا يَعۡمَلُونَ",
+            en: "And if only they upheld [the law of] the Torah, the Gospel, and what has been revealed to them from their Lord, they would have consumed [provision] from above them and from beneath their feet. Among them are a moderate community, but many of them - evil is that which they do.",
+            how: "The same law for the People of the Book: had they upheld the Torah and the Gospel, they would have eaten from above them and from beneath their feet.",
+            howAr: "والسنّةُ نفسُها في أهل الكتاب: ﴿لَأَكَلُواْ مِن فَوۡقِهِمۡ وَمِن تَحۡتِ أَرۡجُلِهِمۚ﴾."
           }
         ]
       },
@@ -12113,6 +12255,33 @@ const TADABBUR = {
         ref: "Surah Al-Anfal (8:72), read with 8:73 and 8:74",
         refAr: "سورة الأنفال، الآية ٧٢، مع الآيتين ٧٣ و٧٤",
         strength: "quran"
+      },
+      {
+        n: 73,
+        ar: "وَٱلَّذِينَ كَفَرُواْ بَعۡضُهُمۡ أَوۡلِيَآءُ بَعۡضٍۚ إِلَّا تَفۡعَلُوهُ تَكُن فِتۡنَةٞ فِي ٱلۡأَرۡضِ وَفَسَادٞ كَبِيرٞ",
+        why: "Those who disbelieve are allies of one another. If you do not do the same, there will be strife on earth and great corruption.\n\nIt comes after the verse that made the Emigrants and the Helpers allies of one another (8:72). The other side stands together; the verse warns that if the believers do not, the result is strife and wide corruption on earth.\n\nThe verse after it repeats the praise of those who emigrated and those who sheltered them: they are the believers in truth (8:74). And the surah closes by joining those who came later to them: they are of you (8:75).",
+        whyAr: "﴿وَٱلَّذِينَ كَفَرُواْ بَعۡضُهُمۡ أَوۡلِيَآءُ بَعۡضٍۚ إِلَّا تَفۡعَلُوهُ تَكُن فِتۡنَةٞ فِي ٱلۡأَرۡضِ وَفَسَادٞ كَبِيرٞ﴾.\n\nوتأتي بعد الآية التي جعلت المهاجرين والأنصار أولياءَ بعضهم لبعض. فالطرفُ الآخر متماسك، والآيةُ تحذّر: إن لم يتماسك المؤمنون كانت النتيجةُ اضطرابًا وخرابًا واسعًا.\n\nوالآيةُ التي بعدها تعيد الثناءَ على المهاجرين ومن آواهم: ﴿أُوْلَٰٓئِكَ هُمُ ٱلۡمُؤۡمِنُونَ حَقّٗاۚ﴾. وتُختم السورةُ بضمّ من جاء بعدهم إليهم: ﴿فَأُوْلَٰٓئِكَ مِنكُمۡۚ﴾.",
+        plain: "It comes after the verse that made the Emigrants and the Helpers allies of one another (8:72). The other side stands together; the verse warns that if the believers do not, the result is strife and wide corruption on earth. The verse after repeats the praise of those who emigrated and those who sheltered them: they are the believers in truth (8:74). And the surah closes by joining those who came later to them: they are of you (8:75).",
+        plainAr: "تأتي بعد الآية التي جعلت المهاجرين والأنصار أولياءَ بعضهم لبعض (الأنفال ٧٢). فالطرفُ الآخر متماسك، والآيةُ تحذّر: إن لم يتماسك المؤمنون كانت النتيجةُ اضطرابًا وخرابًا واسعًا. والآيةُ التي بعدها تعيد الثناءَ على المهاجرين ومن آواهم بأنّهم المؤمنون حقًّا (الأنفال ٧٤). وتُختم السورةُ بضمّ من جاء بعدهم إليهم (الأنفال ٧٥).",
+        links: [
+          {
+            ref: "Surah Al-Anfal (8:72)",
+            ar: "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَهَاجَرُواْ وَجَٰهَدُواْ بِأَمۡوَٰلِهِمۡ وَأَنفُسِهِمۡ فِي سَبِيلِ ٱللَّهِ وَٱلَّذِينَ ءَاوَواْ وَّنَصَرُوٓاْ أُوْلَٰٓئِكَ بَعۡضُهُمۡ أَوۡلِيَآءُ بَعۡضٖۚ وَٱلَّذِينَ ءَامَنُواْ وَلَمۡ يُهَاجِرُواْ مَا لَكُم مِّن وَلَٰيَتِهِم مِّن شَيۡءٍ حَتَّىٰ يُهَاجِرُواْۚ وَإِنِ ٱسۡتَنصَرُوكُمۡ فِي ٱلدِّينِ فَعَلَيۡكُمُ ٱلنَّصۡرُ إِلَّا عَلَىٰ قَوۡمِۭ بَيۡنَكُمۡ وَبَيۡنَهُم مِّيثَٰقٞۗ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٞ",
+            en: "Indeed, those who have believed and emigrated and fought with their wealth and lives in the cause of Allah and those who gave shelter and aided - they are allies of one another. But those who believed and did not emigrate - for you there is no guardianship of them until they emigrate. And if they seek help of you for the religion, then you must help, except against a people between yourselves and whom is a treaty. And Allah is Seeing of what you do.",
+            how: "The verse before: those who emigrated and those who sheltered and helped them are allies of one another.",
+            howAr: "والآيةُ التي قبلها: ﴿وَٱلَّذِينَ ءَاوَواْ وَّنَصَرُوٓاْ أُوْلَٰٓئِكَ بَعۡضُهُمۡ أَوۡلِيَآءُ بَعۡضٖۚ﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:75)",
+            ar: "وَٱلَّذِينَ ءَامَنُواْ مِنۢ بَعۡدُ وَهَاجَرُواْ وَجَٰهَدُواْ مَعَكُمۡ فَأُوْلَٰٓئِكَ مِنكُمۡۚ وَأُوْلُواْ ٱلۡأَرۡحَامِ بَعۡضُهُمۡ أَوۡلَىٰ بِبَعۡضٖ فِي كِتَٰبِ ٱللَّهِۚ إِنَّ ٱللَّهَ بِكُلِّ شَيۡءٍ عَلِيمُۢ",
+            en: "And those who believed after [the initial emigration] and emigrated and fought with you - they are of you. But those of [blood] relationship are more entitled [to inheritance] in the decree of Allah. Indeed, Allah is Knowing of all things.",
+            how: "The surah's last verse: those who believed later and emigrated and strove with you — they are of you.",
+            howAr: "وآخرُ آيةٍ في السورة: ﴿وَٱلَّذِينَ ءَامَنُواْ مِنۢ بَعۡدُ وَهَاجَرُواْ وَجَٰهَدُواْ مَعَكُمۡ فَأُوْلَٰٓئِكَ مِنكُمۡۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Anfal (8:73), read with 8:72, 8:74 and 8:75",
+        refAr: "سورة الأنفال، الآية ٧٣، مع الآيات ٧٢ و٧٤ و٧٥",
+        strength: "quran"
       }
     ]
   },
@@ -12158,6 +12327,13 @@ const TADABBUR = {
             en: "Would you not fight a people who broke their oaths and determined to expel the Messenger, and they had begun [the attack upon] you the first time? Do you fear them? But Allah has more right that you should fear Him, if you are [truly] believers.",
             how: "The surah names who they were: people who broke their oaths, resolved to expel the Messenger, and began the fighting against you.",
             howAr: "والسورةُ تسمّي من هم: ﴿قَوۡمٗا نَّكَثُوٓاْ أَيۡمَٰنَهُمۡ وَهَمُّواْ بِإِخۡرَاجِ ٱلرَّسُولِ وَهُم بَدَءُوكُمۡ أَوَّلَ مَرَّةٍۚ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:11)",
+            ar: "فَإِن تَابُواْ وَأَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ فَإِخۡوَٰنُكُمۡ فِي ٱلدِّينِۗ وَنُفَصِّلُ ٱلۡأٓيَٰتِ لِقَوۡمٖ يَعۡلَمُونَ",
+            en: "But if they repent, establish prayer, and give zakah, then they are your brothers in religion; and We detail the verses for a people who know.",
+            how: "The same three things, and more: if they repent, pray and give the zakah, they are your brothers in religion.",
+            howAr: "والأمورُ الثلاثة نفسُها، وأكثر: ﴿فَإِخۡوَٰنُكُمۡ فِي ٱلدِّينِۗ﴾."
           }
         ]
       },
@@ -13100,6 +13276,33 @@ const TADABBUR = {
         ],
         ref: "Surah At-Tawbah (9:37), read with 9:36; Sahih al-Bukhari 4662 (Abu Bakrah)",
         refAr: "سورة التوبة، الآية ٣٧، مع الآية ٣٦؛ صحيح البخاري ٤٦٦٢ عن أبي بكرة",
+        strength: "quran"
+      },
+      {
+        n: 11,
+        ar: "فَإِن تَابُواْ وَأَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ فَإِخۡوَٰنُكُمۡ فِي ٱلدِّينِۗ وَنُفَصِّلُ ٱلۡأٓيَٰتِ لِقَوۡمٖ يَعۡلَمُونَ",
+        why: "But if they repent, establish the prayer and give the zakah, then they are your brothers in religion. We make the verses clear for people who know.\n\nIn the middle of a surah about broken treaties, the verse leaves the door open to the very enemy: whoever turns back is not merely spared, but becomes a brother.\n\nSix verses earlier the same three things are named, with the command: then let them go their way; Allah is Forgiving, Merciful (9:5). And the next verse says who is fought: those who break their oaths and attack the religion (9:12).",
+        whyAr: "﴿فَإِن تَابُواْ وَأَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ فَإِخۡوَٰنُكُمۡ فِي ٱلدِّينِۗ وَنُفَصِّلُ ٱلۡأٓيَٰتِ لِقَوۡمٖ يَعۡلَمُونَ﴾.\n\nففي وسط سورةٍ عن العهود المنقوضة تترك الآيةُ البابَ مفتوحًا للعدوّ نفسه: من رجع لا يُترك فقط، بل يصير أخًا.\n\nوقبلها بستّ آيات تُذكر الأمورُ الثلاثة نفسُها، مع الأمر: ﴿فَخَلُّواْ سَبِيلَهُمۡۚ إِنَّ ٱللَّهَ غَفُورٞ رَّحِيمٞ﴾. والآيةُ التالية تذكر من يُقاتَل: من نقض عهدَه وهاجم الدين.",
+        plain: "In the middle of a surah about broken treaties, the verse leaves the door open to the very enemy: whoever turns back is not merely spared, but becomes a brother. Six verses earlier the same three things are named, with the command to let them go their way, for Allah is Forgiving, Merciful (9:5). And the next verse says who is fought: those who break their oaths and attack the religion (9:12).",
+        plainAr: "في وسط سورةٍ عن العهود المنقوضة تترك الآيةُ البابَ مفتوحًا للعدوّ نفسه: من رجع لا يُترك فقط، بل يصير أخًا. وقبلها بستّ آيات تُذكر الأمورُ الثلاثة نفسُها، مع الأمر بتركهم وشأنهم، فاللهُ غفورٌ رحيم (التوبة ٥). والآيةُ التالية تذكر من يُقاتَل: من نقض عهدَه وهاجم الدين (التوبة ١٢).",
+        links: [
+          {
+            ref: "Surah At-Tawbah (9:12)",
+            ar: "وَإِن نَّكَثُوٓاْ أَيۡمَٰنَهُم مِّنۢ بَعۡدِ عَهۡدِهِمۡ وَطَعَنُواْ فِي دِينِكُمۡ فَقَٰتِلُوٓاْ أَئِمَّةَ ٱلۡكُفۡرِ إِنَّهُمۡ لَآ أَيۡمَٰنَ لَهُمۡ لَعَلَّهُمۡ يَنتَهُونَ",
+            en: "And if they break their oaths after their treaty and defame your religion, then fight the leaders of disbelief, for indeed, there are no oaths [sacred] to them; [fight them that] they might cease.",
+            how: "The next verse: if they break their oaths after their treaty and attack your religion, fight the leaders of disbelief.",
+            howAr: "والآيةُ التالية: ﴿وَإِن نَّكَثُوٓاْ أَيۡمَٰنَهُم مِّنۢ بَعۡدِ عَهۡدِهِمۡ وَطَعَنُواْ فِي دِينِكُمۡ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:5)",
+            ar: "فَإِذَا ٱنسَلَخَ ٱلۡأَشۡهُرُ ٱلۡحُرُمُ فَٱقۡتُلُواْ ٱلۡمُشۡرِكِينَ حَيۡثُ وَجَدتُّمُوهُمۡ وَخُذُوهُمۡ وَٱحۡصُرُوهُمۡ وَٱقۡعُدُواْ لَهُمۡ كُلَّ مَرۡصَدٖۚ فَإِن تَابُواْ وَأَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ فَخَلُّواْ سَبِيلَهُمۡۚ إِنَّ ٱللَّهَ غَفُورٞ رَّحِيمٞ",
+            en: "And when the sacred months have passed, then kill the polytheists wherever you find them and capture them and besiege them and sit in wait for them at every place of ambush. But if they should repent, establish prayer, and give zakah, let them [go] on their way. Indeed, Allah is Forgiving and Merciful.",
+            how: "The same three things six verses earlier: if they repent, establish the prayer and give the zakah, let them go their way.",
+            howAr: "والأمورُ الثلاثة نفسُها قبلها بستّ آيات: ﴿فَإِن تَابُواْ وَأَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ فَخَلُّواْ سَبِيلَهُمۡۚ﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:11), read with 9:5 and 9:12",
+        refAr: "سورة التوبة، الآية ١١، مع الآيتين ٥ و١٢",
         strength: "quran"
       }
     ]
@@ -22338,6 +22541,33 @@ const TADABBUR = {
         ],
         ref: "Surah An-Nahl (16:77), read with 16:78 and 54:50; Sahih al-Bukhari 6504 (Anas)",
         refAr: "سورة النحل، الآية ٧٧، مع الآية ٧٨ وسورة القمر ٥٠؛ صحيح البخاري ٦٥٠٤ عن أنس",
+        strength: "quran"
+      },
+      {
+        n: 78,
+        ar: "وَٱللَّهُ أَخۡرَجَكُم مِّنۢ بُطُونِ أُمَّهَٰتِكُمۡ لَا تَعۡلَمُونَ شَيۡـٔٗا وَجَعَلَ لَكُمُ ٱلسَّمۡعَ وَٱلۡأَبۡصَٰرَ وَٱلۡأَفۡـِٔدَةَ لَعَلَّكُمۡ تَشۡكُرُونَ",
+        why: "Allah brought you out of your mothers' wombs knowing nothing, and gave you hearing, sight and hearts, so that you may be grateful.\n\nEvery person begins at zero: no knowledge at all. Then the tools of knowing are given — hearing first, then sight, then the heart that understands. Everything you have learned since came through gifts you did not make.\n\nThe verse names the right answer to such a gift: gratitude. Al-Mulk names the usual answer: He made for you hearing, sight and hearts — little are you grateful (67:23). The verse before speaks of the Hour, nearer than the blink of an eye (16:77).",
+        whyAr: "﴿وَٱللَّهُ أَخۡرَجَكُم مِّنۢ بُطُونِ أُمَّهَٰتِكُمۡ لَا تَعۡلَمُونَ شَيۡـٔٗا وَجَعَلَ لَكُمُ ٱلسَّمۡعَ وَٱلۡأَبۡصَٰرَ وَٱلۡأَفۡـِٔدَةَ لَعَلَّكُمۡ تَشۡكُرُونَ﴾.\n\nفكلُّ إنسانٍ يبدأ من الصفر: لا علمَ عنده أبدًا. ثم تُعطى له أدواتُ المعرفة، السمعُ أوّلًا، ثم البصر، ثم القلبُ الذي يفهم. وكلُّ ما تعلّمته بعد ذلك جاءك عن طريق عطايا لم تصنعها.\n\nوالآيةُ تذكر الجوابَ الصحيح لهذه العطيّة: الشكر. وسورةُ الملك تذكر الجوابَ المعتاد: ﴿قَلِيلٗا مَّا تَشۡكُرُونَ﴾. والآيةُ التي قبلها تتكلّم عن الساعة، أقربَ من طرفة عين.",
+        plain: "Every person begins at zero, with no knowledge at all; then the tools of knowing are given — hearing, then sight, then the heart that understands. Everything learned since came through gifts you did not make. The verse names the right answer to such a gift: gratitude. Al-Mulk names the usual answer: little are you grateful (67:23). The verse before speaks of the Hour, nearer than the blink of an eye (16:77).",
+        plainAr: "كلُّ إنسانٍ يبدأ من الصفر، لا علمَ عنده أبدًا، ثم تُعطى له أدواتُ المعرفة: السمعُ، ثم البصر، ثم القلبُ الذي يفهم. وكلُّ ما تعلّمه بعد ذلك جاءه عن طريق عطايا لم يصنعها. والآيةُ تذكر الجوابَ الصحيح لهذه العطيّة: الشكر. وسورةُ الملك تذكر الجوابَ المعتاد (الملك ٢٣): شكرُ الناس قليل. والآيةُ التي قبلها تتكلّم عن الساعة، أقربَ من طرفة عين (النحل ٧٧).",
+        links: [
+          {
+            ref: "Surah An-Nahl (16:77)",
+            ar: "وَلِلَّهِ غَيۡبُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَمَآ أَمۡرُ ٱلسَّاعَةِ إِلَّا كَلَمۡحِ ٱلۡبَصَرِ أَوۡ هُوَ أَقۡرَبُۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ",
+            en: "And to Allah belongs the unseen [aspects] of the heavens and the earth. And the command for the Hour is not but as a glance of the eye or even nearer. Indeed, Allah is over all things competent.",
+            how: "The verse before: the coming of the Hour is only like the blink of an eye, or nearer.",
+            howAr: "والآيةُ التي قبلها: ﴿وَمَآ أَمۡرُ ٱلسَّاعَةِ إِلَّا كَلَمۡحِ ٱلۡبَصَرِ أَوۡ هُوَ أَقۡرَبُۚ﴾."
+          },
+          {
+            ref: "Surah Al-Mulk (67:23)",
+            ar: "قُلۡ هُوَ ٱلَّذِيٓ أَنشَأَكُمۡ وَجَعَلَ لَكُمُ ٱلسَّمۡعَ وَٱلۡأَبۡصَٰرَ وَٱلۡأَفۡـِٔدَةَۚ قَلِيلٗا مَّا تَشۡكُرُونَ",
+            en: "Say, \"It is He who has produced you and made for you hearing and vision and hearts; little are you grateful.\"",
+            how: "Al-Mulk on the same gifts: He made for you hearing, sight and hearts — little are you grateful.",
+            howAr: "وسورةُ الملك في العطايا نفسها: ﴿وَجَعَلَ لَكُمُ ٱلسَّمۡعَ وَٱلۡأَبۡصَٰرَ وَٱلۡأَفۡـِٔدَةَۚ قَلِيلٗا مَّا تَشۡكُرُونَ﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:78), read with 16:77 and 67:23",
+        refAr: "سورة النحل، الآية ٧٨، مع الآية ٧٧ وسورة الملك ٢٣",
         strength: "quran"
       }
     ]
