@@ -123,12 +123,21 @@
     box.hidden = true;
     document.body.classList.remove("search-open");
   }
+  /* A QUESTION OR A NAME? A sentence or a question ("I feel anxious", "is
+     interest haram", «كيف أصلي») is asked on the Guidance page, which reads
+     the whole sentence and answers from the site; one or two words ("Yusuf",
+     "zakat") go to the site search. One rule for the home box (js/home.js)
+     and this one, so a question gets the same answer from any page. */
+  var ASK_CUE = /[?؟]|\b(i|i'm|im|my|me|we|our|should|can|could|is it|allowed|haram|halal|ruling|feel|how|what|why|when|do i|does)\b|(^|\s)(أشعر|اشعر|حكم|يجوز|حرام|حلال|هل|كيف|ماذا|لماذا|متى|عندي|أنا|انا|أمي|امي|أبي|ابي|زوجي|زوجتي|ابني|بنتي|أريد|اريد|خايف|زعلان)(\s|$)/i;
+  window.iitwAskTarget = function (q) {
+    var words = String(q || "").trim().split(/\s+/).filter(Boolean);
+    return (words.length >= 3 || ASK_CUE.test(q)) ? "guidance.html?q=" : "search.html?q=";
+  };
   function go() {
     var i = document.getElementById("siteSearchInput");
     var q = i ? i.value.trim() : "";
     if (q.length < 2) return;
-    /* search.html does the work; it has the data and the matching rules. */
-    location.href = "search.html?q=" + encodeURIComponent(q);
+    location.href = window.iitwAskTarget(q) + encodeURIComponent(q);
   }
 
   function buildSearch(bar) {
@@ -161,8 +170,8 @@
       '<button type="button" id="siteSearchGo" class="qsearch-btn">' +
       '<span class="en-only">Search</span><span class="ar-only" dir="rtl">ابحث</span></button>' +
       '</div>' +
-      '<p class="site-search-hint"><span class="en-only">People, stories, hadith, the Sunnah, adhkar and the surahs — in Arabic or English.</span>' +
-      '<span class="ar-only" dir="rtl">الأشخاص والقصص والأحاديث والسنن والأذكار والسور — بالعربية أو الإنجليزية.</span></p>' +
+      '<p class="site-search-hint"><span class="en-only">People, stories, hadith, the Sunnah, adhkar and the surahs — or a question about your life. In Arabic or English.</span>' +
+      '<span class="ar-only" dir="rtl">الأشخاص والقصص والأحاديث والسنن والأذكار والسور — أو سؤالٌ عن حياتك. بالعربية أو الإنجليزية.</span></p>' +
       '</div>';
     document.body.appendChild(ov);
     ov.addEventListener("click", function (e) { if (e.target === ov) closeSearch(); });

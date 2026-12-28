@@ -9,7 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612281236" />
+  <link rel="stylesheet" href="css/style.css?v=202612281253" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="canonical" href="https://livebythequran.com/guidance.html" />
   <!-- Social sharing. Title and description are taken from this
@@ -156,11 +156,17 @@
   <section>
     <div class="container">
       <div class="situation-box">
-        <h2><span class="en-only">🤲 Ask About Your Situation</span><span class="ar-only" dir="rtl">اسأل عن حالتك</span></h2>
+        <h2><span class="en-only">💬 Ask the site — about your situation, or any question</span><span class="ar-only" dir="rtl">💬 اسأل الموقع — عن حالتك أو عن أيّ سؤال</span></h2>
         <p class="sit-sub">
           <span class="en-only">Describe what you are going through, in Arabic or English, and we will show you the Quranic themes and Prophets' stories that relate to it — each with its full reference so you can read it in context.</span>
           <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">اكتب ما تمر به بالعربية أو الإنجليزية، وسنعرض لك المعاني القرآنية وقصص الأنبياء المتعلقة بحالتك، مع المرجع كاملاً لتقرأه في سياقه.</span>
         </p>
+
+        <!-- WHAT THE ASSISTANT PROMISES (28 Dec 2026). The owner asked for an
+             assistant that keeps people here instead of sending them to a
+             chatbot; it answers from this site only, which is exactly what
+             findGuidance does, so it says so before the first question. -->
+        <p class="gd-promise"><span class="en-only">✅ It answers only from this site — the Quran, authentic hadith and our explanations — with the source under every text. When it has no answer it says so, and you can send us your question.</span><span class="ar-only" dir="rtl">✅ يجيبك من هذا الموقع وحده — القرآن والأحاديث الصحيحة وشروحنا — وتحت كلّ نصٍّ مصدره. وإذا لم يجد جوابًا قال لك ذلك، ويمكنك أن ترسل إلينا سؤالك.</span></p>
 
         <div class="sit-input-wrap">
           <textarea id="situationInput" dir="auto" rows="3"
@@ -187,6 +193,12 @@
              is why it is its own element and not part of any of them. -->
         <div id="gdSpellNote" class="gd-spell-note" hidden></div>
         <div id="guidanceResults"></div>
+        <!-- The questions asked earlier in this visit, each folded under its
+             own words, newest first (iitwGdKeep). Nothing leaves the page. -->
+        <div id="gdHistory" class="gd-history" hidden>
+          <h3><span class="en-only">Your earlier questions in this visit</span><span class="ar-only" dir="rtl">أسئلتك السابقة في هذه الزيارة</span></h3>
+          <div id="gdHistoryList"></div>
+        </div>
       </div>
     </div>
   </section>
@@ -486,69 +498,69 @@
     </div>
   </footer>
 
-  <script src="js/data.js?v=202612281236"></script>
+  <script src="js/data.js?v=202612281253"></script>
   <!-- The verses behind "A path of good" / "A warning to reflect on", in the
        Mushaf's own text (cut from js/quran-text.js). -->
-  <script src="js/theme-verses.js?v=202612281236"></script>
+  <script src="js/theme-verses.js?v=202612281253"></script>
   <!-- The Sunnah belongs in guidance too: someone describing a situation needs
        the Quran, the hadith AND what the Prophet ﷺ actually did about it. -->
-  <script src="js/sunnah.js?v=202612281236"></script>
+  <script src="js/sunnah.js?v=202612281253"></script>
   <!-- The adhkar of the day: morning and evening, sleeping and waking,
        after the prayer, tasbih, and distress. -->
-  <script src="js/adhkar.js?v=202612281236"></script>
+  <script src="js/adhkar.js?v=202612281253"></script>
   <!-- The scholars' explanations. Guidance has to explain a situation, not
        only quote a text at it — "what counts as hijab" is answered here, not
        by a hadith of warning. Loaded before the page script uses it. -->
-  <script src="js/scholars.js?v=202612281236"></script>
+  <script src="js/scholars.js?v=202612281253"></script>
   <!-- Who wrote what, and which book to open. -->
-  <script src="js/scholars-books.js?v=202612281236"></script>
+  <script src="js/scholars-books.js?v=202612281253"></script>
   <!-- Why the ummah is in the state it is in, and the way back — from the
        Quran, from graded narrations, and from what the scholars said.
        Linked to from the end of the Golden Age page. -->
-  <script src="js/revival.js?v=202612281236"></script>
+  <script src="js/revival.js?v=202612281253"></script>
   <!-- Adding to the religion. Every hadith number in it was checked against
        the text of al-Bukhari first; anything from Muslim is cited by book
        and never by a number. Both scholarly positions on the Mawlid are in
        the file, with names, and so is what is NOT meant by the word. -->
-  <script src="js/bidah.js?v=202612281236"></script>
+  <script src="js/bidah.js?v=202612281253"></script>
   <!-- The five pillars, the six of faith, and the zakat arithmetic. The
        most basic thing this site can carry, and it was missing until now. -->
-  <script src="js/cards.js?v=202612281236"></script>
-  <script src="js/pillars.js?v=202612281236"></script>
-  <script src="js/basics.js?v=202612281236"></script>
-  <script src="js/morals.js?v=202612281236"></script>
-  <script src="js/marriage.js?v=202612281236"></script>
-  <script src="js/standard.js?v=202612281236"></script>
-  <script src="js/hearts.js?v=202612281236"></script>
-  <script src="js/inheritance.js?v=202612281236"></script>
-  <script src="js/sins.js?v=202612281236"></script>
-  <script src="js/prayer.js?v=202612281236"></script>
-  <script src="js/grave.js?v=202612281236"></script>
-  <script src="js/who.js?v=202612281236"></script>
-  <script src="js/destination.js?v=202612281236"></script>
+  <script src="js/cards.js?v=202612281253"></script>
+  <script src="js/pillars.js?v=202612281253"></script>
+  <script src="js/basics.js?v=202612281253"></script>
+  <script src="js/morals.js?v=202612281253"></script>
+  <script src="js/marriage.js?v=202612281253"></script>
+  <script src="js/standard.js?v=202612281253"></script>
+  <script src="js/hearts.js?v=202612281253"></script>
+  <script src="js/inheritance.js?v=202612281253"></script>
+  <script src="js/sins.js?v=202612281253"></script>
+  <script src="js/prayer.js?v=202612281253"></script>
+  <script src="js/grave.js?v=202612281253"></script>
+  <script src="js/who.js?v=202612281253"></script>
+  <script src="js/destination.js?v=202612281253"></script>
   <!-- The verses and words that get quoted at Muslims — the fighting verses,
        jihad, compulsion, the hijab, women, and the Khawarij. Every Quranic
        quotation in it was copied out of js/quran-text.js and every hadith
        number was checked against the collection. It labels the famous
        "greater jihad" narration as WEAK, which is the standard this site
        holds itself to even when the weak one would be more useful. -->
-  <script src="js/misunderstood.js?v=202612281236"></script>
-  <script src="js/endmap.js?v=202612281236"></script>
+  <script src="js/misunderstood.js?v=202612281253"></script>
+  <script src="js/endmap.js?v=202612281253"></script>
   <!-- Rendered on judgement.html#treasure; loaded here only so the search
        below can find it and send the reader there (TREASURE.searchPage). -->
-  <script src="js/treasure.js?v=202612281236"></script>
+  <script src="js/treasure.js?v=202612281253"></script>
   <!-- Plain-language explanations of the technical words the scholars use.
        Loaded before the page script, which calls iitwFindTerms while
        building every ruling card. -->
-  <script src="js/terms.js?v=202612281236"></script>
+  <script src="js/terms.js?v=202612281253"></script>
   <!-- Labelled diagrams for the rulings that are hard to hold in words.
        Drawn as inline SVG rather than fetched from the web: no copyright
        risk, nothing to go dead, no photograph of a real person, and a
        diagram shows the RULE where a photo would show only one outfit. -->
-  <script src="js/figures.js?v=202612281236"></script>
+  <script src="js/figures.js?v=202612281253"></script>
   <!-- The moment of meeting Allah, from js/signs.js. Same file the
        Judgement page uses, so the two can never drift apart. -->
-  <script src="js/signs.js?v=202612281236"></script>
+  <script src="js/signs.js?v=202612281253"></script>
   <script>
     /* ---------- Render the two theme columns (English + Arabic) ---------- */
     function themeCardHtml(t, isWarning) {
@@ -4168,8 +4180,15 @@
 
     function clearGuidance() {
       document.getElementById("situationInput").value = "";
-      document.getElementById("guidanceResults").innerHTML = "";
+      const out = document.getElementById("guidanceResults");
+      out.innerHTML = "";
+      delete out.dataset.q;
       document.getElementById("micStatus").textContent = "";
+      /* Clear means the whole conversation, the earlier questions too. */
+      const list = document.getElementById("gdHistoryList");
+      if (list) list.innerHTML = "";
+      const wrap = document.getElementById("gdHistory");
+      if (wrap) wrap.hidden = true;
     }
 
     /* ---------- Microphone input (speak instead of typing) ---------- */
@@ -4262,6 +4281,46 @@
       e.preventDefault();
       findGuidance();
     });
+
+    /* ---------- THE PAGE AS A CONVERSATION (28 Dec 2026) ----------
+       Each new question folds the answer before it, under that question's
+       own words, into "Your earlier questions" below — newest first, the
+       last six kept — so the page reads like a conversation and an earlier
+       answer is one tap away. The folded copy loses its element ids, so
+       nothing that writes into the live answer can write into an old one.
+       Wrapped around findGuidance rather than written into it: it has a
+       dozen ways to answer and every one of them returns early. */
+    function iitwGdKeep(q, out) {
+      const list = document.getElementById("gdHistoryList");
+      const wrap = document.getElementById("gdHistory");
+      if (!list || !wrap || !out.firstChild) return;
+      const turn = document.createElement("details");
+      turn.className = "gd-turn";
+      const sum = document.createElement("summary");
+      sum.textContent = q;
+      sum.setAttribute("dir", "auto");
+      const body = document.createElement("div");
+      body.className = "gd-turn-body";
+      while (out.firstChild) body.appendChild(out.firstChild);
+      body.querySelectorAll("[id]").forEach(e => e.removeAttribute("id"));
+      turn.appendChild(sum);
+      turn.appendChild(body);
+      list.insertBefore(turn, list.firstChild);
+      while (list.children.length > 6) list.removeChild(list.lastChild);
+      wrap.hidden = false;
+    }
+    (function () {
+      const core = findGuidance;
+      findGuidance = function () {
+        const box = document.getElementById("situationInput");
+        const out = document.getElementById("guidanceResults");
+        const q = box ? box.value.trim() : "";
+        if (out && out.dataset.q && out.dataset.q !== q && q.length >= 3) iitwGdKeep(out.dataset.q, out);
+        const r = core.apply(this, arguments);
+        if (out && q.length >= 3) out.dataset.q = q;
+        return r;
+      };
+    })();
 
     /* guidance.html?q=… — a question typed somewhere else (the search page,
        the home page) is asked here as if it had been typed in this box, and
@@ -5566,12 +5625,12 @@
     });
   </script>
 
-  <script src="js/wordlens.js?v=202612281236"></script>
+  <script src="js/wordlens.js?v=202612281253"></script>
 
-  <script src="js/resume.js?v=202612281236"></script>
-  <script src="js/main.js?v=202612281236"></script>
-  <script src="js/reading.js?v=202612281236"></script>
-  <script src="js/nav.js?v=202612281236"></script>
-  <script src="js/i18n.js?v=202612281236"></script>
+  <script src="js/resume.js?v=202612281253"></script>
+  <script src="js/main.js?v=202612281253"></script>
+  <script src="js/reading.js?v=202612281253"></script>
+  <script src="js/nav.js?v=202612281253"></script>
+  <script src="js/i18n.js?v=202612281253"></script>
 </body>
 </html>

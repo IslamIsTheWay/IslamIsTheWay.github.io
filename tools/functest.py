@@ -1844,6 +1844,41 @@ def search_by_voice(ctx):
     return pg
 
 
+@scenario
+def guidance_is_a_conversation(ctx):
+    """"Ask the site" (28 Dec 2026): each new question on the Guidance page
+    folds the answer before it under that question's words; the same
+    question twice is not kept twice; Clear empties the conversation; and a
+    question typed into the header search on any page is asked there."""
+    pg = open_page(ctx, "guidance.html")
+    check("only from this site" in pg.inner_text(".gd-promise"), "the Guidance page does not say it answers from the site only")
+    pg.fill("#situationInput", "I feel anxious")
+    pg.evaluate("findGuidance()")
+    pg.wait_for_timeout(600)
+    pg.fill("#situationInput", "is interest haram")
+    pg.evaluate("findGuidance()")
+    pg.wait_for_timeout(600)
+    turns = pg.evaluate("[...document.querySelectorAll('#gdHistoryList .gd-turn > summary')].map(s => s.textContent)")
+    check(turns == ["I feel anxious"], "the earlier question was not kept under its words: %r" % (turns,))
+    check("interest" in pg.inner_text("#guidanceResults").lower(), "the live answer is not about interest")
+    check(pg.evaluate("document.querySelectorAll('#gdHistoryList [id]').length") == 0, "a folded answer kept element ids")
+    pg.evaluate("findGuidance()")
+    pg.wait_for_timeout(400)
+    check(pg.evaluate("document.querySelectorAll('#gdHistoryList .gd-turn').length") == 1, "asking the same question again folded it twice")
+    pg.evaluate("clearGuidance()")
+    check(pg.evaluate("document.getElementById('gdHistory').hidden"), "Clear left the earlier questions on the page")
+    pg.close()
+
+    pg = open_page(ctx, "index.html")
+    pg.click("#siteSearchBtn")
+    pg.wait_for_timeout(250)
+    pg.keyboard.type("how do I pray")
+    with pg.expect_navigation(timeout=15000):
+        pg.keyboard.press("Enter")
+    check("guidance.html?q=" in pg.url, "a question in the header search did not go to the Guidance page: " + pg.url)
+    return pg
+
+
 def main():
     want = [a for a in sys.argv[1:] if not a.startswith("--")]
     passed, failed = [], []

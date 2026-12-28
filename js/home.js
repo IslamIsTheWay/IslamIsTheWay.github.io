@@ -4,11 +4,11 @@
    ("Yusuf", "zakat") go to the site search, which finds people, stories,
    hadith and the Sunnah. Each page offers the other when it has nothing. */
 (function () {
-  var CUE = /[?؟]|\b(i|i'm|im|my|me|we|our|should|can|could|is it|allowed|haram|halal|ruling|feel|how|what|why|when|do i|does)\b|(^|\s)(أشعر|اشعر|حكم|يجوز|حرام|حلال|هل|كيف|ماذا|لماذا|متى|عندي|أنا|انا|أمي|امي|أبي|ابي|زوجي|زوجتي|ابني|بنتي|أريد|اريد|خايف|زعلان)(\s|$)/i;
+  /* The rule that tells a question from a name lives in js/nav.js
+     (iitwAskTarget), so the header search on every page routes the same way. */
   function isAr() { return document.documentElement.classList.contains("lang-ar"); }
   function target(q) {
-    var words = q.trim().split(/\s+/).filter(Boolean);
-    return (words.length >= 3 || CUE.test(q)) ? "guidance.html?q=" : "search.html?q=";
+    return window.iitwAskTarget ? window.iitwAskTarget(q) : "search.html?q=";
   }
   var form = document.getElementById("askBox");
   var input = document.getElementById("askInput");
