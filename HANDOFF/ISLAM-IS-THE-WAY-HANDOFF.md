@@ -8618,6 +8618,12 @@ the home count 578 → 666, runs counted in full):**
 76. 40:11, 82:13 (pointed at) and 40:9, 40:10, 40:12, 82:7, 82:8, 82:14
     (Monday fill 28 December 2026, night; Ibn Kathir pairing 40:11 with
     2:28. Return links added in 40:8, 82:6, 95:4). Home 1186.
+77. 39:45, 64:3 (pointed at) and 39:46, 64:4, 64:15, 64:17, 40:16, 40:17
+    (Monday fill 28-29 December 2026, night; Muslim 770 (edition 1811,
+    A'ishah: the night-prayer opening du'a, quoted in «» via hexact
+    because its words repeat 39:46), al-Bukhari 4812 (Abu Hurairah: 'I am
+    the King, where are the kings of the earth?'). Return links added in
+    63:9, 64:16, 67:14, 39:67, 1:4). Home 1194.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

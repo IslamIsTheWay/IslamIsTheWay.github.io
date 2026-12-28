@@ -392,6 +392,13 @@ const TADABBUR = {
             en: "It is the Day when a soul will not possess for another soul [power to do] a thing; and the command, that Day, is [entirely] with Allah.",
             how: "Al-Fatihah calls Him the Master of the Day of Judgment. Al-Infitar says what that mastery means: a day when no soul can do anything for another, and the command that day is Allah's alone.",
             howAr: "الفاتحةُ تصفه بأنه مالكُ يوم الدين، والانفطارُ تُبيّن معنى هذا الملك: ﴿يَوۡمَ لَا تَمۡلِكُ نَفۡسٞ لِّنَفۡسٖ شَيۡـٔٗاۖ وَٱلۡأَمۡرُ يَوۡمَئِذٖ لِّلَّهِ﴾."
+          },
+          {
+            ref: "Surah Ghafir (40:17)",
+            ar: "ٱلۡيَوۡمَ تُجۡزَىٰ كُلُّ نَفۡسِۭ بِمَا كَسَبَتۡۚ لَا ظُلۡمَ ٱلۡيَوۡمَۚ إِنَّ ٱللَّهَ سَرِيعُ ٱلۡحِسَابِ",
+            en: "This Day every soul will be recompensed for what it earned. No injustice today! Indeed, Allah is swift in account.",
+            how: "The Day in Ghafir: today every soul is repaid for what it earned; no injustice today.",
+            howAr: "واليومُ في سورة غافر: ﴿ٱلۡيَوۡمَ تُجۡزَىٰ كُلُّ نَفۡسِۭ بِمَا كَسَبَتۡۚ لَا ظُلۡمَ ٱلۡيَوۡمَۚ﴾."
           }
         ]
       },
@@ -18237,6 +18244,13 @@ const TADABBUR = {
             en: "[Are] men whom neither commerce nor sale distracts from the remembrance of Allah and performance of prayer and giving of zakah. They fear a Day in which the hearts and eyes will [fearfully] turn about -",
             how: "Al-Munafiqun warns against being distracted; An-Nur describes men who are not: neither trade nor sale distracts them from the remembrance of Allah.",
             howAr: "المنافقونَ تحذّر من الإلهاء، والنورُ تصف رجالًا لا يُلهَون: ﴿رِجَالٞ لَّا تُلۡهِيهِمۡ تِجَٰرَةٞ وَلَا بَيۡعٌ عَن ذِكۡرِ ٱللَّهِ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:15)",
+            ar: "إِنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞۚ وَٱللَّهُ عِندَهُۥٓ أَجۡرٌ عَظِيمٞ",
+            en: "Your wealth and your children are but a trial, and Allah has with Him a great reward.",
+            how: "The same warning in At-Taghabun: your wealth and your children are only a trial.",
+            howAr: "والتحذيرُ نفسُه في سورة التغابن: ﴿إِنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞۚ وَٱللَّهُ عِندَهُۥٓ أَجۡرٌ عَظِيمٞ﴾."
           }
         ],
         ref: "Surah Al-Munafiqun (63:9), read with 63:10",
@@ -18389,6 +18403,20 @@ const TADABBUR = {
             en: "O you who have believed, fear Allah as He should be feared and do not die except as Muslims [in submission to Him].",
             how: "At-Taghabun gives the measure — as far as you are able; Al 'Imran gives the aim: fear Allah as He should be feared, and do not die except as Muslims.",
             howAr: "التغابنُ تذكر المقياس — بقدر الاستطاعة — وآلُ عمران تذكر الغاية: ﴿ٱتَّقُواْ ٱللَّهَ حَقَّ تُقَاتِهِۦ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسۡلِمُونَ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:15)",
+            ar: "إِنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞۚ وَٱللَّهُ عِندَهُۥٓ أَجۡرٌ عَظِيمٞ",
+            en: "Your wealth and your children are but a trial, and Allah has with Him a great reward.",
+            how: "The verse before: your wealth and your children are only a trial.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞۚ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:17)",
+            ar: "إِن تُقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعِفۡهُ لَكُمۡ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ شَكُورٌ حَلِيمٌ",
+            en: "If you loan Allah a goodly loan, He will multiply it for you and forgive you. And Allah is Most Appreciative and Forbearing.",
+            how: "The verse after: if you lend Allah a goodly loan, He will multiply it for you.",
+            howAr: "والآيةُ التي بعدها: ﴿إِن تُقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعِفۡهُ لَكُمۡ﴾."
           }
         ],
         plain: "In plain words: you are asked for what you can manage. And the thing named as standing between you and success is your own grudging — described as something you are protected from, not something you beat.",
@@ -18413,6 +18441,121 @@ const TADABBUR = {
         ref: "Surah At-Taghabun (64:14); Ibn Abbas on its occasion: at-Tirmidhi 3317 — outside the two Sahihs, graded Strong by al-Albani",
         refAr: "سورة التغابن، الآية ١٤؛ وقولُ ابن عبّاس في سبب نزولها: الترمذي ٣٣١٧ — خارج الصحيحين، حسّنه الألباني",
         strength: "hadith"
+      },
+      {
+        n: 3,
+        ar: "خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِٱلۡحَقِّ وَصَوَّرَكُمۡ فَأَحۡسَنَ صُوَرَكُمۡۖ وَإِلَيۡهِ ٱلۡمَصِيرُ",
+        why: "He created the heavens and the earth in truth, and shaped you, and made your shapes beautiful; and to Him is the return.\n\nThree facts in one line: creation was made with purpose, your form was made beautiful, and everything goes back to Him.\n\nAl-Infitar says the same of the human form: in whatever form He willed, He put you together (82:8). And the next verse adds that He knows what is in the heavens and the earth, and what you hide and show (64:4).",
+        whyAr: "﴿خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِٱلۡحَقِّ وَصَوَّرَكُمۡ فَأَحۡسَنَ صُوَرَكُمۡۖ وَإِلَيۡهِ ٱلۡمَصِيرُ﴾.\n\nثلاثُ حقائق في سطرٍ واحد: الخلقُ قائمٌ على غاية، وصورتُك جُعلت جميلة، وكلُّ شيءٍ يعود إليه.\n\nوسورةُ الانفطار تقول ذلك عن صورة الإنسان: ﴿فِيٓ أَيِّ صُورَةٖ مَّا شَآءَ رَكَّبَكَ﴾. والآيةُ التالية تضيف أنّ علمه يحيط بالكون كلّه، وبالسرّ والعلن (التغابن ٤).",
+        plain: "Three facts in one line: creation was made with purpose, your form was made beautiful, and everything goes back to Him. Al-Infitar says the same of the human form: in whatever form He willed, He put you together (82:8). And the next verse adds that He knows what is in the heavens and the earth, and what you hide and show (64:4).",
+        plainAr: "ثلاثُ حقائق في سطرٍ واحد: الخلقُ قائمٌ على غاية، وصورتُك جُعلت جميلة، وكلُّ شيءٍ يعود إليه. وسورةُ الانفطار تقول ذلك عن صورة الإنسان (الانفطار ٨): ركّبك في الصورة التي شاءها. والآيةُ التالية تضيف أنّ علمه يحيط بالكون كلّه، وبالسرّ والعلن (التغابن ٤).",
+        links: [
+          {
+            ref: "Surah Al-Infitar (82:8)",
+            ar: "فِيٓ أَيِّ صُورَةٖ مَّا شَآءَ رَكَّبَكَ",
+            en: "In whatever form He willed has He assembled you.",
+            how: "The same in Al-Infitar: in whatever form He willed, He put you together.",
+            howAr: "والأمرُ نفسُه في سورة الانفطار: ﴿فِيٓ أَيِّ صُورَةٖ مَّا شَآءَ رَكَّبَكَ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:4)",
+            ar: "يَعۡلَمُ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَيَعۡلَمُ مَا تُسِرُّونَ وَمَا تُعۡلِنُونَۚ وَٱللَّهُ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+            en: "He knows what is within the heavens and earth and knows what you conceal and what you declare. And Allah is Knowing of that within the breasts.",
+            how: "The verse after: He knows what you keep secret and what you make known.",
+            howAr: "والآيةُ التي بعدها: ﴿وَيَعۡلَمُ مَا تُسِرُّونَ وَمَا تُعۡلِنُونَۚ﴾."
+          }
+        ],
+        ref: "Surah At-Taghabun (64:3), read with 64:4 and 82:8",
+        refAr: "سورة التغابن، الآية ٣، مع الآية ٤ وسورة الانفطار ٨",
+        strength: "quran"
+      },
+      {
+        n: 4,
+        ar: "يَعۡلَمُ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَيَعۡلَمُ مَا تُسِرُّونَ وَمَا تُعۡلِنُونَۚ وَٱللَّهُ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+        why: "He knows what is in the heavens and the earth, and He knows what you keep secret and what you make known; and Allah knows what is in the hearts.\n\nThe knowledge narrows in three steps: from the heavens and the earth, to what you hide and show, to what is in the hearts.\n\nAl-Mulk asks: does He not know, the One who created? (67:14). And the verse before named Him the One who shaped you (64:3); the One who made you knows you.",
+        whyAr: "﴿يَعۡلَمُ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَيَعۡلَمُ مَا تُسِرُّونَ وَمَا تُعۡلِنُونَۚ وَٱللَّهُ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ﴾.\n\nيضيق العلمُ في ثلاث خطوات: من الكون كلّه، إلى سرّك وعلنك، إلى خفايا القلوب.\n\nوسورةُ الملك تسأل: ﴿أَلَا يَعۡلَمُ مَنۡ خَلَقَ﴾. والآيةُ قبلها ذكرت أنّه الذي صوّرك (التغابن ٣)، فالذي صنعك يعرفك.",
+        plain: "The knowledge narrows in three steps: from the heavens and the earth, to what you hide and show, to what is in the hearts. Al-Mulk asks: does He not know, the One who created? (67:14). And the verse before named Him the One who shaped you (64:3); the One who made you knows you.",
+        plainAr: "يضيق العلمُ في ثلاث خطوات: من الكون كلّه، إلى سرّك وعلنك، إلى خفايا القلوب. وسورةُ الملك تسأل (الملك ١٤): أفلا يعلم الخالقُ خلقَه؟ والآيةُ قبلها ذكرت أنّه الذي صوّرك (التغابن ٣)، فالذي صنعك يعرفك.",
+        links: [
+          {
+            ref: "Surah At-Taghabun (64:3)",
+            ar: "خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِٱلۡحَقِّ وَصَوَّرَكُمۡ فَأَحۡسَنَ صُوَرَكُمۡۖ وَإِلَيۡهِ ٱلۡمَصِيرُ",
+            en: "He created the heavens and earth in truth and formed you and perfected your forms; and to Him is the [final] destination.",
+            how: "The verse before: He shaped you, and made your shapes beautiful.",
+            howAr: "والآيةُ التي قبلها: ﴿وَصَوَّرَكُمۡ فَأَحۡسَنَ صُوَرَكُمۡۖ﴾."
+          },
+          {
+            ref: "Surah Al-Mulk (67:14)",
+            ar: "أَلَا يَعۡلَمُ مَنۡ خَلَقَ وَهُوَ ٱللَّطِيفُ ٱلۡخَبِيرُ",
+            en: "Does He who created not know, while He is the Subtle, the Acquainted?",
+            how: "Al-Mulk: does He not know, the One who created?",
+            howAr: "وسورةُ الملك: ﴿أَلَا يَعۡلَمُ مَنۡ خَلَقَ﴾."
+          }
+        ],
+        ref: "Surah At-Taghabun (64:4), read with 64:3 and 67:14",
+        refAr: "سورة التغابن، الآية ٤، مع الآية ٣ وسورة الملك ١٤",
+        strength: "quran"
+      },
+      {
+        n: 15,
+        ar: "إِنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞۚ وَٱللَّهُ عِندَهُۥٓ أَجۡرٌ عَظِيمٞ",
+        why: "Your wealth and your children are only a trial, and with Allah is a great reward.\n\nThe two things people love most are named as a test: whether they draw you to Allah or away from Him. The verse before warned that among your spouses and children are some who are enemies to you, and told you to pardon and forgive (64:14).\n\nAl-Munafiqun gives the same warning: do not let your wealth and your children distract you from the remembrance of Allah (63:9). And the next verse says how to pass the test: be mindful of Allah as much as you can (64:16).",
+        whyAr: "﴿إِنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞۚ وَٱللَّهُ عِندَهُۥٓ أَجۡرٌ عَظِيمٞ﴾.\n\nأحبُّ شيئين إلى الناس يُذكران على أنّهما اختبار: أيُدنيانك من ربّك أم يُقصيانك؟ والآيةُ قبلها حذّرت من أنّ بعضَ الأزواج والأولاد أعداء، وأمرت بالعفو والصفح (التغابن ١٤).\n\nوسورةُ المنافقون تحذّر التحذيرَ نفسه: ﴿لَا تُلۡهِكُمۡ أَمۡوَٰلُكُمۡ وَلَآ أَوۡلَٰدُكُمۡ عَن ذِكۡرِ ٱللَّهِۚ﴾. والآيةُ التالية تذكر طريقَ النجاح: ﴿فَٱتَّقُواْ ٱللَّهَ مَا ٱسۡتَطَعۡتُمۡ وَٱسۡمَعُواْ﴾.",
+        plain: "The two things people love most are named as a test: whether they draw you to Allah or away from Him. The verse before warned that among your spouses and children are some who are enemies to you, and told you to pardon and forgive (64:14). Al-Munafiqun gives the same warning: do not let your wealth and your children distract you from the remembrance of Allah (63:9). And the next verse says how to pass the test: be mindful of Allah as much as you can (64:16).",
+        plainAr: "أحبُّ شيئين إلى الناس يُذكران على أنّهما اختبار: أيُدنيانك من ربّك أم يُقصيانك؟ والآيةُ قبلها حذّرت من أنّ بعضَ الأزواج والأولاد أعداء، وأمرت بالعفو والصفح (التغابن ١٤). وسورةُ المنافقون تحذّر التحذيرَ نفسه (المنافقون ٩): ألّا يُلهيك المالُ والولد عن ذكر ربّك. والآيةُ التالية تذكر طريقَ النجاح (التغابن ١٦): اتّقاءَ الله بقدر الاستطاعة.",
+        links: [
+          {
+            ref: "Surah Al-Munafiqun (63:9)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُلۡهِكُمۡ أَمۡوَٰلُكُمۡ وَلَآ أَوۡلَٰدُكُمۡ عَن ذِكۡرِ ٱللَّهِۚ وَمَن يَفۡعَلۡ ذَٰلِكَ فَأُوْلَٰٓئِكَ هُمُ ٱلۡخَٰسِرُونَ",
+            en: "O you who have believed, let not your wealth and your children divert you from remembrance of Allah. And whoever does that - then those are the losers.",
+            how: "The same warning in Al-Munafiqun: do not let your wealth and your children distract you from the remembrance of Allah.",
+            howAr: "والتحذيرُ نفسُه في سورة المنافقون: ﴿لَا تُلۡهِكُمۡ أَمۡوَٰلُكُمۡ وَلَآ أَوۡلَٰدُكُمۡ عَن ذِكۡرِ ٱللَّهِۚ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:16)",
+            ar: "فَٱتَّقُواْ ٱللَّهَ مَا ٱسۡتَطَعۡتُمۡ وَٱسۡمَعُواْ وَأَطِيعُواْ وَأَنفِقُواْ خَيۡرٗا لِّأَنفُسِكُمۡۗ وَمَن يُوقَ شُحَّ نَفۡسِهِۦ فَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+            en: "So fear Allah as much as you are able and listen and obey and spend [in the way of Allah]; it is better for your selves. And whoever is protected from the stinginess of his soul - it is those who will be the successful.",
+            how: "The verse after: be mindful of Allah as much as you can.",
+            howAr: "والآيةُ التي بعدها: ﴿فَٱتَّقُواْ ٱللَّهَ مَا ٱسۡتَطَعۡتُمۡ وَٱسۡمَعُواْ﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:28)",
+            ar: "وَٱعۡلَمُوٓاْ أَنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞ وَأَنَّ ٱللَّهَ عِندَهُۥٓ أَجۡرٌ عَظِيمٞ",
+            en: "And know that your properties and your children are but a trial and that Allah has with Him a great reward.",
+            how: "The same words in Al-Anfal: know that your wealth and your children are a trial.",
+            howAr: "والكلماتُ نفسُها في سورة الأنفال: ﴿وَٱعۡلَمُوٓاْ أَنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞ﴾."
+          }
+        ],
+        ref: "Surah At-Taghabun (64:15), read with 64:14, 64:16 and 63:9",
+        refAr: "سورة التغابن، الآية ١٥، مع الآيتين ١٤ و١٦ وسورة المنافقون ٩",
+        strength: "quran"
+      },
+      {
+        n: 17,
+        ar: "إِن تُقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعِفۡهُ لَكُمۡ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ شَكُورٌ حَلِيمٌ",
+        why: "If you lend Allah a goodly loan, He will multiply it for you and forgive you; and Allah is Appreciative, Forbearing.\n\nGiving in Allah's way is called a loan to Allah — as if He were the borrower, and He repays many times over, and adds forgiveness on top.\n\nThe verse before commanded: spend, it is better for yourselves (64:16). And it ends with two names: Appreciative, who rewards a small deed greatly; Forbearing, who does not hurry to punish.",
+        whyAr: "﴿إِن تُقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعِفۡهُ لَكُمۡ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ شَكُورٌ حَلِيمٌ﴾.\n\nيُسمّى الإنفاقُ في سبيل الله قرضًا لله، كأنّه هو المقترض، ثم يردّه أضعافًا، ويزيد عليه المغفرة.\n\nوالآيةُ قبلها أمرت: ﴿وَمَن يُوقَ شُحَّ﴾. وتُختم الآيةُ باسمين: الشكور الذي يجزي على القليل كثيرًا، والحليم الذي لا يعجل بالعقوبة.",
+        plain: "Giving in Allah's way is called a loan to Allah — as if He were the borrower, and He repays many times over, and adds forgiveness on top. The verse before commanded: spend, it is better for yourselves (64:16). And it ends with two names: Appreciative, who rewards a small deed greatly; Forbearing, who does not hurry to punish.",
+        plainAr: "يُسمّى الإنفاقُ في سبيل الله قرضًا لله، كأنّه هو المقترض، ثم يردّه أضعافًا، ويزيد عليه المغفرة. والآيةُ قبلها أمرت بالإنفاق، فهو خيرٌ للنفس (التغابن ١٦). وتُختم الآيةُ باسمين: الشكور الذي يجزي على القليل كثيرًا، والحليم الذي لا يعجل بالعقوبة.",
+        links: [
+          {
+            ref: "Surah At-Taghabun (64:16)",
+            ar: "فَٱتَّقُواْ ٱللَّهَ مَا ٱسۡتَطَعۡتُمۡ وَٱسۡمَعُواْ وَأَطِيعُواْ وَأَنفِقُواْ خَيۡرٗا لِّأَنفُسِكُمۡۗ وَمَن يُوقَ شُحَّ نَفۡسِهِۦ فَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+            en: "So fear Allah as much as you are able and listen and obey and spend [in the way of Allah]; it is better for your selves. And whoever is protected from the stinginess of his soul - it is those who will be the successful.",
+            how: "The verse before: spend, it is better for yourselves.",
+            howAr: "والآيةُ التي قبلها: ﴿وَمَن يُوقَ شُحَّ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:245)",
+            ar: "مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥٓ أَضۡعَافٗا كَثِيرَةٗۚ وَٱللَّهُ يَقۡبِضُ وَيَبۡصُۜطُ وَإِلَيۡهِ تُرۡجَعُونَ",
+            en: "Who is it that would loan Allah a goodly loan so He may multiply it for him many times over? And it is Allah who withholds and grants abundance, and to Him you will be returned.",
+            how: "The same loan in Al-Baqarah: who will lend Allah a goodly loan, so He multiplies it for him many times over?",
+            howAr: "والقرضُ نفسُه في سورة البقرة: ﴿مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥٓ أَضۡعَافٗا كَثِيرَةٗۚ﴾."
+          }
+        ],
+        ref: "Surah At-Taghabun (64:17), read with 64:16",
+        refAr: "سورة التغابن، الآية ١٧، مع الآية ١٦",
+        strength: "quran"
       }
     ]
   },
@@ -18816,6 +18959,13 @@ const TADABBUR = {
             en: "And conceal your speech or publicize it; indeed, He is Knowing of that within the breasts.",
             how: "The verse before gives the claim this one proves: whether you keep your words secret or say them aloud, He knows what is in the breasts.",
             howAr: "والآيةُ التي قبلها فيها الدعوى التي تُبرهن عليها هذه: ﴿وَأَسِرُّواْ قَوۡلَكُمۡ أَوِ ٱجۡهَرُواْ بِهِۦٓۖ إِنَّهُۥ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:4)",
+            ar: "يَعۡلَمُ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَيَعۡلَمُ مَا تُسِرُّونَ وَمَا تُعۡلِنُونَۚ وَٱللَّهُ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+            en: "He knows what is within the heavens and earth and knows what you conceal and what you declare. And Allah is Knowing of that within the breasts.",
+            how: "The same knowledge in At-Taghabun: Allah knows what is in the hearts.",
+            howAr: "والعلمُ نفسُه في سورة التغابن: ﴿وَٱللَّهُ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ﴾."
           }
         ],
         ref: "Surah Al-Mulk (67:14), read with 67:13 and Qaf (50:16)",
@@ -22924,6 +23074,13 @@ const TADABBUR = {
             en: "And the Horn will be blown, and whoever is in the heavens and whoever is on the earth will fall dead except whom Allah wills. Then it will be blown again, and at once they will be standing, looking on.",
             how: "The next verse moves to the Horn: it is blown, and whoever is in the heavens and the earth falls dead.",
             howAr: "والآيةُ التالية تنتقل إلى الصور: ﴿وَنُفِخَ فِي ٱلصُّورِ فَصَعِقَ مَن فِي ٱلسَّمَٰوَٰتِ وَمَن فِي ٱلۡأَرۡضِ﴾."
+          },
+          {
+            ref: "Surah Ghafir (40:16)",
+            ar: "يَوۡمَ هُم بَٰرِزُونَۖ لَا يَخۡفَىٰ عَلَى ٱللَّهِ مِنۡهُمۡ شَيۡءٞۚ لِّمَنِ ٱلۡمُلۡكُ ٱلۡيَوۡمَۖ لِلَّهِ ٱلۡوَٰحِدِ ٱلۡقَهَّارِ",
+            en: "The Day they come forth nothing concerning them will be concealed from Allah. To whom belongs [all] sovereignty this Day? To Allah, the One, the Prevailing.",
+            how: "The same Day in Ghafir: whose is the kingdom today? Allah's, the One, the Overpowering.",
+            howAr: "واليومُ نفسُه في سورة غافر: ﴿لِّمَنِ ٱلۡمُلۡكُ ٱلۡيَوۡمَۖ لِلَّهِ ٱلۡوَٰحِدِ ٱلۡقَهَّارِ﴾."
           }
         ],
         ref: "Surah Az-Zumar (39:67), read with 39:68 and Al-Hajj (22:74)",
@@ -23003,6 +23160,53 @@ const TADABBUR = {
         ref: "Surah Az-Zumar (39:7), read with 39:6 and Al-An'am (6:164)",
         refAr: "سورة الزمر، الآية ٧، مع الآية ٦ وسورة الأنعام ١٦٤",
         strength: "quran"
+      },
+      {
+        n: 45,
+        ar: "وَإِذَا ذُكِرَ ٱللَّهُ وَحۡدَهُ ٱشۡمَأَزَّتۡ قُلُوبُ ٱلَّذِينَ لَا يُؤۡمِنُونَ بِٱلۡأٓخِرَةِۖ وَإِذَا ذُكِرَ ٱلَّذِينَ مِن دُونِهِۦٓ إِذَا هُمۡ يَسۡتَبۡشِرُونَ",
+        why: "When Allah alone is mentioned, the hearts of those who do not believe in the Hereafter shrink with aversion; and when those besides Him are mentioned, they are suddenly glad.\n\nThe verse reads faces: the same people go cold at the name of Allah alone, and light up at the names of others.\n\nGhafir gives the same reason for the fate of the people of the Fire: when Allah alone was called on, you disbelieved (40:12). And the next verse is the Prophet's ﷺ answer: a du'a to the One who will judge between them (39:46).",
+        whyAr: "﴿وَإِذَا ذُكِرَ ٱللَّهُ وَحۡدَهُ ٱشۡمَأَزَّتۡ قُلُوبُ ٱلَّذِينَ لَا يُؤۡمِنُونَ بِٱلۡأٓخِرَةِۖ وَإِذَا ذُكِرَ ٱلَّذِينَ مِن دُونِهِۦٓ إِذَا هُمۡ يَسۡتَبۡشِرُونَ﴾.\n\nتقرأ الآيةُ الوجوه: الناسُ أنفسُهم يفترون عند اسم الله وحده، ويستبشرون عند أسماء غيره.\n\nوسورةُ غافر تذكر السببَ نفسه لمصير أهل النار: ﴿ذَٰلِكُم بِأَنَّهُۥٓ إِذَا دُعِيَ ٱللَّهُ وَحۡدَهُۥ كَفَرۡتُمۡ﴾. والآيةُ التالية جوابُ النبيّ ﷺ: دعاءٌ للذي سيحكم بينهم (الزمر ٤٦).",
+        plain: "The verse reads faces: the same people go cold at the name of Allah alone, and light up at the names of others. Ghafir gives the same reason for the fate of the people of the Fire: when Allah alone was called on, you disbelieved (40:12). And the next verse is the Prophet's ﷺ answer: a du'a to the One who will judge between them (39:46).",
+        plainAr: "تقرأ الآيةُ الوجوه: الناسُ أنفسُهم يفترون عند اسم الله وحده، ويستبشرون عند أسماء غيره. وسورةُ غافر تذكر السببَ نفسه لمصير أهل النار (غافر ١٢): كفروا حين كانت الدعوةُ إلى توحيد الله. والآيةُ التالية جوابُ النبيّ ﷺ: دعاءٌ للذي سيحكم بينهم (الزمر ٤٦).",
+        links: [
+          {
+            ref: "Surah Ghafir (40:12)",
+            ar: "ذَٰلِكُم بِأَنَّهُۥٓ إِذَا دُعِيَ ٱللَّهُ وَحۡدَهُۥ كَفَرۡتُمۡ وَإِن يُشۡرَكۡ بِهِۦ تُؤۡمِنُواْۚ فَٱلۡحُكۡمُ لِلَّهِ ٱلۡعَلِيِّ ٱلۡكَبِيرِ",
+            en: "[They will be told], \"That is because, when Allah was called upon alone, you disbelieved; but if others were associated with Him, you believed. So the judgement is with Allah, the Most High, the Grand.\"",
+            how: "The same reason in Ghafir: when Allah alone was called on, you disbelieved.",
+            howAr: "والسببُ نفسُه في سورة غافر: ﴿ذَٰلِكُم بِأَنَّهُۥٓ إِذَا دُعِيَ ٱللَّهُ وَحۡدَهُۥ كَفَرۡتُمۡ﴾."
+          },
+          {
+            ref: "Surah Az-Zumar (39:46)",
+            ar: "قُلِ ٱللَّهُمَّ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ عَٰلِمَ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِ أَنتَ تَحۡكُمُ بَيۡنَ عِبَادِكَ فِي مَا كَانُواْ فِيهِ يَخۡتَلِفُونَ",
+            en: "Say, \"O Allah, Creator of the heavens and the earth, Knower of the unseen and the witnessed, You will judge between your servants concerning that over which they used to differ.\"",
+            how: "The verse after: say, O Allah, Originator of the heavens and the earth, You will judge between Your servants.",
+            howAr: "والآيةُ التي بعدها: ﴿قُلِ ٱللَّهُمَّ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ عَٰلِمَ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِ أَنتَ تَحۡكُمُ بَيۡنَ عِبَادِكَ﴾."
+          }
+        ],
+        ref: "Surah Az-Zumar (39:45), read with 39:46 and 40:12",
+        refAr: "سورة الزمر، الآية ٤٥، مع الآية ٤٦ وسورة غافر ١٢",
+        strength: "quran"
+      },
+      {
+        n: 46,
+        ar: "قُلِ ٱللَّهُمَّ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ عَٰلِمَ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِ أَنتَ تَحۡكُمُ بَيۡنَ عِبَادِكَ فِي مَا كَانُواْ فِيهِ يَخۡتَلِفُونَ",
+        why: "Say: O Allah, Originator of the heavens and the earth, Knower of the unseen and the seen, You will judge between Your servants in what they used to differ over.\n\nAfter describing hearts that recoil from Allah's name (39:45), the Prophet ﷺ is not told to argue; he is told to pray, and leave the judgement to Allah.\n\nA'ishah said that when the Prophet ﷺ rose at night to pray, he opened his prayer with a du'a. Among its words: O Allah, Lord of Jibril, Mika'il and Israfil, Originator of the heavens and the earth, Knower of the unseen and the seen, You judge between Your servants in what they differ over; then he asked for guidance (Muslim 770).",
+        whyAr: "﴿قُلِ ٱللَّهُمَّ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ عَٰلِمَ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِ أَنتَ تَحۡكُمُ بَيۡنَ عِبَادِكَ فِي مَا كَانُواْ فِيهِ يَخۡتَلِفُونَ﴾.\n\nبعد وصف القلوب التي تنفر من اسم الله (الزمر ٤٥)، لا يُؤمر النبيُّ ﷺ بالجدال، بل بالدعاء، وتركِ الحكم لله.\n\nوقالت عائشةُ إنّ النبيّ ﷺ كان إذا قام من الليل افتتح صلاتَه بدعاء. وكان من كلماته: «اللَّهُمَّ رَبَّ جِبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ فَاطِرَ السَّمَوَاتِ وَالأَرْضِ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ»، ثم يسأل الهداية (مسلم ٧٧٠).",
+        plain: "After describing hearts that recoil from Allah's name (39:45), the Prophet ﷺ is not told to argue; he is told to pray, and leave the judgement to Allah. A'ishah said that when the Prophet ﷺ rose at night to pray, he opened his prayer with a du'a. Among its words: O Allah, Lord of Jibril, Mika'il and Israfil, Originator of the heavens and the earth, Knower of the unseen and the seen, You judge between Your servants in what they differ over; then he asked for guidance (Muslim 770).",
+        plainAr: "بعد وصف القلوب التي تنفر من اسم الله (الزمر ٤٥)، لا يُؤمر النبيُّ ﷺ بالجدال، بل بالدعاء، وتركِ الحكم لله. وقالت عائشةُ إنّ النبيّ ﷺ كان إذا قام من الليل افتتح صلاتَه بدعاء. وكان من كلماته: «اللَّهُمَّ رَبَّ جِبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ فَاطِرَ السَّمَوَاتِ وَالأَرْضِ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ»، ثم يسأل الهداية (مسلم ٧٧٠).",
+        links: [
+          {
+            ref: "Surah Az-Zumar (39:45)",
+            ar: "وَإِذَا ذُكِرَ ٱللَّهُ وَحۡدَهُ ٱشۡمَأَزَّتۡ قُلُوبُ ٱلَّذِينَ لَا يُؤۡمِنُونَ بِٱلۡأٓخِرَةِۖ وَإِذَا ذُكِرَ ٱلَّذِينَ مِن دُونِهِۦٓ إِذَا هُمۡ يَسۡتَبۡشِرُونَ",
+            en: "And when Allah is mentioned alone, the hearts of those who do not believe in the Hereafter shrink with aversion, but when those [worshipped] other than Him are mentioned, immediately they rejoice.",
+            how: "The verse before: when Allah alone is mentioned, their hearts shrink with aversion.",
+            howAr: "والآيةُ التي قبلها: ﴿وَإِذَا ذُكِرَ ٱللَّهُ وَحۡدَهُ ٱشۡمَأَزَّتۡ قُلُوبُ ٱلَّذِينَ لَا يُؤۡمِنُونَ بِٱلۡأٓخِرَةِۖ﴾."
+          }
+        ],
+        ref: "Surah Az-Zumar (39:46), read with 39:45; Sahih Muslim 770 (Abu Salamah, from A'ishah)",
+        refAr: "سورة الزمر، الآية ٤٦، مع الآية ٤٥؛ صحيح مسلم ٧٧٠ عن أبي سلمة عن عائشة",
+        strength: "hadith"
       }
     ]
   },
@@ -23420,6 +23624,60 @@ const TADABBUR = {
         ],
         ref: "Surah Ghafir (40:12), read with 40:10-11 and 39:45",
         refAr: "سورة غافر، الآية ١٢، مع الآيتين ١٠ و١١ وسورة الزمر ٤٥",
+        strength: "quran"
+      },
+      {
+        n: 16,
+        ar: "يَوۡمَ هُم بَٰرِزُونَۖ لَا يَخۡفَىٰ عَلَى ٱللَّهِ مِنۡهُمۡ شَيۡءٞۚ لِّمَنِ ٱلۡمُلۡكُ ٱلۡيَوۡمَۖ لِلَّهِ ٱلۡوَٰحِدِ ٱلۡقَهَّارِ",
+        why: "The Day they come out in the open, nothing about them hidden from Allah. Whose is the kingdom today? Allah's, the One, the Overpowering.\n\nOn that Day every person stands exposed, and the question is asked and answered: the kingdom is Allah's alone.\n\nAbu Hurairah narrates that the Prophet ﷺ said: Allah will grip the earth and roll up the heavens in His right hand, then say: I am the King — where are the kings of the earth? (al-Bukhari 4812).",
+        whyAr: "﴿يَوۡمَ هُم بَٰرِزُونَۖ لَا يَخۡفَىٰ عَلَى ٱللَّهِ مِنۡهُمۡ شَيۡءٞۚ لِّمَنِ ٱلۡمُلۡكُ ٱلۡيَوۡمَۖ لِلَّهِ ٱلۡوَٰحِدِ ٱلۡقَهَّارِ﴾.\n\nفي ذلك اليوم يقف كلُّ إنسانٍ مكشوفًا، ويُطرح السؤالُ ويأتي جوابُه: المُلكُ لله وحده.\n\nوروى أبو هريرة أنّ النبيّ ﷺ قال: يقبض اللهُ الأرضَ ويطوي السماواتِ بيمينه، ثم يقول: أنا الملك، أين ملوكُ الأرض؟ (البخاري ٤٨١٢).",
+        plain: "On that Day every person stands exposed, and the question is asked and answered: the kingdom is Allah's alone. Abu Hurairah narrates that the Prophet ﷺ said: Allah will grip the earth and roll up the heavens in His right hand, then say: I am the King — where are the kings of the earth? (al-Bukhari 4812).",
+        plainAr: "في ذلك اليوم يقف كلُّ إنسانٍ مكشوفًا، ويُطرح السؤالُ ويأتي جوابُه: المُلكُ لله وحده. وروى أبو هريرة أنّ النبيّ ﷺ قال: يقبض اللهُ الأرضَ ويطوي السماواتِ بيمينه، ثم يقول: أنا الملك، أين ملوكُ الأرض؟ (البخاري ٤٨١٢).",
+        links: [
+          {
+            ref: "Surah Ghafir (40:17)",
+            ar: "ٱلۡيَوۡمَ تُجۡزَىٰ كُلُّ نَفۡسِۭ بِمَا كَسَبَتۡۚ لَا ظُلۡمَ ٱلۡيَوۡمَۚ إِنَّ ٱللَّهَ سَرِيعُ ٱلۡحِسَابِ",
+            en: "This Day every soul will be recompensed for what it earned. No injustice today! Indeed, Allah is swift in account.",
+            how: "The verse after: today every soul is repaid for what it earned; no injustice today.",
+            howAr: "والآيةُ التي بعدها: ﴿ٱلۡيَوۡمَ تُجۡزَىٰ كُلُّ نَفۡسِۭ بِمَا كَسَبَتۡۚ لَا ظُلۡمَ ٱلۡيَوۡمَۚ﴾."
+          },
+          {
+            ref: "Surah Az-Zumar (39:67)",
+            ar: "وَمَا قَدَرُواْ ٱللَّهَ حَقَّ قَدۡرِهِۦ وَٱلۡأَرۡضُ جَمِيعٗا قَبۡضَتُهُۥ يَوۡمَ ٱلۡقِيَٰمَةِ وَٱلسَّمَٰوَٰتُ مَطۡوِيَّٰتُۢ بِيَمِينِهِۦۚ سُبۡحَٰنَهُۥ وَتَعَٰلَىٰ عَمَّا يُشۡرِكُونَ",
+            en: "They have not appraised Allah with true appraisal, while the earth entirely will be [within] His grip on the Day of Resurrection, and the heavens will be folded in His right hand. Exalted is He and high above what they associate with Him.",
+            how: "The same Day in Az-Zumar: the whole earth in His grip, and the heavens rolled up in His right hand.",
+            howAr: "واليومُ نفسُه في سورة الزمر: ﴿وَٱلۡأَرۡضُ جَمِيعٗا قَبۡضَتُهُۥ يَوۡمَ ٱلۡقِيَٰمَةِ وَٱلسَّمَٰوَٰتُ مَطۡوِيَّٰتُۢ بِيَمِينِهِۦۚ﴾."
+          }
+        ],
+        ref: "Surah Ghafir (40:16), read with 40:17 and 39:67; Sahih al-Bukhari 4812 (Abu Hurairah)",
+        refAr: "سورة غافر، الآية ١٦، مع الآية ١٧ وسورة الزمر ٦٧؛ صحيح البخاري ٤٨١٢ عن أبي هريرة",
+        strength: "hadith"
+      },
+      {
+        n: 17,
+        ar: "ٱلۡيَوۡمَ تُجۡزَىٰ كُلُّ نَفۡسِۭ بِمَا كَسَبَتۡۚ لَا ظُلۡمَ ٱلۡيَوۡمَۚ إِنَّ ٱللَّهَ سَرِيعُ ٱلۡحِسَابِ",
+        why: "Today every soul is repaid for what it earned. No injustice today. Allah is swift in reckoning.\n\nIt answers the question of the verse before, whose is the kingdom today (40:16), with what the King does: He repays every soul for what it earned, and wrongs no one.\n\nThe word 'today' comes twice: today is repayment, today there is no injustice. Al-Fatihah names Him in the same way: Master of the Day of Recompense (1:4).",
+        whyAr: "﴿ٱلۡيَوۡمَ تُجۡزَىٰ كُلُّ نَفۡسِۭ بِمَا كَسَبَتۡۚ لَا ظُلۡمَ ٱلۡيَوۡمَۚ إِنَّ ٱللَّهَ سَرِيعُ ٱلۡحِسَابِ﴾.\n\nتجيب سؤالَ الآية قبلها: سؤالَ المُلك في ذلك اليوم (غافر ١٦)، بما يفعله الملك: يجازي كلَّ إنسانٍ على عمله، ولا يظلم أحدًا.\n\nوكلمةُ اليوم تتكرّر مرّتين: اليومَ جزاء، واليومَ لا ظلم. وسورةُ الفاتحة تذكره بالصفة نفسها: ﴿مَٰلِكِ يَوۡمِ ٱلدِّينِ﴾.",
+        plain: "It answers the question of the verse before, whose is the kingdom today (40:16), with what the King does: He repays every soul for what it earned, and wrongs no one. The word 'today' comes twice: today is repayment, today there is no injustice. Al-Fatihah names Him in the same way: Master of the Day of Recompense (1:4).",
+        plainAr: "تجيب سؤالَ الآية قبلها: سؤالَ المُلك في ذلك اليوم (غافر ١٦)، بما يفعله الملك: يجازي كلَّ إنسانٍ على عمله، ولا يظلم أحدًا. وكلمةُ اليوم تتكرّر مرّتين: اليومَ جزاء، واليومَ لا ظلم. وسورةُ الفاتحة تذكره بالصفة نفسها (الفاتحة ٤): مالكَ يوم الجزاء.",
+        links: [
+          {
+            ref: "Surah Ghafir (40:16)",
+            ar: "يَوۡمَ هُم بَٰرِزُونَۖ لَا يَخۡفَىٰ عَلَى ٱللَّهِ مِنۡهُمۡ شَيۡءٞۚ لِّمَنِ ٱلۡمُلۡكُ ٱلۡيَوۡمَۖ لِلَّهِ ٱلۡوَٰحِدِ ٱلۡقَهَّارِ",
+            en: "The Day they come forth nothing concerning them will be concealed from Allah. To whom belongs [all] sovereignty this Day? To Allah, the One, the Prevailing.",
+            how: "The verse before: whose is the kingdom today? Allah's, the One, the Overpowering.",
+            howAr: "والآيةُ التي قبلها: ﴿لِّمَنِ ٱلۡمُلۡكُ ٱلۡيَوۡمَۖ لِلَّهِ ٱلۡوَٰحِدِ ٱلۡقَهَّارِ﴾."
+          },
+          {
+            ref: "Surah Al-Fatihah (1:4)",
+            ar: "مَٰلِكِ يَوۡمِ ٱلدِّينِ",
+            en: "Sovereign of the Day of Recompense.",
+            how: "Al-Fatihah: Master of the Day of Recompense.",
+            howAr: "وسورةُ الفاتحة: ﴿مَٰلِكِ يَوۡمِ ٱلدِّينِ﴾."
+          }
+        ],
+        ref: "Surah Ghafir (40:17), read with 40:16 and 1:4",
+        refAr: "سورة غافر، الآية ١٧، مع الآية ١٦ وسورة الفاتحة ٤",
         strength: "quran"
       }
     ]
