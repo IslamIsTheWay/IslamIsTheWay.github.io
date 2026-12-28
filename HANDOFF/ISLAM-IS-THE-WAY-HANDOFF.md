@@ -8624,6 +8624,11 @@ the home count 578 → 666, runs counted in full):**
     because its words repeat 39:46), al-Bukhari 4812 (Abu Hurairah: 'I am
     the King, where are the kings of the earth?'). Return links added in
     63:9, 64:16, 67:14, 39:67, 1:4). Home 1194.
+78. 2:245, 8:28 (pointed at) and 57:11, 8:27, 8:29, 64:1, 64:2, 64:9
+    (Monday fill 29 December 2026, night; Ibn Kathir on furqan (8:29: a
+    way out, from Ibn Abbas; a criterion, from Ibn Ishaq) and on
+    at-Taghabun as a name of the Day (64:9, from Ibn Abbas). Return links
+    added in 64:17, 23:8, 65:2, 64:3, 3:185). Home 1202.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

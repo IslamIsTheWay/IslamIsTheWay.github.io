@@ -3857,6 +3857,33 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:29), read with 2:22 and 2:28",
         refAr: "سورة البقرة، الآية ٢٩، مع الآيتين ٢٢ و٢٨",
         strength: "quran"
+      },
+      {
+        n: 245,
+        ar: "مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥٓ أَضۡعَافٗا كَثِيرَةٗۚ وَٱللَّهُ يَقۡبِضُ وَيَبۡصُۜطُ وَإِلَيۡهِ تُرۡجَعُونَ",
+        why: "Who is it that will lend Allah a goodly loan, so He multiplies it for him many times over? Allah withholds and gives in abundance, and to Him you will be returned.\n\nThe verse asks as one asks a friend for a favour: who will lend? And it promises the repayment not once but many times over.\n\nThen it reminds the giver: it is Allah who withholds and Allah who gives in abundance. At-Taghabun makes the same offer, and adds forgiveness (64:17).",
+        whyAr: "﴿مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥٓ أَضۡعَافٗا كَثِيرَةٗۚ وَٱللَّهُ يَقۡبِضُ وَيَبۡصُۜطُ وَإِلَيۡهِ تُرۡجَعُونَ﴾.\n\nتسأل الآيةُ كما يسأل الصديقُ صديقَه معروفًا: من يُقرض؟ وتَعِد بالسداد لا مرّةً واحدة، بل أضعافًا كثيرة.\n\nثم تذكّر المعطي: القبضُ والبسطُ بيد الله. وسورةُ التغابن تعرض العرضَ نفسه، وتزيد المغفرة: ﴿إِن تُقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعِفۡهُ لَكُمۡ وَيَغۡفِرۡ لَكُمۡۚ﴾.",
+        plain: "The verse asks as one asks a friend for a favour: who will lend? And it promises the repayment not once but many times over. Then it reminds the giver: it is Allah who withholds and Allah who gives in abundance. At-Taghabun makes the same offer, and adds forgiveness (64:17).",
+        plainAr: "تسأل الآيةُ كما يسأل الصديقُ صديقَه معروفًا: من يُقرض؟ وتَعِد بالسداد لا مرّةً واحدة، بل أضعافًا كثيرة. ثم تذكّر المعطي: القبضُ والبسطُ بيد الله. وسورةُ التغابن تعرض العرضَ نفسه، وتزيد المغفرة (التغابن ١٧).",
+        links: [
+          {
+            ref: "Surah At-Taghabun (64:17)",
+            ar: "إِن تُقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعِفۡهُ لَكُمۡ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ شَكُورٌ حَلِيمٌ",
+            en: "If you loan Allah a goodly loan, He will multiply it for you and forgive you. And Allah is Most Appreciative and Forbearing.",
+            how: "The same offer in At-Taghabun: if you lend Allah a goodly loan, He will multiply it for you and forgive you.",
+            howAr: "والعرضُ نفسُه في سورة التغابن: ﴿إِن تُقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعِفۡهُ لَكُمۡ وَيَغۡفِرۡ لَكُمۡۚ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:11)",
+            ar: "مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥ وَلَهُۥٓ أَجۡرٞ كَرِيمٞ",
+            en: "Who is it that would loan Allah a goodly loan so He will multiply it for him and he will have a noble reward?",
+            how: "The same question in Al-Hadid: who will lend Allah a goodly loan, and have a generous reward?",
+            howAr: "والسؤالُ نفسُه في سورة الحديد: ﴿مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥ وَلَهُۥٓ أَجۡرٞ كَرِيمٞ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:245), read with 64:17 and 57:11",
+        refAr: "سورة البقرة، الآية ٢٤٥، مع سورة التغابن ١٧ وسورة الحديد ١١",
+        strength: "quran"
       }
     ]
   },
@@ -6514,6 +6541,13 @@ const TADABBUR = {
             en: "Indeed, Allah commands you to render trusts to whom they are due and when you judge between people to judge with justice. Excellent is that which Allah instructs you. Indeed, Allah is ever Hearing and Seeing.",
             how: "The command in An-Nisa: Allah commands you to render trusts to whom they are due.",
             howAr: "والأمرُ في سورة النساء: ﴿إِنَّ ٱللَّهَ يَأۡمُرُكُمۡ أَن تُؤَدُّواْ ٱلۡأَمَٰنَٰتِ إِلَىٰٓ أَهۡلِهَا﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:27)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَخُونُواْ ٱللَّهَ وَٱلرَّسُولَ وَتَخُونُوٓاْ أَمَٰنَٰتِكُمۡ وَأَنتُمۡ تَعۡلَمُونَ",
+            en: "O you who have believed, do not betray Allah and the Messenger or betray your trusts while you know [the consequence].",
+            how: "The opposite in Al-Anfal: do not knowingly betray your trusts.",
+            howAr: "والضدُّ في سورة الأنفال: ﴿وَتَخُونُوٓاْ أَمَٰنَٰتِكُمۡ وَأَنتُمۡ تَعۡلَمُونَ﴾."
           }
         ],
         ref: "Surah Al-Mu'minun (23:8), read with 23:9 and 4:58",
@@ -9340,6 +9374,13 @@ const TADABBUR = {
             en: "Every soul will taste death. Then to Us will you be returned.",
             how: "The same words in Al-'Ankabut: every soul will taste death; then to Us you will be returned.",
             howAr: "والكلماتُ نفسُها في سورة العنكبوت: ﴿كُلُّ نَفۡسٖ ذَآئِقَةُ ٱلۡمَوۡتِۖ ثُمَّ إِلَيۡنَا تُرۡجَعُونَ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:9)",
+            ar: "يَوۡمَ يَجۡمَعُكُمۡ لِيَوۡمِ ٱلۡجَمۡعِۖ ذَٰلِكَ يَوۡمُ ٱلتَّغَابُنِۗ وَمَن يُؤۡمِنۢ بِٱللَّهِ وَيَعۡمَلۡ صَٰلِحٗا يُكَفِّرۡ عَنۡهُ سَيِّـَٔاتِهِۦ وَيُدۡخِلۡهُ جَنَّٰتٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدٗاۚ ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ",
+            en: "The Day He will assemble you for the Day of Assembly - that is the Day of Deprivation. And whoever believes in Allah and does righteousness - He will remove from him his misdeeds and admit him to gardens beneath which rivers flow, wherein they will abide forever. That is the great attainment.",
+            how: "The same triumph in At-Taghabun: that is the Day of mutual loss and gain.",
+            howAr: "والفوزُ نفسُه في سورة التغابن: ﴿ذَٰلِكَ يَوۡمُ ٱلتَّغَابُنِۗ﴾، ﴿ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ﴾."
           }
         ],
         ref: "Surah Aal-Imran (3:185)",
@@ -14727,6 +14768,94 @@ const TADABBUR = {
         ref: "Surah Al-Anfal (8:75), read with 8:72-74 and 33:6",
         refAr: "سورة الأنفال، الآية ٧٥، مع الآيات ٧٢ إلى ٧٤ وسورة الأحزاب ٦",
         strength: "quran"
+      },
+      {
+        n: 27,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَخُونُواْ ٱللَّهَ وَٱلرَّسُولَ وَتَخُونُوٓاْ أَمَٰنَٰتِكُمۡ وَأَنتُمۡ تَعۡلَمُونَ",
+        why: "Believers, do not betray Allah and the Messenger, nor knowingly betray your trusts.\n\nBetraying Allah and His Messenger and betraying people's trusts are named in one breath.\n\nThe next verse names a trial: your wealth and your children are a trial (8:28). Al-Mu'minun praises the opposite: those who look after their trusts and their promises (23:8).",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَخُونُواْ ٱللَّهَ وَٱلرَّسُولَ وَتَخُونُوٓاْ أَمَٰنَٰتِكُمۡ وَأَنتُمۡ تَعۡلَمُونَ﴾.\n\nخيانةُ الله ورسوله وخيانةُ أمانات الناس تُذكران معًا.\n\nوالآيةُ التالية تذكر فتنة: ﴿وَٱعۡلَمُوٓاْ أَنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞ﴾. وسورةُ المؤمنون تمدح الضدّ: ﴿وَٱلَّذِينَ هُمۡ لِأَمَٰنَٰتِهِمۡ وَعَهۡدِهِمۡ رَٰعُونَ﴾.",
+        plain: "Betraying Allah and His Messenger and betraying people's trusts are named in one breath. The next verse names a trial: your wealth and your children are a trial (8:28). Al-Mu'minun praises the opposite: those who look after their trusts and their promises (23:8).",
+        plainAr: "خيانةُ الله ورسوله وخيانةُ أمانات الناس تُذكران معًا. والآيةُ التالية تذكر السببَ المعتاد (الأنفال ٢٨): المالُ والولد فتنة. وسورةُ المؤمنون تمدح الضدّ (المؤمنون ٨): رعايةَ الأمانات والعهود.",
+        links: [
+          {
+            ref: "Surah Al-Anfal (8:28)",
+            ar: "وَٱعۡلَمُوٓاْ أَنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞ وَأَنَّ ٱللَّهَ عِندَهُۥٓ أَجۡرٌ عَظِيمٞ",
+            en: "And know that your properties and your children are but a trial and that Allah has with Him a great reward.",
+            how: "The verse after: know that your wealth and your children are a trial.",
+            howAr: "والآيةُ التي بعدها: ﴿وَٱعۡلَمُوٓاْ أَنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:8)",
+            ar: "وَٱلَّذِينَ هُمۡ لِأَمَٰنَٰتِهِمۡ وَعَهۡدِهِمۡ رَٰعُونَ",
+            en: "And they who are to their trusts and their promises attentive",
+            how: "The opposite in Al-Mu'minun: those who look after their trusts and their promises.",
+            howAr: "والضدُّ في سورة المؤمنون: ﴿وَٱلَّذِينَ هُمۡ لِأَمَٰنَٰتِهِمۡ وَعَهۡدِهِمۡ رَٰعُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Anfal (8:27), read with 8:28 and 23:8",
+        refAr: "سورة الأنفال، الآية ٢٧، مع الآية ٢٨ وسورة المؤمنون ٨",
+        strength: "quran"
+      },
+      {
+        n: 28,
+        ar: "وَٱعۡلَمُوٓاْ أَنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞ وَأَنَّ ٱللَّهَ عِندَهُۥٓ أَجۡرٌ عَظِيمٞ",
+        why: "And know that your wealth and your children are a trial, and that with Allah is a great reward.\n\nIt follows the command not to betray trusts (8:27), and names two things that test a person: wealth and children.\n\nAt-Taghabun says it in nearly the same words (64:15). And the next verse gives the protection: if you are mindful of Allah, He will give you a criterion (8:29).",
+        whyAr: "﴿وَٱعۡلَمُوٓاْ أَنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞ وَأَنَّ ٱللَّهَ عِندَهُۥٓ أَجۡرٌ عَظِيمٞ﴾.\n\nتأتي بعد النهي عن خيانة الأمانات (الأنفال ٢٧)، وتذكر أمرين يُختبر بهما الإنسان: المال والولد.\n\nوسورةُ التغابن تقول ذلك بكلماتٍ قريبة (التغابن ١٥). والآيةُ التالية تذكر الحماية: ﴿إِن تَتَّقُواْ ٱللَّهَ يَجۡعَل لَّكُمۡ فُرۡقَانٗا﴾.",
+        plain: "It follows the command not to betray trusts (8:27), and names two things that test a person: wealth and children. At-Taghabun says it in nearly the same words (64:15). And the next verse gives the protection: if you are mindful of Allah, He will give you a criterion (8:29).",
+        plainAr: "تأتي بعد النهي عن خيانة الأمانات (الأنفال ٢٧)، وتذكر أمرين يُختبر بهما الإنسان: المال والولد. وسورةُ التغابن تقول ذلك بكلماتٍ قريبة (التغابن ١٥). والآيةُ التالية تذكر الحماية (الأنفال ٢٩): من اتّقى اللهَ جعل له فرقانًا.",
+        links: [
+          {
+            ref: "Surah At-Taghabun (64:15)",
+            ar: "إِنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞۚ وَٱللَّهُ عِندَهُۥٓ أَجۡرٌ عَظِيمٞ",
+            en: "Your wealth and your children are but a trial, and Allah has with Him a great reward.",
+            how: "The same in At-Taghabun: your wealth and your children are only a trial.",
+            howAr: "والأمرُ نفسُه في سورة التغابن: ﴿إِنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞۚ وَٱللَّهُ عِندَهُۥٓ أَجۡرٌ عَظِيمٞ﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:27)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَخُونُواْ ٱللَّهَ وَٱلرَّسُولَ وَتَخُونُوٓاْ أَمَٰنَٰتِكُمۡ وَأَنتُمۡ تَعۡلَمُونَ",
+            en: "O you who have believed, do not betray Allah and the Messenger or betray your trusts while you know [the consequence].",
+            how: "The verse before: do not betray Allah and the Messenger, nor your trusts.",
+            howAr: "والآيةُ التي قبلها: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَخُونُواْ ٱللَّهَ وَٱلرَّسُولَ وَتَخُونُوٓاْ أَمَٰنَٰتِكُمۡ﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:29)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِن تَتَّقُواْ ٱللَّهَ يَجۡعَل لَّكُمۡ فُرۡقَانٗا وَيُكَفِّرۡ عَنكُمۡ سَيِّـَٔاتِكُمۡ وَيَغۡفِرۡ لَكُمۡۗ وَٱللَّهُ ذُو ٱلۡفَضۡلِ ٱلۡعَظِيمِ",
+            en: "O you who have believed, if you fear Allah, He will grant you a criterion and will remove from you your misdeeds and forgive you. And Allah is the possessor of great bounty.",
+            how: "The verse after: if you are mindful of Allah, He will give you a criterion.",
+            howAr: "والآيةُ التي بعدها: ﴿إِن تَتَّقُواْ ٱللَّهَ يَجۡعَل لَّكُمۡ فُرۡقَانٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Anfal (8:28), read with 8:27, 8:29 and 64:15",
+        refAr: "سورة الأنفال، الآية ٢٨، مع الآيتين ٢٧ و٢٩ وسورة التغابن ١٥",
+        strength: "quran"
+      },
+      {
+        n: 29,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِن تَتَّقُواْ ٱللَّهَ يَجۡعَل لَّكُمۡ فُرۡقَانٗا وَيُكَفِّرۡ عَنكُمۡ سَيِّـَٔاتِكُمۡ وَيَغۡفِرۡ لَكُمۡۗ وَٱللَّهُ ذُو ٱلۡفَضۡلِ ٱلۡعَظِيمِ",
+        why: "Believers, if you are mindful of Allah, He will give you a criterion, wipe away your bad deeds and forgive you; and Allah is the Lord of great bounty.\n\nIbn Kathir reports that Ibn Abbas and others explained the criterion as a way out, and Ibn Ishaq as a standard that separates truth from falsehood.\n\nAt-Talaq makes a close promise: whoever is mindful of Allah, He makes a way out for him (65:2). And the verse before named the trial it protects against: wealth and children (8:28).",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِن تَتَّقُواْ ٱللَّهَ يَجۡعَل لَّكُمۡ فُرۡقَانٗا وَيُكَفِّرۡ عَنكُمۡ سَيِّـَٔاتِكُمۡ وَيَغۡفِرۡ لَكُمۡۗ وَٱللَّهُ ذُو ٱلۡفَضۡلِ ٱلۡعَظِيمِ﴾.\n\nينقل ابنُ كثير أنّ ابن عبّاس وغيره فسّروا الفرقانَ بالمخرج، وفسّره ابنُ إسحاق بما يفرّق بين الحقّ والباطل.\n\nوسورةُ الطلاق تعد وعدًا قريبًا: ﴿وَمَن يَتَّقِ ٱللَّهَ يَجۡعَل لَّهُۥ مَخۡرَجٗا﴾. والآيةُ قبلها ذكرت الفتنةَ التي يحمي منها: المال والولد (الأنفال ٢٨).",
+        plain: "Ibn Kathir reports that Ibn Abbas and others explained the criterion as a way out, and Ibn Ishaq as a standard that separates truth from falsehood. At-Talaq makes a close promise: whoever is mindful of Allah, He makes a way out for him (65:2). And the verse before named the trial it protects against: wealth and children (8:28).",
+        plainAr: "ينقل ابنُ كثير أنّ ابن عبّاس وغيره فسّروا الفرقانَ بالمخرج، وفسّره ابنُ إسحاق بما يفرّق بين الحقّ والباطل. وسورةُ الطلاق تعد وعدًا قريبًا (الطلاق ٢): من اتّقى اللهَ جعل له مخرجًا. والآيةُ قبلها ذكرت الفتنةَ التي يحمي منها: المال والولد (الأنفال ٢٨).",
+        links: [
+          {
+            ref: "Surah Al-Anfal (8:28)",
+            ar: "وَٱعۡلَمُوٓاْ أَنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞ وَأَنَّ ٱللَّهَ عِندَهُۥٓ أَجۡرٌ عَظِيمٞ",
+            en: "And know that your properties and your children are but a trial and that Allah has with Him a great reward.",
+            how: "The verse before: your wealth and your children are a trial.",
+            howAr: "والآيةُ التي قبلها: ﴿وَٱعۡلَمُوٓاْ أَنَّمَآ أَمۡوَٰلُكُمۡ وَأَوۡلَٰدُكُمۡ فِتۡنَةٞ﴾."
+          },
+          {
+            ref: "Surah At-Talaq (65:2)",
+            ar: "فَإِذَا بَلَغۡنَ أَجَلَهُنَّ فَأَمۡسِكُوهُنَّ بِمَعۡرُوفٍ أَوۡ فَارِقُوهُنَّ بِمَعۡرُوفٖ وَأَشۡهِدُواْ ذَوَيۡ عَدۡلٖ مِّنكُمۡ وَأَقِيمُواْ ٱلشَّهَٰدَةَ لِلَّهِۚ ذَٰلِكُمۡ يُوعَظُ بِهِۦ مَن كَانَ يُؤۡمِنُ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ وَمَن يَتَّقِ ٱللَّهَ يَجۡعَل لَّهُۥ مَخۡرَجٗا",
+            en: "And when they have [nearly] fulfilled their term, either retain them according to acceptable terms or part with them according to acceptable terms. And bring to witness two just men from among you and establish the testimony for [the acceptance of] Allah. That is instructed to whoever should believe in Allah and the Last day. And whoever fears Allah - He will make for him a way out",
+            how: "A close promise in At-Talaq: whoever is mindful of Allah, He makes a way out for him.",
+            howAr: "ووعدٌ قريبٌ في سورة الطلاق: ﴿وَمَن يَتَّقِ ٱللَّهَ يَجۡعَل لَّهُۥ مَخۡرَجٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Anfal (8:29), with Ibn Kathir's tafsir; read with 8:28 and 65:2",
+        refAr: "سورة الأنفال، الآية ٢٩، مع تفسير ابن كثير؛ ومع الآية ٢٨ وسورة الطلاق ٢",
+        strength: "tafsir"
       }
     ]
   },
@@ -17105,6 +17234,33 @@ const TADABBUR = {
         ref: "Surah Al-Hadid (57:24), read with 57:23 and 57:25",
         refAr: "سورة الحديد، الآية ٢٤، مع الآيتين ٢٣ و٢٥",
         strength: "quran"
+      },
+      {
+        n: 11,
+        ar: "مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥ وَلَهُۥٓ أَجۡرٞ كَرِيمٞ",
+        why: "Who is it that will lend Allah a goodly loan, so He multiplies it for him, and he has a generous reward?\n\nAl-Baqarah asks in nearly the same words (2:245). Here the promise adds a second gift: besides the multiplying, a generous reward.\n\nAt-Taghabun completes the offer with forgiveness (64:17).",
+        whyAr: "﴿مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥ وَلَهُۥٓ أَجۡرٞ كَرِيمٞ﴾.\n\nوسورةُ البقرة تسأل بكلماتٍ قريبة (البقرة ٢٤٥). وهنا يضيف الوعدُ عطيّةً ثانية: مع المضاعفة أجرٌ كريم.\n\nوسورةُ التغابن تكمل العرضَ بالمغفرة (التغابن ١٧).",
+        plain: "Al-Baqarah asks in nearly the same words (2:245). Here the promise adds a second gift: besides the multiplying, a generous reward. At-Taghabun completes the offer with forgiveness (64:17).",
+        plainAr: "سورةُ البقرة تسأل بكلماتٍ قريبة (البقرة ٢٤٥). وهنا يضيف الوعدُ عطيّةً ثانية: مع المضاعفة أجرٌ كريم. وسورةُ التغابن تكمل العرضَ بالمغفرة (التغابن ١٧).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:245)",
+            ar: "مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥٓ أَضۡعَافٗا كَثِيرَةٗۚ وَٱللَّهُ يَقۡبِضُ وَيَبۡصُۜطُ وَإِلَيۡهِ تُرۡجَعُونَ",
+            en: "Who is it that would loan Allah a goodly loan so He may multiply it for him many times over? And it is Allah who withholds and grants abundance, and to Him you will be returned.",
+            how: "The same question in Al-Baqarah: so He multiplies it for him many times over.",
+            howAr: "والسؤالُ نفسُه في سورة البقرة: ﴿مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥٓ أَضۡعَافٗا كَثِيرَةٗۚ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:17)",
+            ar: "إِن تُقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعِفۡهُ لَكُمۡ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ شَكُورٌ حَلِيمٌ",
+            en: "If you loan Allah a goodly loan, He will multiply it for you and forgive you. And Allah is Most Appreciative and Forbearing.",
+            how: "At-Taghabun adds forgiveness: He will multiply it for you and forgive you.",
+            howAr: "وسورةُ التغابن تزيد المغفرة: ﴿إِن تُقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعِفۡهُ لَكُمۡ وَيَغۡفِرۡ لَكُمۡۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:11), read with 2:245 and 64:17",
+        refAr: "سورة الحديد، الآية ١١، مع سورة البقرة ٢٤٥ وسورة التغابن ١٧",
+        strength: "quran"
       }
     ]
   },
@@ -18463,6 +18619,13 @@ const TADABBUR = {
             en: "He knows what is within the heavens and earth and knows what you conceal and what you declare. And Allah is Knowing of that within the breasts.",
             how: "The verse after: He knows what you keep secret and what you make known.",
             howAr: "والآيةُ التي بعدها: ﴿وَيَعۡلَمُ مَا تُسِرُّونَ وَمَا تُعۡلِنُونَۚ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:2)",
+            ar: "هُوَ ٱلَّذِي خَلَقَكُمۡ فَمِنكُمۡ كَافِرٞ وَمِنكُم مُّؤۡمِنٞۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٌ",
+            en: "It is He who created you, and among you is the disbeliever, and among you is the believer. And Allah, of what you do, is Seeing.",
+            how: "The verse before: He is the One who created you; some of you disbelieve and some believe.",
+            howAr: "والآيةُ التي قبلها: ﴿هُوَ ٱلَّذِي خَلَقَكُمۡ فَمِنكُمۡ كَافِرٞ وَمِنكُم مُّؤۡمِنٞۚ﴾."
           }
         ],
         ref: "Surah At-Taghabun (64:3), read with 64:4 and 82:8",
@@ -18551,11 +18714,85 @@ const TADABBUR = {
             en: "Who is it that would loan Allah a goodly loan so He may multiply it for him many times over? And it is Allah who withholds and grants abundance, and to Him you will be returned.",
             how: "The same loan in Al-Baqarah: who will lend Allah a goodly loan, so He multiplies it for him many times over?",
             howAr: "والقرضُ نفسُه في سورة البقرة: ﴿مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥٓ أَضۡعَافٗا كَثِيرَةٗۚ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:11)",
+            ar: "مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥ وَلَهُۥٓ أَجۡرٞ كَرِيمٞ",
+            en: "Who is it that would loan Allah a goodly loan so He will multiply it for him and he will have a noble reward?",
+            how: "The same question in Al-Hadid: who will lend Allah a goodly loan, and have a generous reward?",
+            howAr: "والسؤالُ نفسُه في سورة الحديد: ﴿مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥ وَلَهُۥٓ أَجۡرٞ كَرِيمٞ﴾."
           }
         ],
         ref: "Surah At-Taghabun (64:17), read with 64:16",
         refAr: "سورة التغابن، الآية ١٧، مع الآية ١٦",
         strength: "quran"
+      },
+      {
+        n: 1,
+        ar: "يُسَبِّحُ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ لَهُ ٱلۡمُلۡكُ وَلَهُ ٱلۡحَمۡدُۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ",
+        why: "Everything in the heavens and everything on the earth glorifies Allah. His is the kingdom and His is the praise, and He has power over all things.\n\nThe surah opens with the whole of creation in worship, then names three things that belong to Allah alone: the kingdom, the praise, and power over everything.\n\nThe next verse turns to people: He created you, and some of you disbelieve and some believe (64:2).",
+        whyAr: "﴿يُسَبِّحُ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ لَهُ ٱلۡمُلۡكُ وَلَهُ ٱلۡحَمۡدُۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ﴾.\n\nتبدأ السورةُ بالخلق كلّه في عبادة، ثم تذكر ثلاثةَ أمورٍ لله وحده: المُلك، والحمد، والقدرةُ التامّة.\n\nوالآيةُ التالية تلتفت إلى الناس: ﴿هُوَ ٱلَّذِي خَلَقَكُمۡ فَمِنكُمۡ كَافِرٞ وَمِنكُم مُّؤۡمِنٞۚ﴾.",
+        plain: "The surah opens with the whole of creation in worship, then names three things that belong to Allah alone: the kingdom, the praise, and power over everything. The next verse turns to people: He created you, and some of you disbelieve and some believe (64:2).",
+        plainAr: "تبدأ السورةُ بالخلق كلّه في عبادة، ثم تذكر ثلاثةَ أمورٍ لله وحده: المُلك، والحمد، والقدرةُ التامّة. والآيةُ التالية تلتفت إلى الناس، وهم الجزءُ الذي يختار من الخلق (التغابن ٢): منهم الكافر ومنهم المؤمن.",
+        links: [
+          {
+            ref: "Surah At-Taghabun (64:2)",
+            ar: "هُوَ ٱلَّذِي خَلَقَكُمۡ فَمِنكُمۡ كَافِرٞ وَمِنكُم مُّؤۡمِنٞۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٌ",
+            en: "It is He who created you, and among you is the disbeliever, and among you is the believer. And Allah, of what you do, is Seeing.",
+            how: "The verse after: He created you, and some of you disbelieve and some believe.",
+            howAr: "والآيةُ التي بعدها: ﴿هُوَ ٱلَّذِي خَلَقَكُمۡ فَمِنكُمۡ كَافِرٞ وَمِنكُم مُّؤۡمِنٞۚ﴾."
+          }
+        ],
+        ref: "Surah At-Taghabun (64:1), read with 64:2",
+        refAr: "سورة التغابن، الآية ١، مع الآية ٢",
+        strength: "quran"
+      },
+      {
+        n: 2,
+        ar: "هُوَ ٱلَّذِي خَلَقَكُمۡ فَمِنكُمۡ كَافِرٞ وَمِنكُم مُّؤۡمِنٞۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٌ",
+        why: "He is the One who created you; some of you disbelieve and some believe; and Allah sees what you do.\n\nAll of creation glorifies Him (64:1), but among people the paths divide: the same Creator, and two answers to Him. The verse ends by reminding both that He sees what they do.\n\nThe next verse continues the reminder: He created the heavens and the earth in truth, shaped you and made your shapes beautiful (64:3).",
+        whyAr: "﴿هُوَ ٱلَّذِي خَلَقَكُمۡ فَمِنكُمۡ كَافِرٞ وَمِنكُم مُّؤۡمِنٞۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٌ﴾.\n\nالخلقُ كلّه يسبّحه (التغابن ١)، لكنّ الطرقَ تفترق بين الناس: خالقٌ واحد، وجوابان له. وتُختم الآيةُ بتذكير الفريقين بأنّه يرى ما يعملون.\n\nوالآيةُ التالية تكمل التذكير: ﴿خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِٱلۡحَقِّ وَصَوَّرَكُمۡ فَأَحۡسَنَ صُوَرَكُمۡۖ﴾.",
+        plain: "All of creation glorifies Him (64:1), but among people the paths divide: the same Creator, and two answers to Him. The verse ends by reminding both that He sees what they do. The next verse continues the reminder: He created the heavens and the earth in truth, shaped you and made your shapes beautiful (64:3).",
+        plainAr: "الخلقُ كلّه يسبّحه (التغابن ١)، لكنّ الطرقَ تفترق بين الناس: خالقٌ واحد، وجوابان له. وتُختم الآيةُ بتذكير الفريقين بأنّه يرى ما يعملون. والآيةُ التالية تكمل التذكير (التغابن ٣): خلقَ الكونَ لغاية، وأحسن صورَ الناس.",
+        links: [
+          {
+            ref: "Surah At-Taghabun (64:1)",
+            ar: "يُسَبِّحُ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ لَهُ ٱلۡمُلۡكُ وَلَهُ ٱلۡحَمۡدُۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ",
+            en: "Whatever is in the heavens and whatever is on the earth is exalting Allah. To Him belongs dominion, and to Him belongs [all] praise, and He is over all things competent.",
+            how: "The verse before: everything in the heavens and on the earth glorifies Allah.",
+            howAr: "والآيةُ التي قبلها: ﴿يُسَبِّحُ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:3)",
+            ar: "خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِٱلۡحَقِّ وَصَوَّرَكُمۡ فَأَحۡسَنَ صُوَرَكُمۡۖ وَإِلَيۡهِ ٱلۡمَصِيرُ",
+            en: "He created the heavens and earth in truth and formed you and perfected your forms; and to Him is the [final] destination.",
+            how: "The verse after: He created the heavens and the earth in truth, and shaped you.",
+            howAr: "والآيةُ التي بعدها: ﴿خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِٱلۡحَقِّ وَصَوَّرَكُمۡ﴾."
+          }
+        ],
+        ref: "Surah At-Taghabun (64:2), read with 64:1 and 64:3",
+        refAr: "سورة التغابن، الآية ٢، مع الآيتين ١ و٣",
+        strength: "quran"
+      },
+      {
+        n: 9,
+        ar: "يَوۡمَ يَجۡمَعُكُمۡ لِيَوۡمِ ٱلۡجَمۡعِۖ ذَٰلِكَ يَوۡمُ ٱلتَّغَابُنِۗ وَمَن يُؤۡمِنۢ بِٱللَّهِ وَيَعۡمَلۡ صَٰلِحٗا يُكَفِّرۡ عَنۡهُ سَيِّـَٔاتِهِۦ وَيُدۡخِلۡهُ جَنَّٰتٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدٗاۚ ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ",
+        why: "The Day He gathers you for the Day of Gathering — that is the Day of mutual loss and gain. Whoever believes in Allah and does good, He will wipe away his bad deeds and admit him to gardens with rivers flowing beneath, remaining in them forever; that is the great triumph.\n\nIbn Kathir reports from Ibn Abbas that at-Taghabun is one of the names of the Day of Resurrection, because on it the people of Paradise outdo the people of the Fire. The surah takes its name from this word.\n\nAl Imran names the same triumph: whoever is moved away from the Fire and admitted to Paradise has truly triumphed (3:185).",
+        whyAr: "﴿يَوۡمَ يَجۡمَعُكُمۡ لِيَوۡمِ ٱلۡجَمۡعِۖ ذَٰلِكَ يَوۡمُ ٱلتَّغَابُنِۗ وَمَن يُؤۡمِنۢ بِٱللَّهِ وَيَعۡمَلۡ صَٰلِحٗا يُكَفِّرۡ عَنۡهُ سَيِّـَٔاتِهِۦ وَيُدۡخِلۡهُ جَنَّٰتٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدٗاۚ ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ﴾.\n\nينقل ابنُ كثير عن ابن عبّاس أنّ التغابن من أسماء يوم القيامة، لأنّ أهلَ الجنّة يغبنون فيه أهلَ النار. ومن هذه الكلمة أخذت السورةُ اسمها.\n\nوسورةُ آل عمران تذكر الفوزَ نفسه: ﴿فَمَن زُحۡزِحَ عَنِ ٱلنَّارِ وَأُدۡخِلَ ٱلۡجَنَّةَ فَقَدۡ فَازَۗ﴾.",
+        plain: "Ibn Kathir reports from Ibn Abbas that at-Taghabun is one of the names of the Day of Resurrection, because on it the people of Paradise outdo the people of the Fire. The surah takes its name from this word. Al Imran names the same triumph: whoever is moved away from the Fire and admitted to Paradise has truly triumphed (3:185).",
+        plainAr: "ينقل ابنُ كثير عن ابن عبّاس أنّ التغابن من أسماء يوم القيامة، لأنّ أهلَ الجنّة يغبنون فيه أهلَ النار. ومن هذه الكلمة أخذت السورةُ اسمها. وسورةُ آل عمران تذكر الفوزَ نفسه (آل عمران ١٨٥): الفائزُ من نجا من النار ونال الجنّة.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:185)",
+            ar: "كُلُّ نَفۡسٖ ذَآئِقَةُ ٱلۡمَوۡتِۗ وَإِنَّمَا تُوَفَّوۡنَ أُجُورَكُمۡ يَوۡمَ ٱلۡقِيَٰمَةِۖ فَمَن زُحۡزِحَ عَنِ ٱلنَّارِ وَأُدۡخِلَ ٱلۡجَنَّةَ فَقَدۡ فَازَۗ وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَآ إِلَّا مَتَٰعُ ٱلۡغُرُورِ",
+            en: "Every soul will taste death, and you will only be given your [full] compensation on the Day of Resurrection. So he who is drawn away from the Fire and admitted to Paradise has attained [his desire]. And what is the life of this world except the enjoyment of delusion.",
+            how: "The same triumph in Al Imran: whoever is moved away from the Fire and admitted to Paradise has triumphed.",
+            howAr: "والفوزُ نفسُه في سورة آل عمران: ﴿فَمَن زُحۡزِحَ عَنِ ٱلنَّارِ وَأُدۡخِلَ ٱلۡجَنَّةَ فَقَدۡ فَازَۗ﴾."
+          }
+        ],
+        ref: "Surah At-Taghabun (64:9), with Ibn Kathir's tafsir (from Ibn Abbas); read with 3:185",
+        refAr: "سورة التغابن، الآية ٩، مع تفسير ابن كثير عن ابن عبّاس؛ ومع سورة آل عمران ١٨٥",
+        strength: "tafsir"
       }
     ]
   },
@@ -18650,6 +18887,13 @@ const TADABBUR = {
             en: "And if you divorce them before you have touched them and you have already specified for them an obligation, then [give] half of what you specified - unless they forego the right or the one in whose hand is the marriage contract foregoes it. And to forego it is nearer to righteousness. And do not forget graciousness between you. Indeed Allah, of whatever you do, is Seeing.",
             how: "Al-Baqarah says the same inside a divorce: do not forget graciousness between you.",
             howAr: "البقرةُ تقول ذلك في الطلاق أيضًا: ﴿وَلَا تَنسَوُاْ ٱلۡفَضۡلَ بَيۡنَكُمۡۚ﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:29)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِن تَتَّقُواْ ٱللَّهَ يَجۡعَل لَّكُمۡ فُرۡقَانٗا وَيُكَفِّرۡ عَنكُمۡ سَيِّـَٔاتِكُمۡ وَيَغۡفِرۡ لَكُمۡۗ وَٱللَّهُ ذُو ٱلۡفَضۡلِ ٱلۡعَظِيمِ",
+            en: "O you who have believed, if you fear Allah, He will grant you a criterion and will remove from you your misdeeds and forgive you. And Allah is the possessor of great bounty.",
+            how: "A close promise in Al-Anfal: if you are mindful of Allah, He will give you a criterion.",
+            howAr: "ووعدٌ قريبٌ في سورة الأنفال: ﴿إِن تَتَّقُواْ ٱللَّهَ يَجۡعَل لَّكُمۡ فُرۡقَانٗا﴾."
           }
         ],
         ref: "Surah At-Talaq (65:2)",
