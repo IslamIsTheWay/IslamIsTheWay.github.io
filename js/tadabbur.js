@@ -3283,6 +3283,13 @@ const TADABBUR = {
             en: "And when they have [nearly] fulfilled their term, either retain them according to acceptable terms or part with them according to acceptable terms. And bring to witness two just men from among you and establish the testimony for [the acceptance of] Allah. That is instructed to whoever should believe in Allah and the Last day. And whoever fears Allah - He will make for him a way out",
             how: "At-Talaq gives the same rule for every divorce: hold them back with kindness or part with them with kindness.",
             howAr: "والطلاقُ تذكر القاعدةَ نفسها: ﴿فَأَمۡسِكُوهُنَّ بِمَعۡرُوفٍ أَوۡ فَارِقُوهُنَّ بِمَعۡرُوفٖ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:236)",
+            ar: "لَّا جُنَاحَ عَلَيۡكُمۡ إِن طَلَّقۡتُمُ ٱلنِّسَآءَ مَا لَمۡ تَمَسُّوهُنَّ أَوۡ تَفۡرِضُواْ لَهُنَّ فَرِيضَةٗۚ وَمَتِّعُوهُنَّ عَلَى ٱلۡمُوسِعِ قَدَرُهُۥ وَعَلَى ٱلۡمُقۡتِرِ قَدَرُهُۥ مَتَٰعَۢا بِٱلۡمَعۡرُوفِۖ حَقًّا عَلَى ٱلۡمُحۡسِنِينَ",
+            en: "There is no blame upon you if you divorce women you have not touched nor specified for them an obligation. But give them [a gift of] compensation - the wealthy according to his capability and the poor according to his capability - a provision according to what is acceptable, a duty upon the doers of good.",
+            how: "The verse before: if no dowry was named, give her a gift, the wealthy according to his means and the poor according to his means.",
+            howAr: "والآيةُ التي قبلها: إن لم يُسمَّ مهرٌ فلها متاعٌ بالمعروف: ﴿عَلَى ٱلۡمُوسِعِ قَدَرُهُۥ وَعَلَى ٱلۡمُقۡتِرِ قَدَرُهُۥ﴾."
           }
         ],
         ref: "Surah Al-Baqarah (2:237), read with At-Talaq (65:2)",
@@ -3550,6 +3557,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Baqarah (2:232), read with 2:231; Sahih al-Bukhari 4529 (al-Hasan, on Ma'qil ibn Yasar)",
         refAr: "سورة البقرة، الآية ٢٣٢، مع الآية ٢٣١؛ صحيح البخاري ٤٥٢٩ عن الحسن في قصّة معقل بن يسار",
+        strength: "quran"
+      },
+      {
+        n: 236,
+        ar: "لَّا جُنَاحَ عَلَيۡكُمۡ إِن طَلَّقۡتُمُ ٱلنِّسَآءَ مَا لَمۡ تَمَسُّوهُنَّ أَوۡ تَفۡرِضُواْ لَهُنَّ فَرِيضَةٗۚ وَمَتِّعُوهُنَّ عَلَى ٱلۡمُوسِعِ قَدَرُهُۥ وَعَلَى ٱلۡمُقۡتِرِ قَدَرُهُۥ مَتَٰعَۢا بِٱلۡمَعۡرُوفِۖ حَقًّا عَلَى ٱلۡمُحۡسِنِينَ",
+        why: "There is no blame on you if you divorce women before you have touched them or fixed a dowry for them. But give them a gift — the wealthy according to his means and the poor according to his means — a fair provision, a duty on those who do good.\n\nEven when a marriage ends before it begins, the woman is not sent away empty-handed. Where no dowry was named, the husband gives a gift that fits what he can afford.\n\nThe verse calls it a duty on 'those who do good' — kindness is written into the law. The next verse covers the case where a dowry was named: she is owed half, unless she forgoes it; and it ends, do not forget kindness between you (2:237).",
+        whyAr: "﴿لَّا جُنَاحَ عَلَيۡكُمۡ إِن طَلَّقۡتُمُ ٱلنِّسَآءَ مَا لَمۡ تَمَسُّوهُنَّ أَوۡ تَفۡرِضُواْ لَهُنَّ فَرِيضَةٗۚ وَمَتِّعُوهُنَّ عَلَى ٱلۡمُوسِعِ قَدَرُهُۥ وَعَلَى ٱلۡمُقۡتِرِ قَدَرُهُۥ مَتَٰعَۢا بِٱلۡمَعۡرُوفِۖ حَقًّا عَلَى ٱلۡمُحۡسِنِينَ﴾.\n\nفحتى حين ينتهي الزواجُ قبل أن يبدأ، لا تُصرَف المرأةُ خاليةَ اليدين. وإن لم يُسمَّ مهر، يعطيها الزوجُ هديّةً تناسب ما يقدر عليه.\n\nوتجعل الآيةُ ذلك ﴿حَقًّا عَلَى ٱلۡمُحۡسِنِينَ﴾، فالإحسانُ مكتوبٌ في الحكم نفسه. والآيةُ التالية تذكر حالَ من سُمّي لها مهر: لها نصفُه إلا أن تعفو، وتُختم بقوله: ﴿وَلَا تَنسَوُاْ ٱلۡفَضۡلَ بَيۡنَكُمۡۚ﴾.",
+        plain: "Even when a marriage ends before it begins, the woman is not sent away empty-handed: where no dowry was named, the husband gives a gift that fits what he can afford. The verse calls it a duty on 'those who do good' — kindness is written into the law. The next verse covers the case where a dowry was named: she is owed half unless she forgoes it, and it ends, do not forget kindness between you (2:237).",
+        plainAr: "حتى حين ينتهي الزواجُ قبل أن يبدأ لا تُصرَف المرأةُ خاليةَ اليدين: إن لم يُسمَّ مهر أعطاها الزوجُ هديّةً تناسب ما يقدر عليه. وتجعل الآيةُ ذلك واجبًا على أهل الإحسان، فالإحسانُ مكتوبٌ في الحكم نفسه. والآيةُ التالية تذكر حالَ من سُمّي لها مهر: لها نصفُه إلا أن تعفو، وتُختم بالنهي عن نسيان المعروف بين الطرفين (البقرة ٢٣٧).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:235)",
+            ar: "وَلَا جُنَاحَ عَلَيۡكُمۡ فِيمَا عَرَّضۡتُم بِهِۦ مِنۡ خِطۡبَةِ ٱلنِّسَآءِ أَوۡ أَكۡنَنتُمۡ فِيٓ أَنفُسِكُمۡۚ عَلِمَ ٱللَّهُ أَنَّكُمۡ سَتَذۡكُرُونَهُنَّ وَلَٰكِن لَّا تُوَاعِدُوهُنَّ سِرًّا إِلَّآ أَن تَقُولُواْ قَوۡلٗا مَّعۡرُوفٗاۚ وَلَا تَعۡزِمُواْ عُقۡدَةَ ٱلنِّكَاحِ حَتَّىٰ يَبۡلُغَ ٱلۡكِتَٰبُ أَجَلَهُۥۚ وَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ يَعۡلَمُ مَا فِيٓ أَنفُسِكُمۡ فَٱحۡذَرُوهُۚ وَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ غَفُورٌ حَلِيمٞ",
+            en: "There is no blame upon you for that to which you [indirectly] allude concerning a proposal to women or for what you conceal within yourselves. Allah knows that you will have them in mind. But do not promise them secretly except for saying a proper saying. And do not determine to undertake a marriage contract until the decreed period reaches its end. And know that Allah knows what is within yourselves, so beware of Him. And know that Allah is Forgiving and Forbearing.",
+            how: "The verse before: no blame in hinting at a proposal to a widow in her waiting time.",
+            howAr: "والآيةُ التي قبلها: ﴿وَلَا جُنَاحَ عَلَيۡكُمۡ فِيمَا عَرَّضۡتُم بِهِۦ مِنۡ خِطۡبَةِ ٱلنِّسَآءِ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:237)",
+            ar: "وَإِن طَلَّقۡتُمُوهُنَّ مِن قَبۡلِ أَن تَمَسُّوهُنَّ وَقَدۡ فَرَضۡتُمۡ لَهُنَّ فَرِيضَةٗ فَنِصۡفُ مَا فَرَضۡتُمۡ إِلَّآ أَن يَعۡفُونَ أَوۡ يَعۡفُوَاْ ٱلَّذِي بِيَدِهِۦ عُقۡدَةُ ٱلنِّكَاحِۚ وَأَن تَعۡفُوٓاْ أَقۡرَبُ لِلتَّقۡوَىٰۚ وَلَا تَنسَوُاْ ٱلۡفَضۡلَ بَيۡنَكُمۡۚ إِنَّ ٱللَّهَ بِمَا تَعۡمَلُونَ بَصِيرٌ",
+            en: "And if you divorce them before you have touched them and you have already specified for them an obligation, then [give] half of what you specified - unless they forego the right or the one in whose hand is the marriage contract foregoes it. And to forego it is nearer to righteousness. And do not forget graciousness between you. Indeed Allah, of whatever you do, is Seeing.",
+            how: "The next verse: if a dowry was named, she is owed half; and do not forget kindness between you.",
+            howAr: "والآيةُ التالية: ﴿فَنِصۡفُ مَا فَرَضۡتُمۡ﴾، ﴿وَلَا تَنسَوُاْ ٱلۡفَضۡلَ بَيۡنَكُمۡۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:236), read with 2:235 and 2:237",
+        refAr: "سورة البقرة، الآية ٢٣٦، مع الآيتين ٢٣٥ و٢٣٧",
         strength: "quran"
       }
     ]
@@ -3898,6 +3932,26 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Kahf (18:107), read with 18:103-106 and 18:108; Sahih al-Bukhari 2790 (Abu Hurairah)",
         refAr: "سورة الكهف، الآية ١٠٧، مع الآيات ١٠٣ إلى ١٠٦ والآية ١٠٨؛ صحيح البخاري ٢٧٩٠ عن أبي هريرة",
+        strength: "quran"
+      },
+      {
+        n: 108,
+        ar: "خَٰلِدِينَ فِيهَا لَا يَبۡغُونَ عَنۡهَا حِوَلٗا",
+        why: "They will remain there forever, and will not wish to move from it.\n\nIn this world, people tire of every place, however beautiful, and look for something new. The verse says Paradise is not like that: no one there will ever want a change.\n\nIt completes the verse before: those who believe and do good deeds will have the gardens of Firdaws as their lodging (18:107). The lodging is permanent, and the heart is content with it.",
+        whyAr: "﴿خَٰلِدِينَ فِيهَا لَا يَبۡغُونَ عَنۡهَا حِوَلٗا﴾.\n\nفي الدنيا يملّ الناسُ كلَّ مكان، مهما كان جميلًا، ويبحثون عن جديد. والآيةُ تقول إنّ الجنّة ليست كذلك: لا يريد أحدٌ فيها تغييرًا أبدًا.\n\nوهي تكمل الآيةَ التي قبلها: ﴿إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ كَانَتۡ لَهُمۡ جَنَّٰتُ ٱلۡفِرۡدَوۡسِ نُزُلًا﴾. فالمنزلُ دائم، والقلبُ راضٍ به.",
+        plain: "In this world people tire of every place, however beautiful, and look for something new. The verse says Paradise is not like that: no one there will ever want a change. It completes the verse before: those who believe and do good deeds will have the gardens of Firdaws as their lodging (18:107). The lodging is permanent, and the heart is content with it.",
+        plainAr: "في الدنيا يملّ الناسُ كلَّ مكان، مهما كان جميلًا، ويبحثون عن جديد. والآيةُ تقول إنّ الجنّة ليست كذلك: لا يريد أحدٌ فيها تغييرًا أبدًا. وهي تكمل الآيةَ التي قبلها (الكهف ١٠٧): جنّاتُ الفردوس منزلٌ للمؤمنين العاملين. فالمنزلُ دائم، والقلبُ راضٍ به.",
+        links: [
+          {
+            ref: "Surah Al-Kahf (18:107)",
+            ar: "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ كَانَتۡ لَهُمۡ جَنَّٰتُ ٱلۡفِرۡدَوۡسِ نُزُلًا",
+            en: "Indeed, those who have believed and done righteous deeds - they will have the Gardens of Paradise as a lodging,",
+            how: "The verse before: those who believe and do good deeds will have the gardens of Firdaws as their lodging.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ كَانَتۡ لَهُمۡ جَنَّٰتُ ٱلۡفِرۡدَوۡسِ نُزُلًا﴾."
+          }
+        ],
+        ref: "Surah Al-Kahf (18:108), read with 18:107",
+        refAr: "سورة الكهف، الآية ١٠٨، مع الآية ١٠٧",
         strength: "quran"
       }
     ]
@@ -4663,6 +4717,33 @@ const TADABBUR = {
         ],
         ref: "Surah Ta-Ha (20:72), read with 20:70, 20:71 and 20:73",
         refAr: "سورة طه، الآية ٧٢، مع الآيات ٧٠ و٧١ و٧٣",
+        strength: "quran"
+      },
+      {
+        n: 73,
+        ar: "إِنَّآ ءَامَنَّا بِرَبِّنَا لِيَغۡفِرَ لَنَا خَطَٰيَٰنَا وَمَآ أَكۡرَهۡتَنَا عَلَيۡهِ مِنَ ٱلسِّحۡرِۗ وَٱللَّهُ خَيۡرٞ وَأَبۡقَىٰٓ",
+        why: "We have believed in our Lord, so that He may forgive us our sins and the magic you forced us into. Allah is better, and more lasting.\n\nThe magicians reveal something new here: Pharaoh had forced them into magic. Their first wish as believers is forgiveness — for their sins, and for the very skill that brought them to that day.\n\nAnd they end with a comparison: Allah is better than Pharaoh's reward, and more lasting than his punishment. The next verses give the two ends: whoever comes to his Lord a criminal has Hell; whoever comes a believer who did good has the highest ranks (20:74-75).",
+        whyAr: "﴿إِنَّآ ءَامَنَّا بِرَبِّنَا لِيَغۡفِرَ لَنَا خَطَٰيَٰنَا وَمَآ أَكۡرَهۡتَنَا عَلَيۡهِ مِنَ ٱلسِّحۡرِۗ وَٱللَّهُ خَيۡرٞ وَأَبۡقَىٰٓ﴾.\n\nيكشف السحرةُ هنا أمرًا جديدًا: فرعونُ هو الذي أجبرهم على السحر. وأوّلُ ما يطلبونه وهم مؤمنون المغفرة، لذنوبهم، وللمهارة نفسها التي جاءت بهم إلى ذلك اليوم.\n\nويختمون بمقارنة: ﴿وَٱللَّهُ خَيۡرٞ وَأَبۡقَىٰٓ﴾، خيرٌ من أجر فرعون، وأبقى من عذابه. والآياتُ التالية تذكر النهايتين، ومنها: ﴿وَمَن يَأۡتِهِۦ مُؤۡمِنٗا قَدۡ عَمِلَ ٱلصَّٰلِحَٰتِ فَأُوْلَٰٓئِكَ لَهُمُ ٱلدَّرَجَٰتُ ٱلۡعُلَىٰ﴾.",
+        plain: "The magicians reveal something new here: Pharaoh had forced them into magic. Their first wish as believers is forgiveness — for their sins, and for the very skill that brought them to that day. They end with a comparison: Allah is better than Pharaoh's reward, and more lasting than his punishment. The next verses give the two ends: Hell for whoever comes to his Lord a criminal, and the highest ranks for whoever comes a believer who did good (20:74-75).",
+        plainAr: "يكشف السحرةُ هنا أمرًا جديدًا: فرعونُ هو الذي أجبرهم على السحر. وأوّلُ ما يطلبونه وهم مؤمنون المغفرة، لذنوبهم وللمهارة نفسها التي جاءت بهم إلى ذلك اليوم. ويختمون بمقارنة: ثوابُ ربّهم أفضلُ من أجر فرعون، وعقابُه أدومُ من عذاب فرعون. والآياتُ التالية تذكر النهايتين: جهنّم لمن جاء ربَّه مجرمًا، والدرجاتُ العالية لمن جاءه مؤمنًا عاملًا للخير (طه ٧٤-٧٥).",
+        links: [
+          {
+            ref: "Surah Ta-Ha (20:72)",
+            ar: "قَالُواْ لَن نُّؤۡثِرَكَ عَلَىٰ مَا جَآءَنَا مِنَ ٱلۡبَيِّنَٰتِ وَٱلَّذِي فَطَرَنَاۖ فَٱقۡضِ مَآ أَنتَ قَاضٍۖ إِنَّمَا تَقۡضِي هَٰذِهِ ٱلۡحَيَوٰةَ ٱلدُّنۡيَآ",
+            en: "They said, \"Never will we prefer you over what has come to us of clear proofs and [over] He who created us. So decree whatever you are to decree. You can only decree for this worldly life.",
+            how: "The verse before: we will never prefer you over the clear proofs that have come to us — so decide whatever you will.",
+            howAr: "والآيةُ التي قبلها: ﴿لَن نُّؤۡثِرَكَ عَلَىٰ مَا جَآءَنَا مِنَ ٱلۡبَيِّنَٰتِ وَٱلَّذِي فَطَرَنَاۖ فَٱقۡضِ مَآ أَنتَ قَاضٍۖ﴾."
+          },
+          {
+            ref: "Surah Ta-Ha (20:75)",
+            ar: "وَمَن يَأۡتِهِۦ مُؤۡمِنٗا قَدۡ عَمِلَ ٱلصَّٰلِحَٰتِ فَأُوْلَٰٓئِكَ لَهُمُ ٱلدَّرَجَٰتُ ٱلۡعُلَىٰ",
+            en: "But whoever comes to Him as a believer having done righteous deeds - for those will be the highest degrees [in position]:",
+            how: "One of the two ends: whoever comes to Him a believer who did good deeds, for them are the highest ranks.",
+            howAr: "وإحدى النهايتين: ﴿وَمَن يَأۡتِهِۦ مُؤۡمِنٗا قَدۡ عَمِلَ ٱلصَّٰلِحَٰتِ فَأُوْلَٰٓئِكَ لَهُمُ ٱلدَّرَجَٰتُ ٱلۡعُلَىٰ﴾."
+          }
+        ],
+        ref: "Surah Ta-Ha (20:73), read with 20:72 and 20:74-75",
+        refAr: "سورة طه، الآية ٧٣، مع الآية ٧٢ والآيتين ٧٤ و٧٥",
         strength: "quran"
       }
     ]
@@ -8015,6 +8096,13 @@ const TADABBUR = {
             en: "Say, \"I only advise you of one [thing] - that you stand for Allah, [seeking truth] in pairs and individually, and then give thought.\" There is not in your companion any madness. He is only a warner to you before a severe punishment.",
             how: "Al-'Imran shows reflection as the habit of the people of understanding; Saba makes it the single instruction given to those still deciding: stand for Allah, then reflect.",
             howAr: "آلُ عمران تجعل التفكّرَ عادةَ أولي الألباب، وسبأٌ تجعله الوصيّةَ الواحدةَ لمن لم يحسم أمره بعد: ﴿إِنَّمَآ أَعِظُكُم بِوَٰحِدَةٍۖ أَن تَقُومُواْ لِلَّهِ مَثۡنَىٰ وَفُرَٰدَىٰ ثُمَّ تَتَفَكَّرُواْۚ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:190)",
+            ar: "إِنَّ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَٱخۡتِلَٰفِ ٱلَّيۡلِ وَٱلنَّهَارِ لَأٓيَٰتٖ لِّأُوْلِي ٱلۡأَلۡبَٰبِ",
+            en: "Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding.",
+            how: "The verse before: in the creation of the heavens and the earth, and the alternation of night and day, are signs for people of understanding.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَٱخۡتِلَٰفِ ٱلَّيۡلِ وَٱلنَّهَارِ لَأٓيَٰتٖ لِّأُوْلِي ٱلۡأَلۡبَٰبِ﴾."
           }
         ]
       },
@@ -8898,6 +8986,26 @@ const TADABBUR = {
         ],
         ref: "Surah Al 'Imran (3:63), read with 3:61-62",
         refAr: "سورة آل عمران، الآية ٦٣، مع الآيتين ٦١–٦٢",
+        strength: "quran"
+      },
+      {
+        n: 190,
+        ar: "إِنَّ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَٱخۡتِلَٰفِ ٱلَّيۡلِ وَٱلنَّهَارِ لَأٓيَٰتٖ لِّأُوْلِي ٱلۡأَلۡبَٰبِ",
+        why: "In the creation of the heavens and the earth, and the alternation of night and day, there are signs for people of understanding.\n\nThe verse does not ask for anything rare: the sky above, the ground below, and night following day — things everyone sees every day. The signs are in the ordinary, for those who think about it.\n\nIbn Abbas narrates that he spent a night in the house of his aunt Maymunah; in the last third of the night the Prophet ﷺ got up, looked at the sky and recited this verse, then made wudu, used the siwak and prayed (al-Bukhari 4569). The next verse describes the people of understanding: they remember Allah standing, sitting and on their sides, and reflect on the creation of the heavens and the earth (3:191).",
+        whyAr: "﴿إِنَّ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَٱخۡتِلَٰفِ ٱلَّيۡلِ وَٱلنَّهَارِ لَأٓيَٰتٖ لِّأُوْلِي ٱلۡأَلۡبَٰبِ﴾.\n\nفالآيةُ لا تطلب شيئًا نادرًا: السماءُ فوقك، والأرضُ تحتك، والليلُ يعقبه النهار، أشياءُ يراها كلُّ أحدٍ كلَّ يوم. فالآياتُ في المألوف، لمن يتفكّر فيه.\n\nوروى ابنُ عبّاس أنّه بات ليلةً في بيت خالته ميمونة. وفي الثلث الأخير من الليل قام النبيُّ ﷺ، ونظر إلى السماء وقرأ هذه الآية، ثم توضّأ واستاك وصلّى (البخاري ٤٥٦٩). والآيةُ التالية تصف أولي الألباب: ﴿ٱلَّذِينَ يَذۡكُرُونَ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِهِمۡ وَيَتَفَكَّرُونَ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ﴾.",
+        plain: "The verse does not ask for anything rare: the sky above, the ground below, and night following day — things everyone sees every day. The signs are in the ordinary, for those who think about it. Ibn Abbas, staying with his aunt Maymunah, saw the Prophet ﷺ get up in the last third of the night, look at the sky and recite this verse, then make wudu and pray (al-Bukhari 4569). The next verse describes the people of understanding: they remember Allah standing, sitting and lying down, and reflect on creation (3:191).",
+        plainAr: "لا تطلب الآيةُ شيئًا نادرًا: السماءُ فوقك، والأرضُ تحتك، والليلُ يعقبه النهار، أشياءُ يراها كلُّ أحدٍ كلَّ يوم. فالآياتُ في المألوف، لمن يتفكّر فيه. ورأى ابنُ عبّاس، وقد بات عند خالته ميمونة، النبيَّ ﷺ يقوم في الثلث الأخير من الليل، فينظر إلى السماء ويقرأ هذه الآية، ثم يتوضّأ ويصلّي (البخاري ٤٥٦٩). والآيةُ التالية تصف أولي الألباب: يذكرون اللهَ في كلّ أحوالهم، ويتفكّرون في الخلق (آل عمران ١٩١).",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:191)",
+            ar: "ٱلَّذِينَ يَذۡكُرُونَ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِهِمۡ وَيَتَفَكَّرُونَ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ رَبَّنَا مَا خَلَقۡتَ هَٰذَا بَٰطِلٗا سُبۡحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ",
+            en: "Who remember Allah while standing or sitting or [lying] on their sides and give thought to the creation of the heavens and the earth, [saying], \"Our Lord, You did not create this aimlessly; exalted are You [above such a thing]; then protect us from the punishment of the Fire.",
+            how: "The next verse: those who remember Allah standing, sitting and on their sides, and reflect on the creation of the heavens and the earth.",
+            howAr: "والآيةُ التالية: ﴿ٱلَّذِينَ يَذۡكُرُونَ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِهِمۡ وَيَتَفَكَّرُونَ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ﴾."
+          }
+        ],
+        ref: "Surah Al Imran (3:190), read with 3:191; Sahih al-Bukhari 4569 (Ibn Abbas)",
+        refAr: "سورة آل عمران، الآية ١٩٠، مع الآية ١٩١؛ صحيح البخاري ٤٥٦٩ عن ابن عبّاس",
         strength: "quran"
       }
     ]
@@ -16320,6 +16428,60 @@ const TADABBUR = {
         ref: "Surah Al-Mulk (67:24), read with 67:23 and 67:25",
         refAr: "سورة الملك، الآية ٢٤، مع الآيتين ٢٣ و٢٥",
         strength: "quran"
+      },
+      {
+        n: 5,
+        ar: "وَلَقَدۡ زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنۡيَا بِمَصَٰبِيحَ وَجَعَلۡنَٰهَا رُجُومٗا لِّلشَّيَٰطِينِۖ وَأَعۡتَدۡنَا لَهُمۡ عَذَابَ ٱلسَّعِيرِ",
+        why: "We have adorned the nearest heaven with lamps, and made them missiles against the devils, and prepared for them the punishment of the Blaze.\n\nOne creation, two purposes: the stars are beauty for those who look up, and a guard against those who try to steal what is said above. The verses before invite the reader to look again and again for any flaw in the sky (67:3-4).\n\nThe jinn describe the same guard from their side: we touched the heaven and found it filled with strong guards and flames (72:8). As-Saffat says it too: an adornment of stars, and protection from every rebellious devil (37:6-7).",
+        whyAr: "﴿وَلَقَدۡ زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنۡيَا بِمَصَٰبِيحَ وَجَعَلۡنَٰهَا رُجُومٗا لِّلشَّيَٰطِينِۖ وَأَعۡتَدۡنَا لَهُمۡ عَذَابَ ٱلسَّعِيرِ﴾.\n\nخلقٌ واحدٌ لغايتين: النجومُ زينةٌ لمن ينظر إلى السماء، وحراسةٌ ممّن يحاول استراقَ ما يُقال فوق. والآياتُ التي قبلها تدعو القارئ أن ينظر مرّةً بعد مرّة باحثًا عن خللٍ في السماء.\n\nوالجنُّ تصف الحراسةَ نفسها من جهتها: ﴿وَأَنَّا لَمَسۡنَا ٱلسَّمَآءَ فَوَجَدۡنَٰهَا مُلِئَتۡ حَرَسٗا شَدِيدٗا وَشُهُبٗا﴾. وسورةُ الصافّات تقولها أيضًا: ﴿إِنَّا زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنۡيَا بِزِينَةٍ ٱلۡكَوَاكِبِ﴾.",
+        plain: "One creation, two purposes: the stars are beauty for those who look up, and a guard against those who try to steal what is said above. The verses before invite the reader to look again and again for any flaw in the sky (67:3-4). The jinn describe the same guard from their side: the heaven filled with strong guards and flames (72:8). As-Saffat says it too: an adornment of stars, and protection from every rebellious devil (37:6-7).",
+        plainAr: "خلقٌ واحدٌ لغايتين: النجومُ زينةٌ لمن ينظر إلى السماء، وحراسةٌ ممّن يحاول استراقَ ما يُقال فوق. والآياتُ التي قبلها تدعو القارئ أن ينظر مرّةً بعد مرّة باحثًا عن خللٍ في السماء (الملك ٣-٤). والجنُّ تصف الحراسةَ نفسها من جهتها (الجن ٨): حرّاسٌ أشدّاء وشهب. وسورةُ الصافّات تقولها أيضًا (الصافات ٦-٧): النجومُ زينة، وهي حمايةٌ من الشياطين المتمرّدين.",
+        links: [
+          {
+            ref: "Surah Al-Jinn (72:8)",
+            ar: "وَأَنَّا لَمَسۡنَا ٱلسَّمَآءَ فَوَجَدۡنَٰهَا مُلِئَتۡ حَرَسٗا شَدِيدٗا وَشُهُبٗا",
+            en: "And we have sought [to reach] the heaven but found it filled with powerful guards and burning flames.",
+            how: "The jinn on the same guard: we touched the heaven and found it filled with strong guards and flames.",
+            howAr: "والجنُّ في الحراسة نفسها: ﴿وَأَنَّا لَمَسۡنَا ٱلسَّمَآءَ فَوَجَدۡنَٰهَا مُلِئَتۡ حَرَسٗا شَدِيدٗا وَشُهُبٗا﴾."
+          },
+          {
+            ref: "Surah As-Saffat (37:6)",
+            ar: "إِنَّا زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنۡيَا بِزِينَةٍ ٱلۡكَوَاكِبِ",
+            en: "Indeed, We have adorned the nearest heaven with an adornment of stars",
+            how: "As-Saffat on the same: We adorned the nearest heaven with an adornment of stars.",
+            howAr: "وسورةُ الصافّات في الأمر نفسه: ﴿إِنَّا زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنۡيَا بِزِينَةٍ ٱلۡكَوَاكِبِ﴾."
+          }
+        ],
+        ref: "Surah Al-Mulk (67:5), read with 67:3-4, 72:8 and 37:6-7",
+        refAr: "سورة الملك، الآية ٥، مع الآيتين ٣ و٤ وسورة الجن ٨ والصافات ٦ و٧",
+        strength: "quran"
+      },
+      {
+        n: 25,
+        ar: "وَيَقُولُونَ مَتَىٰ هَٰذَا ٱلۡوَعۡدُ إِن كُنتُمۡ صَٰدِقِينَ",
+        why: "And they say: when is this promise, if you are truthful?\n\nTold that they will be gathered before Allah (67:24), the deniers do not ask whether it is true, but when — as a challenge, not a question.\n\nThe next verse gives the answer the Prophet ﷺ was told to give: the knowledge of it is with Allah alone, and I am only a plain warner (67:26). The time is hidden; the warning is clear, and that is enough to act on.",
+        whyAr: "﴿وَيَقُولُونَ مَتَىٰ هَٰذَا ٱلۡوَعۡدُ إِن كُنتُمۡ صَٰدِقِينَ﴾.\n\nحين يُقال لهم إنّهم سيُحشرون إلى الله، لا يسأل المكذّبون هل هذا حقّ، بل متى، على سبيل التحدّي لا السؤال.\n\nوالآيةُ التالية تذكر الجوابَ الذي أُمر به النبيُّ ﷺ: ﴿قُلۡ إِنَّمَا ٱلۡعِلۡمُ عِندَ ٱللَّهِ وَإِنَّمَآ أَنَا۠ نَذِيرٞ مُّبِينٞ﴾. فالوقتُ خفيّ، والإنذارُ واضح، وهذا يكفي للعمل.",
+        plain: "Told that they will be gathered before Allah (67:24), the deniers do not ask whether it is true, but when — as a challenge, not a question. The next verse gives the answer the Prophet ﷺ was told to give: the knowledge of it is with Allah alone, and I am only a plain warner (67:26). The time is hidden; the warning is clear, and that is enough to act on.",
+        plainAr: "حين يُقال لهم إنّهم سيُحشرون إلى الله (الملك ٢٤)، لا يسأل المكذّبون هل هذا حقّ، بل متى، على سبيل التحدّي لا السؤال. والآيةُ التالية تذكر الجوابَ الذي أُمر به النبيُّ ﷺ (الملك ٢٦): موعدُه سرٌّ استأثر اللهُ بعلمه، والنبيُّ ﷺ مبلِّغٌ ينذر بوضوح. فالوقتُ خفيّ، والإنذارُ واضح، وهذا يكفي للعمل.",
+        links: [
+          {
+            ref: "Surah Al-Mulk (67:24)",
+            ar: "قُلۡ هُوَ ٱلَّذِي ذَرَأَكُمۡ فِي ٱلۡأَرۡضِ وَإِلَيۡهِ تُحۡشَرُونَ",
+            en: "Say, \"It is He who has multiplied you throughout the earth, and to Him you will be gathered.\"",
+            how: "The verse before: it is He who spread you over the earth, and to Him you will be gathered.",
+            howAr: "والآيةُ التي قبلها: ﴿قُلۡ هُوَ ٱلَّذِي ذَرَأَكُمۡ فِي ٱلۡأَرۡضِ وَإِلَيۡهِ تُحۡشَرُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mulk (67:26)",
+            ar: "قُلۡ إِنَّمَا ٱلۡعِلۡمُ عِندَ ٱللَّهِ وَإِنَّمَآ أَنَا۠ نَذِيرٞ مُّبِينٞ",
+            en: "Say, \"The knowledge is only with Allah, and I am only a clear warner.\"",
+            how: "The answer: the knowledge is with Allah alone, and I am only a plain warner.",
+            howAr: "والجواب: ﴿قُلۡ إِنَّمَا ٱلۡعِلۡمُ عِندَ ٱللَّهِ وَإِنَّمَآ أَنَا۠ نَذِيرٞ مُّبِينٞ﴾."
+          }
+        ],
+        ref: "Surah Al-Mulk (67:25), read with 67:24 and 67:26",
+        refAr: "سورة الملك، الآية ٢٥، مع الآيتين ٢٤ و٢٦",
+        strength: "quran"
       }
     ]
   },
@@ -18347,6 +18509,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Ahzab (33:6), read with 8:75; Sahih al-Bukhari 2399 (Abu Hurairah)",
         refAr: "سورة الأحزاب، الآية ٦، مع سورة الأنفال ٧٥؛ صحيح البخاري ٢٣٩٩ عن أبي هريرة",
+        strength: "quran"
+      },
+      {
+        n: 40,
+        ar: "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٖ مِّن رِّجَالِكُمۡ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَۗ وَكَانَ ٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٗا",
+        why: "Muhammad is not the father of any of your men, but the Messenger of Allah and the seal of the prophets. Allah knows all things.\n\nThe verse answers a question of its time: Ibn Umar narrates that Zayd ibn Harithah was called Zayd ibn Muhammad until the verse 'call them by their fathers' came down (al-Bukhari 4782, 33:5). It says plainly that he is no man's father by adoption — and then gives his true place: the Messenger, and the last of the prophets.\n\nAbu Hurairah narrates that the Prophet ﷺ compared himself and the prophets before him to a beautiful house with one brick missing in a corner; people walked around it admiring it and wishing the brick were in place. He said: I am that brick, and I am the seal of the prophets (al-Bukhari 3535). The same surah calls him closer to the believers than their own selves (33:6).",
+        whyAr: "﴿مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٖ مِّن رِّجَالِكُمۡ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَۗ وَكَانَ ٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٗا﴾.\n\nتجيب الآيةُ عن سؤالٍ في زمانها: روى ابنُ عمر أنّ زيدَ بن حارثة كان يُدعى زيدَ بن محمّد حتى نزل الأمرُ بدعوة الأبناء لآبائهم (البخاري ٤٧٨٢، الأحزاب ٥). فتقول بوضوح إنّه ليس أبًا لأحدٍ بالتبنّي، ثم تذكر منزلتَه الحقيقيّة: الرسول، وآخرُ الأنبياء.\n\nوروى أبو هريرة أنّ النبيَّ ﷺ شبّه نفسَه والأنبياءَ قبله ببيتٍ جميل ينقصه لبنةٌ في زاوية، والناسُ يطوفون به يعجبون منه ويتمنّون لو وُضعت تلك اللبنة. وقال: فأنا اللبنة، وأنا خاتمُ النبيّين (البخاري ٣٥٣٥). والسورةُ نفسُها تجعله أقربَ إلى المؤمنين من أنفسهم: ﴿ٱلنَّبِيُّ أَوۡلَىٰ بِٱلۡمُؤۡمِنِينَ مِنۡ أَنفُسِهِمۡۖ﴾.",
+        plain: "The verse answers a question of its time: Ibn Umar narrates that Zayd ibn Harithah was called Zayd ibn Muhammad until the verse 'call them by their fathers' came down (al-Bukhari 4782, 33:5). It says plainly that he is no man's father by adoption — then gives his true place: the Messenger, and the last of the prophets. The Prophet ﷺ compared the prophets to a beautiful house missing one brick, and said: I am that brick, and I am the seal of the prophets (al-Bukhari 3535, from Abu Hurairah). The same surah calls him closer to the believers than their own selves (33:6).",
+        plainAr: "تجيب الآيةُ عن سؤالٍ في زمانها: روى ابنُ عمر أنّ زيدَ بن حارثة كان يُدعى زيدَ بن محمّد حتى نزل الأمرُ بدعوة الأبناء لآبائهم (البخاري ٤٧٨٢، الأحزاب ٥). فتقول بوضوح إنّه ليس أبًا لأحدٍ بالتبنّي، ثم تذكر منزلتَه الحقيقيّة: الرسول، وآخرُ الأنبياء. وشبّه النبيُّ ﷺ الأنبياءَ ببيتٍ جميل تنقصه لبنة، وقال: فأنا اللبنة، وأنا خاتمُ النبيّين (البخاري ٣٥٣٥، عن أبي هريرة). والسورةُ نفسُها تجعله أقربَ إلى المؤمنين من أنفسهم (الأحزاب ٦).",
+        links: [
+          {
+            ref: "Surah Al-Ahzab (33:6)",
+            ar: "ٱلنَّبِيُّ أَوۡلَىٰ بِٱلۡمُؤۡمِنِينَ مِنۡ أَنفُسِهِمۡۖ وَأَزۡوَٰجُهُۥٓ أُمَّهَٰتُهُمۡۗ وَأُوْلُواْ ٱلۡأَرۡحَامِ بَعۡضُهُمۡ أَوۡلَىٰ بِبَعۡضٖ فِي كِتَٰبِ ٱللَّهِ مِنَ ٱلۡمُؤۡمِنِينَ وَٱلۡمُهَٰجِرِينَ إِلَّآ أَن تَفۡعَلُوٓاْ إِلَىٰٓ أَوۡلِيَآئِكُم مَّعۡرُوفٗاۚ كَانَ ذَٰلِكَ فِي ٱلۡكِتَٰبِ مَسۡطُورٗا",
+            en: "The Prophet is more worthy of the believers than themselves, and his wives are [in the position of] their mothers. And those of [blood] relationship are more entitled [to inheritance] in the decree of Allah than the [other] believers and the emigrants, except that you may do to your close associates a kindness [through bequest]. That was in the Book inscribed.",
+            how: "The same surah: the Prophet is closer to the believers than their own selves, and his wives are their mothers.",
+            howAr: "والسورةُ نفسُها: ﴿ٱلنَّبِيُّ أَوۡلَىٰ بِٱلۡمُؤۡمِنِينَ مِنۡ أَنفُسِهِمۡۖ وَأَزۡوَٰجُهُۥٓ أُمَّهَٰتُهُمۡۗ﴾."
+          },
+          {
+            ref: "Surah Al-Ahzab (33:5)",
+            ar: "ٱدۡعُوهُمۡ لِأٓبَآئِهِمۡ هُوَ أَقۡسَطُ عِندَ ٱللَّهِۚ فَإِن لَّمۡ تَعۡلَمُوٓاْ ءَابَآءَهُمۡ فَإِخۡوَٰنُكُمۡ فِي ٱلدِّينِ وَمَوَٰلِيكُمۡۚ وَلَيۡسَ عَلَيۡكُمۡ جُنَاحٞ فِيمَآ أَخۡطَأۡتُم بِهِۦ وَلَٰكِن مَّا تَعَمَّدَتۡ قُلُوبُكُمۡۚ وَكَانَ ٱللَّهُ غَفُورٗا رَّحِيمًا",
+            en: "Call them by [the names of] their fathers; it is more just in the sight of Allah. But if you do not know their fathers - then they are [still] your brothers in religion and those entrusted to you. And there is no blame upon you for that in which you have erred but [only for] what your hearts intended. And ever is Allah Forgiving and Merciful.",
+            how: "The ruling on adoption earlier in the surah: call them by their fathers; that is more just with Allah.",
+            howAr: "وحكمُ التبنّي في أوّل السورة: ﴿ٱدۡعُوهُمۡ لِأٓبَآئِهِمۡ هُوَ أَقۡسَطُ عِندَ ٱللَّهِۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Ahzab (33:40), read with 33:5 and 33:6; Sahih al-Bukhari 3535 (Abu Hurairah)",
+        refAr: "سورة الأحزاب، الآية ٤٠، مع الآيتين ٥ و٦؛ صحيح البخاري ٣٥٣٥ عن أبي هريرة",
         strength: "quran"
       }
     ]
@@ -23591,6 +23780,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Isra (17:106), read with Al-Furqan (25:32)",
         refAr: "سورة الإسراء، الآية ١٠٦، مع سورة الفرقان ٣٢",
+        strength: "quran"
+      },
+      {
+        n: 1,
+        ar: "سُبۡحَٰنَ ٱلَّذِيٓ أَسۡرَىٰ بِعَبۡدِهِۦ لَيۡلٗا مِّنَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ إِلَى ٱلۡمَسۡجِدِ ٱلۡأَقۡصَا ٱلَّذِي بَٰرَكۡنَا حَوۡلَهُۥ لِنُرِيَهُۥ مِنۡ ءَايَٰتِنَآۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡبَصِيرُ",
+        why: "Glory be to the One who took His servant by night from the Sacred Mosque to the Farthest Mosque, whose surroundings We have blessed, to show him some of Our signs. He is the All-Hearing, the All-Seeing.\n\nThe surah opens with 'glory be' — a declaration that Allah is above every limit — because what follows is beyond any human means: a long journey done in part of one night.\n\nAnd of all the titles it could give the Prophet ﷺ in this moment of honour, it calls him 'His servant'. The purpose is named: to show him some of Our signs. An-Najm says of the same night: he saw some of the greatest signs of his Lord (53:18). The land around the Farthest Mosque is the blessed land to which Ibrahim and Lut were saved (21:71).",
+        whyAr: "﴿سُبۡحَٰنَ ٱلَّذِيٓ أَسۡرَىٰ بِعَبۡدِهِۦ لَيۡلٗا مِّنَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ إِلَى ٱلۡمَسۡجِدِ ٱلۡأَقۡصَا ٱلَّذِي بَٰرَكۡنَا حَوۡلَهُۥ لِنُرِيَهُۥ مِنۡ ءَايَٰتِنَآۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡبَصِيرُ﴾.\n\nتُفتتح السورةُ بالتسبيح، وهو تنزيهُ الله عن كلّ حدّ، لأنّ ما بعده فوق كلّ قدرةٍ بشريّة: رحلةٌ بعيدة في جزءٍ من ليلة.\n\nومن بين كلّ الألقاب التي يمكن أن يُكرَّم بها النبيُّ ﷺ في هذه اللحظة، يسمّيه ﴿بِعَبۡدِهِۦ﴾. والغايةُ مذكورة: ﴿لِنُرِيَهُۥ مِنۡ ءَايَٰتِنَآۚ﴾. وسورةُ النجم تقول عن الليلة نفسها: ﴿لَقَدۡ رَأَىٰ مِنۡ ءَايَٰتِ رَبِّهِ ٱلۡكُبۡرَىٰٓ﴾. والأرضُ حول المسجد الأقصى هي الأرضُ المباركة التي نُجّي إليها إبراهيمُ ولوط.",
+        plain: "The surah opens with 'glory be' — a declaration that Allah is above every limit — because what follows is beyond any human means: a long journey done in part of one night. Of all the titles it could give the Prophet ﷺ in this moment of honour, it calls him 'His servant'. The purpose is named: to show him some of Our signs; An-Najm says he saw some of the greatest signs of his Lord (53:18). The land around the Farthest Mosque is the blessed land to which Ibrahim and Lut were saved (21:71).",
+        plainAr: "تُفتتح السورةُ بالتسبيح، وهو تنزيهُ الله عن كلّ حدّ، لأنّ ما بعده فوق كلّ قدرةٍ بشريّة: رحلةٌ بعيدة في جزءٍ من ليلة. ومن بين كلّ الألقاب التي يمكن أن يُكرَّم بها النبيُّ ﷺ يسمّيه «عبده». والغايةُ مذكورة: أن يُريه بعضَ آياته، وسورةُ النجم تقول إنّه شاهد من أعظم علامات ربّه (النجم ١٨). والأرضُ حول المسجد الأقصى هي الأرضُ المباركة التي نُجّي إليها إبراهيمُ ولوط (الأنبياء ٧١).",
+        links: [
+          {
+            ref: "Surah Al-Anbiya (21:71)",
+            ar: "وَنَجَّيۡنَٰهُ وَلُوطًا إِلَى ٱلۡأَرۡضِ ٱلَّتِي بَٰرَكۡنَا فِيهَا لِلۡعَٰلَمِينَ",
+            en: "And We delivered him and Lot to the land which We had blessed for the worlds.",
+            how: "The blessed land: We saved him and Lut to the land We had blessed for all people.",
+            howAr: "والأرضُ المباركة: ﴿وَنَجَّيۡنَٰهُ وَلُوطًا إِلَى ٱلۡأَرۡضِ ٱلَّتِي بَٰرَكۡنَا فِيهَا لِلۡعَٰلَمِينَ﴾."
+          },
+          {
+            ref: "Surah An-Najm (53:18)",
+            ar: "لَقَدۡ رَأَىٰ مِنۡ ءَايَٰتِ رَبِّهِ ٱلۡكُبۡرَىٰٓ",
+            en: "He certainly saw of the greatest signs of his Lord.",
+            how: "What he saw that night: he saw some of the greatest signs of his Lord.",
+            howAr: "وما رآه تلك الليلة: ﴿لَقَدۡ رَأَىٰ مِنۡ ءَايَٰتِ رَبِّهِ ٱلۡكُبۡرَىٰٓ﴾."
+          }
+        ],
+        ref: "Surah Al-Isra (17:1), read with 53:18 and 21:71",
+        refAr: "سورة الإسراء، الآية ١، مع سورة النجم ١٨ والأنبياء ٧١",
         strength: "quran"
       }
     ]

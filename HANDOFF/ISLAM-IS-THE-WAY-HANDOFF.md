@@ -8515,6 +8515,15 @@ the home count 578 → 666, runs counted in full):**
     to the believers than themselves), 1041 (the eclipse, Abu Mas'ud); Ibn
     Kathir on the blessed land of 21:71 as ash-Sham. Return link added in
     6:76). Home 1050.
+60. 17:1, 33:40, 2:236, 18:108, 20:73, 67:5, 67:25 (pointed at) and 3:190
+    (Monday fill 28 December 2026, evening; al-Bukhari 3535 (the last
+    brick), 4782 (Zayd ibn Muhammad, Ibn Umar), 4569 (3:190 recited
+    looking at the sky, Ibn Abbas). Return links added in 2:237 and 3:191).
+    Home 1058. The first push was rejected (the Arabic-addresses commit
+    landed meanwhile); reset to origin/main and re-ran the set — bump-version
+    now also writes the ar/ twins (tools/arpages.py --check). That emptied
+    the pointed-at list again; well-known verses still unexplained (checked
+    28 Dec): 59:23, 2:21, 55:26, 29:57, 17:70, 94:6, 17:81.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
