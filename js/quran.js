@@ -29,6 +29,82 @@ function arCount(n, one, two, few, many) {
 function arCountAyah(n) { return arCount(n, "آية واحدة", "آيتان", "آيات", "آية"); }
 function arCountPage(n) { return arCount(n, "صفحة واحدة", "صفحتان", "صفحات", "صفحة"); }
 
+/* ---------- AL-TAFSIR AL-MUYASSAR: THE MEANING UNDER EVERY VERSE ----------
+   On the Arabic page every verse is followed by its plain meaning from
+   «التفسير الميسّر» (King Fahd Glorious Quran Printing Complex), the way the
+   English page follows it with Saheeh International. The owner approved "a
+   simple explanation for every verse" on 28 December 2026.
+
+   The text is js/muyassar/<surah>.js, written by tools/build-muyassar.py
+   from QuranEnc.com. ITS LICENCE ALLOWS NO CHANGE TO A WORD, and asks for
+   the publisher, the source and the version to be named: iitwMuySourceHtml
+   prints all three above the first verse. It is escaped, never edited.
+
+   It loads one surah at a time, only on the Arabic page (or when the page
+   switches to Arabic). openSurah waits for it briefly so it is drawn WITH
+   the verses — a link to 2:255 must still land on 2:255 — and if it is slow
+   the verses are drawn first and it is slotted in when it arrives. */
+const IITW_MUY_VERSION = "1.0.1";
+const IITW_MUY_STAMP = (function () {
+  try {
+    const me = (document.currentScript && document.currentScript.src) || "";
+    const q = me.indexOf("?");
+    return q >= 0 ? me.slice(q) : "";
+  } catch (e) { return ""; }
+})();
+const iitwMuyPending = {};
+function iitwMuyassarNeed(n) {
+  n = String(n);
+  if (window.MUYASSAR && window.MUYASSAR[n]) return Promise.resolve(window.MUYASSAR[n]);
+  if (iitwMuyPending[n]) return iitwMuyPending[n];
+  iitwMuyPending[n] = new Promise((resolve, reject) => {
+    const s = document.createElement("script");
+    s.src = "js/muyassar/" + n + ".js" + IITW_MUY_STAMP;
+    s.async = true;
+    s.onload = () => (window.MUYASSAR && window.MUYASSAR[n])
+      ? resolve(window.MUYASSAR[n]) : reject(new Error("muyassar " + n));
+    s.onerror = () => { delete iitwMuyPending[n]; reject(new Error("muyassar " + n)); };
+    document.head.appendChild(s);
+  });
+  return iitwMuyPending[n];
+}
+function iitwPageIsAr() { return document.documentElement.classList.contains("lang-ar"); }
+function iitwMuyEsc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+function iitwMuyHtml(s, a) {
+  const m = window.MUYASSAR && window.MUYASSAR[String(s)];
+  if (!m || !m[a - 1]) return "";
+  return '<div class="muyassar ar-only" dir="rtl" lang="ar"><span class="muy-tag">الميسّر</span> ' +
+    iitwMuyEsc(m[a - 1]) + '</div>';
+}
+function iitwMuySourceHtml(s) {
+  if (!(window.MUYASSAR && window.MUYASSAR[String(s)])) return "";
+  const link = "https://quranenc.com/ar/browse/arabic_moyassar/" + s;
+  return '<p class="muy-source">' +
+    '<span class="en-only">On the Arabic page, the line under each verse is its plain meaning from ' +
+    'al-Tafsir al-Muyassar, issued by the King Fahd Glorious Quran Printing Complex, word for word as ' +
+    'published on <a href="' + link + '" target="_blank" rel="noopener">QuranEnc.com</a>, version ' + IITW_MUY_VERSION + '.</span>' +
+    '<span class="ar-only" dir="rtl">السطر تحت كل آية هو معناها من «التفسير الميسّر»، الصادر عن مجمع الملك فهد ' +
+    'لطباعة المصحف الشريف، بنصّه كما نُشر في موسوعة القرآن الكريم ' +
+    '<a href="' + link + '" target="_blank" rel="noopener">QuranEnc.com</a>، الإصدار ' + IITW_MUY_VERSION + '.</span></p>';
+}
+/* The late path: the verses are already on screen. */
+function iitwMuyFill(s) {
+  const body = document.getElementById("modalBody");
+  if (!body || !window._openSurah || window._openSurah.n !== s || body.querySelector(".muyassar")) return;
+  body.querySelectorAll(".ayah-block").forEach(b => {
+    const at = b.querySelector(".arabic-text");
+    const h = iitwMuyHtml(s, parseInt(b.id.replace("ayah-", ""), 10));
+    if (at && h) { at.insertAdjacentHTML("afterend", h); b.classList.add("has-muy"); }
+  });
+  const first = body.querySelector(".reader-basmala") || body.querySelector(".ayah-block");
+  if (first && !body.querySelector(".muy-source")) first.insertAdjacentHTML("beforebegin", iitwMuySourceHtml(s));
+}
+document.addEventListener("iitw-lang", e => {
+  if (e.detail !== "ar" || !window._openSurah) return;
+  const s = window._openSurah.n;
+  iitwMuyassarNeed(s).then(() => iitwMuyFill(s)).catch(() => {});
+});
+
 document.addEventListener("DOMContentLoaded", () => {
   const grid = document.getElementById("surahGrid");
   if (!grid) return;
@@ -231,6 +307,17 @@ async function openSurah(surah) {
         await Promise.all([iitwQuranNeed(surah.n), iitwQuranNeed(1)]);
       } catch (e) { /* the fallback handles it */ }
     }
+    /* al-Muyassar (see iitwMuyassarNeed): drawn with the verses if it comes
+       within 2.5 seconds, slotted in when it comes otherwise, left out if it
+       cannot come at all (offline and never read before). */
+    if (iitwPageIsAr()) {
+      const muy = iitwMuyassarNeed(surah.n);
+      const inTime = await Promise.race([
+        muy.then(() => true, () => false),
+        new Promise(r => setTimeout(() => r(false), 2500))
+      ]);
+      if (!inTime) muy.then(() => iitwMuyFill(surah.n)).catch(() => {});
+    }
 
     const local = (typeof QURAN_TEXT !== "undefined") ? QURAN_TEXT[String(surah.n)] : null;
 
@@ -345,7 +432,8 @@ async function openSurah(surah) {
       &nbsp;·&nbsp; ${arabicAyahs.length} ${arabicAyahs.length === 1 ? "verse" : "verses"} — </span><span dir="rtl" style="font-family:'Amiri',serif;">في المصحف <strong>${toArabicDigits(pageCount)}</strong> ${pageCount === 1 ? "صفحة" : "صفحات"}، ${pageRangeAr}، وعدد آياتها ${toArabicDigits(arabicAyahs.length)}</span>
     </div>
     ${iitwSurahStoryHtml(surah.n) + iitwMiraclesHtml(surah.n)}
-    ${tad ? iitwTadabburSurahHtml(tad, surah) : iitwTadabburEmptyHtml(surah)}`;
+    ${tad ? iitwTadabburSurahHtml(tad, surah) : iitwTadabburEmptyHtml(surah)}
+    ${iitwMuySourceHtml(surah.n)}`;
 
     /* THE BASMALA, ON ITS OWN LINE, AS THE MUSHAF PRINTS IT.
        Every surah but at-Tawbah opens with it — centred, above verse 1, with
@@ -371,9 +459,11 @@ async function openSurah(surah) {
       const translation = translationAyahs[i] ? translationAyahs[i].text : "";
       const audioUrl = ayahAudioUrl(surah.n, ayah.numberInSurah);
       const cite = surah.n + ":" + ayah.numberInSurah;
+      const muy = iitwMuyHtml(surah.n, ayah.numberInSurah);
       html += `
-        <div class="ayah-block" id="ayah-${ayah.numberInSurah}">
+        <div class="ayah-block${muy ? " has-muy" : ""}" id="ayah-${ayah.numberInSurah}">
           <div class="arabic-text">${ayah.text} <span class="ayah-end" title="Verse ${ayah.numberInSurah}">${toArabicDigits(ayah.numberInSurah)}</span> <button onclick="playAyah('${audioUrl}', ${ayah.numberInSurah})" style="border:none;background:none;cursor:pointer;font-size:1.2rem;" title="Listen to this verse">🔊</button></div>
+          ${muy}
           <div class="translation-text" dir="ltr"><span class="ayah-num">${ayah.numberInSurah}</span>${translation}</div>
           <div class="ayah-cite"><span class="en-only">Surah ${surah.name} — <strong>${cite}</strong> </span><span dir="rtl" style="font-family:'Amiri',serif;">سورة ${surah.arabic || surah.name} — الآية ${toArabicDigits(ayah.numberInSurah)}</span></div>
           ${iitwLiveBtnHtml(surah.n, ayah.numberInSurah)}

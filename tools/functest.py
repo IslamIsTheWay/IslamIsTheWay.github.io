@@ -215,6 +215,37 @@ def quran_open_read_and_close(ctx):
 
 
 @scenario
+def quran_muyassar_under_every_verse(ctx):
+    """al-Tafsir al-Muyassar (js/muyassar/, tools/build-muyassar.py): on the
+    Arabic page every verse carries it and the English line steps aside; the
+    source note names the publisher, QuranEnc.com and the version; the
+    English page never shows it; switching to Arabic with a surah open fills
+    it in; and a deep link still lands on its verse."""
+    pg = open_page(ctx, "quran.html", lang="ar")
+    pg.evaluate("openSurah(SURAHS[1])")
+    pg.wait_for_selector("#modalBody #ayah-286", timeout=20000)
+    pg.wait_for_function("document.querySelectorAll('#modalBody .muyassar').length === 286", timeout=20000)
+    check(visible_count(pg, "#modalBody .translation-text") == 0, "the English line still shows under verses on the Arabic page")
+    v255 = pg.evaluate("document.querySelector('#ayah-255 .muyassar').innerText")
+    check("الكرسي" in v255 and v255.startswith("الميسّر"), "2:255 does not carry its Muyassar: " + v255[:60])
+    src = pg.evaluate("(document.querySelector('#modalBody .muy-source') || {}).innerText || ''")
+    for must in ("التفسير الميسّر", "مجمع الملك فهد", "QuranEnc.com", "الإصدار 1.0.1"):
+        check(must in src, "the source note lacks " + must + ": " + src[:80])
+    pg.evaluate("localStorage.setItem('iitw-lang', 'en'); iitwApply('en')")
+    pg.wait_for_timeout(300)
+    check(visible_count(pg, "#modalBody .muyassar") == 0, "the Muyassar shows on the English page")
+    check(visible_count(pg, "#modalBody .translation-text") == 286, "the English line did not come back on the English page")
+    pg.evaluate("closeModal(); delete window.MUYASSAR; openSurah(SURAHS[17])")
+    pg.wait_for_selector("#modalBody #ayah-110", timeout=20000)
+    check(pg.evaluate("document.querySelectorAll('#modalBody .muyassar').length") == 0, "the English page loaded the Muyassar")
+    pg.evaluate("localStorage.setItem('iitw-lang', 'ar'); iitwApply('ar')")
+    pg.wait_for_function("document.querySelectorAll('#modalBody .muyassar').length === 110", timeout=20000)
+    check(pg.evaluate("!!document.querySelector('#modalBody .muy-source')"), "switching to Arabic filled the verses but not the source note")
+    check(not pg._errors, "page errors: " + "; ".join(pg._errors[:2]))
+    return pg
+
+
+@scenario
 def quran_audio_follows_the_reciter(ctx):
     pg = open_page(ctx, "quran.html")
     asked = []

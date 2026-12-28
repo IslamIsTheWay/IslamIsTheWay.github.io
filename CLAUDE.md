@@ -113,6 +113,24 @@ drawn from two entries prints each page, `pg`), cuts every `{s:a|words}`
 from js/quran-text, and refuses four Mushaf words in a row typed loose, or
 two inside « ». Never edit js/raghib/ by hand.
 
+## AL-TAFSIR AL-MUYASSAR — THE ARABIC LINE UNDER EVERY VERSE (28 Dec 2026)
+
+On the Arabic page of the reader every verse is followed by its meaning from
+«التفسير الميسّر» (King Fahd Glorious Quran Printing Complex), in place of the
+English line. It is the Arabic counterpart of Saheeh International, not a new
+explanation panel, so the rule above still holds. The owner approved "a
+simple explanation for every verse" on 28 Dec 2026.
+
+`js/muyassar/<s>.js` is written by `tools/build-muyassar.py` from QuranEnc.com
+(key `arabic_moyassar`, version 1.0.1). THE LICENCE FORBIDS CHANGING A WORD
+and asks for the publisher, the source and the version to be named
+(`iitwMuySourceHtml` in js/quran.js does). Never edit js/muyassar/ by hand,
+never "fix" its spelling or its quotations, never run an Arabic rewrite over
+it. Now and then run `python -X utf8 tools/build-muyassar.py --check`: it
+compares every verse with QuranEnc. If QuranEnc updated the text, rebuild (no
+arguments) and change the version in the tool AND `IITW_MUY_VERSION` in
+js/quran.js. Test: functest `quran_muyassar_under_every_verse`.
+
 ## ADDING EXPLAINED VERSES (js/tadabbur.js) — HANDOFF PART 50
 
 When the owner says "continue" for the Quran page he means **new explained
