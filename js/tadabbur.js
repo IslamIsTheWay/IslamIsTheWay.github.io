@@ -23173,6 +23173,13 @@ const TADABBUR = {
             en: "And those who believed and whose descendants followed them in faith - We will join with them their descendants, and We will not deprive them of anything of their deeds. Every person, for what he earned, is retained.",
             how: "At-Tur gives the same joining: those whose offspring followed them in faith — We join their offspring with them.",
             howAr: "والطورُ تذكر الإلحاقَ نفسه: ﴿وَٱلَّذِينَ ءَامَنُواْ وَٱتَّبَعَتۡهُمۡ ذُرِّيَّتُهُم بِإِيمَٰنٍ أَلۡحَقۡنَا بِهِمۡ ذُرِّيَّتَهُمۡ﴾."
+          },
+          {
+            ref: "Surah Ghafir (40:9)",
+            ar: "وَقِهِمُ ٱلسَّيِّـَٔاتِۚ وَمَن تَقِ ٱلسَّيِّـَٔاتِ يَوۡمَئِذٖ فَقَدۡ رَحِمۡتَهُۥۚ وَذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ",
+            en: "And protect them from the evil consequences [of their deeds]. And he whom You protect from evil consequences that Day - You will have given him mercy. And that is the great attainment.\"",
+            how: "The verse after: protect them from evil deeds; that is the great triumph.",
+            howAr: "والآيةُ التي بعدها: ﴿وَقِهِمُ ٱلسَّيِّـَٔاتِۚ﴾، ﴿وَذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ﴾."
           }
         ],
         ref: "Surah Ghafir (40:8), read with 40:7 and At-Tur (52:21); 'and for you the same': Sahih Muslim 2732, from Abu ad-Darda'",
@@ -23298,6 +23305,121 @@ const TADABBUR = {
         ],
         ref: "Surah Ghafir (40:47), read with 40:46 and 40:48",
         refAr: "سورة غافر، الآية ٤٧، مع الآيتين ٤٦ و٤٨",
+        strength: "quran"
+      },
+      {
+        n: 9,
+        ar: "وَقِهِمُ ٱلسَّيِّـَٔاتِۚ وَمَن تَقِ ٱلسَّيِّـَٔاتِ يَوۡمَئِذٖ فَقَدۡ رَحِمۡتَهُۥۚ وَذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ",
+        why: "And protect them from evil deeds. Whoever You protect from evil deeds on that Day, You have shown him mercy; and that is the great triumph.\n\nThis is the end of the du'a of the angels who carry the Throne (40:7-9). They asked forgiveness for the believers, Paradise for them and their righteous families (40:8), and now protection from evil deeds.\n\nAnd they define the great triumph: to be protected on that Day. The angels' du'a for the believers ends with mercy, as it began: our Lord, You encompass all things in mercy and knowledge (40:7).",
+        whyAr: "﴿وَقِهِمُ ٱلسَّيِّـَٔاتِۚ وَمَن تَقِ ٱلسَّيِّـَٔاتِ يَوۡمَئِذٖ فَقَدۡ رَحِمۡتَهُۥۚ وَذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ﴾.\n\nهذا ختامُ دعاء حملة العرش من الملائكة (غافر ٧-٩). سألوا المغفرةَ للمؤمنين، والجنّةَ لهم وللصالحين من أهلهم (غافر ٨)، والآن الوقايةَ من السيّئات.\n\nويعرّفون الفوزَ العظيم: أن يُوقى الإنسانُ في ذلك اليوم. ودعاءُ الملائكة ينتهي بالرحمة كما بدأ: ﴿رَبَّنَا وَسِعۡتَ كُلَّ شَيۡءٖ رَّحۡمَةٗ وَعِلۡمٗا﴾.",
+        plain: "This is the end of the du'a of the angels who carry the Throne (40:7-9). They asked forgiveness for the believers, Paradise for them and their righteous families (40:8), and now protection from evil deeds. And they define the great triumph: to be protected on that Day. The angels' du'a for the believers ends with mercy, as it began: our Lord, You encompass all things in mercy and knowledge (40:7).",
+        plainAr: "هذا ختامُ دعاء حملة العرش من الملائكة (غافر ٧-٩). سألوا المغفرةَ للمؤمنين، والجنّةَ لهم وللصالحين من أهلهم (غافر ٨)، والآن الوقايةَ من السيّئات. ويعرّفون الفوزَ العظيم: أن يُوقى الإنسانُ في ذلك اليوم. ودعاءُ الملائكة ينتهي بالرحمة كما بدأ (غافر ٧): برحمة الله وعلمه اللذين يشملان كلَّ شيء.",
+        links: [
+          {
+            ref: "Surah Ghafir (40:8)",
+            ar: "رَبَّنَا وَأَدۡخِلۡهُمۡ جَنَّٰتِ عَدۡنٍ ٱلَّتِي وَعَدتَّهُمۡ وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۚ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+            en: "Our Lord, and admit them to gardens of perpetual residence which You have promised them and whoever was righteous among their fathers, their spouses and their offspring. Indeed, it is You who is the Exalted in Might, the Wise.",
+            how: "The verse before: our Lord, admit them into the gardens of permanence You promised them, and the righteous of their families.",
+            howAr: "والآيةُ التي قبلها: ﴿رَبَّنَا وَأَدۡخِلۡهُمۡ جَنَّٰتِ عَدۡنٍ ٱلَّتِي وَعَدتَّهُمۡ﴾."
+          }
+        ],
+        ref: "Surah Ghafir (40:9), read with 40:7-8",
+        refAr: "سورة غافر، الآية ٩، مع الآيتين ٧ و٨",
+        strength: "quran"
+      },
+      {
+        n: 10,
+        ar: "إِنَّ ٱلَّذِينَ كَفَرُواْ يُنَادَوۡنَ لَمَقۡتُ ٱللَّهِ أَكۡبَرُ مِن مَّقۡتِكُمۡ أَنفُسَكُمۡ إِذۡ تُدۡعَوۡنَ إِلَى ٱلۡإِيمَٰنِ فَتَكۡفُرُونَ",
+        why: "Those who disbelieved will be called out to: Allah's loathing of you, when you were called to faith and refused, was greater than your loathing of yourselves today.\n\nIn the Fire they come to hate themselves for what they did. They are told: Allah's anger at you was greater, back when you were invited to faith and turned it down.\n\nThe next verse gives their reply: our Lord, You caused us to die twice and gave us life twice; we confess our sins — is there any way out? (40:11).",
+        whyAr: "﴿إِنَّ ٱلَّذِينَ كَفَرُواْ يُنَادَوۡنَ لَمَقۡتُ ٱللَّهِ أَكۡبَرُ مِن مَّقۡتِكُمۡ أَنفُسَكُمۡ إِذۡ تُدۡعَوۡنَ إِلَى ٱلۡإِيمَٰنِ فَتَكۡفُرُونَ﴾.\n\nفي النار يمقتون أنفسَهم بسبب أعمالهم. فيُقال لهم: غضبُ الله عليكم كان أكبر، يومَ دُعيتم إلى الإيمان فرفضتم.\n\nوالآيةُ التالية تذكر جوابهم: ﴿قَالُواْ رَبَّنَآ أَمَتَّنَا ٱثۡنَتَيۡنِ وَأَحۡيَيۡتَنَا ٱثۡنَتَيۡنِ فَٱعۡتَرَفۡنَا بِذُنُوبِنَا فَهَلۡ إِلَىٰ خُرُوجٖ مِّن سَبِيلٖ﴾.",
+        plain: "In the Fire they come to hate themselves for what they did. They are told: Allah's anger at you was greater, back when you were invited to faith and turned it down. The next verse gives their reply: our Lord, You caused us to die twice and gave us life twice; we confess our sins — is there any way out? (40:11).",
+        plainAr: "في النار يمقتون أنفسَهم بسبب أعمالهم. فيُقال لهم: غضبُ الله عليكم كان أكبر، يومَ دُعيتم إلى الإيمان فرفضتم. والآيةُ التالية تذكر جوابهم (غافر ١١): يعترفون بموتتين وحياتين وبذنوبهم، ويسألون عن طريقٍ للخروج.",
+        links: [
+          {
+            ref: "Surah Ghafir (40:11)",
+            ar: "قَالُواْ رَبَّنَآ أَمَتَّنَا ٱثۡنَتَيۡنِ وَأَحۡيَيۡتَنَا ٱثۡنَتَيۡنِ فَٱعۡتَرَفۡنَا بِذُنُوبِنَا فَهَلۡ إِلَىٰ خُرُوجٖ مِّن سَبِيلٖ",
+            en: "They will say, \"Our Lord, You made us lifeless twice and gave us life twice, and we have confessed our sins. So is there to an exit any way?\"",
+            how: "The verse after: our Lord, You caused us to die twice and gave us life twice.",
+            howAr: "والآيةُ التي بعدها: ﴿قَالُواْ رَبَّنَآ أَمَتَّنَا ٱثۡنَتَيۡنِ وَأَحۡيَيۡتَنَا ٱثۡنَتَيۡنِ﴾."
+          },
+          {
+            ref: "Surah Ghafir (40:12)",
+            ar: "ذَٰلِكُم بِأَنَّهُۥٓ إِذَا دُعِيَ ٱللَّهُ وَحۡدَهُۥ كَفَرۡتُمۡ وَإِن يُشۡرَكۡ بِهِۦ تُؤۡمِنُواْۚ فَٱلۡحُكۡمُ لِلَّهِ ٱلۡعَلِيِّ ٱلۡكَبِيرِ",
+            en: "[They will be told], \"That is because, when Allah was called upon alone, you disbelieved; but if others were associated with Him, you believed. So the judgement is with Allah, the Most High, the Grand.\"",
+            how: "Two verses after: when Allah alone was called on, you disbelieved.",
+            howAr: "وبعدها بآيتين: ﴿ذَٰلِكُم بِأَنَّهُۥٓ إِذَا دُعِيَ ٱللَّهُ وَحۡدَهُۥ كَفَرۡتُمۡ﴾."
+          }
+        ],
+        ref: "Surah Ghafir (40:10), read with 40:11-12",
+        refAr: "سورة غافر، الآية ١٠، مع الآيتين ١١ و١٢",
+        strength: "quran"
+      },
+      {
+        n: 11,
+        ar: "قَالُواْ رَبَّنَآ أَمَتَّنَا ٱثۡنَتَيۡنِ وَأَحۡيَيۡتَنَا ٱثۡنَتَيۡنِ فَٱعۡتَرَفۡنَا بِذُنُوبِنَا فَهَلۡ إِلَىٰ خُرُوجٖ مِّن سَبِيلٖ",
+        why: "They will say: our Lord, You caused us to die twice and gave us life twice, and we confess our sins. Is there any way out?\n\nAl-Baqarah asked them the same thing in this life: how can you disbelieve in Allah, when you were dead and He gave you life, then He will cause you to die, then give you life again? (2:28). Ibn Kathir reads the two verses together.\n\nWhat they denied in this world they now confess — but the confession comes too late. The next verse gives the reason: when Allah alone was called on, you disbelieved (40:12).",
+        whyAr: "﴿قَالُواْ رَبَّنَآ أَمَتَّنَا ٱثۡنَتَيۡنِ وَأَحۡيَيۡتَنَا ٱثۡنَتَيۡنِ فَٱعۡتَرَفۡنَا بِذُنُوبِنَا فَهَلۡ إِلَىٰ خُرُوجٖ مِّن سَبِيلٖ﴾.\n\nوسورةُ البقرة سألتهم السؤالَ نفسه في الدنيا: ﴿كَيۡفَ تَكۡفُرُونَ بِٱللَّهِ وَكُنتُمۡ أَمۡوَٰتٗا فَأَحۡيَٰكُمۡۖ ثُمَّ يُمِيتُكُمۡ ثُمَّ يُحۡيِيكُمۡ﴾. ويقرن ابنُ كثير بين الآيتين.\n\nفما أنكروه في الدنيا يعترفون به الآن، لكنّ الاعترافَ جاء متأخّرًا. والآيةُ التالية تذكر السبب: ﴿ذَٰلِكُم بِأَنَّهُۥٓ إِذَا دُعِيَ ٱللَّهُ وَحۡدَهُۥ كَفَرۡتُمۡ﴾.",
+        plain: "Al-Baqarah asked them the same thing in this life: how can you disbelieve in Allah, when you were dead and He gave you life, then He will cause you to die, then give you life again? (2:28). Ibn Kathir reads the two verses together. What they denied in this world they now confess — but the confession comes too late. The next verse gives the reason: when Allah alone was called on, you disbelieved (40:12).",
+        plainAr: "سورةُ البقرة سألتهم السؤالَ نفسه في الدنيا (البقرة ٢٨): كيف يكفرون بمن أعطاهم الحياةَ بعد العدم، ثم يسلبها، ثم يعيدها؟ ويقرن ابنُ كثير بين الآيتين. فما أنكروه في الدنيا يعترفون به الآن، لكنّ الاعترافَ جاء متأخّرًا. والآيةُ التالية تذكر السبب (غافر ١٢): كفروا حين كانت الدعوةُ إلى توحيد الله.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:28)",
+            ar: "كَيۡفَ تَكۡفُرُونَ بِٱللَّهِ وَكُنتُمۡ أَمۡوَٰتٗا فَأَحۡيَٰكُمۡۖ ثُمَّ يُمِيتُكُمۡ ثُمَّ يُحۡيِيكُمۡ ثُمَّ إِلَيۡهِ تُرۡجَعُونَ",
+            en: "How can you disbelieve in Allah when you were lifeless and He brought you to life; then He will cause you to die, then He will bring you [back] to life, and then to Him you will be returned.",
+            how: "The same question in this life, in Al-Baqarah: how can you disbelieve in Allah, when you were dead and He gave you life?",
+            howAr: "والسؤالُ نفسُه في الدنيا، في سورة البقرة: ﴿كَيۡفَ تَكۡفُرُونَ بِٱللَّهِ وَكُنتُمۡ أَمۡوَٰتٗا فَأَحۡيَٰكُمۡۖ﴾."
+          },
+          {
+            ref: "Surah Ghafir (40:10)",
+            ar: "إِنَّ ٱلَّذِينَ كَفَرُواْ يُنَادَوۡنَ لَمَقۡتُ ٱللَّهِ أَكۡبَرُ مِن مَّقۡتِكُمۡ أَنفُسَكُمۡ إِذۡ تُدۡعَوۡنَ إِلَى ٱلۡإِيمَٰنِ فَتَكۡفُرُونَ",
+            en: "Indeed, those who disbelieve will be addressed, \"The hatred of Allah for you was [even] greater than your hatred of yourselves [this Day in Hell] when you were invited to faith, but you refused.\"",
+            how: "The verse before: Allah's loathing of you was greater than your loathing of yourselves.",
+            howAr: "والآيةُ التي قبلها: ﴿يُنَادَوۡنَ لَمَقۡتُ ٱللَّهِ أَكۡبَرُ مِن مَّقۡتِكُمۡ أَنفُسَكُمۡ﴾."
+          },
+          {
+            ref: "Surah Ghafir (40:12)",
+            ar: "ذَٰلِكُم بِأَنَّهُۥٓ إِذَا دُعِيَ ٱللَّهُ وَحۡدَهُۥ كَفَرۡتُمۡ وَإِن يُشۡرَكۡ بِهِۦ تُؤۡمِنُواْۚ فَٱلۡحُكۡمُ لِلَّهِ ٱلۡعَلِيِّ ٱلۡكَبِيرِ",
+            en: "[They will be told], \"That is because, when Allah was called upon alone, you disbelieved; but if others were associated with Him, you believed. So the judgement is with Allah, the Most High, the Grand.\"",
+            how: "The verse after: when Allah alone was called on, you disbelieved.",
+            howAr: "والآيةُ التي بعدها: ﴿ذَٰلِكُم بِأَنَّهُۥٓ إِذَا دُعِيَ ٱللَّهُ وَحۡدَهُۥ كَفَرۡتُمۡ﴾."
+          }
+        ],
+        ref: "Surah Ghafir (40:11), with Ibn Kathir's tafsir; read with 2:28 and 40:10-12",
+        refAr: "سورة غافر، الآية ١١، مع تفسير ابن كثير؛ ومع سورة البقرة ٢٨ والآيتين ١٠ و١٢",
+        strength: "tafsir"
+      },
+      {
+        n: 12,
+        ar: "ذَٰلِكُم بِأَنَّهُۥٓ إِذَا دُعِيَ ٱللَّهُ وَحۡدَهُۥ كَفَرۡتُمۡ وَإِن يُشۡرَكۡ بِهِۦ تُؤۡمِنُواْۚ فَٱلۡحُكۡمُ لِلَّهِ ٱلۡعَلِيِّ ٱلۡكَبِيرِ",
+        why: "That is because, when Allah alone was called on, you disbelieved; and when partners were joined with Him, you believed. So judgement belongs to Allah, the Most High, the Most Great.\n\nThe reason for their fate is given in one picture: the name of Allah alone left them cold, and the mention of partners won them over.\n\nAz-Zumar describes the same hearts: when Allah alone is mentioned, the hearts of those who do not believe in the Hereafter shrink with aversion (39:45).",
+        whyAr: "﴿ذَٰلِكُم بِأَنَّهُۥٓ إِذَا دُعِيَ ٱللَّهُ وَحۡدَهُۥ كَفَرۡتُمۡ وَإِن يُشۡرَكۡ بِهِۦ تُؤۡمِنُواْۚ فَٱلۡحُكۡمُ لِلَّهِ ٱلۡعَلِيِّ ٱلۡكَبِيرِ﴾.\n\nيُذكر سببُ مصيرهم في صورةٍ واحدة: توحيدُ الله لم يحرّك فيهم شيئًا، وذكرُ الشركاء جذبهم.\n\nوسورةُ الزمر تصف القلوبَ نفسها: ﴿وَإِذَا ذُكِرَ ٱللَّهُ وَحۡدَهُ ٱشۡمَأَزَّتۡ قُلُوبُ ٱلَّذِينَ لَا يُؤۡمِنُونَ بِٱلۡأٓخِرَةِۖ﴾.",
+        plain: "The reason for their fate is given in one picture: the name of Allah alone left them cold, and the mention of partners won them over. Az-Zumar describes the same hearts: when Allah alone is mentioned, the hearts of those who do not believe in the Hereafter shrink with aversion (39:45).",
+        plainAr: "يُذكر سببُ مصيرهم في صورةٍ واحدة: توحيدُ الله لم يحرّك فيهم شيئًا، وذكرُ الشركاء جذبهم. وسورةُ الزمر تصف القلوبَ نفسها (الزمر ٤٥): تنفر قلوبُ المكذّبين بالآخرة عند ذكر التوحيد.",
+        links: [
+          {
+            ref: "Surah Ghafir (40:11)",
+            ar: "قَالُواْ رَبَّنَآ أَمَتَّنَا ٱثۡنَتَيۡنِ وَأَحۡيَيۡتَنَا ٱثۡنَتَيۡنِ فَٱعۡتَرَفۡنَا بِذُنُوبِنَا فَهَلۡ إِلَىٰ خُرُوجٖ مِّن سَبِيلٖ",
+            en: "They will say, \"Our Lord, You made us lifeless twice and gave us life twice, and we have confessed our sins. So is there to an exit any way?\"",
+            how: "The verse before: we confess our sins — is there any way out?",
+            howAr: "والآيةُ التي قبلها: ﴿فَٱعۡتَرَفۡنَا بِذُنُوبِنَا فَهَلۡ إِلَىٰ خُرُوجٖ مِّن سَبِيلٖ﴾."
+          },
+          {
+            ref: "Surah Ghafir (40:10)",
+            ar: "إِنَّ ٱلَّذِينَ كَفَرُواْ يُنَادَوۡنَ لَمَقۡتُ ٱللَّهِ أَكۡبَرُ مِن مَّقۡتِكُمۡ أَنفُسَكُمۡ إِذۡ تُدۡعَوۡنَ إِلَى ٱلۡإِيمَٰنِ فَتَكۡفُرُونَ",
+            en: "Indeed, those who disbelieve will be addressed, \"The hatred of Allah for you was [even] greater than your hatred of yourselves [this Day in Hell] when you were invited to faith, but you refused.\"",
+            how: "Two verses before: Allah's loathing of you was greater, when you were called to faith and refused.",
+            howAr: "وقبلها بآيتين: ﴿يُنَادَوۡنَ لَمَقۡتُ ٱللَّهِ أَكۡبَرُ مِن مَّقۡتِكُمۡ أَنفُسَكُمۡ إِذۡ تُدۡعَوۡنَ إِلَى ٱلۡإِيمَٰنِ فَتَكۡفُرُونَ﴾."
+          },
+          {
+            ref: "Surah Az-Zumar (39:45)",
+            ar: "وَإِذَا ذُكِرَ ٱللَّهُ وَحۡدَهُ ٱشۡمَأَزَّتۡ قُلُوبُ ٱلَّذِينَ لَا يُؤۡمِنُونَ بِٱلۡأٓخِرَةِۖ وَإِذَا ذُكِرَ ٱلَّذِينَ مِن دُونِهِۦٓ إِذَا هُمۡ يَسۡتَبۡشِرُونَ",
+            en: "And when Allah is mentioned alone, the hearts of those who do not believe in the Hereafter shrink with aversion, but when those [worshipped] other than Him are mentioned, immediately they rejoice.",
+            how: "The same hearts in Az-Zumar: when Allah alone is mentioned, their hearts shrink with aversion.",
+            howAr: "والقلوبُ نفسُها في سورة الزمر: ﴿وَإِذَا ذُكِرَ ٱللَّهُ وَحۡدَهُ ٱشۡمَأَزَّتۡ قُلُوبُ ٱلَّذِينَ لَا يُؤۡمِنُونَ بِٱلۡأٓخِرَةِۖ﴾."
+          }
+        ],
+        ref: "Surah Ghafir (40:12), read with 40:10-11 and 39:45",
+        refAr: "سورة غافر، الآية ١٢، مع الآيتين ١٠ و١١ وسورة الزمر ٤٥",
         strength: "quran"
       }
     ]
@@ -28700,6 +28822,13 @@ const TADABBUR = {
             en: "We have certainly created man in the best of stature;",
             how: "Al-Infitar asks what deceived you about your Lord, the Generous — who created you, proportioned you and balanced you. At-Tin says the result: man created in the best of forms.",
             howAr: "الانفطارُ تسأل: ﴿مَا غَرَّكَ بِرَبِّكَ ٱلۡكَرِيمِ﴾، ﴿ٱلَّذِي خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ﴾؟ والتينُ تقول النتيجة: ﴿لَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ فِيٓ أَحۡسَنِ تَقۡوِيمٖ﴾."
+          },
+          {
+            ref: "Surah Al-Infitar (82:7)",
+            ar: "ٱلَّذِي خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ",
+            en: "Who created you, proportioned you, and balanced you?",
+            how: "The verse after: who created you, then shaped you, then proportioned you.",
+            howAr: "والآيةُ التي بعدها: ﴿ٱلَّذِي خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ﴾."
           }
         ],
         ref: "Surah Al-Infitar (82:6)",
@@ -28757,6 +28886,114 @@ const TADABBUR = {
           }
         ],
         ref: "Surah Al-Infitar (82:19)",
+        strength: "quran"
+      },
+      {
+        n: 7,
+        ar: "ٱلَّذِي خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ",
+        why: "Who created you, then shaped you, then proportioned you.\n\nThe verse before asked: O man, what has deceived you about your Lord, the Generous? (82:6). This verse answers with three steps of His generosity to you: He created, He shaped, He balanced.\n\nAt-Tin says the same in one line: We created man in the finest form (95:4). And the next verse adds: in whatever form He willed, He put you together (82:8).",
+        whyAr: "﴿ٱلَّذِي خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ﴾.\n\nسألت الآيةُ قبلها: ﴿يَٰٓأَيُّهَا ٱلۡإِنسَٰنُ مَا غَرَّكَ بِرَبِّكَ ٱلۡكَرِيمِ﴾. وهذه تجيب بثلاث خطواتٍ من كرمه معك: خلق، وسوّى، وعدل.\n\nوسورةُ التين تقول ذلك في سطر: ﴿لَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ فِيٓ أَحۡسَنِ تَقۡوِيمٖ﴾. والآيةُ التالية تضيف: ﴿فِيٓ أَيِّ صُورَةٖ مَّا شَآءَ رَكَّبَكَ﴾.",
+        plain: "The verse before asked: O man, what has deceived you about your Lord, the Generous? (82:6). This verse answers with three steps of His generosity to you: He created, He shaped, He balanced. At-Tin says the same in one line: We created man in the finest form (95:4). And the next verse adds: in whatever form He willed, He put you together (82:8).",
+        plainAr: "سألت الآيةُ قبلها (الانفطار ٦): ما الذي خدع الإنسانَ عن ربّه الكريم؟ وهذه تجيب بثلاث خطواتٍ من كرمه معك: خلق، وسوّى، وعدل. وسورةُ التين تقول ذلك في سطر (التين ٤): خُلق الإنسانُ في أجمل صورة. والآيةُ التالية تضيف (الانفطار ٨): ركّبك في الصورة التي شاءها.",
+        links: [
+          {
+            ref: "Surah Al-Infitar (82:6)",
+            ar: "يَٰٓأَيُّهَا ٱلۡإِنسَٰنُ مَا غَرَّكَ بِرَبِّكَ ٱلۡكَرِيمِ",
+            en: "O mankind, what has deceived you concerning your Lord, the Generous,",
+            how: "The verse before: O man, what has deceived you about your Lord, the Generous?",
+            howAr: "والآيةُ التي قبلها: ﴿يَٰٓأَيُّهَا ٱلۡإِنسَٰنُ مَا غَرَّكَ بِرَبِّكَ ٱلۡكَرِيمِ﴾."
+          },
+          {
+            ref: "Surah Al-Infitar (82:8)",
+            ar: "فِيٓ أَيِّ صُورَةٖ مَّا شَآءَ رَكَّبَكَ",
+            en: "In whatever form He willed has He assembled you.",
+            how: "The verse after: in whatever form He willed, He put you together.",
+            howAr: "والآيةُ التي بعدها: ﴿فِيٓ أَيِّ صُورَةٖ مَّا شَآءَ رَكَّبَكَ﴾."
+          },
+          {
+            ref: "Surah At-Tin (95:4)",
+            ar: "لَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ فِيٓ أَحۡسَنِ تَقۡوِيمٖ",
+            en: "We have certainly created man in the best of stature;",
+            how: "The same in At-Tin: We created man in the finest form.",
+            howAr: "والأمرُ نفسُه في سورة التين: ﴿لَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ فِيٓ أَحۡسَنِ تَقۡوِيمٖ﴾."
+          }
+        ],
+        ref: "Surah Al-Infitar (82:7), read with 82:6, 82:8 and 95:4",
+        refAr: "سورة الانفطار، الآية ٧، مع الآيتين ٦ و٨ وسورة التين ٤",
+        strength: "quran"
+      },
+      {
+        n: 8,
+        ar: "فِيٓ أَيِّ صُورَةٖ مَّا شَآءَ رَكَّبَكَ",
+        why: "In whatever form He willed, He put you together.\n\nYour face, your build, your features were not chosen by you: He put you together in the form He willed. It completes the three steps of the verse before: created, shaped, proportioned (82:7).\n\nAt-Taghabun says the same: He shaped you, and made your shapes beautiful (64:3).",
+        whyAr: "﴿فِيٓ أَيِّ صُورَةٖ مَّا شَآءَ رَكَّبَكَ﴾.\n\nوجهُك وبنيتُك وملامحُك لم تخترها أنت: ركّبك في الصورة التي شاءها. وهي تكمل الخطواتِ الثلاث في الآية قبلها (الانفطار ٧).\n\nوسورةُ التغابن تقول ذلك: ﴿وَصَوَّرَكُمۡ فَأَحۡسَنَ صُوَرَكُمۡۖ﴾.",
+        plain: "Your face, your build, your features were not chosen by you: He put you together in the form He willed. It completes the three steps of the verse before: created, shaped, proportioned (82:7). At-Taghabun says the same: He shaped you, and made your shapes beautiful (64:3).",
+        plainAr: "وجهُك وبنيتُك وملامحُك لم تخترها أنت: ركّبك في الصورة التي شاءها. وهي تكمل الخطواتِ الثلاث في الآية قبلها (الانفطار ٧). وسورةُ التغابن تقول ذلك (التغابن ٣): صوّركم فأجمل صوركم.",
+        links: [
+          {
+            ref: "Surah Al-Infitar (82:7)",
+            ar: "ٱلَّذِي خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ",
+            en: "Who created you, proportioned you, and balanced you?",
+            how: "The verse before: who created you, then shaped you, then proportioned you.",
+            howAr: "والآيةُ التي قبلها: ﴿ٱلَّذِي خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:3)",
+            ar: "خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِٱلۡحَقِّ وَصَوَّرَكُمۡ فَأَحۡسَنَ صُوَرَكُمۡۖ وَإِلَيۡهِ ٱلۡمَصِيرُ",
+            en: "He created the heavens and earth in truth and formed you and perfected your forms; and to Him is the [final] destination.",
+            how: "The same in At-Taghabun: He shaped you, and made your shapes beautiful.",
+            howAr: "والأمرُ نفسُه في سورة التغابن: ﴿وَصَوَّرَكُمۡ فَأَحۡسَنَ صُوَرَكُمۡۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Infitar (82:8), read with 82:7 and 64:3",
+        refAr: "سورة الانفطار، الآية ٨، مع الآية ٧ وسورة التغابن ٣",
+        strength: "quran"
+      },
+      {
+        n: 13,
+        ar: "إِنَّ ٱلۡأَبۡرَارَ لَفِي نَعِيمٖ",
+        why: "The righteous will be in bliss.\n\nAfter the noble scribes who know what you do (82:10-12), the surah divides people in two short verses. The first: the righteous, in bliss.\n\nThe next verse gives the other half: the wicked will be in a blazing Fire (82:14). Al-Mutaffifin repeats the first in the same words (83:22).",
+        whyAr: "﴿إِنَّ ٱلۡأَبۡرَارَ لَفِي نَعِيمٖ﴾.\n\nبعد الكتبة الكرام المطّلعين على أعمالكم (الانفطار ١٠-١٢)، تقسم السورةُ الناسَ في آيتين قصيرتين. الأولى للأبرار.\n\nوالآيةُ التالية تذكر النصفَ الآخر: ﴿وَإِنَّ ٱلۡفُجَّارَ لَفِي جَحِيمٖ﴾. وسورةُ المطفّفين تكرّر الأولى بالكلمات نفسها (المطففين ٢٢).",
+        plain: "After the noble scribes who know what you do (82:10-12), the surah divides people in two short verses. The first: the righteous, in bliss. The next verse gives the other half: the wicked will be in a blazing Fire (82:14). Al-Mutaffifin repeats the first in the same words (83:22).",
+        plainAr: "بعد الكتبة الكرام المطّلعين على أعمالكم (الانفطار ١٠-١٢)، تقسم السورةُ الناسَ في آيتين قصيرتين. الأولى للأبرار. والآيةُ التالية تذكر النصفَ الآخر (الانفطار ١٤): الفجّارُ في النار. وسورةُ المطفّفين تكرّر الأولى بالكلمات نفسها (المطففين ٢٢).",
+        links: [
+          {
+            ref: "Surah Al-Mutaffifin (83:22)",
+            ar: "إِنَّ ٱلۡأَبۡرَارَ لَفِي نَعِيمٍ",
+            en: "Indeed, the righteous will be in pleasure",
+            how: "The same words in Al-Mutaffifin: the righteous will be in bliss.",
+            howAr: "والكلماتُ نفسُها في سورة المطفّفين: ﴿إِنَّ ٱلۡأَبۡرَارَ لَفِي نَعِيمٍ﴾."
+          },
+          {
+            ref: "Surah Al-Infitar (82:14)",
+            ar: "وَإِنَّ ٱلۡفُجَّارَ لَفِي جَحِيمٖ",
+            en: "And indeed, the wicked will be in Hellfire.",
+            how: "The verse after: the wicked will be in a blazing Fire.",
+            howAr: "والآيةُ التي بعدها: ﴿وَإِنَّ ٱلۡفُجَّارَ لَفِي جَحِيمٖ﴾."
+          }
+        ],
+        ref: "Surah Al-Infitar (82:13), read with 82:10-14 and 83:22",
+        refAr: "سورة الانفطار، الآية ١٣، مع الآيات ١٠ إلى ١٤ وسورة المطففين ٢٢",
+        strength: "quran"
+      },
+      {
+        n: 14,
+        ar: "وَإِنَّ ٱلۡفُجَّارَ لَفِي جَحِيمٖ",
+        why: "And the wicked will be in a blazing Fire.\n\nThe second half of the division (82:13-14), built exactly like the first: the same four-word shape, with the righteous replaced by the wicked and bliss by the blaze.\n\nThe verses after say they will burn in it on the Day of Recompense, and will not be absent from it (82:15-16).",
+        whyAr: "﴿وَإِنَّ ٱلۡفُجَّارَ لَفِي جَحِيمٖ﴾.\n\nالنصفُ الثاني من القسمة (الانفطار ١٣-١٤)، مبنيٌّ تمامًا مثل الأوّل: الصيغةُ نفسها بأربع كلمات، وقد حلّ الفجّارُ محلَّ الأبرار، والجحيمُ محلَّ النعيم.\n\nوالآياتُ بعدها تقول إنّهم يصلونها يومَ الجزاء، ولا يغيبون عنها (الانفطار ١٥-١٦).",
+        plain: "The second half of the division (82:13-14), built exactly like the first: the same four-word shape, with the righteous replaced by the wicked and bliss by the blaze. The verses after say they will burn in it on the Day of Recompense, and will not be absent from it (82:15-16).",
+        plainAr: "النصفُ الثاني من القسمة (الانفطار ١٣-١٤)، مبنيٌّ تمامًا مثل الأوّل: الصيغةُ نفسها بأربع كلمات، وقد حلّ الفجّارُ محلَّ الأبرار، والجحيمُ محلَّ النعيم. والآياتُ بعدها تقول إنّهم يصلونها يومَ الجزاء، ولا يغيبون عنها (الانفطار ١٥-١٦).",
+        links: [
+          {
+            ref: "Surah Al-Infitar (82:13)",
+            ar: "إِنَّ ٱلۡأَبۡرَارَ لَفِي نَعِيمٖ",
+            en: "Indeed, the righteous will be in pleasure,",
+            how: "The verse before: the righteous will be in bliss.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّ ٱلۡأَبۡرَارَ لَفِي نَعِيمٖ﴾."
+          }
+        ],
+        ref: "Surah Al-Infitar (82:14), read with 82:13 and 82:15-16",
+        refAr: "سورة الانفطار، الآية ١٤، مع الآية ١٣ والآيتين ١٥ و١٦",
         strength: "quran"
       }
     ]
@@ -30226,6 +30463,13 @@ const TADABBUR = {
             en: "And We have certainly honored the children of Adam and carried them on the land and sea and provided for them of the good things and preferred them over much of what We have created, with [definite] preference.",
             how: "Al-Isra on the same honour: We have honoured the children of Adam.",
             howAr: "وسورةُ الإسراء في التكريم نفسه: ﴿وَلَقَدۡ كَرَّمۡنَا بَنِيٓ ءَادَمَ﴾."
+          },
+          {
+            ref: "Surah Al-Infitar (82:7)",
+            ar: "ٱلَّذِي خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ",
+            en: "Who created you, proportioned you, and balanced you?",
+            how: "The same in Al-Infitar: who created you, then shaped you, then proportioned you.",
+            howAr: "والأمرُ نفسُه في سورة الانفطار: ﴿ٱلَّذِي خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ﴾."
           }
         ],
         ref: "Surah At-Tin (95:4-6)",

@@ -8615,6 +8615,9 @@ the home count 578 → 666, runs counted in full):**
     57:21, 57:20, 13:28). Home 1178. Trap: qscan exits 0 even when it
     flags, so 'qscan && run' applied a set with one flag — read qscan's
     output before running the set (fixed in both files afterwards).
+76. 40:11, 82:13 (pointed at) and 40:9, 40:10, 40:12, 82:7, 82:8, 82:14
+    (Monday fill 28 December 2026, night; Ibn Kathir pairing 40:11 with
+    2:28. Return links added in 40:8, 82:6, 95:4). Home 1186.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
