@@ -8629,6 +8629,12 @@ the home count 578 → 666, runs counted in full):**
     way out, from Ibn Abbas; a criterion, from Ibn Ishaq) and on
     at-Taghabun as a name of the Day (64:9, from Ibn Abbas). Return links
     added in 64:17, 23:8, 65:2, 64:3, 3:185). Home 1202.
+79. 57:12, 57:13, 57:17, 57:18, 57:19, 2:246, 2:247, 2:248 (Monday fill
+    29 December 2026, night; no pointed-at verses were left, so these are
+    well-known neighbours of explained ones; Ibn Kathir on 57:17 (hearts
+    softened after hardness, like dead earth revived). Return links added
+    in 66:8, 57:16, 30:50, 57:11, 4:69, 2:249). Home 1210. The banned-word
+    grep caught 'فلمّا' in a whyAr whose plainAr already said 'فحين'.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

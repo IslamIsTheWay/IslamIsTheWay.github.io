@@ -2156,6 +2156,13 @@ const TADABBUR = {
             en: "And when they went forth to [face] Goliath and his soldiers, they said, \"Our Lord, pour upon us patience and plant firmly our feet and give us victory over the disbelieving people.\"",
             how: "Their du'a as they went out: our Lord, pour patience upon us and make our feet firm.",
             howAr: "ودعاؤهم وهم يخرجون: ﴿رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَثَبِّتۡ أَقۡدَامَنَا﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:248)",
+            ar: "وَقَالَ لَهُمۡ نَبِيُّهُمۡ إِنَّ ءَايَةَ مُلۡكِهِۦٓ أَن يَأۡتِيَكُمُ ٱلتَّابُوتُ فِيهِ سَكِينَةٞ مِّن رَّبِّكُمۡ وَبَقِيَّةٞ مِّمَّا تَرَكَ ءَالُ مُوسَىٰ وَءَالُ هَٰرُونَ تَحۡمِلُهُ ٱلۡمَلَٰٓئِكَةُۚ إِنَّ فِي ذَٰلِكَ لَأٓيَةٗ لَّكُمۡ إِن كُنتُم مُّؤۡمِنِينَ",
+            en: "And their prophet said to them, \"Indeed, a sign of his kingship is that the chest will come to you in which is assurance from your Lord and a remnant of what the family of Moses and the family of Aaron had left, carried by the angels. Indeed in that is a sign for you, if you are believers.\"",
+            how: "The verse before: the sign of his kingship is that the Ark will come to you.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّ ءَايَةَ مُلۡكِهِۦٓ أَن يَأۡتِيَكُمُ ٱلتَّابُوتُ﴾."
           }
         ]
       },
@@ -3883,6 +3890,80 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Baqarah (2:245), read with 64:17 and 57:11",
         refAr: "سورة البقرة، الآية ٢٤٥، مع سورة التغابن ١٧ وسورة الحديد ١١",
+        strength: "quran"
+      },
+      {
+        n: 246,
+        ar: "أَلَمۡ تَرَ إِلَى ٱلۡمَلَإِ مِنۢ بَنِيٓ إِسۡرَٰٓءِيلَ مِنۢ بَعۡدِ مُوسَىٰٓ إِذۡ قَالُواْ لِنَبِيّٖ لَّهُمُ ٱبۡعَثۡ لَنَا مَلِكٗا نُّقَٰتِلۡ فِي سَبِيلِ ٱللَّهِۖ قَالَ هَلۡ عَسَيۡتُمۡ إِن كُتِبَ عَلَيۡكُمُ ٱلۡقِتَالُ أَلَّا تُقَٰتِلُواْۖ قَالُواْ وَمَا لَنَآ أَلَّا نُقَٰتِلَ فِي سَبِيلِ ٱللَّهِ وَقَدۡ أُخۡرِجۡنَا مِن دِيَٰرِنَا وَأَبۡنَآئِنَاۖ فَلَمَّا كُتِبَ عَلَيۡهِمُ ٱلۡقِتَالُ تَوَلَّوۡاْ إِلَّا قَلِيلٗا مِّنۡهُمۡۚ وَٱللَّهُ عَلِيمُۢ بِٱلظَّٰلِمِينَ",
+        why: "Have you not seen the chiefs of the Children of Israel after Musa, when they said to a prophet of theirs: appoint a king for us, and we will fight in Allah's way? He said: might it be that, if fighting were prescribed for you, you would not fight? They said: why would we not fight in Allah's way, when we have been driven from our homes and our children? But when fighting was prescribed for them, they turned away, all but a few. And Allah knows the wrongdoers.\n\nThe story of Talut begins with a request, a doubt and a promise. The people asked for war; their prophet doubted them; they swore they would fight. When it came, most of them turned away.\n\nThe next verse names the king, Talut, and their first objection (2:247); the story ends with Dawud killing Jalut (2:251).",
+        whyAr: "﴿أَلَمۡ تَرَ إِلَى ٱلۡمَلَإِ مِنۢ بَنِيٓ إِسۡرَٰٓءِيلَ مِنۢ بَعۡدِ مُوسَىٰٓ إِذۡ قَالُواْ لِنَبِيّٖ لَّهُمُ ٱبۡعَثۡ لَنَا مَلِكٗا نُّقَٰتِلۡ فِي سَبِيلِ ٱللَّهِۖ قَالَ هَلۡ عَسَيۡتُمۡ إِن كُتِبَ عَلَيۡكُمُ ٱلۡقِتَالُ أَلَّا تُقَٰتِلُواْۖ قَالُواْ وَمَا لَنَآ أَلَّا نُقَٰتِلَ فِي سَبِيلِ ٱللَّهِ وَقَدۡ أُخۡرِجۡنَا مِن دِيَٰرِنَا وَأَبۡنَآئِنَاۖ فَلَمَّا كُتِبَ عَلَيۡهِمُ ٱلۡقِتَالُ تَوَلَّوۡاْ إِلَّا قَلِيلٗا مِّنۡهُمۡۚ وَٱللَّهُ عَلِيمُۢ بِٱلظَّٰلِمِينَ﴾.\n\nتبدأ قصّةُ طالوت بطلبٍ وشكٍّ ووعد. طلب القومُ القتال، وشكّ فيهم نبيُّهم، فأقسموا أنّهم سيقاتلون. فحين جاء الأمرُ أعرض أكثرُهم.\n\nوالآيةُ التالية تذكر الملك، طالوت، واعتراضَهم الأوّل (البقرة ٢٤٧)، وتنتهي القصّةُ بقتل داود جالوت (البقرة ٢٥١).",
+        plain: "The story of Talut begins with a request, a doubt and a promise. The people asked for war; their prophet doubted them; they swore they would fight. When it came, most of them turned away. The next verse names the king, Talut, and their first objection (2:247); the story ends with Dawud killing Jalut (2:251).",
+        plainAr: "تبدأ قصّةُ طالوت بطلبٍ وشكٍّ ووعد. طلب القومُ القتال، وشكّ فيهم نبيُّهم، فأقسموا أنّهم سيقاتلون. فحين جاء الأمرُ أعرض أكثرُهم. والآيةُ التالية تذكر الملك، طالوت، واعتراضَهم الأوّل (البقرة ٢٤٧)، وتنتهي القصّةُ بقتل داود جالوت (البقرة ٢٥١).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:247)",
+            ar: "وَقَالَ لَهُمۡ نَبِيُّهُمۡ إِنَّ ٱللَّهَ قَدۡ بَعَثَ لَكُمۡ طَالُوتَ مَلِكٗاۚ قَالُوٓاْ أَنَّىٰ يَكُونُ لَهُ ٱلۡمُلۡكُ عَلَيۡنَا وَنَحۡنُ أَحَقُّ بِٱلۡمُلۡكِ مِنۡهُ وَلَمۡ يُؤۡتَ سَعَةٗ مِّنَ ٱلۡمَالِۚ قَالَ إِنَّ ٱللَّهَ ٱصۡطَفَىٰهُ عَلَيۡكُمۡ وَزَادَهُۥ بَسۡطَةٗ فِي ٱلۡعِلۡمِ وَٱلۡجِسۡمِۖ وَٱللَّهُ يُؤۡتِي مُلۡكَهُۥ مَن يَشَآءُۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٞ",
+            en: "And their prophet said to them, \"Indeed, Allah has sent to you Saul as a king.\" They said, \"How can he have kingship over us while we are more worthy of kingship than him and he has not been given any measure of wealth?\" He said, \"Indeed, Allah has chosen him over you and has increased him abundantly in knowledge and stature. And Allah gives His sovereignty to whom He wills. And Allah is all-Encompassing [in favor] and Knowing.\"",
+            how: "The verse after: Allah has sent Talut to you as king.",
+            howAr: "والآيةُ التي بعدها: ﴿إِنَّ ٱللَّهَ قَدۡ بَعَثَ لَكُمۡ طَالُوتَ مَلِكٗاۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:246), read with 2:247-251",
+        refAr: "سورة البقرة، الآية ٢٤٦، مع الآيات ٢٤٧ إلى ٢٥١",
+        strength: "quran"
+      },
+      {
+        n: 247,
+        ar: "وَقَالَ لَهُمۡ نَبِيُّهُمۡ إِنَّ ٱللَّهَ قَدۡ بَعَثَ لَكُمۡ طَالُوتَ مَلِكٗاۚ قَالُوٓاْ أَنَّىٰ يَكُونُ لَهُ ٱلۡمُلۡكُ عَلَيۡنَا وَنَحۡنُ أَحَقُّ بِٱلۡمُلۡكِ مِنۡهُ وَلَمۡ يُؤۡتَ سَعَةٗ مِّنَ ٱلۡمَالِۚ قَالَ إِنَّ ٱللَّهَ ٱصۡطَفَىٰهُ عَلَيۡكُمۡ وَزَادَهُۥ بَسۡطَةٗ فِي ٱلۡعِلۡمِ وَٱلۡجِسۡمِۖ وَٱللَّهُ يُؤۡتِي مُلۡكَهُۥ مَن يَشَآءُۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٞ",
+        why: "Their prophet said to them: Allah has sent Talut to you as king. They said: how can he have kingship over us, when we are more entitled to it than he, and he has not been given much wealth? He said: Allah has chosen him over you, and increased him greatly in knowledge and in body. Allah gives His kingship to whom He wills; Allah is All-Encompassing, All-Knowing.\n\nTheir objection was about lineage and money. The answer names other measures: Allah's choice, knowledge, and strength of body.\n\nThe next verse gives a sign of his kingship: the Ark will come to you, carried by the angels (2:248).",
+        whyAr: "﴿وَقَالَ لَهُمۡ نَبِيُّهُمۡ إِنَّ ٱللَّهَ قَدۡ بَعَثَ لَكُمۡ طَالُوتَ مَلِكٗاۚ قَالُوٓاْ أَنَّىٰ يَكُونُ لَهُ ٱلۡمُلۡكُ عَلَيۡنَا وَنَحۡنُ أَحَقُّ بِٱلۡمُلۡكِ مِنۡهُ وَلَمۡ يُؤۡتَ سَعَةٗ مِّنَ ٱلۡمَالِۚ قَالَ إِنَّ ٱللَّهَ ٱصۡطَفَىٰهُ عَلَيۡكُمۡ وَزَادَهُۥ بَسۡطَةٗ فِي ٱلۡعِلۡمِ وَٱلۡجِسۡمِۖ وَٱللَّهُ يُؤۡتِي مُلۡكَهُۥ مَن يَشَآءُۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٞ﴾.\n\nكان اعتراضُهم على النسب والمال. والجوابُ يذكر موازينَ أخرى: اختيارَ الله، والعلمَ، وقوّةَ الجسم.\n\nوالآيةُ التالية تذكر علامةَ ملكه: ﴿إِنَّ ءَايَةَ مُلۡكِهِۦٓ أَن يَأۡتِيَكُمُ ٱلتَّابُوتُ﴾.",
+        plain: "Their objection was about lineage and money. The answer names other measures: Allah's choice, knowledge, and strength of body. The next verse gives a sign of his kingship: the Ark will come to you, carried by the angels (2:248).",
+        plainAr: "كان اعتراضُهم على النسب والمال. والجوابُ يذكر موازينَ أخرى: اختيارَ الله، والعلمَ، وقوّةَ الجسم. والآيةُ التالية تذكر علامةَ ملكه (البقرة ٢٤٨): يأتيهم التابوتُ تحمله الملائكة.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:246)",
+            ar: "أَلَمۡ تَرَ إِلَى ٱلۡمَلَإِ مِنۢ بَنِيٓ إِسۡرَٰٓءِيلَ مِنۢ بَعۡدِ مُوسَىٰٓ إِذۡ قَالُواْ لِنَبِيّٖ لَّهُمُ ٱبۡعَثۡ لَنَا مَلِكٗا نُّقَٰتِلۡ فِي سَبِيلِ ٱللَّهِۖ قَالَ هَلۡ عَسَيۡتُمۡ إِن كُتِبَ عَلَيۡكُمُ ٱلۡقِتَالُ أَلَّا تُقَٰتِلُواْۖ قَالُواْ وَمَا لَنَآ أَلَّا نُقَٰتِلَ فِي سَبِيلِ ٱللَّهِ وَقَدۡ أُخۡرِجۡنَا مِن دِيَٰرِنَا وَأَبۡنَآئِنَاۖ فَلَمَّا كُتِبَ عَلَيۡهِمُ ٱلۡقِتَالُ تَوَلَّوۡاْ إِلَّا قَلِيلٗا مِّنۡهُمۡۚ وَٱللَّهُ عَلِيمُۢ بِٱلظَّٰلِمِينَ",
+            en: "Have you not considered the assembly of the Children of Israel after [the time of] Moses when they said to a prophet of theirs, \"Send to us a king, and we will fight in the way of Allah \"? He said, \"Would you perhaps refrain from fighting if fighting was prescribed for you?\" They said, \"And why should we not fight in the cause of Allah when we have been driven out from our homes and from our children?\" But when fighting was prescribed for them, they turned away, except for a few of them. And Allah is Knowing of the wrongdoers.",
+            how: "The verse before: appoint a king for us, and we will fight in Allah's way.",
+            howAr: "والآيةُ التي قبلها: ﴿ٱبۡعَثۡ لَنَا مَلِكٗا نُّقَٰتِلۡ فِي سَبِيلِ ٱللَّهِۖ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:248)",
+            ar: "وَقَالَ لَهُمۡ نَبِيُّهُمۡ إِنَّ ءَايَةَ مُلۡكِهِۦٓ أَن يَأۡتِيَكُمُ ٱلتَّابُوتُ فِيهِ سَكِينَةٞ مِّن رَّبِّكُمۡ وَبَقِيَّةٞ مِّمَّا تَرَكَ ءَالُ مُوسَىٰ وَءَالُ هَٰرُونَ تَحۡمِلُهُ ٱلۡمَلَٰٓئِكَةُۚ إِنَّ فِي ذَٰلِكَ لَأٓيَةٗ لَّكُمۡ إِن كُنتُم مُّؤۡمِنِينَ",
+            en: "And their prophet said to them, \"Indeed, a sign of his kingship is that the chest will come to you in which is assurance from your Lord and a remnant of what the family of Moses and the family of Aaron had left, carried by the angels. Indeed in that is a sign for you, if you are believers.\"",
+            how: "The verse after: the sign of his kingship is that the Ark will come to you.",
+            howAr: "والآيةُ التي بعدها: ﴿إِنَّ ءَايَةَ مُلۡكِهِۦٓ أَن يَأۡتِيَكُمُ ٱلتَّابُوتُ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:247), read with 2:246 and 2:248",
+        refAr: "سورة البقرة، الآية ٢٤٧، مع الآيتين ٢٤٦ و٢٤٨",
+        strength: "quran"
+      },
+      {
+        n: 248,
+        ar: "وَقَالَ لَهُمۡ نَبِيُّهُمۡ إِنَّ ءَايَةَ مُلۡكِهِۦٓ أَن يَأۡتِيَكُمُ ٱلتَّابُوتُ فِيهِ سَكِينَةٞ مِّن رَّبِّكُمۡ وَبَقِيَّةٞ مِّمَّا تَرَكَ ءَالُ مُوسَىٰ وَءَالُ هَٰرُونَ تَحۡمِلُهُ ٱلۡمَلَٰٓئِكَةُۚ إِنَّ فِي ذَٰلِكَ لَأٓيَةٗ لَّكُمۡ إِن كُنتُم مُّؤۡمِنِينَ",
+        why: "Their prophet said to them: the sign of his kingship is that the Ark will come to you, in it tranquillity from your Lord and a remnant of what the family of Musa and the family of Harun left behind, carried by the angels. In that is a sign for you, if you are believers.\n\nThe people who doubted Talut (2:247) are given a sign they can see: the Ark returned to them, carried by the angels, holding tranquillity and a remnant of what the families of Musa and Harun left.\n\nThen the march begins, and with it the test of the river: whoever drinks from it is not with me (2:249).",
+        whyAr: "﴿وَقَالَ لَهُمۡ نَبِيُّهُمۡ إِنَّ ءَايَةَ مُلۡكِهِۦٓ أَن يَأۡتِيَكُمُ ٱلتَّابُوتُ فِيهِ سَكِينَةٞ مِّن رَّبِّكُمۡ وَبَقِيَّةٞ مِّمَّا تَرَكَ ءَالُ مُوسَىٰ وَءَالُ هَٰرُونَ تَحۡمِلُهُ ٱلۡمَلَٰٓئِكَةُۚ إِنَّ فِي ذَٰلِكَ لَأٓيَةٗ لَّكُمۡ إِن كُنتُم مُّؤۡمِنِينَ﴾.\n\nالقومُ الذين شكّوا في طالوت (البقرة ٢٤٧) يُعطَون علامةً يرونها: يعود إليهم التابوت، تحمله الملائكة، وفيه سكينةٌ وبقيّةٌ من تراث موسى وهارون وأهلهما.\n\nثم يبدأ المسير، ومعه اختبارُ النهر (البقرة ٢٤٩).",
+        plain: "The people who doubted Talut (2:247) are given a sign they can see: the Ark returned to them, carried by the angels, holding tranquillity and a remnant of what the families of Musa and Harun left. Then the march begins, and with it the test of the river: whoever drinks from it is not with me (2:249).",
+        plainAr: "القومُ الذين شكّوا في طالوت (البقرة ٢٤٧) يُعطَون علامةً يرونها: يعود إليهم التابوت، تحمله الملائكة، وفيه سكينةٌ وبقيّةٌ من تراث موسى وهارون وأهلهما. ثم يبدأ المسير، ومعه اختبارُ النهر (البقرة ٢٤٩): الشاربُ من النهر يخرج من جند طالوت.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:247)",
+            ar: "وَقَالَ لَهُمۡ نَبِيُّهُمۡ إِنَّ ٱللَّهَ قَدۡ بَعَثَ لَكُمۡ طَالُوتَ مَلِكٗاۚ قَالُوٓاْ أَنَّىٰ يَكُونُ لَهُ ٱلۡمُلۡكُ عَلَيۡنَا وَنَحۡنُ أَحَقُّ بِٱلۡمُلۡكِ مِنۡهُ وَلَمۡ يُؤۡتَ سَعَةٗ مِّنَ ٱلۡمَالِۚ قَالَ إِنَّ ٱللَّهَ ٱصۡطَفَىٰهُ عَلَيۡكُمۡ وَزَادَهُۥ بَسۡطَةٗ فِي ٱلۡعِلۡمِ وَٱلۡجِسۡمِۖ وَٱللَّهُ يُؤۡتِي مُلۡكَهُۥ مَن يَشَآءُۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٞ",
+            en: "And their prophet said to them, \"Indeed, Allah has sent to you Saul as a king.\" They said, \"How can he have kingship over us while we are more worthy of kingship than him and he has not been given any measure of wealth?\" He said, \"Indeed, Allah has chosen him over you and has increased him abundantly in knowledge and stature. And Allah gives His sovereignty to whom He wills. And Allah is all-Encompassing [in favor] and Knowing.\"",
+            how: "The verse before: Allah has chosen him over you, and increased him greatly in knowledge and in body.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّ ٱللَّهَ ٱصۡطَفَىٰهُ عَلَيۡكُمۡ وَزَادَهُۥ بَسۡطَةٗ فِي ٱلۡعِلۡمِ وَٱلۡجِسۡمِۖ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:249)",
+            ar: "فَلَمَّا فَصَلَ طَالُوتُ بِٱلۡجُنُودِ قَالَ إِنَّ ٱللَّهَ مُبۡتَلِيكُم بِنَهَرٖ فَمَن شَرِبَ مِنۡهُ فَلَيۡسَ مِنِّي وَمَن لَّمۡ يَطۡعَمۡهُ فَإِنَّهُۥ مِنِّيٓ إِلَّا مَنِ ٱغۡتَرَفَ غُرۡفَةَۢ بِيَدِهِۦۚ فَشَرِبُواْ مِنۡهُ إِلَّا قَلِيلٗا مِّنۡهُمۡۚ فَلَمَّا جَاوَزَهُۥ هُوَ وَٱلَّذِينَ ءَامَنُواْ مَعَهُۥ قَالُواْ لَا طَاقَةَ لَنَا ٱلۡيَوۡمَ بِجَالُوتَ وَجُنُودِهِۦۚ قَالَ ٱلَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَٰقُواْ ٱللَّهِ كَم مِّن فِئَةٖ قَلِيلَةٍ غَلَبَتۡ فِئَةٗ كَثِيرَةَۢ بِإِذۡنِ ٱللَّهِۗ وَٱللَّهُ مَعَ ٱلصَّٰبِرِينَ",
+            en: "And when Saul went forth with the soldiers, he said, \"Indeed, Allah will be testing you with a river. So whoever drinks from it is not of me, and whoever does not taste it is indeed of me, excepting one who takes [from it] in the hollow of his hand.\" But they drank from it, except a [very] few of them. Then when he had crossed it along with those who believed with him, they said, \"There is no power for us today against Goliath and his soldiers.\" But those who were certain that they would meet Allah said, \"How many a small company has overcome a large company by permission of Allah. And Allah is with the patient.\"",
+            how: "The verse after: Allah will test you with a river.",
+            howAr: "والآيةُ التي بعدها: ﴿إِنَّ ٱللَّهَ مُبۡتَلِيكُم بِنَهَرٖ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:248), read with 2:247 and 2:249",
+        refAr: "سورة البقرة، الآية ٢٤٨، مع الآيتين ٢٤٧ و٢٤٩",
         strength: "quran"
       }
     ]
@@ -9223,6 +9304,13 @@ const TADABBUR = {
             en: "But if We should send a [bad] wind and they saw [their crops] turned yellow, they would remain thereafter disbelievers.",
             how: "The next verse warns: if We sent a wind and they saw it turn yellow, they would become ungrateful after it.",
             howAr: "والآيةُ التالية تحذّر: ﴿وَلَئِنۡ أَرۡسَلۡنَا رِيحٗا فَرَأَوۡهُ مُصۡفَرّٗا لَّظَلُّواْ مِنۢ بَعۡدِهِۦ يَكۡفُرُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:17)",
+            ar: "ٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَاۚ قَدۡ بَيَّنَّا لَكُمُ ٱلۡأٓيَٰتِ لَعَلَّكُمۡ تَعۡقِلُونَ",
+            en: "Know that Allah gives life to the earth after its lifelessness. We have made clear to you the signs; perhaps you will understand.",
+            how: "The same in Al-Hadid: know that Allah gives life to the earth after its death.",
+            howAr: "والأمرُ نفسُه في سورة الحديد: ﴿ٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَاۚ﴾."
           }
         ],
         ref: "Surah Ar-Rum (30:50), read with 30:48",
@@ -10816,7 +10904,14 @@ const TADABBUR = {
           en: "“The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray.”",
           how: "The request this verse answers. Al-Fatihah asks for the path of those favoured and stops there; An-Nisa names the four groups and adds the condition for joining them. The question is recited in every prayer and the answer is in another surah.",
           howAr: "السؤالُ الذي تُجيب عنه هذه الآية. فالفاتحةُ تسأل صراط المُنعَم عليهم وتقف، والنساءُ تُسمّي الطوائف الأربع وتزيد شرط اللحاق بهم. فالسؤالُ يُتلى في كلّ صلاة، والجوابُ في سورةٍ أخرى."
-        }
+        },
+          {
+            ref: "Surah Al-Hadid (57:19)",
+            ar: "وَٱلَّذِينَ ءَامَنُواْ بِٱللَّهِ وَرُسُلِهِۦٓ أُوْلَٰٓئِكَ هُمُ ٱلصِّدِّيقُونَۖ وَٱلشُّهَدَآءُ عِندَ رَبِّهِمۡ لَهُمۡ أَجۡرُهُمۡ وَنُورُهُمۡۖ وَٱلَّذِينَ كَفَرُواْ وَكَذَّبُواْ بِـَٔايَٰتِنَآ أُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلۡجَحِيمِ",
+            en: "And those who have believed in Allah and His messengers - those are [in the ranks of] the supporters of truth and the martyrs, with their Lord. For them is their reward and their light. But those who have disbelieved and denied Our verses - those are the companions of Hellfire.",
+            how: "The same ranks in Al-Hadid: they are the truthful, and the witnesses with their Lord.",
+            howAr: "والمنازلُ نفسُها في سورة الحديد: ﴿أُوْلَٰٓئِكَ هُمُ ٱلصِّدِّيقُونَۖ وَٱلشُّهَدَآءُ عِندَ رَبِّهِمۡ﴾."
+          }
         ],
         ref: "Surah An-Nisa (4:69)",
         strength: "quran"
@@ -17001,6 +17096,13 @@ const TADABBUR = {
             en: "Then your hearts became hardened after that, being like stones or even harder. For indeed, there are stones from which rivers burst forth, and there are some of them that split open and water comes out, and there are some of them that fall down for fear of Allah. And Allah is not unaware of what you do.",
             how: "Al-Baqarah shows hearts that hardened even after a miracle: like stones, or even harder.",
             howAr: "والبقرةُ تُريك قلوبًا قست حتى بعد المعجزة: ﴿ثُمَّ قَسَتۡ قُلُوبُكُم مِّنۢ بَعۡدِ ذَٰلِكَ فَهِيَ كَٱلۡحِجَارَةِ أَوۡ أَشَدُّ قَسۡوَةٗۚ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:17)",
+            ar: "ٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَاۚ قَدۡ بَيَّنَّا لَكُمُ ٱلۡأٓيَٰتِ لَعَلَّكُمۡ تَعۡقِلُونَ",
+            en: "Know that Allah gives life to the earth after its lifelessness. We have made clear to you the signs; perhaps you will understand.",
+            how: "The verse after: know that Allah gives life to the earth after its death.",
+            howAr: "والآيةُ التي بعدها: ﴿ٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَاۚ﴾."
           }
         ],
         ref: "Surah Al-Hadid (57:16), read with 57:17 · Ibn Mas'ud's report: Sahih Muslim, Book of Tafsir",
@@ -17256,10 +17358,152 @@ const TADABBUR = {
             en: "If you loan Allah a goodly loan, He will multiply it for you and forgive you. And Allah is Most Appreciative and Forbearing.",
             how: "At-Taghabun adds forgiveness: He will multiply it for you and forgive you.",
             howAr: "وسورةُ التغابن تزيد المغفرة: ﴿إِن تُقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعِفۡهُ لَكُمۡ وَيَغۡفِرۡ لَكُمۡۚ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:18)",
+            ar: "إِنَّ ٱلۡمُصَّدِّقِينَ وَٱلۡمُصَّدِّقَٰتِ وَأَقۡرَضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعَفُ لَهُمۡ وَلَهُمۡ أَجۡرٞ كَرِيمٞ",
+            en: "Indeed, the men who practice charity and the women who practice charity and [they who] have loaned Allah a goodly loan - it will be multiplied for them, and they will have a noble reward.",
+            how: "The same loan later in the surah: it will be multiplied for them, and theirs is a generous reward.",
+            howAr: "والقرضُ نفسُه بعدُ في السورة: ﴿يُضَٰعَفُ لَهُمۡ وَلَهُمۡ أَجۡرٞ كَرِيمٞ﴾."
           }
         ],
         ref: "Surah Al-Hadid (57:11), read with 2:245 and 64:17",
         refAr: "سورة الحديد، الآية ١١، مع سورة البقرة ٢٤٥ وسورة التغابن ١٧",
+        strength: "quran"
+      },
+      {
+        n: 12,
+        ar: "يَوۡمَ تَرَى ٱلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِ يَسۡعَىٰ نُورُهُم بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَٰنِهِمۖ بُشۡرَىٰكُمُ ٱلۡيَوۡمَ جَنَّٰتٞ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَاۚ ذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ",
+        why: "The Day you see the believing men and believing women, their light running ahead of them and on their right: your good news today is gardens with rivers flowing beneath, remaining in them forever. That is the great triumph.\n\nOn a Day of darkness, the believers carry their own light, ahead of them and on their right, and it shows them the way.\n\nAt-Tahrim describes the same light, and the believers' du'a with it: our Lord, perfect our light for us, and forgive us (66:8). The next verse shows those who have none: the hypocrites, asking to borrow some (57:13).",
+        whyAr: "﴿يَوۡمَ تَرَى ٱلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِ يَسۡعَىٰ نُورُهُم بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَٰنِهِمۖ بُشۡرَىٰكُمُ ٱلۡيَوۡمَ جَنَّٰتٞ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَاۚ ذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ﴾.\n\nفي يومٍ مظلم يحمل المؤمنون نورَهم، أمامهم وعن أيمانهم، فيُريهم الطريق.\n\nوسورةُ التحريم تصف النورَ نفسه، ودعاءَ المؤمنين معه: ﴿رَبَّنَآ أَتۡمِمۡ لَنَا نُورَنَا وَٱغۡفِرۡ لَنَآۖ﴾. والآيةُ التالية تُري من لا نورَ لهم: المنافقين يطلبون شيئًا منه (الحديد ١٣).",
+        plain: "On a Day of darkness, the believers carry their own light, ahead of them and on their right, and it shows them the way. At-Tahrim describes the same light, and the believers' du'a with it: our Lord, perfect our light for us, and forgive us (66:8). The next verse shows those who have none: the hypocrites, asking to borrow some (57:13).",
+        plainAr: "في يومٍ مظلم يحمل المؤمنون نورَهم، أمامهم وعن أيمانهم، فيُريهم الطريق. وسورةُ التحريم تصف النورَ نفسه، ودعاءَ المؤمنين معه (التحريم ٨): أن يُتمّ اللهُ نورَهم ويغفر لهم. والآيةُ التالية تُري من لا نورَ لهم: المنافقين يطلبون شيئًا منه (الحديد ١٣).",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:13)",
+            ar: "يَوۡمَ يَقُولُ ٱلۡمُنَٰفِقُونَ وَٱلۡمُنَٰفِقَٰتُ لِلَّذِينَ ءَامَنُواْ ٱنظُرُونَا نَقۡتَبِسۡ مِن نُّورِكُمۡ قِيلَ ٱرۡجِعُواْ وَرَآءَكُمۡ فَٱلۡتَمِسُواْ نُورٗاۖ فَضُرِبَ بَيۡنَهُم بِسُورٖ لَّهُۥ بَابُۢ بَاطِنُهُۥ فِيهِ ٱلرَّحۡمَةُ وَظَٰهِرُهُۥ مِن قِبَلِهِ ٱلۡعَذَابُ",
+            en: "On the [same] Day the hypocrite men and hypocrite women will say to those who believed, \"Wait for us that we may acquire some of your light.\" It will be said, \"Go back behind you and seek light.\" And a wall will be placed between them with a door, its interior containing mercy, but on the outside of it is torment.",
+            how: "The verse after: the hypocrites will say to the believers, wait for us, so we may take some of your light.",
+            howAr: "والآيةُ التي بعدها: ﴿يَوۡمَ يَقُولُ ٱلۡمُنَٰفِقُونَ وَٱلۡمُنَٰفِقَٰتُ لِلَّذِينَ ءَامَنُواْ ٱنظُرُونَا نَقۡتَبِسۡ مِن نُّورِكُمۡ﴾."
+          },
+          {
+            ref: "Surah At-Tahrim (66:8)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ تُوبُوٓاْ إِلَى ٱللَّهِ تَوۡبَةٗ نَّصُوحًا عَسَىٰ رَبُّكُمۡ أَن يُكَفِّرَ عَنكُمۡ سَيِّـَٔاتِكُمۡ وَيُدۡخِلَكُمۡ جَنَّٰتٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ يَوۡمَ لَا يُخۡزِي ٱللَّهُ ٱلنَّبِيَّ وَٱلَّذِينَ ءَامَنُواْ مَعَهُۥۖ نُورُهُمۡ يَسۡعَىٰ بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَٰنِهِمۡ يَقُولُونَ رَبَّنَآ أَتۡمِمۡ لَنَا نُورَنَا وَٱغۡفِرۡ لَنَآۖ إِنَّكَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ",
+            en: "O you who have believed, repent to Allah with sincere repentance. Perhaps your Lord will remove from you your misdeeds and admit you into gardens beneath which rivers flow [on] the Day when Allah will not disgrace the Prophet and those who believed with him. Their light will proceed before them and on their right; they will say, \"Our Lord, perfect for us our light and forgive us. Indeed, You are over all things competent.\"",
+            how: "The same light in At-Tahrim: our Lord, perfect our light for us, and forgive us.",
+            howAr: "والنورُ نفسُه في سورة التحريم: ﴿رَبَّنَآ أَتۡمِمۡ لَنَا نُورَنَا وَٱغۡفِرۡ لَنَآۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:12), read with 57:13 and 66:8",
+        refAr: "سورة الحديد، الآية ١٢، مع الآية ١٣ وسورة التحريم ٨",
+        strength: "quran"
+      },
+      {
+        n: 13,
+        ar: "يَوۡمَ يَقُولُ ٱلۡمُنَٰفِقُونَ وَٱلۡمُنَٰفِقَٰتُ لِلَّذِينَ ءَامَنُواْ ٱنظُرُونَا نَقۡتَبِسۡ مِن نُّورِكُمۡ قِيلَ ٱرۡجِعُواْ وَرَآءَكُمۡ فَٱلۡتَمِسُواْ نُورٗاۖ فَضُرِبَ بَيۡنَهُم بِسُورٖ لَّهُۥ بَابُۢ بَاطِنُهُۥ فِيهِ ٱلرَّحۡمَةُ وَظَٰهِرُهُۥ مِن قِبَلِهِ ٱلۡعَذَابُ",
+        why: "The Day the hypocrite men and women will say to those who believed: wait for us, so we may take some of your light. It will be said: go back behind you and look for light. Then a wall will be set between them with a gate; inside it is mercy, and outside, facing it, is punishment.\n\nThe hypocrites, who lived beside the believers, ask for a share of their light, and are told to go back and look for it.\n\nThen a wall rises between the two groups who had walked together in this world. The verse before described the believers' light (57:12).",
+        whyAr: "﴿يَوۡمَ يَقُولُ ٱلۡمُنَٰفِقُونَ وَٱلۡمُنَٰفِقَٰتُ لِلَّذِينَ ءَامَنُواْ ٱنظُرُونَا نَقۡتَبِسۡ مِن نُّورِكُمۡ قِيلَ ٱرۡجِعُواْ وَرَآءَكُمۡ فَٱلۡتَمِسُواْ نُورٗاۖ فَضُرِبَ بَيۡنَهُم بِسُورٖ لَّهُۥ بَابُۢ بَاطِنُهُۥ فِيهِ ٱلرَّحۡمَةُ وَظَٰهِرُهُۥ مِن قِبَلِهِ ٱلۡعَذَابُ﴾.\n\nالمنافقون الذين عاشوا بجانب المؤمنين يطلبون نصيبًا من نورهم، فيُقال لهم: ارجعوا والتمسوه.\n\nثم يرتفع سورٌ بين فريقين كانا يمشيان معًا في الدنيا. والآيةُ قبلها وصفت نورَ المؤمنين (الحديد ١٢).",
+        plain: "The hypocrites, who lived beside the believers, ask for a share of their light, and are told to go back and look for it. Then a wall rises between the two groups who had walked together in this world. The verse before described the believers' light (57:12).",
+        plainAr: "المنافقون الذين عاشوا بجانب المؤمنين يطلبون نصيبًا من نورهم، فيُقال لهم: ارجعوا والتمسوه. ثم يرتفع سورٌ بين فريقين كانا يمشيان معًا في الدنيا. والآيةُ قبلها وصفت نورَ المؤمنين (الحديد ١٢).",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:12)",
+            ar: "يَوۡمَ تَرَى ٱلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِ يَسۡعَىٰ نُورُهُم بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَٰنِهِمۖ بُشۡرَىٰكُمُ ٱلۡيَوۡمَ جَنَّٰتٞ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَاۚ ذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ",
+            en: "On the Day you see the believing men and believing women, their light proceeding before them and on their right, [it will be said], \"Your good tidings today are [of] gardens beneath which rivers flow, wherein you will abide eternally.\" That is what is the great attainment.",
+            how: "The verse before: the believers, their light running ahead of them and on their right.",
+            howAr: "والآيةُ التي قبلها: ﴿يَوۡمَ تَرَى ٱلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِ يَسۡعَىٰ نُورُهُم بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَٰنِهِمۖ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:14)",
+            ar: "يُنَادُونَهُمۡ أَلَمۡ نَكُن مَّعَكُمۡۖ قَالُواْ بَلَىٰ وَلَٰكِنَّكُمۡ فَتَنتُمۡ أَنفُسَكُمۡ وَتَرَبَّصۡتُمۡ وَٱرۡتَبۡتُمۡ وَغَرَّتۡكُمُ ٱلۡأَمَانِيُّ حَتَّىٰ جَآءَ أَمۡرُ ٱللَّهِ وَغَرَّكُم بِٱللَّهِ ٱلۡغَرُورُ",
+            en: "The hypocrites will call to the believers, \"Were we not with you?\" They will say, \"Yes, but you afflicted yourselves and awaited [misfortune for us] and doubted, and wishful thinking deluded you until there came the command of Allah. And the Deceiver deceived you concerning Allah.",
+            how: "The verse after: they will call to them, were we not with you?",
+            howAr: "والآيةُ التي بعدها: ﴿يُنَادُونَهُمۡ أَلَمۡ نَكُن مَّعَكُمۡۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:13), read with 57:12 and 57:14",
+        refAr: "سورة الحديد، الآية ١٣، مع الآيتين ١٢ و١٤",
+        strength: "quran"
+      },
+      {
+        n: 17,
+        ar: "ٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَاۚ قَدۡ بَيَّنَّا لَكُمُ ٱلۡأٓيَٰتِ لَعَلَّكُمۡ تَعۡقِلُونَ",
+        why: "Know that Allah gives life to the earth after its death. We have made the signs clear to you, so that you may understand.\n\nIt comes right after the warning not to be like those whose hearts grew hard over a long time (57:16). Ibn Kathir says it points to Allah softening hearts after their hardness, as He revives dead earth with rain.\n\nAr-Rum invites the same look: see the traces of Allah's mercy, how He gives life to the earth after its death (30:50).",
+        whyAr: "﴿ٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَاۚ قَدۡ بَيَّنَّا لَكُمُ ٱلۡأٓيَٰتِ لَعَلَّكُمۡ تَعۡقِلُونَ﴾.\n\nتأتي بعد التحذير من أن نكون كالذين قست قلوبُهم مع طول الزمن (الحديد ١٦). ويقول ابنُ كثير إنّ فيها إشارةً إلى أنّ الله يُليّن القلوبَ بعد قسوتها، كما يُحيي الأرضَ الميتة بالمطر.\n\nوسورةُ الروم تدعو إلى النظرة نفسها: ﴿فَٱنظُرۡ إِلَىٰٓ ءَاثَٰرِ رَحۡمَتِ ٱللَّهِ كَيۡفَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَآۚ﴾.",
+        plain: "It comes right after the warning not to be like those whose hearts grew hard over a long time (57:16). Ibn Kathir says it points to Allah softening hearts after their hardness, as He revives dead earth with rain. Ar-Rum invites the same look: see the traces of Allah's mercy, how He gives life to the earth after its death (30:50).",
+        plainAr: "تأتي بعد التحذير من أن نكون كالذين قست قلوبُهم مع طول الزمن (الحديد ١٦). ويقول ابنُ كثير إنّ فيها إشارةً إلى أنّ الله يُليّن القلوبَ بعد قسوتها، كما يُحيي الأرضَ الميتة بالمطر. وسورةُ الروم تدعو إلى النظرة نفسها (الروم ٥٠): أن نرى أثرَ الرحمة في أرضٍ تعود إليها الحياة.",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:16)",
+            ar: "۞ أَلَمۡ يَأۡنِ لِلَّذِينَ ءَامَنُوٓاْ أَن تَخۡشَعَ قُلُوبُهُمۡ لِذِكۡرِ ٱللَّهِ وَمَا نَزَلَ مِنَ ٱلۡحَقِّ وَلَا يَكُونُواْ كَٱلَّذِينَ أُوتُواْ ٱلۡكِتَٰبَ مِن قَبۡلُ فَطَالَ عَلَيۡهِمُ ٱلۡأَمَدُ فَقَسَتۡ قُلُوبُهُمۡۖ وَكَثِيرٞ مِّنۡهُمۡ فَٰسِقُونَ",
+            en: "Has the time not come for those who have believed that their hearts should become humbly submissive at the remembrance of Allah and what has come down of the truth? And let them not be like those who were given the Scripture before, and a long period passed over them, so their hearts hardened; and many of them are defiantly disobedient.",
+            how: "The verse before: has the time not come for the hearts of those who believe to humble themselves?",
+            howAr: "والآيةُ التي قبلها: ﴿أَلَمۡ يَأۡنِ لِلَّذِينَ ءَامَنُوٓاْ أَن تَخۡشَعَ قُلُوبُهُمۡ لِذِكۡرِ ٱللَّهِ﴾."
+          },
+          {
+            ref: "Surah Ar-Rum (30:50)",
+            ar: "فَٱنظُرۡ إِلَىٰٓ ءَاثَٰرِ رَحۡمَتِ ٱللَّهِ كَيۡفَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَآۚ إِنَّ ذَٰلِكَ لَمُحۡيِ ٱلۡمَوۡتَىٰۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ",
+            en: "So observe the effects of the mercy of Allah - how He gives life to the earth after its lifelessness. Indeed, that [same one] will give life to the dead, and He is over all things competent.",
+            how: "The same look in Ar-Rum: see the traces of Allah's mercy, how He gives life to the earth after its death.",
+            howAr: "والنظرةُ نفسُها في سورة الروم: ﴿فَٱنظُرۡ إِلَىٰٓ ءَاثَٰرِ رَحۡمَتِ ٱللَّهِ كَيۡفَ يُحۡيِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَآۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:17), with Ibn Kathir's tafsir; read with 57:16 and 30:50",
+        refAr: "سورة الحديد، الآية ١٧، مع تفسير ابن كثير؛ ومع الآية ١٦ وسورة الروم ٥٠",
+        strength: "tafsir"
+      },
+      {
+        n: 18,
+        ar: "إِنَّ ٱلۡمُصَّدِّقِينَ وَٱلۡمُصَّدِّقَٰتِ وَأَقۡرَضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعَفُ لَهُمۡ وَلَهُمۡ أَجۡرٞ كَرِيمٞ",
+        why: "The men and women who give in charity, and lend Allah a goodly loan — it will be multiplied for them, and theirs is a generous reward.\n\nMen and women are named separately, each with their own giving and their own reward. The loan to Allah of 57:11 returns here, with the same two promises: multiplied, and a generous reward.\n\nThe next verse names a higher rank: those who believe in Allah and His messengers are the truthful, and the witnesses with their Lord (57:19).",
+        whyAr: "﴿إِنَّ ٱلۡمُصَّدِّقِينَ وَٱلۡمُصَّدِّقَٰتِ وَأَقۡرَضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعَفُ لَهُمۡ وَلَهُمۡ أَجۡرٞ كَرِيمٞ﴾.\n\nيُذكر الرجالُ والنساءُ كلٌّ على حدة، لكلٍّ عطاؤه وأجره. ويعود قرضُ الله في الآية ١١ هنا، بالوعدين نفسيهما: المضاعفة، والأجر الكريم.\n\nوالآيةُ التالية تذكر منزلةً أعلى: ﴿وَٱلَّذِينَ ءَامَنُواْ بِٱللَّهِ وَرُسُلِهِۦٓ أُوْلَٰٓئِكَ هُمُ ٱلصِّدِّيقُونَۖ وَٱلشُّهَدَآءُ عِندَ رَبِّهِمۡ﴾.",
+        plain: "Men and women are named separately, each with their own giving and their own reward. The loan to Allah of 57:11 returns here, with the same two promises: multiplied, and a generous reward. The next verse names a higher rank: those who believe in Allah and His messengers are the truthful, and the witnesses with their Lord (57:19).",
+        plainAr: "يُذكر الرجالُ والنساءُ كلٌّ على حدة، لكلٍّ عطاؤه وأجره. ويعود قرضُ الله في الآية ١١ هنا، بالوعدين نفسيهما: المضاعفة، والأجر الكريم. والآيةُ التالية تذكر منزلةً أعلى (الحديد ١٩): منزلةُ الصدّيقين والشهداء لمن آمن بالله ورسله.",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:11)",
+            ar: "مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥ وَلَهُۥٓ أَجۡرٞ كَرِيمٞ",
+            en: "Who is it that would loan Allah a goodly loan so He will multiply it for him and he will have a noble reward?",
+            how: "The same loan earlier: who will lend Allah a goodly loan, so He multiplies it for him?",
+            howAr: "والقرضُ نفسُه قبلُ: ﴿مَّن ذَا ٱلَّذِي يُقۡرِضُ ٱللَّهَ قَرۡضًا حَسَنٗا فَيُضَٰعِفَهُۥ لَهُۥ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:19)",
+            ar: "وَٱلَّذِينَ ءَامَنُواْ بِٱللَّهِ وَرُسُلِهِۦٓ أُوْلَٰٓئِكَ هُمُ ٱلصِّدِّيقُونَۖ وَٱلشُّهَدَآءُ عِندَ رَبِّهِمۡ لَهُمۡ أَجۡرُهُمۡ وَنُورُهُمۡۖ وَٱلَّذِينَ كَفَرُواْ وَكَذَّبُواْ بِـَٔايَٰتِنَآ أُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلۡجَحِيمِ",
+            en: "And those who have believed in Allah and His messengers - those are [in the ranks of] the supporters of truth and the martyrs, with their Lord. For them is their reward and their light. But those who have disbelieved and denied Our verses - those are the companions of Hellfire.",
+            how: "The verse after: those who believe in Allah and His messengers are the truthful.",
+            howAr: "والآيةُ التي بعدها: ﴿وَٱلَّذِينَ ءَامَنُواْ بِٱللَّهِ وَرُسُلِهِۦٓ أُوْلَٰٓئِكَ هُمُ ٱلصِّدِّيقُونَۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:18), read with 57:11 and 57:19",
+        refAr: "سورة الحديد، الآية ١٨، مع الآيتين ١١ و١٩",
+        strength: "quran"
+      },
+      {
+        n: 19,
+        ar: "وَٱلَّذِينَ ءَامَنُواْ بِٱللَّهِ وَرُسُلِهِۦٓ أُوْلَٰٓئِكَ هُمُ ٱلصِّدِّيقُونَۖ وَٱلشُّهَدَآءُ عِندَ رَبِّهِمۡ لَهُمۡ أَجۡرُهُمۡ وَنُورُهُمۡۖ وَٱلَّذِينَ كَفَرُواْ وَكَذَّبُواْ بِـَٔايَٰتِنَآ أُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلۡجَحِيمِ",
+        why: "Those who believe in Allah and His messengers — they are the truthful, and the witnesses with their Lord; theirs is their reward and their light. And those who disbelieve and deny Our signs — they are the companions of the Blaze.\n\nThe verse gives faith its rank: the truthful and the witnesses, the same ranks An-Nisa names beside the prophets and the righteous (4:69).\n\nAnd their reward comes with their light — the light of the Day described a few verses before (57:12).",
+        whyAr: "﴿وَٱلَّذِينَ ءَامَنُواْ بِٱللَّهِ وَرُسُلِهِۦٓ أُوْلَٰٓئِكَ هُمُ ٱلصِّدِّيقُونَۖ وَٱلشُّهَدَآءُ عِندَ رَبِّهِمۡ لَهُمۡ أَجۡرُهُمۡ وَنُورُهُمۡۖ وَٱلَّذِينَ كَفَرُواْ وَكَذَّبُواْ بِـَٔايَٰتِنَآ أُوْلَٰٓئِكَ أَصۡحَٰبُ ٱلۡجَحِيمِ﴾.\n\nتعطي الآيةُ الإيمانَ منزلته: الصدّيقون والشهداء، وهما المنزلتان اللتان تذكرهما سورةُ النساء بجانب الأنبياء والصالحين (النساء ٦٩).\n\nويأتي أجرُهم مع نورهم، وهو نورُ اليوم الذي وُصف قبل آيات (الحديد ١٢).",
+        plain: "The verse gives faith its rank: the truthful and the witnesses, the same ranks An-Nisa names beside the prophets and the righteous (4:69). And their reward comes with their light — the light of the Day described a few verses before (57:12).",
+        plainAr: "تعطي الآيةُ الإيمانَ منزلته: الصدّيقون والشهداء، وهما المنزلتان اللتان تذكرهما سورةُ النساء بجانب الأنبياء والصالحين (النساء ٦٩). ويأتي أجرُهم مع نورهم، وهو نورُ اليوم الذي وُصف قبل آيات (الحديد ١٢).",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:18)",
+            ar: "إِنَّ ٱلۡمُصَّدِّقِينَ وَٱلۡمُصَّدِّقَٰتِ وَأَقۡرَضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعَفُ لَهُمۡ وَلَهُمۡ أَجۡرٞ كَرِيمٞ",
+            en: "Indeed, the men who practice charity and the women who practice charity and [they who] have loaned Allah a goodly loan - it will be multiplied for them, and they will have a noble reward.",
+            how: "The verse before: the men and women who give in charity, and lend Allah a goodly loan.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّ ٱلۡمُصَّدِّقِينَ وَٱلۡمُصَّدِّقَٰتِ وَأَقۡرَضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:69)",
+            ar: "وَمَن يُطِعِ ٱللَّهَ وَٱلرَّسُولَ فَأُوْلَٰٓئِكَ مَعَ ٱلَّذِينَ أَنۡعَمَ ٱللَّهُ عَلَيۡهِم مِّنَ ٱلنَّبِيِّـۧنَ وَٱلصِّدِّيقِينَ وَٱلشُّهَدَآءِ وَٱلصَّٰلِحِينَۚ وَحَسُنَ أُوْلَٰٓئِكَ رَفِيقٗا",
+            en: "And whoever obeys Allah and the Messenger - those will be with the ones upon whom Allah has bestowed favor of the prophets, the steadfast affirmers of truth, the martyrs and the righteous. And excellent are those as companions.",
+            how: "The same ranks in An-Nisa: the prophets, the truthful, the witnesses and the righteous.",
+            howAr: "والمنازلُ نفسُها في سورة النساء: ﴿مِّنَ ٱلنَّبِيِّـۧنَ وَٱلصِّدِّيقِينَ وَٱلشُّهَدَآءِ وَٱلصَّٰلِحِينَۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:19), read with 57:12, 57:18 and 4:69",
+        refAr: "سورة الحديد، الآية ١٩، مع الآيتين ١٢ و١٨ وسورة النساء ٦٩",
         strength: "quran"
       }
     ]
@@ -19017,6 +19261,13 @@ const TADABBUR = {
             en: "Say, \"O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Indeed, it is He who is the Forgiving, the Merciful.\"",
             how: "At-Tahrim asks believers for a sincere repentance; Az-Zumar tells those who have gone furthest that the door is still open: Allah forgives all sins.",
             howAr: "التحريمُ تطلب من المؤمنين ﴿تُوبُوٓاْ إِلَى ٱللَّهِ تَوۡبَةٗ نَّصُوحًا﴾، والزمرُ تقول لمن أسرف أكثرَ من غيره إنّ البابَ ما زال مفتوحًا: ﴿إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:12)",
+            ar: "يَوۡمَ تَرَى ٱلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِ يَسۡعَىٰ نُورُهُم بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَٰنِهِمۖ بُشۡرَىٰكُمُ ٱلۡيَوۡمَ جَنَّٰتٞ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَاۚ ذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ",
+            en: "On the Day you see the believing men and believing women, their light proceeding before them and on their right, [it will be said], \"Your good tidings today are [of] gardens beneath which rivers flow, wherein you will abide eternally.\" That is what is the great attainment.",
+            how: "The same light in Al-Hadid: their light running ahead of them and on their right.",
+            howAr: "والنورُ نفسُه في سورة الحديد: ﴿يَسۡعَىٰ نُورُهُم بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَٰنِهِمۖ﴾."
           }
         ]
       },
