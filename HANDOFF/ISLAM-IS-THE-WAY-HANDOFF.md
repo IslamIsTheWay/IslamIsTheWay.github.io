@@ -8486,6 +8486,14 @@ the home count 578 → 666, runs counted in full):**
     Hurairah, Friday). Return link added in 62:9). Home 1010. paritycheck
     flags '١٢' in the Arabic when the English spells 'twelve' — write the
     digits in both (qscan flags 'اثنا عشر شهرا' as Mushaf words).
+55. 16:77, 20:64, 21:19, 37:98, 37:165, 55:44, 65:4, 72:10 (all already
+    pointed at; Monday fill 28 December 2026, evening; al-Bukhari 6504
+    (Anas, the Hour like two fingers), 4909 (Subay'ah, from Umm Salamah —
+    65:4 is ikhtilaf: Ibn Abbas held the longer of the two terms); Muslim
+    430 (edition 968, Jabir ibn Samurah, rows like the angels, quoted via
+    hexact); Ibn Kathir on 'aan' (55:44) and the jinn's manners (72:10)).
+    Home 1018. That emptied the list of pointed-at verses; later sets pick
+    well-known verses with no explanation.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

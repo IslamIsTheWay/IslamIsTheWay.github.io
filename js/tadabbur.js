@@ -4320,6 +4320,33 @@ const TADABBUR = {
         ref: "Surah Ta-Ha (20:113), read with 20:102-112 and 20:114",
         refAr: "سورة طه، الآية ١١٣، مع الآيات ١٠٢–١١٢ والآية ١١٤",
         strength: "quran"
+      },
+      {
+        n: 64,
+        ar: "فَأَجۡمِعُواْ كَيۡدَكُمۡ ثُمَّ ٱئۡتُواْ صَفّٗاۚ وَقَدۡ أَفۡلَحَ ٱلۡيَوۡمَ مَنِ ٱسۡتَعۡلَىٰ",
+        why: "So gather your plan, then come forward in one line. Whoever wins today has succeeded.\n\nThese are the words of Pharaoh's side, urging one another on before facing Musa. For them success meant one thing: to come out on top that day, in front of the crowd.\n\nThe Quran answers with another meaning of success. Musa was told: the magician does not succeed, wherever he comes (20:69). And Al-A'la gives the true measure: he has succeeded who purifies himself (87:14). Within a few verses the magicians themselves fell down in prostration and believed (20:70).",
+        whyAr: "﴿فَأَجۡمِعُواْ كَيۡدَكُمۡ ثُمَّ ٱئۡتُواْ صَفّٗاۚ وَقَدۡ أَفۡلَحَ ٱلۡيَوۡمَ مَنِ ٱسۡتَعۡلَىٰ﴾.\n\nهذا كلامُ أتباع فرعون، يحرّض بعضُهم بعضًا قبل مواجهة موسى. والفلاحُ عندهم شيءٌ واحد: أن يغلبوا في ذلك اليوم أمام الناس.\n\nوالقرآنُ يجيب بمعنًى آخر للفلاح. قيل لموسى: ﴿وَلَا يُفۡلِحُ ٱلسَّاحِرُ حَيۡثُ أَتَىٰ﴾. وسورةُ الأعلى تضع الميزانَ الصحيح: ﴿قَدۡ أَفۡلَحَ مَن تَزَكَّىٰ﴾. وبعد آياتٍ قليلة سجد السحرةُ أنفسُهم وآمنوا.",
+        plain: "These are the words of Pharaoh's side, urging one another on before facing Musa; for them success meant coming out on top that day, in front of the crowd. The Quran answers with another meaning: Musa was told the magician does not succeed wherever he comes (20:69), and Al-A'la gives the true measure — he has succeeded who purifies himself (87:14). Within a few verses the magicians themselves fell down in prostration and believed (20:70).",
+        plainAr: "هذا كلامُ أتباع فرعون، يحرّض بعضُهم بعضًا قبل مواجهة موسى، والفلاحُ عندهم أن يغلبوا في ذلك اليوم أمام الناس. والقرآنُ يجيب بمعنًى آخر: قيل لموسى إنّ الساحرَ لا يفوز أينما جاء (طه ٦٩)، وسورةُ الأعلى تضع الميزانَ الصحيح (الأعلى ١٤): الفائزُ من طهّر نفسه. وبعد آياتٍ قليلة سجد السحرةُ أنفسُهم وآمنوا (طه ٧٠).",
+        links: [
+          {
+            ref: "Surah Al-A'la (87:14)",
+            ar: "قَدۡ أَفۡلَحَ مَن تَزَكَّىٰ",
+            en: "He has certainly succeeded who purifies himself",
+            how: "The true success: he has succeeded who purifies himself.",
+            howAr: "والفلاحُ الحقّ: ﴿قَدۡ أَفۡلَحَ مَن تَزَكَّىٰ﴾."
+          },
+          {
+            ref: "Surah Ta-Ha (20:69)",
+            ar: "وَأَلۡقِ مَا فِي يَمِينِكَ تَلۡقَفۡ مَا صَنَعُوٓاْۖ إِنَّمَا صَنَعُواْ كَيۡدُ سَٰحِرٖۖ وَلَا يُفۡلِحُ ٱلسَّاحِرُ حَيۡثُ أَتَىٰ",
+            en: "And throw what is in your right hand; it will swallow up what they have crafted. What they have crafted is but the trick of a magician, and the magician will not succeed wherever he is.\"",
+            how: "The answer given to Musa: throw what is in your right hand; the magician does not succeed wherever he comes.",
+            howAr: "والجوابُ لموسى: ﴿وَلَا يُفۡلِحُ ٱلسَّاحِرُ حَيۡثُ أَتَىٰ﴾."
+          }
+        ],
+        ref: "Surah Ta-Ha (20:64), read with 20:69, 20:70 and 87:14",
+        refAr: "سورة طه، الآية ٦٤، مع الآيتين ٦٩ و٧٠ وسورة الأعلى ١٤",
+        strength: "quran"
       }
     ]
   },
@@ -4761,6 +4788,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Anbiya (21:79), read with 21:78 and 21:80",
         refAr: "سورة الأنبياء، الآية ٧٩، مع الآيتين ٧٨ و٨٠",
+        strength: "quran"
+      },
+      {
+        n: 19,
+        ar: "وَلَهُۥ مَن فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَمَنۡ عِندَهُۥ لَا يَسۡتَكۡبِرُونَ عَنۡ عِبَادَتِهِۦ وَلَا يَسۡتَحۡسِرُونَ",
+        why: "To Him belongs whoever is in the heavens and the earth. And those who are with Him are not too proud to worship Him, nor do they grow weary.\n\nThe verse speaks of the angels, the nearest of creation: their nearness does not make them proud, and their long worship does not tire them. The next verse adds: they glorify Him night and day and do not slacken (21:20).\n\nIn As-Saffat the angels describe themselves: there is none of us but has a known place (37:164). If those nearest to Him never tire of worship, how should a person who needs Him most?",
+        whyAr: "﴿وَلَهُۥ مَن فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَمَنۡ عِندَهُۥ لَا يَسۡتَكۡبِرُونَ عَنۡ عِبَادَتِهِۦ وَلَا يَسۡتَحۡسِرُونَ﴾.\n\nفالآيةُ تتكلّم عن الملائكة، أقربِ الخلق: قربُهم لا يجعلهم يتكبّرون، وطولُ عبادتهم لا يتعبهم. والآيةُ التالية تزيد: ﴿يُسَبِّحُونَ ٱلَّيۡلَ وَٱلنَّهَارَ لَا يَفۡتُرُونَ﴾.\n\nوفي سورة الصافّات تصف الملائكةُ نفسَها: ﴿وَمَا مِنَّآ إِلَّا لَهُۥ مَقَامٞ مَّعۡلُومٞ﴾. فإن كان الأقربون لا يملّون العبادة، فكيف بالإنسان وهو أحوجُ إلى ربّه؟",
+        plain: "The verse speaks of the angels, the nearest of creation: their nearness does not make them proud, and their long worship does not tire them. The next verse adds that they glorify Him night and day without slackening (21:20). In As-Saffat the angels say there is none of them but has a known place (37:164). If those nearest to Him never tire of worship, how should a person who needs Him most?",
+        plainAr: "تتكلّم الآيةُ عن الملائكة، أقربِ الخلق: قربُهم لا يجعلهم يتكبّرون، وطولُ عبادتهم لا يتعبهم. والآيةُ التالية تزيد أنّهم يسبّحونه ليلًا ونهارًا بلا انقطاع (الأنبياء ٢٠). وفي سورة الصافّات تقول الملائكةُ إنّ لكلٍّ منهم مكانًا محدَّدًا (الصافات ١٦٤). فإن كان الأقربون لا يملّون العبادة، فكيف بالإنسان وهو أحوجُ إلى ربّه؟",
+        links: [
+          {
+            ref: "Surah As-Saffat (37:164)",
+            ar: "وَمَا مِنَّآ إِلَّا لَهُۥ مَقَامٞ مَّعۡلُومٞ",
+            en: "[The angels say], \"There is not among us any except that he has a known position.",
+            how: "The angels describe themselves: there is none of us but has a known place.",
+            howAr: "والملائكةُ تصف نفسَها: ﴿وَمَا مِنَّآ إِلَّا لَهُۥ مَقَامٞ مَّعۡلُومٞ﴾."
+          },
+          {
+            ref: "Surah Al-Anbiya (21:20)",
+            ar: "يُسَبِّحُونَ ٱلَّيۡلَ وَٱلنَّهَارَ لَا يَفۡتُرُونَ",
+            en: "They exalt [Him] night and day [and] do not slacken.",
+            how: "The next verse: they glorify Him night and day and do not slacken.",
+            howAr: "والآيةُ التالية: ﴿يُسَبِّحُونَ ٱلَّيۡلَ وَٱلنَّهَارَ لَا يَفۡتُرُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Anbiya (21:19), read with 21:20 and 37:164",
+        refAr: "سورة الأنبياء، الآية ١٩، مع الآية ٢٠ وسورة الصافات ١٦٤",
         strength: "quran"
       }
     ]
@@ -13499,6 +13553,33 @@ const TADABBUR = {
         ref: "Surah Ar-Rahman (55:15), read with 55:14 and 55:16",
         refAr: "سورة الرحمن، الآية ١٥، مع الآيتين ١٤ و١٦",
         strength: "quran"
+      },
+      {
+        n: 44,
+        ar: "يَطُوفُونَ بَيۡنَهَا وَبَيۡنَ حَمِيمٍ ءَانٖ",
+        why: "They go round between it and boiling water at its utmost heat.\n\nThe verse before names the place: this is Hell, which the criminals used to deny (55:43). Here they move between the fire and a water heated to its very limit — Ibn Kathir explains the word 'aan' as water whose heat has reached its end.\n\nAnd after it, as after every verse of the surah, comes the question: so which of the favours of your Lord will you deny? (55:45). Even a warning is a favour, because it comes while there is still time to turn back.",
+        whyAr: "﴿يَطُوفُونَ بَيۡنَهَا وَبَيۡنَ حَمِيمٍ ءَانٖ﴾.\n\nوالآيةُ التي قبلها تسمّي المكان: ﴿هَٰذِهِۦ جَهَنَّمُ ٱلَّتِي يُكَذِّبُ بِهَا ٱلۡمُجۡرِمُونَ﴾. وهنا يتردّدون بين النار وماءٍ بلغت حرارتُه غايتَها، ويشرح ابنُ كثير كلمة «آنٍ» بالماء الذي انتهى حرُّه.\n\nوبعدها، كما بعد كلّ آيةٍ في السورة، يأتي السؤال: ﴿فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ﴾. فالتحذيرُ نفسُه نعمة، لأنّه يأتي والوقتُ باقٍ للرجوع.",
+        plain: "The verse before names the place: this is Hell, which the criminals used to deny (55:43). Here they move between the fire and a water heated to its very limit — Ibn Kathir explains 'aan' as water whose heat has reached its end. After it, as after every verse of the surah, comes the question: which of the favours of your Lord will you deny? (55:45). Even a warning is a favour, because it comes while there is still time to turn back.",
+        plainAr: "الآيةُ التي قبلها تسمّي المكان (الرحمن ٤٣): جهنّم التي كذّب بها المجرمون. وهنا يتردّدون بين النار وماءٍ بلغت حرارتُه غايتَها، ويشرح ابنُ كثير «آنٍ» بالماء الذي انتهى حرُّه. وبعدها، كما بعد كلّ آيةٍ في السورة، يأتي السؤالُ عن نِعَم الربّ أيُّها يُنكَر (الرحمن ٤٥). فالتحذيرُ نفسُه نعمة، لأنّه يأتي والوقتُ باقٍ للرجوع.",
+        links: [
+          {
+            ref: "Surah Ar-Rahman (55:43)",
+            ar: "هَٰذِهِۦ جَهَنَّمُ ٱلَّتِي يُكَذِّبُ بِهَا ٱلۡمُجۡرِمُونَ",
+            en: "This is Hell, which the criminals deny.",
+            how: "The verse before: this is Hell, which the criminals used to deny.",
+            howAr: "والآيةُ التي قبلها: ﴿هَٰذِهِۦ جَهَنَّمُ ٱلَّتِي يُكَذِّبُ بِهَا ٱلۡمُجۡرِمُونَ﴾."
+          },
+          {
+            ref: "Surah Ar-Rahman (55:45)",
+            ar: "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+            en: "So which of the favors of your Lord would you deny?",
+            how: "The verse after, the surah's refrain: so which of the favours of your Lord will you deny?",
+            howAr: "والآيةُ التي بعدها، لازمةُ السورة: ﴿فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rahman (55:44), with Ibn Kathir's tafsir; read with 55:43 and 55:45",
+        refAr: "سورة الرحمن، الآية ٤٤، مع تفسير ابن كثير؛ ومع الآيتين ٤٣ و٤٥",
+        strength: "quran"
       }
     ]
   },
@@ -15233,6 +15314,33 @@ const TADABBUR = {
         ],
         ref: "Surah At-Talaq (65:7)",
         strength: "quran"
+      },
+      {
+        n: 4,
+        ar: "وَٱلَّٰٓـِٔي يَئِسۡنَ مِنَ ٱلۡمَحِيضِ مِن نِّسَآئِكُمۡ إِنِ ٱرۡتَبۡتُمۡ فَعِدَّتُهُنَّ ثَلَٰثَةُ أَشۡهُرٖ وَٱلَّٰٓـِٔي لَمۡ يَحِضۡنَۚ وَأُوْلَٰتُ ٱلۡأَحۡمَالِ أَجَلُهُنَّ أَن يَضَعۡنَ حَمۡلَهُنَّۚ وَمَن يَتَّقِ ٱللَّهَ يَجۡعَل لَّهُۥ مِنۡ أَمۡرِهِۦ يُسۡرٗا",
+        why: "Those of your women who no longer expect to menstruate — if you are in doubt, their waiting time is three months, and so for those who have not menstruated. And those who are pregnant, their term is when they give birth. Whoever is mindful of Allah, He makes his affair easy for him.\n\nThe verse completes the waiting times of divorce: where there are no periods to count, months are counted; and a pregnancy ends the waiting with the birth.\n\nThe Companions differed when a pregnant woman's husband dies. Ibn Abbas held she waits the longer of the two terms. Umm Salamah reported that Subay'ah al-Aslamiyyah gave birth forty nights after her husband was killed, and the Prophet ﷺ married her to the man who proposed (al-Bukhari 4909). For a widow who is not pregnant, Al-Baqarah sets four months and ten days (2:234).",
+        whyAr: "﴿وَٱلَّٰٓـِٔي يَئِسۡنَ مِنَ ٱلۡمَحِيضِ مِن نِّسَآئِكُمۡ إِنِ ٱرۡتَبۡتُمۡ فَعِدَّتُهُنَّ ثَلَٰثَةُ أَشۡهُرٖ وَٱلَّٰٓـِٔي لَمۡ يَحِضۡنَۚ وَأُوْلَٰتُ ٱلۡأَحۡمَالِ أَجَلُهُنَّ أَن يَضَعۡنَ حَمۡلَهُنَّۚ وَمَن يَتَّقِ ٱللَّهَ يَجۡعَل لَّهُۥ مِنۡ أَمۡرِهِۦ يُسۡرٗا﴾.\n\nفالآيةُ تكمل عِدَدَ الطلاق: حيث لا حيضَ يُعَدّ تُعَدّ الشهور، والحملُ تنتهي عِدّتُه بالولادة.\n\nواختلف الصحابةُ في الحامل التي يموت زوجُها. فرأى ابنُ عبّاس أنّها تعتدّ أبعدَ الأجلين. وروت أمُّ سلمة أنّ سُبيعةَ الأسلمية وضعت بعد قتل زوجها بأربعين ليلة، فزوّجها النبيُّ ﷺ ممّن خطبها (البخاري ٤٩٠٩). وللأرملة غيرِ الحامل تجعل سورةُ البقرة مدّةً معلومة: ﴿يَتَرَبَّصۡنَ بِأَنفُسِهِنَّ أَرۡبَعَةَ أَشۡهُرٖ وَعَشۡرٗاۖ﴾.",
+        plain: "The verse completes the waiting times of divorce: where there are no periods to count, months are counted, and a pregnancy ends the waiting with the birth. The Companions differed over a pregnant widow: Ibn Abbas held she waits the longer of the two terms, while Umm Salamah reported that Subay'ah al-Aslamiyyah gave birth forty nights after her husband was killed and the Prophet ﷺ married her to the man who proposed (al-Bukhari 4909). For a widow who is not pregnant, Al-Baqarah sets four months and ten days (2:234).",
+        plainAr: "تكمل الآيةُ عِدَدَ الطلاق: حيث لا حيضَ يُعَدّ تُعَدّ الشهور، والحملُ تنتهي عِدّتُه بالولادة. واختلف الصحابةُ في الحامل التي يموت زوجُها: رأى ابنُ عبّاس أنّها تعتدّ أبعدَ الأجلين. وروت أمُّ سلمة أنّ سُبيعةَ الأسلمية وضعت بعد قتل زوجها بأربعين ليلة، فزوّجها النبيُّ ﷺ ممّن خطبها (البخاري ٤٩٠٩). وللأرملة غيرِ الحامل تجعل سورةُ البقرة العِدّةَ أربعةَ أشهرٍ وعشرةَ أيّام (البقرة ٢٣٤).",
+        links: [
+          {
+            ref: "Surah At-Talaq (65:2)",
+            ar: "فَإِذَا بَلَغۡنَ أَجَلَهُنَّ فَأَمۡسِكُوهُنَّ بِمَعۡرُوفٍ أَوۡ فَارِقُوهُنَّ بِمَعۡرُوفٖ وَأَشۡهِدُواْ ذَوَيۡ عَدۡلٖ مِّنكُمۡ وَأَقِيمُواْ ٱلشَّهَٰدَةَ لِلَّهِۚ ذَٰلِكُمۡ يُوعَظُ بِهِۦ مَن كَانَ يُؤۡمِنُ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ وَمَن يَتَّقِ ٱللَّهَ يَجۡعَل لَّهُۥ مَخۡرَجٗا",
+            en: "And when they have [nearly] fulfilled their term, either retain them according to acceptable terms or part with them according to acceptable terms. And bring to witness two just men from among you and establish the testimony for [the acceptance of] Allah. That is instructed to whoever should believe in Allah and the Last day. And whoever fears Allah - He will make for him a way out",
+            how: "Two verses before: when they reach their term, keep them fairly or part with them fairly, and take two just witnesses.",
+            howAr: "وقبلها بآيتين: ﴿فَإِذَا بَلَغۡنَ أَجَلَهُنَّ فَأَمۡسِكُوهُنَّ بِمَعۡرُوفٍ أَوۡ فَارِقُوهُنَّ بِمَعۡرُوفٖ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:234)",
+            ar: "وَٱلَّذِينَ يُتَوَفَّوۡنَ مِنكُمۡ وَيَذَرُونَ أَزۡوَٰجٗا يَتَرَبَّصۡنَ بِأَنفُسِهِنَّ أَرۡبَعَةَ أَشۡهُرٖ وَعَشۡرٗاۖ فَإِذَا بَلَغۡنَ أَجَلَهُنَّ فَلَا جُنَاحَ عَلَيۡكُمۡ فِيمَا فَعَلۡنَ فِيٓ أَنفُسِهِنَّ بِٱلۡمَعۡرُوفِۗ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ",
+            en: "And those who are taken in death among you and leave wives behind - they, [the wives, shall] wait four months and ten [days]. And when they have fulfilled their term, then there is no blame upon you for what they do with themselves in an acceptable manner. And Allah is [fully] Acquainted with what you do.",
+            how: "The widow's waiting time in Al-Baqarah: four months and ten days.",
+            howAr: "وعِدّةُ الأرملة في سورة البقرة: ﴿يَتَرَبَّصۡنَ بِأَنفُسِهِنَّ أَرۡبَعَةَ أَشۡهُرٖ وَعَشۡرٗاۖ﴾."
+          }
+        ],
+        ref: "Surah At-Talaq (65:4), read with 65:2 and 2:234; Sahih al-Bukhari 4909 (Abu Salamah, from Umm Salamah)",
+        refAr: "سورة الطلاق، الآية ٤، مع الآية ٢ وسورة البقرة ٢٣٤؛ صحيح البخاري ٤٩٠٩ عن أبي سلمة عن أمّ سلمة",
+        strength: "ikhtilaf"
       }
     ]
   },
@@ -18418,6 +18526,60 @@ const TADABBUR = {
         ],
         ref: "Surah As-Saffat (37:148), read with 37:147 and Yunus (10:98)",
         refAr: "سورة الصافات، الآية ١٤٨، مع الآية ١٤٧ وسورة يونس ٩٨",
+        strength: "quran"
+      },
+      {
+        n: 98,
+        ar: "فَأَرَادُواْ بِهِۦ كَيۡدٗا فَجَعَلۡنَٰهُمُ ٱلۡأَسۡفَلِينَ",
+        why: "They wanted to plot against him, but We made them the lowest.\n\nIbrahim's people built a fire to throw him in, after he broke their idols. The verse before tells their plan: build a structure for him and throw him into the blaze (37:97).\n\nThe plot turned on them: Allah told the fire to be cool and safe for Ibrahim (21:69). Al-Anbiya tells the same end in nearly the same words, but calls them 'the greatest losers' (21:70): they lost, and they were brought low.",
+        whyAr: "﴿فَأَرَادُواْ بِهِۦ كَيۡدٗا فَجَعَلۡنَٰهُمُ ٱلۡأَسۡفَلِينَ﴾.\n\nبنى قومُ إبراهيم نارًا ليلقوه فيها بعد أن كسر أصنامَهم. والآيةُ التي قبلها تذكر خطّتهم: ﴿قَالُواْ ٱبۡنُواْ لَهُۥ بُنۡيَٰنٗا فَأَلۡقُوهُ فِي ٱلۡجَحِيمِ﴾.\n\nفانقلب الكيدُ عليهم: ﴿قُلۡنَا يَٰنَارُ كُونِي بَرۡدٗا وَسَلَٰمًا عَلَىٰٓ إِبۡرَٰهِيمَ﴾. وسورةُ الأنبياء تذكر النهايةَ نفسها بكلماتٍ قريبة، لكنّها تقول: ﴿فَجَعَلۡنَٰهُمُ ٱلۡأَخۡسَرِينَ﴾؛ فقد خسروا، وأُذلّوا.",
+        plain: "Ibrahim's people built a fire to throw him in, after he broke their idols; the verse before tells their plan — build a structure for him and throw him into the blaze (37:97). The plot turned on them: Allah told the fire to be cool and safe for Ibrahim (21:69). Al-Anbiya tells the same end in nearly the same words but calls them 'the greatest losers' (21:70): they lost, and they were brought low.",
+        plainAr: "بنى قومُ إبراهيم نارًا ليلقوه فيها بعد أن كسر أصنامَهم، والآيةُ التي قبلها تذكر خطّتهم (الصافات ٩٧): بناءٌ يُلقى منه في النار. فانقلب الكيدُ عليهم: أمر اللهُ النارَ أن تكون بردًا وأمانًا لإبراهيم (الأنبياء ٦٩). وسورةُ الأنبياء تذكر النهايةَ نفسها بكلماتٍ قريبة، لكنّها تسمّيهم الأشدَّ خسارة (الأنبياء ٧٠): فقد خسروا، وأُذلّوا.",
+        links: [
+          {
+            ref: "Surah As-Saffat (37:97)",
+            ar: "قَالُواْ ٱبۡنُواْ لَهُۥ بُنۡيَٰنٗا فَأَلۡقُوهُ فِي ٱلۡجَحِيمِ",
+            en: "They said, \"Construct for him a furnace and throw him into the burning fire.\"",
+            how: "The verse before: they said, build a structure for him and throw him into the blaze.",
+            howAr: "والآيةُ التي قبلها: ﴿قَالُواْ ٱبۡنُواْ لَهُۥ بُنۡيَٰنٗا فَأَلۡقُوهُ فِي ٱلۡجَحِيمِ﴾."
+          },
+          {
+            ref: "Surah Al-Anbiya (21:70)",
+            ar: "وَأَرَادُواْ بِهِۦ كَيۡدٗا فَجَعَلۡنَٰهُمُ ٱلۡأَخۡسَرِينَ",
+            en: "And they intended for him harm, but We made them the greatest losers.",
+            how: "The same end in Al-Anbiya: they wanted to plot against him, and We made them the greatest losers.",
+            howAr: "والنهايةُ نفسها في سورة الأنبياء: ﴿وَأَرَادُواْ بِهِۦ كَيۡدٗا فَجَعَلۡنَٰهُمُ ٱلۡأَخۡسَرِينَ﴾."
+          }
+        ],
+        ref: "Surah As-Saffat (37:98), read with 37:97, 21:69 and 21:70",
+        refAr: "سورة الصافات، الآية ٩٨، مع الآية ٩٧ وسورة الأنبياء ٦٩ و٧٠",
+        strength: "quran"
+      },
+      {
+        n: 165,
+        ar: "وَإِنَّا لَنَحۡنُ ٱلصَّآفُّونَ",
+        why: "And we are the ones who stand in rows.\n\nThese are the words of the angels, in the passage that answers those who called them daughters of Allah: there is none of us but has a known place; we stand in rows; we glorify Him (37:164-166).\n\nThe Prophet ﷺ held up their rows as the model for ours. Jabir ibn Samurah narrates that he said: will you not line up as the angels line up before their Lord? They asked how the angels line up, and he said: they complete the first rows and stand close together in the row (Muslim 430).",
+        whyAr: "﴿وَإِنَّا لَنَحۡنُ ٱلصَّآفُّونَ﴾.\n\nهذا كلامُ الملائكة، في المقطع الذي يردّ على من جعلهم بناتٍ لله: لكلٍّ منهم مكانٌ معلوم، وهم يقفون صفوفًا، ويسبّحون: ﴿وَإِنَّا لَنَحۡنُ ٱلۡمُسَبِّحُونَ﴾.\n\nوجعل النبيُّ ﷺ صفوفَهم قدوةً لصفوفنا. روى جابرُ بنُ سمرة أنّه قال: «أَلاَ تَصُفُّونَ كَمَا تَصُفُّ الْمَلاَئِكَةُ عِنْدَ رَبِّهَا». فسألوه كيف تصفّ الملائكة، فقال إنّهم يتمّون الصفوفَ الأولى ويتراصّون في الصفّ (مسلم ٤٣٠).",
+        plain: "These are the words of the angels, in the passage that answers those who called them daughters of Allah: each has a known place, they stand in rows, and they glorify Him (37:164-166). The Prophet ﷺ held up their rows as the model for ours: will you not line up as the angels line up before their Lord? They complete the first rows and stand close together (Muslim 430, from Jabir ibn Samurah).",
+        plainAr: "هذا كلامُ الملائكة، في المقطع الذي يردّ على من جعلهم بناتٍ لله: لكلٍّ منهم مكانٌ معلوم، وهم يقفون صفوفًا ويسبّحون (الصافات ١٦٤-١٦٦). وجعل النبيُّ ﷺ صفوفَهم قدوةً لصفوفنا: ألا تصفّون كما تصفّ الملائكة عند ربّها؟ إنّهم يتمّون الصفوفَ الأولى ويتراصّون (مسلم ٤٣٠، عن جابر بن سمرة).",
+        links: [
+          {
+            ref: "Surah As-Saffat (37:164)",
+            ar: "وَمَا مِنَّآ إِلَّا لَهُۥ مَقَامٞ مَّعۡلُومٞ",
+            en: "[The angels say], \"There is not among us any except that he has a known position.",
+            how: "The verse before, in the angels' words: there is none of us but has a known place.",
+            howAr: "والآيةُ التي قبلها، بكلام الملائكة: ﴿وَمَا مِنَّآ إِلَّا لَهُۥ مَقَامٞ مَّعۡلُومٞ﴾."
+          },
+          {
+            ref: "Surah As-Saffat (37:166)",
+            ar: "وَإِنَّا لَنَحۡنُ ٱلۡمُسَبِّحُونَ",
+            en: "And indeed, we are those who exalt Allah.\"",
+            how: "The verse after: and we are the ones who glorify Him.",
+            howAr: "والآيةُ التي بعدها: ﴿وَإِنَّا لَنَحۡنُ ٱلۡمُسَبِّحُونَ﴾."
+          }
+        ],
+        ref: "Surah As-Saffat (37:165), read with 37:164 and 37:166; Sahih Muslim 430 (Jabir ibn Samurah)",
+        refAr: "سورة الصافات، الآية ١٦٥، مع الآيتين ١٦٤ و١٦٦؛ صحيح مسلم ٤٣٠ عن جابر بن سمرة",
         strength: "quran"
       }
     ]
@@ -22150,6 +22312,33 @@ const TADABBUR = {
         ref: "Surah An-Nahl (16:124), read with 16:123 and 62:9; Sahih al-Bukhari 876 (Abu Hurairah)",
         refAr: "سورة النحل، الآية ١٢٤، مع الآية ١٢٣ وسورة الجمعة ٩؛ صحيح البخاري ٨٧٦ عن أبي هريرة",
         strength: "quran"
+      },
+      {
+        n: 77,
+        ar: "وَلِلَّهِ غَيۡبُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَمَآ أَمۡرُ ٱلسَّاعَةِ إِلَّا كَلَمۡحِ ٱلۡبَصَرِ أَوۡ هُوَ أَقۡرَبُۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ",
+        why: "To Allah belongs the unseen of the heavens and the earth. The coming of the Hour is only like the blink of an eye, or nearer still. Allah has power over all things.\n\nWhat people think far off, the verse calls nearer than a blink: for Allah it needs no time and no effort. Al-Qamar says the same of every command of His: it is only one word, like the blink of an eye (54:50).\n\nAnas narrates that the Prophet ﷺ said: I was sent, and the Hour, like these two — and he held up two fingers (al-Bukhari 6504). The next verse turns to the person himself: Allah brought you out of your mothers' wombs knowing nothing, and gave you hearing, sight and hearts (16:78).",
+        whyAr: "﴿وَلِلَّهِ غَيۡبُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَمَآ أَمۡرُ ٱلسَّاعَةِ إِلَّا كَلَمۡحِ ٱلۡبَصَرِ أَوۡ هُوَ أَقۡرَبُۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ﴾.\n\nفما يظنّه الناسُ بعيدًا تجعله الآيةُ أقربَ من طرفة عين: لا يحتاج عند الله إلى زمنٍ ولا جهد. وسورةُ القمر تقول ذلك في كلّ أمرٍ من أوامره: ﴿وَمَآ أَمۡرُنَآ إِلَّا وَٰحِدَةٞ كَلَمۡحِۭ بِٱلۡبَصَرِ﴾.\n\nوروى أنسٌ أنّ النبيَّ ﷺ قال إنّه بُعث هو والساعةُ كهاتين، وأشار بإصبعين (البخاري ٦٥٠٤). والآيةُ التالية تلتفت إلى الإنسان نفسه: ﴿وَٱللَّهُ أَخۡرَجَكُم مِّنۢ بُطُونِ أُمَّهَٰتِكُمۡ لَا تَعۡلَمُونَ شَيۡـٔٗا﴾.",
+        plain: "What people think far off, the verse calls nearer than a blink: for Allah it needs no time and no effort. Al-Qamar says the same of every command of His: one word, like the blink of an eye (54:50). The Prophet ﷺ said he was sent with the Hour like two fingers held side by side (al-Bukhari 6504, from Anas). The next verse turns to the person himself: brought out of the womb knowing nothing, then given hearing, sight and hearts (16:78).",
+        plainAr: "ما يظنّه الناسُ بعيدًا تجعله الآيةُ أقربَ من طرفة عين: لا يحتاج عند الله إلى زمنٍ ولا جهد. وسورةُ القمر تقول ذلك في كلّ أمرٍ من أوامره (القمر ٥٠): كلمةٌ واحدة، كطرفة العين. وقال النبيُّ ﷺ إنّه بُعث هو والساعةُ كإصبعين متجاورتين (البخاري ٦٥٠٤، عن أنس). والآيةُ التالية تلتفت إلى الإنسان نفسه (النحل ٧٨): خرج من بطن أمّه لا يعرف شيئًا، ثم أُعطي السمعَ والبصرَ والقلب.",
+        links: [
+          {
+            ref: "Surah Al-Qamar (54:49-50)",
+            ar: "إِنَّا كُلَّ شَيۡءٍ خَلَقۡنَٰهُ بِقَدَرٖ ۝ وَمَآ أَمۡرُنَآ إِلَّا وَٰحِدَةٞ كَلَمۡحِۭ بِٱلۡبَصَرِ",
+            en: "Indeed, all things We created with predestination. And Our command is but one, like a glance of the eye.",
+            how: "Al-Qamar on every command of Allah: We created everything by measure, and Our command is but one, like the blink of an eye.",
+            howAr: "وسورةُ القمر في كلّ أمرٍ لله: ﴿وَمَآ أَمۡرُنَآ إِلَّا وَٰحِدَةٞ كَلَمۡحِۭ بِٱلۡبَصَرِ﴾."
+          },
+          {
+            ref: "Surah An-Nahl (16:78)",
+            ar: "وَٱللَّهُ أَخۡرَجَكُم مِّنۢ بُطُونِ أُمَّهَٰتِكُمۡ لَا تَعۡلَمُونَ شَيۡـٔٗا وَجَعَلَ لَكُمُ ٱلسَّمۡعَ وَٱلۡأَبۡصَٰرَ وَٱلۡأَفۡـِٔدَةَ لَعَلَّكُمۡ تَشۡكُرُونَ",
+            en: "And Allah has extracted you from the wombs of your mothers not knowing a thing, and He made for you hearing and vision and intellect that perhaps you would be grateful.",
+            how: "The next verse: Allah brought you out of your mothers' wombs knowing nothing, and gave you hearing, sight and hearts.",
+            howAr: "والآيةُ التالية: ﴿وَٱللَّهُ أَخۡرَجَكُم مِّنۢ بُطُونِ أُمَّهَٰتِكُمۡ لَا تَعۡلَمُونَ شَيۡـٔٗا﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:77), read with 16:78 and 54:50; Sahih al-Bukhari 6504 (Anas)",
+        refAr: "سورة النحل، الآية ٧٧، مع الآية ٧٨ وسورة القمر ٥٠؛ صحيح البخاري ٦٥٠٤ عن أنس",
+        strength: "quran"
       }
     ]
   },
@@ -22812,6 +23001,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Jinn (72:21), read with 72:20-22 and Al-A'raf (7:188)",
         refAr: "سورة الجنّ، الآية ٢١، مع الآيات ٢٠–٢٢ وسورة الأعراف ١٨٨",
+        strength: "quran"
+      },
+      {
+        n: 10,
+        ar: "وَأَنَّا لَا نَدۡرِيٓ أَشَرٌّ أُرِيدَ بِمَن فِي ٱلۡأَرۡضِ أَمۡ أَرَادَ بِهِمۡ رَبُّهُمۡ رَشَدٗا",
+        why: "And we do not know whether harm is intended for those on earth, or whether their Lord intends good guidance for them.\n\nThese are the words of the jinn, after they found the heavens guarded and could no longer listen in (72:9). They did not know what the change meant.\n\nIbn Kathir points to their manners in speech: they mentioned the harm without naming who intends it, and named the Lord with the good. Ayyub spoke the same way: Satan has touched me with hardship (38:41); and Ibrahim: when I am ill, He heals me (26:80).",
+        whyAr: "﴿وَأَنَّا لَا نَدۡرِيٓ أَشَرٌّ أُرِيدَ بِمَن فِي ٱلۡأَرۡضِ أَمۡ أَرَادَ بِهِمۡ رَبُّهُمۡ رَشَدٗا﴾.\n\nهذا كلامُ الجنّ، بعد أن وجدوا السماءَ محروسةً ولم يعودوا يسترقون السمع. ولم يعرفوا ما معنى هذا التغيّر.\n\nويشير ابنُ كثير إلى أدبهم في الكلام: ذكروا الشرَّ ولم يسمّوا من يريده، وذكروا الربَّ مع الخير: ﴿أَمۡ أَرَادَ بِهِمۡ رَبُّهُمۡ رَشَدٗا﴾. وكذلك تكلّم أيّوب: ﴿أَنِّي مَسَّنِيَ ٱلشَّيۡطَٰنُ بِنُصۡبٖ وَعَذَابٍ﴾، وإبراهيمُ (الشعراء ٨٠): المرضُ ينسبه إلى نفسه، والشفاءُ إلى ربّه.",
+        plain: "These are the words of the jinn, after they found the heavens guarded and could no longer listen in (72:9); they did not know what the change meant. Ibn Kathir points to their manners in speech: they mentioned the harm without naming who intends it, and named the Lord with the good. Ayyub spoke the same way — Satan has touched me with hardship (38:41) — and Ibrahim: when I am ill, He heals me (26:80).",
+        plainAr: "هذا كلامُ الجنّ، بعد أن وجدوا السماءَ محروسةً ولم يعودوا يسترقون السمع (الجن ٩)، ولم يعرفوا ما معنى هذا التغيّر. ويشير ابنُ كثير إلى أدبهم في الكلام: ذكروا الشرَّ ولم يسمّوا من يريده، وذكروا الربَّ مع الخير. وكذلك تكلّم أيّوب (ص ٤١): نسب الأذى إلى الشيطان، وإبراهيمُ (الشعراء ٨٠): المرضُ ينسبه إلى نفسه، والشفاءُ إلى ربّه.",
+        links: [
+          {
+            ref: "Surah Sad (38:41-44)",
+            ar: "وَٱذۡكُرۡ عَبۡدَنَآ أَيُّوبَ إِذۡ نَادَىٰ رَبَّهُۥٓ أَنِّي مَسَّنِيَ ٱلشَّيۡطَٰنُ بِنُصۡبٖ وَعَذَابٍ ۝ ٱرۡكُضۡ بِرِجۡلِكَۖ هَٰذَا مُغۡتَسَلُۢ بَارِدٞ وَشَرَابٞ ۝ وَوَهَبۡنَا لَهُۥٓ أَهۡلَهُۥ وَمِثۡلَهُم مَّعَهُمۡ رَحۡمَةٗ مِّنَّا وَذِكۡرَىٰ لِأُوْلِي ٱلۡأَلۡبَٰبِ ۝ وَخُذۡ بِيَدِكَ ضِغۡثٗا فَٱضۡرِب بِّهِۦ وَلَا تَحۡنَثۡۗ إِنَّا وَجَدۡنَٰهُ صَابِرٗاۚ نِّعۡمَ ٱلۡعَبۡدُ إِنَّهُۥٓ أَوَّابٞ",
+            en: "And remember Our servant Job, when he called to his Lord, \"Indeed, Satan has touched me with hardship and torment.\" [So he was told], \"Strike [the ground] with your foot; this is a [spring for] a cool bath and drink.\" And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding. [We said], \"And take in your hand a bunch [of grass] and strike with it and do not break your oath.\" Indeed, We found him patient, an excellent servant. Indeed, he was one repeatedly turning back [to Allah].",
+            how: "Ayyub's manners in the same way: he named Satan with the hardship, and called on his Lord.",
+            howAr: "وأدبُ أيّوب على الطريقة نفسها: ﴿أَنِّي مَسَّنِيَ ٱلشَّيۡطَٰنُ بِنُصۡبٖ وَعَذَابٍ﴾."
+          },
+          {
+            ref: "Surah Al-Jinn (72:9)",
+            ar: "وَأَنَّا كُنَّا نَقۡعُدُ مِنۡهَا مَقَٰعِدَ لِلسَّمۡعِۖ فَمَن يَسۡتَمِعِ ٱلۡأٓنَ يَجِدۡ لَهُۥ شِهَابٗا رَّصَدٗا",
+            en: "And we used to sit therein in positions for hearing, but whoever listens now will find a burning flame lying in wait for him.",
+            how: "The verse before: we used to sit there in places to listen, but whoever listens now finds a flame lying in wait for him.",
+            howAr: "والآيةُ التي قبلها: ﴿فَمَن يَسۡتَمِعِ ٱلۡأٓنَ يَجِدۡ لَهُۥ شِهَابٗا رَّصَدٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Jinn (72:10), with Ibn Kathir's tafsir; read with 72:9, 38:41 and 26:80",
+        refAr: "سورة الجن، الآية ١٠، مع تفسير ابن كثير؛ ومع الآية ٩ وسورة ص ٤١ والشعراء ٨٠",
         strength: "quran"
       }
     ]
