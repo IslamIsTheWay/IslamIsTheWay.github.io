@@ -12317,6 +12317,13 @@ const TADABBUR = {
             en: "Say, \"I hold not for myself [the power of] benefit or harm, except what Allah has willed. And if I knew the unseen, I could have acquired much wealth, and no harm would have touched me. I am not except a warner and a bringer of good tidings to a people who believe.\"",
             how: "The next verse: had I known the unseen, I would have gathered much good.",
             howAr: "والآيةُ التالية: ﴿وَلَوۡ كُنتُ أَعۡلَمُ ٱلۡغَيۡبَ لَٱسۡتَكۡثَرۡتُ مِنَ ٱلۡخَيۡرِ﴾."
+          },
+          {
+            ref: "Surah Al-Mulk (67:26)",
+            ar: "قُلۡ إِنَّمَا ٱلۡعِلۡمُ عِندَ ٱللَّهِ وَإِنَّمَآ أَنَا۠ نَذِيرٞ مُّبِينٞ",
+            en: "Say, \"The knowledge is only with Allah, and I am only a clear warner.\"",
+            how: "The same answer in Al-Mulk: the knowledge is with Allah alone, and I am only a plain warner.",
+            howAr: "والجوابُ نفسُه في سورة الملك: ﴿قُلۡ إِنَّمَا ٱلۡعِلۡمُ عِندَ ٱللَّهِ وَإِنَّمَآ أَنَا۠ نَذِيرٞ مُّبِينٞ﴾."
           }
         ],
         ref: "Surah Al-A'raf (7:187), read with 7:188 and Luqman (31:34)",
@@ -14296,6 +14303,33 @@ const TADABBUR = {
         ref: "Surah An-Najm (53:14), read with 53:13, 53:15 and 53:18",
         refAr: "سورة النجم، الآية ١٤، مع الآيات ١٣ و١٥ و١٨",
         strength: "quran"
+      },
+      {
+        n: 15,
+        ar: "عِندَهَا جَنَّةُ ٱلۡمَأۡوَىٰٓ",
+        why: "Near it is the Garden of Refuge.\n\nThe verse places the Lote Tree of the farthest boundary (53:14) beside Paradise itself: the Garden of Refuge, where the believers will find shelter.\n\nThe next verse speaks of the tree as it was that night: when there covered the Lote Tree what covered it (53:16) — something the Quran does not describe, leaving it to be greater than any description.",
+        whyAr: "﴿عِندَهَا جَنَّةُ ٱلۡمَأۡوَىٰٓ﴾.\n\nتضع الآيةُ سدرةَ المنتهى بجوار الجنّة نفسها: الجنّةِ التي يأوي إليها المؤمنون.\n\nوالآيةُ التالية تذكر الشجرةَ كما كانت تلك الليلة: ﴿إِذۡ يَغۡشَى ٱلسِّدۡرَةَ مَا يَغۡشَىٰ﴾، شيءٌ لا يصفه القرآن، فيبقى أعظمَ من كلّ وصف.",
+        plain: "The verse places the Lote Tree of the farthest boundary (53:14) beside Paradise itself: the Garden of Refuge, where the believers will find shelter. The next verse speaks of the tree as it was that night: when there covered the Lote Tree what covered it (53:16) — something the Quran does not describe, leaving it greater than any description.",
+        plainAr: "تضع الآيةُ سدرةَ المنتهى (النجم ١٤) بجوار الجنّة نفسها: الجنّةِ التي يأوي إليها المؤمنون. والآيةُ التالية تذكر الشجرةَ كما كانت تلك الليلة (النجم ١٦): غشيها ما غشيها، شيءٌ لا يصفه القرآن، فيبقى أعظمَ من كلّ وصف.",
+        links: [
+          {
+            ref: "Surah An-Najm (53:14)",
+            ar: "عِندَ سِدۡرَةِ ٱلۡمُنتَهَىٰ",
+            en: "At the Lote Tree of the Utmost Boundary -",
+            how: "The verse before: at the Lote Tree of the farthest boundary.",
+            howAr: "والآيةُ التي قبلها: ﴿عِندَ سِدۡرَةِ ٱلۡمُنتَهَىٰ﴾."
+          },
+          {
+            ref: "Surah An-Najm (53:16)",
+            ar: "إِذۡ يَغۡشَى ٱلسِّدۡرَةَ مَا يَغۡشَىٰ",
+            en: "When there covered the Lote Tree that which covered [it].",
+            how: "The next verse: when there covered the Lote Tree what covered it.",
+            howAr: "والآيةُ التالية: ﴿إِذۡ يَغۡشَى ٱلسِّدۡرَةَ مَا يَغۡشَىٰ﴾."
+          }
+        ],
+        ref: "Surah An-Najm (53:15), read with 53:14 and 53:16",
+        refAr: "سورة النجم، الآية ١٥، مع الآيتين ١٤ و١٦",
+        strength: "quran"
       }
     ]
   },
@@ -14495,6 +14529,13 @@ const TADABBUR = {
             en: "[And] taught him eloquence.",
             how: "The next verse completes the order: He taught him clear speech.",
             howAr: "والآيةُ التالية تُكمل الترتيب: ﴿عَلَّمَهُ ٱلۡبَيَانَ﴾."
+          },
+          {
+            ref: "Surah Ar-Rahman (55:2)",
+            ar: "عَلَّمَ ٱلۡقُرۡءَانَ",
+            en: "Taught the Qur'an,",
+            how: "The verse before: He taught the Quran — named even before the creation of man.",
+            howAr: "والآيةُ التي قبلها: ﴿عَلَّمَ ٱلۡقُرۡءَانَ﴾، مذكورةٌ قبل خلق الإنسان."
           }
         ],
         ref: "Surah Ar-Rahman (55:3), read with 55:1-4 and Al-Baqarah (2:31)",
@@ -14735,6 +14776,60 @@ const TADABBUR = {
         ],
         ref: "Surah Ar-Rahman (55:78), read with 55:1 and 55:27",
         refAr: "سورة الرحمن، الآية ٧٨، مع الآيتين ١ و٢٧",
+        strength: "quran"
+      },
+      {
+        n: 1,
+        ar: "ٱلرَّحۡمَٰنُ",
+        why: "The Most Merciful.\n\nThe surah opens with a single name, standing alone as a whole verse. Everything that follows — the Quran taught, man created, the sun and moon, the earth and its fruits — is told as the work of the Most Merciful.\n\nThe first thing He is said to do is: He taught the Quran (55:2), even before 'He created man' (55:3). And the surah that opened with His name closes by blessing it: blessed is the name of your Lord, full of majesty and honour (55:78).",
+        whyAr: "﴿ٱلرَّحۡمَٰنُ﴾.\n\nتُفتتح السورةُ باسمٍ واحد، يقوم وحده آيةً كاملة. وكلُّ ما يأتي بعده، من تعليم القرآن وخلق الإنسان والشمس والقمر والأرض وثمارها، يُذكر على أنّه من صنع الرحمن.\n\nوأوّلُ ما يُذكر من فعله: ﴿عَلَّمَ ٱلۡقُرۡءَانَ﴾، قبل ﴿خَلَقَ ٱلۡإِنسَٰنَ﴾. والسورةُ التي افتُتحت باسمه تُختم بتعظيمه: ﴿تَبَٰرَكَ ٱسۡمُ رَبِّكَ ذِي ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ﴾.",
+        plain: "The surah opens with a single name, standing alone as a whole verse. Everything that follows — the Quran taught, man created, the sun and moon, the earth and its fruits — is told as the work of the Most Merciful. The first thing He is said to do is: He taught the Quran (55:2), even before 'He created man' (55:3). And the surah that opened with His name closes by blessing it (55:78).",
+        plainAr: "تُفتتح السورةُ باسمٍ واحد، يقوم وحده آيةً كاملة. وكلُّ ما يأتي بعده، من تعليم القرآن وخلق الإنسان والشمس والقمر والأرض وثمارها، يُذكر على أنّه من صنع الرحمن. وأوّلُ ما يُذكر من فعله تعليمُ القرآن (الرحمن ٢)، قبل خلق الإنسان (الرحمن ٣). والسورةُ التي افتُتحت باسمه تُختم بتعظيمه (الرحمن ٧٨).",
+        links: [
+          {
+            ref: "Surah Ar-Rahman (55:78)",
+            ar: "تَبَٰرَكَ ٱسۡمُ رَبِّكَ ذِي ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ",
+            en: "Blessed is the name of your Lord, Owner of Majesty and Honor.",
+            how: "The surah's last verse: blessed is the name of your Lord, full of majesty and honour.",
+            howAr: "وآخرُ آيةٍ في السورة: ﴿تَبَٰرَكَ ٱسۡمُ رَبِّكَ ذِي ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ﴾."
+          },
+          {
+            ref: "Surah Ar-Rahman (55:2)",
+            ar: "عَلَّمَ ٱلۡقُرۡءَانَ",
+            en: "Taught the Qur'an,",
+            how: "The next verse: He taught the Quran.",
+            howAr: "والآيةُ التالية: ﴿عَلَّمَ ٱلۡقُرۡءَانَ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rahman (55:1), read with 55:2, 55:3 and 55:78",
+        refAr: "سورة الرحمن، الآية ١، مع الآيات ٢ و٣ و٧٨",
+        strength: "quran"
+      },
+      {
+        n: 2,
+        ar: "عَلَّمَ ٱلۡقُرۡءَانَ",
+        why: "He taught the Quran.\n\nThe first gift named in the surah of favours is not food or sight, but the Quran — and it is named before the creation of man itself (55:3). The greatest mercy is guidance.\n\nIt comes from 'the Most Merciful' (55:1): the Quran is taught out of mercy. And after man is created, the next gift is speech — He taught him clear expression (55:4) — so that he can read it, understand it and pass it on.",
+        whyAr: "﴿عَلَّمَ ٱلۡقُرۡءَانَ﴾.\n\nأوّلُ نعمةٍ تُذكر في سورة النِّعَم ليست الطعامَ ولا البصر، بل القرآن، وتُذكر قبل خلق الإنسان نفسه. فأعظمُ الرحمة الهداية.\n\nوهي من ﴿ٱلرَّحۡمَٰنُ﴾، فالقرآنُ يُعلَّم رحمة. وبعد خلق الإنسان تأتي النعمةُ التالية: ﴿عَلَّمَهُ ٱلۡبَيَانَ﴾، ليقرأه ويفهمه ويبلّغه.",
+        plain: "The first gift named in the surah of favours is not food or sight, but the Quran — named before the creation of man itself (55:3). The greatest mercy is guidance. It comes from 'the Most Merciful' (55:1): the Quran is taught out of mercy. And after man is created the next gift is speech — He taught him clear expression (55:4) — so that he can read it, understand it and pass it on.",
+        plainAr: "أوّلُ نعمةٍ تُذكر في سورة النِّعَم ليست الطعامَ ولا البصر، بل القرآن، وتُذكر قبل خلق الإنسان نفسه (الرحمن ٣). فأعظمُ الرحمة الهداية. وهي من الرحمن (الرحمن ١)، فالقرآنُ يُعلَّم رحمة. وبعد خلق الإنسان تأتي النعمةُ التالية، البيان (الرحمن ٤)، ليقرأه ويفهمه ويبلّغه.",
+        links: [
+          {
+            ref: "Surah Ar-Rahman (55:1)",
+            ar: "ٱلرَّحۡمَٰنُ",
+            en: "The Most Merciful",
+            how: "The verse before: the Most Merciful.",
+            howAr: "والآيةُ التي قبلها: ﴿ٱلرَّحۡمَٰنُ﴾."
+          },
+          {
+            ref: "Surah Ar-Rahman (55:3)",
+            ar: "خَلَقَ ٱلۡإِنسَٰنَ",
+            en: "Created man,",
+            how: "The next verse: He created man.",
+            howAr: "والآيةُ التالية: ﴿خَلَقَ ٱلۡإِنسَٰنَ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rahman (55:2), read with 55:1, 55:3 and 55:4",
+        refAr: "سورة الرحمن، الآية ٢، مع الآيات ١ و٣ و٤",
         strength: "quran"
       }
     ]
@@ -15232,6 +15327,33 @@ const TADABBUR = {
           }
         ],
         ref: "Surah Al-Mujadilah (58:7)",
+        strength: "quran"
+      },
+      {
+        n: 2,
+        ar: "ٱلَّذِينَ يُظَٰهِرُونَ مِنكُم مِّن نِّسَآئِهِم مَّا هُنَّ أُمَّهَٰتِهِمۡۖ إِنۡ أُمَّهَٰتُهُمۡ إِلَّا ٱلَّٰٓـِٔي وَلَدۡنَهُمۡۚ وَإِنَّهُمۡ لَيَقُولُونَ مُنكَرٗا مِّنَ ٱلۡقَوۡلِ وَزُورٗاۚ وَإِنَّ ٱللَّهَ لَعَفُوٌّ غَفُورٞ",
+        why: "Those of you who declare their wives to be like their mothers — they are not their mothers. Their mothers are only those who gave birth to them. They are saying something wrong and false; yet Allah is Pardoning, Forgiving.\n\nBefore Islam, a man could say to his wife 'you are to me like my mother's back' and leave her neither married nor free. The verse calls the saying what it is: wrong, and a lie — words cannot make a wife a mother.\n\nAl-Ahzab says the same in a list of things words cannot change (33:4). The next verse sets what a man who said it must do before returning to his wife: free a slave before they touch (58:3).",
+        whyAr: "﴿ٱلَّذِينَ يُظَٰهِرُونَ مِنكُم مِّن نِّسَآئِهِم مَّا هُنَّ أُمَّهَٰتِهِمۡۖ إِنۡ أُمَّهَٰتُهُمۡ إِلَّا ٱلَّٰٓـِٔي وَلَدۡنَهُمۡۚ وَإِنَّهُمۡ لَيَقُولُونَ مُنكَرٗا مِّنَ ٱلۡقَوۡلِ وَزُورٗاۚ وَإِنَّ ٱللَّهَ لَعَفُوٌّ غَفُورٞ﴾.\n\nقبل الإسلام كان الرجلُ يقول لزوجته: أنتِ عليّ كظهر أمّي، فيتركها لا زوجةً ولا مطلّقة. والآيةُ تسمّي هذا القولَ باسمه: منكرٌ وكذب، والكلامُ لا يجعل الزوجةَ أمًّا.\n\nوسورةُ الأحزاب تقول ذلك في قائمةٍ من أمورٍ لا يغيّرها الكلام: ﴿وَمَا جَعَلَ أَزۡوَٰجَكُمُ ٱلَّٰٓـِٔي تُظَٰهِرُونَ مِنۡهُنَّ أُمَّهَٰتِكُمۡۚ﴾. والآيةُ التالية تذكر ما على من قاله قبل أن يرجع إلى زوجته: ﴿فَتَحۡرِيرُ رَقَبَةٖ مِّن قَبۡلِ أَن يَتَمَآسَّاۚ﴾.",
+        plain: "Before Islam a man could tell his wife 'you are to me like my mother's back' and leave her neither married nor free. The verse calls the saying what it is: wrong, and a lie — words cannot make a wife a mother. Al-Ahzab says the same in a list of things words cannot change (33:4). The next verse sets what a man who said it must do before returning to his wife: free a slave before they touch (58:3).",
+        plainAr: "قبل الإسلام كان الرجلُ يقول لزوجته: أنتِ عليّ كظهر أمّي، فيتركها لا زوجةً ولا مطلّقة. والآيةُ تسمّي هذا القولَ باسمه: منكرٌ وكذب، والكلامُ لا يجعل الزوجةَ أمًّا. وسورةُ الأحزاب تقول ذلك في قائمةٍ من أمورٍ لا يغيّرها الكلام (الأحزاب ٤). والآيةُ التالية تذكر ما على من قاله قبل أن يرجع إلى زوجته (المجادلة ٣): عتقُ رقبةٍ قبل أن يمسّها.",
+        links: [
+          {
+            ref: "Surah Al-Ahzab (33:4)",
+            ar: "مَّا جَعَلَ ٱللَّهُ لِرَجُلٖ مِّن قَلۡبَيۡنِ فِي جَوۡفِهِۦۚ وَمَا جَعَلَ أَزۡوَٰجَكُمُ ٱلَّٰٓـِٔي تُظَٰهِرُونَ مِنۡهُنَّ أُمَّهَٰتِكُمۡۚ وَمَا جَعَلَ أَدۡعِيَآءَكُمۡ أَبۡنَآءَكُمۡۚ ذَٰلِكُمۡ قَوۡلُكُم بِأَفۡوَٰهِكُمۡۖ وَٱللَّهُ يَقُولُ ٱلۡحَقَّ وَهُوَ يَهۡدِي ٱلسَّبِيلَ",
+            en: "Allah has not made for a man two hearts in his interior. And He has not made your wives whom you declare unlawful your mothers. And he has not made your adopted sons your [true] sons. That is [merely] your saying by your mouths, but Allah says the truth, and He guides to the [right] way.",
+            how: "Al-Ahzab: He has not made your wives whom you declare like your mothers your mothers.",
+            howAr: "وسورةُ الأحزاب: ﴿وَمَا جَعَلَ أَزۡوَٰجَكُمُ ٱلَّٰٓـِٔي تُظَٰهِرُونَ مِنۡهُنَّ أُمَّهَٰتِكُمۡۚ﴾."
+          },
+          {
+            ref: "Surah Al-Mujadila (58:3)",
+            ar: "وَٱلَّذِينَ يُظَٰهِرُونَ مِن نِّسَآئِهِمۡ ثُمَّ يَعُودُونَ لِمَا قَالُواْ فَتَحۡرِيرُ رَقَبَةٖ مِّن قَبۡلِ أَن يَتَمَآسَّاۚ ذَٰلِكُمۡ تُوعَظُونَ بِهِۦۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ",
+            en: "And those who pronounce thihar from their wives and then [wish to] go back on what they said - then [there must be] the freeing of a slave before they touch one another. That is what you are admonished thereby; and Allah is Acquainted with what you do.",
+            how: "The next verse: those who declare it and then wish to go back must free a slave before they touch.",
+            howAr: "والآيةُ التالية: ﴿وَٱلَّذِينَ يُظَٰهِرُونَ مِن نِّسَآئِهِمۡ ثُمَّ يَعُودُونَ لِمَا قَالُواْ فَتَحۡرِيرُ رَقَبَةٖ مِّن قَبۡلِ أَن يَتَمَآسَّاۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Mujadilah (58:2), read with 58:3 and 33:4",
+        refAr: "سورة المجادلة، الآية ٢، مع الآية ٣ وسورة الأحزاب ٤",
         strength: "quran"
       }
     ]
@@ -16929,6 +17051,33 @@ const TADABBUR = {
         ref: "Surah Al-Mulk (67:25), read with 67:24 and 67:26",
         refAr: "سورة الملك، الآية ٢٥، مع الآيتين ٢٤ و٢٦",
         strength: "quran"
+      },
+      {
+        n: 26,
+        ar: "قُلۡ إِنَّمَا ٱلۡعِلۡمُ عِندَ ٱللَّهِ وَإِنَّمَآ أَنَا۠ نَذِيرٞ مُّبِينٞ",
+        why: "Say: the knowledge of it is with Allah alone, and I am only a plain warner.\n\nAsked 'when is this promise?' (67:25), the Prophet ﷺ is told not to guess. His task is not to know the hour, but to warn clearly.\n\nAl-A'raf gives the same answer about the Hour: its knowledge is only with my Lord; none will reveal it at its time but Him (7:187). The time is hidden; the warning is not.",
+        whyAr: "﴿قُلۡ إِنَّمَا ٱلۡعِلۡمُ عِندَ ٱللَّهِ وَإِنَّمَآ أَنَا۠ نَذِيرٞ مُّبِينٞ﴾.\n\nحين سُئل عن موعد ما يُوعَدون به، أُمر النبيُّ ﷺ ألّا يخمّن. فمهمّتُه ليست أن يعرف الساعة، بل أن ينذر بوضوح.\n\nوسورةُ الأعراف تذكر الجوابَ نفسه عن الساعة: ﴿قُلۡ إِنَّمَا عِلۡمُهَا عِندَ رَبِّيۖ لَا يُجَلِّيهَا لِوَقۡتِهَآ إِلَّا هُوَۚ﴾. فالوقتُ خفيّ، والإنذارُ ليس كذلك.",
+        plain: "Asked 'when is this promise?' (67:25), the Prophet ﷺ is told not to guess: his task is not to know the hour, but to warn clearly. Al-A'raf gives the same answer about the Hour: its knowledge is only with my Lord; none will reveal it at its time but Him (7:187). The time is hidden; the warning is not.",
+        plainAr: "حين سُئل عن موعد هذا الوعد (الملك ٢٥) أُمر النبيُّ ﷺ ألّا يخمّن: فمهمّتُه ليست أن يعرف الساعة، بل أن ينذر بوضوح. وسورةُ الأعراف تذكر الجوابَ نفسه عن الساعة (الأعراف ١٨٧): موعدُها سرٌّ عند الربّ، ولا يكشفه في حينه أحدٌ غيره. فالوقتُ خفيّ، والإنذارُ ليس كذلك.",
+        links: [
+          {
+            ref: "Surah Al-Mulk (67:25)",
+            ar: "وَيَقُولُونَ مَتَىٰ هَٰذَا ٱلۡوَعۡدُ إِن كُنتُمۡ صَٰدِقِينَ",
+            en: "And they say, \"When is this promise, if you should be truthful?\"",
+            how: "The question it answers: they say, when is this promise, if you are truthful?",
+            howAr: "والسؤالُ الذي تجيب عنه: ﴿وَيَقُولُونَ مَتَىٰ هَٰذَا ٱلۡوَعۡدُ إِن كُنتُمۡ صَٰدِقِينَ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:187)",
+            ar: "يَسۡـَٔلُونَكَ عَنِ ٱلسَّاعَةِ أَيَّانَ مُرۡسَىٰهَاۖ قُلۡ إِنَّمَا عِلۡمُهَا عِندَ رَبِّيۖ لَا يُجَلِّيهَا لِوَقۡتِهَآ إِلَّا هُوَۚ ثَقُلَتۡ فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ لَا تَأۡتِيكُمۡ إِلَّا بَغۡتَةٗۗ يَسۡـَٔلُونَكَ كَأَنَّكَ حَفِيٌّ عَنۡهَاۖ قُلۡ إِنَّمَا عِلۡمُهَا عِندَ ٱللَّهِ وَلَٰكِنَّ أَكۡثَرَ ٱلنَّاسِ لَا يَعۡلَمُونَ",
+            en: "They ask you, [O Muhammad], about the Hour: when is its arrival? Say, \"Its knowledge is only with my Lord. None will reveal its time except Him. It lays heavily upon the heavens and the earth. It will not come upon you except unexpectedly.\" They ask you as if you are familiar with it. Say, \"Its knowledge is only with Allah, but most of the people do not know.\"",
+            how: "The same answer in Al-A'raf: its knowledge is only with my Lord; none will reveal it at its time but Him.",
+            howAr: "والجوابُ نفسُه في سورة الأعراف: ﴿قُلۡ إِنَّمَا عِلۡمُهَا عِندَ رَبِّيۖ لَا يُجَلِّيهَا لِوَقۡتِهَآ إِلَّا هُوَۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Mulk (67:26), read with 67:25 and 7:187",
+        refAr: "سورة الملك، الآية ٢٦، مع الآية ٢٥ وسورة الأعراف ١٨٧",
+        strength: "quran"
       }
     ]
   },
@@ -17688,6 +17837,26 @@ const TADABBUR = {
         ],
         ref: "Surah Hud (11:118), read with 11:119 and Al-Ma'idah (5:48)",
         refAr: "سورة هود، الآية ١١٨، مع الآية ١١٩ وسورة المائدة ٤٨",
+        strength: "quran"
+      },
+      {
+        n: 6,
+        ar: "۞ وَمَا مِن دَآبَّةٖ فِي ٱلۡأَرۡضِ إِلَّا عَلَى ٱللَّهِ رِزۡقُهَا وَيَعۡلَمُ مُسۡتَقَرَّهَا وَمُسۡتَوۡدَعَهَاۚ كُلّٞ فِي كِتَٰبٖ مُّبِينٖ",
+        why: "There is no creature on earth whose provision is not upon Allah. He knows where it lives and where it is laid to rest; all is in a clear record.\n\nEvery creature — not only people — has its provision taken on by Allah. The verse adds His knowledge: where each one settles, and where it is finally placed.\n\nAl-'Ankabut says it with an image: how many a creature does not carry its own provision; Allah provides for it and for you (29:60). Worry about provision is answered by remembering who has promised it.",
+        whyAr: "﴿۞ وَمَا مِن دَآبَّةٖ فِي ٱلۡأَرۡضِ إِلَّا عَلَى ٱللَّهِ رِزۡقُهَا وَيَعۡلَمُ مُسۡتَقَرَّهَا وَمُسۡتَوۡدَعَهَاۚ كُلّٞ فِي كِتَٰبٖ مُّبِينٖ﴾.\n\nفكلُّ مخلوقٍ يدبّ، لا الإنسانُ وحده، رزقُه تكفّل اللهُ به. وتضيف الآيةُ علمَه: أين يستقرّ كلُّ واحد، وأين يُوضع في النهاية.\n\nوسورةُ العنكبوت تقولها بصورة: ﴿وَكَأَيِّن مِّن دَآبَّةٖ لَّا تَحۡمِلُ رِزۡقَهَا ٱللَّهُ يَرۡزُقُهَا وَإِيَّاكُمۡۚ﴾. فالقلقُ على الرزق يُجاب بتذكّر من وعد به.",
+        plain: "Every creature — not only people — has its provision taken on by Allah. The verse adds His knowledge: where each one settles, and where it is finally placed. Al-'Ankabut says it with an image: how many a creature does not carry its own provision; Allah provides for it and for you (29:60). Worry about provision is answered by remembering who has promised it.",
+        plainAr: "كلُّ مخلوقٍ يدبّ، لا الإنسانُ وحده، رزقُه تكفّل اللهُ به. وتضيف الآيةُ علمَه: أين يستقرّ كلُّ واحد، وأين يُوضع في النهاية. وسورةُ العنكبوت تقولها بصورة (العنكبوت ٦٠): كم من حيوانٍ لا يدّخر طعامَه، واللهُ يطعمه ويطعمكم. فالقلقُ على الرزق يُجاب بتذكّر من وعد به.",
+        links: [
+          {
+            ref: "Surah Al-Ankabut (29:60)",
+            ar: "وَكَأَيِّن مِّن دَآبَّةٖ لَّا تَحۡمِلُ رِزۡقَهَا ٱللَّهُ يَرۡزُقُهَا وَإِيَّاكُمۡۚ وَهُوَ ٱلسَّمِيعُ ٱلۡعَلِيمُ",
+            en: "And how many a creature carries not its [own] provision. Allah provides for it and for you. And He is the Hearing, the Knowing.",
+            how: "Al-'Ankabut: how many a creature does not carry its own provision; Allah provides for it and for you.",
+            howAr: "وسورةُ العنكبوت: ﴿وَكَأَيِّن مِّن دَآبَّةٖ لَّا تَحۡمِلُ رِزۡقَهَا ٱللَّهُ يَرۡزُقُهَا وَإِيَّاكُمۡۚ﴾."
+          }
+        ],
+        ref: "Surah Hud (11:6), read with 29:60",
+        refAr: "سورة هود، الآية ٦، مع سورة العنكبوت ٦٠",
         strength: "quran"
       }
     ]
@@ -20061,6 +20230,33 @@ const TADABBUR = {
         ],
         ref: "Surah As-Saffat (37:6), read with 37:7 and 67:5",
         refAr: "سورة الصافات، الآية ٦، مع الآية ٧ وسورة الملك ٥",
+        strength: "quran"
+      },
+      {
+        n: 7,
+        ar: "وَحِفۡظٗا مِّن كُلِّ شَيۡطَٰنٖ مَّارِدٖ",
+        why: "And as a protection against every rebellious devil.\n\nThe verse before calls the stars an adornment of the nearest heaven (37:6); this one gives their second purpose: a guard. The next verse explains what is guarded: the devils cannot listen in on the exalted assembly, and are pelted from every side (37:8).\n\nOne creation serves beauty and protection at once — and the revelation is kept safe from interference.",
+        whyAr: "﴿وَحِفۡظٗا مِّن كُلِّ شَيۡطَٰنٖ مَّارِدٖ﴾.\n\nالآيةُ التي قبلها تجعل النجومَ زينةً للسماء الدنيا، وهذه تذكر غايتها الثانية: الحراسة. والآيةُ التالية تشرح ما يُحرس: ﴿لَّا يَسَّمَّعُونَ إِلَى ٱلۡمَلَإِ ٱلۡأَعۡلَىٰ وَيُقۡذَفُونَ مِن كُلِّ جَانِبٖ﴾.\n\nفخلقٌ واحدٌ يخدم الجمالَ والحمايةَ معًا، والوحيُ محفوظٌ من كلّ تدخّل.",
+        plain: "The verse before calls the stars an adornment of the nearest heaven (37:6); this one gives their second purpose: a guard. The next verse explains what is guarded: the devils cannot listen in on the exalted assembly, and are pelted from every side (37:8). One creation serves beauty and protection at once — and the revelation is kept safe from interference.",
+        plainAr: "الآيةُ التي قبلها تجعل النجومَ زينةً للسماء الدنيا (الصافات ٦)، وهذه تذكر غايتها الثانية: الحراسة. والآيةُ التالية تشرح ما يُحرس (الصافات ٨): لا تستطيع الشياطينُ استراقَ ما يدور في الملأ الأعلى، وتُرمى من كلّ ناحية. فخلقٌ واحدٌ يخدم الجمالَ والحمايةَ معًا، والوحيُ محفوظٌ من كلّ تدخّل.",
+        links: [
+          {
+            ref: "Surah As-Saffat (37:6)",
+            ar: "إِنَّا زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنۡيَا بِزِينَةٍ ٱلۡكَوَاكِبِ",
+            en: "Indeed, We have adorned the nearest heaven with an adornment of stars",
+            how: "The verse before: We have adorned the nearest heaven with an adornment: the stars.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّا زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنۡيَا بِزِينَةٍ ٱلۡكَوَاكِبِ﴾."
+          },
+          {
+            ref: "Surah As-Saffat (37:8)",
+            ar: "لَّا يَسَّمَّعُونَ إِلَى ٱلۡمَلَإِ ٱلۡأَعۡلَىٰ وَيُقۡذَفُونَ مِن كُلِّ جَانِبٖ",
+            en: "[So] they may not listen to the exalted assembly [of angels] and are pelted from every side,",
+            how: "The next verse: they cannot listen in on the exalted assembly, and are pelted from every side.",
+            howAr: "والآيةُ التالية: ﴿لَّا يَسَّمَّعُونَ إِلَى ٱلۡمَلَإِ ٱلۡأَعۡلَىٰ وَيُقۡذَفُونَ مِن كُلِّ جَانِبٖ﴾."
+          }
+        ],
+        ref: "Surah As-Saffat (37:7), read with 37:6 and 37:8",
+        refAr: "سورة الصافات، الآية ٧، مع الآيتين ٦ و٨",
         strength: "quran"
       }
     ]
@@ -23907,6 +24103,26 @@ const TADABBUR = {
         ],
         ref: "Surah An-Nahl (16:78), read with 16:77 and 67:23",
         refAr: "سورة النحل، الآية ٧٨، مع الآية ٧٧ وسورة الملك ٢٣",
+        strength: "quran"
+      },
+      {
+        n: 128,
+        ar: "إِنَّ ٱللَّهَ مَعَ ٱلَّذِينَ ٱتَّقَواْ وَّٱلَّذِينَ هُم مُّحۡسِنُونَ",
+        why: "Allah is with those who are mindful of Him, and those who do good.\n\nThe last verse of An-Nahl comes after a hard instruction: if you respond to wrong, respond in equal measure — but patience is better; be patient, and your patience is only by Allah; do not grieve over them, nor be distressed by their plots (16:126-127).\n\nThe reward for that patience is named here: Allah's company. Not a promise of victory or ease, but something greater — that He is with them.",
+        whyAr: "﴿إِنَّ ٱللَّهَ مَعَ ٱلَّذِينَ ٱتَّقَواْ وَّٱلَّذِينَ هُم مُّحۡسِنُونَ﴾.\n\nآخرُ آيةٍ في سورة النحل تأتي بعد توجيهٍ صعب: من ردّ على الظلم فبقدره، والصبرُ أفضل، والصبرُ نفسُه عونٌ من الله، فلا حزنَ على المعرضين ولا ضيقَ من كيدهم.\n\nوجزاءُ ذلك الصبر مذكورٌ هنا: معيّةُ الله. ليس وعدًا بنصرٍ أو راحة، بل ما هو أعظم: أنّه معهم.",
+        plain: "The last verse of An-Nahl comes after a hard instruction: if you respond to wrong, respond in equal measure — but patience is better; be patient, and your patience is only by Allah; do not grieve over them nor be distressed by their plots (16:126-127). The reward for that patience is named here: Allah's company. Not a promise of victory or ease, but something greater — that He is with them.",
+        plainAr: "آخرُ آيةٍ في سورة النحل تأتي بعد توجيهٍ صعب: من ردّ على الظلم فبقدره، والصبرُ أفضل، والصبرُ نفسُه عونٌ من الله، فلا حزنَ على المعرضين ولا ضيقَ من كيدهم (النحل ١٢٦-١٢٧). وجزاءُ ذلك الصبر مذكورٌ هنا: معيّةُ الله. ليس وعدًا بنصرٍ أو راحة، بل ما هو أعظم: أنّه معهم.",
+        links: [
+          {
+            ref: "Surah An-Nahl (16:127)",
+            ar: "وَٱصۡبِرۡ وَمَا صَبۡرُكَ إِلَّا بِٱللَّهِۚ وَلَا تَحۡزَنۡ عَلَيۡهِمۡ وَلَا تَكُ فِي ضَيۡقٖ مِّمَّا يَمۡكُرُونَ",
+            en: "And be patient, [O Muhammad], and your patience is not but through Allah. And do not grieve over them and do not be in distress over what they conspire.",
+            how: "The verse before: be patient, and your patience is only by Allah; do not grieve over them, nor be distressed by their plots.",
+            howAr: "والآيةُ التي قبلها: ﴿وَٱصۡبِرۡ وَمَا صَبۡرُكَ إِلَّا بِٱللَّهِۚ وَلَا تَحۡزَنۡ عَلَيۡهِمۡ﴾."
+          }
+        ],
+        ref: "Surah An-Nahl (16:128), read with 16:126-127",
+        refAr: "سورة النحل، الآية ١٢٨، مع الآيتين ١٢٦ و١٢٧",
         strength: "quran"
       }
     ]

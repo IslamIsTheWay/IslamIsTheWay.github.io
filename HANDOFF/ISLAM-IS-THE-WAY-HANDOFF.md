@@ -8540,6 +8540,10 @@ the home count 578 → 666, runs counted in full):**
 63. 17:72, 20:76, 21:16, 29:59, 33:4, 37:6, 53:14, 55:78 (all already
     pointed at; Monday fill 28 December 2026, evening; Quran only. Return
     links added in 22:46, 87:14, 44:38, 65:3). Home 1082.
+64. 37:7, 53:15, 55:1, 58:2, 67:26 (pointed at) and 55:2, 11:6, 16:128
+    (Monday fill 28 December 2026, evening; Quran only. Return links
+    added in 55:3 and 7:187). Home 1090. Still unexplained and well known
+    (checked 28 Dec): 3:192, 2:250.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
