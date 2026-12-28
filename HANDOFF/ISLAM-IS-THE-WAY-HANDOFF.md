@@ -8504,6 +8504,11 @@ the home count 578 → 666, runs counted in full):**
     Abbas, the jinn and the guarded sky); Ibn Kathir from Ibn Abbas and
     Mujahid on the 'evil' of 2:81 as shirk. 21:20 and 37:166, both new,
     link each other). Home 1034.
+58. 2:82, 2:231, 2:235, 5:72, 8:75, 20:70, 41:38, 55:46 (all already
+    pointed at; Monday fill 28 December 2026, evening; al-Bukhari 4878 (Abu
+    Musa, the gardens of silver and gold). Return links added in 5:116 and
+    79:40). Home 1042. The banned-word grep runs byte-wise here, so
+    'إذا' shows as a hit for إذ — read the hit; only إذ itself is banned.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
