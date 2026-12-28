@@ -8563,6 +8563,13 @@ the home count 578 → 666, runs counted in full):**
     cited by book: Book of Faith; 53:11 is ikhtilaf). Return links added in
     25:70, 22:38, 3:110, 6:103, 4:58). Home 1114. preview_start was
     refused again (no one to approve); tests ran with IITW_SERVE_DIR.
+68. 53:13, 4:65 (pointed at) and 6:151, 6:153, 23:2, 17:33, 17:34, 17:35
+    (Monday fill 28 December 2026, night; al-Bukhari 4585 (Urwa: az-Zubair
+    and the Ansari over the water); Muslim 177.01 (edition 439, Masruq
+    from A'ishah: it was Jibril, seen in his own form twice — cited by
+    book; 53:13 is ikhtilaf with Ibn Abbas); Ibn Kathir on the heir's
+    excess (17:33) and on humility (23:2). Return links added in 53:14,
+    24:51, 17:23, 6:152, 1:6, 23:1, 2:45, 5:32, 83:1, 4:59). Home 1122.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

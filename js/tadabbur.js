@@ -516,6 +516,13 @@ const TADABBUR = {
             en: "“This is the Book about which there is no doubt, a guidance for those conscious of Allah.”",
             how: "The request and its answer sit on either side of the page turn. Al-Fatihah ends asking to be guided; Al-Baqarah opens by handing over the guidance. Read the last verse of surah 1 and the second verse of surah 2 in sequence and the Book is answering the reader.",
             howAr: "السؤال وجوابه على طرفَي الصفحة: خُتمت الفاتحة بسؤال الهداية، وافتُتحت البقرة بتسليم الهدى. فاقرأ آخر الأولى ثم ثانية الثانية على الولاء يتبيّن لك أنّ الكتاب يجيب قارئه."
+          },
+          {
+            ref: "Surah Al-An'am (6:153)",
+            ar: "وَأَنَّ هَٰذَا صِرَٰطِي مُسۡتَقِيمٗا فَٱتَّبِعُوهُۖ وَلَا تَتَّبِعُواْ ٱلسُّبُلَ فَتَفَرَّقَ بِكُمۡ عَن سَبِيلِهِۦۚ ذَٰلِكُمۡ وَصَّىٰكُم بِهِۦ لَعَلَّكُمۡ تَتَّقُونَ",
+            en: "And, [moreover], this is My path, which is straight, so follow it; and do not follow [other] ways, for you will be separated from His way. This has He instructed you that you may become righteous.",
+            how: "The straight path described in Al-An'am: this is My path, straight, so follow it, and do not follow the other ways.",
+            howAr: "والصراطُ المستقيم في سورة الأنعام: ﴿وَأَنَّ هَٰذَا صِرَٰطِي مُسۡتَقِيمٗا فَٱتَّبِعُوهُۖ وَلَا تَتَّبِعُواْ ٱلسُّبُلَ﴾."
           }
         ]
       },
@@ -2643,6 +2650,13 @@ const TADABBUR = {
             en: "O you who have believed, seek help through patience and prayer. Indeed, Allah is with the patient.",
             how: "The same instruction comes again later in the surah, with a promise attached: Allah is with the patient.",
             howAr: "والأمرُ نفسه يتكرّر لاحقًا في السورة ومعه وعد: ﴿ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:2)",
+            ar: "ٱلَّذِينَ هُمۡ فِي صَلَاتِهِمۡ خَٰشِعُونَ",
+            en: "They who are during their prayer humbly submissive",
+            how: "The humble, in Al-Mu'minun: those who are humble in their prayer.",
+            howAr: "والخاشعون في سورة المؤمنون: ﴿ٱلَّذِينَ هُمۡ فِي صَلَاتِهِمۡ خَٰشِعُونَ﴾."
           }
         ],
         ref: "Surah Al-Baqarah (2:45), read with 2:46 and 2:153",
@@ -5870,6 +5884,13 @@ const TADABBUR = {
             en: "Those are upon [right] guidance from their Lord, and it is those who are the successful.",
             how: "Al-Mu'minun opens with 'successful indeed'; Al-Baqarah had already used the word at its start, to end its first description: those are upon guidance from their Lord, and those are the successful.",
             howAr: "سورةُ المؤمنون تُفتتح بالفلاح، وقد ختمت البقرةُ وصفَها الأوّل بالكلمة نفسها: ﴿أُوْلَٰٓئِكَ عَلَىٰ هُدٗى مِّن رَّبِّهِمۡۖ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mu'minun (23:2)",
+            ar: "ٱلَّذِينَ هُمۡ فِي صَلَاتِهِمۡ خَٰشِعُونَ",
+            en: "They who are during their prayer humbly submissive",
+            how: "The verse after: those who are humble in their prayer.",
+            howAr: "والآيةُ التي بعدها: ﴿ٱلَّذِينَ هُمۡ فِي صَلَاتِهِمۡ خَٰشِعُونَ﴾."
           }
         ],
         plain: "In plain words: the word for success here has digging inside it. It is what you reach by breaking through, not what falls to you.",
@@ -6144,6 +6165,33 @@ const TADABBUR = {
         ref: "Surah Al-Mu'minun (23:105), read with 23:104 and 23:106",
         refAr: "سورة المؤمنون، الآية ١٠٥، مع الآيتين ١٠٤ و١٠٦",
         strength: "quran"
+      },
+      {
+        n: 2,
+        ar: "ٱلَّذِينَ هُمۡ فِي صَلَاتِهِمۡ خَٰشِعُونَ",
+        why: "Those who are humble in their prayer.\n\nThe surah opens: the believers have succeeded (23:1), and the first quality it names is not the prayer itself but humility within it. Ibn Kathir says this humility comes to whoever empties his heart for the prayer and is occupied with it above everything else.\n\nAl-Baqarah says the prayer is heavy except for the humble (2:45). Humility is what makes it light.",
+        whyAr: "﴿ٱلَّذِينَ هُمۡ فِي صَلَاتِهِمۡ خَٰشِعُونَ﴾.\n\nتبدأ السورةُ بفلاح المؤمنين (المؤمنون ١)، وأوّلُ صفةٍ تذكرها ليست الصلاةَ نفسها بل الخشوعَ فيها. ويقول ابنُ كثير إنّ هذا الخشوعَ يحصل لمن فرّغ قلبَه للصلاة وانشغل بها عمّا سواها.\n\nوسورةُ البقرة تقول إنّ الصلاةَ ثقيلة إلا على أهل الخشوع: ﴿وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلۡخَٰشِعِينَ﴾. فالخشوعُ هو الذي يجعلها خفيفة.",
+        plain: "The surah opens: the believers have succeeded (23:1), and the first quality it names is not the prayer itself but humility within it. Ibn Kathir says this humility comes to whoever empties his heart for the prayer and is occupied with it above everything else. Al-Baqarah says the prayer is heavy except for the humble (2:45). Humility is what makes it light.",
+        plainAr: "تبدأ السورةُ بفلاح المؤمنين (المؤمنون ١)، وأوّلُ صفةٍ تذكرها ليست الصلاةَ نفسها بل الخشوعَ فيها. ويقول ابنُ كثير إنّ هذا الخشوعَ يحصل لمن فرّغ قلبَه للصلاة وانشغل بها عمّا سواها. وسورةُ البقرة تقول إنّ الصلاةَ ثقيلة إلا على أهل الخشوع (البقرة ٤٥). فالخشوعُ هو الذي يجعلها خفيفة.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:1)",
+            ar: "قَدۡ أَفۡلَحَ ٱلۡمُؤۡمِنُونَ",
+            en: "Certainly will the believers have succeeded:",
+            how: "The verse before: the believers have succeeded.",
+            howAr: "والآيةُ التي قبلها: ﴿قَدۡ أَفۡلَحَ ٱلۡمُؤۡمِنُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:45)",
+            ar: "وَٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلۡخَٰشِعِينَ",
+            en: "And seek help through patience and prayer, and indeed, it is difficult except for the humbly submissive [to Allah]",
+            how: "Prayer in Al-Baqarah: it is heavy, except for the humble.",
+            howAr: "والصلاةُ في سورة البقرة: ﴿وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلۡخَٰشِعِينَ﴾."
+          }
+        ],
+        ref: "Surah Al-Mu'minun (23:2), with Ibn Kathir's tafsir; read with 23:1 and 2:45",
+        refAr: "سورة المؤمنون، الآية ٢، مع تفسير ابن كثير؛ ومع الآية ١ وسورة البقرة ٤٥",
+        strength: "tafsir"
       }
     ]
   },
@@ -6328,6 +6376,13 @@ const TADABBUR = {
             en: "And when they are called to [the words of] Allah and His Messenger to judge between them, at once a party of them turns aside [in refusal].",
             how: "Three verses earlier, the other group: when called to Allah and His Messenger to judge between them, a party of them turns away.",
             howAr: "وقبلها بثلاث آياتٍ الفريقُ الآخر: ﴿وَإِذَا دُعُوٓاْ إِلَى ٱللَّهِ وَرَسُولِهِۦ لِيَحۡكُمَ بَيۡنَهُمۡ إِذَا فَرِيقٞ مِّنۡهُم مُّعۡرِضُونَ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:65)",
+            ar: "فَلَا وَرَبِّكَ لَا يُؤۡمِنُونَ حَتَّىٰ يُحَكِّمُوكَ فِيمَا شَجَرَ بَيۡنَهُمۡ ثُمَّ لَا يَجِدُواْ فِيٓ أَنفُسِهِمۡ حَرَجٗا مِّمَّا قَضَيۡتَ وَيُسَلِّمُواْ تَسۡلِيمٗا",
+            en: "But no, by your Lord, they will not [truly] believe until they make you, [O Muhammad], judge concerning that over which they dispute among themselves and then find within themselves no discomfort from what you have judged and submit in [full, willing] submission.",
+            how: "The same in An-Nisa: they do not believe until they make you judge in what they dispute.",
+            howAr: "والأمرُ نفسُه في سورة النساء: ﴿فَلَا وَرَبِّكَ لَا يُؤۡمِنُونَ حَتَّىٰ يُحَكِّمُوكَ فِيمَا شَجَرَ بَيۡنَهُمۡ﴾."
           }
         ],
         ref: "Surah An-Nur (24:51), read with 24:48-49 and Al-Baqarah (2:284-285); 'say: we hear and we obey': Sahih Muslim 125, from Abu Hurayrah",
@@ -10416,11 +10471,45 @@ const TADABBUR = {
             en: "But no, by your Lord, they will not [truly] believe until they make you, [O Muhammad], judge concerning that over which they dispute among themselves and then find within themselves no discomfort from what you have judged and submit in [full, willing] submission.",
             how: "Six verses later: they do not truly believe until they make you judge in what they dispute.",
             howAr: "وبعدها بستّ آيات: ﴿فَلَا وَرَبِّكَ لَا يُؤۡمِنُونَ حَتَّىٰ يُحَكِّمُوكَ فِيمَا شَجَرَ بَيۡنَهُمۡ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:35)",
+            ar: "وَأَوۡفُواْ ٱلۡكَيۡلَ إِذَا كِلۡتُمۡ وَزِنُواْ بِٱلۡقِسۡطَاسِ ٱلۡمُسۡتَقِيمِۚ ذَٰلِكَ خَيۡرٞ وَأَحۡسَنُ تَأۡوِيلٗا",
+            en: "And give full measure when you measure, and weigh with an even balance. That is the best [way] and best in result.",
+            how: "The same closing words in Al-Isra, after fair measure: that is better and best in outcome.",
+            howAr: "والخاتمةُ نفسُها في سورة الإسراء، بعد الكيل العادل: ﴿ذَٰلِكَ خَيۡرٞ وَأَحۡسَنُ تَأۡوِيلٗا﴾."
           }
         ],
         ref: "Surah An-Nisa (4:59), with Ibn Kathir's tafsir; read with 4:58; Sahih al-Bukhari 4584 (Ibn Abbas)",
         refAr: "سورة النساء، الآية ٥٩، مع تفسير ابن كثير؛ ومع الآية ٥٨؛ صحيح البخاري ٤٥٨٤ عن ابن عبّاس",
         strength: "tafsir"
+      },
+      {
+        n: 65,
+        ar: "فَلَا وَرَبِّكَ لَا يُؤۡمِنُونَ حَتَّىٰ يُحَكِّمُوكَ فِيمَا شَجَرَ بَيۡنَهُمۡ ثُمَّ لَا يَجِدُواْ فِيٓ أَنفُسِهِمۡ حَرَجٗا مِّمَّا قَضَيۡتَ وَيُسَلِّمُواْ تَسۡلِيمٗا",
+        why: "But no, by your Lord, they will not believe until they make you judge in what they dispute between them, then find no discomfort in themselves over what you decided, and submit completely.\n\nAllah swears by Himself that faith asks three things: to bring the dispute to the Prophet ﷺ, to feel no resentment at his judgement, and to accept it fully.\n\nUrwa narrates that az-Zubair had a dispute with a man of the Ansar over watering from a stream, and the Prophet ﷺ judged between them. Az-Zubair said: I think this verse came down about that (al-Bukhari 4585). Six verses before, the same principle: if you dispute over anything, refer it to Allah and the Messenger (4:59).",
+        whyAr: "﴿فَلَا وَرَبِّكَ لَا يُؤۡمِنُونَ حَتَّىٰ يُحَكِّمُوكَ فِيمَا شَجَرَ بَيۡنَهُمۡ ثُمَّ لَا يَجِدُواْ فِيٓ أَنفُسِهِمۡ حَرَجٗا مِّمَّا قَضَيۡتَ وَيُسَلِّمُواْ تَسۡلِيمٗا﴾.\n\nيُقسم اللهُ بنفسه أنّ الإيمانَ يطلب ثلاثة أمور: أن يُرفع الخلافُ إلى النبيّ ﷺ، وألّا يبقى في النفس ضيقٌ من حكمه، وأن يُقبل كاملًا.\n\nوروى عروةُ أنّ الزبيرَ اختصم مع رجلٍ من الأنصار في سقي الماء من مسيل، فقضى بينهما النبيُّ ﷺ. فقال الزبير: ما أحسب هذه الآيةَ نزلت إلا في ذلك (البخاري ٤٥٨٥). وقبلها بستّ آيات المبدأُ نفسه: ﴿فَإِن تَنَٰزَعۡتُمۡ فِي شَيۡءٖ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ﴾.",
+        plain: "Allah swears by Himself that faith asks three things: to bring the dispute to the Prophet ﷺ, to feel no resentment at his judgement, and to accept it fully. Urwa narrates that az-Zubair had a dispute with a man of the Ansar over watering from a stream, and the Prophet ﷺ judged between them. Az-Zubair said: I think this verse came down about that (al-Bukhari 4585). Six verses before, the same principle: if you dispute over anything, refer it to Allah and the Messenger (4:59).",
+        plainAr: "يُقسم اللهُ بنفسه أنّ الإيمانَ يطلب ثلاثة أمور: أن يُرفع الخلافُ إلى النبيّ ﷺ، وألّا يبقى في النفس ضيقٌ من حكمه، وأن يُقبل كاملًا. وروى عروةُ أنّ الزبيرَ اختصم مع رجلٍ من الأنصار في سقي الماء من مسيل، فقضى بينهما النبيُّ ﷺ. فقال الزبير: ما أحسب هذه الآيةَ نزلت إلا في ذلك (البخاري ٤٥٨٥). وقبلها بستّ آيات المبدأُ نفسه (النساء ٥٩): ما اختُلف فيه يُرجع فيه إلى أمر ربّهم وأمر نبيّه ﷺ.",
+        links: [
+          {
+            ref: "Surah An-Nisa (4:59)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ أَطِيعُواْ ٱللَّهَ وَأَطِيعُواْ ٱلرَّسُولَ وَأُوْلِي ٱلۡأَمۡرِ مِنكُمۡۖ فَإِن تَنَٰزَعۡتُمۡ فِي شَيۡءٖ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمۡ تُؤۡمِنُونَ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ ذَٰلِكَ خَيۡرٞ وَأَحۡسَنُ تَأۡوِيلًا",
+            en: "O you who have believed, obey Allah and obey the Messenger and those in authority among you. And if you disagree over anything, refer it to Allah and the Messenger, if you should believe in Allah and the Last Day. That is the best [way] and best in result.",
+            how: "Six verses before: if you dispute over anything, refer it to Allah and the Messenger.",
+            howAr: "وقبلها بستّ آيات: ﴿فَإِن تَنَٰزَعۡتُمۡ فِي شَيۡءٖ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ﴾."
+          },
+          {
+            ref: "Surah An-Nur (24:51)",
+            ar: "إِنَّمَا كَانَ قَوۡلَ ٱلۡمُؤۡمِنِينَ إِذَا دُعُوٓاْ إِلَى ٱللَّهِ وَرَسُولِهِۦ لِيَحۡكُمَ بَيۡنَهُمۡ أَن يَقُولُواْ سَمِعۡنَا وَأَطَعۡنَاۚ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+            en: "The only statement of the [true] believers when they are called to Allah and His Messenger to judge between them is that they say, \"We hear and we obey.\" And those are the successful.",
+            how: "The believers' answer in An-Nur: when called to Allah and His Messenger to judge between them, they say, we hear and we obey.",
+            howAr: "وجوابُ المؤمنين في سورة النور: ﴿إِنَّمَا كَانَ قَوۡلَ ٱلۡمُؤۡمِنِينَ إِذَا دُعُوٓاْ إِلَى ٱللَّهِ وَرَسُولِهِۦ لِيَحۡكُمَ بَيۡنَهُمۡ أَن يَقُولُواْ سَمِعۡنَا وَأَطَعۡنَاۚ﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:65), read with 4:59 and 24:51; Sahih al-Bukhari 4585 (Urwa, from az-Zubair)",
+        refAr: "سورة النساء، الآية ٦٥، مع الآية ٥٩ وسورة النور ٥١؛ صحيح البخاري ٤٥٨٥ عن عروة عن الزبير",
+        strength: "hadith"
       }
     ]
   },
@@ -10453,6 +10542,13 @@ const TADABBUR = {
             en: "And recite to them the story of Adam's two sons, in truth, when they both offered a sacrifice [to Allah], and it was accepted from one of them but was not accepted from the other. Said [the latter], \"I will surely kill you.\" Said [the former], \"Indeed, Allah only accepts from the righteous [who fear Him].",
             how: "This verse makes the law; the story it comes from begins five verses earlier, with two offerings and one sentence: Allah only accepts from those who fear Him.",
             howAr: "هذه الآيةُ تضع الحكم، والقصّةُ التي جاء منها تبدأ قبلها بخمس آيات، بقربانين وجملةٍ واحدة: ﴿إِنَّمَا يَتَقَبَّلُ ٱللَّهُ مِنَ ٱلۡمُتَّقِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:33)",
+            ar: "وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۗ وَمَن قُتِلَ مَظۡلُومٗا فَقَدۡ جَعَلۡنَا لِوَلِيِّهِۦ سُلۡطَٰنٗا فَلَا يُسۡرِف فِّي ٱلۡقَتۡلِۖ إِنَّهُۥ كَانَ مَنصُورٗا",
+            en: "And do not kill the soul which Allah has forbidden, except by right. And whoever is killed unjustly - We have given his heir authority, but let him not exceed limits in [the matter of] taking life. Indeed, he has been supported [by the law].",
+            how: "The same sanctity in Al-Isra: do not kill the soul Allah has made sacred, except by right.",
+            howAr: "والحرمةُ نفسُها في سورة الإسراء: ﴿وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۗ﴾."
           }
         ]
       },
@@ -11444,6 +11540,27 @@ const TADABBUR = {
             en: "“O you who believe, be persistently standing firm in justice, witnesses for Allah, even if it be against yourselves or parents and relatives.”",
             how: "The same command with the circle drawn wider: after relatives it adds **yourselves**, and after that it adds the rich and the poor, so that no category is left that justice can be suspended for.",
             howAr: "الأمرُ نفسُه والدائرةُ أوسع: فبعد الأقربين زاد **أنفسكم**، ثم زاد الغنيّ والفقير، حتى لا يبقى صنفٌ يُعلَّق العدلُ من أجله."
+          },
+          {
+            ref: "Surah Al-An'am (6:151)",
+            ar: "۞ قُلۡ تَعَالَوۡاْ أَتۡلُ مَا حَرَّمَ رَبُّكُمۡ عَلَيۡكُمۡۖ أَلَّا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗاۖ وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُم مِّنۡ إِمۡلَٰقٖ نَّحۡنُ نَرۡزُقُكُمۡ وَإِيَّاهُمۡۖ وَلَا تَقۡرَبُواْ ٱلۡفَوَٰحِشَ مَا ظَهَرَ مِنۡهَا وَمَا بَطَنَۖ وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۚ ذَٰلِكُمۡ وَصَّىٰكُم بِهِۦ لَعَلَّكُمۡ تَعۡقِلُونَ",
+            en: "Say, \"Come, I will recite what your Lord has prohibited to you. [He commands] that you not associate anything with Him, and to parents, good treatment, and do not kill your children out of poverty; We will provide for you and them. And do not approach immoralities - what is apparent of them and what is concealed. And do not kill the soul which Allah has forbidden [to be killed] except by [legal] right. This has He instructed you that you may use reason.\"",
+            how: "The verse before: come, I will recite what your Lord has made sacred for you.",
+            howAr: "والآيةُ التي قبلها: ﴿قُلۡ تَعَالَوۡاْ أَتۡلُ مَا حَرَّمَ رَبُّكُمۡ عَلَيۡكُمۡۖ﴾."
+          },
+          {
+            ref: "Surah Al-An'am (6:153)",
+            ar: "وَأَنَّ هَٰذَا صِرَٰطِي مُسۡتَقِيمٗا فَٱتَّبِعُوهُۖ وَلَا تَتَّبِعُواْ ٱلسُّبُلَ فَتَفَرَّقَ بِكُمۡ عَن سَبِيلِهِۦۚ ذَٰلِكُمۡ وَصَّىٰكُم بِهِۦ لَعَلَّكُمۡ تَتَّقُونَ",
+            en: "And, [moreover], this is My path, which is straight, so follow it; and do not follow [other] ways, for you will be separated from His way. This has He instructed you that you may become righteous.",
+            how: "The verse after: this is My path, straight, so follow it.",
+            howAr: "والآيةُ التي بعدها: ﴿وَأَنَّ هَٰذَا صِرَٰطِي مُسۡتَقِيمٗا فَٱتَّبِعُوهُۖ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:34)",
+            ar: "وَلَا تَقۡرَبُواْ مَالَ ٱلۡيَتِيمِ إِلَّا بِٱلَّتِي هِيَ أَحۡسَنُ حَتَّىٰ يَبۡلُغَ أَشُدَّهُۥۚ وَأَوۡفُواْ بِٱلۡعَهۡدِۖ إِنَّ ٱلۡعَهۡدَ كَانَ مَسۡـُٔولٗا",
+            en: "And do not approach the property of an orphan, except in the way that is best, until he reaches maturity. And fulfill [every] commitment. Indeed, the commitment is ever [that about which one will be] questioned.",
+            how: "The same words in Al-Isra: do not approach the orphan's wealth except in the best way.",
+            howAr: "والكلماتُ نفسُها في سورة الإسراء: ﴿وَلَا تَقۡرَبُواْ مَالَ ٱلۡيَتِيمِ إِلَّا بِٱلَّتِي هِيَ أَحۡسَنُ﴾."
           }
         ]
       },
@@ -11817,6 +11934,81 @@ const TADABBUR = {
         ],
         ref: "Surah Al-An'am (6:110), read with 6:109 and Al-Anfal (8:24)",
         refAr: "سورة الأنعام، الآية ١١٠، مع الآية ١٠٩ وسورة الأنفال ٢٤",
+        strength: "quran"
+      },
+      {
+        n: 151,
+        ar: "۞ قُلۡ تَعَالَوۡاْ أَتۡلُ مَا حَرَّمَ رَبُّكُمۡ عَلَيۡكُمۡۖ أَلَّا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗاۖ وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُم مِّنۡ إِمۡلَٰقٖ نَّحۡنُ نَرۡزُقُكُمۡ وَإِيَّاهُمۡۖ وَلَا تَقۡرَبُواْ ٱلۡفَوَٰحِشَ مَا ظَهَرَ مِنۡهَا وَمَا بَطَنَۖ وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۚ ذَٰلِكُمۡ وَصَّىٰكُم بِهِۦ لَعَلَّكُمۡ تَعۡقِلُونَ",
+        why: "Say: come, I will recite what your Lord has made sacred for you: that you associate nothing with Him; be good to parents; do not kill your children out of poverty — We provide for you and for them; do not approach indecencies, open or hidden; and do not kill the soul Allah has made sacred, except by right. This He has commanded you, so that you may use reason.\n\nFive commands open a passage of three verses (6:151-153), and each verse ends with a call: use reason, then remember (6:152), then be mindful of Allah (6:153).\n\nAl-Isra gives a close list in its own passage: worship none but Him and be good to parents (17:23), do not kill your children (17:31), do not kill the soul Allah has made sacred (17:33).",
+        whyAr: "﴿۞ قُلۡ تَعَالَوۡاْ أَتۡلُ مَا حَرَّمَ رَبُّكُمۡ عَلَيۡكُمۡۖ أَلَّا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗاۖ وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُم مِّنۡ إِمۡلَٰقٖ نَّحۡنُ نَرۡزُقُكُمۡ وَإِيَّاهُمۡۖ وَلَا تَقۡرَبُواْ ٱلۡفَوَٰحِشَ مَا ظَهَرَ مِنۡهَا وَمَا بَطَنَۖ وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۚ ذَٰلِكُمۡ وَصَّىٰكُم بِهِۦ لَعَلَّكُمۡ تَعۡقِلُونَ﴾.\n\nخمسةُ أوامر تفتتح مقطعًا من ثلاث آيات (الأنعام ١٥١-١٥٣)، وكلُّ آيةٍ تُختم بنداء: التعقّل، ثم التذكّر (١٥٢)، ثم التقوى (١٥٣).\n\nوسورةُ الإسراء تذكر قائمةً قريبةً في مقطعها: عبادةُ الله وحده والإحسانُ إلى الوالدين (الإسراء ٢٣)، والنهيُ عن قتل الأولاد (الإسراء ٣١)، والنهيُ عن قتل النفس التي حرّمها الله (الإسراء ٣٣).",
+        plain: "Five commands open a passage of three verses (6:151-153), and each verse ends with a call: use reason, then remember (6:152), then be mindful of Allah (6:153). Al-Isra gives a close list in its own passage: worship none but Him and be good to parents (17:23), do not kill your children (17:31), do not kill the soul Allah has made sacred (17:33).",
+        plainAr: "خمسةُ أوامر تفتتح مقطعًا من ثلاث آيات (الأنعام ١٥١-١٥٣)، وكلُّ آيةٍ تُختم بنداء: التعقّل، ثم التذكّر (الأنعام ١٥٢)، ثم التقوى (الأنعام ١٥٣). وسورةُ الإسراء تذكر قائمةً قريبةً في مقطعها: عبادةُ الله وحده والإحسانُ إلى الوالدين (الإسراء ٢٣)، والنهيُ عن قتل الأولاد (الإسراء ٣١)، والنهيُ عن قتل النفس التي حرّمها الله (الإسراء ٣٣).",
+        links: [
+          {
+            ref: "Surah Al-An'am (6:152)",
+            ar: "وَلَا تَقۡرَبُواْ مَالَ ٱلۡيَتِيمِ إِلَّا بِٱلَّتِي هِيَ أَحۡسَنُ حَتَّىٰ يَبۡلُغَ أَشُدَّهُۥۚ وَأَوۡفُواْ ٱلۡكَيۡلَ وَٱلۡمِيزَانَ بِٱلۡقِسۡطِۖ لَا نُكَلِّفُ نَفۡسًا إِلَّا وُسۡعَهَاۖ وَإِذَا قُلۡتُمۡ فَٱعۡدِلُواْ وَلَوۡ كَانَ ذَا قُرۡبَىٰۖ وَبِعَهۡدِ ٱللَّهِ أَوۡفُواْۚ ذَٰلِكُمۡ وَصَّىٰكُم بِهِۦ لَعَلَّكُمۡ تَذَكَّرُونَ",
+            en: "And do not approach the orphan's property except in a way that is best until he reaches maturity. And give full measure and weight in justice. We do not charge any soul except [with that within] its capacity. And when you testify, be just, even if [it concerns] a near relative. And the covenant of Allah fulfill. This has He instructed you that you may remember.",
+            how: "The verse after: do not approach the orphan's wealth except in the best way; give full measure and weight with justice.",
+            howAr: "والآيةُ التي بعدها: ﴿وَلَا تَقۡرَبُواْ مَالَ ٱلۡيَتِيمِ إِلَّا بِٱلَّتِي هِيَ أَحۡسَنُ﴾."
+          },
+          {
+            ref: "Surah Al-An'am (6:153)",
+            ar: "وَأَنَّ هَٰذَا صِرَٰطِي مُسۡتَقِيمٗا فَٱتَّبِعُوهُۖ وَلَا تَتَّبِعُواْ ٱلسُّبُلَ فَتَفَرَّقَ بِكُمۡ عَن سَبِيلِهِۦۚ ذَٰلِكُمۡ وَصَّىٰكُم بِهِۦ لَعَلَّكُمۡ تَتَّقُونَ",
+            en: "And, [moreover], this is My path, which is straight, so follow it; and do not follow [other] ways, for you will be separated from His way. This has He instructed you that you may become righteous.",
+            how: "The passage ends: this is My path, straight, so follow it.",
+            howAr: "وخاتمةُ المقطع: ﴿وَأَنَّ هَٰذَا صِرَٰطِي مُسۡتَقِيمٗا فَٱتَّبِعُوهُۖ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:23)",
+            ar: "۞ وَقَضَىٰ رَبُّكَ أَلَّا تَعۡبُدُوٓاْ إِلَّآ إِيَّاهُ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنًاۚ إِمَّا يَبۡلُغَنَّ عِندَكَ ٱلۡكِبَرَ أَحَدُهُمَآ أَوۡ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفّٖ وَلَا تَنۡهَرۡهُمَا وَقُل لَّهُمَا قَوۡلٗا كَرِيمٗا",
+            en: "And your Lord has decreed that you not worship except Him, and to parents, good treatment. Whether one or both of them reach old age [while] with you, say not to them [so much as], \"uff,\" and do not repel them but speak to them a noble word.",
+            how: "The same start in Al-Isra: your Lord has decreed that you worship none but Him, and be good to parents.",
+            howAr: "والبدايةُ نفسُها في سورة الإسراء: ﴿وَقَضَىٰ رَبُّكَ أَلَّا تَعۡبُدُوٓاْ إِلَّآ إِيَّاهُ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنًاۚ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:33)",
+            ar: "وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۗ وَمَن قُتِلَ مَظۡلُومٗا فَقَدۡ جَعَلۡنَا لِوَلِيِّهِۦ سُلۡطَٰنٗا فَلَا يُسۡرِف فِّي ٱلۡقَتۡلِۖ إِنَّهُۥ كَانَ مَنصُورٗا",
+            en: "And do not kill the soul which Allah has forbidden, except by right. And whoever is killed unjustly - We have given his heir authority, but let him not exceed limits in [the matter of] taking life. Indeed, he has been supported [by the law].",
+            how: "The same command in Al-Isra: do not kill the soul Allah has made sacred, except by right.",
+            howAr: "والأمرُ نفسُه في سورة الإسراء: ﴿وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۗ﴾."
+          }
+        ],
+        ref: "Surah Al-An'am (6:151), read with 6:152-153 and 17:23-33",
+        refAr: "سورة الأنعام، الآية ١٥١، مع الآيتين ١٥٢ و١٥٣ وسورة الإسراء ٢٣ إلى ٣٣",
+        strength: "quran"
+      },
+      {
+        n: 153,
+        ar: "وَأَنَّ هَٰذَا صِرَٰطِي مُسۡتَقِيمٗا فَٱتَّبِعُوهُۖ وَلَا تَتَّبِعُواْ ٱلسُّبُلَ فَتَفَرَّقَ بِكُمۡ عَن سَبِيلِهِۦۚ ذَٰلِكُمۡ وَصَّىٰكُم بِهِۦ لَعَلَّكُمۡ تَتَّقُونَ",
+        why: "And this is My path, straight, so follow it, and do not follow the other ways, or they will scatter you away from His way. This He has commanded you, so that you may be mindful of Him.\n\nThe commands of the two verses before (6:151-152) are gathered into one picture: a single straight path, and many ways branching from it. The path is one word, the ways are many.\n\nThe danger named is scattering: the side ways divide people away from Allah's way. And every rak'ah asks for this path: guide us to the straight path (1:6).",
+        whyAr: "﴿وَأَنَّ هَٰذَا صِرَٰطِي مُسۡتَقِيمٗا فَٱتَّبِعُوهُۖ وَلَا تَتَّبِعُواْ ٱلسُّبُلَ فَتَفَرَّقَ بِكُمۡ عَن سَبِيلِهِۦۚ ذَٰلِكُمۡ وَصَّىٰكُم بِهِۦ لَعَلَّكُمۡ تَتَّقُونَ﴾.\n\nتُجمع أوامرُ الآيتين قبلها في صورةٍ واحدة: طريقٌ واحدٌ مستقيم، وطرقٌ كثيرةٌ تتفرّع منه. فالطريقُ مفرد، والسبلُ جمع.\n\nوالخطرُ المذكور هو التفرّق: السبلُ الجانبيّة تفرّق الناسَ عن طريق الله. وكلُّ ركعةٍ تسأل هذا الطريق: ﴿ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ﴾.",
+        plain: "The commands of the two verses before (6:151-152) are gathered into one picture: a single straight path, and many ways branching from it. The path is singular, the ways are plural. The danger named is scattering: the side ways divide people away from Allah's way. And every rak'ah asks for this path: guide us to the straight path (1:6).",
+        plainAr: "تُجمع أوامرُ الآيتين قبلها (الأنعام ١٥١-١٥٢) في صورةٍ واحدة: طريقٌ واحدٌ مستقيم، وطرقٌ كثيرةٌ تتفرّع منه. فالطريقُ مفرد، والسبلُ جمع. والخطرُ المذكور هو التفرّق: السبلُ الجانبيّة تفرّق الناسَ عن طريق الله. وكلُّ ركعةٍ تسأل هذا الطريق (الفاتحة ٦).",
+        links: [
+          {
+            ref: "Surah Al-An'am (6:151)",
+            ar: "۞ قُلۡ تَعَالَوۡاْ أَتۡلُ مَا حَرَّمَ رَبُّكُمۡ عَلَيۡكُمۡۖ أَلَّا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗاۖ وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُم مِّنۡ إِمۡلَٰقٖ نَّحۡنُ نَرۡزُقُكُمۡ وَإِيَّاهُمۡۖ وَلَا تَقۡرَبُواْ ٱلۡفَوَٰحِشَ مَا ظَهَرَ مِنۡهَا وَمَا بَطَنَۖ وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۚ ذَٰلِكُمۡ وَصَّىٰكُم بِهِۦ لَعَلَّكُمۡ تَعۡقِلُونَ",
+            en: "Say, \"Come, I will recite what your Lord has prohibited to you. [He commands] that you not associate anything with Him, and to parents, good treatment, and do not kill your children out of poverty; We will provide for you and them. And do not approach immoralities - what is apparent of them and what is concealed. And do not kill the soul which Allah has forbidden [to be killed] except by [legal] right. This has He instructed you that you may use reason.\"",
+            how: "The passage begins: come, I will recite what your Lord has made sacred for you.",
+            howAr: "وبدايةُ المقطع: ﴿قُلۡ تَعَالَوۡاْ أَتۡلُ مَا حَرَّمَ رَبُّكُمۡ عَلَيۡكُمۡۖ﴾."
+          },
+          {
+            ref: "Surah Al-An'am (6:152)",
+            ar: "وَلَا تَقۡرَبُواْ مَالَ ٱلۡيَتِيمِ إِلَّا بِٱلَّتِي هِيَ أَحۡسَنُ حَتَّىٰ يَبۡلُغَ أَشُدَّهُۥۚ وَأَوۡفُواْ ٱلۡكَيۡلَ وَٱلۡمِيزَانَ بِٱلۡقِسۡطِۖ لَا نُكَلِّفُ نَفۡسًا إِلَّا وُسۡعَهَاۖ وَإِذَا قُلۡتُمۡ فَٱعۡدِلُواْ وَلَوۡ كَانَ ذَا قُرۡبَىٰۖ وَبِعَهۡدِ ٱللَّهِ أَوۡفُواْۚ ذَٰلِكُمۡ وَصَّىٰكُم بِهِۦ لَعَلَّكُمۡ تَذَكَّرُونَ",
+            en: "And do not approach the orphan's property except in a way that is best until he reaches maturity. And give full measure and weight in justice. We do not charge any soul except [with that within] its capacity. And when you testify, be just, even if [it concerns] a near relative. And the covenant of Allah fulfill. This has He instructed you that you may remember.",
+            how: "The verse before: do not approach the orphan's wealth except in the best way.",
+            howAr: "والآيةُ التي قبلها: ﴿وَلَا تَقۡرَبُواْ مَالَ ٱلۡيَتِيمِ إِلَّا بِٱلَّتِي هِيَ أَحۡسَنُ﴾."
+          },
+          {
+            ref: "Surah Al-Fatihah (1:6)",
+            ar: "ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ",
+            en: "Guide us to the straight path -",
+            how: "The du'a of every rak'ah: guide us to the straight path.",
+            howAr: "ودعاءُ كلّ ركعة: ﴿ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ﴾."
+          }
+        ],
+        ref: "Surah Al-An'am (6:153), read with 6:151-152 and 1:6",
+        refAr: "سورة الأنعام، الآية ١٥٣، مع الآيتين ١٥١ و١٥٢ وسورة الفاتحة ٦",
         strength: "quran"
       }
     ]
@@ -14698,6 +14890,13 @@ const TADABBUR = {
             en: "Near it is the Garden of Refuge -",
             how: "The next verse: near it is the Garden of Refuge.",
             howAr: "والآيةُ التالية: ﴿عِندَهَا جَنَّةُ ٱلۡمَأۡوَىٰٓ﴾."
+          },
+          {
+            ref: "Surah An-Najm (53:13)",
+            ar: "وَلَقَدۡ رَءَاهُ نَزۡلَةً أُخۡرَىٰ",
+            en: "And he certainly saw him in another descent",
+            how: "The verse before: he certainly saw him in another descent.",
+            howAr: "والآيةُ التي قبلها: ﴿وَلَقَدۡ رَءَاهُ نَزۡلَةً أُخۡرَىٰ﴾."
           }
         ],
         ref: "Surah An-Najm (53:14), read with 53:13, 53:15 and 53:18",
@@ -14845,6 +15044,40 @@ const TADABBUR = {
         ref: "Surah An-Najm (53:12), read with 53:11 and 53:13",
         refAr: "سورة النجم، الآية ١٢، مع الآيتين ١١ و١٣",
         strength: "quran"
+      },
+      {
+        n: 13,
+        ar: "وَلَقَدۡ رَءَاهُ نَزۡلَةً أُخۡرَىٰ",
+        why: "And he certainly saw him in another descent.\n\nA second sighting, beside the first one on the high horizon. The next verse says where: at the Lote Tree of the farthest boundary (53:14).\n\nMasruq asked A'ishah about this verse, and she said she was the first of this community to ask the Prophet ﷺ about it. He told her it was Jibril: he saw him in the form he was created in only these two times (Muslim, Book of Faith). Ibn Abbas held another view of the passage: he saw Him with his heart twice (Muslim, Book of Faith; see 53:11).",
+        whyAr: "﴿وَلَقَدۡ رَءَاهُ نَزۡلَةً أُخۡرَىٰ﴾.\n\nرؤيةٌ ثانية، غيرُ الأولى في الأفق الأعلى. والآيةُ التالية تذكر المكان: ﴿عِندَ سِدۡرَةِ ٱلۡمُنتَهَىٰ﴾.\n\nوسأل مسروقٌ عائشةَ عن هذه الآية، فقالت إنّها أوّلُ هذه الأمّة سأل النبيَّ ﷺ عنها. فأخبرها أنّه جبريل: لم يره على صورته التي خُلق عليها إلا هاتين المرّتين (صحيح مسلم، كتاب الإيمان). ولابن عبّاس في المقطع رأيٌ آخر: رآه بقلبه مرّتين (صحيح مسلم، كتاب الإيمان؛ وانظر النجم ١١).",
+        plain: "A second sighting, beside the first one on the high horizon. The next verse says where: at the Lote Tree of the farthest boundary (53:14). Masruq asked A'ishah about this verse, and she said she was the first of this community to ask the Prophet ﷺ about it. He told her it was Jibril: he saw him in the form he was created in only these two times (Muslim, Book of Faith). Ibn Abbas held another view of the passage: he saw Him with his heart twice (Muslim, Book of Faith; see 53:11).",
+        plainAr: "رؤيةٌ ثانية، غيرُ الأولى في الأفق الأعلى. والآيةُ التالية تذكر المكان: عند السدرة في أقصى الحدّ (النجم ١٤). وسأل مسروقٌ عائشةَ عن هذه الآية، فقالت إنّها أوّلُ هذه الأمّة سأل النبيَّ ﷺ عنها. فأخبرها أنّه جبريل: لم يره على صورته التي خُلق عليها إلا هاتين المرّتين (صحيح مسلم، كتاب الإيمان). ولابن عبّاس في المقطع رأيٌ آخر: رآه بقلبه مرّتين (صحيح مسلم، كتاب الإيمان؛ وانظر النجم ١١).",
+        links: [
+          {
+            ref: "Surah An-Najm (53:12)",
+            ar: "أَفَتُمَٰرُونَهُۥ عَلَىٰ مَا يَرَىٰ",
+            en: "So will you dispute with him over what he saw?",
+            how: "The verse before: will you then dispute with him over what he sees?",
+            howAr: "والآيةُ التي قبلها: ﴿أَفَتُمَٰرُونَهُۥ عَلَىٰ مَا يَرَىٰ﴾."
+          },
+          {
+            ref: "Surah An-Najm (53:14)",
+            ar: "عِندَ سِدۡرَةِ ٱلۡمُنتَهَىٰ",
+            en: "At the Lote Tree of the Utmost Boundary -",
+            how: "Where: at the Lote Tree of the farthest boundary.",
+            howAr: "وأين: ﴿عِندَ سِدۡرَةِ ٱلۡمُنتَهَىٰ﴾."
+          },
+          {
+            ref: "Surah At-Takwir (81:23)",
+            ar: "وَلَقَدۡ رَءَاهُ بِٱلۡأُفُقِ ٱلۡمُبِينِ",
+            en: "And he has already seen Gabriel in the clear horizon.",
+            how: "The first sighting, in At-Takwir: he certainly saw him on the clear horizon.",
+            howAr: "والرؤيةُ الأولى في سورة التكوير: ﴿وَلَقَدۡ رَءَاهُ بِٱلۡأُفُقِ ٱلۡمُبِينِ﴾."
+          }
+        ],
+        ref: "Surah An-Najm (53:13), read with 53:11-14 and 81:23; Sahih Muslim, Book of Faith (Masruq, from A'ishah; and Ibn Abbas)",
+        refAr: "سورة النجم، الآية ١٣، مع الآيات ١١ إلى ١٤ وسورة التكوير ٢٣؛ صحيح مسلم، كتاب الإيمان، عن مسروق عن عائشة، وعن ابن عبّاس",
+        strength: "ikhtilaf"
       }
     ]
   },
@@ -24920,6 +25153,13 @@ const TADABBUR = {
             en: "And lower to them the wing of humility out of mercy and say, \"My Lord, have mercy upon them as they brought me up [when I was] small.\"",
             how: "This verse sets the floor — not even 'uff'; the next gives the posture and the prayer: lower to them the wing of humility, and say, my Lord, have mercy on them as they raised me.",
             howAr: "هذه الآيةُ تضع الحدَّ الأدنى — لا أفّ — والتي تليها تذكر الهيئةَ والدعاء: ﴿وَٱخۡفِضۡ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحۡمَةِ وَقُل رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرٗا﴾."
+          },
+          {
+            ref: "Surah Al-An'am (6:151)",
+            ar: "۞ قُلۡ تَعَالَوۡاْ أَتۡلُ مَا حَرَّمَ رَبُّكُمۡ عَلَيۡكُمۡۖ أَلَّا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗاۖ وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُم مِّنۡ إِمۡلَٰقٖ نَّحۡنُ نَرۡزُقُكُمۡ وَإِيَّاهُمۡۖ وَلَا تَقۡرَبُواْ ٱلۡفَوَٰحِشَ مَا ظَهَرَ مِنۡهَا وَمَا بَطَنَۖ وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۚ ذَٰلِكُمۡ وَصَّىٰكُم بِهِۦ لَعَلَّكُمۡ تَعۡقِلُونَ",
+            en: "Say, \"Come, I will recite what your Lord has prohibited to you. [He commands] that you not associate anything with Him, and to parents, good treatment, and do not kill your children out of poverty; We will provide for you and them. And do not approach immoralities - what is apparent of them and what is concealed. And do not kill the soul which Allah has forbidden [to be killed] except by [legal] right. This has He instructed you that you may use reason.\"",
+            how: "The same start in Al-An'am: associate nothing with Him, and be good to parents.",
+            howAr: "والبدايةُ نفسُها في سورة الأنعام: ﴿أَلَّا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗاۖ﴾."
           }
         ],
         plain: "In plain words: the line is not drawn at shouting. It is drawn at the small tired sound — and the words you use with them are supposed to be noble, not merely civil.",
@@ -25425,6 +25665,94 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Isra (17:72), read with 17:71 and 22:46",
         refAr: "سورة الإسراء، الآية ٧٢، مع الآية ٧١ وسورة الحج ٤٦",
+        strength: "quran"
+      },
+      {
+        n: 33,
+        ar: "وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۗ وَمَن قُتِلَ مَظۡلُومٗا فَقَدۡ جَعَلۡنَا لِوَلِيِّهِۦ سُلۡطَٰنٗا فَلَا يُسۡرِف فِّي ٱلۡقَتۡلِۖ إِنَّهُۥ كَانَ مَنصُورٗا",
+        why: "Do not kill the soul Allah has made sacred, except by right. Whoever is killed unjustly, We have given his heir authority; but let him not go to excess in killing, for he is helped.\n\nThe verse forbids the killing, then guards the victim's family and limits them in the same breath: the heir has a right, but may not take more than it. Ibn Kathir explains the excess as killing someone other than the killer, or mutilating him.\n\nAl-An'am gives the same command among its five (6:151), and Al-Ma'idah weighs one soul against all people (5:32).",
+        whyAr: "﴿وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۗ وَمَن قُتِلَ مَظۡلُومٗا فَقَدۡ جَعَلۡنَا لِوَلِيِّهِۦ سُلۡطَٰنٗا فَلَا يُسۡرِف فِّي ٱلۡقَتۡلِۖ إِنَّهُۥ كَانَ مَنصُورٗا﴾.\n\nتنهى الآيةُ عن القتل، ثم تحمي أهلَ المقتول وتحدّهم في الوقت نفسه: للوليّ حقّ، لكنّه لا يأخذ أكثرَ منه. ويفسّر ابنُ كثير الإسرافَ بقتل غير القاتل، أو التمثيل به.\n\nوسورةُ الأنعام تذكر الأمرَ نفسه بين أوامرها الخمسة (الأنعام ١٥١)، وسورةُ المائدة تزن نفسًا واحدةً بالناس كلّهم: ﴿مَن قَتَلَ نَفۡسَۢا بِغَيۡرِ نَفۡسٍ أَوۡ فَسَادٖ فِي ٱلۡأَرۡضِ فَكَأَنَّمَا قَتَلَ ٱلنَّاسَ جَمِيعٗا﴾.",
+        plain: "The verse forbids the killing, then guards the victim's family and limits them in the same breath: the heir has a right, but may not take more than it. Ibn Kathir explains the excess as killing someone other than the killer, or mutilating him. Al-An'am gives the same command among its five (6:151), and Al-Ma'idah weighs one soul against all people (5:32).",
+        plainAr: "تنهى الآيةُ عن القتل، ثم تحمي أهلَ المقتول وتحدّهم في الوقت نفسه: للوليّ حقّ، لكنّه لا يأخذ أكثرَ منه. ويفسّر ابنُ كثير الإسرافَ بقتل غير القاتل، أو التمثيل به. وسورةُ الأنعام تذكر الأمرَ نفسه بين أوامرها الخمسة (الأنعام ١٥١)، وسورةُ المائدة تزن نفسًا واحدةً بالناس كلّهم (المائدة ٣٢).",
+        links: [
+          {
+            ref: "Surah Al-An'am (6:151)",
+            ar: "۞ قُلۡ تَعَالَوۡاْ أَتۡلُ مَا حَرَّمَ رَبُّكُمۡ عَلَيۡكُمۡۖ أَلَّا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗاۖ وَلَا تَقۡتُلُوٓاْ أَوۡلَٰدَكُم مِّنۡ إِمۡلَٰقٖ نَّحۡنُ نَرۡزُقُكُمۡ وَإِيَّاهُمۡۖ وَلَا تَقۡرَبُواْ ٱلۡفَوَٰحِشَ مَا ظَهَرَ مِنۡهَا وَمَا بَطَنَۖ وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۚ ذَٰلِكُمۡ وَصَّىٰكُم بِهِۦ لَعَلَّكُمۡ تَعۡقِلُونَ",
+            en: "Say, \"Come, I will recite what your Lord has prohibited to you. [He commands] that you not associate anything with Him, and to parents, good treatment, and do not kill your children out of poverty; We will provide for you and them. And do not approach immoralities - what is apparent of them and what is concealed. And do not kill the soul which Allah has forbidden [to be killed] except by [legal] right. This has He instructed you that you may use reason.\"",
+            how: "The same command in Al-An'am: do not kill the soul Allah has made sacred, except by right.",
+            howAr: "والأمرُ نفسُه في سورة الأنعام: ﴿وَلَا تَقۡتُلُواْ ٱلنَّفۡسَ ٱلَّتِي حَرَّمَ ٱللَّهُ إِلَّا بِٱلۡحَقِّۚ﴾."
+          },
+          {
+            ref: "Surah Al-Ma'idah (5:32)",
+            ar: "مِنۡ أَجۡلِ ذَٰلِكَ كَتَبۡنَا عَلَىٰ بَنِيٓ إِسۡرَٰٓءِيلَ أَنَّهُۥ مَن قَتَلَ نَفۡسَۢا بِغَيۡرِ نَفۡسٍ أَوۡ فَسَادٖ فِي ٱلۡأَرۡضِ فَكَأَنَّمَا قَتَلَ ٱلنَّاسَ جَمِيعٗا وَمَنۡ أَحۡيَاهَا فَكَأَنَّمَآ أَحۡيَا ٱلنَّاسَ جَمِيعٗاۚ وَلَقَدۡ جَآءَتۡهُمۡ رُسُلُنَا بِٱلۡبَيِّنَٰتِ ثُمَّ إِنَّ كَثِيرٗا مِّنۡهُم بَعۡدَ ذَٰلِكَ فِي ٱلۡأَرۡضِ لَمُسۡرِفُونَ",
+            en: "Because of that, We decreed upon the Children of Israel that whoever kills a soul unless for a soul or for corruption [done] in the land - it is as if he had slain mankind entirely. And whoever saves one - it is as if he had saved mankind entirely. And our messengers had certainly come to them with clear proofs. Then indeed many of them, [even] after that, throughout the land, were transgressors.",
+            how: "One soul in Al-Ma'idah: whoever kills a soul, it is as if he has killed all people.",
+            howAr: "والنفسُ الواحدة في سورة المائدة: ﴿مَن قَتَلَ نَفۡسَۢا بِغَيۡرِ نَفۡسٍ أَوۡ فَسَادٖ فِي ٱلۡأَرۡضِ فَكَأَنَّمَا قَتَلَ ٱلنَّاسَ جَمِيعٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Isra (17:33), with Ibn Kathir's tafsir; read with 6:151 and 5:32",
+        refAr: "سورة الإسراء، الآية ٣٣، مع تفسير ابن كثير؛ ومع سورة الأنعام ١٥١ وسورة المائدة ٣٢",
+        strength: "tafsir"
+      },
+      {
+        n: 34,
+        ar: "وَلَا تَقۡرَبُواْ مَالَ ٱلۡيَتِيمِ إِلَّا بِٱلَّتِي هِيَ أَحۡسَنُ حَتَّىٰ يَبۡلُغَ أَشُدَّهُۥۚ وَأَوۡفُواْ بِٱلۡعَهۡدِۖ إِنَّ ٱلۡعَهۡدَ كَانَ مَسۡـُٔولٗا",
+        why: "Do not approach the orphan's wealth except in the best way, until he reaches maturity. And fulfil every pledge; the pledge will be asked about.\n\nIt does not only say 'do not take': it says do not come near, except in the way that is best for the orphan — until he grows up and can manage it himself.\n\nThen it widens to every pledge, and says each one will be asked about. Al-An'am gives the orphan's command in the same words (6:152), and the next verse goes on to fair measure (17:35).",
+        whyAr: "﴿وَلَا تَقۡرَبُواْ مَالَ ٱلۡيَتِيمِ إِلَّا بِٱلَّتِي هِيَ أَحۡسَنُ حَتَّىٰ يَبۡلُغَ أَشُدَّهُۥۚ وَأَوۡفُواْ بِٱلۡعَهۡدِۖ إِنَّ ٱلۡعَهۡدَ كَانَ مَسۡـُٔولٗا﴾.\n\nلا تقول: لا تأخذوا فقط، بل لا تقتربوا، إلا بالطريقة الأنفع لليتيم، حتى يكبر ويقدر على إدارة ماله بنفسه.\n\nثم تتّسع إلى كلّ عهد، وتقول إنّ كلَّ عهدٍ سيُسأل عنه. وسورةُ الأنعام تذكر أمرَ اليتيم بالكلمات نفسها (الأنعام ١٥٢)، والآيةُ التالية تنتقل إلى الكيل العادل (الإسراء ٣٥).",
+        plain: "It does not only say 'do not take': it says do not come near, except in the way that is best for the orphan — until he grows up and can manage it himself. Then it widens to every pledge, and says each one will be asked about. Al-An'am gives the orphan's command in the same words (6:152), and the next verse goes on to fair measure (17:35).",
+        plainAr: "لا تقول: لا تأخذوا فقط، بل لا تقتربوا، إلا بالطريقة الأنفع لليتيم، حتى يكبر ويقدر على إدارة ماله بنفسه. ثم تتّسع إلى كلّ عهد، وتقول إنّ كلَّ عهدٍ سيُسأل عنه. وسورةُ الأنعام تذكر أمرَ اليتيم بالكلمات نفسها (الأنعام ١٥٢)، والآيةُ التالية تنتقل إلى الكيل العادل (الإسراء ٣٥).",
+        links: [
+          {
+            ref: "Surah Al-An'am (6:152)",
+            ar: "وَلَا تَقۡرَبُواْ مَالَ ٱلۡيَتِيمِ إِلَّا بِٱلَّتِي هِيَ أَحۡسَنُ حَتَّىٰ يَبۡلُغَ أَشُدَّهُۥۚ وَأَوۡفُواْ ٱلۡكَيۡلَ وَٱلۡمِيزَانَ بِٱلۡقِسۡطِۖ لَا نُكَلِّفُ نَفۡسًا إِلَّا وُسۡعَهَاۖ وَإِذَا قُلۡتُمۡ فَٱعۡدِلُواْ وَلَوۡ كَانَ ذَا قُرۡبَىٰۖ وَبِعَهۡدِ ٱللَّهِ أَوۡفُواْۚ ذَٰلِكُمۡ وَصَّىٰكُم بِهِۦ لَعَلَّكُمۡ تَذَكَّرُونَ",
+            en: "And do not approach the orphan's property except in a way that is best until he reaches maturity. And give full measure and weight in justice. We do not charge any soul except [with that within] its capacity. And when you testify, be just, even if [it concerns] a near relative. And the covenant of Allah fulfill. This has He instructed you that you may remember.",
+            how: "The same words in Al-An'am: do not approach the orphan's wealth except in the best way, until he reaches maturity.",
+            howAr: "والكلماتُ نفسُها في سورة الأنعام: ﴿وَلَا تَقۡرَبُواْ مَالَ ٱلۡيَتِيمِ إِلَّا بِٱلَّتِي هِيَ أَحۡسَنُ حَتَّىٰ يَبۡلُغَ أَشُدَّهُۥۚ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:35)",
+            ar: "وَأَوۡفُواْ ٱلۡكَيۡلَ إِذَا كِلۡتُمۡ وَزِنُواْ بِٱلۡقِسۡطَاسِ ٱلۡمُسۡتَقِيمِۚ ذَٰلِكَ خَيۡرٞ وَأَحۡسَنُ تَأۡوِيلٗا",
+            en: "And give full measure when you measure, and weigh with an even balance. That is the best [way] and best in result.",
+            how: "The next verse: give full measure when you measure, and weigh with a straight balance.",
+            howAr: "والآيةُ التالية: ﴿وَأَوۡفُواْ ٱلۡكَيۡلَ إِذَا كِلۡتُمۡ وَزِنُواْ بِٱلۡقِسۡطَاسِ ٱلۡمُسۡتَقِيمِۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Isra (17:34), read with 6:152 and 17:35",
+        refAr: "سورة الإسراء، الآية ٣٤، مع سورة الأنعام ١٥٢ والآية ٣٥",
+        strength: "quran"
+      },
+      {
+        n: 35,
+        ar: "وَأَوۡفُواْ ٱلۡكَيۡلَ إِذَا كِلۡتُمۡ وَزِنُواْ بِٱلۡقِسۡطَاسِ ٱلۡمُسۡتَقِيمِۚ ذَٰلِكَ خَيۡرٞ وَأَحۡسَنُ تَأۡوِيلٗا",
+        why: "Give full measure when you measure, and weigh with a straight balance. That is better and best in outcome.\n\nAfter the orphan and the pledge (17:34) comes the market. Honest measure is counted among the great commands of the passage, beside the soul and the orphan.\n\nAl-Mutaffifin opens with woe to those who give short measure (83:1). And the verse ends with the same words that close the command to obey Allah and His Messenger: better and best in outcome (4:59).",
+        whyAr: "﴿وَأَوۡفُواْ ٱلۡكَيۡلَ إِذَا كِلۡتُمۡ وَزِنُواْ بِٱلۡقِسۡطَاسِ ٱلۡمُسۡتَقِيمِۚ ذَٰلِكَ خَيۡرٞ وَأَحۡسَنُ تَأۡوِيلٗا﴾.\n\nبعد اليتيم والعهد (الإسراء ٣٤) يأتي السوق. فالكيلُ الأمين معدودٌ بين أوامر المقطع الكبرى، بجانب النفس واليتيم.\n\nوسورةُ المطفّفين تبدأ بالويل لمن ينقص الكيل: ﴿وَيۡلٞ لِّلۡمُطَفِّفِينَ﴾. وتُختم الآيةُ بالكلمات التي تُختم بها آيةُ طاعة الله ورسوله في سورة النساء: ﴿ذَٰلِكَ خَيۡرٞ وَأَحۡسَنُ تَأۡوِيلًا﴾.",
+        plain: "After the orphan and the pledge (17:34) comes the market. Honest measure is counted among the great commands of the passage, beside the soul and the orphan. Al-Mutaffifin opens with woe to those who give short measure (83:1). And the verse ends with the same words that close the command to obey Allah and His Messenger: better and best in outcome (4:59).",
+        plainAr: "بعد اليتيم والعهد (الإسراء ٣٤) يأتي السوق. فالكيلُ الأمين معدودٌ بين أوامر المقطع الكبرى، بجانب النفس واليتيم. وسورةُ المطفّفين تبدأ بالويل لمن ينقص الكيل (المطففين ١). وتُختم الآيةُ بالكلمات التي تُختم بها آيةُ طاعة الله ورسوله (النساء ٥٩).",
+        links: [
+          {
+            ref: "Surah Al-Isra (17:34)",
+            ar: "وَلَا تَقۡرَبُواْ مَالَ ٱلۡيَتِيمِ إِلَّا بِٱلَّتِي هِيَ أَحۡسَنُ حَتَّىٰ يَبۡلُغَ أَشُدَّهُۥۚ وَأَوۡفُواْ بِٱلۡعَهۡدِۖ إِنَّ ٱلۡعَهۡدَ كَانَ مَسۡـُٔولٗا",
+            en: "And do not approach the property of an orphan, except in the way that is best, until he reaches maturity. And fulfill [every] commitment. Indeed, the commitment is ever [that about which one will be] questioned.",
+            how: "The verse before: do not approach the orphan's wealth, and fulfil every pledge.",
+            howAr: "والآيةُ التي قبلها: ﴿وَلَا تَقۡرَبُواْ مَالَ ٱلۡيَتِيمِ﴾، ﴿وَأَوۡفُواْ بِٱلۡعَهۡدِۖ إِنَّ ٱلۡعَهۡدَ كَانَ مَسۡـُٔولٗا﴾."
+          },
+          {
+            ref: "Surah Al-Mutaffifin (83:1)",
+            ar: "وَيۡلٞ لِّلۡمُطَفِّفِينَ",
+            en: "Woe to those who give less [than due],",
+            how: "Al-Mutaffifin opens: woe to those who give short measure.",
+            howAr: "وبدايةُ سورة المطفّفين: ﴿وَيۡلٞ لِّلۡمُطَفِّفِينَ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:59)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ أَطِيعُواْ ٱللَّهَ وَأَطِيعُواْ ٱلرَّسُولَ وَأُوْلِي ٱلۡأَمۡرِ مِنكُمۡۖ فَإِن تَنَٰزَعۡتُمۡ فِي شَيۡءٖ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمۡ تُؤۡمِنُونَ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ ذَٰلِكَ خَيۡرٞ وَأَحۡسَنُ تَأۡوِيلًا",
+            en: "O you who have believed, obey Allah and obey the Messenger and those in authority among you. And if you disagree over anything, refer it to Allah and the Messenger, if you should believe in Allah and the Last Day. That is the best [way] and best in result.",
+            how: "The same closing words in An-Nisa, after obeying Allah and the Messenger: that is better and best in outcome.",
+            howAr: "والخاتمةُ نفسُها في سورة النساء، بعد طاعة الله والرسول: ﴿ذَٰلِكَ خَيۡرٞ وَأَحۡسَنُ تَأۡوِيلًا﴾."
+          }
+        ],
+        ref: "Surah Al-Isra (17:35), read with 17:34, 83:1 and 4:59",
+        refAr: "سورة الإسراء، الآية ٣٥، مع الآية ٣٤ وسورة المطففين ١ وسورة النساء ٥٩",
         strength: "quran"
       }
     ]
@@ -26755,7 +27083,14 @@ const TADABBUR = {
           en: "“And establish weight in justice and do not make deficient the balance.”",
           how: "What the mutaffif is actually tampering with. Ar-Rahman names the balance in the same breath as the raising of the sky, and then commands: establish the weight with justice, and do not make the balance deficient. The same word for the scale in a shop and for the order the heavens were set on — so shaving a margin is a small tear in something very large.",
           howAr: "بِمَ يعبث المطفّفُ على التحقيق. فالرحمنُ تذكر الميزان في النفَس الذي ذُكر فيه رفعُ السماء، ثم تأمر: ﴿وَأَقِيمُواْ ٱلۡوَزۡنَ بِٱلۡقِسۡطِ وَلَا تُخۡسِرُواْ ٱلۡمِيزَانَ﴾. واللفظُ واحدٌ لكفّة الدكّان وللنظام الذي أُقيمت عليه السماوات — فاقتطاعُ الحافّة خرقٌ صغيرٌ في شيءٍ عظيم."
-        }
+        },
+          {
+            ref: "Surah Al-Isra (17:35)",
+            ar: "وَأَوۡفُواْ ٱلۡكَيۡلَ إِذَا كِلۡتُمۡ وَزِنُواْ بِٱلۡقِسۡطَاسِ ٱلۡمُسۡتَقِيمِۚ ذَٰلِكَ خَيۡرٞ وَأَحۡسَنُ تَأۡوِيلٗا",
+            en: "And give full measure when you measure, and weigh with an even balance. That is the best [way] and best in result.",
+            how: "The command in Al-Isra: give full measure when you measure, and weigh with a straight balance.",
+            howAr: "والأمرُ في سورة الإسراء: ﴿وَأَوۡفُواْ ٱلۡكَيۡلَ إِذَا كِلۡتُمۡ وَزِنُواْ بِٱلۡقِسۡطَاسِ ٱلۡمُسۡتَقِيمِۚ﴾."
+          }
         ],
         ref: "Surah Al-Mutaffifin (83:1-3)",
         strength: "quran"
