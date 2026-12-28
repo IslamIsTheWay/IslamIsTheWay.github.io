@@ -8629,6 +8629,12 @@ life_neighbours2.py in C:\Users\User\iitw-monday-sets. Found and fixed:
 `--set-counts` did not know the new home page's inline Arabic
 ('٩٧٤ آيةً في ٣٤ بابًا' in index.html) — paritycheck caught it; the claim
 is now in count_claims.
+Then Body and health 15→20 (25:47 with al-Bukhari 1975 — 'your body has a
+right over you'; 9:108; 4:43 with al-Bukhari 335; 16:66 with al-Bukhari
+4709 — the milk of the Night Journey, quoted from 'هداك للفطرة' so the «»
+holds no Quran words; 2:60) — home 985 verses in 34 areas. Script:
+life_health2.py. The builder caught 'ومن كان مريضا أو' (2:185) in a
+retelling of 4:43.
 
 ## The Monday fill task (scheduled 4 December 2026)
 
