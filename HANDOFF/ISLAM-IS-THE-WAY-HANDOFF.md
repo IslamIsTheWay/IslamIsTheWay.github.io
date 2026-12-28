@@ -8509,6 +8509,12 @@ the home count 578 → 666, runs counted in full):**
     Musa, the gardens of silver and gold). Return links added in 5:116 and
     79:40). Home 1042. The banned-word grep runs byte-wise here, so
     'إذا' shows as a hit for إذ — read the hit; only إذ itself is banned.
+59. 2:232, 18:107, 20:72, 21:71, 33:6, 41:37, 67:24, 72:8 (all already
+    pointed at; Monday fill 28 December 2026, evening; al-Bukhari 4529
+    (Ma'qil ibn Yasar's sister), 2790 (ask for al-Firdaws), 2399 (closer
+    to the believers than themselves), 1041 (the eclipse, Abu Mas'ud); Ibn
+    Kathir on the blessed land of 21:71 as ash-Sham. Return link added in
+    6:76). Home 1050.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
