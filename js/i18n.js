@@ -282,6 +282,7 @@ const AR = {
      title and aria-label attributes as it does placeholders. */
   "Listen": "استمع",
   "Speak instead of typing": "تحدث بدل الكتابة",
+  "Search by voice": "ابحث بصوتك",
   "Toward a complete Quran": "نحو ختمة كاملة",
   "Smaller Mushaf line": "تصغير خطّ المصحف",
   "Larger Mushaf line": "تكبير خطّ المصحف",

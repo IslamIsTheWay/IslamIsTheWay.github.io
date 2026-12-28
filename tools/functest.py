@@ -1780,6 +1780,70 @@ def life_guide_sections_and_arabic(ctx):
     return pg
 
 
+@scenario
+def search_by_voice(ctx):
+    """The 🎤 in the search boxes (js/nav.js, VOICE_BOXES). A fake recogniser
+    stands in for the voice: it 'hears' window.__voiceSays. Saying a word
+    must write it into the box AND search, in every box that has a 🎤; a
+    browser with no recogniser must get no 🎤 at all."""
+    ctx.add_init_script("""
+      window.__voiceSays = 'patience';
+      window.SpeechRecognition = function () {};
+      window.SpeechRecognition.prototype.start = function () {
+        var me = this; window.__voiceLang = me.lang;
+        setTimeout(function () {
+          if (me.onstart) me.onstart();
+          var r = [{ transcript: window.__voiceSays }]; r.isFinal = true;
+          if (me.onresult) me.onresult({ resultIndex: 0, results: [r] });
+          if (me.onend) me.onend();
+        }, 60);
+      };
+      window.SpeechRecognition.prototype.abort = function () { if (this.onend) this.onend(); };
+      window.SpeechRecognition.prototype.stop = function () {};
+    """)
+    pg = open_page(ctx, "index.html")
+    check(pg.evaluate("!!document.querySelector('#askBox .voice-btn')"), "the home ask box has no 🎤")
+    with pg.expect_navigation(timeout=15000):
+        pg.click("#askBox .voice-btn")
+    pg.wait_for_load_state("networkidle")
+    check("q=patience" in pg.url, "saying 'patience' in the home box did not search for it: " + pg.url)
+    pg.close()
+
+    pg = open_page(ctx, "search.html", lang="ar", extra="window.__voiceSays='يوسف';")
+    pg.evaluate("window.__voiceSays = 'يوسف'")
+    pg.click("#searchForm .voice-btn")
+    pg.wait_for_timeout(1500)
+    check(pg.input_value("#searchInput") == "يوسف", "the search page box did not receive the spoken word")
+    check("يوسف" in pg.inner_text("#searchResults"), "saying يوسف on the search page found nothing about Yusuf")
+    check(pg.evaluate("window.__voiceLang").startswith("ar"), "the Arabic page listened in " + str(pg.evaluate("window.__voiceLang")))
+    pg.click("#siteSearchBtn")
+    pg.wait_for_timeout(250)
+    check(pg.evaluate("!!document.querySelector('#siteSearchOverlay .voice-btn')"), "the header search has no 🎤")
+    pg.close()
+
+    pg = open_page(ctx, "hadith.html")
+    pg.evaluate("window.__voiceSays = 'intentions'")
+    pg.click(".hadith-search-box .voice-btn")
+    pg.wait_for_timeout(1500)
+    check(pg.input_value("#hadithSearch") == "intentions", "the hadith box did not receive the spoken word")
+    check("intention" in pg.inner_text("body").lower(), "saying 'intentions' on the hadith page found nothing")
+    pg.close()
+
+    pg = open_page(ctx, "quran.html")
+    pg.evaluate("window.__voiceSays = 'orphan'")
+    pg.click(".qsearch-row .voice-btn")
+    pg.wait_for_timeout(2500)
+    check(len(pg.inner_text("#qWordResults")) > 40, "saying 'orphan' in the Quran word search found nothing")
+    pg.close()
+
+    pg = ctx.new_page()
+    pg.add_init_script("delete window.SpeechRecognition; window.webkitSpeechRecognition = undefined;")
+    pg.goto(BASE + "index.html", wait_until="networkidle", timeout=60000)
+    pg.wait_for_timeout(500)
+    check(pg.evaluate("document.querySelectorAll('.voice-btn').length") == 0, "a browser with no recogniser was shown a 🎤")
+    return pg
+
+
 def main():
     want = [a for a in sys.argv[1:] if not a.startswith("--")]
     passed, failed = [], []

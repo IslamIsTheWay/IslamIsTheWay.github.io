@@ -9198,3 +9198,39 @@ html.lang-ar .door-desc, html.lang-ar .door-links a { font-family: 'Amiri', seri
 .faq-item > summary::after { content: "+"; flex: 0 0 auto; color: var(--green); font-size: 1.4rem; line-height: 1; }
 .faq-item[open] > summary::after { content: "−"; }
 .faq-item > p { margin: 0 0 16px; color: var(--text); line-height: 1.75; }
+
+/* ===== VOICE SEARCH 🎤 in the search boxes (js/nav.js, 28 Dec 2026) =====
+   The same round 44px button as .mic-btn, but a flex item in the box's row
+   (before its Search button), or drawn inside the box (.voice-inset) where
+   the box has no row. `.search-box button` paints every button in that box
+   as a wide green pill, hence the two-class rules. */
+.voice-btn {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--green-light);
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.voice-btn:hover { background: var(--green-fill); }
+.voice-btn.listening {
+  background: #c0392b;
+  border-color: #c0392b;
+  animation: micPulse 1.2s ease-in-out infinite;
+}
+.search-box .voice-btn { padding: 0; border-radius: 50%; background: var(--green-light); color: inherit; }
+.search-box .voice-btn:hover { background: var(--green-fill); }
+.search-box .voice-btn.listening { background: #c0392b; }
+.voice-host input { padding-inline-end: 58px !important; }
+.voice-btn.voice-inset { position: absolute; top: 50%; transform: translateY(-50%); inset-inline-end: 6px; }
+.voice-status { font-size: .9rem; color: var(--text-muted); text-align: center; margin: 4px 0 2px; }
+.voice-status:empty { display: none; }
+.hero .voice-status { color: #fff; text-shadow: 0 1px 3px rgba(0, 0, 0, .65); }

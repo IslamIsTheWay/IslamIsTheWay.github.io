@@ -192,3 +192,162 @@
     if (window.applyI18n) window.applyI18n();
   });
 })();
+
+/* ============================================================
+   VOICE SEARCH — a 🎤 in the search boxes (28 Dec 2026)
+   ============================================================
+   The owner: voice search is one of the two things that matter most. Say a
+   word or a question; it is written into the box and searched at once, the
+   way a phone's own voice search behaves. ONE phrase, then it stops — the
+   long click-to-stop dictation is for writing a message or a situation
+   (guidance.html, the feedback form), not for a search.
+
+   It listens in the language of the page; on the Arabic page it uses the
+   phone's own Arabic (ar-EG on an Egyptian phone), else ar-SA like the other
+   microphones on the site. Where the browser has no speech recognition the
+   🎤 is not drawn at all: no promise we cannot keep. Where it has one but
+   refuses (a blocked microphone, an iPhone with Siri off) it says so in one
+   line and points to the keyboard's own microphone, which always works.
+
+   Which boxes: VOICE_BOXES below, each with what "search" means there.
+   functest: search_by_voice (a fake recogniser stands in for the voice). */
+(function () {
+  "use strict";
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+  function pageIsAr() { return document.documentElement.classList.contains("lang-ar"); }
+  function speechLang() {
+    if (!pageIsAr()) return "en-US";
+    var nl = String(navigator.language || "");
+    return /^ar-/i.test(nl) ? nl : "ar-SA";
+  }
+  function say(el, en, ar) {
+    el.textContent = "";
+    if (!en) return;
+    var a = document.createElement("span"); a.className = "en-only"; a.textContent = en;
+    var b = document.createElement("span"); b.className = "ar-only"; b.dir = "rtl"; b.textContent = ar;
+    el.appendChild(a); el.appendChild(b);
+  }
+  function clean(t) {
+    t = String(t || "").trim().replace(/[.\u06D4\u061F?!]+$/, "");
+    return (typeof iitwCleanDictation === "function") ? iitwCleanDictation(t) : t;
+  }
+
+  /* input: the box. done(q): what searching means in that box. opts.inset:
+     draw the 🎤 inside the box (for a box with no button row). */
+  function attach(input, done, opts) {
+    if (!SR || !input || input.getAttribute("data-voice-on")) return null;
+    input.setAttribute("data-voice-on", "1");
+    opts = opts || {};
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "voice-btn" + (opts.inset ? " voice-inset" : "");
+    btn.textContent = "🎤";
+    btn.setAttribute("title", "Search by voice");
+    btn.setAttribute("aria-label", "Search by voice");
+    var status = document.createElement("div");
+    status.className = "voice-status";
+    status.setAttribute("aria-live", "polite");
+
+    if (opts.inset) {
+      input.parentNode.classList.add("voice-host");
+      input.parentNode.appendChild(btn);
+      input.parentNode.parentNode.insertBefore(status, input.parentNode.nextSibling);
+    } else {
+      var row = input.parentNode;
+      var go = opts.before || input.nextSibling;
+      row.insertBefore(btn, go);
+      row.parentNode.insertBefore(status, row.nextSibling);
+    }
+
+    var rec = null, on = false;
+    btn.addEventListener("click", function () {
+      if (on && rec) { rec.abort(); return; }
+      var heard = "";
+      try { rec = new SR(); } catch (e) { rec = null; }
+      if (!rec) {
+        say(status, "Voice search does not work in this browser. Use your keyboard's 🎤.",
+            "البحث بالصوت لا يعمل في هذا المتصفح. استعمل 🎤 لوحة المفاتيح.");
+        return;
+      }
+      rec.lang = speechLang();
+      rec.interimResults = true;
+      rec.continuous = false;
+      rec.maxAlternatives = 1;
+      rec.onstart = function () {
+        on = true;
+        btn.classList.add("listening");
+        say(status, "● Listening… say a word or a question", "● أستمع… قل كلمة أو سؤالًا");
+      };
+      rec.onresult = function (e) {
+        var fin = "", mid = "";
+        for (var i = 0; i < e.results.length; i++) {
+          if (e.results[i].isFinal) fin += e.results[i][0].transcript;
+          else mid += e.results[i][0].transcript;
+        }
+        heard = clean(fin);
+        input.value = clean(fin || mid);
+      };
+      rec.onerror = function (e) {
+        if (e.error === "aborted") return;
+        if (e.error === "no-speech") {
+          say(status, "I heard nothing. Tap 🎤 and speak.", "لم أسمع شيئًا. اضغط 🎤 وتكلّم.");
+        } else if (e.error === "not-allowed" || e.error === "service-not-allowed") {
+          say(status, "The microphone is blocked here. Allow it, or use your keyboard's 🎤.",
+              "الميكروفون ممنوع هنا. اسمح به، أو استعمل 🎤 لوحة المفاتيح.");
+        } else {
+          say(status, "Voice search stopped. Tap 🎤 to try again.", "توقّف البحث بالصوت. اضغط 🎤 وجرّب مرة أخرى.");
+        }
+        status.setAttribute("data-err", "1");
+      };
+      rec.onend = function () {
+        on = false;
+        btn.classList.remove("listening");
+        if (heard) {
+          input.value = heard;
+          say(status, "", "");
+          done(heard);
+        } else if (!status.getAttribute("data-err")) {
+          say(status, "", "");
+        }
+        status.removeAttribute("data-err");
+      };
+      try { rec.start(); } catch (e) {
+        say(status, "Voice search stopped. Tap 🎤 to try again.", "توقّف البحث بالصوت. اضغط 🎤 وجرّب مرة أخرى.");
+      }
+    });
+    if (window.applyI18n) window.applyI18n();
+    return btn;
+  }
+
+  function submitForm(input) {
+    var f = input.form;
+    if (!f) return;
+    if (f.requestSubmit) f.requestSubmit();
+    else if (f.dispatchEvent(new Event("submit", { cancelable: true }))) f.submit();
+  }
+
+  /* The search boxes, and what searching means in each. */
+  var VOICE_BOXES = [
+    ["askInput", function (q, i) { submitForm(i); }],
+    ["siteSearchInput", function () { var g = document.getElementById("siteSearchGo"); if (g) g.click(); },
+      { before: "siteSearchGo" }],
+    ["searchInput", function () { var b = document.getElementById("searchBtn"); if (b) b.click(); },
+      { before: "searchBtn" }],
+    ["hadithSearch", function (q, i) { i.dispatchEvent(new Event("input", { bubbles: true })); }, { inset: true }],
+    ["qWordSearch", function () { if (typeof iitwQuranWordSearch === "function") iitwQuranWordSearch(); }]
+  ];
+
+  function wire() {
+    VOICE_BOXES.forEach(function (v) {
+      var input = document.getElementById(v[0]);
+      if (!input) return;
+      var o = v[2] || {};
+      var opts = { inset: !!o.inset, before: o.before ? document.getElementById(o.before) : null };
+      attach(input, function (q) { v[1](q, input); }, opts);
+    });
+  }
+  window.iitwVoiceAttach = attach;
+  /* After the header's own builder (it makes siteSearchInput on the same event). */
+  document.addEventListener("DOMContentLoaded", function () { setTimeout(wire, 0); });
+})();
