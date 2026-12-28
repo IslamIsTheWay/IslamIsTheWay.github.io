@@ -8530,6 +8530,13 @@ the home count 578 → 666, runs counted in full):**
     59:24, 2:22, 3:185, 95:4, 94:5, 94:7). Home 1066. Since the ar/ twins
     exist, also run functest arabic_pages_have_their_own_address and
     leakaudit one ar/verse page.
+62. 21:18, 28:88, 55:27, 53:18, 33:5, 29:58, 20:75, 17:71 (all already
+    pointed at; Monday fill 28 December 2026, evening; al-Bukhari 4858 (Ibn
+    Mas'ud: the green spread on the horizon), 4782. 17:71 is ikhtilaf: Ibn
+    Kathir gives 'their imam' as their prophet (Mujahid, Qatadah) or their
+    book of deeds (Ibn Abbas), and prefers the book. Return link added in
+    69:19). Home 1074. Pushed after a second rejection (the owner's new
+    Life section landed); reset and re-run, as step 13 says.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

@@ -4772,6 +4772,33 @@ const TADABBUR = {
         ref: "Surah Ta-Ha (20:73), read with 20:72 and 20:74-75",
         refAr: "سورة طه، الآية ٧٣، مع الآية ٧٢ والآيتين ٧٤ و٧٥",
         strength: "quran"
+      },
+      {
+        n: 75,
+        ar: "وَمَن يَأۡتِهِۦ مُؤۡمِنٗا قَدۡ عَمِلَ ٱلصَّٰلِحَٰتِ فَأُوْلَٰٓئِكَ لَهُمُ ٱلدَّرَجَٰتُ ٱلۡعُلَىٰ",
+        why: "And whoever comes to Him a believer who has done good deeds — for them are the highest ranks.\n\nThese are among the last words of the magicians to Pharaoh, after they believed (20:73). The verse before gave the other end: whoever comes to his Lord a criminal, his is Hell, where he neither dies nor lives (20:74).\n\nThe next verse describes those ranks: gardens of permanence with rivers flowing beneath, to remain in forever — and that is the reward of whoever purifies himself (20:76).",
+        whyAr: "﴿وَمَن يَأۡتِهِۦ مُؤۡمِنٗا قَدۡ عَمِلَ ٱلصَّٰلِحَٰتِ فَأُوْلَٰٓئِكَ لَهُمُ ٱلدَّرَجَٰتُ ٱلۡعُلَىٰ﴾.\n\nوهذه من آخر كلمات السحرة لفرعون بعد أن آمنوا. والآيةُ التي قبلها ذكرت النهايةَ الأخرى: ﴿إِنَّهُۥ مَن يَأۡتِ رَبَّهُۥ مُجۡرِمٗا فَإِنَّ لَهُۥ جَهَنَّمَ لَا يَمُوتُ فِيهَا وَلَا يَحۡيَىٰ﴾.\n\nوالآيةُ التالية تصف تلك الدرجات: جنّاتُ إقامةٍ دائمة، أنهارُها جارية، يُقيمون فيها أبدًا، و﴿وَذَٰلِكَ جَزَآءُ مَن تَزَكَّىٰ﴾.",
+        plain: "These are among the last words of the magicians to Pharaoh, after they believed (20:73). The verse before gave the other end: whoever comes to his Lord a criminal, his is Hell, where he neither dies nor lives (20:74). The next verse describes those ranks: gardens of permanence with rivers flowing beneath, forever — and that is the reward of whoever purifies himself (20:76).",
+        plainAr: "هذه من آخر كلمات السحرة لفرعون بعد أن آمنوا (طه ٧٣). والآيةُ التي قبلها ذكرت النهايةَ الأخرى (طه ٧٤): من جاء ربَّه مجرمًا فله جهنّم، فلا موتٌ يريحه ولا حياةٌ تطيب له. والآيةُ التالية تصف تلك الدرجات (طه ٧٦): جنّاتُ إقامةٍ دائمة، أنهارُها جارية، وهي جزاءُ من طهّر نفسه.",
+        links: [
+          {
+            ref: "Surah Ta-Ha (20:73)",
+            ar: "إِنَّآ ءَامَنَّا بِرَبِّنَا لِيَغۡفِرَ لَنَا خَطَٰيَٰنَا وَمَآ أَكۡرَهۡتَنَا عَلَيۡهِ مِنَ ٱلسِّحۡرِۗ وَٱللَّهُ خَيۡرٞ وَأَبۡقَىٰٓ",
+            en: "Indeed, we have believed in our Lord that He may forgive us our sins and what you compelled us [to do] of magic. And Allah is better and more enduring.\"",
+            how: "Two verses before: we have believed in our Lord, so that He may forgive us our sins; Allah is better and more lasting.",
+            howAr: "وقبلها بآيتين: ﴿إِنَّآ ءَامَنَّا بِرَبِّنَا لِيَغۡفِرَ لَنَا خَطَٰيَٰنَا﴾، ﴿وَٱللَّهُ خَيۡرٞ وَأَبۡقَىٰٓ﴾."
+          },
+          {
+            ref: "Surah Ta-Ha (20:76)",
+            ar: "جَنَّٰتُ عَدۡنٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَاۚ وَذَٰلِكَ جَزَآءُ مَن تَزَكَّىٰ",
+            en: "Gardens of perpetual residence beneath which rivers flow, wherein they abide eternally. And that is the reward of one who purifies himself.",
+            how: "The next verse: gardens of permanence with rivers flowing beneath; that is the reward of whoever purifies himself.",
+            howAr: "والآيةُ التالية: ﴿جَنَّٰتُ عَدۡنٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ﴾، ﴿وَذَٰلِكَ جَزَآءُ مَن تَزَكَّىٰ﴾."
+          }
+        ],
+        ref: "Surah Ta-Ha (20:75), read with 20:73, 20:74 and 20:76",
+        refAr: "سورة طه، الآية ٧٥، مع الآيات ٧٣ و٧٤ و٧٦",
+        strength: "quran"
       }
     ]
   },
@@ -5328,6 +5355,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Anbiya (21:71), with Ibn Kathir's tafsir; read with 21:69, 29:26 and 17:1",
         refAr: "سورة الأنبياء، الآية ٧١، مع تفسير ابن كثير؛ ومع الآية ٦٩ وسورة العنكبوت ٢٦ والإسراء ١",
+        strength: "quran"
+      },
+      {
+        n: 18,
+        ar: "بَلۡ نَقۡذِفُ بِٱلۡحَقِّ عَلَى ٱلۡبَٰطِلِ فَيَدۡمَغُهُۥ فَإِذَا هُوَ زَاهِقٞۚ وَلَكُمُ ٱلۡوَيۡلُ مِمَّا تَصِفُونَ",
+        why: "No — We hurl the truth against falsehood, and it crushes it, and at once it is gone. And woe to you for what you describe.\n\nThe verse before says creation was not made as play (21:16): there is a purpose, and the truth is part of it. Falsehood can look strong for a time, but when the truth is thrown against it, it does not merely lose — it is gone.\n\nAl-Isra gives the same law in the words the Prophet ﷺ recited as he struck the idols around the Ka'bah: the truth has come and falsehood has vanished (17:81).",
+        whyAr: "﴿بَلۡ نَقۡذِفُ بِٱلۡحَقِّ عَلَى ٱلۡبَٰطِلِ فَيَدۡمَغُهُۥ فَإِذَا هُوَ زَاهِقٞۚ وَلَكُمُ ٱلۡوَيۡلُ مِمَّا تَصِفُونَ﴾.\n\nوالآياتُ التي قبلها تقول إنّ الخلقَ لم يُخلق عبثًا: هناك غاية، والحقُّ جزءٌ منها. والباطلُ قد يبدو قويًّا حينًا، لكن حين يُرمى عليه الحقّ لا يُهزم فقط، بل يزول.\n\nوسورةُ الإسراء تذكر السنّةَ نفسها بالكلمات التي قرأها النبيُّ ﷺ وهو يضرب الأصنامَ حول الكعبة: ﴿جَآءَ ٱلۡحَقُّ وَزَهَقَ ٱلۡبَٰطِلُۚ إِنَّ ٱلۡبَٰطِلَ كَانَ زَهُوقٗا﴾.",
+        plain: "The verse before says creation was not made as play (21:16): there is a purpose, and the truth is part of it. Falsehood can look strong for a time, but when the truth is thrown against it, it does not merely lose — it is gone. Al-Isra gives the same law in the words the Prophet ﷺ recited as he struck the idols around the Ka'bah: the truth has come and falsehood has vanished (17:81).",
+        plainAr: "الآياتُ التي قبلها تقول إنّ الخلقَ لم يُخلق عبثًا (الأنبياء ١٦): هناك غاية، والحقُّ جزءٌ منها. والباطلُ قد يبدو قويًّا حينًا، لكن حين يُرمى عليه الحقّ لا يُهزم فقط، بل يزول. وسورةُ الإسراء تذكر السنّةَ نفسها بالكلمات التي قرأها النبيُّ ﷺ وهو يضرب الأصنامَ حول الكعبة (الإسراء ٨١): جاء الحقّ وذهب الباطل.",
+        links: [
+          {
+            ref: "Surah Al-Isra (17:81)",
+            ar: "وَقُلۡ جَآءَ ٱلۡحَقُّ وَزَهَقَ ٱلۡبَٰطِلُۚ إِنَّ ٱلۡبَٰطِلَ كَانَ زَهُوقٗا",
+            en: "And say, \"Truth has come, and falsehood has departed. Indeed is falsehood, [by nature], ever bound to depart.\"",
+            how: "The same law in Al-Isra: the truth has come and falsehood has vanished; falsehood is bound to vanish.",
+            howAr: "والسنّةُ نفسُها في سورة الإسراء: ﴿جَآءَ ٱلۡحَقُّ وَزَهَقَ ٱلۡبَٰطِلُۚ إِنَّ ٱلۡبَٰطِلَ كَانَ زَهُوقٗا﴾."
+          },
+          {
+            ref: "Surah Al-Anbiya (21:16)",
+            ar: "وَمَا خَلَقۡنَا ٱلسَّمَآءَ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَا لَٰعِبِينَ",
+            en: "And We did not create the heaven and earth and that between them in play.",
+            how: "Two verses before: We did not create the heaven and the earth and what is between them in play.",
+            howAr: "وقبلها بآيتين: ﴿وَمَا خَلَقۡنَا ٱلسَّمَآءَ وَٱلۡأَرۡضَ وَمَا بَيۡنَهُمَا لَٰعِبِينَ﴾."
+          }
+        ],
+        ref: "Surah Al-Anbiya (21:18), read with 21:16 and 17:81",
+        refAr: "سورة الأنبياء، الآية ١٨، مع الآية ١٦ وسورة الإسراء ٨١",
         strength: "quran"
       }
     ]
@@ -7304,6 +7358,33 @@ const TADABBUR = {
         ref: "Surah Al-Qasas (28:18), read with 28:15-17",
         refAr: "سورة القصص، الآية ١٨، مع الآيات ١٥–١٧",
         strength: "quran"
+      },
+      {
+        n: 88,
+        ar: "وَلَا تَدۡعُ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَۘ لَآ إِلَٰهَ إِلَّا هُوَۚ كُلُّ شَيۡءٍ هَالِكٌ إِلَّا وَجۡهَهُۥۚ لَهُ ٱلۡحُكۡمُ وَإِلَيۡهِ تُرۡجَعُونَ",
+        why: "Do not call on any other god with Allah; there is no god but Him. Everything will perish except His Face. His is the judgement, and to Him you will be returned.\n\nThe last verse of Al-Qasas gathers its message: Pharaoh's power and Qarun's treasure, both told in this surah, are gone. Only Allah remains, so only He is to be called on.\n\nAr-Rahman says it in two verses: everyone on it will pass away, and the Face of your Lord remains, full of majesty and honour (55:26-27). His is the judgement — no one else's — and the return is to Him.",
+        whyAr: "﴿وَلَا تَدۡعُ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَۘ لَآ إِلَٰهَ إِلَّا هُوَۚ كُلُّ شَيۡءٍ هَالِكٌ إِلَّا وَجۡهَهُۥۚ لَهُ ٱلۡحُكۡمُ وَإِلَيۡهِ تُرۡجَعُونَ﴾.\n\nآخرُ آيةٍ في سورة القصص تجمع رسالتَها: سلطانُ فرعون وكنوزُ قارون، وكلاهما مذكورٌ في هذه السورة، قد ذهبا. ولا يبقى إلا الله، فلا يُدعى غيرُه.\n\nوسورةُ الرحمن تقولها في آيتين: ﴿كُلُّ مَنۡ عَلَيۡهَا فَانٖ﴾ ﴿وَيَبۡقَىٰ وَجۡهُ رَبِّكَ ذُو ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ﴾. والحكمُ له وحده، والرجوعُ إليه.",
+        plain: "The last verse of Al-Qasas gathers its message: Pharaoh's power and Qarun's treasure, both told in this surah, are gone. Only Allah remains, so only He is to be called on. Ar-Rahman says it in two verses: everyone on it will pass away, and the Face of your Lord remains, full of majesty and honour (55:26-27). His is the judgement — no one else's — and the return is to Him.",
+        plainAr: "آخرُ آيةٍ في سورة القصص تجمع رسالتَها: سلطانُ فرعون وكنوزُ قارون، وكلاهما مذكورٌ في هذه السورة، قد ذهبا. ولا يبقى إلا الله، فلا يُدعى غيرُه. وسورةُ الرحمن تقولها في آيتين (الرحمن ٢٦-٢٧): كلُّ من على الأرض يفنى، ويبقى وجهُ الربّ العظيم. والحكمُ له وحده، والرجوعُ إليه.",
+        links: [
+          {
+            ref: "Surah Ar-Rahman (55:26)",
+            ar: "كُلُّ مَنۡ عَلَيۡهَا فَانٖ",
+            en: "Everyone upon the earth will perish,",
+            how: "Ar-Rahman: everyone on it will pass away.",
+            howAr: "وسورةُ الرحمن: ﴿كُلُّ مَنۡ عَلَيۡهَا فَانٖ﴾."
+          },
+          {
+            ref: "Surah Ar-Rahman (55:27)",
+            ar: "وَيَبۡقَىٰ وَجۡهُ رَبِّكَ ذُو ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ",
+            en: "And there will remain the Face of your Lord, Owner of Majesty and Honor.",
+            how: "And what remains: the Face of your Lord, full of majesty and honour.",
+            howAr: "وما يبقى: ﴿وَيَبۡقَىٰ وَجۡهُ رَبِّكَ ذُو ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ﴾."
+          }
+        ],
+        ref: "Surah Al-Qasas (28:88), read with 55:26-27",
+        refAr: "سورة القصص، الآية ٨٨، مع سورة الرحمن ٢٦ و٢٧",
+        strength: "quran"
       }
     ]
   },
@@ -7468,6 +7549,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-'Ankabut (29:57), read with 29:56, 29:58 and 3:185",
         refAr: "سورة العنكبوت، الآية ٥٧، مع الآيتين ٥٦ و٥٨ وسورة آل عمران ١٨٥",
+        strength: "quran"
+      },
+      {
+        n: 58,
+        ar: "وَٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ لَنُبَوِّئَنَّهُم مِّنَ ٱلۡجَنَّةِ غُرَفٗا تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَاۚ نِعۡمَ أَجۡرُ ٱلۡعَٰمِلِينَ",
+        why: "Those who believe and do good deeds — We will settle them in high rooms of Paradise with rivers flowing beneath, to remain in them forever. How excellent is the reward of those who work.\n\nIt follows 'every soul will taste death; then to Us you will be returned' (29:57). For believers who had to leave their homes for their faith (29:56), the answer is a home that will never be lost.\n\nAnd the next verse names them by two qualities: those who were patient, and who rely on their Lord (29:59). The reward is called a wage for workers — earned by deeds, given by grace.",
+        whyAr: "﴿وَٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ لَنُبَوِّئَنَّهُم مِّنَ ٱلۡجَنَّةِ غُرَفٗا تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَاۚ نِعۡمَ أَجۡرُ ٱلۡعَٰمِلِينَ﴾.\n\nوتأتي بعد قوله ﴿كُلُّ نَفۡسٖ ذَآئِقَةُ ٱلۡمَوۡتِۖ ثُمَّ إِلَيۡنَا تُرۡجَعُونَ﴾. فالمؤمنون الذين اضطُرّوا إلى ترك ديارهم من أجل دينهم يُجابون ببيتٍ لا يُفقَد أبدًا.\n\nوالآيةُ التالية تسمّيهم بصفتين: ﴿ٱلَّذِينَ صَبَرُواْ وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ﴾. والجزاءُ يُسمّى أجرًا للعاملين: يُكسب بالعمل، ويُعطى بالفضل.",
+        plain: "It follows 'every soul will taste death; then to Us you will be returned' (29:57). For believers who had to leave their homes for their faith (29:56), the answer is a home that will never be lost. The next verse names them by two qualities: those who were patient, and who rely on their Lord (29:59). The reward is called a wage for workers — earned by deeds, given by grace.",
+        plainAr: "تأتي بعد ذكر الموت الذي تذوقه كلُّ نفس، ثم الرجوع إلى الله (العنكبوت ٥٧). فالمؤمنون الذين اضطُرّوا إلى ترك ديارهم من أجل دينهم (العنكبوت ٥٦) يُجابون ببيتٍ لا يُفقَد أبدًا. والآيةُ التالية تسمّيهم بصفتين: صبروا، وعلى ربّهم يعتمدون (العنكبوت ٥٩). والجزاءُ يُسمّى أجرًا للعاملين: يُكسب بالعمل، ويُعطى بالفضل.",
+        links: [
+          {
+            ref: "Surah Al-Ankabut (29:57)",
+            ar: "كُلُّ نَفۡسٖ ذَآئِقَةُ ٱلۡمَوۡتِۖ ثُمَّ إِلَيۡنَا تُرۡجَعُونَ",
+            en: "Every soul will taste death. Then to Us will you be returned.",
+            how: "The verse before: every soul will taste death; then to Us you will be returned.",
+            howAr: "والآيةُ التي قبلها: ﴿كُلُّ نَفۡسٖ ذَآئِقَةُ ٱلۡمَوۡتِۖ ثُمَّ إِلَيۡنَا تُرۡجَعُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Ankabut (29:59)",
+            ar: "ٱلَّذِينَ صَبَرُواْ وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ",
+            en: "Who have been patient and upon their Lord rely.",
+            how: "The next verse: those who were patient, and rely on their Lord.",
+            howAr: "والآيةُ التالية: ﴿ٱلَّذِينَ صَبَرُواْ وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-'Ankabut (29:58), read with 29:56, 29:57 and 29:59",
+        refAr: "سورة العنكبوت، الآية ٥٨، مع الآيات ٥٦ و٥٧ و٥٩",
         strength: "quran"
       }
     ]
@@ -14046,6 +14154,33 @@ const TADABBUR = {
         ],
         ref: "Surah An-Najm (53:32)",
         strength: "quran"
+      },
+      {
+        n: 18,
+        ar: "لَقَدۡ رَأَىٰ مِنۡ ءَايَٰتِ رَبِّهِ ٱلۡكُبۡرَىٰٓ",
+        why: "He certainly saw some of the greatest signs of his Lord.\n\nIt closes the passage on what the Prophet ﷺ saw a second time, at the Lote Tree of the farthest boundary (53:13-14): his sight did not swerve, nor did it go too far (53:17). What he saw was real, and he saw it as it was.\n\nAbdullah ibn Mas'ud said of this verse: he saw a green spread that filled the horizon (al-Bukhari 4858). Al-Isra gives the purpose of that night in nearly the same words: to show him some of Our signs (17:1).",
+        whyAr: "﴿لَقَدۡ رَأَىٰ مِنۡ ءَايَٰتِ رَبِّهِ ٱلۡكُبۡرَىٰٓ﴾.\n\nوهي تختم المقطعَ الذي يذكر ما رآه النبيُّ ﷺ مرّةً ثانية: ﴿عِندَ سِدۡرَةِ ٱلۡمُنتَهَىٰ﴾، و﴿مَا زَاغَ ٱلۡبَصَرُ وَمَا طَغَىٰ﴾. فما رآه كان حقيقة، ورآه كما هو.\n\nوقال عبدُ الله بنُ مسعود في هذه الآية: رأى رفرفًا أخضرَ قد سدّ الأفق (البخاري ٤٨٥٨). وسورةُ الإسراء تذكر غايةَ تلك الليلة بكلماتٍ قريبة: ﴿لِنُرِيَهُۥ مِنۡ ءَايَٰتِنَآۚ﴾.",
+        plain: "It closes the passage on what the Prophet ﷺ saw a second time, at the Lote Tree of the farthest boundary (53:13-14): his sight did not swerve, nor did it go too far (53:17). What he saw was real, and he saw it as it was. Abdullah ibn Mas'ud said of this verse: he saw a green spread that filled the horizon (al-Bukhari 4858). Al-Isra gives the purpose of that night in nearly the same words: to show him some of Our signs (17:1).",
+        plainAr: "تختم المقطعَ الذي يذكر ما رآه النبيُّ ﷺ مرّةً ثانية عند السدرة في أقصى الحدّ (النجم ١٣-١٤): لم يَزِغ بصرُه ولم يتجاوز (النجم ١٧). فما رآه كان حقيقة، ورآه كما هو. وقال عبدُ الله بنُ مسعود في هذه الآية: رأى رفرفًا أخضرَ قد سدّ الأفق (البخاري ٤٨٥٨). وسورةُ الإسراء تذكر غايةَ تلك الليلة بكلماتٍ قريبة: أن يُريه بعضَ آياته (الإسراء ١).",
+        links: [
+          {
+            ref: "Surah Al-Isra (17:1)",
+            ar: "سُبۡحَٰنَ ٱلَّذِيٓ أَسۡرَىٰ بِعَبۡدِهِۦ لَيۡلٗا مِّنَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ إِلَى ٱلۡمَسۡجِدِ ٱلۡأَقۡصَا ٱلَّذِي بَٰرَكۡنَا حَوۡلَهُۥ لِنُرِيَهُۥ مِنۡ ءَايَٰتِنَآۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلۡبَصِيرُ",
+            en: "Exalted is He who took His Servant by night from al-Masjid al-Haram to al-Masjid al-Aqsa, whose surroundings We have blessed, to show him of Our signs. Indeed, He is the Hearing, the Seeing.",
+            how: "The purpose of that night in Al-Isra: to show him some of Our signs.",
+            howAr: "وغايةُ تلك الليلة في سورة الإسراء: ﴿لِنُرِيَهُۥ مِنۡ ءَايَٰتِنَآۚ﴾."
+          },
+          {
+            ref: "Surah An-Najm (53:14)",
+            ar: "عِندَ سِدۡرَةِ ٱلۡمُنتَهَىٰ",
+            en: "At the Lote Tree of the Utmost Boundary -",
+            how: "Where he saw: at the Lote Tree of the farthest boundary.",
+            howAr: "وأين رأى: ﴿عِندَ سِدۡرَةِ ٱلۡمُنتَهَىٰ﴾."
+          }
+        ],
+        ref: "Surah An-Najm (53:18), read with 53:13-17 and 17:1; Sahih al-Bukhari 4858 (Abdullah ibn Mas'ud)",
+        refAr: "سورة النجم، الآية ١٨، مع الآيات ١٣ إلى ١٧ وسورة الإسراء ١؛ صحيح البخاري ٤٨٥٨ عن عبد الله بن مسعود",
+        strength: "quran"
       }
     ]
   },
@@ -14424,6 +14559,40 @@ const TADABBUR = {
         ],
         ref: "Surah Ar-Rahman (55:26), read with 55:27 and 28:88",
         refAr: "سورة الرحمن، الآية ٢٦، مع الآية ٢٧ وسورة القصص ٨٨",
+        strength: "quran"
+      },
+      {
+        n: 27,
+        ar: "وَيَبۡقَىٰ وَجۡهُ رَبِّكَ ذُو ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ",
+        why: "And the Face of your Lord remains, full of majesty and honour.\n\nAfter 'everyone on it will pass away' (55:26), one thing is named that does not: the Face of your Lord. Everything a person can lose is on the first side; Allah alone is on the second.\n\nThe surah ends with the same two words of praise: blessed is the name of your Lord, full of majesty and honour (55:78). And Al-Qasas closes with the same truth: everything will perish except His Face (28:88).",
+        whyAr: "﴿وَيَبۡقَىٰ وَجۡهُ رَبِّكَ ذُو ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ﴾.\n\nبعد ﴿كُلُّ مَنۡ عَلَيۡهَا فَانٖ﴾، يُذكر شيءٌ واحدٌ لا يفنى: وجهُ ربّك. فكلُّ ما يمكن أن يفقده الإنسان في الجانب الأوّل، واللهُ وحده في الجانب الثاني.\n\nوتُختم السورةُ بكلمتي الثناء نفسيهما: ﴿تَبَٰرَكَ ٱسۡمُ رَبِّكَ ذِي ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ﴾. وسورةُ القصص تُختم بالحقيقة نفسها: ﴿كُلُّ شَيۡءٍ هَالِكٌ إِلَّا وَجۡهَهُۥۚ﴾.",
+        plain: "After 'everyone on it will pass away' (55:26), one thing is named that does not: the Face of your Lord. Everything a person can lose is on the first side; Allah alone is on the second. The surah ends with the same words of praise: blessed is the name of your Lord, full of majesty and honour (55:78). And Al-Qasas closes with the same truth: everything will perish except His Face (28:88).",
+        plainAr: "بعد ذكر فناء كلّ من على الأرض (الرحمن ٢٦)، يُذكر شيءٌ واحدٌ لا يفنى: وجهُ ربّك. فكلُّ ما يمكن أن يفقده الإنسان في الجانب الأوّل، واللهُ وحده في الجانب الثاني. وتُختم السورةُ بصفتي الجلال والإكرام نفسيهما (الرحمن ٧٨). وسورةُ القصص تُختم بالحقيقة نفسها: كلُّ شيءٍ يفنى إلا وجهَه (القصص ٨٨).",
+        links: [
+          {
+            ref: "Surah Ar-Rahman (55:26)",
+            ar: "كُلُّ مَنۡ عَلَيۡهَا فَانٖ",
+            en: "Everyone upon the earth will perish,",
+            how: "The verse before: everyone on it will pass away.",
+            howAr: "والآيةُ التي قبلها: ﴿كُلُّ مَنۡ عَلَيۡهَا فَانٖ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:88)",
+            ar: "وَلَا تَدۡعُ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَۘ لَآ إِلَٰهَ إِلَّا هُوَۚ كُلُّ شَيۡءٍ هَالِكٌ إِلَّا وَجۡهَهُۥۚ لَهُ ٱلۡحُكۡمُ وَإِلَيۡهِ تُرۡجَعُونَ",
+            en: "And do not invoke with Allah another deity. There is no deity except Him. Everything will be destroyed except His Face. His is the judgement, and to Him you will be returned.",
+            how: "Al-Qasas: everything will perish except His Face.",
+            howAr: "وسورةُ القصص: ﴿كُلُّ شَيۡءٍ هَالِكٌ إِلَّا وَجۡهَهُۥۚ﴾."
+          },
+          {
+            ref: "Surah Ar-Rahman (55:78)",
+            ar: "تَبَٰرَكَ ٱسۡمُ رَبِّكَ ذِي ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ",
+            en: "Blessed is the name of your Lord, Owner of Majesty and Honor.",
+            how: "The surah's last verse: blessed is the name of your Lord, full of majesty and honour.",
+            howAr: "وآخرُ آيةٍ في السورة: ﴿تَبَٰرَكَ ٱسۡمُ رَبِّكَ ذِي ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ﴾."
+          }
+        ],
+        ref: "Surah Ar-Rahman (55:27), read with 55:26, 55:78 and 28:88",
+        refAr: "سورة الرحمن، الآية ٢٧، مع الآيتين ٢٦ و٧٨ وسورة القصص ٨٨",
         strength: "quran"
       }
     ]
@@ -16793,6 +16962,13 @@ const TADABBUR = {
             en: "Who are certain that they will meet their Lord and that they will return to Him.",
             how: "Al-Haqqah's man says he was certain he would meet his account; Al-Baqarah praises the humble with the same verb: they are certain they will meet their Lord.",
             howAr: "رجلُ الحاقّة يقول إنه استيقن لقاءَ حسابه، والبقرةُ تمدح الخاشعين بالفعل نفسه: ﴿ٱلَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَٰقُواْ رَبِّهِمۡ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:71)",
+            ar: "يَوۡمَ نَدۡعُواْ كُلَّ أُنَاسِۭ بِإِمَٰمِهِمۡۖ فَمَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ فَأُوْلَٰٓئِكَ يَقۡرَءُونَ كِتَٰبَهُمۡ وَلَا يُظۡلَمُونَ فَتِيلٗا",
+            en: "[Mention, O Muhammad], the Day We will call forth every people with their record [of deeds]. Then whoever is given his record in his right hand - those will read their records, and injustice will not be done to them, [even] as much as a thread [inside the date seed].",
+            how: "Al-Isra on the same Day: whoever is given his book in his right hand, those will read their book, and will not be wronged by a thread.",
+            howAr: "وسورةُ الإسراء في اليوم نفسه: ﴿فَمَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ فَأُوْلَٰٓئِكَ يَقۡرَءُونَ كِتَٰبَهُمۡ وَلَا يُظۡلَمُونَ فَتِيلٗا﴾."
           }
         ],
         ref: "Surah Al-Haqqah (69:19)",
@@ -18665,6 +18841,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Ahzab (33:40), read with 33:5 and 33:6; Sahih al-Bukhari 3535 (Abu Hurairah)",
         refAr: "سورة الأحزاب، الآية ٤٠، مع الآيتين ٥ و٦؛ صحيح البخاري ٣٥٣٥ عن أبي هريرة",
+        strength: "quran"
+      },
+      {
+        n: 5,
+        ar: "ٱدۡعُوهُمۡ لِأٓبَآئِهِمۡ هُوَ أَقۡسَطُ عِندَ ٱللَّهِۚ فَإِن لَّمۡ تَعۡلَمُوٓاْ ءَابَآءَهُمۡ فَإِخۡوَٰنُكُمۡ فِي ٱلدِّينِ وَمَوَٰلِيكُمۡۚ وَلَيۡسَ عَلَيۡكُمۡ جُنَاحٞ فِيمَآ أَخۡطَأۡتُم بِهِۦ وَلَٰكِن مَّا تَعَمَّدَتۡ قُلُوبُكُمۡۚ وَكَانَ ٱللَّهُ غَفُورٗا رَّحِيمًا",
+        why: "Call them by their fathers; that is more just with Allah. If you do not know their fathers, then they are your brothers in religion and those under your care. There is no blame on you for what you get wrong by mistake, only for what your hearts intend. Allah is Forgiving, Merciful.\n\nIbn Umar narrates that Zayd ibn Harithah was called Zayd ibn Muhammad until this verse came down (al-Bukhari 4782). The verse keeps lineage true: a child's name carries his real father.\n\nBut it does not leave the child without a place: if his father is unknown, he is your brother in religion and under your care. And it forgives the slip of the tongue, judging only what the heart intends. The verse before says plainly: He has not made your adopted sons your sons (33:4).",
+        whyAr: "﴿ٱدۡعُوهُمۡ لِأٓبَآئِهِمۡ هُوَ أَقۡسَطُ عِندَ ٱللَّهِۚ فَإِن لَّمۡ تَعۡلَمُوٓاْ ءَابَآءَهُمۡ فَإِخۡوَٰنُكُمۡ فِي ٱلدِّينِ وَمَوَٰلِيكُمۡۚ وَلَيۡسَ عَلَيۡكُمۡ جُنَاحٞ فِيمَآ أَخۡطَأۡتُم بِهِۦ وَلَٰكِن مَّا تَعَمَّدَتۡ قُلُوبُكُمۡۚ وَكَانَ ٱللَّهُ غَفُورٗا رَّحِيمًا﴾.\n\nروى ابنُ عمر أنّ زيدَ بن حارثة كان يُدعى زيدَ بن محمّد حتى نزلت هذه الآية (البخاري ٤٧٨٢). فالآيةُ تحفظ النسبَ صادقًا: اسمُ الولد يحمل أباه الحقيقيّ.\n\nلكنّها لا تترك الولدَ بلا مكان: إن جُهل أبوه فهو ﴿فَإِخۡوَٰنُكُمۡ فِي ٱلدِّينِ وَمَوَٰلِيكُمۡۚ﴾. وتعفو عن زلّة اللسان، ولا تحاسب إلا على ما قصده القلب. والآيةُ التي قبلها تقول بوضوح: ﴿وَمَا جَعَلَ أَدۡعِيَآءَكُمۡ أَبۡنَآءَكُمۡۚ﴾.",
+        plain: "Ibn Umar narrates that Zayd ibn Harithah was called Zayd ibn Muhammad until this verse came down (al-Bukhari 4782). The verse keeps lineage true: a child's name carries his real father. But it does not leave the child without a place: if his father is unknown, he is your brother in religion and under your care. It forgives the slip of the tongue, judging only what the heart intends. The verse before says plainly: He has not made your adopted sons your sons (33:4).",
+        plainAr: "روى ابنُ عمر أنّ زيدَ بن حارثة كان يُدعى زيدَ بن محمّد حتى نزلت هذه الآية (البخاري ٤٧٨٢). فالآيةُ تحفظ النسبَ صادقًا: اسمُ الولد يحمل أباه الحقيقيّ. لكنّها لا تترك الولدَ بلا مكان: إن جُهل أبوه فهو أخٌ في الدين وفي رعايتكم. وتعفو عن زلّة اللسان، ولا تحاسب إلا على ما قصده القلب. والآيةُ التي قبلها تقول بوضوح إنّ الأبناءَ بالتبنّي ليسوا أبناءً حقيقيّين (الأحزاب ٤).",
+        links: [
+          {
+            ref: "Surah Al-Ahzab (33:40)",
+            ar: "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٖ مِّن رِّجَالِكُمۡ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَۗ وَكَانَ ٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٗا",
+            en: "Muhammad is not the father of [any] one of your men, but [he is] the Messenger of Allah and last of the prophets. And ever is Allah, of all things, Knowing.",
+            how: "The same surah: Muhammad is not the father of any of your men, but the Messenger of Allah and the seal of the prophets.",
+            howAr: "والسورةُ نفسُها: ﴿مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٖ مِّن رِّجَالِكُمۡ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَۗ﴾."
+          },
+          {
+            ref: "Surah Al-Ahzab (33:4)",
+            ar: "مَّا جَعَلَ ٱللَّهُ لِرَجُلٖ مِّن قَلۡبَيۡنِ فِي جَوۡفِهِۦۚ وَمَا جَعَلَ أَزۡوَٰجَكُمُ ٱلَّٰٓـِٔي تُظَٰهِرُونَ مِنۡهُنَّ أُمَّهَٰتِكُمۡۚ وَمَا جَعَلَ أَدۡعِيَآءَكُمۡ أَبۡنَآءَكُمۡۚ ذَٰلِكُمۡ قَوۡلُكُم بِأَفۡوَٰهِكُمۡۖ وَٱللَّهُ يَقُولُ ٱلۡحَقَّ وَهُوَ يَهۡدِي ٱلسَّبِيلَ",
+            en: "Allah has not made for a man two hearts in his interior. And He has not made your wives whom you declare unlawful your mothers. And he has not made your adopted sons your [true] sons. That is [merely] your saying by your mouths, but Allah says the truth, and He guides to the [right] way.",
+            how: "The verse before: He has not made your adopted sons your sons; that is only what you say with your mouths.",
+            howAr: "والآيةُ التي قبلها: ﴿وَمَا جَعَلَ أَدۡعِيَآءَكُمۡ أَبۡنَآءَكُمۡۚ ذَٰلِكُمۡ قَوۡلُكُم بِأَفۡوَٰهِكُمۡۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Ahzab (33:5), read with 33:4 and 33:40; Sahih al-Bukhari 4782 (Ibn Umar)",
+        refAr: "سورة الأحزاب، الآية ٥، مع الآيتين ٤ و٤٠؛ صحيح البخاري ٤٧٨٢ عن ابن عمر",
         strength: "quran"
       }
     ]
@@ -24011,6 +24214,40 @@ const TADABBUR = {
         ref: "Surah Al-Isra (17:80), read with 17:81",
         refAr: "سورة الإسراء، الآية ٨٠، مع الآية ٨١",
         strength: "quran"
+      },
+      {
+        n: 71,
+        ar: "يَوۡمَ نَدۡعُواْ كُلَّ أُنَاسِۭ بِإِمَٰمِهِمۡۖ فَمَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ فَأُوْلَٰٓئِكَ يَقۡرَءُونَ كِتَٰبَهُمۡ وَلَا يُظۡلَمُونَ فَتِيلٗا",
+        why: "The Day We will call every people by their imam. Then whoever is given his book in his right hand — those will read their book, and will not be wronged by even a thread.\n\nThe scholars differ on 'their imam'. Ibn Kathir reports from Mujahid and Qatadah that it is their prophet; from Ibn Abbas that it is their book of deeds, and he himself prefers the book of deeds.\n\nAl-Haqqah describes the same moment of joy: whoever is given his book in his right hand will say, here, read my book! (69:19). The next verse warns: whoever is blind in this life will be blind in the Hereafter, and further astray (17:72).",
+        whyAr: "﴿يَوۡمَ نَدۡعُواْ كُلَّ أُنَاسِۭ بِإِمَٰمِهِمۡۖ فَمَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ فَأُوْلَٰٓئِكَ يَقۡرَءُونَ كِتَٰبَهُمۡ وَلَا يُظۡلَمُونَ فَتِيلٗا﴾.\n\nواختلف العلماءُ في معنى إمامهم. فينقل ابنُ كثير عن مجاهد وقتادة أنّه نبيُّهم، وعن ابن عبّاس أنّه كتابُ أعمالهم، ويرجّح هو كتابَ الأعمال.\n\nوسورةُ الحاقّة تصف لحظةَ الفرح نفسها: ﴿فَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ فَيَقُولُ هَآؤُمُ ٱقۡرَءُواْ كِتَٰبِيَهۡ﴾. والآيةُ التالية تحذّر: ﴿وَمَن كَانَ فِي هَٰذِهِۦٓ أَعۡمَىٰ فَهُوَ فِي ٱلۡأٓخِرَةِ أَعۡمَىٰ وَأَضَلُّ سَبِيلٗا﴾.",
+        plain: "The scholars differ on 'their imam'. Ibn Kathir reports from Mujahid and Qatadah that it is their prophet, and from Ibn Abbas that it is their book of deeds; he himself prefers the book of deeds. Al-Haqqah describes the same moment of joy: whoever is given his book in his right hand will say, here, read my book! (69:19). The next verse warns: whoever is blind in this life will be blind in the Hereafter (17:72).",
+        plainAr: "اختلف العلماءُ في معنى إمامهم: ينقل ابنُ كثير عن مجاهد وقتادة أنّه نبيُّهم، وعن ابن عبّاس أنّه كتابُ أعمالهم، ويرجّح هو كتابَ الأعمال. وسورةُ الحاقّة تصف لحظةَ الفرح نفسها (الحاقة ١٩): من أخذ كتابه بيمينه يدعو الناسَ ليقرؤوه. والآيةُ التالية تحذّر (الإسراء ٧٢): من عمي عن الحقّ هنا يكون أعمى هناك.",
+        links: [
+          {
+            ref: "Surah Al-Isra (17:70)",
+            ar: "۞ وَلَقَدۡ كَرَّمۡنَا بَنِيٓ ءَادَمَ وَحَمَلۡنَٰهُمۡ فِي ٱلۡبَرِّ وَٱلۡبَحۡرِ وَرَزَقۡنَٰهُم مِّنَ ٱلطَّيِّبَٰتِ وَفَضَّلۡنَٰهُمۡ عَلَىٰ كَثِيرٖ مِّمَّنۡ خَلَقۡنَا تَفۡضِيلٗا",
+            en: "And We have certainly honored the children of Adam and carried them on the land and sea and provided for them of the good things and preferred them over much of what We have created, with [definite] preference.",
+            how: "The verse before: We have honoured the children of Adam.",
+            howAr: "والآيةُ التي قبلها: ﴿وَلَقَدۡ كَرَّمۡنَا بَنِيٓ ءَادَمَ﴾."
+          },
+          {
+            ref: "Surah Al-Haqqah (69:19)",
+            ar: "فَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ فَيَقُولُ هَآؤُمُ ٱقۡرَءُواْ كِتَٰبِيَهۡ",
+            en: "So as for he who is given his record in his right hand, he will say, \"Here, read my record!",
+            how: "The same moment in Al-Haqqah: whoever is given his book in his right hand will say, here, read my book!",
+            howAr: "واللحظةُ نفسُها في سورة الحاقّة: ﴿فَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ فَيَقُولُ هَآؤُمُ ٱقۡرَءُواْ كِتَٰبِيَهۡ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:72)",
+            ar: "وَمَن كَانَ فِي هَٰذِهِۦٓ أَعۡمَىٰ فَهُوَ فِي ٱلۡأٓخِرَةِ أَعۡمَىٰ وَأَضَلُّ سَبِيلٗا",
+            en: "And whoever is blind in this [life] will be blind in the Hereafter and more astray in way.",
+            how: "The next verse: whoever is blind in this life will be blind in the Hereafter, and further astray.",
+            howAr: "والآيةُ التالية: ﴿وَمَن كَانَ فِي هَٰذِهِۦٓ أَعۡمَىٰ فَهُوَ فِي ٱلۡأٓخِرَةِ أَعۡمَىٰ وَأَضَلُّ سَبِيلٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Isra (17:71), with Ibn Kathir's tafsir; read with 17:72 and 69:19",
+        refAr: "سورة الإسراء، الآية ٧١، مع تفسير ابن كثير؛ ومع الآية ٧٢ وسورة الحاقة ١٩",
+        strength: "ikhtilaf"
       }
     ]
   },
