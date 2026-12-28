@@ -199,10 +199,10 @@ for (let qs = 1; qs <= 114; qs++) PRECACHE_CONTENT.push("./js/muyassar/" + qs + 
    js/life/, not this. */
 const LIFE_SECTIONS = [
   "faith", "prayer", "hajj", "repentance", "hardship", "self", "youth",
-  "envy", "character", "tongue", "mind", "health", "time", "parents",
-  "marriage", "women", "children", "questions", "siblings", "giving", "money",
-  "work", "neighbours", "friends", "justice", "hurt", "weak", "differ",
-  "community", "leadership", "nations", "earth", "travel", "hereafter"
+  "envy", "character", "tongue", "mind", "names", "health", "time",
+  "parents", "marriage", "women", "children", "questions", "siblings", "giving",
+  "money", "work", "neighbours", "friends", "justice", "hurt", "weak",
+  "differ", "community", "leadership", "nations", "earth", "travel", "hereafter"
 ];
 PRECACHE_CONTENT.push("./life.html");
 for (const id of LIFE_SECTIONS) PRECACHE_CONTENT.push("./life/" + id + ".html");

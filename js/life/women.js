@@ -12,6 +12,7 @@
   lead: "The Quran came down in a society that buried baby girls alive and treated women as property. It condemned that in the strongest words, promised men and women the same reward for the same deeds, gave women their own rights and their own pledge to the Prophet ﷺ, and chose two women — Pharaoh's wife and Maryam — as the example for all believers, men included.\n\nThis section gathers what the Quran says about women and men: their equal worth before Allah, the honour of daughters, and the modesty asked of both.",
   leadAr: "نزل القرآن في مجتمعٍ كان يدفن البنات أحياء، ويعامل المرأة كأنّها متاع. فذمّ ذلك بأشدّ الكلام، ووعد الرجال والنساء الأجر نفسه على العمل نفسه، وأعطى المرأة حقوقها وبيعتها الخاصّة للنبي ﷺ، واختار امرأتين، امرأة فرعون ومريم، مثلًا للمؤمنين جميعًا، رجالًا ونساءً.\n\nوهذا القسم يجمع ما يقوله القرآن عن المرأة والرجل: قيمتهما المتساوية عند الله، وكرامة البنات، والحياء المطلوب من الاثنين.",
   see: [
+    { href: "life/names.html", en: "When the forbidden is called by another name", ar: "حين يُسمّى الحرام بغير اسمه" },
     { href: "life/marriage.html", en: "Husband and wife", ar: "الزوجان" },
     { href: "life/youth.html", en: "Young people: faith, temptation and strength", ar: "الشباب: الإيمان والفتنة والقوّة" }
   ],

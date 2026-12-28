@@ -9,6 +9,7 @@
   lead: "The Quran speaks about money more than many people expect: how you earn it, how you trade, what you must never touch, what others are owed from it, and where it should sit in your heart. Money is a test and a trust — it was in other hands before you, and will be in other hands after you.\n\nGiving charity, and the manners of debts and loans, have their own section.",
   leadAr: "يتكلّم القرآن عن المال أكثر ممّا يظنّ كثيرٌ من الناس: كيف تكسبه، وكيف تتاجر، وما لا يجوز أن تقترب منه أبدًا، وما لغيرك فيه من حقّ، وأين يكون مكانه في قلبك. فالمال اختبارٌ وأمانة: كان في أيدٍ قبلك، وسيكون في أيدٍ بعدك.\n\nأمّا الصدقة، وآداب الدَّين والقرض، فلها قسمٌ خاصّ.",
   see: [
+    { href: "life/names.html", en: "When the forbidden is called by another name", ar: "حين يُسمّى الحرام بغير اسمه" },
     { href: "life/giving.html", en: "Giving, lending and doing favours", ar: "العطاء والدَّين والمعروف" },
     { href: "life/siblings.html#v-4-7", en: "Inheritance between brothers and sisters", ar: "الميراث بين الإخوة والأخوات" }
   ],

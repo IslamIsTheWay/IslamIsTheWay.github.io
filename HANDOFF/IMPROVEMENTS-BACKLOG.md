@@ -415,3 +415,25 @@ Photos are on hold except the ones he names (section 0).
   → «الموقع بلا إنترنت». NEXT for him: open the site FROM THE ICON once on
   Wi-Fi (the icon's storage is apart from Safari's), wait for ✓, then
   airplane mode. Then (9): QuranEnc translation picker + translate="no".
+* 28 Dec 2026, night — HIS NEW REQUEST (Egyptian Arabic voice note): "تغيير
+  المسميات" = Satan's game in our age: the forbidden given a pleasant name so
+  people stop linking it to haram (riba → "فائدة"; uncovering → "تحرر/حرية";
+  zina → "تعارف/تعايش"; jealousy for one's family → "مش واثق في نفسه";
+  open sin → "حرية شخصية"), exactly as Satan renamed the forbidden tree for
+  Adam. Explain it, and put it where people will find it, linked properly,
+  so they see they are being manipulated. His examples are not required
+  word for word. PLAN: a new life section js/life/names.js (id "names",
+  part "You and yourself" after "mind"): «حين يُسمّى الحرام بغير اسمه» /
+  "When the forbidden is called by another name". Items (verse + sahih
+  hadith, numbers verified against the hadith API): 20:120 (شجرة الخلد),
+  7:21 (إني لكما لمن الناصحين), 2:275 (إنما البيع مثل الربا; Muslim 1598),
+  5:90 + «يسمّونها بغير اسمها» (Abu Dawud 3688 / Nasa'i 5658, sahih per
+  al-Albani), 2:11-12 (مصلحون … لا يشعرون), 6:112 (زخرف القول غرورًا),
+  35:8 (فرآه حسنًا), 17:32 + zina of the eyes (Bukhari 6243, Muslim 2657),
+  24:19 + «كل أمتي معافى إلا المجاهرين» (Bukhari 6069, Muslim 2990) + the
+  ship (Bukhari 2493), 33:59 + غيرة (Bukhari 5223, Muslim 2761), 7:82
+  (purity treated as a crime), 2:188 + bribery called "إكرامية", 40:29
+  (Pharaoh: سبيل الرشاد), 53:23 (أسماء سمّيتموها). Then links: life
+  money/women/mind "see", the guidance riba card, the Adam story,
+  Recently Added blurb, search words. EN = AR parity. Check what the site's
+  riba ruling already says and stay consistent with it.

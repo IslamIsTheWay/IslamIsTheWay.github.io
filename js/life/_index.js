@@ -15,7 +15,7 @@
     { title: "You and Allah", titleAr: "أنت والله",
       sections: ["faith", "prayer", "hajj", "repentance", "hardship"] },
     { title: "You and yourself", titleAr: "أنت ونفسك",
-      sections: ["self", "youth", "envy", "character", "tongue", "mind", "health", "time"] },
+      sections: ["self", "youth", "envy", "character", "tongue", "mind", "names", "health", "time"] },
     { title: "You and your family", titleAr: "أنت وأهلك",
       sections: ["parents", "marriage", "women", "children", "questions", "siblings"] },
     { title: "You and other people", titleAr: "أنت والناس",

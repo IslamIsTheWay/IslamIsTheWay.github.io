@@ -9,6 +9,7 @@
   lead: "The first word revealed was “Read”. Again and again the Quran calls people to think, to reflect, to look at the world, to use their reason, and to ask those who know — and it blames those who follow their parents or the crowd without thinking.\n\nKnowledge in Islam is not only facts; it is knowing Allah. So the more you learn, the more humble and God-fearing you should become.",
   leadAr: "أوّل كلمةٍ نزلت من القرآن: «اقرأ». ويدعو القرآن الناس مرّةً بعد مرّة إلى التفكير، والتدبّر، والنظر في الكون، واستعمال العقل، وسؤال أهل العلم، ويذمّ الذين يتّبعون آباءهم أو أكثر الناس دون تفكير.\n\nوالعلم في الإسلام ليس معلوماتٍ فقط، بل معرفةٌ بالله، فكلّما تعلّمت ينبغي أن تزداد تواضعًا وخشيةً لله.",
   see: [
+    { href: "life/names.html", en: "When the forbidden is called by another name", ar: "حين يُسمّى الحرام بغير اسمه" },
     { href: "life/questions.html", en: "Children's questions about Allah", ar: "أسئلة الأطفال عن الله" },
     { href: "life/justice.html", en: "Justice, and judging others", ar: "العدل، والحكم على الناس" }
   ],

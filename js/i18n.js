@@ -26,11 +26,15 @@ const AR = {
   "Guidance": "التوجيه",
   "Quran in Life": "القرآن في حياتك",
   "The Quran in Your Life": "القرآن في حياتك",
-  "985 verses across 34 areas of life — faith, prayer, family, money, neighbours, justice, your tongue, the earth — each with what it says, how to live it, and examples from an ordinary day.":
-    "٩٨٥ آيةً في ٣٤ بابًا من أبواب الحياة — الإيمان، والصلاة، والأسرة، والمال، والجيران، والعدل، واللسان، والأرض — ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ.",
-  "How to live by the Quran, one area of life at a time: 985 verses in 34 sections, each with what it says, how to live it, examples from an ordinary day, and the Sunnah beside it — every verse in the Mushaf's own text and every hadith with its reference.":
-    "كيف تعيش بالقرآن، بابًا بابًا من أبواب الحياة: ٩٨٥ آيةً في ٣٤ قسمًا، ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ، والسنّة بجانبها — كلّ آيةٍ بنصّ المصحف نفسه، وكلّ حديثٍ بمرجعه.",
+  "993 verses across 35 areas of life — faith, prayer, family, money, neighbours, justice, your tongue, the earth — each with what it says, how to live it, and examples from an ordinary day.":
+    "٩٩٣ آيةً في ٣٥ بابًا من أبواب الحياة — الإيمان، والصلاة، والأسرة، والمال، والجيران، والعدل، واللسان، والأرض — ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ.",
+  "How to live by the Quran, one area of life at a time: 993 verses in 35 sections, each with what it says, how to live it, examples from an ordinary day, and the Sunnah beside it — every verse in the Mushaf's own text and every hadith with its reference.":
+    "كيف تعيش بالقرآن، بابًا بابًا من أبواب الحياة: ٩٩٣ آيةً في ٣٥ قسمًا، ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ، والسنّة بجانبها — كلّ آيةٍ بنصّ المصحف نفسه، وكلّ حديثٍ بمرجعه.",
   "Start reading": "ابدأ القراءة",
+  "When the forbidden is called by another name": "حين يُسمّى الحرام بغير اسمه",
+  "Satan’s oldest trick, from the tree in the Garden to today: riba called interest, uncovering called freedom, a bribe called a tip. Each card puts the new name beside the name Allah and His Messenger ﷺ gave the same thing, with the verse and an authentic hadith.":
+    "أقدم حيل الشيطان، من شجرة الجنة إلى اليوم: الربا يُسمّى فائدة، والتكشّف يُسمّى حرية، والرشوة تُسمّى إكرامية. وكلّ بطاقةٍ تضع الاسم الجديد بجانب الاسم الذي سمّى الله ورسوله ﷺ به الشيء نفسه، مع الآية وحديثٍ صحيح.",
+  "Read the section": "اقرأ القسم",
   "Verify": "تحقَّق",
   "Courses": "الدورات",
   "Search": "البحث",
