@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Tell IndexNow — Bing (and through it DuckDuckGo and Yahoo), Yandex, Seznam,
-Naver — about every page in the LIVE sitemap. Google does not use IndexNow;
+Naver — about every page in the LIVE sitemaps (sitemap.xml, sitemap-ar.xml). Google does not use IndexNow;
 for Google the sitemap goes through Search Console.
 
     python tools/indexnow.py            submit every page in the sitemap
@@ -27,8 +27,12 @@ KEY = keys[0]
 if len(sys.argv) > 1:
     urls = sys.argv[1:]
 else:
-    sm = urllib.request.urlopen("https://%s/sitemap.xml" % HOST, timeout=60).read().decode("utf-8")
-    urls = re.findall(r"<loc>([^<]+)</loc>", sm)
+    # Both sitemaps: the English pages, and their Arabic twins under ar/
+    # (sitemap-ar.xml, written by tools/arpages.py since 28 December 2026).
+    urls = []
+    for name in ("sitemap.xml", "sitemap-ar.xml"):
+        sm = urllib.request.urlopen("https://%s/%s" % (HOST, name), timeout=60).read().decode("utf-8")
+        urls += re.findall(r"<loc>([^<]+)</loc>", sm)
 urls = [u for u in urls if u.startswith("https://%s/" % HOST)]
 print("pages to submit:", len(urls))
 

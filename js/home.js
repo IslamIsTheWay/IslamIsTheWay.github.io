@@ -17,7 +17,7 @@
       e.preventDefault();
       var q = input.value.trim();
       if (q.length < 2) { input.focus(); return; }
-      location.href = target(q) + encodeURIComponent(q);
+      location.href = (window.iitwPageHref || String)(target(q) + encodeURIComponent(q));
     });
     /* Its placeholder is translated by i18n.js, from the dictionary. */
   }
@@ -27,7 +27,7 @@
       var q = isAr() ? a.getAttribute("data-q-ar") : a.getAttribute("data-q");
       if (!q) return;
       e.preventDefault();
-      location.href = (a.getAttribute("data-to") === "guidance" ? "guidance.html?q=" : "search.html?q=") + encodeURIComponent(q);
+      location.href = (window.iitwPageHref || String)((a.getAttribute("data-to") === "guidance" ? "guidance.html?q=" : "search.html?q=") + encodeURIComponent(q));
     });
   });
   /* Only one door open at a time on a phone, so the page does not grow

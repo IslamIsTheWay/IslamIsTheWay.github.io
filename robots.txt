@@ -4,3 +4,4 @@ Disallow: /staff.html
 Disallow: /meeting.html
 
 Sitemap: https://livebythequran.com/sitemap.xml
+Sitemap: https://livebythequran.com/sitemap-ar.xml

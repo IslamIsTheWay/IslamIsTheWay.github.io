@@ -884,7 +884,7 @@ function iitwStaffMessagesKey() {
         if (a) {
           const href = a.getAttribute("href") || "";
           let u = null;
-          try { u = new URL(href, location.href); } catch (er) {}
+          try { u = new URL(href, document.baseURI); } catch (er) {}
           if (!u || /^javascript:/i.test(href)) { row("click", nameOf(a)); return; }
           if (u.hostname === location.hostname) {
             if (u.pathname === location.pathname && u.hash) row("jump", u.hash + " ← " + nameOf(a));
@@ -2114,13 +2114,26 @@ async function iitwSendFeedback(e) {
   const device = (/iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) || (/Android/.test(ua) && !/Mobile/.test(ua))) ? "tablet"
                : /Mobi|iPhone|iPod|Android/.test(ua) ? "phone" : "computer";
 
+  const row = {
+    name: name, reply_to: reply, message: body, page: page,
+    lang: document.documentElement.classList.contains("lang-ar") ? "ar" : "en",
+    device: device, test: test
+  };
+  /* No connection at all (the site works offline now, so a reader may
+     write to us from a train): kept on this device and sent by itself when
+     the connection comes back — iitwOutboxSend. */
+  if (navigator.onLine === false && iitwOutboxAdd(row)) {
+    if (btn) btn.disabled = false;
+    msgEl.value = "";
+    if (nameEl) nameEl.value = "";
+    if (replyEl) replyEl.value = "";
+    say(two("📴 There is no connection just now, so your message is kept on this device. It is sent by itself the moment you are connected.",
+            "📴 لا يوجد اتصال الآن، فحُفظت رسالتك على هذا الجهاز، وتُرسَل وحدها حين تتصل."));
+    return;
+  }
   let saved = false;
   try {
-    const r = await iitwCloudCall("lbq_message", {
-      name: name, reply_to: reply, message: body, page: page,
-      lang: document.documentElement.classList.contains("lang-ar") ? "ar" : "en",
-      device: device, test: test
-    }, 15000);
+    const r = await iitwCloudCall("lbq_message", row, 15000);
     saved = !!(r && r.ok === true && r.id);
   } catch (err) { saved = false; }
   if (btn) btn.disabled = false;
@@ -2144,6 +2157,49 @@ async function iitwSendFeedback(e) {
   window.location.href = "mailto:" + IITW_FEEDBACK_TO +
     "?subject=" + encodeURIComponent(subject) +
     "&body=" + encodeURIComponent(mailBody);
+}
+
+/* Messages written with no connection, waiting on this device. Sent one by
+   one when the page opens connected or the connection comes back; each
+   leaves the list only once the inbox has said it has it. */
+const IITW_OUTBOX = "iitw-outbox";
+function iitwOutboxRead() {
+  try { const l = JSON.parse(localStorage.getItem(IITW_OUTBOX) || "[]"); return Array.isArray(l) ? l : []; }
+  catch (e) { return []; }
+}
+function iitwOutboxAdd(row) {
+  try {
+    const l = iitwOutboxRead();
+    l.push(row);
+    localStorage.setItem(IITW_OUTBOX, JSON.stringify(l.slice(-20)));
+    return true;
+  } catch (e) { return false; }
+}
+let iitwOutboxBusy = false;
+async function iitwOutboxSend() {
+  if (iitwOutboxBusy || navigator.onLine === false) return;
+  let list = iitwOutboxRead();
+  if (!list.length) return;
+  iitwOutboxBusy = true;
+  let sent = 0;
+  try {
+    while (list.length) {
+      let ok = false;
+      try {
+        const r = await iitwCloudCall("lbq_message", list[0], 15000);
+        ok = !!(r && r.ok === true && r.id);
+      } catch (e) { ok = false; }
+      if (!ok) break;
+      sent++;
+      list = iitwOutboxRead().slice(1);
+      try { localStorage.setItem(IITW_OUTBOX, JSON.stringify(list)); } catch (e) { break; }
+    }
+  } finally { iitwOutboxBusy = false; }
+  if (sent && typeof window.iitwToast === "function") {
+    const ar = document.documentElement.classList.contains("lang-ar");
+    window.iitwToast(ar ? "✓ وصلت رسالتك التي كتبتها وأنت بلا اتصال، جزاك الله خيرًا."
+                        : "✓ The message you wrote with no connection has been received, thank you.");
+  }
 }
 
 function iitwInjectFeedback() {
@@ -2583,8 +2639,11 @@ function iitwRegisterServiceWorker() {
        "none" tells the browser to always go to the network for the worker
        script and its imports. */
     navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(reg => {
-      // Ask the browser to check for a new worker on every page load.
-      try { reg.update(); } catch (e) {}
+      /* Ask the browser to check for a new worker on every page load. With
+         no connection the check fails — a promise that rejects, which a
+         try/catch never sees: it was an uncaught error on every page
+         opened offline (tools/offlinecheck.py). */
+      try { const u = reg.update(); if (u && u.catch) u.catch(() => {}); } catch (e) {}
       /* When a new version is waiting, tell it to take over straight away.
          Without this the reader would have to close every tab before an
          update reached them — which is the cache trap wearing a hat. */
@@ -2731,60 +2790,536 @@ document.addEventListener("DOMContentLoaded", iitwInjectInstall);
 
 /* ---------- Making the site usable with no connection ----------
    The owner's complaint was that the Quran section did not work offline, and
-   that nothing else did either. Two causes, and this handles the first:
+   that nothing else did either. Then, on 28 December 2026:
+
+     "when I'm outside, I can click on the icon for the website and it opens
+      normally with the saved information in ... I want that to be done
+      properly."
 
    A SERVICE WORKER'S INSTALL IS KILLED IF IT TAKES TOO LONG. Pulling all
    3.5MB of pages and content inside install left eleven files cached and the
    worker reporting itself installed — a reader would have gone offline
    believing the site was saved. So the worker takes only the shell, and the
    rest is fetched HERE, from the page, where nothing terminates the work half
-   done. Each fetch lands in the same cache through the worker's fetch handler.
+   done.
 
-   It runs quietly: after load, once, at most one file at a time, and only on
-   a connection that is not metered or slow. Nothing about it blocks the page.
+   WHAT "SAVED" MEANS NOW, and the reader can see it (the «Without internet»
+   panel, iitwOpenOffline below, from the menu):
+
+     · iitw-offline in localStorage says how far the save got, for which
+       version of the site (the ?v= stamp bump-version.sh writes) and which
+       worker. It is "ready" only when every file was fetched; a save cut
+       short (the phone locked, the signal went) carries on from where it
+       stopped on the next page, and a new version of the site is saved
+       again — once, not on every visit.
+     · The worker's list (sw.js) plus what only the page knows: the pictures
+       at the size THIS screen draws, Google's typefaces for the scripts the
+       site writes in, ar-Raghib's notes under their current names.
+     · After a full save, copies of older versions are removed, so the
+       saved copy never mixes two versions and never grows without end.
+     · The first time it completes, the reader is told, once.
+
+   It runs quietly: after load, one file at a time, and not on a connection
+   the browser says is metered or slow — unless the reader asks for it in the
+   panel. Nothing about it blocks the page.
 ------------------------------------------------------------- */
-function iitwWarmOfflineCache() {
-  if (!("serviceWorker" in navigator) || !("caches" in window)) return;
-  if (sessionStorage.getItem("iitw-warmed") === "1") return;
+const IITW_OFF_KEY = "iitw-offline";
+const IITW_OFF_BOOKS_KEY = "iitw-offline-books";
+const IITW_OFF_TOLD = "iitw-offline-told";
+const IITW_HADITH_API = "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions";
+const IITW_HADITH_BOOKS = ["bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah"];
+const IITW_HADITH_CACHE = "iitw-hadith-v1";   // the same name as in sw.js
 
-  /* Respect the reader's data. If the browser tells us the connection is
-     metered or slow, this waits for a better one rather than spending
-     someone's mobile allowance without asking. */
-  const c = navigator.connection;
-  if (c && (c.saveData || /2g/.test(c.effectiveType || ""))) return;
+function iitwOffRead(k) {
+  try { return JSON.parse(localStorage.getItem(k) || "null"); } catch (e) { return null; }
+}
+function iitwOffWrite(k, v) {
+  try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {}
+  try { document.dispatchEvent(new CustomEvent("iitw-offline")); } catch (e) {}
+}
+function iitwIsArPage() { return document.documentElement.classList.contains("lang-ar"); }
 
-  navigator.serviceWorker.ready.then(reg => {
-    const sw = reg.active;
-    if (!sw) return;
-    const ch = new MessageChannel();
-    ch.port1.onmessage = async ev => {
-      const list = ev.data;
-      if (!Array.isArray(list)) return;
-      /* `cache: "no-store"` USED TO BE ON THIS FETCH AND IT BROKE THE WHOLE
-         THING. A response fetched with no-store cannot be written to the
-         Cache API, so every one of these downloads completed with status 200
-         and stored NOTHING — the reader ended up with five files cached and
-         a flag saying the site was ready for offline use. Measured on the
-         live site: 0 pages cached after 45 seconds. Never put it back.
-
-         The "done" flag is also written only AFTER the loop finishes, so an
-         interrupted warm-up is retried on the next page load instead of being
-         marked complete. */
-      let stored = 0;
-      for (const url of list) {
-        try {
-          const res = await fetch(url);
-          if (res && res.ok) stored++;
-        } catch (e) {/* retried next load */}
-      }
-      if (stored >= list.length) sessionStorage.setItem("iitw-warmed", "1");
-    };
-    sw.postMessage("iitw-content-list", [ch.port2]);
-  }).catch(() => {});
+/* The version of the site this page belongs to: bump-version.sh writes one
+   stamp on every script of every page. */
+function iitwSiteStamp() {
+  const s = document.querySelector('script[src*="js/main.js?v="]');
+  const m = s && /[?&]v=(\d+)/.exec(s.getAttribute("src"));
+  return m ? m[1] : "";
 }
 
+/* The worker's list and its version. An older worker answered with the
+   bare list. */
+function iitwAskWorker(sw) {
+  return new Promise(resolve => {
+    const ch = new MessageChannel();
+    const t = setTimeout(() => resolve(null), 8000);
+    ch.port1.onmessage = ev => {
+      clearTimeout(t);
+      const d = ev.data;
+      if (Array.isArray(d)) resolve({ version: "old", cache: "", list: d });
+      else if (d && Array.isArray(d.list)) resolve(d);
+      else resolve(null);
+    };
+    sw.postMessage("iitw-content-list", [ch.port2]);
+  });
+}
+
+/* What only the page knows. Each part is allowed to fail on its own. */
+async function iitwOfflineExtras() {
+  const out = [];
+  const text = async url => { const r = await fetch(url); return r.ok ? r.text() : ""; };
+  /* The pictures the stylesheet draws, at the size this screen draws them
+     (phone-photos.py writes a small copy, used up to 820px), and the
+     pictures on the home page. Read from the files, so a picture changed
+     tomorrow is saved tomorrow. */
+  try {
+    const small = window.matchMedia && window.matchMedia("(max-width: 820px)").matches;
+    const css = await text("css/style.css");
+    const all = {};
+    (css.match(/img\/[a-z0-9-]+\.(?:jpg|jpeg|png|webp)/g) || []).forEach(u => { all[u] = 1; });
+    Object.keys(all).forEach(u => {
+      const sm = u.replace(/\.(\w+)$/, "-sm.$1");
+      const isSmall = /-sm\.\w+$/.test(u);
+      if (isSmall) { if (small) out.push(u); }
+      else if (!(small && all[sm])) out.push(u);
+    });
+    const home = await text("index.html");
+    const seen = {};
+    (home.match(/(?:src|href)="(img\/[a-z0-9-]+\.(?:jpg|jpeg|png|webp))"/g) || []).forEach(m => {
+      const u = m.replace(/^(?:src|href)="/, "").replace(/"$/, "");
+      if (!seen[u] && out.indexOf(u) < 0) { seen[u] = 1; out.push(u); }
+    });
+  } catch (e) {}
+  /* Ar-Raghib's notes and his full text, under the names the reader asks
+     for them by (js/raghib-index.js; the ?h= changes when a note does). */
+  try {
+    const idx = await text("js/raghib-index.js");
+    const m = /RAGHIB_INDEX\s*=\s*(\{[\s\S]*?\});\s*(?:\n|$)/.exec(idx);
+    const data = m ? JSON.parse(m[1]) : {};
+    Object.keys(data).forEach(s => {
+      const e = data[s] || {};
+      ((e.notes && e.notes.parts) || []).forEach(p => out.push("js/raghib/" + p[0] + ".js?h=" + p[1]));
+      (e.full || []).forEach(p => out.push("js/raghib/full/" + p[0] + ".js?h=" + p[1]));
+    });
+    const intro = /RAGHIB_INTRO_HASH\s*=\s*"([0-9a-f]+)"/.exec(idx);
+    if (intro) out.push("js/raghib/intro.js?h=" + intro[1]);
+  } catch (e) {}
+  /* Google's typefaces: the stylesheet, and the files for the two scripts
+     the site writes in (Latin for English, Arabic for Amiri). The other
+     alphabets in that stylesheet are never drawn here. */
+  try {
+    const link = document.querySelector('link[rel="stylesheet"][href*="fonts.googleapis.com/css"]');
+    if (link) {
+      const href = link.href;
+      out.push(href);
+      const css = await text(href);
+      const re = /\/\*\s*([a-z-]+)\s*\*\/\s*@font-face\s*\{([^}]*)\}/g;
+      let f;
+      while ((f = re.exec(css))) {
+        if (f[1] !== "latin" && f[1] !== "arabic") continue;
+        const u = /url\((https:\/\/fonts\.gstatic\.com\/[^)]+)\)/.exec(f[2]);
+        if (u && out.indexOf(u[1]) < 0) out.push(u[1]);
+      }
+    }
+  } catch (e) {}
+  return out;
+}
+
+let iitwWarming = null;
+function iitwWarmOfflineCache(asked) {
+  if (iitwWarming) return iitwWarming;
+  iitwWarming = iitwWarmRun(!!asked).catch(() => {}).then(r => { iitwWarming = null; return r; });
+  return iitwWarming;
+}
+
+async function iitwWarmRun(asked) {
+  if (!("serviceWorker" in navigator) || !("caches" in window)) return;
+  if (navigator.onLine === false) return;
+  const stamp = iitwSiteStamp();
+  const st = iitwOffRead(IITW_OFF_KEY);
+  const reg = await Promise.race([navigator.serviceWorker.ready, new Promise(r => setTimeout(r, 10000, null))]);
+  const sw = reg && reg.active;
+  if (!sw) return;
+  const info = await iitwAskWorker(sw);
+  if (!info) return;
+  if (!asked && st && st.ready && st.stamp === stamp && st.sw === info.version) {
+    /* Saved already — unless a phone short of space has emptied it. */
+    const a = await caches.match("quran.html", { ignoreSearch: true });
+    const b = await caches.match("js/quran-text/114.js", { ignoreSearch: true });
+    if (a && b) return;
+  }
+  /* Respect the reader's data: on a connection the browser says is metered
+     or slow, wait for a better one — unless the reader pressed the button. */
+  const c = navigator.connection;
+  if (!asked && c && (c.saveData || /2g/.test(c.effectiveType || ""))) return;
+
+  /* The reader's own language first, then the other: both are saved, since
+     the language switch goes to the other address (tools/arpages.py). */
+  const ar = iitwIsArPage();
+  const isPage = u => /^\.\/(?:ar\/)?(?:[a-z-]+\.html|life\/[a-z-]+\.html|verse\/index\.html)?$/.test(u);
+  const isAr = u => /^\.\/ar\//.test(u);
+  const isMuy = u => /^\.\/js\/muyassar\//.test(u);
+  const core = info.list.filter(u => !isPage(u) && !isMuy(u));
+  const mine = info.list.filter(u => isPage(u) && isAr(u) === ar);
+  const other = info.list.filter(u => isPage(u) && isAr(u) !== ar);
+  const muy = info.list.filter(isMuy);
+  const extras = await iitwOfflineExtras();
+  const list = ar ? core.concat(mine, muy, other, extras) : core.concat(mine, other, muy, extras);
+
+  /* Carrying on from a save cut short, for the same version, worker and
+     list: the files before where it stopped were fetched by it, so they
+     are not fetched again. (Asking the cache would not do: a copy of the
+     PREVIOUS version is in the cache too, under the same name.) */
+  const lang = ar ? "ar" : "en";
+  const resume = !!(st && !st.ready && st.stamp === stamp && st.sw === info.version &&
+                    st.total === list.length && st.lang === lang && st.done > 0);
+  /* A page that the worker does not control yet (the very first visit)
+     must put what it fetches in the cache itself: the worker never sees
+     those requests. */
+  const controlled = !!navigator.serviceWorker.controller;
+  const cacheName = info.cache || "";
+  const store = (!controlled && cacheName) ? await caches.open(cacheName) : null;
+  const status = { stamp: stamp, sw: info.version, lang: lang, total: list.length,
+                   done: resume ? Math.max(0, st.done - 12) : 0, missing: resume ? (st.missing || 0) : 0,
+                   ready: false, started: (resume && st.started) || Date.now(),
+                   /* when a whole copy was last saved: an older version is
+                      still a whole copy while the newer one is fetched */
+                   was: (st && (st.ready ? st.at : st.was)) || 0 };
+  iitwOffWrite(IITW_OFF_KEY, status);
+  /* From here until the end some bare copies may be newer than the mark
+     says: take the mark away, so the worker trusts none of them by it
+     (sw.js, iitwSavedCopy); it is written again when the copy is whole. */
+  if (cacheName) {
+    try { await (await caches.open(cacheName)).delete("./iitw-saved-stamp"); } catch (e) {}
+  }
+
+  let broken = false;
+  for (let i = status.done; i < list.length; i++) {
+    const url = list[i];
+    try {
+      /* `cache: "no-store"` USED TO BE ON THIS FETCH AND IT BROKE THE WHOLE
+         THING: a response fetched with no-store cannot be written to the
+         Cache API, so every download completed with status 200 and stored
+         NOTHING. Never put it back.
+         "no-cache" is a different thing and it is needed: the browser asks
+         the server whether its copy changed (an unchanged file costs a few
+         hundred bytes), instead of trusting a copy up to ten minutes old —
+         which, after a deploy, saved the PREVIOUS version and then marked
+         it as this one (iitw-saved-stamp; sw.js serves it by that mark). */
+      const res = await fetch(url, { cache: "no-cache" });
+      if (res && (res.ok || res.type === "opaque")) {
+        if (store && /^(\.\/|[a-z])/.test(url) && url.indexOf("//") < 0) await store.put(url, res.clone());
+        status.done++;
+      } else {
+        status.missing++;             // a file the server no longer has: not a reason to keep trying
+        status.done++;
+      }
+    } catch (e) {
+      broken = true;                   // the connection went: carry on next time
+      break;
+    }
+    if (i % 12 === 11) iitwOffWrite(IITW_OFF_KEY, status);
+  }
+  if (broken) { iitwOffWrite(IITW_OFF_KEY, status); return; }
+
+  const first = !(st && st.ready);
+  status.ready = true;
+  status.at = Date.now();
+  iitwOffWrite(IITW_OFF_KEY, status);
+  if (cacheName) {
+    await iitwPruneOldCopies(cacheName, stamp);
+    /* Every bare copy is now this version: the worker may serve it at once
+       for a file asked for by this version's name (sw.js, iitwSavedCopy). */
+    try {
+      const c = await caches.open(cacheName);
+      await c.put("./iitw-saved-stamp", new Response(stamp, { headers: { "Content-Type": "text/plain" } }));
+    } catch (e) {}
+  }
+  try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
+  let told = false;
+  try { told = !!localStorage.getItem(IITW_OFF_TOLD); } catch (e) {}
+  if (first && !told) {
+    try { localStorage.setItem(IITW_OFF_TOLD, "1"); } catch (e) {}
+    iitwOfflineToast();
+  }
+}
+
+/* Copies of older versions: every asset carries ?v=<stamp>, and each new
+   version adds a copy of every file. Once this version is saved whole, the
+   others go — the saved copy then never mixes two versions. */
+async function iitwPruneOldCopies(name, stamp) {
+  if (!stamp) return;
+  try {
+    const cache = await caches.open(name);
+    const keys = await cache.keys();
+    for (const req of keys) {
+      const m = /[?&]v=(\d+)/.exec(req.url);
+      if (m && m[1] !== stamp) await cache.delete(req);
+    }
+  } catch (e) {}
+}
+
+function iitwOfflineToast() {
+  const ar = iitwIsArPage();
+  const html = ar
+    ? '✓ حُفظ الموقع على هذا الجهاز، فيفتح ويُقرأ بلا إنترنت. <button type="button" class="off-open">التفاصيل</button>'
+    : '✓ The site is saved on this device: it opens and reads with no internet. <button type="button" class="off-open">Details</button>';
+  if (typeof window.iitwToast === "function") window.iitwToast(html);
+}
+
+/* ---------- The six hadith books, whole, when the reader asks ----------
+   Twelve files (each book in Arabic and in English, as the Hadith page,
+   Verify and the reference card read them), about 10MB over the wire. Kept
+   by the worker in its own cache, which outlives new versions of the site. */
+function iitwHadithBookUrls() {
+  const out = [];
+  IITW_HADITH_BOOKS.forEach(b => { out.push(IITW_HADITH_API + "/ara-" + b + ".min.json", IITW_HADITH_API + "/eng-" + b + ".min.json"); });
+  return out;
+}
+async function iitwHadithBooksSaved() {
+  if (!("caches" in window)) return 0;
+  let n = 0;
+  for (const u of iitwHadithBookUrls()) { if (await caches.match(u)) n++; }
+  return n;
+}
+let iitwBooksRunning = null;
+function iitwSaveHadithBooks() {
+  if (iitwBooksRunning) return iitwBooksRunning;
+  iitwBooksRunning = (async () => {
+    const urls = iitwHadithBookUrls();
+    const st = { total: urls.length, done: 0, ready: false, saving: true };
+    iitwOffWrite(IITW_OFF_BOOKS_KEY, st);
+    const controlled = !!(navigator.serviceWorker && navigator.serviceWorker.controller);
+    const store = controlled ? null : await caches.open(IITW_HADITH_CACHE);
+    try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
+    for (const u of urls) {
+      try {
+        if (!(await caches.match(u))) {
+          const r = await fetch(u);
+          if (!r.ok) throw new Error(u);
+          if (store) await store.put(u, r.clone());
+          await r.arrayBuffer();         // read to the end, so the worker's copy is whole
+        }
+        st.done++;
+        iitwOffWrite(IITW_OFF_BOOKS_KEY, st);
+      } catch (e) {
+        st.saving = false;
+        st.failed = true;
+        iitwOffWrite(IITW_OFF_BOOKS_KEY, st);
+        return false;
+      }
+    }
+    st.saving = false;
+    st.ready = true;
+    st.at = Date.now();
+    iitwOffWrite(IITW_OFF_BOOKS_KEY, st);
+    return true;
+  })().finally(() => { iitwBooksRunning = null; });
+  return iitwBooksRunning;
+}
+
+/* ---------- The «Without internet» panel (menu → Yours) ----------
+   What is saved, how far a save has got, what needs a connection, the
+   hadith books, the space it takes, and how to keep it on an iPhone. */
+let iitwOffPanel = null;
+function iitwCloseOffline() {
+  if (!iitwOffPanel) return;
+  iitwOffPanel.remove();
+  iitwOffPanel = null;
+  document.body.classList.remove("sv-locked");
+}
+function iitwNum(n, ar) {
+  const s = String(n);
+  return ar ? s.replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]) : s;
+}
+function iitwOpenOffline() {
+  iitwCloseOffline();
+  const toast = document.getElementById("svToast");
+  if (toast) toast.hidden = true;           // it would sit on top of the panel
+  const ar = iitwIsArPage();
+  const T = (en, a) => ar ? a : en;
+  const p = document.createElement("div");
+  p.className = "sv-panel off-panel";
+  p.setAttribute("role", "dialog");
+  p.setAttribute("aria-modal", "true");
+  p.setAttribute("aria-label", T("The site without internet", "الموقع بلا إنترنت"));
+  if (ar) p.setAttribute("dir", "rtl");
+  const works = ar
+    ? ["المصحف كاملًا، السور المئة والأربع عشرة، ومعه «التفسير الميسّر» تحت كل آية",
+       "شرح الآيات وكلام الراغب الأصفهاني، والآيات المشروحة تفتح في المصحف وشرحها معها",
+       "«القرآن في حياتك» بأقسامه كلّها، والأحاديث المختارة، والسنّة، والقصص، والأنبياء، والصحابة",
+       "يوم القيامة، والعصر الذهبي، والتوجيه، والبحث في الموقع، و«محفوظاتي»"]
+    : ["The whole Quran, all 114 surahs, with the translation under every verse",
+       "The explanations of the verses; an explained verse opens in the reader with its explanation",
+       "The Quran in Your Life, every section, and the hadith highlights, the Sunnah, the stories, the prophets, the companions",
+       "Judgement Day, the Golden Age, Guidance, the site search, and My saved verses"];
+  const needs = ar
+    ? ["الفيديوهات في آخر الصفحة الرئيسية", "الاستماع إلى التلاوة", "كتب الحديث الستة كاملةً، إلا إذا حفظتها هنا"]
+    : ["The videos at the end of the home page", "Listening to the recitation", "The six hadith books in full, unless you save them here"];
+  p.innerHTML = '<div class="sv-card"><button type="button" class="rp-x sv-x" aria-label="' + T("Close", "إغلاق") + '">✕</button>' +
+    '<h2 class="sv-title">📶 ' + T("The site without internet", "الموقع بلا إنترنت") + '</h2>' +
+    '<p class="sv-sub">' + T("Saved on this device, it opens and reads with no connection — from the icon on your home screen too.",
+                              "يُحفظ على هذا الجهاز، فيفتح ويُقرأ بلا اتصال، ومن الأيقونة على شاشتك الرئيسية أيضًا.") + '</p>' +
+    '<div class="off-status" role="status"></div>' +
+    '<h3 class="off-h">' + T("Works with no connection", "يعمل بلا اتصال") + '</h3>' +
+    '<ul class="off-list">' + works.map(w => "<li>" + w + "</li>").join("") + '</ul>' +
+    '<h3 class="off-h">' + T("Needs a connection", "يحتاج اتصالًا") + '</h3>' +
+    '<ul class="off-list off-needs">' + needs.map(w => "<li>" + w + "</li>").join("") + '</ul>' +
+    '<h3 class="off-h">' + T("The six hadith books, in full", "كتب الحديث الستة كاملةً") + '</h3>' +
+    '<p class="off-books-note">' + T("Bukhari, Muslim, Abu Dawud, at-Tirmidhi, an-Nasa'i and Ibn Majah, in Arabic and English — for the Hadith page, Verify and the references, with no connection. About 10 MB to download; best on Wi-Fi.",
+                                    "البخاري ومسلم وأبو داود والترمذي والنسائي وابن ماجه، بالعربية والإنجليزية، لصفحة الحديث و«تحقَّق» والمراجع بلا اتصال. نحو ١٠ ميجابايت تُنزَّل مرّةً واحدة، والأفضل على الواي فاي.") + '</p>' +
+    '<div class="off-books"></div>' +
+    '<p class="off-space"></p>' +
+    '<p class="off-tip">' + T("On an iPhone, the icon on the home screen keeps its own copy, apart from Safari: open the site from the icon once while connected, and wait until this panel says ✓ Saved",
+                               "على الآيفون: للأيقونة على الشاشة الرئيسية نسختها المحفوظة الخاصة بها، غير نسخة سفاري. افتح الموقع من الأيقونة مرّةً وأنت متصل، وانتظر حتى تقول هذه اللوحة: ✓ محفوظ") + '</p>' +
+    '</div>';
+  document.body.appendChild(p);
+  document.body.classList.add("sv-locked");
+  iitwOffPanel = p;
+  p.addEventListener("click", e => {
+    if (e.target === p) { iitwCloseOffline(); return; }
+    const t = e.target;
+    if (t.closest(".sv-x")) iitwCloseOffline();
+    else if (t.closest(".off-save-now")) { iitwWarmOfflineCache(true); iitwPaintOffline(); }
+    else if (t.closest(".off-books-btn")) { iitwSaveHadithBooks().then(iitwPaintOffline); iitwPaintOffline(); }
+  });
+  try { p.querySelector(".sv-x").focus({ preventScroll: true }); } catch (e) {}
+  iitwPaintOffline();
+}
+
+function iitwOffDate(t, ar) {
+  try {
+    return new Date(t).toLocaleDateString(ar ? "ar-EG" : "en-GB", { day: "numeric", month: "long", year: "numeric" });
+  } catch (e) { return ""; }
+}
+
+async function iitwPaintOffline() {
+  iitwOffMenuLabel();
+  const p = iitwOffPanel;
+  if (!p) return;
+  const ar = iitwIsArPage();
+  const T = (en, a) => ar ? a : en;
+  const box = p.querySelector(".off-status");
+  const st = iitwOffRead(IITW_OFF_KEY);
+  const can = ("serviceWorker" in navigator) && ("caches" in window);
+  let h;
+  if (!can) {
+    h = '<p class="off-line off-no">' + T("This browser cannot keep a copy of the site for use with no connection.",
+                                        "هذا المتصفّح لا يحفظ نسخةً من الموقع للاستخدام بلا اتصال.") + '</p>';
+  } else if (st && st.ready && st.stamp === iitwSiteStamp()) {
+    h = '<p class="off-line off-ok">✓ ' + T("Saved on this device.", "محفوظٌ على هذا الجهاز.") + ' <span class="off-when">' +
+        T("Last saved ", "آخر حفظ: ") + iitwOffDate(st.at, ar) + '</span></p>';
+  } else if (st && st.total && !st.ready) {
+    const pc = Math.min(99, Math.round(100 * st.done / st.total));
+    h = (st.was ? '<p class="off-line off-ok">✓ ' + T("Saved on this device.", "محفوظٌ على هذا الجهاز.") + ' <span class="off-when">' +
+                  T("Last saved ", "آخر حفظ: ") + iitwOffDate(st.was, ar) + '</span></p>' : "") +
+        '<p class="off-line">' + (st.was ? T("Saving the newest version… ", "جارٍ حفظ أحدث نسخة… ") : T("Saving… ", "جارٍ الحفظ… ")) +
+        iitwNum(pc, ar) + (ar ? "٪" : "%") + '</p>' +
+        '<div class="off-bar-track"><div class="off-bar-fill" style="width:' + pc + '%"></div></div>' +
+        (iitwWarming ? "" : navigator.onLine === false
+          ? '<p class="off-when">' + T("It carries on by itself the next time you are connected.", "ويُكمل وحده في المرّة القادمة التي تتصل فيها.") + '</p>'
+          : '<button type="button" class="sv-btn off-save-now">' + T("Carry on saving", "أكمل الحفظ") + '</button>');
+  } else if (st && st.ready) {
+    h = '<p class="off-line off-ok">✓ ' + T("Saved on this device.", "محفوظٌ على هذا الجهاز.") + ' <span class="off-when">' +
+        (iitwWarming ? T("Saving the newest version now…", "جارٍ حفظ أحدث نسخة الآن…")
+          : T("The newest version is saved the next time you are connected.",
+              "وتُحفظ أحدث نسخةٍ من الموقع في المرّة القادمة التي تتصل فيها.")) + '</span></p>';
+  } else {
+    h = '<p class="off-line">' + T("Not saved on this device yet.", "لم يُحفظ على هذا الجهاز بعد.") + '</p>' +
+        (navigator.onLine === false ? '<p class="off-when">' + T("Connect once, and it is saved by itself.", "اتصل مرّةً، ويُحفظ وحده.") + '</p>'
+          : '<button type="button" class="sv-btn off-save-now">' + T("Save it now", "احفظه الآن") + '</button>');
+  }
+  box.innerHTML = h;
+
+  const books = p.querySelector(".off-books");
+  const bs = iitwOffRead(IITW_OFF_BOOKS_KEY);
+  if (iitwBooksRunning && bs) {
+    books.innerHTML = '<p class="off-line">' + T("Saving the books… ", "جارٍ حفظ الكتب… ") + iitwNum(bs.done, ar) + T(" of ", " من ") + iitwNum(bs.total, ar) + '</p>' +
+      '<div class="off-bar-track"><div class="off-bar-fill" style="width:' + Math.round(100 * bs.done / bs.total) + '%"></div></div>';
+  } else if (can) {
+    const n = await iitwHadithBooksSaved();
+    if (p !== iitwOffPanel) return;
+    const all = iitwHadithBookUrls().length;
+    books.innerHTML = n >= all
+      ? '<p class="off-line off-ok">✓ ' + T("The six books are saved on this device.", "الكتب الستة محفوظةٌ على هذا الجهاز.") + '</p>'
+      : (bs && bs.failed ? '<p class="off-when">' + T("The connection was lost before the books were saved; press again to carry on.",
+                                                        "انقطع الاتصال قبل أن تُحفظ الكتب؛ اضغط مرّةً أخرى ليكتمل الحفظ.") + '</p>' : "") +
+        (navigator.onLine === false ? '<p class="off-when">' + T("Connect to save them.", "اتصل لتحفظها.") + '</p>'
+          : '<button type="button" class="sv-btn off-books-btn">' + T("Save the six books", "احفظ الكتب الستة") + '</button>');
+  }
+
+  const space = p.querySelector(".off-space");
+  try {
+    if (navigator.storage && navigator.storage.estimate) {
+      const e = await navigator.storage.estimate();
+      if (p !== iitwOffPanel) return;
+      const mb = Math.max(1, Math.round((e.usage || 0) / 1048576));
+      space.textContent = T("It takes about " + mb + " MB on this device.", "تشغل نحو " + iitwNum(mb, true) + " ميجابايت من مساحة هذا الجهاز.");
+    }
+  } catch (e) {}
+}
+
+/* The menu line (js/nav.js adds the link #offMenu under "Yours"). */
+function iitwOffMenuLabel() {
+  const a = document.getElementById("offMenu");
+  if (!a) return;
+  const ar = iitwIsArPage();
+  const st = iitwOffRead(IITW_OFF_KEY);
+  const mark = st && (st.ready || st.was) ? " ✓" : (st && st.total && iitwWarming ? " …" : "");
+  a.textContent = "📶 " + (ar ? "الموقع بلا إنترنت" : "The site without internet") + mark;
+}
+
+/* ---------- Telling the reader there is no connection ----------
+   Once, quietly, when the page opens with no connection or the connection
+   goes: the reader learns the page is the saved copy, and why a video will
+   not play. Tapping it opens the panel. */
+function iitwOfflineNotice() {
+  if (navigator.onLine !== false) return;
+  const ar = iitwIsArPage();
+  let n = document.getElementById("offNotice");
+  if (!n) {
+    n = document.createElement("button");
+    n.type = "button";
+    n.id = "offNotice";
+    n.className = "off-notice";
+    document.body.appendChild(n);
+    n.addEventListener("click", () => { n.hidden = true; iitwOpenOffline(); });
+  }
+  n.textContent = ar ? "📴 لا يوجد اتصال — تقرأ النسخة المحفوظة على جهازك" : "📴 No connection — you are reading the copy saved on this device";
+  n.hidden = false;
+  clearTimeout(n._h);
+  n._h = setTimeout(() => { n.hidden = true; }, 7000);
+}
+
+document.addEventListener("iitw-offline", () => { if (iitwOffPanel) iitwPaintOffline(); else iitwOffMenuLabel(); });
+document.addEventListener("iitw-lang", () => { if (iitwOffPanel) iitwOpenOffline(); iitwOffMenuLabel(); });
+document.addEventListener("keydown", e => { if (iitwOffPanel && e.key === "Escape") iitwCloseOffline(); });
+document.addEventListener("click", e => {
+  const t = e.target;
+  if (t && t.closest && (t.closest("#offMenu") || t.closest(".off-open") || t.closest(".off-open-link"))) {
+    e.preventDefault();
+    const toast = document.getElementById("svToast");
+    if (toast) toast.hidden = true;
+    iitwOpenOffline();
+  }
+});
+window.addEventListener("offline", iitwOfflineNotice);
+window.addEventListener("online", () => {
+  const n = document.getElementById("offNotice");
+  if (n) n.hidden = true;
+  iitwOutboxSend();
+  setTimeout(iitwWarmOfflineCache, 3000);
+});
+window.iitwOpenOffline = iitwOpenOffline;
+window.iitwOffMenuLabel = iitwOffMenuLabel;
+
 /* Deliberately late: the reader's own page finishes loading first. */
-window.addEventListener("load", () => setTimeout(iitwWarmOfflineCache, 2500));
+window.addEventListener("load", () => {
+  iitwOfflineNotice();
+  if (/^#offline$/.test(location.hash)) iitwOpenOffline();
+  setTimeout(iitwWarmOfflineCache, 2500);
+  setTimeout(iitwOutboxSend, 4000);
+});
 
 /* -------------------------------------------------------------
    THE QURAN IN THE MUSHAF'S OWN TYPEFACE — wherever it appears

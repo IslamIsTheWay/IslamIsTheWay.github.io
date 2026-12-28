@@ -137,7 +137,7 @@
     var i = document.getElementById("siteSearchInput");
     var q = i ? i.value.trim() : "";
     if (q.length < 2) return;
-    location.href = window.iitwAskTarget(q) + encodeURIComponent(q);
+    location.href = (window.iitwPageHref || String)(window.iitwAskTarget(q) + encodeURIComponent(q));
   }
 
   function buildSearch(bar) {
@@ -572,10 +572,36 @@
         var h = d && d.hadiths && d.hadiths[0];
         if (!h) throw new Error(k);
         return String(h.text || "").trim();   /* "" = the edition has the number but no text (at-Tirmidhi 1767) */
+      }).catch(function (err) {
+        /* No connection: the same hadith from the whole book, when the book
+           is saved on this device (the «Without internet» panel saves the
+           six; a book read on the Hadith page is kept too — sw.js). */
+        return fromBook(edition, n).then(function (t) {
+          if (t === null) throw err;
+          return t;
+        });
       });
       hCache[k].catch(function () { delete hCache[k]; });
     }
     return hCache[k];
+  }
+  var books = {};
+  function fromBook(edition, n) {
+    if (!("caches" in window)) return Promise.resolve(null);
+    if (!books[edition]) {
+      books[edition] = caches.match(API + "/" + edition + ".min.json").then(function (r) {
+        if (!r) return null;
+        return r.json().then(function (d) {
+          var map = {};
+          ((d && d.hadiths) || []).forEach(function (h) { map[h.hadithnumber] = String(h.text || "").trim(); });
+          return map;
+        });
+      }).catch(function () { return null; });
+      books[edition].then(function (m) { if (!m) delete books[edition]; });
+    }
+    return books[edition].then(function (map) {
+      return map && Object.prototype.hasOwnProperty.call(map, n) ? map[n] : null;
+    });
   }
 
   function quranHtml(r, ar) {
@@ -663,8 +689,10 @@
     var head = r.k === "q" ? "" : '<div class="rp-src">📚 ' +
       esc(ar ? BOOKS[r.book].ar + " · حديث " + num(r.n, ar) : BOOKS[r.book].en + " · hadith " + r.n) + '</div>';
     return head + '<p class="rp-note">' + (ar
-      ? "تعذّر تحميل النصّ الآن — نصوص الأحاديث تحتاج إلى اتصالٍ بالإنترنت."
-      : "The text could not be loaded just now — hadith texts need an internet connection.") + '</p>';
+      ? "تعذّر تحميل النصّ الآن — نصوص الأحاديث تحتاج إلى اتصالٍ بالإنترنت، إلا إذا حفظتَ كتب الحديث على جهازك: " +
+        '<a href="#offline" class="off-open-link">الموقع بلا إنترنت</a>.'
+      : "The text could not be loaded just now — hadith texts need an internet connection, unless the hadith books are saved on this device: " +
+        '<a href="#offline" class="off-open-link">the site without internet</a>.') + '</p>';
   }
 
   /* ---------- the card ---------- */
@@ -859,6 +887,7 @@
     clearTimeout(t._h);
     t._h = setTimeout(function () { t.hidden = true; }, 4500);
   }
+  window.iitwToast = toast;
 
   /* the ☆ itself: first, before anything else hears the tap (the word
      lens listens on the verse line it sits in) */
@@ -1016,6 +1045,14 @@
         more.appendChild(h);
         more.appendChild(a);
         menuLabel();
+        /* The site without internet (js/main.js, iitwOpenOffline) */
+        if ("serviceWorker" in navigator && !document.getElementById("offMenu")) {
+          var o = document.createElement("a");
+          o.id = "offMenu";
+          o.href = "#offline";
+          more.appendChild(o);
+          if (typeof window.iitwOffMenuLabel === "function") window.iitwOffMenuLabel();
+        }
       }
       var m = /^#saved=([\d,\-]+)$/.exec(location.hash || "");
       if (m) openSaved(m[1].split(",").filter(validKey).slice(0, 100));

@@ -3,8 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Offline | Live by the Quran</title>
+  <title>Not saved on this device | Live by the Quran</title>
   <meta name="robots" content="noindex" />
+  <!-- Shown by sw.js, AT THE ADDRESS THAT WAS ASKED FOR (ar/life/…, verse/…),
+       when there is no connection and that page is not saved. The worker
+       puts a <base> at the root in front of everything here, so these
+       relative links work from any folder, and marks an ar/ address Arabic.
+       One language at a time, like every page: the reader's. -->
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="stylesheet" href="css/style.css?v=202612281833" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
@@ -16,21 +21,37 @@
      stayed English, the language switch did nothing. A reader with no storage gets one that lasts the visit. */
   (function(){function mem(){var d={};return{getItem:function(k){return Object.prototype.hasOwnProperty.call(d,k)?d[k]:null},setItem:function(k,v){d[k]=String(v)},removeItem:function(k){delete d[k]},clear:function(){d={}},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}}}["localStorage","sessionStorage"].forEach(function(n){try{window[n].getItem("iitw")}catch(e){try{Object.defineProperty(window,n,{value:mem(),configurable:true,writable:true})}catch(e2){}}})})();</script>
   <script>(function(){try{var t=localStorage.getItem("iitw-theme");if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}document.documentElement.setAttribute("data-theme",t);var s=parseFloat(localStorage.getItem("iitw-text-scale"));if(s>1&&s<1.6){document.documentElement.style.fontSize=(s*100)+"%";}}catch(e){}})();</script>
+  <!-- The reader's language: an ar/ address, or Arabic chosen on this device. -->
+  <script>(function(){var h=document.documentElement,ar=h.classList.contains("lang-ar");try{ar=ar||localStorage.getItem("iitw-lang")==="ar"}catch(e){}if(ar){h.classList.add("lang-ar");h.lang="ar";h.dir="rtl";document.title="غير محفوظة على هذا الجهاز | عِش بالقرآن";}})();</script>
 </head>
 <body>
-  <div class="topbar"><span class="q-hafs">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span class="en-only"> — In the name of Allah, the Most Gracious, the Most Merciful</span></div>
+  <div class="topbar"><span class="q-hafs">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span class="en-only"> — In the name of Allah, the Most Gracious, the Most Merciful</span></div>
 
-  <section class="hero" style="background-image:none;background:var(--green-pale);padding:90px 0;">
-    <div class="container" style="text-align:center;max-width:640px;">
+  <section class="hero" style="background-image:none;background:var(--green-pale);padding:70px 0;">
+    <div class="container off-page" style="text-align:center;max-width:640px;">
       <img src="img/icon-192.png" alt="" width="88" height="88" style="margin:0 auto 20px;border-radius:20px;" />
-      <h1>You are offline</h1>
-      <p dir="rtl" style="font-family:'Amiri',serif;font-size:1.5rem;color:var(--green-dark);margin-bottom:18px;">لا يوجد اتصال بالإنترنت</p>
-      <p class="lead">This page needs a connection. Reconnect and try again.</p>
-      <p dir="rtl" style="font-family:'Amiri',serif;font-size:1.1rem;">هذه الصفحة تحتاج اتصالًا. أعد الاتصال ثمّ حاول مرّةً أخرى.</p>
-      <div class="cta-row" style="margin-top:26px;">
-        <a href="index.html" class="btn btn-primary">Try the home page — جرّب الصفحة الرئيسية</a>
-        <a href="quran.html" class="btn btn-outline">The Quran — المصحف</a>
+      <h1 class="en-only">This page is not saved on this device yet</h1>
+      <h1 class="ar-only" dir="rtl">هذه الصفحة لم تُحفظ على جهازك بعد</h1>
+      <p class="lead en-only">There is no connection just now. The pages of the site saved on this device open with no connection:</p>
+      <p class="lead ar-only" dir="rtl">لا يوجد اتصالٌ الآن. وصفحات الموقع المحفوظة على هذا الجهاز تفتح بلا اتصال:</p>
+      <div class="cta-row en-only" style="margin-top:22px;">
+        <a href="index.html" class="btn btn-primary">The home page</a>
+        <a href="quran.html" class="btn btn-outline">The Quran</a>
+        <a href="life.html" class="btn btn-outline">The Quran in Your Life</a>
+        <a href="hadith.html" class="btn btn-outline">Hadith</a>
+        <a href="sunnah.html" class="btn btn-outline">The Sunnah</a>
+        <a href="stories.html" class="btn btn-outline">Stories</a>
       </div>
+      <div class="cta-row ar-only" dir="rtl" style="margin-top:22px;">
+        <a href="ar/" class="btn btn-primary">الصفحة الرئيسية</a>
+        <a href="ar/quran.html" class="btn btn-outline">المصحف</a>
+        <a href="ar/life.html" class="btn btn-outline">القرآن في حياتك</a>
+        <a href="ar/hadith.html" class="btn btn-outline">الحديث</a>
+        <a href="ar/sunnah.html" class="btn btn-outline">السنّة</a>
+        <a href="ar/stories.html" class="btn btn-outline">القصص</a>
+      </div>
+      <p class="en-only" style="margin-top:22px;font-size:.92rem;color:var(--text-muted);">This page opens the next time you are connected, and is saved then.</p>
+      <p class="ar-only" dir="rtl" style="margin-top:22px;font-size:.95rem;color:var(--text-muted);">وتفتح هذه الصفحة في المرّة القادمة التي تتصل فيها، وتُحفظ حينها.</p>
     </div>
   </section>
 </body>

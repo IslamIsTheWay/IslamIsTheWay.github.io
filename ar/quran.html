@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="lang-ar">
+<head>
+  <meta charset="UTF-8" />
+  <base href="../" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مكتبة القرآن الكريم — المصحف مع التفسير الميسّر | عِش بالقرآن</title>
+  <meta name="description" content="القرآن الكريم كاملًا، ١١٤ سورة بنص مصحف المدينة وخطّه، وتحت كل آية التفسير الميسّر، مع شروحٍ مبسّطة لآياتٍ مختارة، والاستماع إلى كل آية وتكرارها للحفظ." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="apple-touch-icon" href="img/logo-emblem.png" />
+  <link rel="stylesheet" href="css/style.css?v=202612281819" />
+  <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="canonical" href="https://livebythequran.com/ar/quran.html" />
+  <!-- twins: tools/arpages.py -->
+  <link rel="alternate" hreflang="en" href="https://livebythequran.com/quran.html" />
+  <link rel="alternate" hreflang="ar" href="https://livebythequran.com/ar/quran.html" />
+  <link rel="alternate" hreflang="x-default" href="https://livebythequran.com/quran.html" />
+  <!-- /twins -->
+  <!-- Social sharing. Title and description are taken from this
+       page's own tags so they cannot drift from what it says. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="عِش بالقرآن" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:title" content="مكتبة القرآن الكريم — المصحف مع التفسير الميسّر | عِش بالقرآن" />
+  <meta property="og:description" content="القرآن الكريم كاملًا، ١١٤ سورة بنص مصحف المدينة وخطّه، وتحت كل آية التفسير الميسّر، مع شروحٍ مبسّطة لآياتٍ مختارة، والاستماع إلى كل آية وتكرارها للحفظ." />
+  <meta property="og:url" content="https://livebythequran.com/ar/quran.html" />
+  <meta property="og:image" content="https://livebythequran.com/img/share-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="عِش بالقرآن — القرآن والحديث والأنبياء والصحابة، بكلامٍ بسيط" />
+  <meta name="twitter:image" content="https://livebythequran.com/img/share-card.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="مكتبة القرآن الكريم — المصحف مع التفسير الميسّر | عِش بالقرآن" />
+  <meta name="twitter:description" content="القرآن الكريم كاملًا، ١١٤ سورة بنص مصحف المدينة وخطّه، وتحت كل آية التفسير الميسّر، مع شروحٍ مبسّطة لآياتٍ مختارة، والاستماع إلى كل آية وتكرارها للحفظ." />
+  <!-- Installable as an app (PWA). The service worker is network-first and
+       cannot cause a stale page — see the note at the top of sw.js. -->
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#1e7e45" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="عِش بالقرآن" />
+  <!-- The theme is stamped on <html> BEFORE anything is painted: without
+       this the page flashes white and then turns dark, which reads as a
+       fault. A reader who has not chosen follows the phone (js/reading.js). -->
+  <script>/* Storage blocked (private browsing, strict settings) must not break the site: every page reads its
+     language, theme and progress from localStorage, and an unguarded read THREW — i18n stopped, the Arabic page
+     stayed English, the language switch did nothing. A reader with no storage gets one that lasts the visit. */
+  (function(){function mem(){var d={};return{getItem:function(k){return Object.prototype.hasOwnProperty.call(d,k)?d[k]:null},setItem:function(k,v){d[k]=String(v)},removeItem:function(k){delete d[k]},clear:function(){d={}},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}}}["localStorage","sessionStorage"].forEach(function(n){try{window[n].getItem("iitw")}catch(e){try{Object.defineProperty(window,n,{value:mem(),configurable:true,writable:true})}catch(e2){}}})})();</script>
+  <script>(function(){try{var t=localStorage.getItem("iitw-theme");if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}document.documentElement.setAttribute("data-theme",t);var s=parseFloat(localStorage.getItem("iitw-text-scale"));if(s>1&&s<1.6){document.documentElement.style.fontSize=(s*100)+"%";}}catch(e){}})();</script>
+  <script>try{localStorage.setItem("iitw-lang","ar")}catch(e){}</script>
+</head>
+<body>
+
+  <div class="topbar"><span class="q-hafs">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span class="en-only"> — In the name of Allah, the Most Gracious, the Most Merciful</span></div>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="ar/index.html" class="brand">
+        <img class="logo-mosque" src="img/logo-emblem.png" alt="Live by the Quran" width="46" height="46" />
+        <span class="brand-name">Live by the Quran</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav">
+        <a href="ar/index.html">Home</a>
+        <a href="ar/quran.html">Quran</a>
+        <a href="ar/prophets.html">Prophets</a>
+        <a href="ar/companions.html">Companions</a>
+        <a href="ar/hadith.html">Hadith</a>
+        <a href="ar/sunnah.html">Sunnah</a>
+        <a href="ar/stories.html">Stories</a>
+        <a href="ar/judgement.html">Judgement Day</a>
+        <a href="ar/golden.html">Golden Age</a>
+        <a href="ar/guidance.html">Guidance</a>
+        <a href="ar/life.html">Quran in Life</a>
+        <a href="ar/verify.html">Verify</a>
+        <a href="ar/courses.html">Courses</a>
+        <a href="ar/search.html">Search</a>
+        <a href="login.html" class="nav-login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-hero ph-photo ph-quran">
+    <div class="container">
+      <h1>The Quran Library</h1>
+      <p>All 114 surahs in one place. Search by name or meaning, filter by Makkah or Madinah, and open any surah to read it in Arabic with an English translation.</p>
+    </div>
+  </div>
+
+  <!-- ===== Tadabbur — how to read a surah here: FIRST, and short =====
+       The owner, 15 December 2026: the explanation of the 🧠 Tadabbur button
+       sat at the END of this page, under the surah list — "if I'm looking
+       for a surah, I'm clicking on that. I'm not going until the end of the
+       page". It is back at the top, but SHORT: what the button does and
+       where it is, the five questions, and the one-line notice. The long
+       part (why ponder at all, the verse that asks it, who it was asking)
+       is folded under one tap, so the surah list is not pushed down the way
+       the full text pushed it (4.6 screens on a computer, 8.6 on a phone).
+       Filled by renderTadabburIntro() in js/quran.js from TADABBUR_INTRO. -->
+  <section class="pattern-bg tad-top" id="tadabbur">
+    <div class="container">
+      <div id="tadabburIntro"></div>
+      <p class="tad-allpages"><a href="ar/verse/index.html"><span class="en-only">Every explained verse, each on its own page →</span><span class="ar-only" dir="rtl">كلّ الآيات المشروحة، لكلّ آيةٍ صفحتها ←</span></a></p>
+    </div>
+  </section>
+
+  <!-- ===== Reader sign-in, and the verse you stopped at ===== -->
+  <section style="padding-bottom:0;">
+    <div class="container">
+      <div class="reader-box" id="readerBox"></div>
+    </div>
+  </section>
+
+  <!-- ===== الوِرْد اليومي — the daily reading commitment =====
+       You choose an amount once; after that this hands you today's page by
+       itself, following the Mushaf order, and you mark it read.
+
+       Placed ABOVE the tadabbur intro and the grid because for a reader who
+       has set a commitment it is the reason they opened the page — it should
+       not have to be scrolled for. Rendered from js/wird.js. -->
+  <section id="wird">
+    <div class="container">
+      <div id="wirdBox"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="surah-toolbar">
+        <input type="text" id="surahSearch" placeholder="Search (e.g. Yusuf, Light, 36) — Arabic works too" dir="auto" />
+        <select id="reciterSelect" title="Choose your reciter" aria-label="Choose reciter"></select>
+        <select id="placeFilter">
+          <option value="all">All Revelations</option>
+          <option value="Meccan">Meccan</option>
+          <option value="Medinan">Medinan</option>
+        </select>
+      </div>
+      <!-- A reader almost always arrives with a WORD, not a surah number.
+           js/quran-search.js searches the Mushaf text already in the page —
+           whole words only, marks ignored — and opens the surah at the
+           verse. A Latin word searches the translation instead. -->
+      <div class="qsearch">
+        <label class="qsearch-label" for="qWordSearch">
+          <span class="en-only">🔎 Search the Quran's own words — every verse the word occurs in</span>
+          <span class="ar-only" dir="rtl">🔎 ابحث في كلمات القرآن — كلّ آيةٍ وردت فيها الكلمة</span>
+        </label>
+        <div class="qsearch-row">
+          <input type="text" id="qWordSearch" dir="auto" autocomplete="off"
+                 placeholder="orphan · patience — Arabic works too" />
+          <button type="button" class="qsearch-btn" onclick="iitwQuranWordSearch()">
+            <span class="en-only">Search</span><span class="ar-only" dir="rtl">ابحث</span>
+          </button>
+        </div>
+        <div id="qWordResults" class="qsearch-results"></div>
+      </div>
+      <div class="surah-grid" id="surahGrid"></div>
+    </div>
+  </section>
+
+  <!-- Surah Reader Modal -->
+  <div class="modal-overlay" id="surahModal">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h2 id="modalTitle">Surah</h2>
+          <div class="arabic" id="modalArabicTitle"></div>
+        </div>
+        <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Live by the Quran</h4>
+          <p>A resource for learning the Quran, the Prophets, and the Companions of Prophet Muhammad ﷺ — built to inform, inspire, and guide.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="ar/quran.html">Quran Library</a></li>
+            <li><a href="ar/prophets.html">Prophets in Islam</a></li>
+            <li><a href="ar/companions.html">Companions</a></li>
+            <li><a href="ar/hadith.html">Hadith</a></li>
+            <li><a href="ar/sunnah.html">Sunnah</a></li>
+            <li><a href="ar/stories.html">Stories of the Prophet صلى الله عليه وسلم</a></li>
+            <li><a href="ar/judgement.html">The Day of Judgement</a></li>
+            <li><a href="ar/golden.html">The Golden Age of Islam</a></li>
+            <li><a href="ar/guidance.html">Guidance</a></li>
+            <li><a href="ar/life.html">The Quran in Your Life</a></li>
+            <li><a href="ar/courses.html">Courses</a></li>
+            <li><a href="ar/search.html">Search</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="#feedback">Send feedback</a></li>
+            <li>Islamic Wisdom for Every Heart</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Live by the Quran. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/data.js?v=202612281819"></script>
+  <!-- Reader accounts: the username, the password, and the saved verse. -->
+  <script src="js/account.js?v=202612281819"></script>
+  <!-- Tadabbur data. MUST load before quran.js, which calls
+       iitwTadabburFor() while building the surah reader. -->
+  <!-- The main idea of each surah. Loads before quran.js, which shows it
+       at the top of the Tadabbur panel on every surah that has one. -->
+  <script src="js/concepts.js?v=202612281819"></script>
+  <script src="js/tadabbur.js?v=202612281819"></script>
+  <!-- The story of the surah, for the "Full explanation" button. Ten surahs so far. -->
+  <script src="js/surah-story.js?v=202612281819"></script>
+  <!-- The 🔬 panel: what a verse said before anyone could check it.
+       Every card is GRADED and one is graded not-established on
+       purpose. Read the six rules at the top of the file. -->
+  <script src="js/miracles.js?v=202612281819"></script>
+  <!-- WHY THIS TENSE. The owner asked for this by name: why a thing is
+       said in the past when it has not happened, why the imperfect where
+       something repeats, and what would change if it were the other way.
+       Keyed "surah:ayah" and merged into the tadabbur panel at render
+       time, so a verse can carry a verb-form note whether or not it has a
+       tadabbur block of its own. Every quotation in it was checked
+       against js/quran-text.js. -->
+  <script src="js/tadabbur-tense.js?v=202612281819"></script>
+  <!-- The whole Quran, stored in this repo. Loaded BEFORE quran.js,
+       which reads it in openSurah(). This is what makes a surah open
+       with no connection. -->
+  <script src="js/quran-text.js?v=202612281819"></script>
+  <!-- Ar-Raghib al-Isfahani's tafsir: the small index of what exists, and
+       the code for his part of the 🧠 boxes. The notes and his full text are
+       separate files, fetched only once 🧠 is pressed (the top of js/raghib.js). -->
+  <!-- The Quran in Your Life, verse by verse: each verse it holds gets a
+       🌱 "Live this verse" button (iitwLiveBtnHtml in js/quran.js). -->
+  <script src="js/life-index.js?v=202612281819"></script>
+  <script src="js/raghib-index.js?v=202612281819"></script>
+  <script src="js/raghib.js?v=202612281819"></script>
+  <!-- The reciters: one list for the reader and the verse pages. BEFORE quran.js. -->
+  <script src="js/reciters.js?v=202612281819"></script>
+  <script src="js/quran.js?v=202612281819"></script>
+  <!-- The daily commitment. Loaded AFTER quran.js because it calls openSurah()
+       to hand the reader today's page, and after data.js because it maps a
+       Mushaf page to a surah through SURAHS. -->
+  <!-- Search the Quran's own words. Needs quran-text.js (the Mushaf text)
+       and quran.js (the reader it opens the verse in), both above. -->
+  <script src="js/quran-search.js?v=202612281819"></script>
+  <script src="js/wird.js?v=202612281819"></script>
+  <script src="js/wordlens.js?v=202612281819"></script>
+  <script src="js/resume.js?v=202612281819"></script>
+  <script src="js/main.js?v=202612281819"></script>
+  <script src="js/reading.js?v=202612281819"></script>
+  <script src="js/nav.js?v=202612281819"></script>
+  <script src="js/i18n.js?v=202612281819"></script>
+  <script>
+    /* ================= الوِرْد اليومي — the daily reading =================
+       Two states only, because a third would be a settings screen and this
+       has to be usable in ten seconds:
+         · no commitment yet  → choose one
+         · a commitment       → today's pages, open them, mark them read
+    ------------------------------------------------------------------- */
+    function wirdArNum(n) {
+      return String(n).replace(/[0-9]/g, d => "٠١٢٣٤٥٦٧٨٩"[+d]);
+    }
+
+    /* wirdArDays() lives in js/wird.js so the Quran page and the home
+       page cannot drift apart on this. */
+
+    function wirdPagesLabel(pages) {
+      const en = pages.length === 1 ? "Page " + pages[0]
+                                    : "Pages " + pages[0] + "–" + pages[pages.length - 1];
+      const ar = pages.length === 1 ? "صفحة " + wirdArNum(pages[0])
+                                    : "الصفحات " + wirdArNum(pages[0]) + "–" + wirdArNum(pages[pages.length - 1]);
+      return { en, ar };
+    }
+
+    /* Which surahs today's pages fall in — so the reader knows what they are
+       about to read before they open it. */
+    function wirdWhatIsOnThem(pages) {
+      const names = [], namesAr = [];
+      pages.forEach(p => wirdSurahsOnPage(p).forEach(s => {
+        if (names.indexOf(s.name) === -1) { names.push(s.name); namesAr.push(s.arabic); }
+      }));
+      return { en: names.join(", "), ar: namesAr.join("، ") };
+    }
+
+    /* ---------- The streak, and the days that are marked ----------
+       The Duolingo shape he asked for: the number grows, certain days are
+       special, and the celebration gets louder as it climbs (tier 1 to 4).
+
+       One rule kept from the card above it — no milestone congratulates the
+       NUMBER on its own. Each one turns it back into the thing it is for. A
+       counter that made the streak the achievement would undo the reminder
+       printed on the button. */
+    function wirdStreakHtml(streak) {
+      if (!streak) return "";
+      const hit = wirdMilestoneFor(streak);       // reached exactly today
+      const next = wirdNextMilestone(streak);
+      const earned = wirdEarned(streak);
+
+      let html = `<div class="wird-streak-box${hit ? " is-milestone tier-" + hit.tier : ""}">`;
+
+      /* The day count. It is the number he asked to see grow. */
+      html += `<div class="wird-count">
+          <span class="wird-count-n en-only">${streak}</span>
+          <span class="wird-count-n ar-only" dir="rtl">${wirdArNum(streak)}</span>
+          <span class="wird-count-l en-only">day${streak === 1 ? "" : "s"} without breaking</span>
+          <span class="wird-count-l ar-only" dir="rtl">${wirdArDays(streak)} بلا انقطاع</span>
+        </div>`;
+
+      // Reached a marked day today — the celebration.
+      if (hit) {
+        html += `<div class="wird-milestone">
+            <div class="wird-ms-ico">${hit.icon}</div>
+            <div class="wird-ms-t en-only">${hit.en}</div>
+            <div class="wird-ms-t ar-only" dir="rtl">${hit.ar}</div>
+            <div class="wird-ms-n en-only">${hit.noteEn}</div>
+            <div class="wird-ms-n ar-only" dir="rtl">${hit.noteAr}</div>
+          </div>`;
+      } else if (next) {
+        html += `<div class="wird-next">
+            <div class="wird-next-bar"><span style="width:${next.pct}%"></span></div>
+            <div class="wird-next-t">
+              <span class="en-only">${next.left} more day${next.left === 1 ? "" : "s"} to ${next.m.icon} ${next.m.en.toLowerCase()}</span>
+              <span class="ar-only" dir="rtl">${wirdArNum(next.left)} ${wirdArDays(next.left)} إلى ${next.m.icon} ${next.m.ar}</span>
+            </div>
+          </div>`;
+      }
+
+      // The days already passed.
+      if (earned.length) {
+        html += `<div class="wird-badges">` +
+          earned.map(m => `<span class="wird-badge-i tier-${m.tier}"
+            title="${m.en} — ${m.ar}">${m.icon}</span>`).join("") + `</div>`;
+      }
+
+      return html + `</div>`;
+    }
+
+    function renderWird() {
+      const host = document.getElementById("wirdBox");
+      if (!host || typeof wirdLoad !== "function") return;
+      const w = wirdLoad();
+
+      /* ---- No commitment yet: choose one ---- */
+      if (!w) {
+        host.innerHTML = `
+          <div class="wird-card wird-setup">
+            <div class="wird-head">
+              <span class="wird-badge">📖 <span class="en-only">Daily reading</span><span class="ar-only" dir="rtl">الوِرْد اليومي</span></span>
+              <h2 class="en-only">Commit to a little, every day</h2>
+              <h2 class="ar-only" dir="rtl">التزِم بالقليل، كلَّ يوم</h2>
+              <p class="en-only">Choose an amount. From tomorrow this page hands you the next pages by itself, in order, and you mark them when you have read them.</p>
+              <p class="ar-only" dir="rtl">اختر القدر، ثم تتكفّل هذه الصفحة بأن تعطيك التالي بترتيبه، وتضع العلامة إذا قرأت.</p>
+              <!-- Wording taken from the source, not from the paraphrase that
+                   is usually quoted: al-Bukhari 6464 reads
+                   "أَحَبَّ الأَعْمَالِ أَدْوَمُهَا إِلَى اللَّهِ", not
+                   "أحب الأعمال إلى الله أدومها". Checked against the text. -->
+              <p class="wird-hadith en-only">He ﷺ said: aim right, come near — and know that the deed most beloved to Allah is the most constant one, even if it is little.</p>
+              <p class="wird-hadith ar-only" dir="rtl">قال ﷺ: «سَدِّدُوا وَقَارِبُوا… وَأَنَّ أَحَبَّ الأَعْمَالِ أَدْوَمُهَا إِلَى اللَّهِ، وَإِنْ قَلَّ».</p>
+              <div class="tad-ref">Sahih al-Bukhari, Book of Softening the Hearts, Hadith 6464 — Aishah</div>
+            </div>
+            <div class="wird-plans">
+              ${WIRD_PLANS.map(p => `
+                <button type="button" class="wird-plan" data-plan="${p.id}">
+                  <span class="wird-plan-t en-only">${p.en}</span>
+                  <span class="wird-plan-t ar-only" dir="rtl">${p.ar}</span>
+                  <span class="wird-plan-n en-only">${p.noteEn}</span>
+                  <span class="wird-plan-n ar-only" dir="rtl">${p.noteAr}</span>
+                </button>`).join("")}
+            </div>
+            <label class="wird-start">
+              <span class="en-only">Start from Mushaf page</span>
+              <span class="ar-only" dir="rtl">ابدأ من صفحة</span>
+              <input type="number" id="wirdStartPage" min="1" max="604" value="1" />
+            </label>
+            <p class="wird-note en-only">Saved on this device only — there is no account and no server behind this.</p>
+            <p class="wird-note ar-only" dir="rtl">محفوظ على هذا الجهاز فقط — لا حساب ولا خادم وراء هذا.</p>
+          </div>`;
+
+        host.querySelectorAll(".wird-plan").forEach(b => {
+          b.addEventListener("click", () => {
+            const start = parseInt(document.getElementById("wirdStartPage").value, 10) || 1;
+            wirdStart(b.getAttribute("data-plan"), start);
+            renderWird();
+          });
+        });
+        if (window.applyI18n) window.applyI18n();
+        return;
+      }
+
+      /* ---- A commitment exists: today's reading ---- */
+      const pages = wirdTodaysPages(w);
+      const done = wirdDoneToday(w);
+      const lbl = wirdPagesLabel(pages);
+      const on = wirdWhatIsOnThem(pages);
+      const streak = wirdStreak(w);
+      const plan = WIRD_PLANS.filter(p => p.id === w.plan)[0] || WIRD_PLANS[0];
+      /* One page out of 604 rounds to 0%, which draws an empty bar on the
+         very day someone starts — the worst possible moment to show nothing.
+         Any progress at all gets a visible sliver. */
+      const rawPct = ((w.doneCount || 0) / MUSHAF_PAGES) * 100;
+      const pct = w.doneCount ? Math.min(100, Math.max(1.5, rawPct)) : 0;
+
+      host.innerHTML = `
+        <div class="wird-card ${done ? "is-done" : ""}">
+          <div class="wird-top">
+            <span class="wird-badge">📖 <span class="en-only">Today's reading</span><span class="ar-only" dir="rtl">ورد اليوم</span></span>
+            ${streak > 0 ? `<span class="wird-streak" title="Days in a row — two rest days a week do not break it">
+              <span class="en-only">${streak} day${streak === 1 ? "" : "s"} in a row</span>
+              <span class="ar-only" dir="rtl">${wirdArNum(streak)} ${streak === 1 ? "يوم" : wirdArDays(streak) + " على التوالي"}</span></span>` : ""}
+          </div>
+
+          <div class="wird-assign">
+            <div class="wird-pages en-only">${lbl.en}</div>
+            <div class="wird-pages ar-only" dir="rtl">${lbl.ar}</div>
+            ${on.en ? `<div class="wird-in en-only">in ${on.en}</div>
+                       <div class="wird-in ar-only" dir="rtl">في ${on.ar}</div>` : ""}
+          </div>
+
+          ${done ? `
+            <div class="wird-done-msg">
+              <span class="en-only">✅ Read today — may Allah accept it from you. Tomorrow continues from page ${w.cursor}.</span>
+              <span class="ar-only" dir="rtl">✅ قُرِئ اليوم — تقبّل الله منك. وغدًا يبدأ من صفحة ${wirdArNum(w.cursor)}.</span>
+            </div>` : `
+            <!-- THE INTENTION, ON THE BUTTON ITSELF.
+                 The owner was explicit: you are not reading this to put a
+                 click. So the reminder is not a footnote — it is the last
+                 thing read before the tick is pressed. -->
+            <div class="wird-niyyah">
+              <span class="en-only">You are not reading this to tick a box. You are reading it for Allah — the mark is only so you know where to carry on from.</span>
+              <span class="ar-only" dir="rtl">لستَ تقرأ لتضع علامة. إنما تقرأ لله — والعلامة لتعرف من أين تُكمل، لا غير.</span>
+            </div>
+            <div class="wird-actions">
+              <button type="button" class="btn btn-primary" id="wirdOpen">
+                <span class="en-only">Open it and read</span><span class="ar-only" dir="rtl">افتح واقرأ</span></button>
+              <button type="button" class="btn btn-outline" id="wirdDone">
+                <span class="en-only">I have read it</span><span class="ar-only" dir="rtl">قرأتُها</span></button>
+            </div>`}
+
+          <div class="wird-progress" title="Toward a complete Quran">
+            <div class="wird-progress-bar"><span style="width:${pct}%"></span></div>
+            <div class="wird-progress-t">
+              <span class="en-only">${w.doneCount || 0} of ${MUSHAF_PAGES} pages · ${plan.en.toLowerCase()}</span>
+              <span class="ar-only" dir="rtl">${wirdArNum(w.doneCount || 0)} من ${wirdArNum(MUSHAF_PAGES)} صفحة · ${plan.ar}</span>
+            </div>
+          </div>
+
+          ${wirdStreakHtml(streak)}
+
+          <button type="button" class="wird-change" id="wirdChange">
+            <span class="en-only">Change or stop this commitment</span>
+            <span class="ar-only" dir="rtl">غيّر الالتزام أو أوقفه</span>
+          </button>
+        </div>`;
+
+      const openBtn = document.getElementById("wirdOpen");
+      if (openBtn) {
+        openBtn.addEventListener("click", () => {
+          const s = wirdSurahToOpen(pages[0]);
+          if (s && typeof openSurah === "function") openSurah(s);
+        });
+      }
+      const doneBtn = document.getElementById("wirdDone");
+      if (doneBtn) {
+        doneBtn.addEventListener("click", () => { wirdMarkDone(w); renderWird(); });
+      }
+      document.getElementById("wirdChange").addEventListener("click", () => {
+        const msg = document.documentElement.lang === "ar"
+          ? "هل تريد إيقاف هذا الالتزام؟ سيُحذف تقدّمك على هذا الجهاز."
+          : "Stop this commitment? Your progress on this device will be removed.";
+        if (window.confirm(msg)) { wirdClear(); renderWird(); }
+      });
+
+      if (window.applyI18n) window.applyI18n();
+    }
+
+    renderWird();
+
+  </script>
+</body>
+</html>

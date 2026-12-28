@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="lang-ar">
+<head>
+  <meta charset="UTF-8" />
+  <base href="../" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مجموعة الأحاديث — صحيح البخاري وصحيح مسلم | عِش بالقرآن</title>
+  <meta name="description" content="صحيح البخاري وصحيح مسلم كاملَين بنصّهما العربي مع البحث فيهما، وأحاديث مختارة مشروحة بكلامٍ بسيط." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="apple-touch-icon" href="img/logo-emblem.png" />
+  <link rel="stylesheet" href="css/style.css?v=202612281819" />
+  <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    .collection-tabs { display:flex; gap:12px; justify-content:center; margin-bottom:28px; flex-wrap:wrap; }
+    .collection-tabs button { padding:12px 28px; border:2px solid var(--green); background:transparent; color:var(--green); border-radius:10px; font-size:1rem; font-weight:600; cursor:pointer; transition:all .2s; }
+    .collection-tabs button.active { background:var(--green-fill); color:#fff; }
+    .collection-tabs button:hover:not(.active) { background:var(--green-light); }
+    .chapter-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px; margin-bottom:32px; }
+    .chapter-btn { padding:16px; border:1px solid var(--border); border-radius:10px; background:var(--card); text-align:left; cursor:pointer; transition:all .2s; }
+    .chapter-btn:hover { border-color:var(--green); background:var(--green-light); }
+    .chapter-btn .ch-num { font-size:.85rem; color:var(--gold-ink); font-weight:700; }
+    .chapter-btn .ch-name { font-size:1rem; color:var(--green-dark); font-weight:600; margin-top:4px; }
+    .chapter-btn .ch-count { font-size:.8rem; color:var(--text-muted); margin-top:2px; }
+    .back-btn { display:inline-flex; align-items:center; gap:6px; padding:10px 20px; border:1px solid var(--border); border-radius:8px; background:var(--card); cursor:pointer; font-size:.95rem; color:var(--green); margin-bottom:20px; }
+    .back-btn:hover { background:var(--green-light); }
+    .full-hadith-card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:24px; margin-bottom:16px; }
+    .full-hadith-card .h-number { font-size:.85rem; color:var(--gold-ink); font-weight:700; margin-bottom:8px; }
+    .full-hadith-card .h-arabic { font-family:'Amiri',serif; font-size:1.25rem; line-height:2; direction:rtl; text-align:right; color:var(--green-dark); margin-bottom:14px; padding:12px; background:var(--green-pale); border-radius:8px; }
+    .full-hadith-card .h-english { font-size:.95rem; line-height:1.7; color:var(--text); }
+    .loading-msg { text-align:center; padding:40px; color:var(--text-muted); font-size:1.1rem; }
+    .search-info { text-align:center; color:var(--text-muted); margin-bottom:16px; font-size:.9rem; }
+    .hadith-search-box { max-width:700px; margin:0 auto 24px; position:relative; }
+    .hadith-search-box input { width:100%; padding:14px 20px; border:1px solid #ddd; border-radius:10px; font-size:1rem; }
+    .hadith-search-box input::placeholder { color:#aaa; }
+    .pagination { display:flex; justify-content:center; gap:8px; margin-top:24px; flex-wrap:wrap; }
+    .pagination button { padding:8px 16px; border:1px solid var(--border); border-radius:6px; background:var(--card); color:var(--text-dark); cursor:pointer; }
+    .pagination button.active { background:var(--green-fill); color:#fff; border-color:var(--green); }
+    .pagination button:hover:not(.active) { background:var(--green-light); }
+    .curated-section { margin-bottom:40px; }
+    .section-toggle { text-align:center; margin-bottom:24px; }
+    .section-toggle button { padding:10px 24px; border:1px solid var(--green); border-radius:8px; background:transparent; color:var(--green); cursor:pointer; font-size:.95rem; }
+    .section-toggle button:hover { background:var(--green-light); }
+  </style>
+  <link rel="canonical" href="https://livebythequran.com/ar/hadith.html" />
+  <!-- twins: tools/arpages.py -->
+  <link rel="alternate" hreflang="en" href="https://livebythequran.com/hadith.html" />
+  <link rel="alternate" hreflang="ar" href="https://livebythequran.com/ar/hadith.html" />
+  <link rel="alternate" hreflang="x-default" href="https://livebythequran.com/hadith.html" />
+  <!-- /twins -->
+  <!-- Social sharing. Title and description are taken from this
+       page's own tags so they cannot drift from what it says. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="عِش بالقرآن" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:title" content="مجموعة الأحاديث — صحيح البخاري وصحيح مسلم | عِش بالقرآن" />
+  <meta property="og:description" content="صحيح البخاري وصحيح مسلم كاملَين بنصّهما العربي مع البحث فيهما، وأحاديث مختارة مشروحة بكلامٍ بسيط." />
+  <meta property="og:url" content="https://livebythequran.com/ar/hadith.html" />
+  <meta property="og:image" content="https://livebythequran.com/img/share-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="عِش بالقرآن — القرآن والحديث والأنبياء والصحابة، بكلامٍ بسيط" />
+  <meta name="twitter:image" content="https://livebythequran.com/img/share-card.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="مجموعة الأحاديث — صحيح البخاري وصحيح مسلم | عِش بالقرآن" />
+  <meta name="twitter:description" content="صحيح البخاري وصحيح مسلم كاملَين بنصّهما العربي مع البحث فيهما، وأحاديث مختارة مشروحة بكلامٍ بسيط." />
+  <!-- Installable as an app (PWA). The service worker is network-first and
+       cannot cause a stale page — see the note at the top of sw.js. -->
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#1e7e45" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="عِش بالقرآن" />
+  <!-- The theme is stamped on <html> BEFORE anything is painted: without
+       this the page flashes white and then turns dark, which reads as a
+       fault. A reader who has not chosen follows the phone (js/reading.js). -->
+  <script>/* Storage blocked (private browsing, strict settings) must not break the site: every page reads its
+     language, theme and progress from localStorage, and an unguarded read THREW — i18n stopped, the Arabic page
+     stayed English, the language switch did nothing. A reader with no storage gets one that lasts the visit. */
+  (function(){function mem(){var d={};return{getItem:function(k){return Object.prototype.hasOwnProperty.call(d,k)?d[k]:null},setItem:function(k,v){d[k]=String(v)},removeItem:function(k){delete d[k]},clear:function(){d={}},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}}}["localStorage","sessionStorage"].forEach(function(n){try{window[n].getItem("iitw")}catch(e){try{Object.defineProperty(window,n,{value:mem(),configurable:true,writable:true})}catch(e2){}}})})();</script>
+  <script>(function(){try{var t=localStorage.getItem("iitw-theme");if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}document.documentElement.setAttribute("data-theme",t);var s=parseFloat(localStorage.getItem("iitw-text-scale"));if(s>1&&s<1.6){document.documentElement.style.fontSize=(s*100)+"%";}}catch(e){}})();</script>
+  <script>try{localStorage.setItem("iitw-lang","ar")}catch(e){}</script>
+</head>
+<body>
+
+  <div class="topbar"><span class="q-hafs">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span class="en-only"> — In the name of Allah, the Most Gracious, the Most Merciful</span></div>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="ar/index.html" class="brand">
+        <img class="logo-mosque" src="img/logo-emblem.png" alt="Live by the Quran" width="46" height="46" />
+        <span class="brand-name">Live by the Quran</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav">
+        <a href="ar/index.html">Home</a>
+        <a href="ar/quran.html">Quran</a>
+        <a href="ar/prophets.html">Prophets</a>
+        <a href="ar/companions.html">Companions</a>
+        <a href="ar/hadith.html">Hadith</a>
+        <a href="ar/sunnah.html">Sunnah</a>
+        <a href="ar/stories.html">Stories</a>
+        <a href="ar/judgement.html">Judgement Day</a>
+        <a href="ar/golden.html">Golden Age</a>
+        <a href="ar/guidance.html">Guidance</a>
+        <a href="ar/life.html">Quran in Life</a>
+        <a href="ar/verify.html">Verify</a>
+        <a href="ar/courses.html">Courses</a>
+        <a href="ar/search.html">Search</a>
+        <a href="login.html" class="nav-login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-hero ph-photo ph-hadith">
+    <div class="container">
+      <h1>Hadith Collection</h1>
+      <p class="en-only">The complete Sahih al-Bukhari (~7,563 hadith) and Sahih Muslim (~7,500 hadith) — the two most authentic collections of the sayings of Prophet Muhammad ﷺ. Browse book by book, or search in Arabic or English.</p>
+      <p class="ar-only" dir="rtl">صحيحا البخاري (نحو ٧٥٦٣ حديثًا) ومسلم (نحو ٧٥٠٠ حديث) كاملين — أصحّ كتابين في حديث النبي ﷺ. تصفّح الكتب كتابًا كتابًا، أو ابحث بالعربية أو بالإنجليزية.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="hadith-search-box">
+        <input type="text" id="hadithSearch" placeholder="Search in English or Arabic…" dir="auto" />
+      </div>
+      <div id="arVoiceBar"></div>
+      <div id="searchInfo" class="search-info" style="display:none;"></div>
+
+      <div class="collection-tabs" id="collectionTabs">
+        <button class="active" data-col="curated">Highlights</button>
+        <button data-col="bukhari">Sahih al-Bukhari</button>
+        <button data-col="muslim">Sahih Muslim</button>
+      </div>
+
+      <div id="contentArea">
+        <div class="loading-msg" id="loadingMsg" style="display:none;"><span class="en-only">Loading hadith collection... Please wait.</span><span class="ar-only" dir="rtl">جارٍ تحميل الكتاب… انتظر قليلًا.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Live by the Quran</h4>
+          <p>A resource for learning the Quran, the Prophets, and the Companions of Prophet Muhammad ﷺ — built to inform, inspire, and guide.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="ar/quran.html">Quran Library</a></li>
+            <li><a href="ar/prophets.html">Prophets in Islam</a></li>
+            <li><a href="ar/companions.html">Companions</a></li>
+            <li><a href="ar/hadith.html">Hadith</a></li>
+            <li><a href="ar/sunnah.html">Sunnah</a></li>
+            <li><a href="ar/stories.html">Stories of the Prophet صلى الله عليه وسلم</a></li>
+            <li><a href="ar/judgement.html">The Day of Judgement</a></li>
+            <li><a href="ar/golden.html">The Golden Age of Islam</a></li>
+            <li><a href="ar/guidance.html">Guidance</a></li>
+            <li><a href="ar/life.html">The Quran in Your Life</a></li>
+            <li><a href="ar/courses.html">Courses</a></li>
+            <li><a href="ar/search.html">Search</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="#feedback">Send feedback</a></li>
+            <li>Islamic Wisdom for Every Heart</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Live by the Quran. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/data.js?v=202612281819"></script>
+  <script>
+    const API_BASE = "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions";
+    const contentArea = document.getElementById("contentArea");
+    const loadingMsg = document.getElementById("loadingMsg");
+    const searchInput = document.getElementById("hadithSearch");
+    const searchInfo = document.getElementById("searchInfo");
+    const tabs = document.querySelectorAll("#collectionTabs button");
+
+    let cache = {};
+    let currentCollection = "curated";
+    let currentView = "chapters";
+    let searchTimeout = null;
+
+    tabs.forEach(btn => {
+      btn.addEventListener("click", () => {
+        tabs.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentCollection = btn.dataset.col;
+        searchInput.value = "";
+        searchInfo.style.display = "none";
+        if (currentCollection === "curated") {
+          renderCurated();
+        } else {
+          currentView = "chapters";
+          loadCollection(currentCollection);
+        }
+      });
+    });
+
+    searchInput.addEventListener("input", () => {
+      clearTimeout(searchTimeout);
+      searchTimeout = setTimeout(() => {
+        const q = searchInput.value.trim();
+        if (q.length < 2) {
+          searchInfo.style.display = "none";
+          if (currentCollection === "curated") renderCurated();
+          else if (currentView === "chapters") renderChapters(currentCollection);
+          return;
+        }
+        searchHadith(q);
+      }, 400);
+    });
+
+    /* The Highlights, in chapters (19 December 2026): HADITH_CHAPTERS in
+       js/data.js gives the order and says why. Each chapter is a <section>
+       named in the "On this page" bar, so main.js puts a "Next:" line at the
+       end of each one, as on the Golden Age and Guidance pages. A hadith that
+       no chapter names still shows, in a last chapter, so none is ever lost. */
+    function hadithCard(h) {
+      const isSahih = h.strength.startsWith("Sahih");
+      return `<div class="hadith-card">
+          ${h.title ? `<div style="font-weight:700;color:var(--green-dark);font-size:1.05rem;margin-bottom:8px;">
+            <span class="en-only">${h.title}</span>
+            <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">${h.titleAr || h.title}</span></div>` : ""}
+          <span class="topic-tag"><span class="en-only">${h.topic}</span><span class="ar-only" dir="rtl">${topicAr(h.topic)}</span></span>
+          <span class="topic-tag ${isSahih ? 'tag-sahih' : 'tag-other'}">${biH(h.strength, h.strengthAr)}</span>
+          ${h.arabic ? `<p style="font-family:'Amiri',serif;font-size:1.2rem;line-height:2;direction:rtl;text-align:right;color:var(--green-dark);margin:8px 0 10px;">${h.arabic} <button class="speak-btn" data-lang="ar" style="border:none;background:none;cursor:pointer;font-size:1.1rem;" title="Listen in Arabic">🔊</button></p>` : ""}
+          <p class="hadith-text en-only">"${h.text}" <button class="speak-btn" data-lang="en" style="border:none;background:none;cursor:pointer;font-size:1.1rem;" title="Listen in English">🔊</button></p>
+          <div class="hadith-meta"><span class="en-only">Narrated by <strong>${h.narrator}</strong><br>${h.ref}</span><span class="ar-only" dir="rtl">${h.refAr || h.ref}</span></div>
+        </div>`;
+    }
+    function renderCurated() {
+      const byTitle = new Map(HADITHS.map(h => [h.title, h]));
+      const used = new Set();
+      const chapters = [];
+      (typeof HADITH_CHAPTERS !== "undefined" ? HADITH_CHAPTERS : []).forEach(c => {
+        const list = c.titles.map(t => byTitle.get(t)).filter(h => h && !used.has(h));
+        list.forEach(h => used.add(h));
+        if (list.length) chapters.push({ c, list });
+      });
+      const rest = HADITHS.filter(h => !used.has(h));
+      if (rest.length) chapters.push({ c: { id: "hl-more", en: "More", ar: "المزيد" }, list: rest });
+      const two = (en, ar) => `<span class="en-only">${en}</span><span class="ar-only" dir="rtl">${ar}</span>`;
+      let html = `<p class="hl-intro">${two("The hadiths chosen for this site, in order: from the heart outwards, to the account at the end.",
+        "الأحاديث المختارة في هذا الموقع، مرتّبةً: من القلب إلى ما حوله، وآخرُها الحساب.")}</p>
+        <nav class="page-toc hl-toc" aria-label="On this page" data-next-links>
+          <span class="page-toc-label">${two("On this page", "في هذه الصفحة")}</span>
+          ${chapters.map(({ c }) => `<a href="#${c.id}">${two(c.en, c.ar)}</a>`).join("")}
+        </nav>`;
+      html += chapters.map(({ c, list }) => `<section class="hl-chapter" id="${c.id}">
+          <h2 class="hl-chapter-head">${two(c.en, c.ar)}</h2>
+          ${c.leadEn ? `<p class="hl-chapter-lead">${two(c.leadEn, c.leadAr)}</p>` : ""}
+          <div class="hadith-grid">${list.map(hadithCard).join("")}</div>
+        </section>`).join("");
+      contentArea.innerHTML = html;
+      // on the first load main.js is not read yet, and adds these lines itself
+      if (typeof iitwAddNextLines === "function") iitwAddNextLines(contentArea.querySelector("[data-next-links]"));
+      if (window.applyI18n) window.applyI18n();
+    }
+
+    async function fetchJSON(url) {
+      const resp = await fetch(url);
+      if (!resp.ok) throw new Error("Failed to fetch: " + url);
+      return resp.json();
+    }
+
+    /* Downloads a collection into the cache. Deliberately does NOT touch the
+       page, so a search in progress never has its results wiped out. */
+    async function ensureCollection(name) {
+      if (cache[name]) return true;
+      try {
+        const [engData, araData] = await Promise.all([
+          fetchJSON(`${API_BASE}/eng-${name}.min.json`),
+          fetchJSON(`${API_BASE}/ara-${name}.min.json`)
+        ]);
+        const araMap = {};
+        araData.hadiths.forEach(h => { araMap[h.hadithnumber] = h.text; });
+        cache[name] = {
+          metadata: engData.metadata,
+          hadiths: engData.hadiths.map(h => ({
+            number: h.hadithnumber,
+            arabicNumber: h.arabicnumber,
+            english: h.text,
+            arabic: araMap[h.hadithnumber] || "",
+            book: h.reference.book,
+            hadithInBook: h.reference.hadith
+          }))
+        };
+        return true;
+      } catch (err) {
+        return false;
+      }
+    }
+
+    // Used by the collection tabs: load, then show the chapter list.
+    async function loadCollection(name) {
+      if (cache[name]) { renderChapters(name); return; }
+      loadingMsg.innerHTML = `<span class="en-only">Loading hadith collection... Please wait.</span><span class="ar-only" dir="rtl">جارٍ تحميل الكتاب… انتظر قليلًا.</span>`;
+      loadingMsg.style.display = "block";
+      contentArea.innerHTML = "";
+      contentArea.appendChild(loadingMsg);
+      const ok = await ensureCollection(name);
+      if (!ok) {
+        loadingMsg.innerHTML = `<span class="en-only">Failed to load collection. Please check your connection and try again. <a href="#offline" class="off-open-link">Save the hadith books on this device</a> to read them with no connection.</span><span class="ar-only" dir="rtl">تعذّر تحميل الكتاب. تحقّق من الاتصال ثم أعد المحاولة. <a href="#offline" class="off-open-link">احفظ كتب الحديث على جهازك</a> لتقرأها بلا اتصال.</span>`;
+        return;
+      }
+      loadingMsg.style.display = "none";
+      renderChapters(name);
+    }
+
+    /* THE BOOKS OF EACH SAHIH, IN ARABIC. The data carries the chapter names
+       in English only (even in its Arabic edition), so on the Arabic page
+       every one of the 153 chapter buttons read in English. These are the
+       books' own names, in the order the data numbers them. */
+    const BOOKS_AR = {
+      bukhari: ["", "بدء الوحي", "الإيمان", "العلم", "الوضوء", "الغسل", "الحيض", "التيمم", "الصلاة",
+        "مواقيت الصلاة", "الأذان", "الجمعة", "صلاة الخوف", "العيدين", "الوتر", "الاستسقاء", "الكسوف",
+        "سجود القرآن", "تقصير الصلاة", "التهجد", "فضل الصلاة في مسجد مكة والمدينة", "العمل في الصلاة",
+        "السهو", "الجنائز", "الزكاة", "الحج", "العمرة", "المحصر", "جزاء الصيد", "فضائل المدينة", "الصوم",
+        "صلاة التراويح", "فضل ليلة القدر", "الاعتكاف", "البيوع", "السلم", "الشفعة", "الإجارة", "الحوالات",
+        "الكفالة", "الوكالة", "المزارعة", "المساقاة", "الاستقراض وأداء الديون والحجر والتفليس", "الخصومات",
+        "اللقطة", "المظالم", "الشركة", "الرهن", "العتق", "المكاتب", "الهبة", "الشهادات", "الصلح", "الشروط",
+        "الوصايا", "الجهاد والسير", "فرض الخمس", "الجزية والموادعة", "بدء الخلق", "أحاديث الأنبياء",
+        "المناقب", "فضائل أصحاب النبي ﷺ", "مناقب الأنصار", "المغازي", "التفسير", "فضائل القرآن", "النكاح",
+        "الطلاق", "النفقات", "الأطعمة", "العقيقة", "الذبائح والصيد", "الأضاحي", "الأشربة", "المرضى", "الطب",
+        "اللباس", "الأدب", "الاستئذان", "الدعوات", "الرقاق", "القدر", "الأيمان والنذور", "كفارات الأيمان",
+        "الفرائض", "الحدود", "الديات", "استتابة المرتدين", "الإكراه", "الحيل", "التعبير", "الفتن", "الأحكام",
+        "التمني", "أخبار الآحاد", "الاعتصام بالكتاب والسنة", "التوحيد"],
+      muslim: ["المقدمة", "الإيمان", "الطهارة", "الحيض", "الصلاة", "المساجد ومواضع الصلاة",
+        "صلاة المسافرين وقصرها", "الجمعة", "صلاة العيدين", "صلاة الاستسقاء", "الكسوف", "الجنائز", "الزكاة",
+        "الصيام", "الاعتكاف", "الحج", "النكاح", "الرضاع", "الطلاق", "اللعان", "العتق", "البيوع", "المساقاة",
+        "الفرائض", "الهبات", "الوصية", "النذر", "الأيمان", "القسامة والمحاربين والقصاص والديات", "الحدود",
+        "الأقضية", "اللقطة", "الجهاد والسير", "الإمارة", "الصيد والذبائح", "الأضاحي", "الأشربة",
+        "اللباس والزينة", "الآداب", "السلام", "الألفاظ من الأدب وغيرها", "الشعر", "الرؤيا", "الفضائل",
+        "فضائل الصحابة", "البر والصلة والآداب", "القدر", "العلم", "الذكر والدعاء والتوبة والاستغفار",
+        "الرقاق", "التوبة", "صفات المنافقين وأحكامهم", "صفة القيامة والجنة والنار",
+        "الجنة وصفة نعيمها وأهلها", "الفتن وأشراط الساعة", "الزهد والرقائق", "التفسير"]
+    };
+    const bookAr = (name, num) => (BOOKS_AR[name] || [])[Number(num)] || "";
+
+    /* HOW A HADITH IS NUMBERED HERE. Bukhari's number in the data is the
+       standard one. Muslim's `hadithnumber` is a running count that matches
+       no printed edition — "#1830" is Muslim 783 — so the page was handing
+       readers numbers nobody could look up. The standard number is the
+       data's `arabicnumber` (783.02 = the second narration under 783); where
+       the data has none, no number is shown rather than a wrong one. */
+    function hLabel(h, col) {
+      const muslim = col === "muslim";
+      const n = muslim ? String(h.arabicNumber || "").split(".")[0] : String(h.number);
+      return `<span class="en-only">${muslim ? "Sahih Muslim" : "Sahih al-Bukhari"}${n ? " — Hadith " + n : " — cited by book"}</span>` +
+             `<span class="ar-only" dir="rtl">${muslim ? "صحيح مسلم" : "صحيح البخاري"}${n ? " — حديث " + n : " — يُعزى بالكتاب"}</span>`;
+    }
+
+    function renderChapters(name) {
+      currentView = "chapters";
+      const data = cache[name];
+      const sections = data.metadata.sections;
+      const details = data.metadata.section_details;
+      const displayName = name === "bukhari" ? "Sahih al-Bukhari" : "Sahih Muslim";
+      const displayAr = name === "bukhari" ? "صحيح البخاري" : "صحيح مسلم";
+      const nCh = Object.keys(sections).filter(k => k !== "0").length;
+
+      let html = `<h2 class="section-title" style="margin-bottom:8px;"><span class="en-only">${displayName}</span><span class="ar-only" dir="rtl">${displayAr}</span></h2>
+        <p class="section-sub" style="margin-bottom:24px;"><span class="en-only">${data.hadiths.length.toLocaleString()} hadith across ${nCh} books. Click any book to read.</span><span class="ar-only" dir="rtl">${data.hadiths.length.toLocaleString("ar-EG")} روايةً في ${nCh.toLocaleString("ar-EG")} كتابًا. اختر كتابًا لتقرأه.</span></p>
+        <div class="chapter-grid">`;
+
+      for (const [num, secName] of Object.entries(sections)) {
+        if (num === "0") continue;
+        const det = details[num];
+        const count = det ? (det.hadithnumber_last - det.hadithnumber_first + 1) : "";
+        const ar = bookAr(name, num);
+        html += `<button class="chapter-btn" onclick="openChapter('${name}', ${num})">
+          <div class="ch-num"><span class="en-only">Book ${num}</span><span class="ar-only" dir="rtl">الكتاب ${Number(num).toLocaleString("ar-EG")}</span></div>
+          <div class="ch-name"><span class="en-only">${secName}</span><span class="ar-only" dir="rtl">${ar ? "كتاب " + ar : secName}</span></div>
+          ${count ? `<div class="ch-count"><span class="en-only">${count} hadith</span><span class="ar-only" dir="rtl">${count.toLocaleString("ar-EG")} رواية</span></div>` : ""}
+        </button>`;
+      }
+      html += '</div>';
+      contentArea.innerHTML = html;
+      if (window.applyI18n) window.applyI18n();
+    }
+
+    window.openChapter = function(name, chapterNum) {
+      currentView = "hadith";
+      const data = cache[name];
+      const chapterName = data.metadata.sections[chapterNum];
+      const displayName = name === "bukhari" ? "Sahih al-Bukhari" : "Sahih Muslim";
+      const chapterHadith = data.hadiths.filter(h => h.book === Number(chapterNum));
+
+      const ar = bookAr(name, chapterNum);
+      const displayAr = name === "bukhari" ? "صحيح البخاري" : "صحيح مسلم";
+      let html = `<button class="back-btn" onclick="renderChapters('${name}')"><span class="en-only">← Back to the books</span><span class="ar-only" dir="rtl">→ العودة إلى الكتب</span></button>
+        <h2 class="section-title" style="margin-bottom:4px;"><span class="en-only">${chapterName}</span><span class="ar-only" dir="rtl">${ar ? "كتاب " + ar : chapterName}</span></h2>
+        <p class="section-sub" style="margin-bottom:24px;"><span class="en-only">${displayName} — Book ${chapterNum} — ${chapterHadith.length} hadith</span><span class="ar-only" dir="rtl">${displayAr} — الكتاب ${Number(chapterNum).toLocaleString("ar-EG")} — ${chapterHadith.length.toLocaleString("ar-EG")} رواية</span></p>`;
+
+      const perPage = 20;
+      const totalPages = Math.ceil(chapterHadith.length / perPage);
+      window._chapterHadith = chapterHadith;
+      window._chapterMeta = { name, chapterNum, chapterName, displayName, perPage, totalPages };
+
+      html += '<div id="hadithListArea"></div>';
+      if (totalPages > 1) {
+        html += '<div class="pagination" id="paginationArea"></div>';
+      }
+      contentArea.innerHTML = html;
+      if (window.applyI18n) window.applyI18n();
+      renderPage(1);
+    };
+
+    window.renderPage = function(page) {
+      const { perPage, totalPages, displayName } = window._chapterMeta;
+      const hadithSlice = window._chapterHadith.slice((page - 1) * perPage, page * perPage);
+      const listArea = document.getElementById("hadithListArea");
+
+      let html = "";
+      hadithSlice.forEach(h => {
+        html += `<div class="full-hadith-card">
+          <div class="h-number">${hLabel(h, window._chapterMeta.name)}</div>
+          ${h.arabic ? `<div class="h-arabic">${h.arabic} <button class="speak-btn" data-lang="ar" style="border:none;background:none;cursor:pointer;font-size:1.1rem;float:left;" title="Listen in Arabic">🔊</button></div>` : ""}
+          <div class="h-english en-only">${h.english} <button class="speak-btn" data-lang="en" style="border:none;background:none;cursor:pointer;font-size:1.1rem;" title="Listen in English">🔊</button></div>
+        </div>`;
+      });
+      listArea.innerHTML = html;
+      if (window.applyI18n) window.applyI18n();
+
+      if (totalPages > 1) {
+        let pagHtml = "";
+        for (let i = 1; i <= totalPages; i++) {
+          pagHtml += `<button class="${i === page ? 'active' : ''}" onclick="renderPage(${i})">${i}</button>`;
+        }
+        document.getElementById("paginationArea").innerHTML = pagHtml;
+      }
+      window.scrollTo({ top: document.getElementById("hadithListArea").offsetTop - 100, behavior: "smooth" });
+    };
+
+    // Words too common to help a search.
+    const STOPWORDS = new Set(["the","and","for","with","his","her","him","its","was","who","that","this","are","from","you","your","she","they","them","not","does","did","will","would","when","what","which","about","says","said"]);
+    // Irregular plural/synonym pairs so "man" also finds "men", etc.
+    const SYN = {
+      man:["men","male","gentleman"], men:["man","male"], male:["man","men"],
+      woman:["women","female","lady"], women:["woman","female"], female:["woman","women"],
+      wear:["clothes","clothing","dress","garment","attire"], wears:["clothes","dress","garment"],
+      dress:["clothes","garment","wear","attire"], clothes:["dress","garment","wear"],
+      imitate:["resemble","similitude","assume","copy","like"], imitating:["resemble","similitude","assume"],
+      resemble:["imitate","similitude","assume"],
+      curse:["cursed","damn"], cursed:["curse"],
+      lie:["lying","false","falsehood","untruth"], lying:["lie","false"],
+      steal:["theft","stealing","robbery"], theft:["steal","stealing"],
+      alcohol:["wine","khamr","intoxicant","drink"], wine:["alcohol","khamr","intoxicant"],
+      parent:["parents","mother","father"], parents:["mother","father"],
+      /* The everyday words for them. "I love my mom" found nothing here,
+         because only "mother" was ever listed and this page has no stemmer —
+         the same gap the Guidance page's concept list had already closed. */
+      mom:["mother","mum","parent"], mum:["mother","mom","parent"],
+      moms:["mother","mothers"], mothers:["mother","mom","parent"],
+      mother:["mothers","mom","mum","parent"],
+      dad:["father","parent"], daddy:["father","parent"],
+      father:["fathers","dad","parent"], fathers:["father","dad","parent"],
+      prayer:["salah","salat","pray"], pray:["prayer","salah","salat"],
+      charity:["sadaqah","zakat","giving","alms"], neighbour:["neighbor","neighbours"], neighbor:["neighbour"],
+      anger:["angry","rage"], angry:["anger"], patience:["patient","sabr"], patient:["patience","sabr"],
+      knowledge:["learn","learning","ilm","study"], mercy:["merciful","compassion"],
+      intention:["niyyah","intent"], honesty:["honest","truthful","truth"], honest:["honesty","truthful"]
+    };
+
+    /* ---------- Arabic has to be normalised on BOTH sides ----------
+       Searching "النية" returned nothing while "intention" found the hadith,
+       for two separate reasons that both had to be fixed:
+
+         • the hadith wording carries harakat (بِالنِّيَّاتِ), so a bare
+           substring test against a query typed without them never matches;
+         • the query carried the definite article while the keyword on the
+           entry is "نية" without it.
+
+       So harakat are stripped, the letter forms that people type
+       interchangeably are folded together (أ إ آ → ا، ى → ي، ة → ه), and the
+       query is also tried with the attached prefixes peeled off. */
+    function normAr(str) {
+      return (str || "")
+        .replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, "")
+        .replace(/[أإآٱ]/g, "ا")
+        .replace(/ى/g, "ي")
+        .replace(/ة/g, "ه");
+    }
+
+    // "النية" also tried as "نية"; "وبالنية" also as "النية" and "نية".
+    function arVariants(word) {
+      const w = normAr(word);
+      const out = new Set([w]);
+      const stripped = w.replace(/^(وال|فال|بال|كال|لل|ال|و|ف|ب|ك|ل)/, "");
+      const forms = [w];
+      if (stripped.length >= 3) forms.push(stripped);
+      forms.slice().forEach(f => {
+        /* The sound feminine plural, both ways. «النية» never reached
+           «إنما الأعمال بالنيات» before this, because stripping prefixes
+           leaves نيه on one side and نيات on the other and nothing joins
+           them. normAr has already folded ة to ه, so the singular ends in ه
+           here. Three letters of stem are required, so this cannot turn a
+           short word into an unrelated one. */
+        if (f.endsWith("ات") && f.length >= 5) forms.push(f.slice(0, -2) + "ه");
+        else if (f.endsWith("ه") && f.length >= 4) forms.push(f.slice(0, -1) + "ات");
+      });
+      forms.forEach(f => {
+        if (f.length < 3) return;
+        out.add(f);
+        if (!f.startsWith("ال")) out.add("ال" + f);
+      });
+      return [...out];
+    }
+
+    function tokenize(str) {
+      return (str || "").toLowerCase().replace(/[^a-z؀-ۿ\s]/g, " ").split(/\s+/).filter(w => w.length >= 3 && !STOPWORDS.has(w));
+    }
+
+    /* WHOLE WORDS, NEVER SUBSTRINGS.
+
+       This is the trap the repo already records three times over — ولي inside
+       وليس, عينة inside بعينه, ألم inside بالمولد — and it was still live on
+       this page, on both scripts, because the test was a bare `includes()`.
+       Measured here: searching ألم put "Men imitating women" at the top of the
+       list, because الم sits inside a longer word in that hadith's text.
+
+       The regexes are built once per term and cached: this runs against
+       roughly 15,000 hadith on every keystroke, so compiling per call would
+       be far too slow. Lookahead only — a look-BEHIND breaks older Safari at
+       parse time and would take the whole page down with it. */
+    const _reCache = new Map();
+    /* THE TOPIC TAG WAS ENGLISH-ONLY ON EVERY CURATED CARD, so all 55 of
+       them leaked English in Arabic mode — the defect this repo records as
+       its commonest. One map fixes every card; it lives in js/data.js
+       (HADITH_TOPIC_AR) so the Guidance page's cards use the same one. */
+    const TOPIC_AR = HADITH_TOPIC_AR;
+    const topicAr = t => TOPIC_AR[t] || t;
+    /* A grading with its own Arabic is shown as a pair; one without is left
+       to i18n.js, which translates the canonical gradings by exact string. */
+    const biH = (en, ar) => ar ? `<span class="en-only">${en}</span><span class="ar-only" dir="rtl">${ar}</span>` : en;
+
+    function termRe(term) {
+      let re = _reCache.get(term);
+      if (re) return re;
+      const esc = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      re = /[؀-ۿ]/.test(term)
+        /* Arabic attaches its article and conjunctions to the front of the
+           word, so those are allowed before the term and nothing else is. */
+        ? new RegExp("(^|[^؀-ۿ])(?:وال|فال|بال|كال|لل|ال|و|ف|ب|ك|ل)?" + esc + "(?![؀-ۿ])")
+        : new RegExp("(^|[^a-z])" + esc + "(?![a-z])", "i");
+      _reCache.set(term, re);
+      return re;
+    }
+    /* NOBODY SPELLS A DOUBLED LETTER THE SAME WAY TWICE.
+
+       He reported it on this page specifically: searching for a hadith about
+       tattoos found nothing, and "we usually write t-a-t-o, maybe an extra
+       o". Measured here before this: `tattoo` returned 21 results and
+       `tatoo` returned NOTHING.
+
+       Collapsing runs of the same letter makes every guess meet in one
+       place — tattoo, tatoo, tatto and tato all become "tato" — and it does
+       the same for transliterated Arabic: haraam -> haram, halaal -> halal.
+       Five characters and not four, because at four "good" becomes "god".
+
+       The Guidance page and the Sunnah page carry the same rule. Three
+       matchers on this site, and all three now agree what one word is. */
+    const SQUEEZE_MIN = 5;
+    function squeeze(w) {
+      return (w.length >= SQUEEZE_MIN && /^[a-z]+$/.test(w))
+        ? w.replace(/([a-z])\1+/g, "$1") : w;
+    }
+    function hasWord(hay, hayAr, term) {
+      if (!term || term.length < 3) return false;
+      if (/[؀-ۿ]/.test(term)) return termRe(term).test(hayAr);
+      if (termRe(term).test(hay)) return true;
+      /* Try the collapsed form against the collapsed haystack, so a doubled
+         letter guessed wrongly on either side still lands. */
+      const sq = squeeze(term);
+      if (sq === term) return false;
+      return termRe(sq).test(hay.replace(/([a-z])\1+/g, "$1"));
+    }
+
+    // How well does a hadith text match the query words? Returns a score.
+    /* Set for the second pass only: an exact search that found nothing is run
+       again with a letter of slack allowed. Kept as a flag rather than an
+       argument because both scorers and their callers would otherwise all
+       need threading through, and only this file uses them. */
+    let hadithNear = false;
+
+    function scoreMatch(haystackLower, queryWords) {
+      // Normalised twin of the haystack, so an Arabic word matches whether or
+      // not the source carries harakat and whichever prefix the reader typed.
+      const hayAr = normAr(haystackLower);
+      let score = 0;
+      for (const w of queryWords) {
+        const terms = [w];
+        if (w.endsWith("s")) terms.push(w.slice(0, -1));
+        if (SYN[w]) terms.push(...SYN[w]);
+        if (terms.some(t => hasWord(haystackLower, hayAr, t))) { score++; continue; }
+        if (/[؀-ۿ]/.test(w) && arVariants(w).some(v => hasWord(haystackLower, hayAr, v))) { score++; continue; }
+        /* ONE LETTER WRONG. Only reached on the second pass, when the exact
+           search found nothing at all - see searchHadith below. */
+        if (hadithNear && typeof iitwNearIn === "function" && iitwNearIn(w, haystackLower)) score++;
+      }
+      return score;
+    }
+
+    /* THE WHOLE QUERY DECIDES THE ORDER, NOT ONE WORD OF IT.
+
+       His words: "if I say I love my mom, if it only concentrates on mom and
+       leaves I love, the meaning can come out different or the opposite."
+       Measured before this: "I love my mom" returned hadith about loving
+       your brother, wanting good for your neighbour and small consistent
+       deeds — all level with, and above, the one hadith that is actually
+       about a mother. Every one scored 1, on the single word "love".
+
+       DEMANDING EVERY WORD WAS TRIED FIRST AND IS WRONG. It empties the page:
+       no hadith contains both "love" and "mother", so "I love my mom"
+       returned nothing at all, which is worse than the fault it fixed. What
+       separates the right answer from the others is not how MANY words match
+       but WHICH — "mother" appears in one or two of these hadith and "love"
+       in a dozen, so the rare word is the one carrying the question. That is
+       the rarity model the Guidance and Verify pages already use, in its
+       cheapest possible form: the curated set is small (55 entries in
+       December 2026), so it is counted here directly. Everything that matched is still shown; only the ORDER
+       changes, and the entry the reader meant comes first. */
+    let _rarity = null;
+    function wordRarity(term) {
+      if (!_rarity) _rarity = new Map();
+      let r = _rarity.get(term);
+      if (r !== undefined) return r;
+      let df = 0;
+      for (const h of HADITHS) {
+        const hay = (h.text + " " + (h.title || "") + " " + h.topic + " " +
+                     h.narrator + " " + (h.keys || []).join(" ")).toLowerCase();
+        if (hasWord(hay, normAr(hay), term)) df++;
+      }
+      r = Math.log((HADITHS.length + 1) / (df + 1));
+      _rarity.set(term, r);
+      return r;
+    }
+
+    /* The same score as scoreMatch, but weighted by how rare each matched
+       word is in this collection. Used for ORDERING only. */
+    function scoreWeighted(haystackLower, queryWords) {
+      const hayAr = normAr(haystackLower);
+      let score = 0;
+      for (const w of queryWords) {
+        const terms = [w];
+        if (w.endsWith("s")) terms.push(w.slice(0, -1));
+        if (SYN[w]) terms.push(...SYN[w]);
+        /* Weigh the term that ACTUALLY matched, not the one that was typed.
+           "mom" occurs in no hadith at all and would therefore score as the
+           rarest word in the language, while the word it reached — "mother" —
+           is the one whose rarity means something. This is the df = 0 trap in
+           miniature: absence is not distinctiveness. */
+        let hitTerm = terms.filter(t => hasWord(haystackLower, hayAr, t))[0];
+        if (!hitTerm && /[؀-ۿ]/.test(w)) {
+          hitTerm = arVariants(w).filter(v => hasWord(haystackLower, hayAr, v))[0];
+        }
+        if (hitTerm) score += wordRarity(hitTerm);
+      }
+      return score;
+    }
+
+    /* An Arabic query typed as a phrase is compared as a phrase; a single
+       word is compared as a WORD, for the same reason as above. */
+    function arWordingHit(wordingAr, qArabic) {
+      if (!qArabic || qArabic.length < 3) return false;
+      const q = normAr(qArabic);
+      if (/\s/.test(q.trim())) return wordingAr.indexOf(q) >= 0;
+      return arVariants(q).some(v => v.length >= 3 && termRe(v).test(wordingAr));
+    }
+
+    async function searchHadith(query) {
+      const qLower = query.toLowerCase();
+      const qWords = tokenize(query);
+      const qArabic = query.replace(/[a-zA-Z0-9]/g, "").trim();
+      let results = [];
+
+      // --- Curated highlights (searched by text, title, topic, narrator) ---
+      /* Two passes, the exact one first: a reader who spelled it right gets
+         exactly what he got before, and nobody pays for the edit distance
+         unless the exact search came back with nothing. */
+      hadithNear = false;
+      let curatedScored = scoreCurated();
+      if (!curatedScored.length) {
+        hadithNear = true;
+        curatedScored = scoreCurated();
+        hadithNear = false;
+      }
+
+      function scoreCurated() { return HADITHS.map(h => {
+        // The keyword list is included so natural phrasings like
+        // "a man wearing women's clothes" reach the right hadith.
+        const hay = (h.text + " " + (h.title || "") + " " + h.topic + " " + h.narrator + " " + (h.keys || []).join(" ")).toLowerCase();
+        let s = scoreMatch(hay, qWords);
+        // Compare the Arabic wording normalised on both sides — the source
+        // carries harakat, the query almost never does.
+        let w = scoreWeighted(hay, qWords);
+        if (qArabic && h.arabic && arWordingHit(normAr(h.arabic), qArabic)) { s += 2; w += 6; }
+        if (hay.includes(qLower)) { s += 2; w += 6; }
+        return { h, s, w };
+      /* Everything that matched a word is kept; the rare word decides the
+         order — see the note above wordRarity. */
+      }).filter(x => x.s > 0).sort((a, b) => b.w - a.w || b.s - a.s); }
+
+      if (curatedScored.length > 0) {
+        const curHtml = curatedScored.map(({ h }) => {
+          const isSahih = h.strength.startsWith("Sahih");
+          return `<div class="hadith-card">
+            ${h.title ? `<div style="font-weight:700;color:var(--green-dark);font-size:1.02rem;margin-bottom:8px;">
+              <span class="en-only">${h.title}</span>
+              <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">${h.titleAr || h.title}</span></div>` : ""}
+            <span class="topic-tag"><span class="en-only">${h.topic}</span><span class="ar-only" dir="rtl">${topicAr(h.topic)}</span></span>
+            <span class="topic-tag ${isSahih ? 'tag-sahih' : 'tag-other'}">${biH(h.strength, h.strengthAr)}</span>
+            ${h.arabic ? `<p style="font-family:'Amiri',serif;font-size:1.2rem;line-height:2;direction:rtl;text-align:right;color:var(--green-dark);margin:8px 0;">${h.arabic} <button class="speak-btn" data-lang="ar" style="border:none;background:none;cursor:pointer;font-size:1.05rem;" title="Listen in Arabic">🔊</button></p>` : ""}
+            <p class="hadith-text en-only">"${h.text}" <button class="speak-btn" data-lang="en" style="border:none;background:none;cursor:pointer;font-size:1.05rem;" title="Listen in English">🔊</button></p>
+            ${(h.explain || h.explainAr) ? `<div class="h-explain">
+              <div class="h-explain-label">\u{1F4A1} <span class="en-only">What it means</span><span class="ar-only" dir="rtl">ما معناه</span></div>
+              ${h.explain ? `<p class="en-only">${h.explain}</p>` : ""}
+              ${h.explainAr ? `<p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;line-height:1.95;">${h.explainAr}</p>` : ""}
+            </div>` : ""}
+            <div class="hadith-meta"><span class="en-only">Narrated by <strong>${h.narrator}</strong><br>${h.ref}</span><span class="ar-only" dir="rtl">${h.refAr || h.ref}</span></div>
+          </div>`;
+        }).join("");
+        results.unshift({ _curatedHtml: curHtml, _count: curatedScored.length });
+      }
+
+      /* Every line this search writes is a pair: they were English only, and
+         on the Arabic page the reader watched "Loading Sahih Muslim for
+         search…" and "Best Matches — Curated Highlights" for as long as the
+         collections took to download — seconds, on a phone. */
+      const safeQ = String(query || "").replace(/[<>&"]/g, "");
+      const arN = n => Number(n).toLocaleString("ar-EG");
+      const HEAD_CURATED = `<h3 style="margin:16px 0 12px;color:var(--green-dark);"><span class="en-only">Best Matches — Curated Highlights</span><span class="ar-only" dir="rtl">أقرب النتائج — من الأحاديث المختارة</span></h3>`;
+      const HEAD_FULL = `<h3 style="margin:24px 0 12px;color:var(--green-dark);"><span class="en-only">From the Full Collections</span><span class="ar-only" dir="rtl">من الصحيحين كاملين</span></h3>`;
+
+      // Show the curated matches straight away, so the reader sees results
+      // instantly instead of waiting for the full collections to download.
+      if (curatedScored.length > 0) {
+        searchInfo.style.display = "block";
+        searchInfo.innerHTML = `<span class="en-only">Found ${curatedScored.length} highlighted result${curatedScored.length !== 1 ? "s" : ""} for "${safeQ}" — also searching the full collections…</span><span class="ar-only" dir="rtl">نتائج مختارة لـ«${safeQ}»: ${arN(curatedScored.length)} — ونبحث الآن في الصحيحين كاملين…</span>`;
+        contentArea.innerHTML =
+          HEAD_CURATED +
+          `<div class="hadith-grid">${results[0]._curatedHtml}</div>` +
+          `<p style="text-align:center;color:var(--text-muted);margin-top:18px;"><span class="en-only">Searching all of Sahih al-Bukhari and Sahih Muslim…</span><span class="ar-only" dir="rtl">نبحث في صحيحَي البخاري ومسلم كاملين…</span></p>`;
+        if (window.applyI18n) window.applyI18n();
+      }
+
+      // --- Full Bukhari + Muslim collections (word-scored) ---
+      const collections = ["bukhari", "muslim"];
+      for (const col of collections) {
+        if (!cache[col]) {
+          searchInfo.style.display = "block";
+          searchInfo.innerHTML = col === "bukhari"
+            ? `<span class="en-only">Loading Sahih al-Bukhari for search…</span><span class="ar-only" dir="rtl">جارٍ تحميل صحيح البخاري للبحث فيه…</span>`
+            : `<span class="en-only">Loading Sahih Muslim for search…</span><span class="ar-only" dir="rtl">جارٍ تحميل صحيح مسلم للبحث فيه…</span>`;
+          const ok = await ensureCollection(col);
+          if (!ok) continue;
+        }
+        // A newer keystroke may have started another search while we waited.
+        if (searchInput.value.trim() !== query.trim()) return;
+        const displayName = col === "bukhari" ? "Sahih al-Bukhari" : "Sahih Muslim";
+        const scored = [];
+        for (const h of cache[col].hadiths) {
+          const hay = h.english.toLowerCase();
+          let s = scoreMatch(hay, qWords);
+          const arHit = qArabic && h.arabic && arWordingHit(normAr(h.arabic), qArabic);
+          if (arHit) s += 3;
+          // Require a meaningful match: most of the query words, or an exact phrase.
+          const needed = Math.max(1, Math.ceil(qWords.length * 0.6));
+          if ((qWords.length > 0 && s >= needed) || arHit || hay.includes(qLower)) {
+            scored.push({ h: { ...h, source: displayName }, s: s + (hay.includes(qLower) ? 3 : 0) });
+          }
+        }
+        scored.sort((a, b) => b.s - a.s || a.h.english.length - b.h.english.length);
+        results = results.concat(scored.slice(0, 40).map(x => x.h));
+      }
+
+      searchInfo.style.display = "block";
+      const totalCount = results.reduce((n, r) => n + (r._count || 1), 0);
+      searchInfo.innerHTML = `<span class="en-only">Found ${totalCount} result${totalCount !== 1 ? 's' : ''} for "${safeQ}"</span><span class="ar-only" dir="rtl">عدد النتائج لـ«${safeQ}»: ${arN(totalCount)}</span>`;
+
+      let html = "";
+      results.forEach(h => {
+        if (h._curatedHtml) {
+          html += HEAD_CURATED + `<div class="hadith-grid">${h._curatedHtml}</div>` + HEAD_FULL;
+          return;
+        }
+        html += `<div class="full-hadith-card">
+          <div class="h-number">${hLabel(h, h.source === "Sahih Muslim" ? "muslim" : "bukhari")}</div>
+          ${h.arabic ? `<div class="h-arabic">${h.arabic} <button class="speak-btn" data-lang="ar" style="border:none;background:none;cursor:pointer;font-size:1.1rem;float:left;" title="Listen in Arabic">🔊</button></div>` : ""}
+          <div class="h-english en-only">${h.english} <button class="speak-btn" data-lang="en" style="border:none;background:none;cursor:pointer;font-size:1.1rem;" title="Listen in English">🔊</button></div>
+        </div>`;
+      });
+
+      if (results.length === 0 || (results.length === 1 && results[0]._curatedHtml && curatedScored.length === 0)) {
+        html = `<div class="no-results">
+          <span class="en-only">No hadith match your search. Try a situation or keyword — for example: "anger", "neighbour", "lying", "imitating women", "parents".</span>
+          <span class="ar-only" dir="rtl">لم نجد حديثًا بهذه الكلمات. جرّب حالةً أو كلمة — مثل: الغضب، الجار، الكذب، الوالدين.</span>
+          ${safeQ ? `<br><br><a href="search.html?q=${encodeURIComponent(query)}" style="color:var(--green);text-decoration:underline;"><span class="en-only">Search the whole site for "${safeQ}"</span><span class="ar-only" dir="rtl">ابحث عن «${safeQ}» في الموقع كلّه</span></a>` : ""}
+        </div>`;
+      }
+      contentArea.innerHTML = html;
+      if (window.applyI18n) window.applyI18n();
+    }
+
+    // speakText is provided globally by js/main.js (strips the 🔊 emoji and
+    // prefers a male Arabic voice).
+
+    renderCurated();
+  </script>
+  <script src="js/wordlens.js?v=202612281819"></script>
+  <script src="js/resume.js?v=202612281819"></script>
+  <script src="js/main.js?v=202612281819"></script>
+  <script src="js/reading.js?v=202612281819"></script>
+  <script src="js/nav.js?v=202612281819"></script>
+  <script src="js/i18n.js?v=202612281819"></script>
+</body>
+</html>

@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Hadith Collection | Live by the Quran</title>
   <meta name="description" content="Complete Sahih al-Bukhari and Sahih Muslim collections with Arabic text, English translation, and search." />
+  <meta name="iitw:title-ar" content="مجموعة الأحاديث — صحيح البخاري وصحيح مسلم | عِش بالقرآن" />
+  <meta name="iitw:desc-ar" content="صحيح البخاري وصحيح مسلم كاملَين بنصّهما العربي مع البحث فيهما، وأحاديث مختارة مشروحة بكلامٍ بسيط." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
@@ -43,6 +45,12 @@
     .section-toggle button:hover { background:var(--green-light); }
   </style>
   <link rel="canonical" href="https://livebythequran.com/hadith.html" />
+  <!-- twins: tools/arpages.py -->
+  <link rel="alternate" hreflang="en" href="https://livebythequran.com/hadith.html" />
+  <link rel="alternate" hreflang="ar" href="https://livebythequran.com/ar/hadith.html" />
+  <link rel="alternate" hreflang="x-default" href="https://livebythequran.com/hadith.html" />
+  <script>/* Chose Arabic: open the Arabic address (tools/arpages.py). */(function(){try{if(localStorage.getItem("iitw-lang")==="ar"&&!sessionStorage.getItem("iitw-stay")&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)){var t=document.querySelector('link[hreflang="ar"]');if(t)location.replace(new URL(t.href).pathname+location.search+location.hash)}}catch(e){}})();</script>
+  <!-- /twins -->
   <!-- Social sharing. Title and description are taken from this
        page's own tags so they cannot drift from what it says. -->
   <meta property="og:type" content="website" />
@@ -305,7 +313,7 @@
       contentArea.appendChild(loadingMsg);
       const ok = await ensureCollection(name);
       if (!ok) {
-        loadingMsg.innerHTML = `<span class="en-only">Failed to load collection. Please check your connection and try again.</span><span class="ar-only" dir="rtl">تعذّر تحميل الكتاب. تحقّق من الاتصال ثم أعد المحاولة.</span>`;
+        loadingMsg.innerHTML = `<span class="en-only">Failed to load collection. Please check your connection and try again. <a href="#offline" class="off-open-link">Save the hadith books on this device</a> to read them with no connection.</span><span class="ar-only" dir="rtl">تعذّر تحميل الكتاب. تحقّق من الاتصال ثم أعد المحاولة. <a href="#offline" class="off-open-link">احفظ كتب الحديث على جهازك</a> لتقرأها بلا اتصال.</span>`;
         return;
       }
       loadingMsg.style.display = "none";

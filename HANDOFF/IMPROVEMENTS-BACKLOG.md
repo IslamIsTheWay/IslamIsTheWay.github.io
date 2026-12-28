@@ -387,3 +387,31 @@ Photos are on hold except the ones he names (section 0).
     Bengali, Turkish, Spanish and Hindi, but NO MALAY, and he has been told.
     Then word meanings, al-Baqarah plain Arabic, new rulings, and the
     visitors' questions page. al-Mufradat 61-114 is still open.
+* 28 Dec 2026, evening: (8) the Arabic addresses, live. Every public page has
+  an Arabic twin under ar/ (932: 14 main, 35 life, 884 verse pages), written
+  by tools/arpages.py — see CLAUDE.md, "ARABIC HAS ITS OWN ADDRESS". English
+  titles and descriptions are now English only; the Arabic ones are in each
+  English page's iitw:title-ar / iitw:desc-ar tags. sitemap-ar.xml is new
+  (robots.txt names it). Search Console: add sitemap-ar.xml there too.
+  * The owner's second thoughts on (9) languages, 28 Dec: the browser's own
+    translate covers the interface and the explanations; translating
+    thousands of strings into six languages nobody here can check is not
+    worth it. What the browser cannot do: translate the Quran's meanings
+    from the Arabic (it translates our English translation), and leave the
+    Mushaf text alone (it may "translate" the verses). So (9) became: a
+    translation picker in the reader with QuranEnc's licensed translations
+    (Indonesian, Turkish, Urdu, Bengali, Spanish, Hindi), and translate="no"
+    on every verse and Arabic hadith. Told him; he had not objected.
+  * NEW, his request the same day: the site must work with no connection
+    from the phone's home-screen icon — everything but the home page's
+    videos. That is next, before (9).
+* 28 Dec 2026, evening: OFFLINE DONE PROPERLY (his request above), in the
+  same commit as (8). sw.js iitw-v7 + js/main.js; see CLAUDE.md "Done
+  properly, 28 December 2026". tools/offlinecheck.py (own server on 8797,
+  stopped to cut the connection; --ar; --books) is the proof: every page and
+  feature with the server OFF; a hanging server (one bar of signal) opens a
+  saved page in ~3.4 s (was 13-15 s: the saved copies were under bare names
+  while pages ask by ?v=, fixed by ./iitw-saved-stamp). Panel: menu → Yours
+  → «الموقع بلا إنترنت». NEXT for him: open the site FROM THE ICON once on
+  Wi-Fi (the icon's storage is apart from Safari's), wait for ✓, then
+  airplane mode. Then (9): QuranEnc translation picker + translate="no".

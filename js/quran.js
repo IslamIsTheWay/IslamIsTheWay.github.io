@@ -215,11 +215,25 @@ document.addEventListener("DOMContentLoaded", () => {
      so does the home page. #surah-18-45 opens it AT verse 45, which is what
      "continue where you left off" and the word search need. */
   function iitwOpenFromHash() {
-    const hm = (location.hash || "").match(/^#(surah|story)-(\d{1,3})(?:[-:](\d{1,3}))?$/);
+    const hm = (location.hash || "").match(/^#(surah|story|explain)-(\d{1,3})(?:[-:](\d{1,3}))?$/);
     if (!hm) return;
     const s = SURAHS.find(x => x.n === +hm[2]);
     if (s && hm[3] && typeof iitwOpenAt === "function") iitwOpenAt(s.n, +hm[3]);
     else if (s) openSurah(s);
+    /* #explain-2-286 opens the verse WITH its explanation open. It is where
+       an explained verse's own page (verse/2-286.html) sends a reader who is
+       offline and never opened that page (sw.js): the same explanation, from
+       js/tadabbur.js, in the reader, which is saved. */
+    if (s && hm[1] === "explain" && hm[3]) {
+      let tries = 0;
+      const t = setInterval(() => {
+        const ok = document.querySelector("#modalBody #ayah-" + hm[3]) &&
+                   document.querySelector("#modalBody .tad-ayah");
+        if (!ok && ++tries < 80) return;
+        clearInterval(t);
+        if (ok && typeof iitwJumpToTadabburVerse === "function") iitwJumpToTadabburVerse(+hm[3]);
+      }, 100);
+    }
     /* #story-2 opens the surah AND its full explanation: the home page's
        suggested reading links straight into the story of al-Fatihah and
        al-Baqarah, which a reader otherwise finds only by pressing 📖. The

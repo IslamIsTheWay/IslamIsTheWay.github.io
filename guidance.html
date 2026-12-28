@@ -4,7 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Guidance & Reflection | Live by the Quran</title>
-  <meta name="description" content="Themes from the Quran on righteous deeds leading to Paradise and warnings about deeds that lead to Hellfire, with verse references." />
+  <meta name="description" content="What to do in what you are going through, what to say in worship and through the day, what Islam is built on, the questions people ask about it, and the road to the hereafter — each with its evidence, in plain words." />
+  <meta name="iitw:title-ar" content="التوجيه والتدبر | عِش بالقرآن" />
+  <meta name="iitw:desc-ar" content="ماذا تفعل فيما تمرّ به، وماذا تقول في العبادة وسائر اليوم، وعلامَ بُني الإسلام، والأسئلةُ التي يُسأل عنها، والطريقُ إلى الآخرة — كلُّ ذلك بدليله وبكلامٍ واضح." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
@@ -12,12 +14,18 @@
   <link rel="stylesheet" href="css/style.css?v=202612281833" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="canonical" href="https://livebythequran.com/guidance.html" />
+  <!-- twins: tools/arpages.py -->
+  <link rel="alternate" hreflang="en" href="https://livebythequran.com/guidance.html" />
+  <link rel="alternate" hreflang="ar" href="https://livebythequran.com/ar/guidance.html" />
+  <link rel="alternate" hreflang="x-default" href="https://livebythequran.com/guidance.html" />
+  <script>/* Chose Arabic: open the Arabic address (tools/arpages.py). */(function(){try{if(localStorage.getItem("iitw-lang")==="ar"&&!sessionStorage.getItem("iitw-stay")&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)){var t=document.querySelector('link[hreflang="ar"]');if(t)location.replace(new URL(t.href).pathname+location.search+location.hash)}}catch(e){}})();</script>
+  <!-- /twins -->
   <!-- Social sharing. Title and description are taken from this
        page's own tags so they cannot drift from what it says. -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Live by the Quran" />
   <meta property="og:title" content="Guidance &amp; Reflection | Live by the Quran" />
-  <meta property="og:description" content="Themes from the Quran on righteous deeds leading to Paradise and warnings about deeds that lead to Hellfire, with verse references." />
+  <meta property="og:description" content="What to do in what you are going through, what to say in worship and through the day, what Islam is built on, the questions people ask about it, and the road to the hereafter — each with its evidence, in plain words." />
   <meta property="og:url" content="https://livebythequran.com/guidance.html" />
   <meta property="og:image" content="https://livebythequran.com/img/share-card.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -26,7 +34,7 @@
   <meta name="twitter:image" content="https://livebythequran.com/img/share-card.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Guidance &amp; Reflection | Live by the Quran" />
-  <meta name="twitter:description" content="Themes from the Quran on righteous deeds leading to Paradise and warnings about deeds that lead to Hellfire, with verse references." />
+  <meta name="twitter:description" content="What to do in what you are going through, what to say in worship and through the day, what Islam is built on, the questions people ask about it, and the road to the hereafter — each with its evidence, in plain words." />
   <!-- Installable as an app (PWA). The service worker is network-first and
        cannot cause a stale page — see the note at the top of sw.js. -->
   <link rel="manifest" href="manifest.webmanifest" />
@@ -4174,7 +4182,7 @@
             <p${h.ar ? ' class="en-only"' : ""}>${h.en}</p>
           </div>`).join("");
       } catch (e) {
-        box.innerHTML = `<p style="margin-top:14px;color:#8a3d1f;"><span class="en-only">Could not load the full collections. Please check your connection and try again.</span><span class="ar-only" dir="rtl">تعذّر تحميل الصحيحين. تحقّق من الاتصال ثم أعد المحاولة.</span></p>`;
+        box.innerHTML = `<p style="margin-top:14px;color:#8a3d1f;"><span class="en-only">Could not load the full collections. Please check your connection and try again. <a href="#offline" class="off-open-link">Save the hadith books on this device</a> to read them with no connection.</span><span class="ar-only" dir="rtl">تعذّر تحميل الصحيحين. تحقّق من الاتصال ثم أعد المحاولة. <a href="#offline" class="off-open-link">احفظ كتب الحديث على جهازك</a> لتقرأها بلا اتصال.</span></p>`;
       }
     }
 

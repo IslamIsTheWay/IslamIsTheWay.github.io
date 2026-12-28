@@ -5,9 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Live by the Quran — Quran, Hadith, Prophets &amp; Companions</title>
   <meta name="description" content="Live by the Quran: read the full Quran with 16 reciters and Mushaf page numbers, browse Sahih al-Bukhari and Sahih Muslim in Arabic and English, follow the Sunnah in daily life, read the stories of the Prophet ﷺ, the Day of Judgement stage by stage, the Prophets and Companions, and Islamic studies courses." />
+  <meta name="iitw:title-ar" content="عِش بالقرآن — القرآن والحديث والأنبياء والصحابة" />
+  <meta name="iitw:desc-ar" content="عِش بالقرآن: اقرأ القرآن كاملًا بنص مصحف المدينة، مع التفسير الميسّر تحت كل آية والاستماع بأصوات ١٦ قارئًا، وتصفّح صحيحي البخاري ومسلم، وعِش السنة في يومك، واقرأ قصص النبي ﷺ، ويوم القيامة مرحلةً مرحلة، والأنبياء والصحابة." />
   <meta name="keywords" content="Live by the Quran, livebythequran, عش بالقرآن, islamistheway, Quran, Mushaf pages, Hadith, Sahih Bukhari, Sahih Muslim, Sunnah, daily sunnah, stories of the Prophet, Day of Judgement, Prophets in Islam, Companions, Sahaba, Islamic studies, Quran courses, Tajweed, Hifz, Tafsir" />
   <meta name="author" content="Live by the Quran" />
   <link rel="canonical" href="https://livebythequran.com/" />
+  <!-- twins: tools/arpages.py -->
+  <link rel="alternate" hreflang="en" href="https://livebythequran.com/" />
+  <link rel="alternate" hreflang="ar" href="https://livebythequran.com/ar/" />
+  <link rel="alternate" hreflang="x-default" href="https://livebythequran.com/" />
+  <script>/* Chose Arabic: open the Arabic address (tools/arpages.py). */(function(){try{if(localStorage.getItem("iitw-lang")==="ar"&&!sessionStorage.getItem("iitw-stay")&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)){var t=document.querySelector('link[hreflang="ar"]');if(t)location.replace(new URL(t.href).pathname+location.search+location.hash)}}catch(e){}})();</script>
+  <!-- /twins -->
   <meta name="robots" content="index, follow" />
   <!-- Social sharing (Open Graph + Twitter) -->
   <meta property="og:type" content="website" />
@@ -844,6 +852,27 @@
       const items = list.filter(r => r && iitwParseVideo(r.url));
       if (!items.length) return;
 
+      /* No connection: the rest of the site works from the copy saved on the
+         phone, but a video cannot — the owner knew it ("you could not see
+         the videos"), and the section says so instead of showing dead
+         pictures. It fills in by itself when the connection comes back. */
+      if (navigator.onLine === false) {
+        grid.classList.remove("rec-vertical");
+        grid.innerHTML = `<p class="rec-offline"><span class="en-only">🎬 The videos need an internet connection. They appear here the moment you are connected.</span><span class="ar-only" dir="rtl">🎬 الفيديوهات تحتاج اتصالًا بالإنترنت، وتظهر هنا حين تتصل.</span></p>`;
+        section.style.display = "";
+        window.addEventListener("online", () => renderRecitations(), { once: true });
+        return;
+      }
+      /* A thumbnail that does not come (the connection dropped): the plain
+         play mark, never a broken picture. */
+      window.iitwRecNoPoster = function (img, fallback) {
+        if (!img.dataset.f && fallback) { img.dataset.f = "1"; img.src = fallback; return; }
+        const d = document.createElement("div");
+        d.className = "rec-noposter";
+        d.textContent = "▶";
+        img.replaceWith(d);
+      };
+
       // If any one is a Short, the whole row goes tall so the cards line up.
       const anyVertical = items.some(r => {
         const v = iitwParseVideo(r.url);
@@ -857,7 +886,7 @@
         const refAr = iitwRecitationRefAr(r);
         const poster = v.kind === "youtube"
           ? `<img src="${iitwEsc(v.thumb)}" alt="" loading="lazy"
-                  onerror="this.onerror=null;this.src='${iitwEsc(v.thumbFallback)}';" />`
+                  onerror="iitwRecNoPoster(this, '${iitwEsc(v.thumbFallback)}')" />`
           : `<div class="rec-noposter">▶</div>`;
         return `<article class="rec-card">
           <div class="rec-heading">
@@ -886,6 +915,10 @@
          and contact YouTube before anyone asked to watch anything. */
       function play(box) {
         if (box.dataset.playing) return;
+        if (navigator.onLine === false) {
+          box.innerHTML = `<div class="rec-noposter rec-need-net"><span class="en-only">This video needs an internet connection.</span><span class="ar-only" dir="rtl">هذا الفيديو يحتاج اتصالًا بالإنترنت.</span></div>`;
+          return;
+        }
         box.dataset.playing = "1";
         const src = box.getAttribute("data-embed");
         box.innerHTML = box.getAttribute("data-kind") === "youtube"

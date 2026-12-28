@@ -1475,7 +1475,87 @@ function iitwTranslateReference(text) {
   return out;
 }
 
+/* ============================================================
+   ARABIC HAS ITS OWN ADDRESS: ar/<page> (28 December 2026)
+   ------------------------------------------------------------
+   A search engine saw only the English of every page: the Arabic was the
+   same address, translated here. Every public page now has an Arabic twin
+   under ar/, written by tools/arpages.py: lang="ar" dir="rtl" from the
+   first byte, an Arabic title and description, its own canonical, hreflang
+   links between the two, and <base href="../"> so every path still
+   resolves from the site root.
+   * On a twin the language is Arabic, whatever was stored (the twin's
+     <head> stores "ar" too, for the scripts that read it directly).
+   * The switch goes to the other address. An English page sends a reader
+     who chose Arabic to the twin before it is drawn (its <head> does).
+     Pages with no twin (login, staff) still switch in place.
+   * Links drawn by scripts are pointed at the twins here, as
+     tools/arpages.py does for the links written in the page.
+   * Under <base>, "#x" means the HOME page's #x: a click on one is kept on
+     its own page (also on the life/ and verse/ pages, which have <base>).
+   ============================================================ */
+const IITW_AR_PAGE = /^\/ar\//.test(location.pathname);
+/* The hand-written pages with a twin. Every life/ and verse/ page has one
+   too. The same list as TOP in tools/arpages.py: its --check compares. */
+const IITW_TWIN_TOP = ["index.html", "quran.html", "prophets.html", "companions.html", "hadith.html",
+  "sunnah.html", "stories.html", "judgement.html", "golden.html", "guidance.html",
+  "life.html", "verify.html", "courses.html", "search.html"];
+
+/* "quran.html#surah-2-255" -> "ar/quran.html#surah-2-255"; null when the
+   link is not to a page with a twin. The same rule as twin_href() in
+   tools/arpages.py. */
+function iitwTwinHref(raw) {
+  if (!raw || raw.charAt(0) === "#" || /^(?:[a-z][a-z0-9+.\-]*:|\/\/)/i.test(raw)) return null;
+  const lead = raw.charAt(0) === "/" ? "/" : "";
+  const body = raw.slice(lead.length);
+  const cut = body.search(/[?#]/);
+  let path = cut < 0 ? body : body.slice(0, cut);
+  const rest = cut < 0 ? "" : body.slice(cut);
+  if (path === "." || path === "./") path = "index.html";
+  else if (path.indexOf("./") === 0) path = path.slice(2);
+  if (!path || path.indexOf("ar/") === 0) return null;
+  if (IITW_TWIN_TOP.indexOf(path) < 0 && !/^(?:life|verse)\/[a-z0-9-]+\.html$/.test(path)) return null;
+  return lead + "ar/" + path + rest;
+}
+
+/* For a script about to open a page (the ask box): the twin on an Arabic
+   page, the address as given everywhere else. */
+window.iitwPageHref = function (raw) {
+  return (IITW_AR_PAGE && iitwTwinHref(raw)) || raw;
+};
+
+if (IITW_AR_PAGE) {
+  const fix = root => {
+    if (!root || root.nodeType !== 1) return;
+    const els = root.matches("a[href], form[action]") ? [root] : [];
+    root.querySelectorAll("a[href], form[action]").forEach(el => els.push(el));
+    els.forEach(el => {
+      const attr = el.tagName === "FORM" ? "action" : "href";
+      const t = iitwTwinHref(el.getAttribute(attr));
+      if (t) el.setAttribute(attr, t);
+    });
+  };
+  fix(document.documentElement);
+  new MutationObserver(list => list.forEach(m => {
+    if (m.type === "attributes") fix(m.target);
+    else m.addedNodes.forEach(fix);
+  })).observe(document.documentElement,
+    { childList: true, subtree: true, attributes: true, attributeFilter: ["href", "action"] });
+}
+
+if (document.querySelector("base[href]")) {
+  document.addEventListener("click", e => {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || (a.target && a.target !== "_self")) return;
+    e.preventDefault();
+    const h = a.getAttribute("href");
+    if (h.length > 1) location.hash = h;
+  });
+}
+
 function iitwGetLang() {
+  if (IITW_AR_PAGE) return "ar";
   return localStorage.getItem(IITW_LANG_KEY) === "ar" ? "ar" : "en";
 }
 
@@ -1639,7 +1719,16 @@ document.addEventListener("DOMContentLoaded", () => {
     btn.className = "lang-toggle";
     btn.addEventListener("click", () => {
       const next = iitwGetLang() === "ar" ? "en" : "ar";
-      localStorage.setItem(IITW_LANG_KEY, next);
+      try { localStorage.setItem(IITW_LANG_KEY, next); } catch (e) {}
+      /* To the other address when the page has one (see "ARABIC HAS ITS
+         OWN ADDRESS" above); in place when it has none. */
+      const twin = document.querySelector('link[rel="alternate"][hreflang="' + next + '"]');
+      let to = null;
+      try { to = twin ? new URL(twin.href).pathname : null; } catch (e) {}
+      if (to && to !== location.pathname) {
+        location.assign(to + location.search + location.hash);
+        return;
+      }
       iitwApply(next);
     });
     const loginLink = nav.querySelector(".nav-login");

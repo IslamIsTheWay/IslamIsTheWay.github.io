@@ -34,3 +34,8 @@ python tools/build-verse-pages.py || python3 tools/build-verse-pages.py || echo 
 # The Quran in Your Life (life.html, life/*.html) — built from js/life/*.js,
 # with the same shell and the same stamp, so it runs after the verse pages.
 python tools/build-life-pages.py || python3 tools/build-life-pages.py || echo "build-life-pages.py did not run"
+
+# The Arabic twins (ar/<page>, sitemap-ar.xml, the hreflang links), copied
+# from the finished English pages, so this runs last: after the stamp and
+# after both generators. See tools/arpages.py.
+python tools/arpages.py || python3 tools/arpages.py || echo "arpages.py did not run"

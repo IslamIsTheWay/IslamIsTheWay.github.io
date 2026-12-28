@@ -570,27 +570,30 @@ def build():
     head, header, footer, stamp = bvp.shell()
     root_head = head.replace('\n  <base href="../" />', "", 1)
 
-    def desc_of(entry):
+    def desc_of(entry, ar=False):
         # What a search result or a shared link shows. Cut at a word, with
         # "…" — a raw slice stopped mid-word ("your chi", "وا") in both
-        # languages. Same cut as the verse pages' (bvp.plain_text).
-        return (bvp.plain_text(entry["lead"].split("\n")[0], 150) + " " +
-                bvp.plain_text(entry["leadAr"].split("\n")[0], 140)).strip()
+        # languages. Same cut as the verse pages' (bvp.plain_text). One
+        # language per address since the Arabic twins (tools/arpages.py):
+        # the English here, the Arabic on ar/<page>.
+        return bvp.plain_text(entry["leadAr" if ar else "lead"].split("\n")[0], 155).strip()
 
     files = {}
     for i, sec in enumerate(sections):
         prev = sections[i - 1] if i > 0 else None
         nxt = sections[i + 1] if i + 1 < len(sections) else None
-        title = "%s — what the Quran says, and how to live it | %s" % (sec["title"], sec["titleAr"])
+        title = "%s — what the Quran says, and how to live it" % sec["title"]
         files["life/%s.html" % sec["id"]] = bvp.page(
             title, desc_of(sec), SITE + "life/%s.html" % sec["id"], header, footer, head,
             section_body(sec, prev, nxt, surahs, explained), stamp, "life/%s.html" % sec["id"],
-            bvp.crumbs_ld([("The Quran in Your Life", SITE + "life.html"), (sec["title"], None)]))
+            bvp.crumbs_ld([("The Quran in Your Life", SITE + "life.html"), (sec["title"], None)]),
+            title_ar="%s — ماذا يقول القرآن، وكيف تعيشه" % sec["titleAr"], desc_ar=desc_of(sec, True))
     files["life.html"] = bvp.page(
-        "%s — living by the Quran, day by day | %s" % (index["title"], index["titleAr"]),
+        "%s — living by the Quran, day by day" % index["title"],
         desc_of(index),
         SITE + "life.html", header, footer, root_head,
-        hub_body(index, sections, surahs, explained), stamp, "life.html")
+        hub_body(index, sections, surahs, explained), stamp, "life.html",
+        title_ar="%s — العيش بالقرآن يومًا بيوم" % index["titleAr"], desc_ar=desc_of(index, True))
     return files, sections
 
 

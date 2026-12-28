@@ -41,6 +41,12 @@
     catch (e) { return document.documentElement.classList.contains("lang-ar"); }
   }
 
+  /* The explanation's page, in the language the picture is in: an Arabic
+     reader's friend opens the Arabic page (ar/verse/…, tools/arpages.py). */
+  function versePath(d) {
+    return (isArabicUI() ? "/ar/verse/" : "/verse/") + d.surah + "-" + d.ayah + ".html";
+  }
+
   /* Break text into lines that fit `max` pixels at the context's current
      font. Words are never split. */
   function wrap(ctx, text, max) {
@@ -169,7 +175,7 @@
       ctx.fillRect(0, H - 150, W, 150);
       ctx.fillStyle = "#ffffff";
       ctx.font = "500 34px Poppins, Arial, sans-serif";
-      ctx.fillText(SITE + "/verse/" + d.surah + "-" + d.ayah + ".html", W / 2, H - 75);
+      ctx.fillText(SITE + versePath(d), W / 2, H - 75);
 
       return new Promise(function (res) { c.toBlob(res, "image/png"); });
     });
@@ -212,7 +218,7 @@
      nothing, which is what closing it means. */
   function deliver(blob, d) {
     var name = "verse-" + d.surah + "-" + d.ayah + ".png";
-    var url = "https://" + SITE + "/verse/" + d.surah + "-" + d.ayah + ".html";
+    var url = "https://" + SITE + versePath(d);
     var file = null;
     try { file = new File([blob], name, { type: "image/png" }); } catch (e) {}
     if (file && navigator.canShare && navigator.canShare({ files: [file] })) {

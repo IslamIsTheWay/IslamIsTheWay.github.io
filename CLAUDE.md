@@ -164,6 +164,47 @@ menu on every page opens the list; a shared link `#saved=2-255,94-5` carries
 verse numbers only. localStorage `iitw-saved`; text is always cut from the
 Mushaf files, never stored. Test: functest `saved_verses_from_any_page`.
 
+## ARABIC HAS ITS OWN ADDRESS — ar/<page> (tools/arpages.py, 28 Dec 2026)
+
+Decision 6 of the programme: a search engine saw only the English of every
+page, because the Arabic was the same address translated in the browser.
+Every public page now has an Arabic twin under `ar/` (932 of them: the 14
+pages in TOP, every life/ and verse/ page). **Never edit `ar/` by hand** —
+`tools/arpages.py` writes it, last in `bump-version.sh`, from the finished
+English pages; `--check` fails when it is behind.
+
+* A twin is the English page with `<html lang="ar" dir="rtl" class="lang-ar">`,
+  `<base href="../">` (`../../` one folder down, so every path, including the
+  ones scripts build, resolves from the root), an Arabic title, description
+  and social tags, its own canonical, hreflang links both ways, and links to
+  other twins. The body is translated in the browser as before.
+* The Arabic title and description come from two tags in the ENGLISH page's
+  head: `<meta name="iitw:title-ar">` and `<meta name="iitw:desc-ar">`. The
+  generators write them (`title_ar=`/`desc_ar=` in `bvp.page()`); the 13
+  hand-written pages carry them by hand. **A new public page needs both tags,
+  and its name in TOP (tools/arpages.py), IITW_TWIN_TOP (js/i18n.js) and
+  AR_TOP (sw.js)** — the check compares the three lists.
+* One language per address: English titles and descriptions are English only
+  now. They used to carry the Arabic too, to be found in both.
+* The English page sends a reader who chose Arabic to the twin from its
+  `<head>` (never a crawler). The twin stores "ar" in its `<head>`, so the
+  scripts that read `iitw-lang` directly agree with the address.
+* The switch GOES to the other address (js/i18n.js). Pages with no twin
+  (login, staff) still switch in place. In tests, press it with
+  `switch_language(pg)`, which waits for the new page.
+* Under `<base>`, `href="#x"` is the HOME page's #x. Do not rewrite "#x"
+  links (main.js and golden.html read them as ids): js/i18n.js keeps a click
+  on one on its own page, on every page with a `<base>`.
+* A script that opens a page with `location.href = "x.html…"` must pass it
+  through `window.iitwPageHref()`, or an Arabic reader lands on English (the
+  ask box does). Links a script draws are re-pointed by i18n.js on their own.
+* Offline: sw.js lists the twins and main.js saves BOTH languages (the
+  switch goes to the other address, and offline it must be there). An ar/
+  page not saved whose English twin is: sw.js sends the reader to the
+  English page with sessionStorage "iitw-stay", which the redirect obeys.
+  sitemap-ar.xml is its own file, named in robots.txt; tools/indexnow.py
+  reads both sitemaps.
+
 ## ADDING EXPLAINED VERSES (js/tadabbur.js) — HANDOFF PART 50
 
 When the owner says "continue" for the Quran page he means **new explained
@@ -1103,9 +1144,24 @@ behaviour was proven by fetching a file through the worker, changing it on
 disk, and fetching again: the reader gets the new content.
 
 - Bump `CACHE_VERSION` in `sw.js` whenever that file changes.
-- Cross-origin requests are not intercepted at all — the Quran API, the
-  per-ayah audio and the hadith API go straight to the network. Caching the
-  audio would fill the reader's storage.
+- **Versioned names are served from the saved copy at once**: `?v=<stamp>`
+  (bump-version.sh) and `?h=<hash>` (ar-Raghib) never change under that
+  name. A deploy changes the page, the page names the new stamp, the new
+  name is not saved yet — so it comes from the network, and the rule holds.
+  (Two deploys in the same minute share a stamp: the second one's files
+  reach a reader who fetched the first only at the next deploy. Rare, and
+  the next deploy fixes it.)
+- **The one exception to "the network answers": a network that does not
+  answer at all.** Outside, a phone has one bar of signal, not airplane mode;
+  a request then hangs without failing and the cache was never reached. A
+  same-origin request unanswered after `SLOW_MS` (4 s) is answered from the
+  saved copy when there is one, and the network's late answer refreshes the
+  copy. A working connection answers well inside 4 s, so the rule holds.
+- Cross-origin: the Quran APIs cache-first (`iitw-quran-v1`), the hadith
+  books cache-first (`iitw-hadith-v1`), Google's typefaces (`iitw-fonts-v1`)
+  — all three kept across versions (`KEEP`). The per-ayah audio is never
+  touched: caching it would fill the reader's storage. Everything else
+  cross-origin is left alone.
 - `manifest.webmanifest` is linked from every public page (not staff, login,
   meeting or offline), so the app can be installed from wherever the reader is.
 
@@ -1153,6 +1209,49 @@ And the one that wasted the most time:
 - To test offline properly, **stop the dev server** and load a page. A resolved
   `fetch` is not proof the network is up — the worker returns a 504 Response
   rather than rejecting, so check the status.
+
+### Done properly, 28 December 2026 — `tools/offlinecheck.py`
+
+**The version mark (fixed the slow weak-signal load, 15 s → 3.4 s):** pages ask for `file.js?v=STAMP`, but the full save keeps BARE names. js/main.js writes `./iitw-saved-stamp` into the cache only when a whole copy is saved (fetched with `cache: "no-cache"`, so a deploy is never saved under the new mark), and deletes it when a new save starts. sw.js `iitwSavedCopy` serves the bare copy at once for a request of exactly that version. A page (navigate) waits 3 s for the network (SLOW_PAGE_MS), other files 4 s. Proof: offlinecheck's one-bar check must stay under 6 s.
+
+The owner: *"when I'm outside, I can click on the icon for the website and it
+opens normally with the saved information in. Just you could not see the
+videos… I want that to be done properly."* What "saved" means now:
+
+- **`tools/offlinecheck.py` is the test** (`--ar` for an Arabic reader,
+  `--books` to save the hadith books first). It runs its own server on 8797
+  and cuts the connection by STOPPING it — Playwright's offline switch does
+  not stop the worker's own requests, so a test relying on it passes with
+  the connection still up. The weak signal is a server that accepts and
+  never answers.
+- **localStorage `iitw-offline`** = {stamp, sw, lang, total, done, missing,
+  ready, at, was}. Ready only when every file was fetched (a 404 counts as
+  done, as `missing`); a save cut short resumes from `done` for the same
+  stamp/worker/list; a new stamp is saved again once, not on every visit.
+  After a full save, copies with another `?v=` are deleted, so the loose
+  (ignoreSearch) match can only find the current version.
+- **What is saved**: the worker's list (both languages, the 114 surahs, the
+  Muyassar, the life pages, both verse indexes, home.js, hadith-numbers.js,
+  site-config) plus `iitwOfflineExtras()`: the pictures at the size this
+  screen draws (read from style.css and index.html), ar-Raghib's files by
+  their `?h=` names (read from raghib-index.js), Google's Latin and Arabic
+  font files (read from their stylesheet).
+- **Not saved in advance**: the 884 verse pages per language (5 MB each over
+  the wire). Offline, an unsaved verse page opens `quran.html#explain-S-A` —
+  the reader at the verse with its explanation open (the same TADABBUR).
+- **The hadith books**: kept once read; the panel saves all twelve files on
+  request (~10 MB). The reference card reads a hadith from a saved whole book
+  when the single-hadith request fails (js/nav.js, `fromBook`).
+- **The panel** (menu → Yours → «الموقع بلا إنترنت», `#offline`,
+  `iitwOpenOffline`): status, progress, what works, what needs a connection,
+  the books button, the space used, and the iPhone note — **the home-screen
+  icon on an iPhone has its OWN storage, apart from Safari: it must be opened
+  once from the icon while connected.**
+- **With no connection**: a notice says the page is the saved copy; the home
+  page's videos say they need a connection; a visitor's message is kept
+  (`iitw-outbox`) and sent by itself when the connection returns;
+  offline.html is in the reader's language and works from any folder (the
+  worker gives it a `<base>`).
 
 ## Arabic counts nouns by a rule English does not have
 

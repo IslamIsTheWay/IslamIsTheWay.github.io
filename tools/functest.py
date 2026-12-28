@@ -45,7 +45,25 @@ def check(cond, msg):
         raise Fail(msg)
 
 
-def open_page(ctx, page, lang="en", theme="light", extra=""):
+# The pages with an Arabic address (tools/arpages.py, TOP plus life/ and
+# verse/). An Arabic reader is ON that address: the English one sends him
+# there, so a test in Arabic opens it directly (twin=False opens the English
+# address and lets the redirect happen, which is what the redirect tests want).
+AR_TWIN = re.compile(r"^(?:(?:index|quran|prophets|companions|hadith|sunnah|stories|judgement|golden|guidance|"
+                     r"life|verify|courses|search)\.html|life/[a-z-]+\.html|verse/[0-9a-z-]+\.html)(?=$|[?#])")
+
+
+def ar_address(page):
+    if page in ("", "./") or page.startswith("#") or page.startswith("?"):
+        return "ar/" + page
+    if page.startswith("index.html"):
+        return "ar/" + page[len("index.html"):]
+    return ("ar/" + page) if AR_TWIN.match(page) else page
+
+
+def open_page(ctx, page, lang="en", theme="light", extra="", twin=True):
+    if lang == "ar" and twin:
+        page = ar_address(page)
     pg = ctx.new_page()
     pg._errors = []
     pg.on("pageerror", lambda e: pg._errors.append(str(e)[:200]))
@@ -58,6 +76,19 @@ def open_page(ctx, page, lang="en", theme="light", extra=""):
     return pg
 
 
+def switch_language(pg):
+    """Press the language switch. On a page with an Arabic twin (ar/…,
+    tools/arpages.py) it goes to the other address; on one without (staff,
+    login) it translates in place."""
+    if pg.evaluate("!!document.querySelector('link[rel=alternate][hreflang=ar]')"):
+        with pg.expect_navigation(wait_until="networkidle", timeout=60000):
+            pg.click("#langToggle")
+        pg.wait_for_timeout(600)
+    else:
+        pg.click("#langToggle")
+        pg.wait_for_timeout(500)
+
+
 def visible_count(pg, selector):
     return pg.evaluate("s => [...document.querySelectorAll(s)].filter(e => e.getClientRects().length && getComputedStyle(e).display !== 'none').length", selector)
 
@@ -67,8 +98,7 @@ def visible_count(pg, selector):
 def header_language_switch(ctx):
     pg = open_page(ctx, "index.html", lang="en")
     check(pg.evaluate("document.documentElement.lang") == "en", "page did not start in English")
-    pg.click("#langToggle")
-    pg.wait_for_timeout(400)
+    switch_language(pg)
     check(pg.evaluate("document.documentElement.lang") == "ar", "the switch did not turn the page Arabic")
     check(pg.evaluate("document.documentElement.dir") == "rtl", "Arabic but not right-to-left")
     check(pg.evaluate("localStorage.getItem('iitw-lang')") == "ar", "the choice was not remembered")
@@ -76,6 +106,58 @@ def header_language_switch(ctx):
     check(re.search("[؀-ۿ]", h), "the main heading is still English after switching: " + h[:60])
     pg.goto(BASE + "quran.html", wait_until="networkidle")
     check(pg.evaluate("document.documentElement.lang") == "ar", "the language did not carry to the next page")
+    return pg
+
+
+@scenario
+def arabic_pages_have_their_own_address(ctx):
+    """Decision 6 of the improvement programme (28 Dec 2026): every public
+    page has an Arabic twin under ar/ (tools/arpages.py) that a search engine
+    can index. Its own address and Arabic head, hreflang both ways, every
+    path still loading under <base>, and a reader who stays in Arabic."""
+    pg = open_page(ctx, "quran.html", lang="en")
+    alt = pg.evaluate("[...document.querySelectorAll('link[rel=alternate]')].map(l => l.hreflang + ' ' + l.href)")
+    check("ar https://livebythequran.com/ar/quran.html" in alt and
+          "x-default https://livebythequran.com/quran.html" in alt, "the English page does not name its twin: %r" % alt)
+    switch_language(pg)
+    check(pg.url.endswith("/ar/quran.html"), "the switch did not go to the Arabic address: " + pg.url)
+    head = pg.evaluate("""({lang: document.documentElement.lang, dir: document.documentElement.dir, title: document.title,
+        canon: document.querySelector('link[rel=canonical]').href,
+        css: [...document.styleSheets].some(s => s.href && s.href.indexOf('/css/style.css') > 0 && s.cssRules.length > 100),
+        nav: [...document.querySelectorAll('nav.main-nav a:not(.nav-login)')].map(a => a.getAttribute('href'))})""")
+    check(head["lang"] == "ar" and head["dir"] == "rtl", "the twin is not Arabic, right to left")
+    check(re.search("[؀-ۿ]", head["title"]) and not re.search("[A-Za-z]{3}", head["title"]),
+          "the twin's title is not Arabic: " + head["title"])
+    check(head["canon"] == "https://livebythequran.com/ar/quran.html", "the twin's canonical is " + head["canon"])
+    check(head["css"], "the twin did not load the stylesheet: its <base> is wrong")
+    check(head["nav"] and all(h.startswith(("ar/", "#")) for h in head["nav"]), "a menu link on the twin leaves Arabic: %r" % head["nav"])
+    # the reader under <base>: the surah's text loads from the root
+    pg.goto(BASE + "ar/quran.html#surah-2-255", wait_until="networkidle")
+    pg.wait_for_selector("#surahModal.open #ayah-255", timeout=20000)
+    kursi = pg.evaluate("window.QURAN_TEXT && QURAN_TEXT['2'] ? QURAN_TEXT['2'].a[254].slice(0, 24) : ''")
+    check(kursi and kursi in pg.inner_text("#ayah-255"), "al-Kursi did not load in the Arabic reader")
+    # an English address, with Arabic chosen, opens the twin
+    pg.goto(BASE + "golden.html#overview", wait_until="networkidle")
+    check(pg.url.endswith("/ar/golden.html#overview"), "an English address did not open the Arabic twin: " + pg.url)
+    # under <base>, "#x" must stay on the page, not go to the home page's #x
+    h = pg.evaluate("""(() => { const a = [...document.querySelectorAll('a[href^="#"]')].find(x =>
+        x.getAttribute('href').length > 2 && x.getClientRects().length && document.getElementById(x.getAttribute('href').slice(1)));
+        a.click(); return a.getAttribute('href'); })()""")
+    pg.wait_for_timeout(800)
+    check(pg.url.endswith("/ar/golden.html" + h), "a #link on the twin left the page: " + pg.url)
+    # links a script draws later are pointed at the twins too
+    pg.goto(BASE + "ar/life/character.html", wait_until="networkidle")
+    pg.wait_for_timeout(600)
+    pg.click(".rp-on")
+    pg.wait_for_selector(".ref-peek a", timeout=15000)
+    links = pg.evaluate("[...document.querySelectorAll('.ref-peek a')].map(a => a.getAttribute('href'))")
+    check(links and all(l.startswith("ar/") for l in links), "the reference card links out of Arabic: %r" % links)
+    pg.keyboard.press("Escape")
+    # and back: the English address, with English remembered
+    switch_language(pg)
+    check(pg.url.endswith("/life/character.html") and "/ar/" not in pg.url, "the switch did not come back: " + pg.url)
+    check(pg.evaluate("localStorage.getItem('iitw-lang')") == "en" and pg.evaluate("document.documentElement.lang") == "en",
+          "English was not remembered on the way back")
     return pg
 
 
@@ -231,10 +313,15 @@ def quran_muyassar_under_every_verse(ctx):
     src = pg.evaluate("(document.querySelector('#modalBody .muy-source') || {}).innerText || ''")
     for must in ("التفسير الميسّر", "مجمع الملك فهد", "QuranEnc.com", "الإصدار 1.0.1"):
         check(must in src, "the source note lacks " + must + ": " + src[:80])
-    pg.evaluate("localStorage.setItem('iitw-lang', 'en'); iitwApply('en')")
-    pg.wait_for_timeout(300)
+    # The English page is the English address since the Arabic twins
+    # (tools/arpages.py). (The open surah covers the switch, so go there.)
+    pg.evaluate("localStorage.setItem('iitw-lang', 'en')")
+    pg.goto(BASE + "quran.html#surah-2-1", wait_until="load", timeout=60000)
+    pg.wait_for_selector("#surahModal.open #ayah-286", timeout=30000)
+    pg.wait_for_timeout(600)
+    check("/ar/" not in pg.url, "the switch did not open the English page: " + pg.url)
     check(visible_count(pg, "#modalBody .muyassar") == 0, "the Muyassar shows on the English page")
-    check(visible_count(pg, "#modalBody .translation-text") == 286, "the English line did not come back on the English page")
+    check(visible_count(pg, "#modalBody .translation-text") == 286, "the English line is missing on the English page")
     pg.evaluate("closeModal(); delete window.MUYASSAR; openSurah(SURAHS[17])")
     pg.wait_for_selector("#modalBody #ayah-110", timeout=20000)
     check(pg.evaluate("document.querySelectorAll('#modalBody .muyassar').length") == 0, "the English page loaded the Muyassar")
@@ -701,8 +788,7 @@ def judgement_mountain_of_gold(ctx):
     pg.wait_for_timeout(900)
     top = pg.evaluate("document.getElementById('tr-ice').getBoundingClientRect().top")
     check(-5 < top < 400, "a link to judgement.html#tr-ice did not land on the card (top %d)" % top)
-    pg.click("#langToggle")
-    pg.wait_for_timeout(500)
+    switch_language(pg)
     txt = pg.inner_text("#jTreasureBox")
     check("جبلُ الذهب" in txt and "The mountain of gold" not in txt and "In plain words" not in txt,
           "the section is not in Arabic after switching: " + txt[:80])
@@ -917,8 +1003,7 @@ def staff_messages_read_from_supabase(ctx):
     check(any(c[0] == "lbq_staff_message_delete" and json.loads(c[1]).get("id") == 7 for c in calls),
           "the delete did not reach Supabase")
     # Arabic: the panel's own words are Arabic
-    pg.click("#langToggle")
-    pg.wait_for_timeout(500)
+    switch_language(pg)
     shown = pg.evaluate("""(() => { const s = document.querySelector('.staff-section[data-sec="feedback"]');
         const c = s.cloneNode(true); c.querySelectorAll('.fb-admin-msg, bdi').forEach(x => x.remove());
         c.style.position = 'absolute'; document.body.appendChild(c); const t = c.innerText; c.remove(); return t; })()""")
@@ -1054,8 +1139,7 @@ def statuses_and_labels_in_one_language(ctx):
           "an Arabic comma dictated into English is not cleaned")
     tip = pg.evaluate("(document.querySelector('.speak-btn') || {}).title || ''")
     check(tip == "" or tip == "استمع", "a tooltip is not Arabic in Arabic mode: " + tip)
-    pg.click("#langToggle")
-    pg.wait_for_timeout(500)
+    switch_language(pg)
     opts = " ".join(pg.evaluate("[...document.querySelectorAll('#arVoiceSelect option')].map(o => o.textContent)"))
     check("best quality" in opts and "جودة" not in opts, "the voice picker did not switch to English: " + opts[:80])
     return pg
@@ -1296,7 +1380,7 @@ def verse_pages_and_share_card(ctx):
     check(sh and sh["text"].endswith("/verse/59-19.html"), "the picture is not shared with its page's address")
     pg.close()
     # a verse page: its own title, the verse, the plain sentence first, a way back to the reader
-    pg = open_page(ctx, "verse/2-255.html", lang="ar")
+    pg = open_page(ctx, "verse/2-255.html")
     check("Ayat al-Kursi" in pg.title(), "verse/2-255.html does not carry the verse's name in its title")
     first = pg.evaluate("() => document.querySelector('.vp-entry').firstElementChild.className")
     check("tad-plain" in first, "the plain sentence is not the first thing in the explanation (%s)" % first)
@@ -1304,6 +1388,14 @@ def verse_pages_and_share_card(ctx):
     check(pg.evaluate("() => !!document.querySelector('a.vp-reader[href=\"quran.html#surah-2-255\"]')"),
           "the verse page has no way back to the reader")
     check(not pg._errors, "errors on the verse page: %s" % pg._errors[:2])
+    pg.close()
+    # ...and its Arabic address: the name in Arabic, the way back to the Arabic reader
+    pg = open_page(ctx, "verse/2-255.html", lang="ar")
+    check("/ar/verse/2-255.html" in pg.url, "an Arabic reader is not on the Arabic address: " + pg.url)
+    check("آية الكرسي" in pg.title(), "ar/verse/2-255.html does not carry the verse's name in Arabic: " + pg.title())
+    check(pg.evaluate("() => !!document.querySelector('a.vp-reader[href=\"ar/quran.html#surah-2-255\"]')"),
+          "the Arabic verse page has no way back to the Arabic reader")
+    check(not pg._errors, "errors on the Arabic verse page: %s" % pg._errors[:2])
     return pg
 
 
@@ -1409,8 +1501,7 @@ def staff_stats_say_when_the_counter_fails(ctx):
     check(took < 30, "the 114 surahs took %.0f s to read" % took)
     # switching the language redraws what was read; it does not ask the service again
     asked = mode["asked"]
-    pg.click("#langToggle")
-    pg.wait_for_timeout(500)
+    switch_language(pg)
     # every row label is in the dictionary: "Verse pages" stayed English in
     # Arabic, and no audit saw it — the rows are only drawn when the service answers
     shown = "\n".join(pg.inner_text(s) for s in ("#statPages", "#statStatus", ".stat-since", ".stat-how", "#statMore"))
@@ -1418,8 +1509,7 @@ def staff_stats_say_when_the_counter_fails(ctx):
     check(not leaks, "English in the Arabic statistics: %r" % leaks[:4])
     check(re.search("[٠-٩]", pg.inner_text("#statStatus")), "the Arabic date is not in Arabic digits")
     check("البقرة" in pg.inner_text("#statMore"), "the surah names are not Arabic in Arabic mode")
-    pg.click("#langToggle")
-    pg.wait_for_timeout(500)
+    switch_language(pg)
     check(mode["asked"] == asked, "a language switch asked the counting service %d more times" % (mode["asked"] - asked))
     check(pg.inner_text("#statTotal") == "5,123", "the numbers were lost on a language switch")
     check("Al-Baqarah" in pg.inner_text("#statMore"), "the surah list closed on a language switch")

@@ -8,7 +8,10 @@
    would make that permanent and stop bump-version.sh working. So for
    ANYTHING SERVED FROM THIS SITE the strategy is NETWORK FIRST — the network
    always wins when it is available, and the cache is only reached when the
-   network fails.
+   network fails. (One exception that keeps the rule: a file named by its
+   version, ?v=<stamp> or ?h=<hash>, is the same file for ever under that
+   name, so its saved copy is served at once — see iitwSiteFetch. A deploy
+   names new versions, which come from the network.)
 
    WHAT VERSION 1 GOT WRONG, reported by the owner:
 
@@ -42,10 +45,53 @@
      · Leaves the recitation audio alone. everyayah.com serves hundreds of
        megabytes; caching it silently would fill the reader's phone. Audio
        needs a connection, and the page says so.
+
+   WHAT THE OWNER ASKED FOR NEXT (28 December 2026), word for word:
+
+     "when I'm outside, I can click on the icon for the website and it opens
+      normally with the saved information in. Just you could not see the
+      videos in the last of the main page, but other than that, you can
+      watch it and read it normally ... I want that to be done properly."
+
+   So version 7 (iitw-v7) adds:
+
+     · OUTSIDE IS A WEAK SIGNAL, NOT AIRPLANE MODE. A request that hangs
+       never fails, so the cache was never reached: the page sat blank for
+       as long as the phone kept trying. Now a request the network has not
+       answered in SLOW_MS is answered from the saved copy when there is
+       one, and the network's answer, when it comes, refreshes the copy for
+       next time. With a working connection the network still answers first
+       — the rule above is kept.
+
+     · Both languages saved (the Arabic pages have their own addresses since
+       tools/arpages.py), the Muyassar under every verse, ar-Raghib's notes,
+       the pictures and the typefaces — the page's list in main.js
+       (iitwWarmOfflineCache) adds what only the page knows.
+
+     · An explained verse never opened before (verse/<s>-<a>.html, 884 of
+       them in each language, 5MB to download, so not saved in advance)
+       opens in the Quran reader at that verse WITH its explanation open:
+       it is the same explanation (js/tadabbur.js), and the reader is saved.
+
+     · The hadith books (cdn.jsdelivr.net) are kept once read, and saved
+       whole when the reader asks for it in the «Without internet» panel.
+       The Google typefaces are kept once loaded.
+
+     · offline.html, for a page that is not saved, is in the reader's
+       language, and its links work from any folder (ar/, life/, verse/).
    ============================================================ */
 
-const CACHE_VERSION = "iitw-v6";   // v6: life.html and life/ (the Quran in Your Life); v5: reciters.js, listen.js, share.js
+const CACHE_VERSION = "iitw-v7";   // v7: offline done properly (see above); v6: life.html and life/; v5: reciters.js, listen.js, share.js
 const QURAN_CACHE   = "iitw-quran-v1";   // separate: immutable, never purged with the rest
+const HADITH_CACHE  = "iitw-hadith-v1";  // the hadith books: kept across versions too, they are big
+const FONT_CACHE    = "iitw-fonts-v1";   // Google's typefaces: kept across versions
+const KEEP = [QURAN_CACHE, HADITH_CACHE, FONT_CACHE];
+/* How long the network may take before a saved copy is shown instead. A
+   page on a working connection answers well inside this; a phone outside
+   with one bar of signal does not answer at all. A page is given less: the
+   reader is looking at a blank screen while it waits. */
+const SLOW_MS = 4000;
+const SLOW_PAGE_MS = 3000;
 
 /* SPLIT IN TWO, AND THE SPLIT MATTERS.
 
@@ -113,6 +159,15 @@ const PRECACHE_CONTENT = [
   /* "Continue where you left off" on the home page, and searching the
      Quran's words — both are useless offline if they are not here. */
   "./js/resume.js", "./js/quran-search.js",
+  /* The home page's own script, missing from this list since it was split
+     out of index.html: offline, the home page opened without it. And the
+     Muslim number map the reference card reads (js/nav.js). */
+  "./js/home.js", "./js/hadith-numbers.js",
+  /* What the courses page and the home page's videos read; small. */
+  "./data/site-config.json",
+  /* The lists of explained verses, in both languages. The verse pages
+     themselves are not saved in advance (see the top of this file). */
+  "./verse/index.html", "./ar/verse/index.html",
   /* The reciters list, moved out of quran.js on 25 November 2026: the
      reader cannot start without it, so it is here beside quran.js's own
      entry. listen.js plays a verse on the verse pages; share.js draws the
@@ -131,6 +186,10 @@ const PRECACHE_CONTENT = [
    open. Added in a loop rather than written out; 114 lines of the same thing
    would hide what they are. */
 for (let qs = 1; qs <= 114; qs++) PRECACHE_CONTENT.push("./js/quran-text/" + qs + ".js");
+/* ...and the Muyassar printed under every verse on the Arabic page
+   (js/muyassar/<surah>.js, 2.5MB, 650KB over the wire). Without it the
+   Arabic reader opened offline with the verses and nothing under them. */
+for (let qs = 1; qs <= 114; qs++) PRECACHE_CONTENT.push("./js/muyassar/" + qs + ".js");
 
 /* The Quran in Your Life: life.html and its sections, life/<id>.html. Each
    page carries its verses and explanations in the page itself, so a section
@@ -147,12 +206,29 @@ const LIFE_SECTIONS = [
 ];
 PRECACHE_CONTENT.push("./life.html");
 for (const id of LIFE_SECTIONS) PRECACHE_CONTENT.push("./life/" + id + ".html");
+/* The Arabic twins: ar/<page>, written by tools/arpages.py (28 December
+   2026). BOTH languages are saved: the language switch goes to the other
+   address, and offline that address must be there too. It costs about 1MB
+   over the wire. The page fetches its reader's language first (main.js,
+   iitwWarmOfflineCache). AR_TOP is the same list as TOP in
+   tools/arpages.py: its --check compares. */
+const AR_TOP = ["index.html", "quran.html", "prophets.html", "companions.html", "hadith.html",
+  "sunnah.html", "stories.html", "judgement.html", "golden.html", "guidance.html",
+  "life.html", "verify.html", "courses.html", "search.html"];
+PRECACHE_CONTENT.push("./ar/");
+for (const p of AR_TOP) PRECACHE_CONTENT.push("./ar/" + p);
+for (const id of LIFE_SECTIONS) PRECACHE_CONTENT.push("./ar/life/" + id + ".html");
 
 /* Hosts handled specially. The reader's fallback (used only if
    js/quran-text.js failed to load) takes the Arabic from quran.com and the
    English from alquran.cloud; both are immutable, so both are cache-first. */
 const QURAN_APIS = ["api.alquran.cloud", "api.quran.com"];
 const AUDIO_HOSTS = ["everyayah.com", "cdn.islamic.network"];   // never cached
+/* The six hadith books (hadith.html, verify.js, guidance.html, and the
+   reference card in js/nav.js), whole books and single hadiths. Kept once
+   read, like the Quran: a book read online is there offline. */
+const HADITH_PATH = "/gh/fawazahmed0/hadith-api@";
+const FONT_HOSTS = ["fonts.googleapis.com", "fonts.gstatic.com"];
 
 /* Fetch the list in small batches rather than all at once.
    `addAll` is not used because it rejects the whole batch if any single file
@@ -194,7 +270,15 @@ self.addEventListener("install", event => {
    the list here means there is one copy of it, next to the shell it extends. */
 self.addEventListener("message", event => {
   if (event.data === "iitw-content-list" && event.ports && event.ports[0]) {
-    event.ports[0].postMessage(PRECACHE_CONTENT);
+    /* With the version and the cache's name: the page records which worker
+       its save was made for, and stores into the cache itself while it is
+       not yet controlled (its very first visit). */
+    /* The shell too: install saved it once, and the pages ask for it by
+       the version's name (?v=), never by the bare one — so without this the
+       bare copies stayed as old as the worker (iitwSavedCopy relies on
+       them being the current version). */
+    const all = PRECACHE_SHELL.concat(PRECACHE_CONTENT.filter(u => PRECACHE_SHELL.indexOf(u) < 0));
+    event.ports[0].postMessage({ version: CACHE_VERSION, cache: CACHE_VERSION, list: all });
   }
 });
 
@@ -205,7 +289,7 @@ self.addEventListener("activate", event => {
         names
           // The Quran cache is deliberately kept across versions — the text
           // never changes, and re-downloading it would be pure waste.
-          .filter(n => n !== CACHE_VERSION && n !== QURAN_CACHE)
+          .filter(n => n !== CACHE_VERSION && KEEP.indexOf(n) < 0)
           .map(n => caches.delete(n))
       ))
       .then(() => self.clients.claim())
@@ -242,36 +326,170 @@ self.addEventListener("fetch", event => {
     return;
   }
 
+  // ---- The hadith books: CACHE FIRST, kept ----
+  if (url.hostname === "cdn.jsdelivr.net" && url.pathname.indexOf(HADITH_PATH) === 0) {
+    event.respondWith(iitwCacheFirst(HADITH_CACHE, req, event));
+    return;
+  }
+
+  // ---- Google's typefaces: the files cache-first, the stylesheet refreshed ----
+  if (FONT_HOSTS.indexOf(url.hostname) >= 0) {
+    event.respondWith(url.hostname === "fonts.gstatic.com"
+      ? iitwCacheFirst(FONT_CACHE, req, event)
+      : iitwFreshOrSaved(FONT_CACHE, req, event));
+    return;
+  }
+
   // ---- Any other cross-origin request: left completely alone ----
   if (url.origin !== self.location.origin) return;
 
   // ---- This site's own files: NETWORK FIRST, always ----
-  event.respondWith(
-    fetch(req)
-      .then(res => {
-        if (res && res.ok && res.type === "basic") {
-          const copy = res.clone();
-          caches.open(CACHE_VERSION).then(c => c.put(req, copy)).catch(() => {});
-        }
-        return res;
-      })
-      .catch(() =>
-        caches.match(req).then(hit => {
-          if (hit) return hit;
-          /* A page asked for with nothing cached. Ignore the query string on
-             the second look — every asset here carries ?v=<stamp>, and after
-             a deploy the stamp changes, so an exact match would miss a file
-             that IS cached under the previous stamp. Serving the older copy
-             beats serving nothing when there is no connection. */
-          return caches.match(req, { ignoreSearch: true }).then(loose => {
-            if (loose) return loose;
-            if (req.mode === "navigate") return caches.match("./offline.html");
-            return new Response("", { status: 504, statusText: "Offline" });
-          });
-        })
-      )
-  );
+  event.respondWith(iitwSiteFetch(event, req, url));
 });
+
+/* Kept once fetched; the network only for what is not kept. The copy is
+   written under waitUntil: a whole hadith book takes a moment to store, and
+   the worker must not be stopped half way through it. */
+function iitwCacheFirst(name, req, event) {
+  return caches.open(name).then(cache =>
+    cache.match(req).then(hit => {
+      if (hit) return hit;
+      return fetch(req).then(res => {
+        if (res && (res.ok || res.type === "opaque")) event.waitUntil(cache.put(req, res.clone()).catch(() => {}));
+        return res;
+      }).catch(() => new Response(JSON.stringify({ offline: true }),
+        { status: 503, headers: { "Content-Type": "application/json" } }));
+    })
+  );
+}
+
+/* The network's answer when it comes in time, else the kept copy; the
+   network refreshes the copy either way. */
+function iitwFreshOrSaved(name, req, event) {
+  return caches.open(name).then(cache => {
+    const net = fetch(req).then(res => {
+      if (res && res.ok) cache.put(req, res.clone()).catch(() => {});
+      return res;
+    });
+    return cache.match(req).then(hit => {
+      if (!hit) return net;
+      event.waitUntil(net.catch(() => {}));
+      return Promise.race([net.catch(() => hit), new Promise(r => setTimeout(() => r(hit), SLOW_MS))]);
+    });
+  });
+}
+
+/* Where a request is kept. A query that only defeats caches (?t=<now>, the
+   site config) is dropped from the key, or every visit would add a copy. */
+function iitwKey(req, url) {
+  if (url.searchParams.has("t") && !url.searchParams.has("v")) return url.origin + url.pathname;
+  return req;
+}
+
+/* The saved copy of a request: exact first, then ignoring the query —
+   every asset here carries ?v=<stamp>, and after a deploy the stamp
+   changes, so an exact match would miss a file that IS saved under the
+   previous stamp (main.js removes copies of older stamps after each full
+   save, so the loose match finds the current one). */
+function iitwSaved(req) {
+  return caches.match(req).then(hit => hit || caches.match(req, { ignoreSearch: true }));
+}
+
+function iitwSiteFetch(event, req, url) {
+  /* A file named by its version — ?v=<stamp> (bump-version.sh writes a new
+     stamp on every deploy) or ?h=<hash> (ar-Raghib's notes) — never changes
+     under that name, so a saved copy of EXACTLY that name is served at once.
+     This does not touch "the network always wins": a deploy changes the
+     page, the page names the new stamp, and the new name is not saved yet,
+     so it comes from the network. What it changes is a phone with one bar
+     of signal: the page's twenty files no longer wait 4 s each (measured:
+     13 s to open quran.html; tools/offlinecheck.py). */
+  if (/[?&](?:v|h)=[0-9a-f]+(?:&|$)/.test(url.search)) {
+    return caches.match(req).then(hit => hit || iitwSavedCopy(url).then(copy => copy || iitwNetFirst(event, req, url)));
+  }
+  return iitwNetFirst(event, req, url);
+}
+
+/* The page's full save (main.js, iitwWarmRun) fetches each file by its BARE
+   name, so the browser can ask the server "changed?" and get "no" for most
+   of them, and then writes "./iitw-saved-stamp": the version every bare
+   copy now is. A file asked for by exactly that version is that bare copy —
+   served at once. Any other version (a deploy since) goes to the network. */
+function iitwSavedCopy(url) {
+  const v = /[?&]v=(\d+)/.exec(url.search);
+  if (!v) return Promise.resolve(null);
+  return caches.open(CACHE_VERSION).then(c =>
+    c.match("./iitw-saved-stamp").then(r => r ? r.text() : "").then(stamp =>
+      stamp === v[1] ? c.match(url.origin + url.pathname) : null))
+    .catch(() => null);
+}
+
+function iitwNetFirst(event, req, url) {
+  const net = fetch(req).then(res => {
+    if (res && res.ok && res.type === "basic") {
+      const copy = res.clone();
+      event.waitUntil(caches.open(CACHE_VERSION).then(c => c.put(iitwKey(req, url), copy)).catch(() => {}));
+    }
+    return res;
+  });
+  let timer = 0;
+  const wait = req.mode === "navigate" ? SLOW_PAGE_MS : SLOW_MS;
+  const slow = new Promise(resolve => { timer = setTimeout(resolve, wait, null); });
+  return Promise.race([net, slow]).then(first => {
+    if (first) { clearTimeout(timer); return first; }
+    /* No answer yet: a phone with one bar of signal. The saved copy if there
+       is one (the network still refreshes it for next time); if there is
+       none, keep waiting for the network. */
+    return iitwSaved(req).then(hit => {
+      if (hit) { event.waitUntil(net.catch(() => {})); return hit; }
+      return net;
+    });
+  }).catch(() => {
+    clearTimeout(timer);
+    return iitwSaved(req).then(hit => hit || iitwNotSaved(req, url));
+  });
+}
+
+/* A page asked for with no connection and no saved copy. */
+function iitwNotSaved(req, url) {
+  if (req.mode !== "navigate") return new Response("", { status: 504, statusText: "Offline" });
+  const scope = self.registration.scope;                       // https://livebythequran.com/
+  const path = url.pathname.slice(new URL(scope).pathname.length);   // ar/verse/2-286.html
+  /* An explained verse: the reader at that verse, its explanation open. */
+  const v = /^(ar\/)?verse\/(\d{1,3})-(\d{1,3})\.html$/.exec(path);
+  if (v) return iitwGoTo(scope + (v[1] || "") + "quran.html#explain-" + v[2] + "-" + v[3], false);
+  /* An Arabic page not saved yet whose English twin is: the English page,
+     which shows Arabic in place for a reader who chose Arabic (the twins'
+     redirect is told to stay, so it does not send the reader back here). */
+  const ar = /^ar\/(.*)$/.exec(path);
+  const html = s => new Response(s, { headers: { "Content-Type": "text/html; charset=utf-8" } });
+  const offline = () => caches.match("./offline.html").then(r => r ? r.text() : null).then(t => {
+    if (!t) return new Response("", { status: 504, statusText: "Offline" });
+    /* Its links and its stylesheet are relative, and it is shown at the
+       address that was asked for (ar/life/…): the base puts them back at
+       the root. The language is the address's. */
+    t = t.replace("<head>", '<head><base href="' + scope + '">');
+    if (ar) t = t.replace('<html lang="en">', '<html lang="ar" dir="rtl" class="lang-ar">');
+    return html(t);
+  });
+  if (ar) {
+    const en = scope + (ar[1] || "index.html");
+    return caches.match(en, { ignoreSearch: true }).then(hit => hit ? iitwGoTo(en, true) : offline());
+  }
+  return offline();
+}
+
+/* A page that sends the reader on; the address's query and hash go along
+   unless the target names its own. */
+function iitwGoTo(target, stay) {
+  const keep = target.indexOf("#") < 0;
+  return new Response('<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex">' +
+    '<meta name="viewport" content="width=device-width, initial-scale=1"><script>' +
+    (stay ? 'try{sessionStorage.setItem("iitw-stay","1")}catch(e){}' : '') +
+    'location.replace(' + JSON.stringify(target) + (keep ? '+location.search+location.hash' : '') + ');' +
+    '</script></head><body></body></html>',
+    { headers: { "Content-Type": "text/html; charset=utf-8" } });
+}
 
 self.addEventListener("message", event => {
   if (event.data === "iitw-skip-waiting") self.skipWaiting();

@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="lang-ar">
+<head>
+  <meta charset="UTF-8" />
+  <base href="../" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تحقَّق من حديثٍ أو آيةٍ قبل أن تُرسِلها | عِش بالقرآن</title>
+  <meta name="description" content="الصق حديثًا أو آيةً وصلتك، واعرف حقيقتها: هل هي في القرآن، أو في صحيح البخاري أو مسلم، أو في السنن الأربعة، ومع درجتها." />
+  <link rel="canonical" href="https://livebythequran.com/ar/verify.html" />
+  <!-- twins: tools/arpages.py -->
+  <link rel="alternate" hreflang="en" href="https://livebythequran.com/verify.html" />
+  <link rel="alternate" hreflang="ar" href="https://livebythequran.com/ar/verify.html" />
+  <link rel="alternate" hreflang="x-default" href="https://livebythequran.com/verify.html" />
+  <!-- /twins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="apple-touch-icon" href="img/logo-emblem.png" />
+  <link rel="stylesheet" href="css/style.css?v=202612281819" />
+  <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Social sharing. Title and description are taken from this
+       page's own tags so they cannot drift from what it says. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="عِش بالقرآن" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:title" content="تحقَّق من حديثٍ أو آيةٍ قبل أن تُرسِلها | عِش بالقرآن" />
+  <meta property="og:description" content="الصق حديثًا أو آيةً وصلتك، واعرف حقيقتها: هل هي في القرآن، أو في صحيح البخاري أو مسلم، أو في السنن الأربعة، ومع درجتها." />
+  <meta property="og:url" content="https://livebythequran.com/ar/verify.html" />
+  <meta property="og:image" content="https://livebythequran.com/img/share-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="عِش بالقرآن — القرآن والحديث والأنبياء والصحابة، بكلامٍ بسيط" />
+  <meta name="twitter:image" content="https://livebythequran.com/img/share-card.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="تحقَّق من حديثٍ أو آيةٍ قبل أن تُرسِلها | عِش بالقرآن" />
+  <meta name="twitter:description" content="الصق حديثًا أو آيةً وصلتك، واعرف حقيقتها: هل هي في القرآن، أو في صحيح البخاري أو مسلم، أو في السنن الأربعة، ومع درجتها." />
+  <!-- Installable as an app (PWA). The service worker is network-first and
+       cannot cause a stale page — see the note at the top of sw.js. -->
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#1e7e45" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="عِش بالقرآن" />
+  <!-- The theme is stamped on <html> BEFORE anything is painted: without
+       this the page flashes white and then turns dark, which reads as a
+       fault. A reader who has not chosen follows the phone (js/reading.js). -->
+  <script>/* Storage blocked (private browsing, strict settings) must not break the site: every page reads its
+     language, theme and progress from localStorage, and an unguarded read THREW — i18n stopped, the Arabic page
+     stayed English, the language switch did nothing. A reader with no storage gets one that lasts the visit. */
+  (function(){function mem(){var d={};return{getItem:function(k){return Object.prototype.hasOwnProperty.call(d,k)?d[k]:null},setItem:function(k,v){d[k]=String(v)},removeItem:function(k){delete d[k]},clear:function(){d={}},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}}}["localStorage","sessionStorage"].forEach(function(n){try{window[n].getItem("iitw")}catch(e){try{Object.defineProperty(window,n,{value:mem(),configurable:true,writable:true})}catch(e2){}}})})();</script>
+  <script>(function(){try{var t=localStorage.getItem("iitw-theme");if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}document.documentElement.setAttribute("data-theme",t);var s=parseFloat(localStorage.getItem("iitw-text-scale"));if(s>1&&s<1.6){document.documentElement.style.fontSize=(s*100)+"%";}}catch(e){}})();</script>
+  <script>try{localStorage.setItem("iitw-lang","ar")}catch(e){}</script>
+</head>
+<body>
+
+  <div class="topbar"><span class="q-hafs">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span class="en-only"> — In the name of Allah, the Most Gracious, the Most Merciful</span></div>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="ar/index.html" class="brand">
+        <img class="logo-mosque" src="img/logo-emblem.png" alt="Live by the Quran" width="46" height="46" />
+        <span class="brand-name">Live by the Quran</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav">
+        <a href="ar/index.html">Home</a>
+        <a href="ar/quran.html">Quran</a>
+        <a href="ar/prophets.html">Prophets</a>
+        <a href="ar/companions.html">Companions</a>
+        <a href="ar/hadith.html">Hadith</a>
+        <a href="ar/sunnah.html">Sunnah</a>
+        <a href="ar/stories.html">Stories</a>
+        <a href="ar/judgement.html">Judgement Day</a>
+        <a href="ar/golden.html">Golden Age</a>
+        <a href="ar/guidance.html">Guidance</a>
+        <a href="ar/life.html">Quran in Life</a>
+        <a href="ar/verify.html">Verify</a>
+        <a href="ar/courses.html">Courses</a>
+        <a href="ar/search.html">Search</a>
+        <a href="login.html" class="nav-login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Same shape as every other page: .page-hero > .container. An invented
+       wrapper class has no max-width or padding in style.css, which jammed
+       the heading against the edge of the screen. -->
+  <div class="page-hero ph-photo ph-verify">
+    <div class="container">
+      <h1><span class="en-only">Check it before you forward it</span><span class="ar-only" dir="rtl">تحقَّق قبل أن تُرسِلها</span></h1>
+      <p class="en-only">Paste the message and find out what it actually is — whether it is in the Quran, in the two Sahihs, or in the four Sunan, with its grading.</p>
+      <p dir="rtl" style="font-family:'Amiri',serif;font-size:1.15rem;margin-top:10px;" class="ar-only">ألصِق الرسالة واعرف ما هي حقًّا: أفي القرآن هي، أم في الصحيحين، أم في السنن الأربعة، وبأيّ درجة.</p>
+    </div>
+  </div>
+
+  <main>
+    <section class="section">
+      <div class="container">
+
+        <div class="vf-intro">
+          <p class="en-only">Somebody sends you a message: <em>“The Prophet ﷺ said whoever recites this a hundred times…”</em> — and you have no way to check it. That is what this page is for.</p>
+          <p class="ar-only" dir="rtl">تصلك رسالة: <em>«قال النبيُّ ﷺ: من قال هذا مئة مرّة…»</em> — ولا تملك طريقةً للتحقّق. ولهذا وُضعت هذه الصفحة.</p>
+          <p class="en-only">Paste it below, in Arabic or English. The page searches the Quran first, then everything this site itself carries with its grading, and then — if you ask it to — the full collections.</p>
+          <p class="ar-only" dir="rtl">ألصِقها في الأسفل، بالعربيّة أو بالإنجليزيّة. تبحث الصفحةُ في القرآن أوّلًا، ثم في كلّ ما يحمله هذا الموقع بدرجته، ثم — إن طلبتَ — في الكتب كاملةً.</p>
+        </div>
+
+        <div class="vf-box">
+          <label for="vfInput" class="vf-label">
+            <span class="en-only">The text you received</span>
+            <span class="ar-only" dir="rtl">النصُّ الذي وصلك</span>
+          </label>
+          <textarea id="vfInput" rows="5" placeholder="Paste the text here…"></textarea>
+          <div class="vf-actions">
+            <button id="vfGo" class="btn">
+              <span class="en-only">Check it</span><span class="ar-only" dir="rtl">تحقَّق</span>
+            </button>
+            <button id="vfMic" class="btn btn-ghost" title="Speak">🎤</button>
+            <button id="vfClear" class="btn btn-ghost">
+              <span class="en-only">Clear</span><span class="ar-only" dir="rtl">مسح</span>
+            </button>
+            <span id="vfMicStatus" class="vf-mic-status"></span>
+          </div>
+          <div class="vf-examples">
+            <span class="en-only">Try one:</span><span class="ar-only" dir="rtl">جرّب:</span>
+            <button class="vf-ex" data-t="إنما الأعمال بالنيات">إنما الأعمال بالنيات</button>
+            <button class="vf-ex" data-t="اطلبوا العلم ولو في الصين">اطلبوا العلم ولو في الصين</button>
+            <button class="vf-ex" data-t="حب الوطن من الإيمان">حب الوطن من الإيمان</button>
+            <button class="vf-ex" data-t="وأن ليس للإنسان إلا ما سعى">وأن ليس للإنسان إلا ما سعى</button>
+          </div>
+        </div>
+
+        <div id="vfResults"></div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Live by the Quran</h4>
+        <p class="en-only">Learn Islam from its sources — the Quran and the authentic Sunnah.</p>
+        <p class="ar-only" dir="rtl">تعلَّم الإسلام من مصادره — القرآن والسنّة الصحيحة.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="ar/quran.html">Quran</a></li>
+          <li><a href="ar/hadith.html">Hadith</a></li>
+          <li><a href="ar/sunnah.html">Sunnah</a></li>
+          <li><a href="ar/verify.html">Verify</a></li>
+          <li><a href="ar/guidance.html">Guidance</a></li>
+          <li><a href="ar/life.html">The Quran in Your Life</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#feedback">Send feedback</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Live by the Quran. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js?v=202612281819"></script>
+  <script src="js/sunnah.js?v=202612281819"></script>
+  <script src="js/adhkar.js?v=202612281819"></script>
+  <!-- The site's own EXPLANATIONS. Somebody typing a question — "ما هي
+       البدعة؟" — is not quoting a hadith, and answering "we did not find
+       this" is useless when the site has a whole section on it. -->
+  <script src="js/terms.js?v=202612281819"></script>
+  <script src="js/scholars.js?v=202612281819"></script>
+  <script src="js/bidah.js?v=202612281819"></script>
+  <script src="js/misunderstood.js?v=202612281819"></script>
+  <script src="js/quran-text.js?v=202612281819"></script>
+  <script src="js/verify.js?v=202612281819"></script>
+  <script>
+  /* ============================================================
+     The page logic. The engine is in js/verify.js; this file only
+     renders what it returns.
+
+     THE ONE RULE THAT GOVERNS EVERY BRANCH BELOW: this page never
+     says a text is fabricated. Not finding something proves that
+     we did not find it, and nothing more — the wording may be a
+     paraphrase, or it may sit in a book this site does not carry.
+     Every not-found answer says so and points at a scholar.
+     ============================================================ */
+  (function () {
+    const input = document.getElementById("vfInput");
+    const box = document.getElementById("vfResults");
+    const esc = s => String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+
+    const pair = (en, ar) =>
+      `<span class="en-only">${en}</span><span class="ar-only" dir="rtl">${ar}</span>`;
+
+    function arabicLine(t) {
+      return t ? `<p class="vf-ar" dir="rtl">${esc(t)}</p>` : "";
+    }
+
+    /* A source line or grading that carries its own Arabic is printed as a
+       pair. One without is left to the translator, which handles the
+       canonical citations — and only those: "(the ten verses)" inside a
+       reference, or "the supplication is agreed upon" inside a grading,
+       reached the Arabic page in English. */
+    function srcLine(h) {
+      if (!h.ref) return "";
+      return `<div class="vf-src">${h.refAr ? pair(esc(h.ref), esc(h.refAr)) : esc(h.ref)}</div>`;
+    }
+    function gradeLine(h) {
+      if (!h.strength) return "";
+      return `<div class="vf-grade">${h.strengthAr ? pair(esc(h.strength), esc(h.strengthAr)) : esc(h.strength)}</div>`;
+    }
+
+    /* ---- a Quran hit. Rendered first and loudest, because mistaking a
+       hadith for a verse is the error this whole site was built around. --- */
+    function quranCard(h) {
+      /* SURAHS keys each surah as `n`. This read `s.number` for months, so it
+         never found one and printed "Surah Surah 112" — and, in Arabic,
+         "سورة Surah 112". */
+      const meta = (typeof SURAHS !== "undefined" &&
+        SURAHS.find(s => s.n === h.surah)) || {};
+      /* WHAT the match is decides what may be said about it — see vPart in
+         js/verify.js. Only a claim that IS the verse gets the correction "if
+         it reached you called a hadith, that was wrong": a hadith that
+         quotes a verse, or a phrase like سبحان الله that a verse contains,
+         was being told it had been misattributed. */
+      const say = {
+        full: ["This is the Quran", "هذا قرآن",
+          "If it reached you called a hadith, that was wrong — it is a verse of the Quran. Keeping the two apart matters more than almost anything else on this subject.",
+          "فإن وصلتك على أنها حديث فذلك خطأ — بل هي آيةٌ من القرآن. والتفريقُ بينهما أهمُّ ما في هذا الباب."],
+        occurs: ["These words occur in the Quran", "هذه الألفاظ واردةٌ في القرآن",
+          "They are part of the verse below. A short phrase like this is also said in hadith and in ordinary speech — so this tells you the words are Quranic, not where the text you were sent came from.",
+          "وهي جزءٌ من الآية المكتوبة أدناه. والعبارةُ القصيرة مثلُها تَرِد في الحديث وفي كلام الناس أيضًا — فهذا يدلّك على أنّ الألفاظ قرآنية، لا على مصدر النصّ الذي وصلك."],
+        quote: ["Your text quotes the Quran", "نصُّك يقتبس من القرآن",
+          "The verse below is inside what you pasted — but the rest of your text is not Quran. If that rest is attributed to the Prophet ﷺ, it is a separate claim, and it has to be checked on its own (see below).",
+          "الآيةُ المكتوبة أدناه موجودةٌ فيما ألصقتَه، أمّا باقي نصِّك فليس من القرآن. فإن كان ذلك الباقي منسوبًا إلى النبيّ ﷺ فهو دعوى أخرى تحتاج إلى تحقّقٍ مستقلّ (انظر أدناه)."]
+      }[h.part] || null;
+      const s = say || ["This is the Quran", "هذا قرآن", "", ""];
+      return `<div class="vf-card vf-quran">
+        <div class="vf-verdict">📖 ${pair(s[0], s[1])}</div>
+        ${arabicLine(h.ar)}
+        <p class="en-only">${esc(h.en)}</p>
+        <div class="vf-src">${pair(
+          meta.name ? `Surah ${esc(meta.name)} (${h.surah}:${h.ayah})` : `Quran ${h.surah}:${h.ayah}`,
+          meta.arabic ? `سورة ${esc(meta.arabic)} (${h.surah}:${h.ayah})` : `القرآن ${h.surah}:${h.ayah}`)}</div>
+        ${s[2] ? `<div class="vf-note">${pair(s[2], s[3])}</div>` : ""}
+        <a class="vf-go" href="quran.html">${pair("Open it on the Quran page", "افتحها في صفحة القرآن")}</a>
+      </div>`;
+    }
+
+    /* The one note a QUOTE carries wherever it is shown: the words below were
+       found; what the claim adds to them was not. */
+    const QUOTE_NOTE = pair(
+      "Only the words below were found, with their grading. What your text adds to them — a number, a reward, a promise, a story — was not found with them, so do not forward the whole of it under this reference.",
+      "إنما وُجدت الألفاظ المكتوبة أدناه بدرجتها. أمّا ما زاده نصُّك عليها — من عددٍ أو ثوابٍ أو وعدٍ أو قصّة — فلم يوجد معها، فلا تُرسِل النصَّ كلَّه معزوًّا إلى هذا المرجع.");
+
+    /* ---- something this site already carries, with the grading it was
+       written with. This is the best possible answer: a human graded it. -- */
+    function siteCard(h) {
+      /* A match in MEANING (the same hadith in other English words — see
+         vSearchSite) must not claim the pasted words were found. It says so,
+         and the real wording printed below is what to forward. */
+      const verdict = h.meaning
+        ? pair("This site carries a hadith with this meaning — the wording below is the real one",
+               "في الموقع حديثٌ بهذا المعنى — واللفظُ الصحيح هو المكتوب أدناه")
+        : h.part === "quote"
+        ? pair("Part of what you pasted is here — not all of it", "جزءٌ مما ألصقتَه موجودٌ هنا — لا كلُّه")
+        : h.part === "occurs"
+        ? pair("These words are in a narration this site carries", "هذه الألفاظ في حديثٍ يحمله هذا الموقع")
+        : pair("This site carries this, and it is graded", "هذا موجودٌ في الموقع بدرجته");
+      return `<div class="vf-card vf-site">
+        <div class="vf-verdict">✅ ${verdict}</div>
+        ${h.part === "quote" ? `<div class="vf-note">${QUOTE_NOTE}</div>` : ""}
+        ${!h.title ? "" : (h.titleAr
+            ? `<div class="vf-title">${pair(esc(h.title), esc(h.titleAr))}</div>`
+            /* The 43 curated hadith carry an English title with no Arabic
+               twin — a known gap in the data, not something to invent here.
+               So in Arabic the title is hidden rather than left leaking; the
+               Arabic wording of the hadith is printed directly above it. */
+            : `<div class="vf-title en-only">${esc(h.title)}</div>`)}
+        ${arabicLine(h.ar)}
+        ${h.en ? `<p class="en-only">${esc(h.en)}</p>` : ""}
+        ${srcLine(h)}
+        ${gradeLine(h)}
+        <a class="vf-go" href="${esc(h.where || "hadith.html")}">${pair("See it in context", "انظرها في موضعها")}</a>
+      </div>`;
+    }
+
+    /* ---- the words were found in a SUMMARY THIS SITE WROTE, not in a text
+       carrying its own reference. This card exists because the other one was
+       being shown for exactly this, and it put a wrong hadith number under a
+       Sahih grading — see the long note above vSearchSite in js/verify.js.
+
+       The distinction is not a technicality. A Sunnah entry's English
+       `detail` is our own sentence about a practice, and it may quote a
+       hadith in passing whose source is NOT the reference on that entry. So
+       this card shows where the words were seen and refuses to certify them
+       with a number the reader could forward. ------------------------------ */
+    function mentionCard(h) {
+      return `<div class="vf-card vf-mention">
+        <div class="vf-verdict">📝 ${pair(
+          "These words appear in this site's own summary — not in a quoted text",
+          "هذه الألفاظ في خلاصةٍ كتبها هذا الموقع، لا في نصٍّ مسنَد")}</div>
+        ${!h.title ? "" : (h.titleAr
+            ? `<div class="vf-title">${pair(esc(h.title), esc(h.titleAr))}</div>`
+            : `<div class="vf-title en-only">${esc(h.title)}</div>`)}
+        ${h.en ? `<p class="en-only">${esc(h.en)}</p>` : ""}
+        <div class="vf-note">${pair(
+          "The reference on that entry covers the entry as a whole, and an entry can gather several practices together. So it is <strong>not</strong> a reference for the words you pasted, and you should not forward them under it. Use the deep search below, or ask someone who knows.",
+          "والمرجع المذكور في تلك المادّة إنما هو للمادّة كلِّها، وقد تجمع المادّةُ الواحدة عدّة سُنَن. فليس هو مرجعًا للألفاظ التي ألصقتَها، فلا تُرسِلها معزوّةً إليه. واستعمل البحث الموسّع أدناه، أو اسأل من يعلم.")}</div>
+        <a class="vf-go" href="${esc(h.where || "sunnah.html")}">${pair("See where it appears", "انظر موضعها")}</a>
+      </div>`;
+    }
+
+    /* ---- a hit in a full collection. NOTE THE NUMBERING RULE: Muslim's
+       numbering in this API is sequential and does NOT match the standard
+       numbering, so a Muslim hit shows its BOOK and no number at all. ----- */
+    function colCard(h) {
+      const twoSahihs = h.col.id === "bukhari" || h.col.id === "muslim";
+      const cite = h.col.numbered
+        ? pair(`${h.col.en} ${h.n}`, `${h.col.ar} ${h.n}`)
+        : pair(`${h.col.en} — cited by book, not by number`,
+               `${h.col.ar} — يُعزى بالكتاب لا بالرقم`);
+      const verdict = h.part === "quote"
+        ? pair("Part of what you pasted is in this narration — not all of it", "جزءٌ مما ألصقتَه في هذا الحديث — لا كلُّه")
+        : h.part === "occurs"
+        ? pair("These words are in this narration", "هذه الألفاظ في هذا الحديث")
+        : pair("Found in the collections", "وُجد في الكتب");
+      /* A few words inside a long narration may be spoken by someone else in
+         it — "so do not get angry" is a Bedouin speaking to the Prophet ﷺ in
+         al-Bukhari 63. The narration is printed whole; this says to read it. */
+      const note = h.part === "quote" ? QUOTE_NOTE
+        : h.part === "occurs" ? pair(
+            "Read it whole: in a narration, these words may be spoken by someone other than the Prophet ﷺ.",
+            "اقرأه كاملًا: فقد يكون قائلُ هذه الألفاظ في الرواية غيرَ النبيّ ﷺ.")
+        : "";
+      return `<div class="vf-card vf-col">
+        <div class="vf-verdict">✅ ${verdict}</div>
+        ${note ? `<div class="vf-note">${note}</div>` : ""}
+        ${arabicLine(h.ar)}
+        ${h.en ? `<p class="en-only">${esc(h.en)}</p>` : ""}
+        <div class="vf-src">${cite}</div>
+        <div class="vf-grade">${twoSahihs
+          ? pair("This is one of the two Sahihs — the highest grade there is.",
+                 "هذا من الصحيحين، وهو أعلى الدرجات.")
+          : pair("This is <strong>outside the two Sahihs</strong>. Being in this book does not by itself make it authentic — it needs a scholar's grading, and this page does not invent one.",
+                 "هذا <strong>خارج الصحيحين</strong>. ووجودُه في هذا الكتاب لا يجعله صحيحًا بنفسه، بل يحتاج إلى تصحيح عالم، ولا تخترع هذه الصفحةُ تصحيحًا.")}</div>
+      </div>`;
+    }
+
+    /* ---- the site's own explanation of the subject. Rendered FIRST when it
+       exists, because somebody who asked a question wants the answer, not a
+       verdict on wording they never claimed was a quotation. -------------- */
+    const WHAT_LABEL = {
+      term:        ["A word explained on this site", "كلمةٌ يشرحها هذا الموقع"],
+      ruling:      ["What the scholars ruled", "ما قرّره أهل العلم"],
+      bidah:       ["From the section on adding to the religion", "من قسم الزيادة في الدين"],
+      misunderstood: ["From the hardest questions asked about Islam", "من أصعب ما يُسأل عن الإسلام"]
+    };
+    function explainBlock(list, wasQuestion) {
+      if (!list.length) return "";
+      return `<div class="vf-explain">
+        <div class="vf-explain-head">📚 ${pair(
+          wasQuestion ? "Here is what this site explains about that"
+                      : "And here is what this site explains about the subject",
+          wasQuestion ? "هذا ما يشرحه هذا الموقع في ذلك"
+                      : "وهذا ما يشرحه هذا الموقع في هذا الموضوع")}</div>
+        ${list.map(h => `<div class="vf-card vf-exp">
+          <div class="vf-exp-kind">${pair(...(WHAT_LABEL[h.what] || ["", ""]))}</div>
+          ${!h.title && !h.titleAr ? "" : `<div class="vf-title">${
+            h.titleAr ? pair(esc(h.title || ""), esc(h.titleAr)) : esc(h.title || "")}</div>`}
+          ${h.bodyAr ? `<p class="ar-only" dir="rtl">${esc(String(h.bodyAr).slice(0, 420))}</p>` : ""}
+          ${h.body ? `<p class="en-only">${esc(String(h.body).slice(0, 420))}</p>` : ""}
+          <a class="vf-go" href="${esc(h.where)}">${pair("Read it in full", "اقرأه كاملًا")}</a>
+        </div>`).join("")}
+      </div>`;
+    }
+
+    /* ---- what IS established on the same subject. The owner asked for this:
+       "not found" alone is a dead end, and somebody who wanted to share
+       something good is left with nothing to share. Labelled as RELATED at
+       every level so it can never read as the same text. ------------------ */
+    function relatedBlock(list) {
+      if (!list.length) return "";
+      return `<div class="vf-related">
+        <div class="vf-related-head">🌿 ${pair(
+          "That wording was not found — but this IS established on the same subject",
+          "لم يوجد ذلك اللفظ — ولكنّ هذا ثابتٌ في المعنى نفسه")}</div>
+        <p class="vf-related-note">${pair(
+          "These are NOT the text you pasted. They are authentic narrations about the same thing, each with its grading — so if you wanted to pass something on, pass one of these on instead.",
+          "وهذه ليست النصَّ الذي ألصقتَه، وإنما أحاديثُ ثابتةٌ في المعنى نفسه، كلٌّ بدرجته — فإن كنتَ تريد أن تُرسِل شيئًا فأرسِل واحدًا من هذه.")}</p>
+        ${list.map(h => `<div class="vf-card vf-rel">
+          ${!h.title ? "" : (h.titleAr
+            ? `<div class="vf-title">${pair(esc(h.title), esc(h.titleAr))}</div>`
+            : `<div class="vf-title en-only">${esc(h.title)}</div>`)}
+          ${arabicLine(h.ar)}
+          ${h.en ? `<p class="en-only">${esc(h.en)}</p>` : ""}
+          ${srcLine(h)}
+          ${gradeLine(h)}
+          <a class="vf-go" href="${esc(h.where || "hadith.html")}">${pair("See it in context", "انظرها في موضعها")}</a>
+        </div>`).join("")}
+      </div>`;
+    }
+
+    /* ---- nothing found. The most important branch on the page. ---------- */
+    /* `partial`: something INSIDE the claim was found (a verse it quotes, a
+       dhikr it attaches a reward to), and the rest of it was not. Saying only
+       the first half of that would let the found part vouch for the rest. */
+    function notFound(searched, partial) {
+      return `<div class="vf-card vf-none">
+        <div class="vf-verdict">⚠️ ${partial
+          ? pair("The rest of what you pasted — we did not find it", "أمّا باقي ما ألصقتَه — فلم نجده")
+          : pair("We did not find this", "لم نجد هذا")}</div>
+        ${partial ? `<p class="en-only">What is shown above is only a part of your text. The rest of it — the words around that part — we did not find anywhere we searched.</p>
+        <p class="ar-only" dir="rtl">ما في الأعلى جزءٌ من نصِّك فقط، أمّا باقيه — أي الألفاظ المحيطة بذلك الجزء — فلم نجده في شيءٍ مما بحثنا فيه.</p>` : ""}
+        <p class="en-only"><strong>This is not the same as saying it is fabricated, and this page will not say that.</strong> It means only that we did not find these words in what we searched.</p>
+        <p class="ar-only" dir="rtl"><strong>وليس هذا كقولنا إنه موضوع، ولن تقوله هذه الصفحة.</strong> وإنما معناه أننا لم نجد هذه الألفاظ فيما بحثنا فيه.</p>
+        <p class="en-only">Three ordinary reasons a real hadith is not found here: the wording you were sent is a <strong>paraphrase</strong> rather than the exact text; it is in a collection this site does not carry; or a word was mistyped.</p>
+        <p class="ar-only" dir="rtl">وثلاثةُ أسبابٍ عاديّةٍ لا يوجد بها الحديثُ الثابت هنا: أن يكون اللفظُ الذي وصلك <strong>روايةً بالمعنى</strong> لا نصًّا؛ أو أن يكون في كتابٍ لا يحمله هذا الموقع؛ أو أن تكون كلمةٌ كُتبت خطأً.</p>
+        <div class="vf-searched"><strong>${pair("Searched so far:", "ما بُحث فيه حتى الآن:")}</strong>
+          ${pair(searched.en, searched.ar)}</div>
+        <div class="vf-note">${pair(
+          "What to do: do not forward it while you are unsure. Ask someone who knows, or check binbaz.org.sa or binothaimeen.net. Passing on something about the Prophet ﷺ that he did not say is not a small thing.",
+          "وماذا تصنع: لا تُرسِلها وأنت غيرُ متيقّن. واسأل من يعلم، أو راجع binbaz.org.sa أو binothaimeen.net. فنقلُ ما لم يقله النبيُّ ﷺ عنه ليس بالأمر الهيّن.")}</div>
+      </div>`;
+    }
+
+    function deepButton(label, id) {
+      return `<button class="btn btn-ghost vf-deep" id="${id}">${label}</button>`;
+    }
+
+    /* ONE VERDICT, WHICH UPDATES. See the note in the commit: printing a
+       second identical not-found card under the first made the deep-search
+       button look broken. State lives here and the panel is re-rendered. */
+    const vfState = { claim: "", hits: "", identified: false, searchedEn: [], searchedAr: [], done: {} };
+
+    function vfRender(changed) {
+      const exp = explainBlock(vfState.explain || [], vfState.isQuestion);
+      const searched = { en: vfState.searchedEn.join("; "), ar: vfState.searchedAr.join("؛ ") };
+      const miss = notFound(searched, false);
+      /* A QUESTION gets its answer first and the wording note second, in a
+         quieter form. A claimed quotation still gets the verdict first. When
+         only a PART of the claim was found, the verdict on the rest follows
+         it — with everything the not-found answer normally brings. */
+      const body = vfState.hits
+        ? (vfState.hits + (vfState.identified ? exp
+            : notFound(searched, true) + (vfState.mentions || "") + exp + relatedBlock(vfState.related || [])))
+        : (vfState.isQuestion && exp
+             ? exp + `<p class="vf-hint vf-quiet">${pair(
+                 "You asked a question rather than pasting a quotation, so nothing was checked as wording.",
+                 "أنت سألتَ سؤالًا ولم تُلصِق نصًّا، فلم يُفحص شيءٌ بوصفه لفظًا.")}</p>`
+             : miss + (vfState.mentions || "") + exp + relatedBlock(vfState.related || []));
+      const b1done = vfState.done.sahih, b2done = vfState.done.sunan;
+      box.innerHTML =
+        `<div class="vf-slot${changed ? " vf-updated" : ""}">${body}</div>` +
+        `<div class="vf-deeprow">
+          <p>${pair("Not what you were looking for? Search the full collections as well — they are large, so they load only when you ask.",
+                    "أليس هذا ما تبحث عنه؟ ابحث في الكتب كاملةً أيضًا — وهي كبيرة، فلا تُحمَّل إلا إذا طلبتَها.")}</p>
+          ${b1done ? `<button class="btn btn-ghost vf-deep is-done" disabled>${pair("Two Sahihs — searched ✓", "الصحيحان — تم البحث ✓")}</button>`
+                   : deepButton(pair("Search the two Sahihs", "ابحث في الصحيحين"), "vfDeep1")}
+          ${b2done ? `<button class="btn btn-ghost vf-deep is-done" disabled>${pair("Sunan and Muwatta — searched ✓", "السنن والموطّأ — تم البحث ✓")}</button>`
+                   : deepButton(pair("Search the four Sunan and the Muwatta", "ابحث في السنن الأربعة والموطّأ"), "vfDeep2")}
+          <div id="vfDeepStatus" class="vf-hint"></div>
+        </div>`;
+      wireDeep();
+      if (window.applyI18n) window.applyI18n();
+    }
+
+    function run() {
+      const claim = input.value.trim();
+      if (claim.length < 6) {
+        box.innerHTML = `<p class="vf-hint">${pair(
+          "Paste a little more of the text.", "ألصِق قدرًا أكبر من النصّ.")}</p>`;
+        return;
+      }
+      box.innerHTML = `<p class="vf-hint">${pair("Checking…", "جارٍ التحقّق…")}</p>`;
+      setTimeout(function () {
+        /* The Quran arrives surah by surah now (js/quran-text.js) and this
+           check reads every verse of it. Come back when it is all here. */
+        if (typeof iitwQuranReady === "function" && !iitwQuranReady()) {
+          iitwQuranAll().then(run);
+          return;
+        }
+        vfState.claim = claim;
+        vfState.hits = "";
+        vfState.done = {};
+        vfState.searchedEn = ["the whole Quran, and everything this site carries with a grading"];
+        vfState.searchedAr = ["القرآنُ كلُّه، وكلُّ ما يحمله هذا الموقع بدرجته"];
+        const q = vSearchQuran(claim), s = vSearchSite(claim);
+        /* A match inside a summary this site wrote is NOT an identification,
+           and must never reach the verdict — it is what put al-Bukhari 1129
+           under "this site carries this, and it is graded". See mentionCard
+           and the note above vSearchSite. */
+        const narrations = s.filter(function (h) { return !h.prose; });
+        const mentions   = s.filter(function (h) { return  h.prose; });
+        /* What identifies the claim first, whatever its kind; at equal
+           standing the Quran first, loudest, as rule 4 says. */
+        const shown = q.slice(0, 2).concat(narrations.slice(0, 3)).sort(function (a, b) {
+          return (V_PART_RANK[a.part] - V_PART_RANK[b.part]) ||
+                 ((a.kind === "quran" ? 0 : 1) - (b.kind === "quran" ? 0 : 1));
+        });
+        const html = shown.map(function (h) { return h.kind === "quran" ? quranCard(h) : siteCard(h); }).join("");
+        vfState.hits = html;
+        /* Found only as QUOTES — a verse or a dhikr inside a longer claim —
+           is not an identification of the claim. */
+        vfState.identified = shown.some(function (h) { return h.part !== "quote"; });
+        const open = !vfState.identified;
+        /* Shown only when nothing was actually identified, and always under
+           the not-found card rather than in place of it. */
+        vfState.mentions = open ? mentions.slice(0, 2).map(mentionCard).join("") : "";
+        /* Only when the wording itself was not found — offering "related"
+           beside an exact hit would just be noise. */
+        vfState.related = open ? vSearchRelated(claim) : [];
+        /* Beside a verdict the explanation must be about the subject, not
+           merely contain one of its words — see the note on vSearchExplain. */
+        vfState.explain = vSearchExplain(claim, !open);
+        /* Detected, not guessed at: an explicit question mark, or one of the
+           ordinary ways a person opens a question in either language. */
+        vfState.isQuestion = !html && (/[?؟]/.test(claim) ||
+          /^\s*(ما|ماذا|من\s|هل|كيف|لماذا|أين|متى|حكم|ايش|وش)/.test(claim) ||
+          /^\s*(what|who|why|how|when|where|is|are|does|do|can|should)/i.test(claim));
+        vfRender(false);
+      }, 20);
+    }
+
+    function wireDeep() {
+      const st = document.getElementById("vfDeepStatus");
+      async function go(cols, key, enName, arName, btn) {
+        if (btn) { btn.disabled = true; btn.classList.add("is-loading"); }
+        st.innerHTML = pair("Loading " + enName + "… this can take a moment.",
+                            "جارٍ تحميل " + arName + "… وقد يستغرق لحظة.");
+        if (window.applyI18n) window.applyI18n();
+        for (const c of cols) { await vLoad(c); }
+        const ready = cols.filter(c => vCache[c.id]);
+        if (!ready.length) {
+          st.innerHTML = pair("Could not load the collections. Check your connection." + ' <a href="#offline" class="off-open-link">Save the hadith books on this device</a> to read them with no connection.',
+                              "تعذّر تحميلُ الكتب. تحقّق من الاتصال." + ' <a href="#offline" class="off-open-link">احفظ كتب الحديث على جهازك</a> لتقرأها بلا اتصال.');
+          if (btn) { btn.disabled = false; btn.classList.remove("is-loading"); }
+          if (window.applyI18n) window.applyI18n();
+          return;
+        }
+        const hits = vSearchLoaded(vfState.claim, ready);
+        vfState.done[key] = true;
+        vfState.searchedEn.push(ready.map(c => c.en).join(", "));
+        vfState.searchedAr.push(ready.map(c => c.ar).join("، "));
+        /* A hit REPLACES the not-found verdict. Leaving "we did not find
+           this" sitting above a hit would simply be wrong — unless all it
+           found is a part of the claim, in which case the rest is still
+           unanswered and says so. */
+        if (hits.length) {
+          vfState.hits = (vfState.hits || "") + hits.map(colCard).join("");
+          if (hits.some(h => h.part !== "quote")) vfState.identified = true;
+        }
+        vfRender(true);
+      }
+      const b1 = document.getElementById("vfDeep1");
+      const b2 = document.getElementById("vfDeep2");
+      if (b1) b1.addEventListener("click", () =>
+        go(V_SAHIH, "sahih", "the two Sahihs", "الصحيحين", b1));
+      if (b2) b2.addEventListener("click", () =>
+        go(V_SUNAN, "sunan", "the Sunan", "السنن", b2));
+    }
+
+    document.getElementById("vfGo").addEventListener("click", run);
+    document.getElementById("vfClear").addEventListener("click", function () {
+      input.value = ""; box.innerHTML = "";
+    });
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) run();
+    });
+    document.querySelectorAll(".vf-ex").forEach(function (b) {
+      b.addEventListener("click", function () { input.value = b.dataset.t; run(); });
+    });
+
+    /* The mic, copied from the Guidance one — that version was already
+       corrected for a real fault: a mic that is not `continuous` shuts
+       while the person is still thinking. And the language comes from the
+       STORED preference, not from the lang-ar class, which is not on
+       <html> yet when this runs. If the browser has no speech API the
+       button is REMOVED, not left to explain itself when pressed. */
+    (function () {
+      const btn = document.getElementById("vfMic");
+      const status = document.getElementById("vfMicStatus");
+      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SR) { btn.remove(); return; }
+      let rec = null, on = false, stopped = false;
+      btn.addEventListener("click", function () {
+        if (on) { stopped = true; rec && rec.stop(); return; }
+        rec = new SR();
+        rec.lang = (localStorage.getItem("iitw-lang") === "ar") ? "ar-SA" : "en-US";
+        rec.continuous = true;
+        rec.interimResults = false;
+        stopped = false;
+        rec.onresult = function (e) {
+          for (let i = e.resultIndex; i < e.results.length; i++) {
+            if (e.results[i].isFinal) input.value += (input.value ? " " : "") + iitwCleanDictation(e.results[i][0].transcript);
+          }
+        };
+        rec.onend = function () { if (!stopped) { try { rec.start(); } catch (x) {} } else { on = false; btn.classList.remove("is-on"); status.textContent = ""; } };
+        rec.start();
+        on = true; btn.classList.add("is-on");
+        status.textContent = localStorage.getItem("iitw-lang") === "ar" ? "يستمع…" : "Listening…";
+      });
+    })();
+  })();
+  </script>
+
+  <script src="js/wordlens.js?v=202612281819"></script>
+
+  <script src="js/resume.js?v=202612281819"></script>
+  <script src="js/main.js?v=202612281819"></script>
+  <script src="js/reading.js?v=202612281819"></script>
+  <script src="js/nav.js?v=202612281819"></script>
+  <script src="js/i18n.js?v=202612281819"></script>
+</body>
+</html>

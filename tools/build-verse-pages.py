@@ -32,6 +32,9 @@ carry the same ?v= stamp as the rest of the site.
 """
 import io, json, os, re, sys, html
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import arpages   # the Arabic twins: hreflang links and the hints for ar/<page>
+
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(REPO, "verse")
 SITE = "https://livebythequran.com/"
@@ -494,7 +497,7 @@ def shell():
     """Head, header and footer of verify.html, re-pointed for a page one
     folder down. Everything else about the site comes along unchanged."""
     s = io.open(os.path.join(REPO, "verify.html"), encoding="utf-8").read()
-    head = s[:s.index("</head>")]
+    head = arpages.strip(s[:s.index("</head>")])
     head = re.sub(r"<title>.*?</title>", "<title>@@TITLE@@</title>", head, flags=re.S)
     head = re.sub(r'<meta name="description" content="[^"]*"\s*/?>',
                   '<meta name="description" content="@@DESC@@" />', head)
@@ -507,6 +510,13 @@ def shell():
     head = re.sub(r'(<meta name="twitter:description" content=")[^"]*', r"\1@@DESC@@", head)
     head = head.replace('<meta charset="UTF-8" />', '<meta charset="UTF-8" />\n  <base href="../" />', 1)
     assert "<base href" in head, "verify.html's head changed shape; update shell()"
+    # The hreflang links to the Arabic twin, and the twin's Arabic title and
+    # description (tools/arpages.py reads them to write ar/<page>).
+    head = head.replace('<link rel="canonical" href="@@URL@@" />',
+                        '<link rel="canonical" href="@@URL@@" />\n  @@TWINS@@', 1)
+    head = head.replace('<meta name="description" content="@@DESC@@" />',
+                        '<meta name="description" content="@@DESC@@" />\n  @@HINTS@@', 1)
+    assert "@@TWINS@@" in head and "@@HINTS@@" in head, "verify.html's head changed shape; update shell()"
     header = s[s.index("<header"):s.index("</header>") + 9]
     footer = s[s.index("<footer"):s.index("</footer>") + 9]
     stamp = re.search(r'css/style\.css\?v=(\d+)', s).group(1)
@@ -545,12 +555,19 @@ def crumbs_ld(trail):
             % json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
 
 
-def page(title, desc, url, header, footer, head, body, stamp, self_path, ld="", scripts_list=None):
+def page(title, desc, url, header, footer, head, body, stamp, self_path, ld="", scripts_list=None,
+         title_ar=None, desc_ar=None):
+    """title/desc are the English page's; title_ar/desc_ar its Arabic twin's
+    (ar/<self_path>, written by tools/arpages.py from the two hint tags)."""
+    if not (title_ar and desc_ar):
+        raise SystemExit(self_path + ": no Arabic title/description for its Arabic twin")
     foot = footer.replace('href="#feedback"', 'href="%s#feedback"' % self_path)
     scripts = "".join('  <script src="js/%s?v=%s"></script>\n' % (j, stamp) for j in (scripts_list or SCRIPTS))
     out = (head.replace("@@TITLE@@", html.escape(title, quote=True))
                .replace("@@DESC@@", html.escape(desc, quote=True))
-               .replace("@@URL@@", url) + ld +
+               .replace("@@URL@@", url)
+               .replace("@@TWINS@@", arpages.twin_block(self_path))
+               .replace("@@HINTS@@", arpages.hints(title_ar, desc_ar)) + ld +
            "</head>\n<body>\n" + header + "\n" + body + "\n" + foot + "\n" + scripts +
            "</body>\n</html>\n")
     return out
@@ -583,8 +600,12 @@ def build():
                                                          (" (" + name[0] + ")") if name else "")
             ttl_ar = "شرح الآية %s من سورة %s%s" % (ar_digits(n), meta["arabic"],
                                                    (" — " + name[1]) if name else "")
-            title = ttl_en + " | " + ttl_ar
-            desc = plain_text(a.get("plain"), 150) + " " + plain_text(a.get("plainAr"), 140)
+            # One language per address since the Arabic twins (tools/arpages.py,
+            # 28 Dec 2026): this page's title and description are English, the
+            # twin's Arabic. They used to carry both, to be found in both.
+            title = ttl_en
+            desc = plain_text(a.get("plain"), 155)
+            desc_ar = plain_text(a.get("plainAr"), 155)
             rg_html = rg_verse_html(sn, n, surahs)
             fname = "%d-%d.html" % (sn, n)
             url = SITE + "verse/" + fname
@@ -637,7 +658,8 @@ def build():
                                 crumbs_ld([("Quran Library", SITE + "quran.html"),
                                            ("Surah " + meta["name"], SITE + "verse/index.html#s%d" % sn),
                                            ("Verse %d" % n, None)]),
-                                scripts_list=(SCRIPTS + RG_SCRIPTS) if "rg-full-btn" in rg_html else None)
+                                scripts_list=(SCRIPTS + RG_SCRIPTS) if "rg-full-btn" in rg_html else None,
+                                title_ar=ttl_ar, desc_ar=desc_ar)
             links_here.append('<a href="verse/%d-%d.html">%s</a>' % (sn, n, ar_digits(n) if False else n))
         index_rows.append(
             '<div class="vp-index-surah" id="s%d"><h2><span class="en-only">%d. %s</span>'
@@ -658,11 +680,13 @@ def build():
         'الناسُ فيه، وأين يُتمّ القرآنُ معناها — مع درجة كلّ قول. %s شرحًا في سور القرآن كلّها.</span></p>\n'
         '%s\n</div></section>'
     ) % (total, ar_digits(total), "\n".join(index_rows))
-    files["index.html"] = page("Every explained verse of the Quran, in plain words | كل الآيات المشروحة",
+    files["index.html"] = page("Every explained verse of the Quran, in plain words",
                                "%d explanations of the Quran's verses in plain words — what each says, why it is "
-                               "worded that way, and where the Quran completes it. %s شرحًا لآيات القرآن بكلام بسيط."
-                               % (total, ar_digits(total)),
-                               SITE + "verse/index.html", header, footer, head, idx_body, stamp, "verse/index.html")
+                               "worded that way, and where the Quran completes it." % total,
+                               SITE + "verse/index.html", header, footer, head, idx_body, stamp, "verse/index.html",
+                               title_ar="كل الآيات المشروحة من القرآن، بكلامٍ بسيط",
+                               desc_ar="%s شرحًا لآيات القرآن بكلامٍ بسيط: ما تقوله كل آية، ولماذا جاءت بهذه "
+                                       "الألفاظ، وأين يُتمّ القرآن معناها." % ar_digits(total))
     return files
 
 
