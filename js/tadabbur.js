@@ -1094,6 +1094,13 @@ const TADABBUR = {
             en: "The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers, [saying], \"We make no distinction between any of His messengers.\" And they say, \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination.\"",
             how: "This verse lifts the weight the Companions felt; the verse before records what they said first, before they knew it would be lifted: we hear and we obey.",
             howAr: "هذه الآيةُ ترفع الثقلَ الذي وجده الصحابة، والآيةُ التي قبلها تسجّل ما قالوه أوّلًا، قبل أن يعلموا أنه سيُرفع: ﴿وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:284)",
+            ar: "لِّلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ وَإِن تُبۡدُواْ مَا فِيٓ أَنفُسِكُمۡ أَوۡ تُخۡفُوهُ يُحَاسِبۡكُم بِهِ ٱللَّهُۖ فَيَغۡفِرُ لِمَن يَشَآءُ وَيُعَذِّبُ مَن يَشَآءُۗ وَٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ",
+            en: "To Allah belongs whatever is in the heavens and whatever is in the earth. Whether you show what is within yourselves or conceal it, Allah will bring you to account for it. Then He will forgive whom He wills and punish whom He wills, and Allah is over all things competent.",
+            how: "The verse it eased: whether you show what is in yourselves or hide it, Allah will call you to account for it.",
+            howAr: "والآيةُ التي خفّفتها: ﴿وَإِن تُبۡدُواْ مَا فِيٓ أَنفُسِكُمۡ أَوۡ تُخۡفُوهُ يُحَاسِبۡكُم بِهِ ٱللَّهُۖ﴾."
           }
         ],
         plain: "In plain words: whatever you have been given to carry, it was measured against what you can carry. Not against what someone else can carry, and not against what you wish you could.\n\nAnd the word is not “maximum effort” — it is capacity. Allah does not load a person past the point where they break.\n\nThe rest of the verse is the dua the companions were given to answer with, and it is worth memorising: do not hold us to account if we forget or make a mistake; do not put on us what we have no strength for; pardon us, forgive us, have mercy on us.",
@@ -2349,6 +2356,13 @@ const TADABBUR = {
             en: "O you who have believed, believe in Allah and His Messenger and the Book that He sent down upon His Messenger and the Scripture which He sent down before. And whoever disbelieves in Allah, His angels, His books, His messengers, and the Last Day has certainly gone far astray.",
             how: "Al-Baqarah gives the believers' declaration of faith; An-Nisa turns it into a command to those who already believe: O you who believe — believe.",
             howAr: "البقرةُ تذكر إعلانَ المؤمنين لإيمانهم، والنساءُ تجعله أمرًا لمن آمنوا: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ ءَامِنُواْ بِٱللَّهِ وَرَسُولِهِۦ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:284)",
+            ar: "لِّلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ وَإِن تُبۡدُواْ مَا فِيٓ أَنفُسِكُمۡ أَوۡ تُخۡفُوهُ يُحَاسِبۡكُم بِهِ ٱللَّهُۖ فَيَغۡفِرُ لِمَن يَشَآءُ وَيُعَذِّبُ مَن يَشَآءُۗ وَٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ",
+            en: "To Allah belongs whatever is in the heavens and whatever is in the earth. Whether you show what is within yourselves or conceal it, Allah will bring you to account for it. Then He will forgive whom He wills and punish whom He wills, and Allah is over all things competent.",
+            how: "The verse before: whether you show what is in yourselves or hide it, Allah will call you to account for it.",
+            howAr: "والآيةُ التي قبلها: ﴿وَإِن تُبۡدُواْ مَا فِيٓ أَنفُسِكُمۡ أَوۡ تُخۡفُوهُ يُحَاسِبۡكُم بِهِ ٱللَّهُۖ﴾."
           }
         ],
         ref: "Surah Al-Baqarah (2:285), read with 2:93 and 2:284; the occasion: Sahih Muslim 125, from Abu Hurayrah; the last two verses at night: Sahih al-Bukhari 5009, from Abu Mas'ud",
@@ -2984,6 +2998,13 @@ const TADABBUR = {
             en: "O you who have believed, fear Allah and give up what remains [due to you] of interest, if you should be believers.",
             how: "Two verses later comes the command: fear Allah and give up what remains of interest, if you are believers.",
             howAr: "وبعد آيتين يأتي الأمر: ﴿ٱتَّقُواْ ٱللَّهَ وَذَرُواْ مَا بَقِيَ مِنَ ٱلرِّبَوٰٓاْ إِن كُنتُم مُّؤۡمِنِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:277)",
+            ar: "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ وَأَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ لَهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+            en: "Indeed, those who believe and do righteous deeds and establish prayer and give zakah will have their reward with their Lord, and there will be no fear concerning them, nor will they grieve.",
+            how: "The verse after: those who believe, establish the prayer and give the zakah.",
+            howAr: "والآيةُ التي بعدها: ﴿إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ وَأَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ﴾."
           }
         ],
         ref: "Surah Al-Baqarah (2:276), read with Ar-Rum (30:39); charity raised like a mountain: Sahih al-Bukhari 1410, from Abu Hurayrah",
@@ -3092,6 +3113,13 @@ const TADABBUR = {
             en: "And if you do not, then be informed of a war [against you] from Allah and His Messenger. But if you repent, you may have your principal - [thus] you do no wrong, nor are you wronged.",
             how: "The next verse gives the weight and the fairness: a war from Allah and His Messenger — and you may keep your principal.",
             howAr: "والآيةُ التالية تذكر الثقلَ والعدل: ﴿وَإِن تُبۡتُمۡ فَلَكُمۡ رُءُوسُ أَمۡوَٰلِكُمۡ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:277)",
+            ar: "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ وَأَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ لَهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+            en: "Indeed, those who believe and do righteous deeds and establish prayer and give zakah will have their reward with their Lord, and there will be no fear concerning them, nor will they grieve.",
+            how: "The verse before: those who believe, establish the prayer and give the zakah.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ وَأَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ﴾."
           }
         ],
         ref: "Surah Al-Baqarah (2:278), read with 2:276 and 2:279",
@@ -4178,6 +4206,13 @@ const TADABBUR = {
             en: "Those who spend their wealth [in Allah 's way] by night and by day, secretly and publicly - they will have their reward with their Lord. And no fear will there be concerning them, nor will they grieve.",
             how: "Three verses after: those who spend by night and by day, secretly and openly.",
             howAr: "وبعدها بثلاث آيات: ﴿ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُم بِٱلَّيۡلِ وَٱلنَّهَارِ سِرّٗا وَعَلَانِيَةٗ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:270)",
+            ar: "وَمَآ أَنفَقۡتُم مِّن نَّفَقَةٍ أَوۡ نَذَرۡتُم مِّن نَّذۡرٖ فَإِنَّ ٱللَّهَ يَعۡلَمُهُۥۗ وَمَا لِلظَّٰلِمِينَ مِنۡ أَنصَارٍ",
+            en: "And whatever you spend of expenditures or make of vows - indeed, Allah knows of it. And for the wrongdoers there are no helpers.",
+            how: "The verse before: whatever you spend, or whatever vow you make, Allah knows it.",
+            howAr: "والآيةُ التي قبلها: ﴿وَمَآ أَنفَقۡتُم مِّن نَّفَقَةٍ أَوۡ نَذَرۡتُم مِّن نَّذۡرٖ فَإِنَّ ٱللَّهَ يَعۡلَمُهُۥۗ﴾."
           }
         ],
         ref: "Surah Al-Baqarah (2:271), read with 2:272 and 2:274; Sahih al-Bukhari 1423 (Abu Hurairah)",
@@ -4244,6 +4279,127 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:274), read with 2:262, 2:271 and 2:273",
         refAr: "سورة البقرة، الآية ٢٧٤، مع الآيات ٢٦٢ و٢٧١ و٢٧٣",
         strength: "quran"
+      },
+      {
+        n: 265,
+        ar: "وَمَثَلُ ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُمُ ٱبۡتِغَآءَ مَرۡضَاتِ ٱللَّهِ وَتَثۡبِيتٗا مِّنۡ أَنفُسِهِمۡ كَمَثَلِ جَنَّةِۭ بِرَبۡوَةٍ أَصَابَهَا وَابِلٞ فَـَٔاتَتۡ أُكُلَهَا ضِعۡفَيۡنِ فَإِن لَّمۡ يُصِبۡهَا وَابِلٞ فَطَلّٞۗ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٌ",
+        why: "And the likeness of those who spend their wealth seeking Allah's pleasure and to strengthen their own souls is a garden on high ground: heavy rain falls on it and it brings forth its fruit twice over; and if no heavy rain falls, then a light drizzle. And Allah sees what you do.\n\nIt is the opposite of the bare rock of the verse before (2:264). Charity given for Allah's pleasure is a garden on good ground: it gives double in a good year, and still gives in a dry one.\n\nAnd the giving strengthens the giver's own soul. The next verse gives a warning parable: a garden burned by a fiery whirlwind just when its owner needs it most (2:266).",
+        whyAr: "﴿وَمَثَلُ ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُمُ ٱبۡتِغَآءَ مَرۡضَاتِ ٱللَّهِ وَتَثۡبِيتٗا مِّنۡ أَنفُسِهِمۡ كَمَثَلِ جَنَّةِۭ بِرَبۡوَةٍ أَصَابَهَا وَابِلٞ فَـَٔاتَتۡ أُكُلَهَا ضِعۡفَيۡنِ فَإِن لَّمۡ يُصِبۡهَا وَابِلٞ فَطَلّٞۗ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٌ﴾.\n\nوهي ضدُّ الصخرة الجرداء في الآية قبلها (البقرة ٢٦٤). فالصدقةُ لابتغاء رضا الله بستانٌ في أرضٍ طيّبة: يعطي ضعفين في عامٍ مطير، ويعطي ولو في عامٍ قليل المطر.\n\nوالعطاءُ يقوّي نفسَ المعطي. والآيةُ التالية تضرب مثلًا للتحذير: بستانٌ يحترق بإعصارٍ فيه نار، في أشدّ ما يحتاج إليه صاحبه (البقرة ٢٦٦).",
+        plain: "It is the opposite of the bare rock of the verse before (2:264). Charity given for Allah's pleasure is a garden on good ground: it gives double in a good year, and still gives in a dry one. And the giving strengthens the giver's own soul. The next verse gives a warning parable: a garden burned by a fiery whirlwind just when its owner needs it most (2:266).",
+        plainAr: "ضدُّ الصخرة الجرداء في الآية قبلها (البقرة ٢٦٤). فالصدقةُ لابتغاء رضا الله بستانٌ في أرضٍ طيّبة: يعطي ضعفين في عامٍ مطير، ويعطي ولو في عامٍ قليل المطر. والعطاءُ يقوّي نفسَ المعطي. والآيةُ التالية تضرب مثلًا للتحذير: بستانٌ يحترق بإعصارٍ فيه نار، في أشدّ ما يحتاج إليه صاحبه (البقرة ٢٦٦).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:264)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُبۡطِلُواْ صَدَقَٰتِكُم بِٱلۡمَنِّ وَٱلۡأَذَىٰ كَٱلَّذِي يُنفِقُ مَالَهُۥ رِئَآءَ ٱلنَّاسِ وَلَا يُؤۡمِنُ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۖ فَمَثَلُهُۥ كَمَثَلِ صَفۡوَانٍ عَلَيۡهِ تُرَابٞ فَأَصَابَهُۥ وَابِلٞ فَتَرَكَهُۥ صَلۡدٗاۖ لَّا يَقۡدِرُونَ عَلَىٰ شَيۡءٖ مِّمَّا كَسَبُواْۗ وَٱللَّهُ لَا يَهۡدِي ٱلۡقَوۡمَ ٱلۡكَٰفِرِينَ",
+            en: "O you who have believed, do not invalidate your charities with reminders or injury as does one who spends his wealth [only] to be seen by the people and does not believe in Allah and the Last Day. His example is like that of a [large] smooth stone upon which is dust and is hit by a downpour that leaves it bare. They are unable [to keep] anything of what they have earned. And Allah does not guide the disbelieving people.",
+            how: "The opposite parable before it: a smooth rock with soil on it, left bare by the rain.",
+            howAr: "والمثلُ المقابل قبلها: ﴿كَمَثَلِ صَفۡوَانٍ عَلَيۡهِ تُرَابٞ فَأَصَابَهُۥ وَابِلٞ فَتَرَكَهُۥ صَلۡدٗاۖ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:266)",
+            ar: "أَيَوَدُّ أَحَدُكُمۡ أَن تَكُونَ لَهُۥ جَنَّةٞ مِّن نَّخِيلٖ وَأَعۡنَابٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ لَهُۥ فِيهَا مِن كُلِّ ٱلثَّمَرَٰتِ وَأَصَابَهُ ٱلۡكِبَرُ وَلَهُۥ ذُرِّيَّةٞ ضُعَفَآءُ فَأَصَابَهَآ إِعۡصَارٞ فِيهِ نَارٞ فَٱحۡتَرَقَتۡۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمُ ٱلۡأٓيَٰتِ لَعَلَّكُمۡ تَتَفَكَّرُونَ",
+            en: "Would one of you like to have a garden of palm trees and grapevines underneath which rivers flow in which he has from every fruit? But he is afflicted with old age and has weak offspring, and it is hit by a whirlwind containing fire and is burned. Thus does Allah make clear to you [His] verses that you might give thought.",
+            how: "The verse after: would any of you like to have a garden of palms and vines, then see it burned?",
+            howAr: "والآيةُ التي بعدها: ﴿أَيَوَدُّ أَحَدُكُمۡ أَن تَكُونَ لَهُۥ جَنَّةٞ مِّن نَّخِيلٖ وَأَعۡنَابٖ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:265), read with 2:264 and 2:266",
+        refAr: "سورة البقرة، الآية ٢٦٥، مع الآيتين ٢٦٤ و٢٦٦",
+        strength: "quran"
+      },
+      {
+        n: 266,
+        ar: "أَيَوَدُّ أَحَدُكُمۡ أَن تَكُونَ لَهُۥ جَنَّةٞ مِّن نَّخِيلٖ وَأَعۡنَابٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ لَهُۥ فِيهَا مِن كُلِّ ٱلثَّمَرَٰتِ وَأَصَابَهُ ٱلۡكِبَرُ وَلَهُۥ ذُرِّيَّةٞ ضُعَفَآءُ فَأَصَابَهَآ إِعۡصَارٞ فِيهِ نَارٞ فَٱحۡتَرَقَتۡۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمُ ٱلۡأٓيَٰتِ لَعَلَّكُمۡ تَتَفَكَّرُونَ",
+        why: "Would any of you like to have a garden of palms and vines with rivers flowing beneath, with every kind of fruit in it for him, and then old age reaches him while his children are weak, and a whirlwind with fire in it strikes the garden and it burns? So Allah makes the signs clear to you, so that you may reflect.\n\nUmar asked the Companions about this verse. Ibn Abbas said it is a parable for deeds, and Umar explained: a rich man who does good in obedience to Allah, then Allah sends Satan to him and he commits sins until all his good deeds are lost (al-Bukhari 4538).\n\nThe garden is lost at the worst moment: in old age, with weak children, when there is no time left to plant again. The verse before gave the garden that lasts (2:265).",
+        whyAr: "﴿أَيَوَدُّ أَحَدُكُمۡ أَن تَكُونَ لَهُۥ جَنَّةٞ مِّن نَّخِيلٖ وَأَعۡنَابٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ لَهُۥ فِيهَا مِن كُلِّ ٱلثَّمَرَٰتِ وَأَصَابَهُ ٱلۡكِبَرُ وَلَهُۥ ذُرِّيَّةٞ ضُعَفَآءُ فَأَصَابَهَآ إِعۡصَارٞ فِيهِ نَارٞ فَٱحۡتَرَقَتۡۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمُ ٱلۡأٓيَٰتِ لَعَلَّكُمۡ تَتَفَكَّرُونَ﴾.\n\nسأل عمرُ الصحابةَ عن هذه الآية، فقال ابنُ عبّاس إنّها مثلٌ للأعمال. وبيّن عمر: رجلٌ غنيٌّ يعمل بطاعة الله، ثم يبعث اللهُ له الشيطان فيعمل بالمعاصي حتى تضيع أعمالُه كلُّها (البخاري ٤٥٣٨).\n\nويضيع البستانُ في أسوأ لحظة: في الكبر، مع أولادٍ ضعاف، حين لا يبقى وقتٌ للغرس من جديد. والآيةُ قبلها ذكرت البستانَ الذي يبقى (البقرة ٢٦٥).",
+        plain: "Umar asked the Companions about this verse. Ibn Abbas said it is a parable for deeds, and Umar explained: a rich man who does good in obedience to Allah, then Allah sends Satan to him and he commits sins until all his good deeds are lost (al-Bukhari 4538). The garden is lost at the worst moment: in old age, with weak children, when there is no time left to plant again. The verse before gave the garden that lasts (2:265).",
+        plainAr: "سأل عمرُ الصحابةَ عن هذه الآية، فقال ابنُ عبّاس إنّها مثلٌ للأعمال. وبيّن عمر: رجلٌ غنيٌّ يعمل بطاعة الله، ثم يبعث اللهُ له الشيطان فيعمل بالمعاصي حتى تضيع أعمالُه كلُّها (البخاري ٤٥٣٨). ويضيع البستانُ في أسوأ لحظة: في الكبر، مع أولادٍ ضعاف، حين لا يبقى وقتٌ للغرس من جديد. والآيةُ قبلها ذكرت البستانَ الذي يبقى (البقرة ٢٦٥).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:265)",
+            ar: "وَمَثَلُ ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُمُ ٱبۡتِغَآءَ مَرۡضَاتِ ٱللَّهِ وَتَثۡبِيتٗا مِّنۡ أَنفُسِهِمۡ كَمَثَلِ جَنَّةِۭ بِرَبۡوَةٍ أَصَابَهَا وَابِلٞ فَـَٔاتَتۡ أُكُلَهَا ضِعۡفَيۡنِ فَإِن لَّمۡ يُصِبۡهَا وَابِلٞ فَطَلّٞۗ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٌ",
+            en: "And the example of those who spend their wealth seeking means to the approval of Allah and assuring [reward for] themselves is like a garden on high ground which is hit by a downpour - so it yields its fruits in double. And [even] if it is not hit by a downpour, then a drizzle [is sufficient]. And Allah, of what you do, is Seeing.",
+            how: "The verse before: a garden on high ground that gives its fruit twice over.",
+            howAr: "والآيةُ التي قبلها: ﴿كَمَثَلِ جَنَّةِۭ بِرَبۡوَةٍ أَصَابَهَا وَابِلٞ فَـَٔاتَتۡ أُكُلَهَا ضِعۡفَيۡنِ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:266), read with 2:265; Sahih al-Bukhari 4538 (Ubayd ibn Umayr: Umar and Ibn Abbas)",
+        refAr: "سورة البقرة، الآية ٢٦٦، مع الآية ٢٦٥؛ صحيح البخاري ٤٥٣٨ عن عبيد بن عمير: عمر وابن عبّاس",
+        strength: "hadith"
+      },
+      {
+        n: 270,
+        ar: "وَمَآ أَنفَقۡتُم مِّن نَّفَقَةٍ أَوۡ نَذَرۡتُم مِّن نَّذۡرٖ فَإِنَّ ٱللَّهَ يَعۡلَمُهُۥۗ وَمَا لِلظَّٰلِمِينَ مِنۡ أَنصَارٍ",
+        why: "Whatever you spend, or whatever vow you make, Allah knows it. And the wrongdoers will have no helpers.\n\nEvery gift and every vow is known to Allah, whether people saw it or not.\n\nThe next verse adds that giving openly is good, and giving secretly to the poor is better (2:271).",
+        whyAr: "﴿وَمَآ أَنفَقۡتُم مِّن نَّفَقَةٍ أَوۡ نَذَرۡتُم مِّن نَّذۡرٖ فَإِنَّ ٱللَّهَ يَعۡلَمُهُۥۗ وَمَا لِلظَّٰلِمِينَ مِنۡ أَنصَارٍ﴾.\n\nكلُّ عطاءٍ وكلُّ نذرٍ يعلمه الله، شهده الناسُ أو غاب عنهم.\n\nوالآيةُ التالية تضيف أنّ إظهارَ الصدقة خير، وإخفاءَها للفقراء أفضل (البقرة ٢٧١).",
+        plain: "Every gift and every vow is known to Allah, whether people saw it or not. The next verse adds that giving openly is good, and giving secretly to the poor is better (2:271).",
+        plainAr: "كلُّ عطاءٍ وكلُّ نذرٍ يعلمه الله، شهده الناسُ أو غاب عنهم. والآيةُ التالية تضيف أنّ إظهارَ الصدقة خير، وإخفاءَها للفقراء أفضل (البقرة ٢٧١).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:271)",
+            ar: "إِن تُبۡدُواْ ٱلصَّدَقَٰتِ فَنِعِمَّا هِيَۖ وَإِن تُخۡفُوهَا وَتُؤۡتُوهَا ٱلۡفُقَرَآءَ فَهُوَ خَيۡرٞ لَّكُمۡۚ وَيُكَفِّرُ عَنكُم مِّن سَيِّـَٔاتِكُمۡۗ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ",
+            en: "If you disclose your charitable expenditures, they are good; but if you conceal them and give them to the poor, it is better for you, and He will remove from you some of your misdeeds [thereby]. And Allah, with what you do, is [fully] Acquainted.",
+            how: "The verse after: if you hide your charity and give it to the poor, that is better for you.",
+            howAr: "والآيةُ التي بعدها: ﴿وَإِن تُخۡفُوهَا وَتُؤۡتُوهَا ٱلۡفُقَرَآءَ فَهُوَ خَيۡرٞ لَّكُمۡۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:270), read with 2:271",
+        refAr: "سورة البقرة، الآية ٢٧٠، مع الآية ٢٧١",
+        strength: "quran"
+      },
+      {
+        n: 277,
+        ar: "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ وَأَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ لَهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+        why: "Those who believe, do good deeds, establish the prayer and give the zakah — their reward is with their Lord; no fear will be on them, nor will they grieve.\n\nThe verse sits between the warnings about riba (2:275-276 and 2:278-279), and shows the other road: prayer and zakah instead of interest.\n\nRiba takes from the poor; zakah gives to them. The verse before said: Allah wipes out riba and makes charity grow (2:276).",
+        whyAr: "﴿إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ وَأَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ لَهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ﴾.\n\nتقع الآيةُ بين التحذيرات من الربا (البقرة ٢٧٥-٢٧٦ و٢٧٨-٢٧٩)، وتُري الطريقَ الآخر: الصلاة والزكاة بدل الربا.\n\nفالربا يأخذ من الفقير، والزكاةُ تعطيه. والآيةُ قبلها قالت: ﴿يَمۡحَقُ ٱللَّهُ ٱلرِّبَوٰاْ وَيُرۡبِي ٱلصَّدَقَٰتِۗ﴾.",
+        plain: "The verse sits between the warnings about riba (2:275-276 and 2:278-279), and shows the other road: prayer and zakah instead of interest. The verse before said: Allah wipes out riba and makes charity grow (2:276).",
+        plainAr: "تقع الآيةُ بين التحذيرات من الربا (البقرة ٢٧٥-٢٧٦ و٢٧٨-٢٧٩)، وتُري الطريقَ الآخر: الصلاة والزكاة بدل الربا. والآيةُ قبلها قالت (البقرة ٢٧٦): يُذهب اللهُ بركةَ الربا، ويُنمّي الصدقات.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:276)",
+            ar: "يَمۡحَقُ ٱللَّهُ ٱلرِّبَوٰاْ وَيُرۡبِي ٱلصَّدَقَٰتِۗ وَٱللَّهُ لَا يُحِبُّ كُلَّ كَفَّارٍ أَثِيمٍ",
+            en: "Allah destroys interest and gives increase for charities. And Allah does not like every sinning disbeliever.",
+            how: "The verse before: Allah wipes out riba and makes charity grow.",
+            howAr: "والآيةُ التي قبلها: ﴿يَمۡحَقُ ٱللَّهُ ٱلرِّبَوٰاْ وَيُرۡبِي ٱلصَّدَقَٰتِۗ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:278)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَذَرُواْ مَا بَقِيَ مِنَ ٱلرِّبَوٰٓاْ إِن كُنتُم مُّؤۡمِنِينَ",
+            en: "O you who have believed, fear Allah and give up what remains [due to you] of interest, if you should be believers.",
+            how: "The verse after: fear Allah and give up what remains of riba.",
+            howAr: "والآيةُ التي بعدها: ﴿ٱتَّقُواْ ٱللَّهَ وَذَرُواْ مَا بَقِيَ مِنَ ٱلرِّبَوٰٓاْ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:277), read with 2:275-279",
+        refAr: "سورة البقرة، الآية ٢٧٧، مع الآيات ٢٧٥ إلى ٢٧٩",
+        strength: "quran"
+      },
+      {
+        n: 284,
+        ar: "لِّلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ وَإِن تُبۡدُواْ مَا فِيٓ أَنفُسِكُمۡ أَوۡ تُخۡفُوهُ يُحَاسِبۡكُم بِهِ ٱللَّهُۖ فَيَغۡفِرُ لِمَن يَشَآءُ وَيُعَذِّبُ مَن يَشَآءُۗ وَٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ",
+        why: "To Allah belongs whatever is in the heavens and whatever is on the earth. Whether you show what is in yourselves or hide it, Allah will call you to account for it; then He forgives whom He wills and punishes whom He wills; and Allah has power over all things.\n\nAbu Hurairah narrates that when this verse came down it was hard on the Companions, and they said it asked more than they could bear. The Prophet ﷺ told them to say: we hear and we obey, our Lord, Your forgiveness. When they said it, Allah sent down the two verses after it (Muslim 125).\n\nThose verses end: Allah does not burden a soul beyond what it can bear (2:286).",
+        whyAr: "﴿لِّلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ وَإِن تُبۡدُواْ مَا فِيٓ أَنفُسِكُمۡ أَوۡ تُخۡفُوهُ يُحَاسِبۡكُم بِهِ ٱللَّهُۖ فَيَغۡفِرُ لِمَن يَشَآءُ وَيُعَذِّبُ مَن يَشَآءُۗ وَٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ﴾.\n\nروى أبو هريرة أنّ هذه الآيةَ حين نزلت شقّت على الصحابة، وقالوا إنّها فوق طاقتهم. فأمرهم النبيُّ ﷺ أن يقولوا: سمعنا وأطعنا، غفرانَك ربَّنا. وحين قالوها أنزل اللهُ الآيتين بعدها (مسلم ١٢٥).\n\nوتُختم تلك الآياتُ بقوله: ﴿لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ﴾.",
+        plain: "Abu Hurairah narrates that when this verse came down it was hard on the Companions, and they said it asked more than they could bear. The Prophet ﷺ told them to say: we hear and we obey, our Lord, Your forgiveness. When they said it, Allah sent down the two verses after it (Muslim 125). Those verses end: Allah does not burden a soul beyond what it can bear (2:286).",
+        plainAr: "روى أبو هريرة أنّ هذه الآيةَ حين نزلت شقّت على الصحابة، وقالوا إنّها فوق طاقتهم. فأمرهم النبيُّ ﷺ أن يقولوا: سمعنا وأطعنا، غفرانَك ربَّنا. وحين قالوها أنزل اللهُ الآيتين بعدها (مسلم ١٢٥). وتُختم تلك الآياتُ بأنّ الله لا يحمّل نفسًا فوق طاقتها (البقرة ٢٨٦).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:285)",
+            ar: "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ وَٱلۡمُؤۡمِنُونَۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيۡنَ أَحَدٖ مِّن رُّسُلِهِۦۚ وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ",
+            en: "The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers, [saying], \"We make no distinction between any of His messengers.\" And they say, \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination.\"",
+            how: "The verse after: the Messenger believes in what was sent down to him from his Lord.",
+            howAr: "والآيةُ التي بعدها: ﴿ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:286)",
+            ar: "لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ",
+            en: "Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people.\"",
+            how: "Two verses after: Allah does not burden a soul beyond what it can bear.",
+            howAr: "وبعدها بآيتين: ﴿لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:284), read with 2:285-286; Sahih Muslim 125 (Abu Hurairah)",
+        refAr: "سورة البقرة، الآية ٢٨٤، مع الآيتين ٢٨٥ و٢٨٦؛ صحيح مسلم ١٢٥ عن أبي هريرة",
+        strength: "hadith"
       }
     ]
   },
@@ -4291,6 +4447,13 @@ const TADABBUR = {
             en: "Know that the life of this world is but amusement and diversion and adornment and boasting to one another and competition in increase of wealth and children - like the example of a rain whose [resulting] plant growth pleases the tillers; then it dries and you see it turned yellow; then it becomes [scattered] debris. And in the Hereafter is severe punishment and forgiveness from Allah and approval. And what is the worldly life except the enjoyment of delusion.",
             how: "Al-Kahf calls wealth and children adornment; Al-Hadid shows the adornment over a whole life — play, amusement, adornment, boasting, competing in wealth and children — and how it ends, like plants after rain.",
             howAr: "الكهفُ تسمّي المالَ والبنين زينة، والحديدُ تُريك الزينةَ على امتداد العمر — ﴿لَعِبٞ وَلَهۡوٞ وَزِينَةٞ وَتَفَاخُرُۢ بَيۡنَكُمۡ وَتَكَاثُرٞ فِي ٱلۡأَمۡوَٰلِ وَٱلۡأَوۡلَٰدِۖ﴾ — وكيف تنتهي، كنباتٍ بعد مطر."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:14)",
+            ar: "زُيِّنَ لِلنَّاسِ حُبُّ ٱلشَّهَوَٰتِ مِنَ ٱلنِّسَآءِ وَٱلۡبَنِينَ وَٱلۡقَنَٰطِيرِ ٱلۡمُقَنطَرَةِ مِنَ ٱلذَّهَبِ وَٱلۡفِضَّةِ وَٱلۡخَيۡلِ ٱلۡمُسَوَّمَةِ وَٱلۡأَنۡعَٰمِ وَٱلۡحَرۡثِۗ ذَٰلِكَ مَتَٰعُ ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۖ وَٱللَّهُ عِندَهُۥ حُسۡنُ ٱلۡمَـَٔابِ",
+            en: "Beautified for people is the love of that which they desire - of women and sons, heaped-up sums of gold and silver, fine branded horses, and cattle and tilled land. That is the enjoyment of worldly life, but Allah has with Him the best return.",
+            how: "The same in Al Imran: made attractive to people is the love of desires; that is the enjoyment of this life.",
+            howAr: "والأمرُ نفسُه في سورة آل عمران: ﴿زُيِّنَ لِلنَّاسِ حُبُّ ٱلشَّهَوَٰتِ﴾، ﴿ذَٰلِكَ مَتَٰعُ ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۖ﴾."
           }
         ],
         ref: "Surah Al-Kahf (18:46)",
@@ -9713,6 +9876,13 @@ const TADABBUR = {
             en: "And those who have responded to their lord and established prayer and whose affair is [determined by] consultation among themselves, and from what We have provided them, they spend.",
             how: "Al 'Imran commands the Prophet ﷺ to consult; Ash-Shura makes consultation part of the description of the believers, between prayer and spending.",
             howAr: "آلُ عمران تأمر النبيَّ ﷺ بالمشاورة، والشورى تجعلها من صفات المؤمنين، بين الصلاة والإنفاق: ﴿وَأَقَامُواْ ٱلصَّلَوٰةَ وَأَمۡرُهُمۡ شُورَىٰ بَيۡنَهُمۡ وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:160)",
+            ar: "إِن يَنصُرۡكُمُ ٱللَّهُ فَلَا غَالِبَ لَكُمۡۖ وَإِن يَخۡذُلۡكُمۡ فَمَن ذَا ٱلَّذِي يَنصُرُكُم مِّنۢ بَعۡدِهِۦۗ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ",
+            en: "If Allah should aid you, no one can overcome you; but if He should forsake you, who is there that can aid you after Him? And upon Allah let the believers rely.",
+            how: "The verse after: if Allah helps you, no one can overcome you.",
+            howAr: "والآيةُ التي بعدها: ﴿إِن يَنصُرۡكُمُ ٱللَّهُ فَلَا غَالِبَ لَكُمۡۖ﴾."
           }
         ],
         ref: "Surah Aal-Imran (3:159), read with 3:152-153",
@@ -9755,6 +9925,13 @@ const TADABBUR = {
             en: "The Day He will assemble you for the Day of Assembly - that is the Day of Deprivation. And whoever believes in Allah and does righteousness - He will remove from him his misdeeds and admit him to gardens beneath which rivers flow, wherein they will abide forever. That is the great attainment.",
             how: "The same triumph in At-Taghabun: that is the Day of mutual loss and gain.",
             howAr: "والفوزُ نفسُه في سورة التغابن: ﴿ذَٰلِكَ يَوۡمُ ٱلتَّغَابُنِۗ﴾، ﴿ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:145)",
+            ar: "وَمَا كَانَ لِنَفۡسٍ أَن تَمُوتَ إِلَّا بِإِذۡنِ ٱللَّهِ كِتَٰبٗا مُّؤَجَّلٗاۗ وَمَن يُرِدۡ ثَوَابَ ٱلدُّنۡيَا نُؤۡتِهِۦ مِنۡهَا وَمَن يُرِدۡ ثَوَابَ ٱلۡأٓخِرَةِ نُؤۡتِهِۦ مِنۡهَاۚ وَسَنَجۡزِي ٱلشَّٰكِرِينَ",
+            en: "And it is not [possible] for one to die except by permission of Allah at a decree determined. And whoever desires the reward of this world - We will give him thereof; and whoever desires the reward of the Hereafter - We will give him thereof. And we will reward the grateful.",
+            how: "The same in Al Imran: no soul can die except by Allah's leave, at a term written down.",
+            howAr: "والأمرُ نفسُه في سورة آل عمران: ﴿وَمَا كَانَ لِنَفۡسٍ أَن تَمُوتَ إِلَّا بِإِذۡنِ ٱللَّهِ كِتَٰبٗا مُّؤَجَّلٗاۗ﴾."
           }
         ],
         ref: "Surah Aal-Imran (3:185)",
@@ -11072,6 +11249,87 @@ const TADABBUR = {
         ],
         ref: "Surah Al Imran (3:195), read with 3:191-194 and 16:97",
         refAr: "سورة آل عمران، الآية ١٩٥، مع الآيات ١٩١ إلى ١٩٤ وسورة النحل ٩٧",
+        strength: "quran"
+      },
+      {
+        n: 14,
+        ar: "زُيِّنَ لِلنَّاسِ حُبُّ ٱلشَّهَوَٰتِ مِنَ ٱلنِّسَآءِ وَٱلۡبَنِينَ وَٱلۡقَنَٰطِيرِ ٱلۡمُقَنطَرَةِ مِنَ ٱلذَّهَبِ وَٱلۡفِضَّةِ وَٱلۡخَيۡلِ ٱلۡمُسَوَّمَةِ وَٱلۡأَنۡعَٰمِ وَٱلۡحَرۡثِۗ ذَٰلِكَ مَتَٰعُ ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۖ وَٱللَّهُ عِندَهُۥ حُسۡنُ ٱلۡمَـَٔابِ",
+        why: "Made attractive to people is the love of desires: women, sons, heaped-up hoards of gold and silver, fine branded horses, cattle and farmland. That is the enjoyment of the life of this world; and with Allah is the best return.\n\nThe verse lists what the heart naturally reaches for: these are made attractive. Then it puts them in their place: an enjoyment of this life, not the goal.\n\nAl-Kahf says the same of wealth and children: the adornment of the life of this world (18:46). And the next verse offers something better: Paradise and Allah's pleasure (3:15).",
+        whyAr: "﴿زُيِّنَ لِلنَّاسِ حُبُّ ٱلشَّهَوَٰتِ مِنَ ٱلنِّسَآءِ وَٱلۡبَنِينَ وَٱلۡقَنَٰطِيرِ ٱلۡمُقَنطَرَةِ مِنَ ٱلذَّهَبِ وَٱلۡفِضَّةِ وَٱلۡخَيۡلِ ٱلۡمُسَوَّمَةِ وَٱلۡأَنۡعَٰمِ وَٱلۡحَرۡثِۗ ذَٰلِكَ مَتَٰعُ ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۖ وَٱللَّهُ عِندَهُۥ حُسۡنُ ٱلۡمَـَٔابِ﴾.\n\nتعدّد الآيةُ ما يميل إليه القلبُ بطبعه: فهذه زُيّنت. ثم تضعها في موضعها: متاعٌ في هذه الحياة، لا غاية.\n\nوسورةُ الكهف تقول ذلك عن المال والبنين: ﴿ٱلۡمَالُ وَٱلۡبَنُونَ زِينَةُ ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۖ﴾. والآيةُ التالية تعرض ما هو خيرٌ منها (آل عمران ١٥).",
+        plain: "The verse lists what the heart naturally reaches for: these are made attractive. Then it puts them in their place: an enjoyment of this life, not the goal. Al-Kahf says the same of wealth and children: the adornment of the life of this world (18:46). And the next verse offers something better: Paradise and Allah's pleasure (3:15).",
+        plainAr: "تعدّد الآيةُ ما يميل إليه القلبُ بطبعه: فهذه زُيّنت. ثم تضعها في موضعها: متاعٌ في هذه الحياة، لا غاية. وسورةُ الكهف تقول ذلك عن المال والبنين (الكهف ٤٦): زينةُ الدنيا. والآيةُ التالية تعرض ما هو خيرٌ منها (آل عمران ١٥): الجنّةَ ورضا الله.",
+        links: [
+          {
+            ref: "Surah Al-Kahf (18:46)",
+            ar: "ٱلۡمَالُ وَٱلۡبَنُونَ زِينَةُ ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۖ وَٱلۡبَٰقِيَٰتُ ٱلصَّٰلِحَٰتُ خَيۡرٌ عِندَ رَبِّكَ ثَوَابٗا وَخَيۡرٌ أَمَلٗا",
+            en: "Wealth and children are [but] adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for [one's] hope.",
+            how: "The same in Al-Kahf: wealth and children are the adornment of the life of this world.",
+            howAr: "والأمرُ نفسُه في سورة الكهف: ﴿ٱلۡمَالُ وَٱلۡبَنُونَ زِينَةُ ٱلۡحَيَوٰةِ ٱلدُّنۡيَاۖ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:15)",
+            ar: "۞ قُلۡ أَؤُنَبِّئُكُم بِخَيۡرٖ مِّن ذَٰلِكُمۡۖ لِلَّذِينَ ٱتَّقَوۡاْ عِندَ رَبِّهِمۡ جَنَّٰتٞ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَا وَأَزۡوَٰجٞ مُّطَهَّرَةٞ وَرِضۡوَٰنٞ مِّنَ ٱللَّهِۗ وَٱللَّهُ بَصِيرُۢ بِٱلۡعِبَادِ",
+            en: "Say, \"Shall I inform you of [something] better than that? For those who fear Allah will be gardens in the presence of their Lord beneath which rivers flow, wherein they abide eternally, and purified spouses and approval from Allah. And Allah is Seeing of [His] servants -",
+            how: "The verse after: shall I tell you of something better than that?",
+            howAr: "والآيةُ التي بعدها: ﴿قُلۡ أَؤُنَبِّئُكُم بِخَيۡرٖ مِّن ذَٰلِكُمۡۖ﴾."
+          }
+        ],
+        ref: "Surah Al Imran (3:14), read with 3:15 and 18:46",
+        refAr: "سورة آل عمران، الآية ١٤، مع الآية ١٥ وسورة الكهف ٤٦",
+        strength: "quran"
+      },
+      {
+        n: 145,
+        ar: "وَمَا كَانَ لِنَفۡسٍ أَن تَمُوتَ إِلَّا بِإِذۡنِ ٱللَّهِ كِتَٰبٗا مُّؤَجَّلٗاۗ وَمَن يُرِدۡ ثَوَابَ ٱلدُّنۡيَا نُؤۡتِهِۦ مِنۡهَا وَمَن يُرِدۡ ثَوَابَ ٱلۡأٓخِرَةِ نُؤۡتِهِۦ مِنۡهَاۚ وَسَنَجۡزِي ٱلشَّٰكِرِينَ",
+        why: "No soul can die except by Allah's leave, at a term written down. Whoever wants the reward of this world, We give him of it; and whoever wants the reward of the Hereafter, We give him of it; and We will reward the grateful.\n\nIt belongs to the passage on Uhud, after the rumour that the Prophet ﷺ had been killed (3:144). Ibn Kathir says it encourages the fearful: going forward or holding back neither shortens a life nor lengthens it.\n\nThen the verse asks what you are working for: this world or the Hereafter. Al Imran says it plainly elsewhere: every soul will taste death (3:185).",
+        whyAr: "﴿وَمَا كَانَ لِنَفۡسٍ أَن تَمُوتَ إِلَّا بِإِذۡنِ ٱللَّهِ كِتَٰبٗا مُّؤَجَّلٗاۗ وَمَن يُرِدۡ ثَوَابَ ٱلدُّنۡيَا نُؤۡتِهِۦ مِنۡهَا وَمَن يُرِدۡ ثَوَابَ ٱلۡأٓخِرَةِ نُؤۡتِهِۦ مِنۡهَاۚ وَسَنَجۡزِي ٱلشَّٰكِرِينَ﴾.\n\nوهي من مقطع أُحد، بعد إشاعة مقتل النبيّ ﷺ (آل عمران ١٤٤). ويقول ابنُ كثير إنّ فيها تشجيعًا للخائف: فالإقدامُ والإحجام لا ينقصان من العمر ولا يزيدان فيه.\n\nثم تسأل الآيةُ: لأيّ شيءٍ تعمل، للدنيا أم للآخرة؟ وسورةُ آل عمران تقول ذلك صريحًا في موضعٍ آخر: ﴿كُلُّ نَفۡسٖ ذَآئِقَةُ ٱلۡمَوۡتِۗ﴾.",
+        plain: "It belongs to the passage on Uhud, after the rumour that the Prophet ﷺ had been killed (3:144). Ibn Kathir says it encourages the fearful: going forward or holding back neither shortens a life nor lengthens it. Then the verse asks what you are working for: this world or the Hereafter. Al Imran says it plainly elsewhere: every soul will taste death (3:185).",
+        plainAr: "وهي من مقطع أُحد، بعد إشاعة مقتل النبيّ ﷺ (آل عمران ١٤٤). ويقول ابنُ كثير إنّ فيها تشجيعًا للخائف: فالإقدامُ والإحجام لا ينقصان من العمر ولا يزيدان فيه. ثم تسأل الآيةُ: لأيّ شيءٍ تعمل، للدنيا أم للآخرة؟ وسورةُ آل عمران تقول ذلك صريحًا في موضعٍ آخر (آل عمران ١٨٥): كلُّ نفسٍ ستموت.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:144)",
+            ar: "وَمَا مُحَمَّدٌ إِلَّا رَسُولٞ قَدۡ خَلَتۡ مِن قَبۡلِهِ ٱلرُّسُلُۚ أَفَإِيْن مَّاتَ أَوۡ قُتِلَ ٱنقَلَبۡتُمۡ عَلَىٰٓ أَعۡقَٰبِكُمۡۚ وَمَن يَنقَلِبۡ عَلَىٰ عَقِبَيۡهِ فَلَن يَضُرَّ ٱللَّهَ شَيۡـٔٗاۚ وَسَيَجۡزِي ٱللَّهُ ٱلشَّٰكِرِينَ",
+            en: "Muhammad is not but a messenger. [Other] messengers have passed on before him. So if he was to die or be killed, would you turn back on your heels [to unbelief]? And he who turns back on his heels will never harm Allah at all; but Allah will reward the grateful.",
+            how: "The verse before: Muhammad is only a messenger; if he died or were killed, would you turn back?",
+            howAr: "والآيةُ التي قبلها: ﴿وَمَا مُحَمَّدٌ إِلَّا رَسُولٞ قَدۡ خَلَتۡ مِن قَبۡلِهِ ٱلرُّسُلُۚ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:185)",
+            ar: "كُلُّ نَفۡسٖ ذَآئِقَةُ ٱلۡمَوۡتِۗ وَإِنَّمَا تُوَفَّوۡنَ أُجُورَكُمۡ يَوۡمَ ٱلۡقِيَٰمَةِۖ فَمَن زُحۡزِحَ عَنِ ٱلنَّارِ وَأُدۡخِلَ ٱلۡجَنَّةَ فَقَدۡ فَازَۗ وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَآ إِلَّا مَتَٰعُ ٱلۡغُرُورِ",
+            en: "Every soul will taste death, and you will only be given your [full] compensation on the Day of Resurrection. So he who is drawn away from the Fire and admitted to Paradise has attained [his desire]. And what is the life of this world except the enjoyment of delusion.",
+            how: "Al Imran later: every soul will taste death.",
+            howAr: "وسورةُ آل عمران بعدُ: ﴿كُلُّ نَفۡسٖ ذَآئِقَةُ ٱلۡمَوۡتِۗ﴾."
+          }
+        ],
+        ref: "Surah Al Imran (3:145), with Ibn Kathir's tafsir; read with 3:144 and 3:185",
+        refAr: "سورة آل عمران، الآية ١٤٥، مع تفسير ابن كثير؛ ومع الآيتين ١٤٤ و١٨٥",
+        strength: "tafsir"
+      },
+      {
+        n: 160,
+        ar: "إِن يَنصُرۡكُمُ ٱللَّهُ فَلَا غَالِبَ لَكُمۡۖ وَإِن يَخۡذُلۡكُمۡ فَمَن ذَا ٱلَّذِي يَنصُرُكُم مِّنۢ بَعۡدِهِۦۗ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ",
+        why: "If Allah helps you, no one can overcome you; and if He forsakes you, who is there to help you after Him? So in Allah let the believers put their trust.\n\nThe verse comes right after the Prophet ﷺ was told to consult his companions and then, once decided, to rely on Allah (3:159). Victory is not in numbers or plans, but in Allah's help.\n\nAt-Taghabun ends with the same command, in the same words: in Allah let the believers put their trust (64:13).",
+        whyAr: "﴿إِن يَنصُرۡكُمُ ٱللَّهُ فَلَا غَالِبَ لَكُمۡۖ وَإِن يَخۡذُلۡكُمۡ فَمَن ذَا ٱلَّذِي يَنصُرُكُم مِّنۢ بَعۡدِهِۦۗ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ﴾.\n\nتأتي الآيةُ بعد أمر النبيّ ﷺ بمشاورة أصحابه، ثم التوكّل على الله بعد العزم (آل عمران ١٥٩). فالنصرُ ليس في العدد ولا في الخطط، بل في عون الله.\n\nوسورةُ التغابن تختم بالأمر نفسه، بالكلمات نفسها: ﴿وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ﴾.",
+        plain: "The verse comes right after the Prophet ﷺ was told to consult his companions and then, once decided, to rely on Allah (3:159). Victory is not in numbers or plans, but in Allah's help. At-Taghabun ends with the same command, in the same words: in Allah let the believers put their trust (64:13).",
+        plainAr: "تأتي الآيةُ بعد أمر النبيّ ﷺ بمشاورة أصحابه، ثم التوكّل على الله بعد العزم (آل عمران ١٥٩). فالنصرُ ليس في العدد ولا في الخطط، بل في عون الله. وسورةُ التغابن تختم بالأمر نفسه، بالكلمات نفسها (التغابن ١٣).",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:159)",
+            ar: "فَبِمَا رَحۡمَةٖ مِّنَ ٱللَّهِ لِنتَ لَهُمۡۖ وَلَوۡ كُنتَ فَظًّا غَلِيظَ ٱلۡقَلۡبِ لَٱنفَضُّواْ مِنۡ حَوۡلِكَۖ فَٱعۡفُ عَنۡهُمۡ وَٱسۡتَغۡفِرۡ لَهُمۡ وَشَاوِرۡهُمۡ فِي ٱلۡأَمۡرِۖ فَإِذَا عَزَمۡتَ فَتَوَكَّلۡ عَلَى ٱللَّهِۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُتَوَكِّلِينَ",
+            en: "So by mercy from Allah, [O Muhammad], you were lenient with them. And if you had been rude [in speech] and harsh in heart, they would have disbanded from about you. So pardon them and ask forgiveness for them and consult them in the matter. And when you have decided, then rely upon Allah. Indeed, Allah loves those who rely [upon Him].",
+            how: "The verse before: consult them in the matter, and once you have decided, rely on Allah.",
+            howAr: "والآيةُ التي قبلها: ﴿وَشَاوِرۡهُمۡ فِي ٱلۡأَمۡرِۖ فَإِذَا عَزَمۡتَ فَتَوَكَّلۡ عَلَى ٱللَّهِۚ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:13)",
+            ar: "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ",
+            en: "Allah - there is no deity except Him. And upon Allah let the believers rely.",
+            how: "The same words in At-Taghabun: in Allah let the believers put their trust.",
+            howAr: "والكلماتُ نفسُها في سورة التغابن: ﴿وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ﴾."
+          }
+        ],
+        ref: "Surah Al Imran (3:160), read with 3:159 and 64:13",
+        refAr: "سورة آل عمران، الآية ١٦٠، مع الآية ١٥٩ وسورة التغابن ١٣",
         strength: "quran"
       }
     ]
@@ -19725,6 +19983,13 @@ const TADABBUR = {
             en: "And obey Allah and obey the Messenger; but if you turn away - then upon Our Messenger is only [the duty of] clear notification.",
             how: "The verse before: obey Allah and obey the Messenger.",
             howAr: "والآيةُ التي قبلها: ﴿وَأَطِيعُواْ ٱللَّهَ وَأَطِيعُواْ ٱلرَّسُولَۚ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:160)",
+            ar: "إِن يَنصُرۡكُمُ ٱللَّهُ فَلَا غَالِبَ لَكُمۡۖ وَإِن يَخۡذُلۡكُمۡ فَمَن ذَا ٱلَّذِي يَنصُرُكُم مِّنۢ بَعۡدِهِۦۗ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ",
+            en: "If Allah should aid you, no one can overcome you; but if He should forsake you, who is there that can aid you after Him? And upon Allah let the believers rely.",
+            how: "The same words in Al Imran: if Allah helps you, no one can overcome you.",
+            howAr: "والكلماتُ نفسُها في سورة آل عمران: ﴿إِن يَنصُرۡكُمُ ٱللَّهُ فَلَا غَالِبَ لَكُمۡۖ﴾، ﴿وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ﴾."
           }
         ],
         ref: "Surah At-Taghabun (64:13), read with 65:3",

@@ -8652,6 +8652,13 @@ the home count 578 → 666, runs counted in full):**
     (the poor who does not ask). Return links added in 2:261, 3:92, 2:269,
     2:272, 2:262). Home 1234. A 2:274 → 2:262 link inside the set needed
     its return line (fix82.py).
+83. 2:265 (pointed at) and 2:266, 2:270, 2:277, 2:284, 3:14, 3:145, 3:160
+    (Monday fill 29 December 2026, night; al-Bukhari 4538 (Umar and Ibn
+    Abbas: the burnt garden is a parable for deeds lost to later sins),
+    Muslim 125 (edition 329, Abu Hurairah: 2:284 was hard on the
+    Companions; 'we hear and we obey', then 2:285-286); Ibn Kathir on
+    3:145. Return links added in 2:271, 2:276, 2:278, 2:285, 2:286,
+    18:46, 3:185, 3:159, 64:13). Home 1242.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
