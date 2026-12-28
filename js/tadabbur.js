@@ -20108,6 +20108,13 @@ const TADABBUR = {
             en: "Repel, by [means of] what is best, [their] evil. We are most knowing of what they describe.",
             how: "The same way with evil in Al-Mu'minun: repel evil with what is best.",
             howAr: "والطريقةُ نفسُها مع السيّئة في سورة المؤمنون: ﴿ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ ٱلسَّيِّئَةَۚ﴾."
+          },
+          {
+            ref: "Surah Ar-Ra'd (13:21)",
+            ar: "وَٱلَّذِينَ يَصِلُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيَخۡشَوۡنَ رَبَّهُمۡ وَيَخَافُونَ سُوٓءَ ٱلۡحِسَابِ",
+            en: "And those who join that which Allah has ordered to be joined and fear their Lord and are afraid of the evil of [their] account,",
+            how: "The verse before: those who keep joined what Allah commanded to be joined.",
+            howAr: "والآيةُ التي قبلها: ﴿وَٱلَّذِينَ يَصِلُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ﴾."
           }
         ],
         ref: "Surah Ar-Ra'd (13:22), read with 13:23 and 23:96",
@@ -20173,6 +20180,114 @@ const TADABBUR = {
         ],
         ref: "Surah Ar-Ra'd (13:24), read with 13:22-23 and 25:75",
         refAr: "سورة الرعد، الآية ٢٤، مع الآيتين ٢٢ و٢٣ وسورة الفرقان ٧٥",
+        strength: "quran"
+      },
+      {
+        n: 19,
+        ar: "۞ أَفَمَن يَعۡلَمُ أَنَّمَآ أُنزِلَ إِلَيۡكَ مِن رَّبِّكَ ٱلۡحَقُّ كَمَنۡ هُوَ أَعۡمَىٰٓۚ إِنَّمَا يَتَذَكَّرُ أُوْلُواْ ٱلۡأَلۡبَٰبِ",
+        why: "Is the one who knows that what was sent down to you from your Lord is the truth like one who is blind? Only people of understanding take heed.\n\nThe verse sets two people side by side: one who knows the revelation is true, and one who is blind to it. They are not equal, as the seeing and the blind are not.\n\nThen it names who benefits: people of understanding. The next verses describe them, starting with: those who fulfil Allah's covenant and do not break the pledge (13:20).",
+        whyAr: "﴿۞ أَفَمَن يَعۡلَمُ أَنَّمَآ أُنزِلَ إِلَيۡكَ مِن رَّبِّكَ ٱلۡحَقُّ كَمَنۡ هُوَ أَعۡمَىٰٓۚ إِنَّمَا يَتَذَكَّرُ أُوْلُواْ ٱلۡأَلۡبَٰبِ﴾.\n\nتضع الآيةُ إنسانين جنبًا إلى جنب: من يعلم أنّ الوحيَ حقّ، ومن عمي عنه. وهما لا يستويان، كما لا يستوي البصيرُ والأعمى.\n\nثم تذكر من ينتفع: أولو الألباب. والآياتُ التالية تصفهم، وأوّلُها: ﴿ٱلَّذِينَ يُوفُونَ بِعَهۡدِ ٱللَّهِ وَلَا يَنقُضُونَ ٱلۡمِيثَٰقَ﴾.",
+        plain: "The verse sets two people side by side: one who knows the revelation is true, and one who is blind to it. They are not equal, as the seeing and the blind are not. Then it names who benefits: people of understanding. The next verses describe them, starting with: those who fulfil Allah's covenant and do not break the pledge (13:20).",
+        plainAr: "تضع الآيةُ إنسانين جنبًا إلى جنب: من يعلم أنّ الوحيَ حقّ، ومن عمي عنه. وهما لا يستويان، كما لا يستوي البصيرُ والأعمى. ثم تذكر من ينتفع: أولو الألباب. والآياتُ التالية تصفهم، وأوّلُها (الرعد ٢٠): الوفاءُ بعهد الله وعدمُ نقض الميثاق.",
+        links: [
+          {
+            ref: "Surah Ar-Ra'd (13:20)",
+            ar: "ٱلَّذِينَ يُوفُونَ بِعَهۡدِ ٱللَّهِ وَلَا يَنقُضُونَ ٱلۡمِيثَٰقَ",
+            en: "Those who fulfill the covenant of Allah and do not break the contract,",
+            how: "The verse after: those who fulfil Allah's covenant and do not break the pledge.",
+            howAr: "والآيةُ التي بعدها: ﴿ٱلَّذِينَ يُوفُونَ بِعَهۡدِ ٱللَّهِ وَلَا يَنقُضُونَ ٱلۡمِيثَٰقَ﴾."
+          }
+        ],
+        ref: "Surah Ar-Ra'd (13:19), read with 13:20",
+        refAr: "سورة الرعد، الآية ١٩، مع الآية ٢٠",
+        strength: "quran"
+      },
+      {
+        n: 20,
+        ar: "ٱلَّذِينَ يُوفُونَ بِعَهۡدِ ٱللَّهِ وَلَا يَنقُضُونَ ٱلۡمِيثَٰقَ",
+        why: "Those who fulfil Allah's covenant and do not break the pledge.\n\nThe first quality of the people of understanding (13:19) is faithfulness: to the covenant with Allah, and to every pledge that follows from it.\n\nThe next verse adds the second: they keep joined what Allah commanded to be joined (13:21). And a few verses later comes their opposite: those who break Allah's covenant after its pledge (13:25).",
+        whyAr: "﴿ٱلَّذِينَ يُوفُونَ بِعَهۡدِ ٱللَّهِ وَلَا يَنقُضُونَ ٱلۡمِيثَٰقَ﴾.\n\nأوّلُ صفات أولي الألباب (الرعد ١٩) الوفاء: بالعهد مع الله، وبكلّ ميثاقٍ يتبعه.\n\nوالآيةُ التالية تضيف الثانية: ﴿وَٱلَّذِينَ يَصِلُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ﴾. وبعد آياتٍ يأتي ضدُّهم: ﴿وَٱلَّذِينَ يَنقُضُونَ عَهۡدَ ٱللَّهِ مِنۢ بَعۡدِ مِيثَٰقِهِۦ﴾.",
+        plain: "The first quality of the people of understanding (13:19) is faithfulness: to the covenant with Allah, and to every pledge that follows from it. The next verse adds the second: they keep joined what Allah commanded to be joined (13:21). And a few verses later comes their opposite: those who break Allah's covenant after its pledge (13:25).",
+        plainAr: "أوّلُ صفات أولي الألباب (الرعد ١٩) الوفاء: بالعهد مع الله، وبكلّ ميثاقٍ يتبعه. والآيةُ التالية تضيف الثانية (الرعد ٢١): أن يصلوا ما أوجب اللهُ وصلَه. وبعد آياتٍ يأتي ضدُّهم (الرعد ٢٥): من يخونون العهدَ مع الله بعد توثيقه.",
+        links: [
+          {
+            ref: "Surah Ar-Ra'd (13:19)",
+            ar: "۞ أَفَمَن يَعۡلَمُ أَنَّمَآ أُنزِلَ إِلَيۡكَ مِن رَّبِّكَ ٱلۡحَقُّ كَمَنۡ هُوَ أَعۡمَىٰٓۚ إِنَّمَا يَتَذَكَّرُ أُوْلُواْ ٱلۡأَلۡبَٰبِ",
+            en: "Then is he who knows that what has been revealed to you from your Lord is the truth like one who is blind? They will only be reminded who are people of understanding -",
+            how: "The verse before: only people of understanding take heed.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّمَا يَتَذَكَّرُ أُوْلُواْ ٱلۡأَلۡبَٰبِ﴾."
+          },
+          {
+            ref: "Surah Ar-Ra'd (13:21)",
+            ar: "وَٱلَّذِينَ يَصِلُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيَخۡشَوۡنَ رَبَّهُمۡ وَيَخَافُونَ سُوٓءَ ٱلۡحِسَابِ",
+            en: "And those who join that which Allah has ordered to be joined and fear their Lord and are afraid of the evil of [their] account,",
+            how: "The verse after: those who keep joined what Allah commanded to be joined.",
+            howAr: "والآيةُ التي بعدها: ﴿وَٱلَّذِينَ يَصِلُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ﴾."
+          }
+        ],
+        ref: "Surah Ar-Ra'd (13:20), read with 13:19, 13:21 and 13:25",
+        refAr: "سورة الرعد، الآية ٢٠، مع الآيات ١٩ و٢١ و٢٥",
+        strength: "quran"
+      },
+      {
+        n: 21,
+        ar: "وَٱلَّذِينَ يَصِلُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيَخۡشَوۡنَ رَبَّهُمۡ وَيَخَافُونَ سُوٓءَ ٱلۡحِسَابِ",
+        why: "And those who keep joined what Allah commanded to be joined, fear their Lord, and dread a terrible reckoning.\n\nIbn Kathir explains it as the ties of kinship and dealing well with relatives, the poor and the needy. Abu Hurairah narrates that the Prophet ﷺ said: the womb is a branch from the Most Merciful, and Allah said, whoever keeps you joined, I keep him joined, and whoever cuts you off, I cut him off (al-Bukhari 5988).\n\nFour verses later their opposite cuts what Allah commanded to be joined (13:25).",
+        whyAr: "﴿وَٱلَّذِينَ يَصِلُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيَخۡشَوۡنَ رَبَّهُمۡ وَيَخَافُونَ سُوٓءَ ٱلۡحِسَابِ﴾.\n\nيفسّره ابنُ كثير بصلة الأرحام والإحسان إلى الأقارب والفقراء والمحتاجين. وروى أبو هريرة أنّ النبيَّ ﷺ قال إنّ الرحم شُجنةٌ من الرحمن، فقال الله: من وصلكِ وصلتُه، ومن قطعكِ قطعتُه (البخاري ٥٩٨٨).\n\nوبعد أربع آياتٍ يقطع ضدُّهم ما أوجب اللهُ وصلَه (الرعد ٢٥).",
+        plain: "Ibn Kathir explains it as the ties of kinship and dealing well with relatives, the poor and the needy. Abu Hurairah narrates that the Prophet ﷺ said: the womb is a branch from the Most Merciful, and Allah said, whoever keeps you joined, I keep him joined, and whoever cuts you off, I cut him off (al-Bukhari 5988). Four verses later their opposite cuts what Allah commanded to be joined (13:25).",
+        plainAr: "يفسّره ابنُ كثير بصلة الأرحام والإحسان إلى الأقارب والفقراء والمحتاجين. وروى أبو هريرة أنّ النبيَّ ﷺ قال إنّ الرحم شُجنةٌ من الرحمن، فقال الله: من وصلكِ وصلتُه، ومن قطعكِ قطعتُه (البخاري ٥٩٨٨). وبعد أربع آياتٍ يقطع ضدُّهم ما أوجب اللهُ وصلَه (الرعد ٢٥).",
+        links: [
+          {
+            ref: "Surah Ar-Ra'd (13:20)",
+            ar: "ٱلَّذِينَ يُوفُونَ بِعَهۡدِ ٱللَّهِ وَلَا يَنقُضُونَ ٱلۡمِيثَٰقَ",
+            en: "Those who fulfill the covenant of Allah and do not break the contract,",
+            how: "The verse before: those who fulfil Allah's covenant and do not break the pledge.",
+            howAr: "والآيةُ التي قبلها: ﴿ٱلَّذِينَ يُوفُونَ بِعَهۡدِ ٱللَّهِ وَلَا يَنقُضُونَ ٱلۡمِيثَٰقَ﴾."
+          },
+          {
+            ref: "Surah Ar-Ra'd (13:22)",
+            ar: "وَٱلَّذِينَ صَبَرُواْ ٱبۡتِغَآءَ وَجۡهِ رَبِّهِمۡ وَأَقَامُواْ ٱلصَّلَوٰةَ وَأَنفَقُواْ مِمَّا رَزَقۡنَٰهُمۡ سِرّٗا وَعَلَانِيَةٗ وَيَدۡرَءُونَ بِٱلۡحَسَنَةِ ٱلسَّيِّئَةَ أُوْلَٰٓئِكَ لَهُمۡ عُقۡبَى ٱلدَّارِ",
+            en: "And those who are patient, seeking the countenance of their Lord, and establish prayer and spend from what We have provided for them secretly and publicly and prevent evil with good - those will have the good consequence of [this] home -",
+            how: "The verse after: those who are patient, seeking their Lord's face.",
+            howAr: "والآيةُ التي بعدها: ﴿وَٱلَّذِينَ صَبَرُواْ ٱبۡتِغَآءَ وَجۡهِ رَبِّهِمۡ﴾."
+          },
+          {
+            ref: "Surah Ar-Ra'd (13:25)",
+            ar: "وَٱلَّذِينَ يَنقُضُونَ عَهۡدَ ٱللَّهِ مِنۢ بَعۡدِ مِيثَٰقِهِۦ وَيَقۡطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفۡسِدُونَ فِي ٱلۡأَرۡضِ أُوْلَٰٓئِكَ لَهُمُ ٱللَّعۡنَةُ وَلَهُمۡ سُوٓءُ ٱلدَّارِ",
+            en: "But those who break the covenant of Allah after contracting it and sever that which Allah has ordered to be joined and spread corruption on earth - for them is the curse, and they will have the worst home.",
+            how: "The opposite: those who cut what Allah commanded to be joined.",
+            howAr: "والضدّ: ﴿وَيَقۡطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ﴾."
+          }
+        ],
+        ref: "Surah Ar-Ra'd (13:21), with Ibn Kathir's tafsir; read with 13:20, 13:22 and 13:25; Sahih al-Bukhari 5988 (Abu Hurairah)",
+        refAr: "سورة الرعد، الآية ٢١، مع تفسير ابن كثير؛ ومع الآيات ٢٠ و٢٢ و٢٥؛ صحيح البخاري ٥٩٨٨ عن أبي هريرة",
+        strength: "hadith"
+      },
+      {
+        n: 25,
+        ar: "وَٱلَّذِينَ يَنقُضُونَ عَهۡدَ ٱللَّهِ مِنۢ بَعۡدِ مِيثَٰقِهِۦ وَيَقۡطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفۡسِدُونَ فِي ٱلۡأَرۡضِ أُوْلَٰٓئِكَ لَهُمُ ٱللَّعۡنَةُ وَلَهُمۡ سُوٓءُ ٱلدَّارِ",
+        why: "And those who break Allah's covenant after its pledge, cut what Allah commanded to be joined, and spread corruption in the land — theirs is the curse, and theirs is the evil home.\n\nThe verse mirrors the people of understanding point by point: they fulfilled the covenant (13:20), these break it; they kept joined what Allah commanded (13:21), these cut it. The reward mirrors too: the final home for the first (13:22), the evil home for these.\n\nAl-Baqarah describes the same three acts in nearly the same words, and calls those who do them the losers (2:27).",
+        whyAr: "﴿وَٱلَّذِينَ يَنقُضُونَ عَهۡدَ ٱللَّهِ مِنۢ بَعۡدِ مِيثَٰقِهِۦ وَيَقۡطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفۡسِدُونَ فِي ٱلۡأَرۡضِ أُوْلَٰٓئِكَ لَهُمُ ٱللَّعۡنَةُ وَلَهُمۡ سُوٓءُ ٱلدَّارِ﴾.\n\nتقابل الآيةُ أولي الألباب صفةً بصفة: أولئك وفّوا بالعهد (الرعد ٢٠)، وهؤلاء نقضوه. وأولئك وصلوا ما أوجب اللهُ وصلَه (الرعد ٢١)، وهؤلاء قطعوه. والجزاءُ متقابلٌ أيضًا: عاقبةُ الدار لأولئك (الرعد ٢٢)، وسوءُ الدار لهؤلاء.\n\nوسورةُ البقرة تذكر الأفعالَ الثلاثة بكلماتٍ قريبة، وتسمّي فاعليها الخاسرين: ﴿أُوْلَٰٓئِكَ هُمُ ٱلۡخَٰسِرُونَ﴾.",
+        plain: "The verse mirrors the people of understanding point by point: they fulfilled the covenant (13:20), these break it; they kept joined what Allah commanded (13:21), these cut it. The reward mirrors too: the final home for the first (13:22), the evil home for these. Al-Baqarah describes the same three acts in nearly the same words, and calls those who do them the losers (2:27).",
+        plainAr: "تقابل الآيةُ أولي الألباب صفةً بصفة: أولئك وفّوا بالعهد (الرعد ٢٠)، وهؤلاء نقضوه. وأولئك وصلوا ما أوجب اللهُ وصلَه (الرعد ٢١)، وهؤلاء قطعوه. والجزاءُ متقابلٌ أيضًا: عاقبةُ الدار لأولئك (الرعد ٢٢)، وسوءُ الدار لهؤلاء. وسورةُ البقرة تذكر الأفعالَ الثلاثة بكلماتٍ قريبة، وتسمّي فاعليها الخاسرين (البقرة ٢٧).",
+        links: [
+          {
+            ref: "Surah Ar-Ra'd (13:21)",
+            ar: "وَٱلَّذِينَ يَصِلُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيَخۡشَوۡنَ رَبَّهُمۡ وَيَخَافُونَ سُوٓءَ ٱلۡحِسَابِ",
+            en: "And those who join that which Allah has ordered to be joined and fear their Lord and are afraid of the evil of [their] account,",
+            how: "The opposite: those who keep joined what Allah commanded to be joined.",
+            howAr: "والضدّ: ﴿وَٱلَّذِينَ يَصِلُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:27)",
+            ar: "ٱلَّذِينَ يَنقُضُونَ عَهۡدَ ٱللَّهِ مِنۢ بَعۡدِ مِيثَٰقِهِۦ وَيَقۡطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفۡسِدُونَ فِي ٱلۡأَرۡضِۚ أُوْلَٰٓئِكَ هُمُ ٱلۡخَٰسِرُونَ",
+            en: "Who break the covenant of Allah after contracting it and sever that which Allah has ordered to be joined and cause corruption on earth. It is those who are the losers.",
+            how: "The same three acts in Al-Baqarah: those are the losers.",
+            howAr: "والأفعالُ الثلاثة في سورة البقرة: ﴿ٱلَّذِينَ يَنقُضُونَ عَهۡدَ ٱللَّهِ مِنۢ بَعۡدِ مِيثَٰقِهِۦ﴾، ﴿أُوْلَٰٓئِكَ هُمُ ٱلۡخَٰسِرُونَ﴾."
+          }
+        ],
+        ref: "Surah Ar-Ra'd (13:25), read with 13:20-22 and 2:27",
+        refAr: "سورة الرعد، الآية ٢٥، مع الآيات ٢٠ إلى ٢٢ وسورة البقرة ٢٧",
         strength: "quran"
       }
     ]
@@ -27465,6 +27580,13 @@ const TADABBUR = {
             en: "Vision perceives Him not, but He perceives [all] vision; and He is the Subtle, the Acquainted.",
             how: "Al-An'am adds the limit: eyes do not reach Him — He will be seen, but never encompassed.",
             howAr: "والأنعامُ تذكر الحدّ: ﴿لَّا تُدۡرِكُهُ ٱلۡأَبۡصَٰرُ وَهُوَ يُدۡرِكُ ٱلۡأَبۡصَٰرَۖ﴾."
+          },
+          {
+            ref: "Surah Al-Mutaffifin (83:15)",
+            ar: "كـَلَّآ إِنَّهُمۡ عَن رَّبِّهِمۡ يَوۡمَئِذٖ لَّمَحۡجُوبُونَ",
+            en: "No! Indeed, from their Lord, that Day, they will be partitioned.",
+            how: "The other side, in Al-Mutaffifin: on that Day they will be veiled from their Lord.",
+            howAr: "والجانبُ الآخر في سورة المطفّفين: ﴿كـَلَّآ إِنَّهُمۡ عَن رَّبِّهِمۡ يَوۡمَئِذٖ لَّمَحۡجُوبُونَ﴾."
           }
         ],
         ref: "Surah Al-Qiyamah (75:22-23) · “You will see your Lord”: Sahih al-Bukhari 554 and Sahih Muslim — Jarir ibn Abdullah",
@@ -28482,6 +28604,13 @@ const TADABBUR = {
             en: "[Some] faces, that Day, will be radiant",
             how: "Al-Mutaffifin gives the veil and what built it; Al-Qiyamah gives what the veil is keeping them from.",
             howAr: "المطفّفون تذكر الحجابَ وما بناه، والقيامةُ تذكر ما حُجبوا عنه."
+          },
+          {
+            ref: "Surah Al-Mutaffifin (83:15)",
+            ar: "كـَلَّآ إِنَّهُمۡ عَن رَّبِّهِمۡ يَوۡمَئِذٖ لَّمَحۡجُوبُونَ",
+            en: "No! Indeed, from their Lord, that Day, they will be partitioned.",
+            how: "The verse after: on that Day they will be veiled from their Lord.",
+            howAr: "والآيةُ التي بعدها: ﴿كـَلَّآ إِنَّهُمۡ عَن رَّبِّهِمۡ يَوۡمَئِذٖ لَّمَحۡجُوبُونَ﴾."
           }
         ],
         ref: "Surah Al-Mutaffifin (83:14) · The black spot: at-Tirmidhi 3334 — outside the two Sahihs, authenticated by al-Albani",
@@ -28545,6 +28674,107 @@ const TADABBUR = {
           }
         ],
         ref: "Surah Al-Mutaffifin (83:4-6)",
+        strength: "quran"
+      },
+      {
+        n: 15,
+        ar: "كـَلَّآ إِنَّهُمۡ عَن رَّبِّهِمۡ يَوۡمَئِذٖ لَّمَحۡجُوبُونَ",
+        why: "No! On that Day they will be veiled from their Lord.\n\nThe verse before named the cause: what they earned covered their hearts like rust (83:14).\n\nIbn Kathir reports ash-Shafi'i saying that this verse is a proof that the believers will see Him on that Day — for if the disbelievers are veiled, others are not. Al-Qiyamah says it plainly: faces that Day radiant, looking at their Lord (75:22-23).",
+        whyAr: "﴿كـَلَّآ إِنَّهُمۡ عَن رَّبِّهِمۡ يَوۡمَئِذٖ لَّمَحۡجُوبُونَ﴾.\n\nذكرت الآيةُ قبلها السبب: ما كسبوه غطّى قلوبَهم كالصدأ (المطففين ١٤).\n\nوينقل ابنُ كثير عن الشافعيّ أنّ في هذه الآية دليلًا على أنّ المؤمنين يرونه في ذلك اليوم، فإذا حُجب الكافرون فغيرُهم لا يُحجب. وسورةُ القيامة تقول ذلك صريحًا: ﴿وُجُوهٞ يَوۡمَئِذٖ نَّاضِرَةٌ﴾، ﴿إِلَىٰ رَبِّهَا نَاظِرَةٞ﴾.",
+        plain: "The verse before named the cause: what they earned covered their hearts like rust (83:14). Ibn Kathir reports ash-Shafi'i saying that this verse is a proof that the believers will see Him on that Day — for if the disbelievers are veiled, others are not. Al-Qiyamah says it plainly: faces that Day radiant, looking at their Lord (75:22-23).",
+        plainAr: "ذكرت الآيةُ قبلها السبب: ما كسبوه غطّى قلوبَهم كالصدأ (المطففين ١٤). وينقل ابنُ كثير عن الشافعيّ أنّ في هذه الآية دليلًا على أنّ المؤمنين يرونه في ذلك اليوم، فإذا حُجب الكافرون فغيرُهم لا يُحجب. وسورةُ القيامة تقول ذلك صريحًا (القيامة ٢٢-٢٣): وجوهٌ مشرقةٌ تنظر إلى ربّها.",
+        links: [
+          {
+            ref: "Surah Al-Mutaffifin (83:14)",
+            ar: "كـَلَّاۖ بَلۡۜ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُواْ يَكۡسِبُونَ",
+            en: "No! Rather, the stain has covered their hearts of that which they were earning.",
+            how: "The verse before: what they earned has covered their hearts like rust.",
+            howAr: "والآيةُ التي قبلها: ﴿كـَلَّاۖ بَلۡۜ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُواْ يَكۡسِبُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Qiyamah (75:22)",
+            ar: "وُجُوهٞ يَوۡمَئِذٖ نَّاضِرَةٌ",
+            en: "[Some] faces, that Day, will be radiant,",
+            how: "The other side, in Al-Qiyamah: faces that Day radiant, looking at their Lord.",
+            howAr: "والجانبُ الآخر في سورة القيامة: ﴿وُجُوهٞ يَوۡمَئِذٖ نَّاضِرَةٌ﴾، ﴿إِلَىٰ رَبِّهَا نَاظِرَةٞ﴾."
+          }
+        ],
+        ref: "Surah Al-Mutaffifin (83:15), with Ibn Kathir's tafsir (from ash-Shafi'i); read with 83:14 and 75:22-23",
+        refAr: "سورة المطففين، الآية ١٥، مع تفسير ابن كثير عن الشافعيّ؛ ومع الآية ١٤ وسورة القيامة ٢٢ و٢٣",
+        strength: "tafsir"
+      },
+      {
+        n: 29,
+        ar: "إِنَّ ٱلَّذِينَ أَجۡرَمُواْ كَانُواْ مِنَ ٱلَّذِينَ ءَامَنُواْ يَضۡحَكُونَ",
+        why: "Those who committed crimes used to laugh at those who believed.\n\nThe closing passage of the surah describes how the believers were treated in Makkah: laughed at (83:29), winked at as they passed (83:30), called misguided (83:32).\n\nThen the scene turns: today it is those who believed who laugh at the disbelievers (83:34). Al-Mu'minun tells the same story: you took them as a joke and laughed at them (23:110).",
+        whyAr: "﴿إِنَّ ٱلَّذِينَ أَجۡرَمُواْ كَانُواْ مِنَ ٱلَّذِينَ ءَامَنُواْ يَضۡحَكُونَ﴾.\n\nيصف المقطعُ الأخير من السورة كيف عُومل المؤمنون في مكّة: ضُحك منهم (٢٩)، وتغامزوا عليهم حين مرّوا بهم (٣٠)، ونُسبوا إلى الضلال (٣٢).\n\nثم ينقلب المشهد: ﴿فَٱلۡيَوۡمَ ٱلَّذِينَ ءَامَنُواْ مِنَ ٱلۡكُفَّارِ يَضۡحَكُونَ﴾. وسورةُ المؤمنون تحكي القصّةَ نفسها: ﴿فَٱتَّخَذۡتُمُوهُمۡ سِخۡرِيًّا﴾، ﴿وَكُنتُم مِّنۡهُمۡ تَضۡحَكُونَ﴾.",
+        plain: "The closing passage of the surah describes how the believers were treated in Makkah: laughed at (83:29), winked at as they passed (83:30), called misguided (83:32). Then the scene turns: today it is those who believed who laugh at the disbelievers (83:34). Al-Mu'minun tells the same story: you took them as a joke and laughed at them (23:110).",
+        plainAr: "يصف المقطعُ الأخير من السورة كيف عُومل المؤمنون في مكّة: ضُحك منهم (المطففين ٢٩)، وتغامزوا عليهم حين مرّوا بهم (المطففين ٣٠)، ونُسبوا إلى الضلال (المطففين ٣٢). ثم ينقلب المشهد (المطففين ٣٤): اليوم يضحك المؤمنون من الكفّار. وسورةُ المؤمنون تحكي القصّةَ نفسها (المؤمنون ١١٠): سخروا منهم وضحكوا.",
+        links: [
+          {
+            ref: "Surah Al-Mu'minun (23:110)",
+            ar: "فَٱتَّخَذۡتُمُوهُمۡ سِخۡرِيًّا حَتَّىٰٓ أَنسَوۡكُمۡ ذِكۡرِي وَكُنتُم مِّنۡهُمۡ تَضۡحَكُونَ",
+            en: "But you took them in mockery to the point that they made you forget My remembrance, and you used to laugh at them.",
+            how: "The same story in Al-Mu'minun: you took them as a joke, and you used to laugh at them.",
+            howAr: "والقصّةُ نفسُها في سورة المؤمنون: ﴿فَٱتَّخَذۡتُمُوهُمۡ سِخۡرِيًّا حَتَّىٰٓ أَنسَوۡكُمۡ ذِكۡرِي وَكُنتُم مِّنۡهُمۡ تَضۡحَكُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mutaffifin (83:30)",
+            ar: "وَإِذَا مَرُّواْ بِهِمۡ يَتَغَامَزُونَ",
+            en: "And when they passed by them, they would exchange derisive glances.",
+            how: "The verse after: when they passed by them, they winked at one another.",
+            howAr: "والآيةُ التي بعدها: ﴿وَإِذَا مَرُّواْ بِهِمۡ يَتَغَامَزُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Mutaffifin (83:34)",
+            ar: "فَٱلۡيَوۡمَ ٱلَّذِينَ ءَامَنُواْ مِنَ ٱلۡكُفَّارِ يَضۡحَكُونَ",
+            en: "So Today those who believed are laughing at the disbelievers,",
+            how: "The turn: today those who believed laugh at the disbelievers.",
+            howAr: "والانقلاب: ﴿فَٱلۡيَوۡمَ ٱلَّذِينَ ءَامَنُواْ مِنَ ٱلۡكُفَّارِ يَضۡحَكُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Mutaffifin (83:29), read with 83:30-34 and 23:110",
+        refAr: "سورة المطففين، الآية ٢٩، مع الآيات ٣٠ إلى ٣٤ وسورة المؤمنون ١١٠",
+        strength: "quran"
+      },
+      {
+        n: 30,
+        ar: "وَإِذَا مَرُّواْ بِهِمۡ يَتَغَامَزُونَ",
+        why: "And when they passed by them, they winked at one another.\n\nMockery here does not need words: a glance between friends is enough. The verse records even that wink.\n\nThe verse before: they used to laugh at those who believed (83:29).",
+        whyAr: "﴿وَإِذَا مَرُّواْ بِهِمۡ يَتَغَامَزُونَ﴾.\n\nالسخريةُ هنا لا تحتاج إلى كلام: نظرةٌ بين الأصحاب تكفي. والآيةُ تسجّل حتى هذه الغمزة.\n\nوالآيةُ التي قبلها: ﴿إِنَّ ٱلَّذِينَ أَجۡرَمُواْ كَانُواْ مِنَ ٱلَّذِينَ ءَامَنُواْ يَضۡحَكُونَ﴾.",
+        plain: "Mockery here does not need words: a glance between friends is enough. The verse records even that wink. The verse before: they used to laugh at those who believed (83:29).",
+        plainAr: "السخريةُ هنا لا تحتاج إلى كلام: نظرةٌ بين الأصحاب تكفي. والآيةُ تسجّل حتى هذه الغمزة. والآيةُ التي قبلها (المطففين ٢٩): كان المجرمون يضحكون من المؤمنين.",
+        links: [
+          {
+            ref: "Surah Al-Mutaffifin (83:29)",
+            ar: "إِنَّ ٱلَّذِينَ أَجۡرَمُواْ كَانُواْ مِنَ ٱلَّذِينَ ءَامَنُواْ يَضۡحَكُونَ",
+            en: "Indeed, those who committed crimes used to laugh at those who believed.",
+            how: "The verse before: those who committed crimes used to laugh at those who believed.",
+            howAr: "والآيةُ التي قبلها: ﴿إِنَّ ٱلَّذِينَ أَجۡرَمُواْ كَانُواْ مِنَ ٱلَّذِينَ ءَامَنُواْ يَضۡحَكُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Mutaffifin (83:30), read with 83:29",
+        refAr: "سورة المطففين، الآية ٣٠، مع الآية ٢٩",
+        strength: "quran"
+      },
+      {
+        n: 34,
+        ar: "فَٱلۡيَوۡمَ ٱلَّذِينَ ءَامَنُواْ مِنَ ٱلۡكُفَّارِ يَضۡحَكُونَ",
+        why: "So today those who believed are laughing at the disbelievers.\n\nThe same word as in 83:29, with the roles reversed. Those who laughed in this world are laughed at on the Day.\n\nThe next verse shows them: on couches, looking on (83:35).",
+        whyAr: "﴿فَٱلۡيَوۡمَ ٱلَّذِينَ ءَامَنُواْ مِنَ ٱلۡكُفَّارِ يَضۡحَكُونَ﴾.\n\nالكلمةُ نفسها التي في الآية ٢٩، والأدوارُ مقلوبة. فمن ضحكوا في الدنيا يُضحك منهم يومَ القيامة.\n\nوالآيةُ التالية تصوّرهم: ﴿عَلَى ٱلۡأَرَآئِكِ يَنظُرُونَ﴾.",
+        plain: "The same word as in 83:29, with the roles reversed. Those who laughed in this world are laughed at on the Day. The next verse shows them: on couches, looking on (83:35).",
+        plainAr: "الكلمةُ نفسها التي في الآية ٢٩، والأدوارُ مقلوبة. فمن ضحكوا في الدنيا يُضحك منهم يومَ القيامة. والآيةُ التالية تصوّرهم (المطففين ٣٥): على السُّرُر يتفرّجون.",
+        links: [
+          {
+            ref: "Surah Al-Mutaffifin (83:29)",
+            ar: "إِنَّ ٱلَّذِينَ أَجۡرَمُواْ كَانُواْ مِنَ ٱلَّذِينَ ءَامَنُواْ يَضۡحَكُونَ",
+            en: "Indeed, those who committed crimes used to laugh at those who believed.",
+            how: "How it began: those who committed crimes used to laugh at those who believed.",
+            howAr: "وكيف بدأ: ﴿إِنَّ ٱلَّذِينَ أَجۡرَمُواْ كَانُواْ مِنَ ٱلَّذِينَ ءَامَنُواْ يَضۡحَكُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Mutaffifin (83:34), read with 83:29 and 83:35",
+        refAr: "سورة المطففين، الآية ٣٤، مع الآيتين ٢٩ و٣٥",
         strength: "quran"
       }
     ]

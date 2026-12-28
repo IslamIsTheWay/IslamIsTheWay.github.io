@@ -8602,6 +8602,13 @@ the home count 578 → 666, runs counted in full):**
 73. 13:24, 23:98, 23:109 (pointed at) and 23:110, 23:111, 23:117, 13:22,
     13:23 (Monday fill 28 December 2026, night; Quran only. Return links
     added in 114:4, 25:75, 23:118, 23:1, 23:96, 52:21). Home 1162.
+74. 83:29 (pointed at) and 83:15, 83:30, 83:34, 13:19, 13:20, 13:21,
+    13:25 (Monday fill 28 December 2026, night; al-Bukhari 5988 (Abu
+    Hurairah: the womb is a branch from the Most Merciful); Ibn Kathir
+    from ash-Shafi'i on 83:15 (the veiling proves the believers' seeing),
+    and on 13:21 (kinship ties). Return links added in 83:14, 75:22,
+    13:22). Home 1170. paritycheck flagged one plainAr as 'ARABIC LONG
+    1.02' — shortened the Arabic, in js/tadabbur.js and the set file.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
