@@ -131,6 +131,39 @@ compares every verse with QuranEnc. If QuranEnc updated the text, rebuild (no
 arguments) and change the version in the tool AND `IITW_MUY_VERSION` in
 js/quran.js. Test: functest `quran_muyassar_under_every_verse`.
 
+SOME VERSES ARE EXPLAINED TOGETHER: QuranEnc repeats a group's meaning on
+every verse of the group (608 groups, 1,781 verses; at-Takwir 1-14 is one
+paragraph). The data stays as published; the DISPLAY shows it once, after the
+group's last verse, tagged "الآيات ١–١٤" (`iitwMuyGroup` in js/quran.js, and
+the same rule in the reference card in js/nav.js). Never print it per verse.
+
+## TAP A REFERENCE, READ IT HERE — AND «محفوظاتي» (js/nav.js, 28 Dec 2026)
+
+The owner's programme: a reference opens its text where the reader is, and
+the card MUST show the source. js/nav.js (REFERENCE PREVIEW) marks the
+reference lines (`SEL`: .refs, .tad-ref, .lq-ref, .pl-ref …) that hold a
+verse ("2:255", any digits, checked against the surah's length) or a NUMBERED
+hadith in al-Bukhari, Muslim, Abu Dawud, at-Tirmidhi, an-Nasa'i, Ibn Majah.
+- Verse: the site's KFGQPC text + Saheeh International (English page) or the
+  Muyassar (Arabic page), each with its source line and a link to the reader.
+- Hadith: fetched by the printed number from the same hadith-api edition
+  hadith.html and verify.js read. Al-Bukhari's and the Sunan's numbers are
+  the edition's own. SAHIH MUSLIM'S PRINTED (Abd al-Baqi) NUMBER IS NOT THE
+  EDITION'S: it goes through js/hadith-numbers.js
+  (`tools/build-hadith-numbers.py`; `--check` compares with the API), and
+  every narration under the number is shown, the first open. No grades are
+  shown in the card: the site's own reference line states them.
+- Change a reference-line class or the reading rules → run
+  `python -X utf8 tools/refcheck.py http://localhost:8791`: it reads every
+  line twice (the page's JS and a Python twin) and fetches every hadith
+  number the site cites. Tests: functest `references_open_where_you_are`.
+
+«محفوظاتي» (same file): ☆ beside every verse in the reader, beside every
+`.share-verse` button, and in the verse card; "★ My saved verses" in the More
+menu on every page opens the list; a shared link `#saved=2-255,94-5` carries
+verse numbers only. localStorage `iitw-saved`; text is always cut from the
+Mushaf files, never stored. Test: functest `saved_verses_from_any_page`.
+
 ## ADDING EXPLAINED VERSES (js/tadabbur.js) — HANDOFF PART 50
 
 When the owner says "continue" for the Quran page he means **new explained

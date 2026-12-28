@@ -241,6 +241,14 @@ def quran_muyassar_under_every_verse(ctx):
     pg.evaluate("localStorage.setItem('iitw-lang', 'ar'); iitwApply('ar')")
     pg.wait_for_function("document.querySelectorAll('#modalBody .muyassar').length === 110", timeout=20000)
     check(pg.evaluate("!!document.querySelector('#modalBody .muy-source')"), "switching to Arabic filled the verses but not the source note")
+    # a meaning the Muyassar gives a group of verses: once, after the group
+    pg.evaluate("closeModal(); openSurah(SURAHS[80])")
+    pg.wait_for_function("document.querySelectorAll('#modalBody .muyassar').length === 29", timeout=20000)
+    v14 = pg.evaluate("document.querySelector('#ayah-14 .muyassar').innerText")
+    check(v14.startswith("الميسّر · الآيات ١–١٤"), "at-Takwir 1-14's meaning is not after verse 14, labelled: " + v14[:50])
+    check("بعد الآية ١٤" in pg.evaluate("document.querySelector('#ayah-1 .muyassar').innerText"), "verse 1 does not say where its meaning is")
+    check(visible_count(pg, "#ayah-5 .muyassar") == 0, "a verse inside the group repeats the meaning")
+    check(visible_count(pg, "#modalBody .translation-text") == 0, "the English line shows under a verse inside a group on the Arabic page")
     check(not pg._errors, "page errors: " + "; ".join(pg._errors[:2]))
     return pg
 
@@ -1942,6 +1950,100 @@ def quran_repeat_each_verse(ctx):
     for want in ("×5", "×10", "Repeat: off"):
         pg.click("#rqRepeatBtn")
         check(want in pg.inner_text("#rqRepeatBtn"), "the repeat button did not cycle to " + want)
+    return pg
+
+
+@scenario
+def references_open_where_you_are(ctx):
+    """Tap a reference, read it where you are (js/nav.js, REFERENCE PREVIEW,
+    28 Dec 2026). A verse opens in the Mushaf text with its surah and verse
+    and, on the Arabic page, the Muyassar - a group's meaning once, labelled
+    with its verses; a hadith opens by the number printed (Sahih Muslim
+    through js/hadith-numbers.js) with its book and number. A stand-in
+    answers for the hadith edition, so the test sees exactly which numbers
+    were asked for."""
+    asked = []
+    def edition(route):
+        url = route.request.url
+        asked.append(url)
+        part = url.split("/editions/")[1].replace(".min.json", "")
+        ed, n = part.split("/")
+        route.fulfill(status=200, content_type="application/json",
+                      body=json.dumps({"hadiths": [{"hadithnumber": int(n), "text": "TEXT %s %s" % (ed, n)}]}))
+    ctx.route("**/hadith-api@1/editions/**", edition)
+    pg = open_page(ctx, "life/character.html", lang="ar")
+    pg.wait_for_selector(".lq-ref.rp-on", timeout=10000)
+    check(pg.evaluate("iitwRefParse('Sahih Muslim, Book of Prayer').length") == 0, "a reference with no number became tappable")
+    pg.evaluate("[...document.querySelectorAll('.lq-ref.rp-on')].find(e => /68:4/.test(e.textContent)).click()")
+    pg.wait_for_selector(".ref-peek .rp-ayah", timeout=10000)
+    card = pg.inner_text(".ref-peek")
+    check("سورة القلم" in card and "الآية ٤" in card, "the verse card does not name its surah and verse: " + card[:80])
+    check(pg.evaluate("document.querySelector('.ref-peek .q-hafs').textContent === '\ufd3f' + QURAN_TEXT['68'].a[3] + '\ufd3e'"),
+          "the verse card's text is not the Mushaf text of 68:4")
+    check("معنى الآيات ١–٤ معًا" in card, "the Muyassar of 68:1-4 is not labelled as one meaning for the four verses")
+    check("التفسير الميسّر" in card, "the verse card does not name the Muyassar")
+    pg.keyboard.press("Escape")
+    check(pg.evaluate("!document.querySelector('.ref-peek')"), "Escape did not close the card")
+    pg.evaluate("localStorage.setItem('iitw-lang','en'); iitwApply('en')")
+    pg.evaluate("[...document.querySelectorAll('.tad-ref.rp-on')].find(e => /3559/.test(e.textContent)).click()")
+    pg.wait_for_function("document.querySelectorAll('.ref-peek .rp-hadith').length >= 2", timeout=10000)
+    first = pg.evaluate("IITW_MUSLIM_NUM['2321'][0]")
+    card = pg.inner_text(".ref-peek")
+    check("Sahih al-Bukhari · hadith 3559" in card and "TEXT eng-bukhari 3559" in card,
+          "al-Bukhari 3559 was not shown by its own number: " + card[:120])
+    check("Sahih Muslim · hadith 2321" in card and ("TEXT eng-muslim %d" % first) in card,
+          "Sahih Muslim 2321 was not shown through the printed-number table")
+    check(not any("eng-muslim/2321." in u for u in asked), "Sahih Muslim's printed number was asked for as a running number")
+    check(not any("/ara-" in u for u in asked), "the English page asked for the Arabic text")
+    pg.mouse.click(5, 300)
+    check(pg.evaluate("!document.querySelector('.ref-peek')"), "a tap outside did not close the card")
+    pg.set_viewport_size({"width": 375, "height": 800})
+    pg.evaluate("document.querySelector('.lq-ref.rp-on').click()")
+    pg.wait_for_selector(".ref-peek.rp-sheet", timeout=5000)
+    check(not pg._errors, "page errors: " + "; ".join(pg._errors[:2]))
+    ctx.unroute("**/hadith-api@1/editions/**")
+    return pg
+
+
+@scenario
+def saved_verses_from_any_page(ctx):
+    """«محفوظاتي» (js/nav.js, 28 Dec 2026): ☆ beside every verse in the
+    reader and beside a verse page's share button saves it; the More menu on
+    any page opens the list, in the Mushaf text with each verse's surah and
+    number; removing works; a shared link (#saved=…) shows those verses -
+    never an invalid one - and adds them to the reader's own list."""
+    pg = open_page(ctx, "quran.html", lang="ar")
+    pg.evaluate("localStorage.removeItem('iitw-saved')")
+    pg.evaluate("openSurah(SURAHS[1])")
+    pg.wait_for_selector("#ayah-255 .save-verse", timeout=20000)
+    check(pg.evaluate("document.querySelectorAll('#modalBody .save-verse').length") == 286, "not every verse has its ☆")
+    pg.click("#ayah-255 .save-verse")
+    check(pg.inner_text("#ayah-255 .save-verse").strip() == "★", "the ☆ did not turn into ★ when saved")
+    check(pg.evaluate("localStorage.getItem('iitw-saved')") == '["2-255"]', "the verse was not stored")
+    pg.evaluate("closeModal()")
+    pg.goto(pg.url.split("/quran.html")[0] + "/life/character.html")
+    pg.wait_for_selector("#svMenu", state="attached", timeout=10000)
+    check("محفوظاتي (١)" in pg.evaluate("document.getElementById('svMenu').textContent"), "the More menu does not count the saved verse")
+    pg.evaluate("document.getElementById('svMenu').click()")
+    pg.wait_for_selector(".sv-panel .sv-item", timeout=10000)
+    item = pg.inner_text(".sv-panel .sv-item")
+    check("سورة البقرة · الآية ٢٥٥" in item, "the saved verse does not show its surah and number: " + item[:60])
+    check(pg.evaluate("document.querySelector('.sv-item .q-hafs').textContent === '\ufd3f' + QURAN_TEXT['2'].a[254] + '\ufd3e'"),
+          "the saved verse is not the Mushaf text of 2:255")
+    pg.click(".sv-item .sv-del")
+    check(pg.evaluate("localStorage.getItem('iitw-saved')") == "[]", "removing did not remove the verse")
+    pg.keyboard.press("Escape")
+    pg.goto(pg.url.split("/life/")[0] + "/verse/94-5.html#saved=1-1,94-5,999-1")
+    pg.wait_for_selector(".sv-panel .sv-keep", timeout=10000)
+    keys = pg.evaluate("[...document.querySelectorAll('.sv-item')].map(i => i.getAttribute('data-key'))")
+    check(keys == ["1-1", "94-5"], "the shared link did not show exactly its valid verses: %r" % keys)
+    pg.click(".sv-keep")
+    check(pg.evaluate("localStorage.getItem('iitw-saved')") == '["1-1","94-5"]', "adding the shared verses kept the wrong order or missed one")
+    pg.keyboard.press("Escape")
+    check(pg.evaluate("(document.querySelector('.share-verse + .save-verse') || {}).textContent || ''").startswith("★"),
+          "the verse page's ☆ beside its share button does not show it is saved")
+    pg.evaluate("localStorage.removeItem('iitw-saved')")
+    check(not pg._errors, "page errors: " + "; ".join(pg._errors[:2]))
     return pg
 
 

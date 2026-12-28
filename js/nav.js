@@ -360,3 +360,665 @@
   /* After the header's own builder (it makes siteSearchInput on the same event). */
   document.addEventListener("DOMContentLoaded", function () { setTimeout(wire, 0); });
 })();
+
+/* ============================================================
+   REFERENCE PREVIEW — tap a reference, read it where you are (28 Dec 2026)
+   ============================================================
+   From the owner's improvement programme: you tap a reference such as
+   (al-Baqarah 2:255) or a hadith number, and the text appears where you
+   are, WITH ITS SOURCE — the surah and verse, or the book and the hadith's
+   number. His words: the preview must show the source.
+
+   WHICH LINES. Only the site's own reference lines (SEL: the classes the
+   pages print their sources in). A line becomes tappable only when it
+   holds something the preview can show: a verse ("2:255", "94:5-6", in
+   either kind of digits, checked against the surah's length) or a numbered
+   hadith in al-Bukhari, Muslim, Abu Dawud, at-Tirmidhi, an-Nasa'i or Ibn
+   Majah. "Sahih Muslim, Book of Prayer" with no number, Musnad Ahmad (not
+   in the edition the site reads), or a line inside a link or a button
+   stays exactly as it was.
+
+   WHERE THE TEXT COMES FROM. Nothing here is typed by hand.
+   - A verse: this site's Madinah Mushaf text (js/quran-text/<s>.js, the
+     King Fahd Complex's Hafs text, in its own font). Under it, on the
+     English page, Saheeh International; on the Arabic page al-Tafsir
+     al-Muyassar (js/muyassar/<s>.js), each with its source line. Works
+     with no connection.
+   - A hadith: the book's own text from the open hadith-api edition the
+     Hadith and Verify pages already read, by the number the reference
+     prints. Al-Bukhari's and the Sunan's numbers are the edition's own.
+     Sahih Muslim's printed number is looked up in js/hadith-numbers.js
+     (tools/build-hadith-numbers.py), and EVERY narration under it is
+     shown — the first open, the rest folded — because the narration a
+     page quotes is not always the first (Muslim 2564's first narration is
+     "do not envy one another"; "Allah does not look at your forms" comes
+     later under the same number). A number the edition lacks shows no
+     text at all rather than a neighbour's.
+
+   One language at a time: the preview is written in the page's language
+   and closes when the language is switched.
+   ============================================================ */
+(function () {
+  "use strict";
+
+  var SEL = ".refs, .tad-ref, .lq-ref, .rv-ev-ref, .hadith-meta, .gold-ref, .tf-ref, " +
+            ".pl-ref, .mis-ref, .mis-say-ref, .ap-ref, .rg-qref, .life-sources li";
+  var API = "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions";
+  var STAMP = "";
+  try {
+    var me = (document.currentScript && document.currentScript.src) || "";
+    var qi = me.indexOf("?");
+    if (qi >= 0) STAMP = me.slice(qi);
+  } catch (e) {}
+
+  /* Verses in each surah, to tell "2:255" from a time or a ratio. */
+  var VC = [7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,110,98,135,112,78,118,64,77,
+    227,93,88,69,60,34,30,73,54,45,83,182,88,75,85,54,53,89,59,37,35,38,29,18,45,60,49,62,55,78,96,29,22,
+    24,13,14,11,11,18,12,12,30,52,52,44,28,28,20,56,40,31,50,40,46,42,29,19,36,25,22,17,19,26,30,20,15,
+    21,11,8,8,19,5,8,8,11,11,8,3,9,5,4,7,3,6,3,5,4,5,6];
+
+  var BOOKS = {
+    bukhari:  { en: "Sahih al-Bukhari", ar: "صحيح البخاري" },
+    muslim:   { en: "Sahih Muslim",     ar: "صحيح مسلم" },
+    abudawud: { en: "Sunan Abu Dawud",  ar: "سنن أبي داود" },
+    tirmidhi: { en: "Jami' at-Tirmidhi", ar: "جامع الترمذي" },
+    nasai:    { en: "Sunan an-Nasa'i",  ar: "سنن النسائي" },
+    ibnmajah: { en: "Sunan Ibn Majah",  ar: "سنن ابن ماجه" }
+  };
+
+  /* A book named in full ("Sahih Muslim, Book of Prayer, Hadith 2699") may
+     have its chapter between the name and the number. A bare name ("Muslim
+     2564", "رواه مسلم ٢٥٦٤") counts only with the number right after it:
+     "Muslim" alone is a word, not a reference. Longer names come first, so
+     "Sahih Muslim" is read whole and never as "Muslim". */
+  var BOOK_RE = new RegExp("(" + [
+    "Sahih\\s+al-Bukhari", "Sahih\\s+Muslim", "Sunan\\s+Ab[ui]\\s+Dawud", "Jami['\u2019]?\\s+at-Tirmidhi",
+    "Sunan\\s+an-Nasa['\u2019]?i", "Sunan\\s+Ibn\\s+Majah", "Musnad\\s+Ahmad",
+    "صحيح\\s+البخاري", "صحيح\\s+مسلم", "سنن\\s+أبي\\s+داود", "جامع\\s+الترمذي", "سنن\\s+النسائي",
+    "سنن\\s+ابن\\s+ماجه", "مسند\\s+أحمد",
+    "al-Bukhari", "Bukhari", "Muslim", "Ab[ui]\\s+Dawud", "at-Tirmidhi", "Tirmidhi", "an-Nasa['\u2019]?i",
+    "Nasa['\u2019]?i", "Ibn\\s+Majah", "Ahmad",
+    "البخاري", "مسلم", "أبو\\s+داود", "أبي\\s+داود", "الترمذي", "النسائي", "ابن\\s+ماجه", "أحمد"
+  ].join("|") + ")", "g");
+  var NUMS = "(\\d{1,5}(?:\\s*(?:,|،|and|&|و)\\s*\\d{1,5})*)";
+  var FULL_NUM = new RegExp("^\\s*[,،]?\\s*(?:(?:Book|Kitab|كتاب)[^,،\\d]*[,،]\\s*)?" +
+                            "(?:(?:Hadith|hadith|No\\.?|no\\.|#|حديث|رقم)\\s*)?\\(?\\s*" + NUMS);
+  var BARE_NUM = new RegExp("^\\s*[,،]?\\s*\\(?\\s*" + NUMS);
+
+  function bookId(name) {
+    if (/Bukhari|البخاري/.test(name)) return "bukhari";
+    if (/Muslim|مسلم/.test(name)) return "muslim";
+    if (/Dawud|داود/.test(name)) return "abudawud";
+    if (/Tirmidhi|الترمذي/.test(name)) return "tirmidhi";
+    if (/Nasa|النسائي/.test(name)) return "nasai";
+    if (/Majah|ماجه/.test(name)) return "ibnmajah";
+    return "";                     /* Musnad Ahmad: not in the edition the site reads */
+  }
+
+  function norm(t) {
+    return String(t || "")
+      .replace(/[\u0660-\u0669]/g, function (d) { return String(d.charCodeAt(0) - 0x660); })
+      .replace(/[\u06F0-\u06F9]/g, function (d) { return String(d.charCodeAt(0) - 0x6F0); })
+      .replace(/[\u200e\u200f\u061c]/g, "")
+      .replace(/(\d)\s*[\u2013\u2012]\s*(\d)/g, "$1-$2");
+  }
+
+  /* Every reference in a line, in the order it names them, each once —
+     the English and the Arabic of one line name the same things. */
+  function parse(text) {
+    var t = norm(text), out = [], seen = {}, m;
+    var q = /(^|[^\d:.\/])(\d{1,3}):(\d{1,3})(?:\s*-\s*(\d{1,3}))?(?![\d:])/g;
+    while ((m = q.exec(t))) {
+      var s = +m[2], a = +m[3], b = m[4] ? +m[4] : a;
+      if (s < 1 || s > 114 || a < 1 || b < a || b > VC[s - 1]) continue;
+      var kq = "q:" + s + ":" + a + "-" + b;
+      if (seen[kq]) continue;
+      seen[kq] = 1;
+      out.push({ k: "q", s: s, a: a, b: b, key: kq, at: m.index });
+    }
+    var hits = [];
+    BOOK_RE.lastIndex = 0;
+    while ((m = BOOK_RE.exec(t))) hits.push({ name: m[1], at: m.index, end: m.index + m[0].length });
+    hits.forEach(function (h, i) {
+      var id = bookId(h.name);
+      if (!id) return;
+      var seg = t.slice(h.end, i + 1 < hits.length ? hits[i + 1].at : t.length)
+                 .replace(/\([^)\d]*\)/g, " ").split(/[\u2014;\u061b\u00b7|\n]/)[0];
+      var full = /^(Sahih|Sunan|Jami|Musnad|صحيح|سنن|جامع|مسند)/.test(h.name);
+      var nm = seg.match(full ? FULL_NUM : BARE_NUM);
+      if (!nm) return;
+      nm[1].split(/\s*(?:,|،|and|&|و)\s*/).forEach(function (x) {
+        var n = parseInt(x, 10);
+        var kh = id + ":" + n;
+        if (!n || seen[kh]) return;
+        seen[kh] = 1;
+        out.push({ k: "h", book: id, n: n, key: kh, at: h.at });
+      });
+    });
+    return out.sort(function (x, y) { return x.at - y.at; });
+  }
+  window.iitwRefParse = parse;      /* for tools/functest.py */
+
+  /* ---------- marking the lines that can open ---------- */
+  function usable(el) {
+    var p = el.parentElement;
+    return !(p && p.closest("a, button, summary, label, [onclick], .ref-peek"));
+  }
+  var queued = false;
+  function scan() {
+    queued = false;
+    var list = document.querySelectorAll(SEL);
+    for (var i = 0; i < list.length; i++) {
+      var el = list[i];
+      if (el.hasAttribute("data-rp")) continue;
+      var ok = !el.querySelector(SEL) && usable(el) && parse(el.textContent).length > 0;
+      el.setAttribute("data-rp", ok ? "1" : "0");
+      if (ok) {
+        el.classList.add("rp-on");
+        el.setAttribute("tabindex", "0");
+        el.setAttribute("role", "button");
+      }
+    }
+  }
+  function queue() { if (!queued) { queued = true; setTimeout(function () { scan(); saveScan(); }, 120); } }
+  try { new MutationObserver(queue).observe(document.documentElement, { childList: true, subtree: true }); } catch (e) {}
+  document.addEventListener("DOMContentLoaded", queue);
+  queue();
+
+  /* ---------- the texts ---------- */
+  function isAr() { return document.documentElement.classList.contains("lang-ar"); }
+  function arDigits(n) { return String(n).replace(/\d/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[d]; }); }
+  function num(n, ar) { return ar ? arDigits(n) : String(n); }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+
+  var loading = {};
+  function load(src, ready) {
+    if (ready()) return Promise.resolve(ready());
+    if (loading[src]) return loading[src];
+    loading[src] = new Promise(function (resolve, reject) {
+      var s = document.createElement("script");
+      s.src = src + STAMP;
+      s.async = true;
+      s.onload = function () { if (ready()) resolve(ready()); else reject(new Error(src)); };
+      s.onerror = function () { delete loading[src]; reject(new Error(src)); };
+      (document.head || document.documentElement).appendChild(s);
+    });
+    return loading[src];
+  }
+  function needNames() { return load("js/surah-names.js", function () { return window.IITW_SURAH_LIST; }); }
+  function needQuran(s) {
+    if (typeof window.iitwQuranNeed === "function") return window.iitwQuranNeed(s);
+    if (!window.QURAN_TEXT) window.QURAN_TEXT = {};
+    return load("js/quran-text/" + s + ".js", function () { return window.QURAN_TEXT[String(s)]; });
+  }
+  function needMuy(s) {
+    if (typeof window.iitwMuyassarNeed === "function") return window.iitwMuyassarNeed(s);
+    return load("js/muyassar/" + s + ".js", function () { return window.MUYASSAR && window.MUYASSAR[String(s)]; });
+  }
+  function needMuslim() { return load("js/hadith-numbers.js", function () { return window.IITW_MUSLIM_NUM; }); }
+
+  var hCache = {};
+  function getHadith(edition, n) {
+    var k = edition + "/" + n;
+    if (!hCache[k]) {
+      hCache[k] = fetch(API + "/" + k + ".min.json").then(function (r) {
+        if (!r.ok) throw new Error(k);
+        return r.json();
+      }).then(function (d) {
+        var h = d && d.hadiths && d.hadiths[0];
+        if (!h) throw new Error(k);
+        return String(h.text || "").trim();   /* "" = the edition has the number but no text (at-Tirmidhi 1767) */
+      });
+      hCache[k].catch(function () { delete hCache[k]; });
+    }
+    return hCache[k];
+  }
+
+  function quranHtml(r, ar) {
+    return Promise.all([needNames(), needQuran(r.s),
+                        ar ? needMuy(r.s).catch(function () { return null; }) : null])
+      .then(function (res) {
+        var name = res[0][r.s - 1][ar ? 1 : 0], q = res[1], muy = res[2];
+        var last = Math.min(r.b, r.a + 9);     /* ten verses here at most; the reader has them all */
+        var where = r.a === r.b
+          ? (ar ? "الآية " + num(r.a, ar) : "verse " + r.a)
+          : (ar ? "الآيات " + num(r.a, ar) + "–" + num(r.b, ar) : "verses " + r.a + "–" + r.b);
+        var h = '<div class="rp-src">📖 ' + esc((ar ? "سورة " : "Surah ") + name + " · " + where) + '</div>';
+        for (var a = r.a; a <= last; a++) {
+          h += '<p class="rp-ayah" dir="rtl" lang="ar"><span class="q-hafs">﴿' + esc(q.a[a - 1]) +
+               '﴾</span> <span class="rp-n">(' + arDigits(a) + ')</span></p>';
+          if (!ar) {
+            if (q.e && q.e[a - 1]) h += '<p class="rp-mean">' + esc(q.e[a - 1]) + '</p>';
+            continue;
+          }
+          /* The Muyassar explains some verses together and repeats that
+             meaning on each of them (js/quran.js, iitwMuyGroup): it is
+             shown once, after the group's last verse here, and says which
+             verses it explains. */
+          if (!muy || !muy[a - 1]) continue;
+          var gi = a, gj = a, mt = muy[a - 1];
+          while (gi > 1 && muy[gi - 2] === mt) gi--;
+          while (gj < muy.length && muy[gj] === mt) gj++;
+          if (a !== gj && a !== last) continue;
+          h += '<p class="rp-mean">' + (gi < gj ? '<span class="rp-tag">معنى الآيات ' + arDigits(gi) + '–' +
+               arDigits(gj) + ' معًا:</span> ' : '') + esc(mt) + '</p>';
+        }
+        if (last < r.b) {
+          h += '<p class="rp-note">' + (ar ? "وبقيّة الآيات (" + num(r.b - last, ar) + ") في المصحف."
+                                           : "The other " + (r.b - last) + " verses are in the reader.") + '</p>';
+        }
+        var pages = window.IITW_VERSE_PAGES || [];
+        var explained = pages.indexOf(r.s + "-" + r.a) >= 0;
+        h += '<div class="rp-foot">' +
+             (ar ? (muy ? "المعنى من «التفسير الميسّر»، الصادر عن مجمع الملك فهد لطباعة المصحف الشريف." : "")
+                 : "Translation of the meaning: Saheeh International.") +
+             ' <a href="quran.html#surah-' + r.s + '-' + r.a + '">' +
+             (ar ? "افتحها في المصحف ←" : "Open in the Quran reader →") + '</a>' +
+             (explained ? ' <a href="verse/' + r.s + '-' + r.a + '.html">' + (ar ? "شرحها ←" : "Its explanation →") + '</a>' : "") +
+             (r.a === r.b ? " " + saveBtnHtml(r.s, r.a, true) : "") +
+             '</div>';
+        return h;
+      });
+  }
+
+  function hadithHtml(r, ar) {
+    var b = BOOKS[r.book];
+    var src = '<div class="rp-src">📚 ' + esc(ar ? b.ar + " · حديث " + num(r.n, ar) : b.en + " · hadith " + r.n) + '</div>';
+    var runs = r.book === "muslim"
+      ? needMuslim().then(function (map) { return map[String(r.n)] || []; })
+      : Promise.resolve([r.n, 1]);
+    return runs.then(function (rr) {
+      var nums = [];
+      for (var i = 0; i + 1 < rr.length; i += 2) for (var j = 0; j < rr[i + 1]; j++) nums.push(rr[i] + j);
+      var missing = src + '<p class="rp-note">' + (ar
+          ? "هذا الرقم ليس في النسخة الرقمية التي نقرأ منها، فلا نعرض نصًّا قد لا يكون هو."
+          : "This number is not in the digital edition we read from, so no text is shown rather than one that may not be it.") + '</p>';
+      if (!nums.length) return missing;
+      var total = nums.length;
+      var edition = (ar ? "ara-" : "eng-") + r.book;
+      return Promise.all(nums.slice(0, 6).map(function (x) { return getHadith(edition, x); })).then(function (texts) {
+        if (!texts[0]) return missing;
+        var attr = ar ? ' dir="rtl" lang="ar"' : "";
+        var h = src + '<p class="rp-hadith"' + attr + '>' + esc(texts[0]) + '</p>';
+        if (total > 1) {
+          h += '<details class="rp-others"><summary>' +
+               (ar ? "رواياتٌ أخرى تحت الرقم نفسه: " + num(total - 1, ar)
+                   : (total - 1) + " more narration" + (total > 2 ? "s" : "") + " under the same number") +
+               '</summary>' + texts.slice(1).map(function (t) {
+                 return '<p class="rp-hadith"' + attr + '>' + esc(t) + '</p>';
+               }).join("") +
+               (total > texts.length ? '<p class="rp-note">' + (ar ? "وفي الكتاب غيرها." : "The book has more.") + '</p>' : "") +
+               '</details>';
+        }
+        return h;
+      });
+    });
+  }
+
+  function failHtml(r, ar) {
+    var head = r.k === "q" ? "" : '<div class="rp-src">📚 ' +
+      esc(ar ? BOOKS[r.book].ar + " · حديث " + num(r.n, ar) : BOOKS[r.book].en + " · hadith " + r.n) + '</div>';
+    return head + '<p class="rp-note">' + (ar
+      ? "تعذّر تحميل النصّ الآن — نصوص الأحاديث تحتاج إلى اتصالٍ بالإنترنت."
+      : "The text could not be loaded just now — hadith texts need an internet connection.") + '</p>';
+  }
+
+  /* ---------- the card ---------- */
+  var pop = null, opener = null;
+
+  function place() {
+    if (!pop || !opener) return;
+    var vw = window.innerWidth, vh = window.innerHeight;
+    if (vw < 700) { pop.classList.add("rp-sheet"); pop.style.left = ""; pop.style.top = ""; return; }
+    pop.classList.remove("rp-sheet");
+    var r = opener.getBoundingClientRect(), w = pop.offsetWidth, h = pop.offsetHeight;
+    var left = isAr() ? r.right - w : r.left;
+    left = Math.max(8, Math.min(left, vw - w - 8));
+    var top = (vh - r.bottom >= h + 16 || r.top < h + 16) ? r.bottom + 8 : r.top - h - 8;
+    top = Math.max(8, Math.min(top, vh - h - 8));
+    pop.style.left = left + "px";
+    pop.style.top = top + "px";
+  }
+
+  function close() {
+    if (!pop) return;
+    var back = opener;
+    pop.remove();
+    pop = null;
+    opener = null;
+    if (back && back.isConnected) { try { back.focus({ preventScroll: true }); } catch (e) {} }
+  }
+
+  function open(el) {
+    close();
+    var refs = parse(el.textContent).slice(0, 8);
+    if (!refs.length) return;
+    var ar = isAr();
+    opener = el;
+    pop = document.createElement("div");
+    pop.className = "ref-peek";
+    pop.setAttribute("role", "dialog");
+    pop.setAttribute("aria-label", ar ? "النصّ من مصدره" : "The text, from its source");
+    if (ar) pop.setAttribute("dir", "rtl");
+    pop.innerHTML = '<button type="button" class="rp-x" aria-label="' + (ar ? "إغلاق" : "Close") + '">✕</button>' +
+      refs.map(function (r, i) {
+        return '<div class="rp-item" data-i="' + i + '"><p class="rp-note">' +
+               (ar ? "جارٍ التحميل…" : "Loading…") + '</p></div>';
+      }).join("") +
+      (refs.some(function (r) { return r.k === "h"; })
+        ? '<p class="rp-foot rp-end">' + (ar
+            ? "نصوص الأحاديث من النسخة الرقمية المفتوحة نفسها التي تقرأ منها صفحتا الأحاديث والتحقّق، بأرقامها في الكتب المطبوعة."
+            : "Hadith texts are from the same open digital edition the Hadith and Verify pages read, by the numbers of the printed books.") + '</p>'
+        : "");
+    document.body.appendChild(pop);
+    place();
+    pop.querySelector(".rp-x").addEventListener("click", close);
+    var mine = pop;
+    refs.forEach(function (r, i) {
+      var box = mine.querySelector('.rp-item[data-i="' + i + '"]');
+      var job;
+      try { job = r.k === "q" ? quranHtml(r, ar) : hadithHtml(r, ar); }
+      catch (e) { job = Promise.reject(e); }
+      job.then(null, function () { return failHtml(r, ar); }).then(function (html) {
+        if (pop !== mine) return;
+        box.innerHTML = html;
+        box.querySelectorAll(".save-verse").forEach(paintBtn);
+        place();
+      });
+    });
+    try { pop.querySelector(".rp-x").focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    if (pop && pop.contains(t)) return;
+    var el = t.closest(".rp-on");
+    if (el && !t.closest("a, button, summary, input, textarea, select")) {
+      var sel = window.getSelection ? window.getSelection() : null;
+      if (sel && String(sel).length > 2 && el.contains(sel.anchorNode)) return;   /* selecting, not tapping */
+      if (pop && opener === el) { close(); return; }
+      open(el);
+      return;
+    }
+    if (pop) close();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (pop && e.key === "Escape") { close(); return; }
+    var el = e.target;
+    if ((e.key === "Enter" || e.key === " ") && el && el.classList && el.classList.contains("rp-on")) {
+      e.preventDefault();
+      open(el);
+    }
+  });
+  document.addEventListener("iitw-lang", close);
+  window.addEventListener("resize", function () { if (pop) place(); });
+  window.addEventListener("scroll", function () { if (pop) place(); }, { passive: true });
+  window.iitwRefOpen = open;
+
+  /* ============================================================
+     «محفوظاتي» — MY SAVED VERSES (28 Dec 2026)
+     ============================================================
+     From the owner's improvement programme: save any verse and come back
+     to it from any page; share one verse, or the whole list.
+
+     - ☆ beside every verse in the Quran reader, beside every "share as
+       image" button (the verse pages, the home page's verses, the
+       reader's explanations) and in the reference card above. ★ = saved.
+     - "★ My saved verses" in the header's More menu, on every page,
+       opens the list: each verse in the Mushaf text with its surah and
+       verse, to open in the reader, share, or remove.
+     - Sharing the list makes a link (…/#saved=2-255,94-5). Whoever opens
+       it sees those verses and can add them to their own list. The link
+       carries verse numbers and nothing else.
+     Kept on this device only (localStorage "iitw-saved"), newest first.
+     It shares this block's loaders, so a saved verse is always cut from
+     the Mushaf text, never stored as words.
+     ============================================================ */
+  var SKEY = "iitw-saved";
+  function validKey(k) {
+    var m = /^(\d{1,3})-(\d{1,3})$/.exec(String(k));
+    return !!m && +m[1] >= 1 && +m[1] <= 114 && +m[2] >= 1 && +m[2] <= VC[+m[1] - 1];
+  }
+  function savedList() {
+    try {
+      var v = JSON.parse(localStorage.getItem(SKEY) || "[]");
+      return Array.isArray(v) ? v.filter(validKey) : [];
+    } catch (e) { return []; }
+  }
+  function savedWrite(list) {
+    try { localStorage.setItem(SKEY, JSON.stringify(list.slice(0, 500))); } catch (e) {}
+    paintAll();
+  }
+  function isSaved(k) { return savedList().indexOf(k) >= 0; }
+  function toggleSaved(k) {
+    var list = savedList(), i = list.indexOf(k);
+    if (i >= 0) list.splice(i, 1); else list.unshift(k);
+    savedWrite(list);
+    return i < 0;
+  }
+  function saveBtnHtml(s, a, word) {
+    return '<button type="button" class="save-verse' + (word ? " sv-word" : "") + '" data-key="' + s + "-" + a + '">☆</button>';
+  }
+  window.iitwSaveBtnHtml = saveBtnHtml;
+  window.iitwSaved = { list: savedList, has: isSaved, toggle: toggleSaved };
+
+  function paintBtn(b) {
+    var on = isSaved(b.getAttribute("data-key")), ar = isAr();
+    var label = on ? (ar ? "محفوظةٌ في «محفوظاتي» — المس لإزالتها" : "Saved in My saved verses — tap to remove")
+                   : (ar ? "احفظ الآية في «محفوظاتي»" : "Save this verse to My saved verses");
+    b.classList.toggle("on", on);
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+    b.setAttribute("title", label);
+    b.setAttribute("aria-label", label);
+    b.textContent = (on ? "★" : "☆") + (b.classList.contains("sv-word")
+      ? " " + (on ? (ar ? "محفوظة" : "Saved") : (ar ? "احفظ" : "Save")) : "");
+  }
+  function menuLabel() {
+    var a = document.getElementById("svMenu");
+    if (!a) return;
+    var n = savedList().length, ar = isAr();
+    a.textContent = "★ " + (ar ? "محفوظاتي" : "My saved verses") + (n ? " (" + num(n, ar) + ")" : "");
+  }
+  function paintAll() {
+    document.querySelectorAll(".save-verse").forEach(paintBtn);
+    menuLabel();
+  }
+
+  /* New verses on the page (the reader, the home page's verses): a ☆
+     beside each "share as image" button, and every ☆ painted. Run by the
+     same watcher that marks the reference lines. */
+  function saveScan() {
+    document.querySelectorAll(".share-verse[data-surah][data-ayah]").forEach(function (sh) {
+      var nx = sh.nextElementSibling;
+      if (nx && nx.classList.contains("save-verse")) return;
+      var s = +sh.getAttribute("data-surah"), a = +sh.getAttribute("data-ayah");
+      if (validKey(s + "-" + a)) sh.insertAdjacentHTML("afterend", saveBtnHtml(s, a, true));
+    });
+    document.querySelectorAll(".save-verse:not([data-painted])").forEach(function (b) {
+      b.setAttribute("data-painted", "1");
+      paintBtn(b);
+    });
+  }
+
+  function toast(html) {
+    var t = document.getElementById("svToast");
+    if (!t) {
+      t = document.createElement("div");
+      t.id = "svToast";
+      t.className = "sv-toast";
+      t.setAttribute("role", "status");
+      document.body.appendChild(t);
+    }
+    t.innerHTML = html;
+    t.hidden = false;
+    clearTimeout(t._h);
+    t._h = setTimeout(function () { t.hidden = true; }, 4500);
+  }
+
+  /* the ☆ itself: first, before anything else hears the tap (the word
+     lens listens on the verse line it sits in) */
+  document.addEventListener("click", function (e) {
+    var b = e.target && e.target.closest && e.target.closest(".save-verse");
+    if (!b) return;
+    e.preventDefault();
+    e.stopPropagation();
+    var k = b.getAttribute("data-key");
+    if (!validKey(k)) return;
+    var ar = isAr(), now = toggleSaved(k);
+    toast(now
+      ? "★ " + (ar ? "حُفظت في «محفوظاتي»" : "Saved to My saved verses") +
+        ' <button type="button" class="sv-open-btn">' + (ar ? "افتحها" : "Open") + "</button>"
+      : (ar ? "أُزيلت من «محفوظاتي»" : "Removed from My saved verses"));
+  }, true);
+
+  /* ---------- the list ---------- */
+  var panel = null;
+  function closeSaved() {
+    if (!panel) return;
+    panel.remove();
+    panel = null;
+    document.body.classList.remove("sv-locked");
+  }
+  function shareText(text, link) {
+    var ar = isAr();
+    if (navigator.share) {
+      navigator.share({ text: text + "\n" + link }).catch(function () {});
+      return;
+    }
+    var done = function () { toast(ar ? "نُسخ النصّ والرابط — الصقه حيث تشاء." : "Copied the text and the link — paste it anywhere."); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text + "\n" + link).then(done, function () { window.prompt("", text + "\n" + link); });
+    } else {
+      window.prompt("", text + "\n" + link);
+    }
+  }
+  function siteUrl(path) {
+    var base = location.origin + location.pathname.replace(/\/(life|verse)\/[^\/]*$/, "/").replace(/[^\/]*$/, "");
+    return base + path;
+  }
+
+  function openSaved(shared) {
+    closeSaved();
+    var ar = isAr();
+    var keys = shared || savedList();
+    panel = document.createElement("div");
+    panel.className = "sv-panel";
+    panel.setAttribute("role", "dialog");
+    panel.setAttribute("aria-modal", "true");
+    panel.setAttribute("aria-label", ar ? "محفوظاتي" : "My saved verses");
+    if (ar) panel.setAttribute("dir", "rtl");
+    var title = shared ? (ar ? "آياتٌ أُرسلت إليك" : "Verses someone sent you")
+                       : (ar ? "★ محفوظاتي" : "★ My saved verses");
+    var sub = shared
+      ? (ar ? "أرسلها إليك أحدٌ من «عِش بالقرآن». يمكنك أن تضيفها إلى محفوظاتك."
+            : "Someone sent you these from Live by the Quran. You can add them to your own list.")
+      : (ar ? "الآيات التي حفظتها، الأحدث أوّلًا. محفوظةٌ في هذا الجهاز وحده."
+            : "The verses you saved, newest first. Kept on this device only.");
+    panel.innerHTML = '<div class="sv-card"><button type="button" class="rp-x sv-x" aria-label="' +
+      (ar ? "إغلاق" : "Close") + '">✕</button><h2 class="sv-title">' + title + '</h2><p class="sv-sub">' + sub +
+      '</p><div class="sv-list"></div><div class="sv-actions"></div></div>';
+    document.body.appendChild(panel);
+    document.body.classList.add("sv-locked");
+    var mine = panel, listEl = panel.querySelector(".sv-list"), actions = panel.querySelector(".sv-actions");
+    panel.addEventListener("click", function (e) { if (e.target === mine) closeSaved(); });
+    panel.querySelector(".sv-x").addEventListener("click", closeSaved);
+    try { panel.querySelector(".sv-x").focus({ preventScroll: true }); } catch (e) {}
+
+    if (!keys.length) {
+      listEl.innerHTML = '<p class="rp-note">' + (ar
+        ? "لم تحفظ آيةً بعد. المس ☆ بجانب أيّ آيةٍ في المصحف أو في صفحات الآيات، فتجدها هنا من أيّ صفحة."
+        : "You have not saved a verse yet. Tap ☆ beside any verse in the Quran reader or on a verse page, and you will find it here, from any page.") + "</p>";
+      return;
+    }
+    listEl.innerHTML = '<p class="rp-note">' + (ar ? "جارٍ التحميل…" : "Loading…") + "</p>";
+    var surahs = [];
+    keys.forEach(function (k) { var s = +k.split("-")[0]; if (surahs.indexOf(s) < 0) surahs.push(s); });
+    Promise.all([needNames()].concat(surahs.map(function (s) { return needQuran(s); }))).then(function (res) {
+      if (panel !== mine) return;
+      var names = res[0];
+      listEl.innerHTML = keys.map(function (k) {
+        var s = +k.split("-")[0], a = +k.split("-")[1];
+        var q = window.QURAN_TEXT[String(s)];
+        return '<div class="sv-item" data-key="' + k + '"><div class="rp-src">📖 ' +
+          esc((ar ? "سورة " : "Surah ") + names[s - 1][ar ? 1 : 0] + " · " + (ar ? "الآية " + num(a, ar) : "verse " + a)) +
+          '</div><p class="rp-ayah" dir="rtl" lang="ar"><span class="q-hafs">﴿' + esc(q.a[a - 1]) + '﴾</span></p>' +
+          (ar ? "" : '<p class="rp-mean">' + esc(q.e[a - 1]) + "</p>") +
+          '<div class="sv-item-actions"><a href="quran.html#surah-' + s + "-" + a + '">' +
+          (ar ? "افتحها في المصحف" : "Open in the reader") + '</a><button type="button" class="sv-share1">' +
+          (ar ? "شارك" : "Share") + "</button>" +
+          (shared ? "" : '<button type="button" class="sv-del">' + (ar ? "احذف" : "Remove") + "</button>") +
+          "</div></div>";
+      }).join("");
+      actions.innerHTML = shared
+        ? '<button type="button" class="sv-btn sv-keep">' + (ar ? "★ أضفها كلّها إلى محفوظاتي" : "★ Add them all to My saved verses") + "</button>"
+        : '<button type="button" class="sv-btn sv-share-all">' + (ar ? "شارك القائمة كلّها برابط" : "Share the whole list as a link") + "</button>";
+      listEl.querySelectorAll(".sv-item a").forEach(function (a) { a.addEventListener("click", closeSaved); });
+    }, function () {
+      if (panel !== mine) return;
+      listEl.innerHTML = '<p class="rp-note">' + (ar ? "تعذّر تحميل نصّ الآيات الآن." : "The verses could not be loaded just now.") + "</p>";
+    });
+
+    panel.addEventListener("click", function (e) {
+      var t = e.target, item = t.closest && t.closest(".sv-item"), k = item && item.getAttribute("data-key");
+      if (t.classList.contains("sv-del") && k) {
+        var list = savedList(), i = list.indexOf(k);
+        if (i >= 0) { list.splice(i, 1); savedWrite(list); }
+        item.remove();
+        if (!listEl.querySelector(".sv-item")) openSaved();
+      } else if (t.classList.contains("sv-share1") && k) {
+        var s = +k.split("-")[0], a = +k.split("-")[1], q = window.QURAN_TEXT[String(s)];
+        var names = window.IITW_SURAH_LIST;
+        var text = "﴿" + q.a[a - 1] + "﴾\n" + (ar
+          ? "— سورة " + names[s - 1][1] + "، الآية " + num(a, true)
+          : (q.e[a - 1] || "") + "\n— Surah " + names[s - 1][0] + " " + s + ":" + a);
+        shareText(text, siteUrl("quran.html#surah-" + s + "-" + a));
+      } else if (t.classList.contains("sv-share-all")) {
+        shareText(ar ? "آياتٌ حفظتُها من «عِش بالقرآن»:" : "Verses I saved on Live by the Quran:",
+                  siteUrl("#saved=" + savedList().join(",")));
+      } else if (t.classList.contains("sv-keep")) {
+        var have = savedList();
+        keys.slice().reverse().forEach(function (x) { if (have.indexOf(x) < 0) have.unshift(x); });
+        savedWrite(have);
+        toast("★ " + (ar ? "أُضيفت إلى «محفوظاتي»" : "Added to My saved verses"));
+        openSaved();
+      }
+    });
+  }
+  window.iitwOpenSaved = function () { openSaved(); };
+
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (t && t.closest && (t.closest(".sv-open-btn") || t.closest("#svMenu"))) {
+      e.preventDefault();
+      openSaved();
+    }
+  });
+  document.addEventListener("keydown", function (e) { if (panel && e.key === "Escape") closeSaved(); });
+  document.addEventListener("iitw-lang", function () { closeSaved(); paintAll(); });
+
+  /* the menu entry, on every page: the More panel is built on
+     DOMContentLoaded by the block at the top of this file */
+  document.addEventListener("DOMContentLoaded", function () {
+    setTimeout(function () {
+      var more = document.querySelector(".nav-more-panel");
+      if (more && !document.getElementById("svMenu")) {
+        var h = document.createElement("div");
+        h.className = "nav-more-head";
+        h.innerHTML = '<span class="en-only">Yours</span><span class="ar-only" dir="rtl">لك</span>';
+        var a = document.createElement("a");
+        a.id = "svMenu";
+        a.href = "#saved";
+        more.appendChild(h);
+        more.appendChild(a);
+        menuLabel();
+      }
+      var m = /^#saved=([\d,\-]+)$/.exec(location.hash || "");
+      if (m) openSaved(m[1].split(",").filter(validKey).slice(0, 100));
+    }, 0);
+  });
+})();

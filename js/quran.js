@@ -70,11 +70,35 @@ function iitwMuyassarNeed(n) {
 }
 function iitwPageIsAr() { return document.documentElement.classList.contains("lang-ar"); }
 function iitwMuyEsc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+/* SOME VERSES ARE EXPLAINED TOGETHER. QuranEnc publishes a group's meaning
+   on every verse of the group, word for word the same: 608 groups, 1,781
+   verses (at-Takwir 1-14 is one paragraph). Printed under each verse, that
+   paragraph repeated up to fourteen times. It is shown ONCE, after the
+   group's last verse, tagged with the verses it explains; the group's first
+   verse says where it is; the verses between carry an empty marker, so the
+   English line still steps aside for them on the Arabic page. */
+function iitwMuyGroup(m, a) {
+  const t = m[a - 1];
+  let i = a, j = a;
+  while (i > 1 && m[i - 2] === t) i--;
+  while (j < m.length && m[j] === t) j++;
+  return [i, j];
+}
 function iitwMuyHtml(s, a) {
   const m = window.MUYASSAR && window.MUYASSAR[String(s)];
   if (!m || !m[a - 1]) return "";
-  return '<div class="muyassar ar-only" dir="rtl" lang="ar"><span class="muy-tag">الميسّر</span> ' +
-    iitwMuyEsc(m[a - 1]) + '</div>';
+  const g = iitwMuyGroup(m, a);
+  const open = '<div class="muyassar ar-only" dir="rtl" lang="ar">';
+  if (g[0] === g[1]) return open + '<span class="muy-tag">الميسّر</span> ' + iitwMuyEsc(m[a - 1]) + '</div>';
+  const range = toArabicDigits(g[0]) + "–" + toArabicDigits(g[1]);
+  if (a === g[1]) {
+    return open + '<span class="muy-tag">الميسّر · الآيات ' + range + '</span> ' + iitwMuyEsc(m[a - 1]) + '</div>';
+  }
+  if (a === g[0]) {
+    return '<div class="muyassar muy-ahead ar-only" dir="rtl" lang="ar">↓ معنى الآيات ' + range +
+      ' معًا يأتي بعد الآية ' + toArabicDigits(g[1]) + '</div>';
+  }
+  return '<div class="muyassar muy-mid" hidden></div>';
 }
 function iitwMuySourceHtml(s) {
   if (!(window.MUYASSAR && window.MUYASSAR[String(s)])) return "";
@@ -464,7 +488,7 @@ async function openSurah(surah) {
       const muy = iitwMuyHtml(surah.n, ayah.numberInSurah);
       html += `
         <div class="ayah-block${muy ? " has-muy" : ""}" id="ayah-${ayah.numberInSurah}">
-          <div class="arabic-text">${ayah.text} <span class="ayah-end" title="Verse ${ayah.numberInSurah}">${toArabicDigits(ayah.numberInSurah)}</span> <button onclick="playAyah('${audioUrl}', ${ayah.numberInSurah})" style="border:none;background:none;cursor:pointer;font-size:1.2rem;" title="Listen to this verse">🔊</button></div>
+          <div class="arabic-text">${ayah.text} <span class="ayah-end" title="Verse ${ayah.numberInSurah}">${toArabicDigits(ayah.numberInSurah)}</span> <button onclick="playAyah('${audioUrl}', ${ayah.numberInSurah})" style="border:none;background:none;cursor:pointer;font-size:1.2rem;" title="Listen to this verse">🔊</button>${window.iitwSaveBtnHtml ? window.iitwSaveBtnHtml(surah.n, ayah.numberInSurah) : ""}</div>
           ${muy}
           <div class="translation-text" dir="ltr"><span class="ayah-num">${ayah.numberInSurah}</span>${translation}</div>
           <div class="ayah-cite"><span class="en-only">Surah ${surah.name} — <strong>${cite}</strong> </span><span dir="rtl" style="font-family:'Amiri',serif;">سورة ${surah.arabic || surah.name} — الآية ${toArabicDigits(ayah.numberInSurah)}</span></div>

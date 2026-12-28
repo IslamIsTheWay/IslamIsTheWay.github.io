@@ -368,3 +368,22 @@ Photos are on hold except the ones he names (section 0).
   DROPPED at his request: i'rab of every word ("no da'wah value").
   Videos: he can make short ones with his Gemini NotebookLM for chosen
   topics — ask him for specific ones when a page needs it.
+* 28 Dec 2026, later the same day: the rest of phase 1, all live.
+  * Done: the Muyassar under every verse (3fa77f83b), voice search
+    (239d2a3df), "Ask the site" as a conversation (d3730f535), the daily
+    explained verse with two rest days a week (0b343e589), repeat each verse
+    x3/5/10 (c1a83f853), then tap-a-reference with its source, saved verses
+    and the Muyassar's grouped meanings shown once (see CLAUDE.md, "TAP A
+    REFERENCE"). tools/refcheck.py reads every reference line twice; 0
+    differences.
+  * Hadith numbers the edition does not have: Sahih Muslim 2292 and 3006
+    (not in its printed-number table) and at-Tirmidhi 1767 (empty text).
+    The card says it cannot show them. Not site errors.
+  * NEXT, in order: (8) /ar/ URLs + hreflang, which touches every page, so
+    it needs a session of its own. Watch three traps: a <base href="../">
+    sends "#anchor" links to the home page; images loaded later resolve
+    against the new URL; switching language in place must not break the
+    URLs. Then phase 2: (9) languages. QuranEnc has Indonesian, Urdu,
+    Bengali, Turkish, Spanish and Hindi, but NO MALAY, and he has been told.
+    Then word meanings, al-Baqarah plain Arabic, new rulings, and the
+    visitors' questions page. al-Mufradat 61-114 is still open.
