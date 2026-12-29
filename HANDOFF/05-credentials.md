@@ -11,8 +11,8 @@
 
 | Username | Password | Notes |
 |---|---|---|
-| `Islam.younis.2026` | `NoorAmmarTamimA'sem` | **Main admin.** Only this account sees Analytics. |
-| `Teacher.IITW.2026` | `Bayan#Huda_2026!Teach` | Teacher account, no analytics. |
+| `Islam.younis.2026` | *(kept privately by the owner)* | **Main admin.** Only this account sees Analytics. |
+| `Teacher.IITW.2026` | *(kept privately by the owner)* | Teacher account, no analytics. |
 
 The owner wants the first account kept as the main one. More accounts can be
 added to the same array.

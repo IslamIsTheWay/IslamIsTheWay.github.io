@@ -990,11 +990,13 @@ function iitwStaffMessagesKey() {
   try {
     let page = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
     page = page.replace(".html", "") || "index";
-    /* The 444 pages under verse/ are counted together as one, "verse" —
+    /* The pages under verse/ are counted together as one, "verse" (and those
+       under surah/ as "surah") —
        otherwise every explained verse would become its own counter. The
        Quran-in-your-life pages (life/<id>.html) count under their own id,
        and the panel adds them up under "The Quran in Your Life". */
     if (window.location.pathname.indexOf("/verse/") >= 0) page = "verse";
+    if (window.location.pathname.indexOf("/surah/") >= 0) page = "surah";
     iitwCountOnce("total", "iitw-session");
     iitwCountOnce("page-" + page, "iitw-pv-" + page);
   } catch (e) {}
@@ -1499,7 +1501,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // Your Life — both on the bar since 13 December 2026 — so those light up
   // there too. Links on those pages start with "../", hence the last part.
   const path = window.location.pathname;
-  const current = path.indexOf("/verse/") >= 0 ? "quran.html"
+  const current = path.indexOf("/verse/") >= 0 || path.indexOf("/surah/") >= 0 ? "quran.html"
                 : path.indexOf("/life/") >= 0 ? "life.html"
                 : (path.split("/").pop() || "index.html");
   document.querySelectorAll("nav.main-nav a").forEach(link => {
@@ -2844,7 +2846,8 @@ function iitwIsArPage() { return document.documentElement.classList.contains("la
 function iitwSiteStamp() {
   const s = document.querySelector('script[src*="js/main.js?v="]');
   const m = s && /[?&]v=(\d+)/.exec(s.getAttribute("src"));
-  return m ? m[1] : "";
+  // the verse and surah pages name their files by content; js/stamp.js says it there
+  return m ? m[1] : (window.IITW_STAMP || "");
 }
 
 /* The worker's list and its version. An older worker answered with the
@@ -2936,6 +2939,7 @@ async function iitwWarmRun(asked) {
   if (!("serviceWorker" in navigator) || !("caches" in window)) return;
   if (navigator.onLine === false) return;
   const stamp = iitwSiteStamp();
+  if (!stamp) return;
   const st = iitwOffRead(IITW_OFF_KEY);
   const reg = await Promise.race([navigator.serviceWorker.ready, new Promise(r => setTimeout(r, 10000, null))]);
   const sw = reg && reg.active;
@@ -3056,6 +3060,8 @@ async function iitwPruneOldCopies(name, stamp) {
     for (const req of keys) {
       const m = /[?&]v=(\d+)/.exec(req.url);
       if (m && m[1] !== stamp) await cache.delete(req);
+      // the verse pages' own copies (style.css?h=<hash>): kept again on the next visit
+      else if (/\/(?:css|js)\/[a-z0-9-]+\.(?:css|js)\?h=/.test(req.url)) await cache.delete(req);
     }
   } catch (e) {}
 }

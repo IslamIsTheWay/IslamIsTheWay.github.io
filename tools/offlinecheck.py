@@ -230,7 +230,29 @@ def run(errors, inbox, server):
             open_box = pg.evaluate("[...document.querySelectorAll('#modalBody .tad-ayah')].filter(e => !e.classList.contains('tad-hidden') && e.getClientRects().length).length")
             return (open_box > 0), "the reader opened, but with no explanation showing"
         page("an explained verse never opened before (opens in the reader, explained)", P + "verse/2-286.html", explained, 3500)
-        page("the list of explained verses", P + "verse/index.html", has("a[href*='verse/']", 50))
+        def simple(s, a):
+            """A verse no older explanation covers: still its page's place in the reader, its box open."""
+            def f():
+                if "/verse/%d-%d.html" % (s, a) in pg.url:
+                    return has(".vp-verse .q-hafs")()
+                if "quran.html#explain-%d-%d" % (s, a) not in pg.url:
+                    return False, "landed on " + pg.url
+                pg.wait_for_selector("#surahModal.open #ayah-%d" % a, timeout=15000)
+                pg.wait_for_timeout(1500)
+                n = pg.evaluate("a => { const b = document.querySelector('#modalBody .tad-ayah[data-x=\"' + a + '\"]'); "
+                                "return b && b.getClientRects().length ? b.innerText.length : 0 }", a)
+                return n > 60, "the reader opened, but the verse's box holds %d letters" % n
+            return f
+        page("a verse with no older explanation, never opened before (opens in the reader)", P + "verse/50-4.html", simple(50, 4), 3500)
+        page("the list of the surahs", P + "verse/index.html", has("a[href*='surah/']", 114))
+        def surah_page():
+            if "/surah/67.html" in pg.url:
+                return has(".sp-ayah", 30)()
+            if "quran.html#surah-67" not in pg.url:
+                return False, "landed on " + pg.url
+            pg.wait_for_selector("#surahModal.open #ayah-30", timeout=15000)
+            return True, ""
+        page("a surah's page never opened before (opens in the reader)", P + "surah/67.html", surah_page, 3000)
         page("The Quran in Your Life", P + "life.html", has("a[href*='life/']", 20))
         page("a life section", P + "life/children.html", has(".lq-verse, .lq-card, article", 5))
         page("Hadith: the highlights", P + "hadith.html", None, 2500)

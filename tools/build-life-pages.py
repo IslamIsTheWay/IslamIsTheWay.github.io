@@ -602,14 +602,15 @@ def build():
 
 
 def sitemap_text(files):
-    """The site's own rows, then these pages, then the verse pages' rows — the
-    order build-verse-pages.py keeps too (it keeps every row that is not a
-    verse page, then writes its own after them), so neither undoes the other."""
+    """The site's own rows, then these pages, then the verse and surah pages'
+    rows — the order build-verse-pages.py keeps too (it keeps every row that is
+    not its own, then writes its own after them), so neither undoes the other."""
     sm = io.open(os.path.join(REPO, "sitemap.xml"), encoding="utf-8").read()
     lines = [l for l in sm.split(NL) if l.strip() and "</urlset>" not in l]
     mine = lambda l: ("/life/" in l) or ("/life.html<" in l)
-    root = [l for l in lines if not mine(l) and "/verse/" not in l]
-    verse = [l for l in lines if "/verse/" in l]
+    theirs = lambda l: "/verse/" in l or "/surah/" in l
+    root = [l for l in lines if not mine(l) and not theirs(l)]
+    verse = [l for l in lines if theirs(l)]
     rows = []
     for name in sorted(files, key=lambda n: (n != "life.html", n)):
         rows.append("  <url><loc>%s%s</loc><changefreq>monthly</changefreq><priority>%s</priority></url>"

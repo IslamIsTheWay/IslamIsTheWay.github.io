@@ -201,7 +201,12 @@
       (under ? '<button type="button" class="xp-under" onclick="iitwJumpToTadabburVerse(' + under + ')">🧠 ' +
         both("Explained word by word together with verse " + under + " ↑", "شُرحت كلمةً كلمةً مع الآية " + toArabicDigits(under) + " ↑") + '</button>' : "") +
       (typeof iitwRaghibAyahHtml === "function" ? iitwRaghibAyahHtml(s, a) : "") +
-      (ok ? "" : failHtml());
+      (ok ? "" : failHtml()) +
+      /* Its own page (verse/<surah>-<ayah>.html, tools/build-verse-pages.py;
+         every verse has one): the address to share, and the one search
+         engines list. */
+      '<a class="tad-ownpage" href="verse/' + s + '-' + a + '.html">' +
+        both("This verse on its own page — to share or keep", "هذه الآية في صفحةٍ مستقلّة — للمشاركة أو الحفظ") + '</a>';
     box.setAttribute("data-full", ok ? "1" : "0");
   }
 

@@ -1518,7 +1518,7 @@ function iitwTwinHref(raw) {
   if (path === "." || path === "./") path = "index.html";
   else if (path.indexOf("./") === 0) path = path.slice(2);
   if (!path || path.indexOf("ar/") === 0) return null;
-  if (IITW_TWIN_TOP.indexOf(path) < 0 && !/^(?:life|verse)\/[a-z0-9-]+\.html$/.test(path)) return null;
+  if (IITW_TWIN_TOP.indexOf(path) < 0 && !/^(?:life|verse|surah)\/[a-z0-9-]+\.html$/.test(path)) return null;
   return lead + "ar/" + path + rest;
 }
 

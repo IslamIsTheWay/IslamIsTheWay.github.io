@@ -54,7 +54,7 @@ def check(cond, msg):
 # there, so a test in Arabic opens it directly (twin=False opens the English
 # address and lets the redirect happen, which is what the redirect tests want).
 AR_TWIN = re.compile(r"^(?:(?:index|quran|prophets|companions|hadith|sunnah|stories|judgement|golden|guidance|"
-                     r"life|verify|courses|search)\.html|life/[a-z-]+\.html|verse/[0-9a-z-]+\.html)(?=$|[?#])")
+                     r"life|verify|courses|search)\.html|life/[a-z-]+\.html|verse/[0-9a-z-]+\.html|surah/[0-9]+\.html)(?=$|[?#])")
 
 
 def ar_address(page):
@@ -1522,7 +1522,7 @@ def staff_stats_say_when_the_counter_fails(ctx):
     check(pg.inner_text("#statTotal") == "5,123", "the total was not shown: %r" % pg.inner_text("#statTotal"))
     rows = pg.inner_text("#statPages")
     nums = pg.evaluate("() => [...document.querySelectorAll('#statPages .stat-row > strong')].map(e => e.innerText)")
-    check("Verse explanation pages" in rows and nums and all(re.fullmatch(r"[\d,]+", x) for x in nums),
+    check("Verse pages" in rows and "Surah pages" in rows and nums and all(re.fullmatch(r"[\d,]+", x) for x in nums),
           "the page rows are wrong: %r %r" % (rows[:200], nums))
     check("Logout" not in rows, "the Logout link is listed as a page")
     check(pg.locator("#statClicks").count() == 0 and "Sections clicked" not in pg.inner_text("#analyticsPanel"),
@@ -1750,6 +1750,53 @@ AUDIO_STUB = ("window.__played=[];window.__el=null;"
               "HTMLMediaElement.prototype.play=function(){window.__played.push(this.src);window.__el=this;"
               "return (window.__refuse?Promise.reject(Object.assign(new Error('no'),{name:'NotAllowedError'})):Promise.resolve());};"
               "HTMLMediaElement.prototype.pause=function(){};")
+
+
+@scenario
+def every_verse_and_surah_has_a_page(ctx):
+    """29 December 2026, tools/build-verse-pages.py: all 6,236 verses and 114
+    surahs have an address of their own in each language, for search engines
+    (Google's own list of what people typed: verse numbers and the first words
+    of a verse). Each address holds ONE language, its files are named by
+    content, and the data its scripts fetch later still carries the site's
+    stamp."""
+    n = {d: len([f for f in os.listdir(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), d)) if f.endswith(".html")])
+         for d in ("verse", "ar/verse", "surah", "ar/surah")}
+    check(n == {"verse": 6237, "ar/verse": 6237, "surah": 114, "ar/surah": 114}, "pages missing or left over: %r" % n)
+    asked = []
+    ctx.on("request", lambda r: asked.append(r.url) if "/js/" in r.url else None)
+    pg = open_page(ctx, "verse/50-4.html")          # a verse with no tadabbur entry
+    check(pg.title().startswith("Quran 50:4 — Surah Qaf, Ayah 4"), "the title does not carry the verse's number: " + pg.title())
+    html_en = pg.evaluate("() => fetch(location.pathname).then(r => r.text())")
+    check("ar-only" not in html_en.split("</head>")[1] and "?v=" not in html_en,
+          "the English address still holds Arabic parts or a version stamp")
+    check(visible_count(pg, ".vp-life-card") == 1 and visible_count(pg, ".vp-en") == 1, "no meaning, or not what it asks")
+    check(visible_count(pg, ".xp-tie") == 1 and visible_count(pg, ".xp-note") == 1, "the verses that explain it, or the notes, are missing")
+    check(all(re.search(r"[?&](h|v)=[0-9a-f]+", u) for u in asked if "/stamp.js" not in u),
+          "a file without a version: %r" % [u for u in asked if "?" not in u][:3])
+    pg.click(".xp-tie .tad-ref a")
+    pg.wait_for_url("**/verse/15-86.html", timeout=8000)
+    check(pg.evaluate("() => getComputedStyle(document.querySelector('.vp-verse .q-hafs')).fontFamily").find("KFGQPC") >= 0,
+          "the verse is not in the Mushaf's font")
+    check(not pg._errors, "errors on a verse page: %s" % pg._errors[:2])
+    pg.goto(BASE + "surah/67.html", wait_until="networkidle")
+    check(visible_count(pg, ".sp-ayah") == 30 and visible_count(pg, ".sp-ask") >= 5, "Surah al-Mulk's page is not whole")
+    check(pg.get_attribute("#v30 .sp-n", "href") == "verse/67-30.html", "a verse there does not lead to its page")
+    pg.goto(BASE + "verse/index.html", wait_until="networkidle")
+    check(visible_count(pg, ".si-item") == 114, "the list of surahs is not 114")
+    pg.close()
+    pg = open_page(ctx, "verse/50-4.html", lang="ar")
+    check("قد علمنا ما تنقص الأرض منهم" in pg.title(), "the Arabic title does not carry the verse's words: " + pg.title())
+    body = pg.evaluate("() => fetch(location.pathname).then(r => r.text())").split("</head>")[1]
+    check("en-only" not in body, "the Arabic address still holds English parts")
+    check(visible_count(pg, ".vp-mean") == 1 and visible_count(pg, ".xp-words li") == 2, "no Muyassar, or no hard words")
+    left = pg.evaluate("() => { const w = document.createTreeWalker(document.querySelector('.verse-page'), 4), o = []; while (w.nextNode()) "
+                       "{ const t = w.currentNode; if (t.parentElement.getClientRects().length && /[A-Za-z]{3,}/.test(t.data.replace(/QuranEnc.com/g, ''))) o.push(t.data.trim()); } return o; }")
+    check(not left, "English on the Arabic verse page: %r" % left[:3])
+    check(not pg._errors, "errors on the Arabic verse page: %s" % pg._errors[:2])
+    pg.goto(BASE + "ar/surah/112.html", wait_until="networkidle")
+    check(visible_count(pg, ".sp-ayah") == 4 and visible_count(pg, ".sp-basmala") == 1, "al-Ikhlas's Arabic page is not whole")
+    return pg
 
 
 @scenario

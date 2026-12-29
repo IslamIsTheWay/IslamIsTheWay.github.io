@@ -1,36 +1,53 @@
 # -*- coding: utf-8 -*-
-"""Give every explained verse a page of its own — for search engines, and to share.
+"""A page for every verse and every surah — for search engines, and to share.
 
 WHY. Google cannot list content that only appears behind a #link. Every
 explanation on the Quran page lived inside quran.html and was reachable only as
-quran.html#surah-2-255, and Google's own guidance is not to use fragments to
-load different content. So the whole site could appear in search results as at
-most the 13 pages in sitemap.xml, and someone searching "meaning of Ayat
-al-Kursi" could never land on the explanation of it.
+quran.html#surah-2-255, so someone searching "meaning of Ayat al-Kursi" could
+never land on the explanation of it. Until 29 December 2026 only the verses in
+js/tadabbur.js had a page. Google Search Console, read that day, showed what
+people type: verse numbers ("24 30", "47-38", "quran 8 30") and the first words
+of a verse. So now:
 
-WHAT. verse/<surah>-<ayah>.html for every entry in js/tadabbur.js, with the
-explanation in the HTML itself — both languages, its own title, description,
-canonical URL and social-preview tags — and verse/index.html listing them all.
+  verse/<surah>-<ayah>.html   all 6,236 verses: the verse, its meaning, what it
+                              asks of you with an example, its hard words, the
+                              verses that explain it, and, where they exist, the
+                              tadabbur entry and ar-Raghib's part;
+  surah/<n>.html              all 114 surahs: every verse with its meaning and,
+                              under each passage, what it asks;
+  verse/index.html            the 114 surahs, each leading to its page.
+
+ONE LANGUAGE PER ADDRESS. Every page is written twice, here: the English one at
+its address and the Arabic one under ar/ (tools/arpages.py makes its head and
+links). Each keeps only its own language (only(), below): half the weight, and
+a search engine reads one language. A reader who switches goes to the other
+address (js/i18n.js); offline, sw.js opens the verse in the reader instead.
+
+NO VERSION STAMP IN THEM. 12,700 pages must not change on every release, so
+they name their files by content (css/style.css?h=<hash>, asset() below) and
+change only when one of those files does. js/stamp.js, which has no version,
+tells their scripts the site's stamp for the data files they fetch later.
 
 RULES THIS KEEPS.
   * The Quran is never typed: the verse comes from js/quran-text, the same
     source the reader uses, and every quotation inside the explanation is the
     one already in js/tadabbur.js (cut from the Mushaf when it was written).
-  * One renderer: the markup mirrors iitwTadabburAyahHtml in js/quran.js, with
-    the same classes, so a verse page looks like the panel it came from. The
-    plain sentence comes FIRST, as it does there.
+    Titles and descriptions carry the verse's first words in everyday spelling
+    (tools/explain/plain-spelling.txt, the King Fahd Complex's own).
+  * One renderer: the markup mirrors iitwTadabburAyahHtml in js/quran.js and
+    js/explain.js, with the same classes, so a verse page looks like the box it
+    came from. The plain sentence comes FIRST, as it does there.
   * <base href="../"> lets the pages reuse the site's header, footer, styles
     and scripts unchanged. The one same-page link in the footer (#feedback) is
     rewritten to name this page, because under <base> a bare "#" would point
     at the home page.
 
-Run by ./bump-version.sh after it stamps the root pages, so these pages always
-carry the same ?v= stamp as the rest of the site.
+Run by ./bump-version.sh after tools/build-explain.py.
 
     python tools/build-verse-pages.py           write the pages
     python tools/build-verse-pages.py --check   exit 1 if the pages are out of date
 """
-import io, json, os, re, sys, html
+import datetime, hashlib, html, io, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import arpages   # the Arabic twins: hreflang links and the hints for ar/<page>
@@ -210,7 +227,7 @@ def entry_html(surah, a, explained, meta, words=""):
               '<div class="en-only">' + para(l.get("how")) + '</div>'
               '<div class="ar-only">' + para(l.get("howAr"), True) + '</div>')
         m = REF.search(l.get("ref", ""))
-        if m and (int(m.group(1)), int(m.group(2))) in explained:
+        if m:
             s2, a2 = int(m.group(1)), int(m.group(2))
             x += ('<a class="vp-linkpage" href="verse/%d-%d.html"><span class="en-only">Read its explanation →</span>'
                   '<span class="ar-only" dir="rtl">اقرأ شرحها ←</span></a>' % (s2, a2))
@@ -501,6 +518,61 @@ def xp_words(s, n):
             'rel="noopener">موسوعة القرآن الكريم QuranEnc.com</a>، الإصدار ١٫٠٫١</div></div></div>' % ("".join(rows), s))
 
 
+def verse_href(ref):
+    """'24:30-31' -> the page of its first verse"""
+    return "verse/%s.html" % ref.split("-")[0].replace(":", "-")
+
+
+def xp_notes(s, n):
+    """the translator's notes, on the English page (noteHtml in js/explain.js)"""
+    t = (xp("en", s).get("n") or {}).get(str(n))
+    if not t:
+        return ""
+    ps = lambda x: "".join("<p>%s</p>" % html.escape(p, quote=False) for p in x.split("\n") if p.strip())
+    return ('<div class="xp en-only"><div class="xp-sec xp-note"><div class="xp-label">📝 A translator’s notes on this verse</div>'
+            '<div class="xp-note-verse">%s</div>%s<div class="xp-src">Abdullah Hasan Yaqoub’s translation and notes, word for word '
+            'from <a href="https://quranenc.com/en/browse/english_yacob/%d" target="_blank" rel="noopener">QuranEnc.com</a>, '
+            'version 1.0.2</div></div></div>' % (ps(t[0]), ps(t[1]), s))
+
+
+_muy = {}
+
+
+def muyassar(s):
+    """js/muyassar/<surah>.js: one meaning per verse, or the same one on each
+    verse of a group the Muyassar explains together."""
+    if s not in _muy:
+        t = io.open(os.path.join(REPO, "js", "muyassar", "%d.js" % s), encoding="utf-8").read()
+        _muy[s] = json.loads(t[t.index("] = [") + 4: t.rindex("]") + 1])
+    return _muy[s]
+
+
+def muy_group(s, n):
+    """the verses that share verse n's meaning, as iitwMuyGroup in js/quran.js"""
+    m = muyassar(s)
+    i = j = n
+    while i > 1 and m[i - 2] == m[n - 1]:
+        i -= 1
+    while j < len(m) and m[j] == m[n - 1]:
+        j += 1
+    return i, j
+
+
+MUY_SRC = ('<div class="xp-src">من «التفسير الميسّر»، الصادر عن مجمع الملك فهد لطباعة المصحف الشريف، بنصّه من '
+           '<a href="https://quranenc.com/ar/browse/arabic_moyassar/%d" target="_blank" rel="noopener">موسوعة القرآن الكريم '
+           'QuranEnc.com</a>، الإصدار ١٫٠٫١</div>')
+
+
+def meaning_html(s, n, en):
+    """what the verse says: Saheeh International in English, the Muyassar in Arabic"""
+    i, j = muy_group(s, n)
+    label = "المعنى" if i == j else "معنى الآيات %s–%s معًا" % (ar_digits(i), ar_digits(j))
+    return ((('<p class="vp-en en-only">“%s”<span class="vp-src">Translation of the meaning: Saheeh International</span></p>\n' % en)
+             if en else "") +
+            '<div class="vp-mean ar-only" dir="rtl" lang="ar"><p><b>%s:</b> %s</p>%s</div>\n'
+            % (label, html.escape(muyassar(s)[n - 1], quote=False), MUY_SRC % s))
+
+
 def xp_ties(s, n, entry, surahs):
     """the verses that explain it, but not one the entry already quotes"""
     has = {m.group(1) for l in (entry or {}).get("links") or [] for m in [re.search(r"(\d+:\d+)", l.get("ref") or "")] if m}
@@ -515,12 +587,12 @@ def xp_ties(s, n, entry, surahs):
             by = [XP_BOOKS[k][i] for k in r[1]]
             if lang == "ar":
                 h += ('<div class="xp-tie"><div class="xp-tie-ar" dir="rtl"><span class="q-hafs">﴿%s﴾</span></div>'
-                      '<div class="tad-ref">سورة %s (%s:%s)</div><div class="xp-by">استشهد بها هنا: %s</div></div>'
-                      % (r[2], surahs[int(y)]["arabic"], ar_digits(y), ar_digits(v), "، و".join(by)))
+                      '<div class="tad-ref"><a href="%s">سورة %s (%s:%s)</a></div><div class="xp-by">استشهد بها هنا: %s</div></div>'
+                      % (r[2], verse_href(r[0]), surahs[int(y)]["arabic"], ar_digits(y), ar_digits(v), "، و".join(by)))
             else:
-                h += ('<div class="xp-tie"><div class="xp-tie-en">“%s”</div><div class="tad-ref">Surah %s (%s)</div>'
+                h += ('<div class="xp-tie"><div class="xp-tie-en">“%s”</div><div class="tad-ref"><a href="%s">Surah %s (%s)</a></div>'
                       '<div class="xp-by">Quoted here by %s</div></div>'
-                      % (html.escape(r[2], quote=False), surahs[int(y)]["name"], r[0], " and ".join(by)))
+                      % (html.escape(r[2], quote=False), verse_href(r[0]), surahs[int(y)]["name"], r[0], " and ".join(by)))
         label = (("Verses that explain this one" if len(rows) > 1 else "A verse that explains this one") if lang == "en"
                  else ("آياتٌ تشرح هذه الآية" if len(rows) > 1 else "آيةٌ تشرح هذه الآية"))
         out.append('<div class="xp %s-only"%s><div class="xp-sec xp-ties"><div class="xp-label">🔗 %s</div>%s</div></div>'
@@ -604,6 +676,83 @@ def shell():
 # (listen.js says its failures through iitwSay), before i18n.js (which fires
 # "iitw-lang", on which listen.js rebuilds the reciter names).
 # surah-names.js: BEFORE i18n.js, which reads it to translate "Surah X".
+_asset = {}
+
+
+def asset(path):
+    """css/style.css?h=<hash>: the file named by what is in it. Line endings
+    are normalised, so every checkout names it alike."""
+    if path not in _asset:
+        raw = io.open(os.path.join(REPO, path), "rb").read().replace(b"\r\n", b"\n")
+        _asset[path] = path + "?h=" + hashlib.md5(raw).hexdigest()[:10]
+    return _asset[path]
+
+
+CLOSE = {}
+
+
+def only(s, drop):
+    """s without its elements of the other language: class "ar-only" on the
+    English page, "en-only" on the Arabic one. Nothing else is touched."""
+    out, pos, seek = [], 0, 0
+    mine = re.compile(r'<([a-zA-Z][a-zA-Z0-9]*)[^<>]*?\sclass="[^"]*(?<![\w-])%s(?![\w-])[^"]*"[^<>]*>' % drop)
+    while True:
+        k = s.find(drop, seek)
+        if k < 0:
+            break
+        m = mine.match(s, s.rfind("<", 0, k))
+        if not m or m.end() <= k:           # the words, not a class
+            seek = k + len(drop)
+            continue
+        out.append(s[pos:m.start()])
+        name, depth = m.group(1).lower(), 1
+        if name not in CLOSE:
+            CLOSE[name] = re.compile(r"<(/?)%s(?=[\s>/])" % name, re.I)
+        for c in CLOSE[name].finditer(s, m.end()):
+            depth += -1 if c.group(1) else 1
+            if not depth:
+                break
+        if depth:
+            raise SystemExit("only(%s): <%s> is never closed" % (drop, name))
+        pos = seek = s.index(">", c.end()) + 1
+    out.append(s[pos:])
+    return "".join(out)
+
+
+HEAD_NOISE = re.compile(r"\n?[ \t]*<!--.*?-->|/\*.*?\*/\s*", re.S)
+
+
+# The words a mould is filled with; none can occur in a real page.
+MOULD = dict(rel="dir/@PATH@.html", title="@TITLE.EN@", desc="@DESC.EN@", title_ar="عنوانٌ@هنا", desc_ar="وصفٌ@هنا", ld="@LD@", body="@BODY@")
+
+
+def mould(head, header, footer, stamp, scripts, ctx):
+    """A page's two addresses, finished but for its own words: the English and,
+    through tools/arpages.py, its Arabic twin; one language in each."""
+    m = MOULD
+    src = page(m["title"], m["desc"], SITE + m["rel"], header, footer, head, m["body"], stamp, m["rel"],
+               '  <script type="application/ld+json">%s</script>\n' % m["ld"], scripts_list=scripts,
+               title_ar=m["title_ar"], desc_ar=m["desc_ar"], by_content=True)
+    out = []
+    for t, drop in ((arpages.HINT_RE.sub("", src), "ar-only"), (arpages.arabic(src, m["rel"], ctx), "en-only")):
+        i = t.index("</head>")
+        out.append(HEAD_NOISE.sub("", t[:i]) + only(t[i:], drop))
+    return out
+
+
+def fill(form, rel, title, desc, ld, body, arabic=False):
+    m = MOULD
+    return (form.replace(m["title_ar" if arabic else "title"], html.escape(title, quote=True))
+                .replace(m["desc_ar" if arabic else "desc"], html.escape(desc, quote=True))
+                .replace(m["rel"], rel).replace(m["ld"], ld).replace(m["body"], body))
+
+
+def crumbs_json(trail):
+    return json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        dict({"@type": "ListItem", "position": i, "name": name}, **({"item": url} if url else {}))
+        for i, (name, url) in enumerate(trail, 1)]}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
+
 SCRIPTS = ["share.js", "main.js", "reciters.js", "listen.js", "reading.js", "nav.js",
            "surah-names.js", "i18n.js"]
 
@@ -633,13 +782,18 @@ def crumbs_ld(trail):
 
 
 def page(title, desc, url, header, footer, head, body, stamp, self_path, ld="", scripts_list=None,
-         title_ar=None, desc_ar=None):
+         title_ar=None, desc_ar=None, by_content=False):
     """title/desc are the English page's; title_ar/desc_ar its Arabic twin's
     (ar/<self_path>, written by tools/arpages.py from the two hint tags)."""
     if not (title_ar and desc_ar):
         raise SystemExit(self_path + ": no Arabic title/description for its Arabic twin")
     foot = footer.replace('href="#feedback"', 'href="%s#feedback"' % self_path)
-    scripts = "".join('  <script src="js/%s?v=%s"></script>\n' % (j, stamp) for j in (scripts_list or SCRIPTS))
+    if by_content:      # see "NO VERSION STAMP IN THEM" at the top
+        head = re.sub(r"css/style\.css\?v=\d+", asset("css/style.css"), head)
+        scripts = '  <script src="js/stamp.js"></script>\n' + "".join(
+            '  <script src="%s"></script>\n' % asset("js/" + j) for j in (scripts_list or SCRIPTS))
+    else:
+        scripts = "".join('  <script src="js/%s?v=%s"></script>\n' % (j, stamp) for j in (scripts_list or SCRIPTS))
     out = (head.replace("@@TITLE@@", html.escape(title, quote=True))
                .replace("@@DESC@@", html.escape(desc, quote=True))
                .replace("@@URL@@", url)
@@ -650,142 +804,365 @@ def page(title, desc, url, header, footer, head, body, stamp, self_path, ld="", 
     return out
 
 
+# ---------------------------------------------------------------- titles and descriptions
+# The verse's first words as people type them, in the Arabic title: Google
+# Search Console (29 December 2026) showed readers searching by the words of a
+# verse and by its number, so the title carries both.
+_plain = {}
+YA = re.compile(r"(?<![\u0621-\u064a])(و?يا)(?!بس|سين)([\u0621-\u064a]{2,})")
+# never the last word of a cut opening: a verse stopped on one of these says
+# nothing, or says something else
+WEAK = set("من في على إلى عن أن إن ما لا إلا لم لن أو ثم قد لو ألا بل هل يا ويا كل ذا الذين الذي التي وما ولا فلا وإن "
+           "فإن وإذا إذا إذ وإذ كما حتى ولو أم بين مع عند غير بعد قبل وهو هو هم وهم كان كانوا وكان ليس إنا إنما وأن "
+           "ولكن لكن وقد ولقد لقد فإذا فلما ولما لما وعلى وفي ومن فمن كانت والذين والذي أيها له لهم لكم به بها فيها "
+           "فيه منه منها عليه عليهم عليكم هذا هذه ذلك تلك الله ويل فويل".split())
+
+
+def spelled(s, n):
+    if not _plain:
+        for l in io.open(os.path.join(REPO, "tools", "explain", "plain-spelling.txt"), encoding="utf-8"):
+            if not l.startswith("#"):
+                k, t = l.rstrip("\r\n").split("\t")
+                _plain[tuple(int(x) for x in k.split(":"))] = YA.sub(r"\1 \2", t)
+    return _plain[s, n]
+
+
+def opening(s, n, limit):
+    words, out = spelled(s, n).split(), []
+    for w in words:
+        if out and len(" ".join(out + [w])) > limit:
+            break
+        out.append(w)
+    while len(out) < len(words) and len(out) > 2 and out[-1] in WEAK:
+        out.pop()
+    return " ".join(out) + ("…" if len(out) < len(words) else "")
+
+
+def verse_titles(meta, s, n):
+    name = NAMED.get((s, n))
+    a = ar_digits(n)
+    if name:
+        return ("%s (Quran %d:%d): meaning in simple words" % (name[0][0].upper() + name[0][1:], s, n),
+                "تفسير %s — سورة %s، الآية %s: «%s»" % (name[1], meta["arabic"], a, opening(s, n, 30)))
+    return ("Quran %d:%d — Surah %s, Ayah %d: meaning in simple words" % (s, n, meta["name"], n),
+            "تفسير «%s» — سورة %s، الآية %s" % (opening(s, n, 38), meta["arabic"], a))
+
+
+def verse_descs(meta, s, n, en, entry, asks):
+    """our own words, each page's its own: the plain sentence where there is
+    one, else the verse's opening and what it asks"""
+    if entry and entry.get("plain") and entry.get("plainAr"):
+        return plain_text(entry["plain"], 155), plain_text(entry["plainAr"], 155)
+    first = "“%s” — " % plain_text(en, 62) if en else ""
+    if asks:
+        return (plain_text(first + asks[0][2], 158), plain_text("«%s»: %s" % (opening(s, n, 40), asks[1][2]), 158))
+    return (plain_text(first + "its meaning in simple words, the verses that explain it, and how to read it today.", 158),
+            "معنى الآية %s من سورة %s بكلامٍ بسيط، ومعاني كلماتها الصعبة، والآيات التي تشرحها." % (ar_digits(n), meta["arabic"]))
+
+
+def under_entry(ayat, n):
+    """The verse a passage's entry stands on, when the tadabbur explains verse
+    n inside it (entryOf in js/explain.js)."""
+    if any(e["n"] == n for e in ayat):
+        return 0
+    return next((e["n"] for e in reversed(ayat)
+                 if e["n"] < n < e["n"] + len(str(e.get("ar") or "").split(" • "))), 0)
+
+
+# ---------------------------------------------------------------- the verse page
+def verse_body(sn, n, meta, qt, entry, ayat, cards, surahs):
+    last = len(qt["a"])
+    en = (qt.get("e") or [""] * last)[n - 1] or ""
+    verse = qt["a"][n - 1].replace("\u00a0", " ").strip()
+    name = NAMED.get((sn, n))
+    asks = [ask_of("en", sn, n), ask_of("ar", sn, n)]
+    rg = rg_verse_html(sn, n, surahs)
+    if not entry and "rg-none" in rg:
+        rg = ""
+    parts = xp_ties(sn, n, entry, surahs) + xp_notes(sn, n) + rg
+    life = life_block(cards, n, sn)
+    box = '<div class="tad-ayah vp-entry" style="display:block;">%s</div>\n'
+    if entry:
+        inner = box % (entry_html(sn, entry, None, meta, xp_words(sn, n)) + parts) + life
+    else:
+        u = under_entry(ayat, n)
+        parts = xp_words(sn, n) + parts
+        if u:
+            parts += ('<a class="vp-linkpage" href="verse/%d-%d.html"><span class="en-only">🧠 Explained word by word together '
+                      'with verse %d →</span><span class="ar-only" dir="rtl">🧠 شُرحت كلمةً كلمةً مع الآية %s ←</span></a>'
+                      % (sn, u, u, ar_digits(u)))
+        inner = life + (box % parts if parts else "")
+    nav = '<nav class="vp-pager">'
+    if n > 1:
+        nav += ('<a href="verse/%d-%d.html"><span class="en-only">← Verse %d</span>'
+                '<span class="ar-only" dir="rtl">الآية %s →</span></a>' % (sn, n - 1, n - 1, ar_digits(n - 1)))
+    nav += ('<a href="quran.html#surah-%d-%d" class="vp-reader"><span class="en-only">Open in the Quran reader</span>'
+            '<span class="ar-only" dir="rtl">افتحها في المصحف</span></a>' % (sn, n))
+    if n < last:
+        nav += ('<a href="verse/%d-%d.html"><span class="en-only">Verse %d →</span>'
+                '<span class="ar-only" dir="rtl">← الآية %s</span></a>' % (sn, n + 1, n + 1, ar_digits(n + 1)))
+    nav += ('</nav>\n<p class="vp-all"><a href="surah/%d.html#v%d"><span class="en-only">The whole of Surah %s, verse by verse, '
+            'with its meaning →</span><span class="ar-only" dir="rtl">سورة %s كاملةً، آيةً آيةً، بمعانيها ←</span></a></p>'
+            % (sn, n, meta["name"], meta["arabic"]))
+    # Share as a picture (js/share.js): the verse is read from the page itself,
+    # so its Arabic is never written twice. Its sentence is the plain one, or
+    # what the verse asks (never one that quotes the Mushaf inside it: the
+    # picture draws the sentence in the page's own typeface).
+    own = [((entry or {}).get(k) or "", a[2] if a and "q-hafs" not in a[2] else "") for k, a in
+           (("plain", asks[0]), ("plainAr", asks[1]))]
+    nav += ('<div class="vp-share"><button type="button" class="share-verse" data-surah="%d" data-ayah="%d"'
+            ' data-verse-from=".vp-verse .q-hafs" data-ref="%s" data-ref-ar="%s" data-plain="%s" data-plain-ar="%s">'
+            '<span class="en-only">Share as a picture</span><span class="ar-only" dir="rtl">شارك صورة</span></button></div>'
+            % (sn, n, html.escape("%s %d:%d" % (meta["name"], sn, n), quote=True),
+               html.escape("سورة %s، الآية %s" % (meta["arabic"], ar_digits(n)), quote=True),
+               html.escape(plain_text(own[0][0] or own[0][1], 2000), quote=True),
+               html.escape(plain_text(own[1][0] or own[1][1], 2000), quote=True)))
+    h1 = (("%s — Quran %d:%d" % (name[0][0].upper() + name[0][1:], sn, n),
+           "تفسير %s — سورة %s، الآية %s" % (name[1], meta["arabic"], ar_digits(n))) if name else
+          ("Quran %d:%d — Surah %s, verse %d" % (sn, n, meta["name"], n),
+           "تفسير الآية %s من سورة %s" % (ar_digits(n), meta["arabic"])))
+    return (
+        '<section class="verse-page"><div class="container">\n'
+        '<nav class="vp-crumbs"><a href="quran.html"><span class="en-only">Quran Library</span>'
+        '<span class="ar-only" dir="rtl">مكتبة القرآن</span></a> › '
+        '<a href="surah/%d.html"><span class="en-only">Surah %s</span><span class="ar-only" dir="rtl">سورة %s</span></a> › '
+        '<span class="en-only">Verse %d</span><span class="ar-only" dir="rtl">الآية %s</span></nav>\n'
+        '<h1 class="vp-title"><span class="en-only">%s</span><span class="ar-only" dir="rtl">%s</span></h1>\n'
+        '<div class="tad-verse-ar vp-verse" dir="rtl" lang="ar"><span class="q-hafs">﴿%s﴾</span></div>\n'
+        '%s%s%s%s\n</div></section>'
+        % (sn, meta["name"], meta["arabic"], n, ar_digits(n), h1[0], h1[1], verse,
+           LISTEN % (sn, n), meaning_html(sn, n, en), inner, nav)), rg
+
+
+# ---------------------------------------------------------------- the surah page
+def surah_body(sn, meta, qt, surahs, story):
+    last = len(qt["a"])
+    e = qt.get("e") or [""] * last
+    muy = muyassar(sn)
+    asks = {}
+    for i, lang in enumerate(("en", "ar")):
+        for r in xp(lang, sn).get("a") or []:
+            asks.setdefault((r[0], r[1]), [None, None])[i] = r
+    ends = {}
+    for (a, b), pair in asks.items():
+        if pair[0] and pair[1]:
+            ends.setdefault(b, []).append((a, b, pair))
+    makkan = not meta["place"].lower().startswith("med")
+    h = ['<section class="verse-page surah-page"><div class="container">\n'
+         '<nav class="vp-crumbs"><a href="quran.html"><span class="en-only">Quran Library</span>'
+         '<span class="ar-only" dir="rtl">مكتبة القرآن</span></a> › '
+         '<a href="verse/index.html"><span class="en-only">All the surahs</span><span class="ar-only" dir="rtl">كلّ السور</span></a> › '
+         '<span class="en-only">Surah %s</span><span class="ar-only" dir="rtl">سورة %s</span></nav>\n'
+         '<h1 class="vp-title"><span class="en-only">Surah %s: every verse, in simple words</span>'
+         '<span class="ar-only" dir="rtl">تفسير سورة %s بكلامٍ بسيط، آيةً آيةً</span></h1>\n'
+         % (meta["name"], meta["arabic"], meta["name"], meta["arabic"]),
+         '<p class="vp-lead"><span class="en-only">Surah %d of the Quran, “%s”: %d verses, %s. Here is each verse with its '
+         'meaning and, under each passage, 🌱 what it asks of you today, with an example. The link under a verse opens its own '
+         'page: the verses that explain it, and more.</span>'
+         '<span class="ar-only" dir="rtl">السورة رقم %s في المصحف، %s، وعدد آياتها %s. هنا كلّ آيةٍ ومعناها، وتحت كلّ مقطعٍ 🌱 ما '
+         'يطلبه منك اليوم بمثالٍ من الحياة. والرابط تحت الآية يفتح صفحتها: معاني كلماتها، والآيات التي تشرحها، والمزيد.</span></p>\n'
+         % (sn, meta["meaning"], last,
+            "revealed in Makkah" if makkan else "revealed in Madinah",
+            ar_digits(sn), "مكّيّة" if makkan else "مدنيّة", ar_digits(last)),
+         '<p class="sp-open"><a class="btn btn-primary" href="quran.html#surah-%d"><span class="en-only">Read and listen in the '
+         'Quran reader</span><span class="ar-only" dir="rtl">اقرأها واستمع إليها في المصحف</span></a></p>\n' % sn]
+    if story:
+        rows = "".join('<li><a href="surah/%d.html#v%d"><span class="en-only">%d–%d</span><span class="ar-only" dir="rtl">%s–%s</span></a> '
+                       '<span class="en-only">%s</span><span class="ar-only" dir="rtl">%s</span></li>'
+                       % (sn, m["from"], m["from"], m["to"], ar_digits(m["from"]), ar_digits(m["to"]), m["h"], m["hAr"])
+                       for m in story["movements"])
+        h.append('<div class="sp-story"><h2><span class="en-only">%s</span><span class="ar-only" dir="rtl">%s</span></h2>'
+                 '<p class="en-only">%s</p><p class="ar-only" dir="rtl">%s</p><ul>%s</ul></div>\n'
+                 % (story["title"], story["titleAr"], story["oneLine"], story["oneLineAr"], rows))
+    if last > 25:
+        step = 10 if last <= 130 else 20
+        h.append('<nav class="sp-jump"><span class="en-only">Go to verse</span><span class="ar-only" dir="rtl">اذهب إلى الآية</span> %s</nav>\n'
+                 % " ".join('<a href="surah/%d.html#v%d"><span class="en-only">%d</span><span class="ar-only">%s</span></a>'
+                            % (sn, v, v, ar_digits(v)) for v in [1] + list(range(step, last + 1, step))))
+    if sn not in (1, 9):
+        h.append('<div class="sp-basmala" dir="rtl" lang="ar"><span class="q-hafs">%s</span></div>\n'
+                 % surah_text(1)["a"][0].replace("\u00a0", " ").strip())
+    for n in range(1, last + 1):
+        i, j = muy_group(sn, n)
+        mean = ""
+        if n == j:
+            mean = ('<p class="sp-mean ar-only" dir="rtl">%s%s</p>'
+                    % ("" if i == j else "<b>معنى الآيات %s–%s معًا:</b> " % (ar_digits(i), ar_digits(j)),
+                       html.escape(muy[n - 1], quote=False)))
+        h.append('<div class="sp-ayah" id="v%d"><div class="sp-ar" dir="rtl" lang="ar"><span class="q-hafs">﴿%s﴾</span></div>%s%s'
+                 '<a class="sp-n" href="verse/%d-%d.html"><span class="en-only">Quran %d:%d explained →</span>'
+                 '<span class="ar-only" dir="rtl">شرح الآية %s ←</span></a></div>\n'
+                 % (n, qt["a"][n - 1].replace("\u00a0", " ").strip(),
+                    ('<p class="sp-mean en-only">%s</p>' % e[n - 1]) if e[n - 1] else "", mean, sn, n, sn, n, ar_digits(n)))
+        for a, b, (x, y) in ends.get(n, []):
+            one = a == b
+            h.append('<div class="sp-ask"><p class="en-only"><b>🌱 What %s of you:</b> %s</p><p class="ar-only" dir="rtl"><b>🌱 %s:</b> %s</p>%s%s</div>\n'
+                     % ("verse %d asks" % a if one else "verses %d–%d ask" % (a, b), x[2],
+                        "ماذا تطلب منك الآية %s" % ar_digits(a) if one else "ماذا تطلب منك الآيات %s–%s" % (ar_digits(a), ar_digits(b)), y[2],
+                        ('<p class="xp-ex en-only"><b>For example:</b> %s</p>' % x[3]) if len(x) > 3 and x[3] else "",
+                        ('<p class="xp-ex ar-only" dir="rtl"><b>مثال:</b> %s</p>' % y[3]) if len(y) > 3 and y[3] else ""))
+    h.append('<p class="xp-src en-only">Translation of the meaning: Saheeh International.</p><div class="ar-only" dir="rtl">%s</div>\n' % (MUY_SRC % sn))
+    nav = '<nav class="vp-pager">'
+    if sn > 1:
+        p = surahs[sn - 1]
+        nav += ('<a href="surah/%d.html"><span class="en-only">← Surah %s</span><span class="ar-only" dir="rtl">سورة %s →</span></a>'
+                % (sn - 1, p["name"], p["arabic"]))
+    nav += ('<a href="verse/index.html" class="vp-reader"><span class="en-only">All 114 surahs</span>'
+            '<span class="ar-only" dir="rtl">كلّ السور</span></a>')
+    if sn < 114:
+        p = surahs[sn + 1]
+        nav += ('<a href="surah/%d.html"><span class="en-only">Surah %s →</span><span class="ar-only" dir="rtl">← سورة %s</span></a>'
+                % (sn + 1, p["name"], p["arabic"]))
+    h.append(nav + "</nav>\n</div></section>")
+    return "".join(h)
+
+
+def index_body(surahs):
+    rows = "".join(
+        '<a class="si-item" id="s%d" href="surah/%d.html"><span class="si-n"><span class="en-only">%d</span><span class="ar-only">%s</span></span>'
+        '<span class="si-name"><span class="en-only">%s</span><span class="ar-only" dir="rtl">%s</span></span>'
+        '<span class="si-sub"><span class="en-only">%s · %d verses</span><span class="ar-only" dir="rtl">عدد الآيات %s</span></span></a>\n'
+        % (n, n, n, ar_digits(n), m["name"], m["arabic"], m["meaning"], m["verses"], ar_digits(m["verses"]))
+        for n, m in sorted(surahs.items()))
+    return ('<section class="verse-page"><div class="container">\n'
+            '<h1 class="vp-title"><span class="en-only">Every verse of the Quran, in simple words</span>'
+            '<span class="ar-only" dir="rtl">كلّ آيات القرآن، بكلامٍ بسيط</span></h1>\n'
+            '<p class="vp-lead"><span class="en-only">Choose a surah: every verse is there with its meaning, and each has its own page, '
+            'with what it asks of you and an example from today, its hard words, and the verses of the Quran that explain it.</span>'
+            '<span class="ar-only" dir="rtl">اختر سورة: تجد فيها كلّ آيةٍ ومعناها، ولكلّ آيةٍ صفحتها: ما تطلبه منك بمثالٍ من يومك، '
+            'ومعاني كلماتها الصعبة، والآيات التي تشرحها من القرآن نفسه.</span></p>\n'
+            '<div class="si-list">\n%s</div>\n</div></section>' % rows)
+
+
 def build():
+    """Every address this file writes (verse/, surah/ and their twins under
+    ar/) -> its text; and js/surah-names.js."""
     tad = load_const(os.path.join(REPO, "js", "tadabbur.js"), "TADABBUR")
     surahs = {s["n"]: s for s in load_const(os.path.join(REPO, "js", "data.js"), "SURAHS")}
+    stories = load_const(os.path.join(REPO, "js", "surah-story.js"), "SURAH_STORY")
     head, header, footer, stamp = shell()
-
-    explained = set()
-    for k, v in tad.items():
-        for a in v.get("ayat", []):
-            explained.add((int(k), a["n"]))
-
     life = life_links()
+    explained = {(int(k), a["n"]) for k, v in tad.items() for a in v.get("ayat", [])}
+    # js/surah-names.js is written by this same run, so the pages name the file
+    # it is about to be, not the one on the disk
+    names_js = surah_names_js(explained)
+    _asset["js/surah-names.js"] = "js/surah-names.js?h=" + hashlib.md5(names_js.encode("utf-8")).hexdigest()[:10]
+
+    # what tools/arpages.py needs to make a twin: every page that has one
+    pages = set(arpages.TOP) | {"verse/index.html", MOULD["rel"]}
+    index = life_entry(os.path.join(LIFE_DIR, "_index.js"), "_index")
+    pages |= {"life/%s.html" % s for part in index["parts"] for s in part["sections"]}
+    pages |= {"surah/%d.html" % s for s in surahs}
+    pages |= {"verse/%d-%d.html" % (s, n) for s, m in surahs.items() for n in range(1, m["verses"] + 1)}
+    ctx = {"pages": pages, "AR": {}, "SURAH_AR": {}}
+    moulds = {k: mould(head, header, footer, stamp, k and SCRIPTS + RG_SCRIPTS, ctx) for k in (False, True)}
+    # links to a page with a twin, in the words this file and the tadabbur write
+    # (arpages.relink, which reads any page, is 20 times slower)
+    href = re.compile(r'(<a\b[^<>]*?\shref=")([^"#?]+)')
+    twin = lambda m: m.group(1) + ("ar/" + m.group(2) if m.group(2) in pages else m.group(2))
+    attrs = {"en": re.compile(r' data-(?:ref|plain)-ar="[^"]*"'), "ar": re.compile(r' data-(?:ref|plain)="[^"]*"')}
+    here = {"Quran Library": "مكتبة القرآن", "Every verse, in simple words": "كلّ الآيات بكلامٍ بسيط"}
+    here.update(("Surah " + m["name"], "سورة " + m["arabic"]) for m in surahs.values())
+
     files = {}
-    index_rows = []
-    for sn in sorted(int(k) for k in tad):
-        meta = surahs[sn]
+
+    def add(rel, titles, descs, body, trail, raghib=False):
+        """trail: [(name, page or None)], the page itself last"""
+        en, ar = moulds[raghib]
+        name_ar = lambda n: here[n] if n in here else "الآية " + ar_digits(n[6:])
+        files[rel] = fill(en, rel, titles[0], descs[0], crumbs_json([(n, SITE + p if p else None) for n, p in trail]),
+                          attrs["en"].sub("", only(body, "ar-only")))
+        for v in (titles[1], descs[1]):
+            if not arpages.ARABIC.search(v) or arpages.LATIN_WORD.search(v):
+                raise SystemExit("%s: this title or description is not Arabic: %s" % (rel, v[:90]))
+        files["ar/" + rel] = fill(ar, rel, titles[1], descs[1],
+                                  crumbs_json([(name_ar(n), arpages.ar_url(p) if p else None) for n, p in trail]),
+                                  href.sub(twin, attrs["ar"].sub("", only(body, "en-only"))), True)
+
+    for sn, meta in sorted(surahs.items()):
         qt = surah_text(sn)
-        ayat = sorted(tad[str(sn)].get("ayat", []), key=lambda x: x["n"])
-        links_here = []
-        for i, a in enumerate(ayat):
-            n = a["n"]
-            verse = qt["a"][n - 1].replace(" ", " ").strip()
-            en = (qt.get("e") or [None] * 300)[n - 1] or ""
-            name = NAMED.get((sn, n))
-            ttl_en = "%s %d:%d%s — explained simply" % (meta["name"], sn, n,
-                                                         (" (" + name[0] + ")") if name else "")
-            ttl_ar = "شرح الآية %s من سورة %s%s" % (ar_digits(n), meta["arabic"],
-                                                   (" — " + name[1]) if name else "")
-            # One language per address since the Arabic twins (tools/arpages.py,
-            # 28 Dec 2026): this page's title and description are English, the
-            # twin's Arabic. They used to carry both, to be found in both.
-            title = ttl_en
-            desc = plain_text(a.get("plain"), 155)
-            desc_ar = plain_text(a.get("plainAr"), 155)
-            rg_html = rg_verse_html(sn, n, surahs)
-            fname = "%d-%d.html" % (sn, n)
-            url = SITE + "verse/" + fname
-            prev_a = ayat[i - 1]["n"] if i > 0 else None
-            next_a = ayat[i + 1]["n"] if i + 1 < len(ayat) else None
-            nav = '<nav class="vp-pager">'
-            if prev_a:
-                nav += ('<a href="verse/%d-%d.html"><span class="en-only">← Verse %d</span>'
-                        '<span class="ar-only" dir="rtl">الآية %s →</span></a>' % (sn, prev_a, prev_a, ar_digits(prev_a)))
-            nav += ('<a href="quran.html#surah-%d-%d" class="vp-reader"><span class="en-only">Open in the Quran reader</span>'
-                    '<span class="ar-only" dir="rtl">افتحها في المصحف</span></a>' % (sn, n))
-            if next_a:
-                nav += ('<a href="verse/%d-%d.html"><span class="en-only">Verse %d →</span>'
-                        '<span class="ar-only" dir="rtl">← الآية %s</span></a>' % (sn, next_a, next_a, ar_digits(next_a)))
-            nav += "</nav>"
-            # Share as a picture (js/share.js): the verse is read from the page
-            # itself, so its Arabic is never written twice.
-            nav += ('<div class="vp-share"><button type="button" class="share-verse" data-surah="%d" data-ayah="%d"'
-                    ' data-verse-from=".vp-verse .q-hafs" data-ref="%s" data-ref-ar="%s" data-plain="%s" data-plain-ar="%s">'
-                    '<span class="en-only">Share as a picture</span><span class="ar-only" dir="rtl">شارك صورة</span></button></div>'
-                    % (sn, n, html.escape("%s %d:%d" % (meta["name"], sn, n), quote=True),
-                       html.escape("سورة %s، الآية %s" % (meta["arabic"], ar_digits(n)), quote=True),
-                       html.escape(plain_text(a.get("plain"), 2000), quote=True),
-                       html.escape(plain_text(a.get("plainAr"), 2000), quote=True)))
-            body = (
-                '<section class="verse-page"><div class="container">\n'
-                '<nav class="vp-crumbs"><a href="quran.html"><span class="en-only">Quran Library</span>'
-                '<span class="ar-only" dir="rtl">مكتبة القرآن</span></a> › '
-                '<a href="verse/index.html#s%d"><span class="en-only">%s</span><span class="ar-only" dir="rtl">%s</span></a> › '
-                '<span class="en-only">Verse %d</span><span class="ar-only" dir="rtl">الآية %s</span></nav>\n'
-                '<h1 class="vp-title"><span class="en-only">%s %d:%d%s — explained simply</span>'
-                '<span class="ar-only" dir="rtl">%s</span></h1>\n'
-                '<div class="tad-verse-ar vp-verse" dir="rtl" lang="ar"><span class="q-hafs">﴿%s﴾</span></div>\n'
-                '%s'
-                '%s'
-                '<div class="tad-ayah vp-entry" style="display:block;">%s</div>\n'
-                '%s'
-                '%s\n'
-                '</div></section>'
-            ) % (sn, meta["name"], meta["arabic"], n, ar_digits(n),
-                 meta["name"], sn, n, (" — " + name[0]) if name else "",
-                 ttl_ar,
-                 verse,
-                 LISTEN % (sn, n),
-                 ('<p class="vp-en en-only">“' + en + '”</p>\n') if en else "",
-                 entry_html(sn, a, explained, meta, xp_words(sn, n)) + xp_ties(sn, n, a, surahs) + rg_html,
-                 life_block(life.get((sn, n)), n, sn),
-                 nav)
-            files[fname] = page(title, desc, url, header, footer, head, body, stamp, "verse/" + fname,
-                                crumbs_ld([("Quran Library", SITE + "quran.html"),
-                                           ("Surah " + meta["name"], SITE + "verse/index.html#s%d" % sn),
-                                           ("Verse %d" % n, None)]),
-                                scripts_list=(SCRIPTS + RG_SCRIPTS) if "rg-full-btn" in rg_html else None,
-                                title_ar=ttl_ar, desc_ar=desc_ar)
-            links_here.append('<a href="verse/%d-%d.html">%s</a>' % (sn, n, ar_digits(n) if False else n))
-        index_rows.append(
-            '<div class="vp-index-surah" id="s%d"><h2><span class="en-only">%d. %s</span>'
-            '<span class="ar-only" dir="rtl">%s. %s</span></h2><div class="vp-index-verses">%s</div></div>'
-            % (sn, sn, meta["name"], ar_digits(sn), meta["arabic"], " ".join(
-                '<a href="verse/%d-%d.html"><span class="en-only">%d:%d</span><span class="ar-only">%s</span></a>'
-                % (sn, a["n"], sn, a["n"], ar_digits(a["n"])) for a in ayat)))
-
-    total = sum(len(v.get("ayat", [])) for v in tad.values())
-    idx_body = (
-        '<section class="verse-page"><div class="container">\n'
-        '<h1 class="vp-title"><span class="en-only">Every explained verse</span>'
-        '<span class="ar-only" dir="rtl">كلّ الآيات المشروحة</span></h1>\n'
-        '<p class="vp-lead"><span class="en-only">Each verse here has its own page: what it says in plain words, why it '
-        'is worded the way it is, what people get wrong about it, and where the Quran completes the thought — with '
-        'every claim graded. %d explanations across all 114 surahs.</span>'
-        '<span class="ar-only" dir="rtl">لكلّ آيةٍ هنا صفحتُها: ما تقوله بكلامٍ بسيط، ولماذا جاءت بهذه الألفاظ، وما يُخطئ '
-        'الناسُ فيه، وأين يُتمّ القرآنُ معناها — مع درجة كلّ قول. %s شرحًا في سور القرآن كلّها.</span></p>\n'
-        '%s\n</div></section>'
-    ) % (total, ar_digits(total), "\n".join(index_rows))
-    files["index.html"] = page("Every explained verse of the Quran, in plain words",
-                               "%d explanations of the Quran's verses in plain words — what each says, why it is "
-                               "worded that way, and where the Quran completes it." % total,
-                               SITE + "verse/index.html", header, footer, head, idx_body, stamp, "verse/index.html",
-                               title_ar="كل الآيات المشروحة من القرآن، بكلامٍ بسيط",
-                               desc_ar="%s شرحًا لآيات القرآن بكلامٍ بسيط: ما تقوله كل آية، ولماذا جاءت بهذه "
-                                       "الألفاظ، وأين يُتمّ القرآن معناها." % ar_digits(total))
-    return files
+        ayat = sorted((tad.get(str(sn)) or {}).get("ayat", []), key=lambda x: x["n"])
+        entries = {a["n"]: a for a in ayat}
+        for n in range(1, len(qt["a"]) + 1):
+            entry = entries.get(n)
+            body, rg = verse_body(sn, n, meta, qt, entry, ayat, life.get((sn, n)), surahs)
+            en = (qt.get("e") or [""] * 300)[n - 1] or ""
+            asks = [ask_of("en", sn, n), ask_of("ar", sn, n)]
+            add("verse/%d-%d.html" % (sn, n), verse_titles(meta, sn, n),
+                verse_descs(meta, sn, n, en, entry, asks if asks[0] and asks[1] else None), body,
+                [("Quran Library", "quran.html"), ("Surah " + meta["name"], "surah/%d.html" % sn),
+                 ("Verse %d" % n, None)], "rg-full-btn" in rg)
+        many = len(qt["a"])
+        add("surah/%d.html" % sn,
+            ("Surah %s (Quran %d): meaning of every verse in simple words" % (meta["name"], sn),
+             "تفسير سورة %s بكلامٍ بسيط: معنى كلّ آية وما تطلبه منك" % meta["arabic"]),
+            ("Surah %s, “%s”: its %d verses one by one, each with its meaning in simple words, what it asks of you today with an "
+             "example, and the verses that explain it." % (meta["name"], meta["meaning"], many),
+             "سورة %s آيةً آية: معنى كلّ آيةٍ من آياتها، وعددها %s، بكلامٍ بسيط، وما تطلبه منك اليوم بمثالٍ من الحياة، والآيات التي تشرحها."
+             % (meta["arabic"], ar_digits(many))),
+            surah_body(sn, meta, qt, surahs, stories.get(str(sn))),
+            [("Quran Library", "quran.html"), ("Surah " + meta["name"], None)])
+    add("verse/index.html",
+        ("Every verse of the Quran explained in simple words — all 114 surahs",
+         "تفسير القرآن كاملًا بكلامٍ بسيط: كلّ السور، آيةً آية"),
+        ("Every verse of the Quran with its meaning in simple words, what it asks of you with an example from today, its hard words, "
+         "and the verses that explain it. Choose a surah.",
+         "كلّ آيات القرآن بمعانيها بكلامٍ بسيط، وما تطلبه منك كلّ آيةٍ بمثالٍ من يومك، ومعاني الكلمات الصعبة، والآيات التي تشرحها. اختر سورة."),
+        index_body(surahs), [("Quran Library", "quran.html"), ("Every verse, in simple words", None)])
+    return files, names_js
 
 
-def sitemap_text(files):
+LASTMOD = os.path.join(REPO, "tools", "explain", "pages-lastmod.txt")
+
+
+def lastmod(files):
+    """The day each page's own words last changed (its body, not its head, its
+    scripts or its markup), kept in tools/explain/pages-lastmod.txt: "path
+    page-hash words-hash day". A search engine that finds the dates true spends
+    its visits on the pages that changed. The words are only taken out of a
+    page whose body differs. Returns the new file's text and path -> day."""
+    old = {}
+    if os.path.exists(LASTMOD):
+        for l in io.open(LASTMOD, encoding="utf-8"):
+            p = l.split()
+            if len(p) == 4:
+                old[p[0]] = p[1:]
+    today = datetime.date.today().isoformat()
+    md5 = lambda s: hashlib.md5(s.encode("utf-8")).hexdigest()[:8]
+    days, rows = {}, []
+    for path in sorted(files):
+        if path.startswith("ar/"):
+            continue
+        body = "".join(t[t.index('<section class="verse-page'): t.index("</section>")] for t in (files[path], files["ar/" + path]))
+        was, h = old.get(path), md5(body)
+        if was and was[0] == h:
+            w, day = was[1], was[2]
+        else:
+            w = md5(re.sub(r"(?:<[^>]+>|\s)+", " ", body))
+            day = was[2] if was and was[1] == w else today
+        days[path] = day
+        rows.append("%s %s %s %s\n" % (path, h, w, day))
+    return "".join(rows), days
+
+
+def sitemap_text(files, days):
     """sitemap.xml with the hand-written root entries kept as they are and the
-    verse pages written after them — regenerated every run, so a verse added
-    to js/tadabbur.js is in the sitemap the next time the site is built."""
+    verse and surah pages written after them — regenerated every run."""
     sm = io.open(os.path.join(REPO, "sitemap.xml"), encoding="utf-8").read()
-    keep = [l for l in sm.split(NL) if l.strip() and "/verse/" not in l and "</urlset>" not in l]
+    keep = [l for l in sm.split(NL) if l.strip() and "/verse/" not in l and "/surah/" not in l and "</urlset>" not in l]
     rows = []
-    for name in sorted(files, key=lambda n: (n != "index.html",) + tuple(
-            int(x) for x in re.findall(r"\d+", n))):
-        pri = "0.8" if name == "index.html" else "0.6"
-        rows.append("  <url><loc>%sverse/%s</loc><changefreq>monthly</changefreq><priority>%s</priority></url>"
-                    % (SITE, name, pri))
+    for path in sorted((p for p in files if not p.startswith("ar/")), key=lambda p: (
+            not p.endswith("index.html"), not p.startswith("surah/")) + tuple(int(x) for x in re.findall(r"\d+", p))):
+        pri = "0.8" if path.endswith("index.html") else "0.7" if path.startswith("surah/") else "0.6"
+        rows.append("  <url><loc>%s%s</loc><lastmod>%s</lastmod><priority>%s</priority></url>"
+                    % (SITE, path, days[path], pri))
     return NL.join(keep + rows + ["</urlset>"]) + NL
 
 
 NAMES_JS = os.path.join(REPO, "js", "surah-names.js")
 
 
-def surah_names_js(files=None):
+def surah_names_js(explained=None):
     """js/surah-names.js — the 114 names, generated from SURAHS in js/data.js.
 
     i18n.js turns "Surah Al-Hashr" into «سورة الحشر» with a map it builds from
@@ -803,51 +1180,52 @@ def surah_names_js(files=None):
             "   on the verse pages, which do not load SURAHS. */\n"
             "window.IITW_SURAH_LIST = " + json.dumps([[s["name"], s["arabic"], s["verses"]]
                                                      for s in sorted(surahs, key=lambda s: s["n"])],
-                                                    ensure_ascii=False) + ";\n" + verse_list_js(files))
+                                                    ensure_ascii=False) + ";\n" + verse_list_js(explained))
 
 
-def verse_list_js(files):
-    """IITW_VERSE_PAGES: every verse page, in the order of the Mushaf - the
-    home page's daily "verse to reflect on" walks it (js/daily.js). Written
-    with the pages, so a newly explained verse joins it the day it is out."""
-    if not files:
+def verse_list_js(explained):
+    """IITW_VERSE_PAGES: every verse with a tadabbur entry, in the order of the
+    Mushaf - the home page's daily "verse to reflect on" walks it
+    (js/daily.js). Every OTHER verse has a page too, but this list stays the
+    explained ones: it is a reflection a day, not a reading plan."""
+    if not explained:
         return ""
-    keys = sorted((int(a), int(b)) for a, b in
-                  (k[:-5].split("-") for k in files if k.endswith(".html") and "-" in k))
-    return ("/* Every verse page, in Mushaf order: the home page's daily verse (js/daily.js). */\n"
-            "window.IITW_VERSE_PAGES = " + json.dumps(["%d-%d" % k for k in keys]) + ";\n")
+    return ("/* Every verse with a tadabbur entry, in Mushaf order: the home page's daily verse (js/daily.js). */\n"
+            "window.IITW_VERSE_PAGES = " + json.dumps(["%d-%d" % k for k in sorted(explained)]) + ";\n")
+
+
+DIRS = ("verse", "surah", "ar/verse", "ar/surah")
 
 
 def main():
-    files = build()
-    sm = sitemap_text(files)
-    names_js = surah_names_js(files)
+    files, names_js = build()
+    marks, days = lastmod(files)
+    out = dict(files)
+    out["sitemap.xml"] = sitemap_text(files, days)
+    out["js/surah-names.js"] = names_js
+    out["tools/explain/pages-lastmod.txt"] = marks
+    stale, extra = [], []
+    for rel, text in out.items():
+        p = os.path.join(REPO, rel)
+        if not os.path.exists(p) or io.open(p, encoding="utf-8", newline="").read().replace("\r\n", "\n") != text:
+            stale.append(rel)
+    for d in DIRS:
+        p = os.path.join(REPO, d)
+        extra += [d + "/" + x for x in (os.listdir(p) if os.path.isdir(p) else []) if x.endswith(".html") and d + "/" + x not in files]
     if "--check" in sys.argv:
-        stale = []
-        for name, content in files.items():
-            p = os.path.join(OUT, name)
-            if not os.path.exists(p) or io.open(p, encoding="utf-8").read() != content:
-                stale.append(name)
-        if io.open(os.path.join(REPO, "sitemap.xml"), encoding="utf-8").read() != sm:
-            stale.append("sitemap.xml")
-        if not os.path.exists(NAMES_JS) or io.open(NAMES_JS, encoding="utf-8").read() != names_js:
-            stale.append("js/surah-names.js")
-        if stale:
-            print("verse pages out of date (%d): run python tools/build-verse-pages.py" % len(stale))
+        if stale or extra:
+            print("verse pages out of date (%d, e.g. %s): run python tools/build-verse-pages.py"
+                  % (len(stale) + len(extra), ", ".join((stale + extra)[:3])))
             return 1
-        print("verse pages: up to date (%d)" % len(files))
+        print("verse and surah pages: up to date (%d)" % len(files))
         return 0
-    os.makedirs(OUT, exist_ok=True)
-    keep = set(files)
-    for old in os.listdir(OUT):
-        if old.endswith(".html") and old not in keep:
-            os.remove(os.path.join(OUT, old))
-    for name, content in files.items():
-        io.open(os.path.join(OUT, name), "w", encoding="utf-8", newline="").write(content)
-    io.open(os.path.join(REPO, "sitemap.xml"), "w", encoding="utf-8", newline="").write(sm)
-    io.open(NAMES_JS, "w", encoding="utf-8", newline="").write(names_js)
-    print("wrote %d verse pages and the index, %d sitemap entries, and js/surah-names.js"
-          % (len(files) - 1, len(files)))
+    for d in DIRS:
+        os.makedirs(os.path.join(REPO, d), exist_ok=True)
+    for rel in extra:
+        os.remove(os.path.join(REPO, rel))
+    for rel in stale:
+        io.open(os.path.join(REPO, rel), "w", encoding="utf-8", newline="").write(out[rel])
+    print("verse and surah pages: %d in both languages, %d files written, %d removed" % (len(files), len(stale), len(extra)))
     return 0
 
 

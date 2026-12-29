@@ -30,7 +30,7 @@ THE ENGLISH PAGE gets the hreflang links and one line after them: a reader
 who chose Arabic is sent to the Arabic address before anything is drawn.
 Crawlers are never sent (they keep no stored choice anyway).
 
-WHICH PAGES: TOP below, every life/*.html and every verse/*.html. Pages that
+WHICH PAGES: TOP below, every life/*.html, verse/*.html and surah/*.html. Pages that
 are not for search (login, staff, meeting, offline, 404, home-preview, the
 angels redirect) have no twin and still switch language in place.
 
@@ -59,6 +59,11 @@ TOP = ["index.html", "quran.html", "prophets.html", "companions.html", "hadith.h
        "sunnah.html", "stories.html", "judgement.html", "golden.html", "guidance.html",
        "life.html", "verify.html", "courses.html", "search.html"]
 
+# verse/ and surah/ and their twins are written together, one language each, by
+# tools/build-verse-pages.py (29 December 2026), with arabic() below; this file
+# only lists them in sitemap-ar.xml.
+BY_VERSES = ("verse/", "surah/")
+
 SITE_AR = "عِش بالقرآن"
 IMAGE_ALT_AR = "عِش بالقرآن — القرآن والحديث والأنبياء والصحابة، بكلامٍ بسيط"
 
@@ -78,7 +83,7 @@ def write(rel, text):
 def twins():
     """Every English page that has an Arabic twin, as a path from the root."""
     pages = list(TOP)
-    for d in ("life", "verse"):
+    for d in ("life", "verse", "surah"):
         pages += sorted(d + "/" + f for f in os.listdir(os.path.join(REPO, d)) if f.endswith(".html"))
     return pages
 
@@ -356,6 +361,8 @@ def build():
         if new != src:
             out[p] = new
     for p in pages:
+        if p.startswith(BY_VERSES):
+            continue            # written with its twin by build-verse-pages.py
         out["ar/" + p] = arabic(out.get(p) or read(p), p, ctx)
     out["sitemap-ar.xml"] = sitemap_ar(ctx["pages"])
     out["robots.txt"] = robots_text()
@@ -369,7 +376,7 @@ def existing_twins():
         for f in files:
             if f.endswith(".html"):
                 found.append(os.path.relpath(os.path.join(d, f), REPO).replace(os.sep, "/"))
-    return found
+    return [p for p in found if not p.startswith(tuple("ar/" + d for d in BY_VERSES))]
 
 
 def main():

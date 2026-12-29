@@ -68,10 +68,12 @@
        the pictures and the typefaces — the page's list in main.js
        (iitwWarmOfflineCache) adds what only the page knows.
 
-     · An explained verse never opened before (verse/<s>-<a>.html, 884 of
-       them in each language, 5MB to download, so not saved in advance)
-       opens in the Quran reader at that verse WITH its explanation open:
-       it is the same explanation (js/tadabbur/), and the reader is saved.
+     · A verse's page never opened before (verse/<s>-<a>.html, 6,236 of
+       them in each language since 29 December 2026, so not saved in
+       advance) opens in the Quran reader at that verse WITH its explanation
+       open: it is the same explanation (js/explain/, js/tadabbur/), and the
+       reader is saved. A surah's page (surah/<n>.html) opens the reader at
+       that surah.
 
      · The hadith books (cdn.jsdelivr.net) are kept once read, and saved
        whole when the reader asks for it in the «Without internet» panel.
@@ -176,7 +178,10 @@ const PRECACHE_CONTENT = [
   "./js/reciters.js", "./js/listen.js", "./js/share.js", "./js/surah-names.js",
   /* The Quran in Your Life, verse by verse: the reader's 🌱 "Live this verse"
      button reads its notes from here (written by tools/build-life-pages.py). */
-  "./js/life-index.js", "./js/life-find.js"
+  "./js/life-index.js", "./js/life-find.js",
+  /* The verse and surah pages carry no version in themselves; this tells
+     their scripts which one the site is (written by bump-version.sh). */
+  "./js/stamp.js"
 ];
 
 /* The Quran itself, one file per surah (js/quran-text/1.js …) — 2.2MB in
@@ -465,6 +470,9 @@ function iitwNotSaved(req, url) {
   /* An explained verse: the reader at that verse, its explanation open. */
   const v = /^(ar\/)?verse\/(\d{1,3})-(\d{1,3})\.html$/.exec(path);
   if (v) return iitwGoTo(scope + (v[1] || "") + "quran.html#explain-" + v[2] + "-" + v[3], false);
+  /* A surah's page: the reader at that surah. */
+  const su = /^(ar\/)?surah\/(\d{1,3})\.html$/.exec(path);
+  if (su) return iitwGoTo(scope + (su[1] || "") + "quran.html#surah-" + su[2], false);
   /* An Arabic page not saved yet whose English twin is: the English page,
      which shows Arabic in place for a reader who chose Arabic (the twins'
      redirect is told to stay, so it does not send the reader back here). */

@@ -409,6 +409,8 @@
     var me = (document.currentScript && document.currentScript.src) || "";
     var qi = me.indexOf("?");
     if (qi >= 0) STAMP = me.slice(qi);
+    // a verse or surah page names this file by content; the data files need the site's stamp
+    if (window.IITW_STAMP) STAMP = "?v=" + window.IITW_STAMP;
   } catch (e) {}
 
   /* Verses in each surah, to tell "2:255" from a time or a ratio. */
@@ -637,14 +639,12 @@
           h += '<p class="rp-note">' + (ar ? "وبقيّة الآيات (" + num(r.b - last, ar) + ") في المصحف."
                                            : "The other " + (r.b - last) + " verses are in the reader.") + '</p>';
         }
-        var pages = window.IITW_VERSE_PAGES || [];
-        var explained = pages.indexOf(r.s + "-" + r.a) >= 0;
         h += '<div class="rp-foot">' +
              (ar ? (muy ? "المعنى من «التفسير الميسّر»، الصادر عن مجمع الملك فهد لطباعة المصحف الشريف." : "")
                  : "Translation of the meaning: Saheeh International.") +
              ' <a href="quran.html#surah-' + r.s + '-' + r.a + '">' +
              (ar ? "افتحها في المصحف ←" : "Open in the Quran reader →") + '</a>' +
-             (explained ? ' <a href="verse/' + r.s + '-' + r.a + '.html">' + (ar ? "شرحها ←" : "Its explanation →") + '</a>' : "") +
+             ' <a href="verse/' + r.s + '-' + r.a + '.html">' + (ar ? "شرحها ←" : "Its explanation →") + '</a>' +
              (r.a === r.b ? " " + saveBtnHtml(r.s, r.a, true) : "") +
              '</div>';
         return h;
@@ -927,7 +927,7 @@
     }
   }
   function siteUrl(path) {
-    var base = location.origin + location.pathname.replace(/\/(life|verse)\/[^\/]*$/, "/").replace(/[^\/]*$/, "");
+    var base = location.origin + location.pathname.replace(/\/(life|verse|surah)\/[^\/]*$/, "/").replace(/[^\/]*$/, "");
     return base + path;
   }
 
@@ -1005,7 +1005,7 @@
         var text = "﴿" + q.a[a - 1] + "﴾\n" + (ar
           ? "— سورة " + names[s - 1][1] + "، الآية " + num(a, true)
           : (q.e[a - 1] || "") + "\n— Surah " + names[s - 1][0] + " " + s + ":" + a);
-        shareText(text, siteUrl("quran.html#surah-" + s + "-" + a));
+        shareText(text, siteUrl("verse/" + s + "-" + a + ".html"));   // its own page: the friend sees the verse and its meaning at once
       } else if (t.classList.contains("sv-share-all")) {
         shareText(ar ? "آياتٌ حفظتُها من «عِش بالقرآن»:" : "Verses I saved on Live by the Quran:",
                   siteUrl("#saved=" + savedList().join(",")));

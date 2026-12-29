@@ -1383,11 +1383,6 @@ function iitwTadabburAyahHtml(tad, n) {
          tadBadge(df.strength || "ikhtilaf") + '</div>';
   }
 
-  /* Its own page (verse/<surah>-<ayah>.html, tools/build-verse-pages.py):
-     the address to share, and the one search engines can list. */
-  h += '<a class="tad-ownpage" href="verse/' + tad.num + '-' + n + '.html">' +
-       '<span class="en-only">This explanation on its own page — to share or keep</span>' +
-       '<span class="ar-only" dir="rtl">هذا الشرح في صفحةٍ مستقلّة — للمشاركة أو الحفظ</span></a>';
   return h;
 }
 

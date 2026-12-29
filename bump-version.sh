@@ -32,15 +32,18 @@ for f in *.html; do
   sed -i -E 's#(src="js/[a-z0-9-]+\.js)(\?v=[0-9]+)?"#\1?v='"$V"'"#g' "$f"
 done
 echo "assets stamped v=$V"
+# The verse and surah pages carry no stamp (12,700 pages must not change on
+# every release): this one small file tells their scripts which version it is.
+printf '/* Written by bump-version.sh: the version of the site, for the verse and\n   surah pages, which name their own files by content. */\nwindow.IITW_STAMP = "%s";\n' "$V" > js/stamp.js
 
 # What the 🧠 button under every verse opens (js/explain/, js/tadabbur/): from
 # js/tadabbur.js, js/life/ and tools/explain/. BEFORE the verse pages, which
 # print the same parts.
 run tools/build-explain.py
 
-# One page per explained verse (verse/*.html). Written AFTER the stamp above,
-# because the generator copies the stamp from the root pages — run it before
-# and every verse page would point at the previous version's files.
+# A page for every verse and every surah, in both languages (verse/, surah/,
+# ar/verse/, ar/surah/). After the stamp above: verse pages name main.js,
+# style.css… by their content, so whatever this script writes comes first.
 run tools/build-verse-pages.py
 
 # The Quran in Your Life (life.html, life/*.html) — built from js/life/*.js,
