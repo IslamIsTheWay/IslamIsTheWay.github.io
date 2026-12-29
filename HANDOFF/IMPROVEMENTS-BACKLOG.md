@@ -449,3 +449,32 @@ Photos are on hold except the ones he names (section 0).
   sitesearch.js with its existing whole-word/Arabic-folding rules; then a
   line in Adam's life (js/lives.js) and the riba ruling (js/scholars.js
   fq-bank-interest has no link field) pointing to the section.
+
+### 29-30 December 2026: the four stages he asked for (state when he closed the laptop)
+
+His order: the whole site; Golden Age and Judgement in simple words; the tafsir on the
+Quran page and more miracles; new areas in "The Quran in your life"; above all, spread.
+
+**Live**
+- "What it asks of you" for all 6,236 verses, each verse and surah on its own page
+  (12,702 pages with the Arabic twins, sitemap.xml and sitemap-ar.xml).
+- Seven new miracle cards (35 now); the moon card says 1970, from the Apollo 11 rocks.
+- The search gap closed (bank interest, "personal freedom").
+- Golden Age page in plain words, facts corrected (6ee13e079, 7453ce6ab, ef0d6b378).
+- Day of Judgement page in plain words, facts corrected, angels included (f4393dd3c).
+- One language at a time in English mode on Judgement, Golden Age, Guidance, Prophets,
+  Sunnah, Stories, Companions, Courses; no raw ** in Guidance answers any more.
+
+**Written, not published:** nine new areas (98 cards) in tools/life-drafts/. Its README has
+the steps to publish them and the eight areas still to write. START THERE.
+
+**Still open, in this order**
+1. Publish the nine areas, then write the other eight.
+2. js/scholars.js `fq-bank-interest` says "the scholars are agreed": some official bodies in
+   Egypt allowed fixed bank returns, so state the difference honestly.
+3. Home page cards (index.html, story-1, story-2, revival, rise, gc-consumer) in simple words.
+4. Arabic source lines: tidy step in iitwTranslateReference (js/i18n.js): Latin commas and
+   digits, a detached waw, "abu/abi". Do it in the same release as 1 (both rewrite all pages).
+5. offlinecheck, sitecheck, contrastaudit and searchcheck on the current build.
+6. ar-Raghib in plain Arabic; new explained verses; the QuranEnc translation picker.
+7. Ask him: may sitemap-ar.xml be submitted in Search Console, and may IndexNow be run?

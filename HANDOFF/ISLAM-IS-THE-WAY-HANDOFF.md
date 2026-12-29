@@ -3941,7 +3941,7 @@ point, the Hereafter is; competence is part of how the trust is carried here.
   content carries Arabic or regex — a heredoc broke on an apostrophe this
   round and has mangled backslashes before.
 
-## Known, unfixed: golden.html shows both languages in ENGLISH mode
+## FIXED 30 December 2026 (f4393dd3c): golden.html showed both languages in ENGLISH mode
 
 Every one of the 17 closing boxes renders its Arabic body underneath its
 English body when the page is in English. The renderer marks the English half
