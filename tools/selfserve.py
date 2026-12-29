@@ -27,6 +27,11 @@ class _DualStack(http.server.ThreadingHTTPServer):
     """Listen on IPv6 and IPv4 at once, so "localhost" works either way."""
     address_family = socket.AF_INET6
     daemon_threads = True
+    # The default queue is 5. A page here asks for about 25 files at once, so
+    # with two test runs side by side the sixth waiting request was refused,
+    # a script never arrived, and the test reported a fault the site does not
+    # have ("plPair is not defined").
+    request_queue_size = 128
 
     def server_bind(self):
         try:

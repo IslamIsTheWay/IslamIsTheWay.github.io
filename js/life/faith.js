@@ -6,6 +6,7 @@
   titleAr: "الإيمان: أن تعرف الله وتثق به",
   tile: "Who Allah is, His names, sincerity, tawhid, love of Allah, gratitude, and relying on Him.",
   tileAr: "من هو الله، وأسماؤه، والإخلاص، والتوحيد، ومحبّة الله، والشكر، والتوكّل عليه.",
+  keys: ["who is allah", "does allah love me", "love of allah", "trust in allah", "tawakkul", "tawheed", "sincerity", "showing off", "gratitude", "thankful to allah", "shirk", "weak iman", "increase my iman", "من هو الله", "هل يحبني الله", "حب الله", "محبة الله", "التوكل على الله", "التوكل", "التوحيد", "الإخلاص", "الرياء", "الشكر", "شكر النعم", "الشرك", "زيادة الإيمان", "ضعف الإيمان", "إيماني ضعيف"],
   lead: "Everything else on this page grows from here. Before the Quran tells you how to treat your parents or spend your money, it tells you who Allah is: the One with no partner, the Ever-Living, the Merciful, who knows what your own soul whispers, who needs nothing while you need Him in everything.\n\nFaith that knows Allah becomes trust: you do your part and leave the outcome to Him. It becomes love, shown in following His Messenger ﷺ. And it becomes gratitude — the more you notice His blessings, the more He gives.",
   leadAr: "كلّ ما في هذه الصفحة ينبت من هنا. فقبل أن يخبرك القرآن كيف تعامل والديك أو تنفق مالك، يخبرك من هو الله. هو الواحد الذي لا شريك له، الحيّ الدائم، الرحيم، الذي يعلم ما تحدّثك به نفسك. وهو الغنيّ عن كلّ شيء، وأنت محتاجٌ إليه في كلّ شيء.\n\nوالإيمان الذي يعرف الله يصير ثقةً به: تعمل ما عليك، وتترك النتيجة له. ويصير محبّة، تظهر في اتّباع رسوله ﷺ. ويصير شكرًا: فكلّما انتبهت لنعمه زادك منها.",
   see: [

@@ -10,6 +10,7 @@
   titleAr: "بين الأمم والشعوب",
   tile: "Treaties, peace, strength, justice to enemies, and why peoples were made different.",
   tileAr: "المعاهدات، والسلام، والقوّة، والعدل مع الخصوم، ولماذا خُلقت الشعوب مختلفة.",
+  keys: ["war", "peace", "treaties", "nations", "racism", "fighting", "jihad", "enemies", "no compulsion in religion", "الحرب", "السلم", "المعاهدات", "الدول", "العنصرية", "القبلية", "القتال", "الجهاد", "الأعداء", "الهجرة", "لا إكراه في الدين"],
   lead: "When the Quran came down, Arabia was made of tribes. Each had its own land, its leaders, its alliances, its treaties and its wars — in all but name, the countries of today. So what the Quran says about dealing between tribes and peoples is guidance for how nations should deal with each other now.\n\nIts rules are clear: peoples were made different in order to know one another; treaties are kept, and never broken by deceit; justice is owed even to an enemy; peace is taken when the other side wants peace; strength is built to prevent aggression, not to start it; and no one is forced into the religion.",
   leadAr: "حين نزل القرآن كانت جزيرة العرب قبائل. لكلّ قبيلةٍ أرضها وزعماؤها وأحلافها ومعاهداتها وحروبها، فهي في كلّ شيءٍ إلا الاسم كدول اليوم. ولذلك فما يقوله القرآن عن التعامل بين القبائل والشعوب هدايةٌ لتعامل الدول بعضها مع بعض اليوم.\n\nوقواعده واضحة: خُلقت الشعوب مختلفةً لتتعارف، والعهود تُحفظ ولا تُنقض بالخداع، والعدل حقٌّ حتى للعدوّ، والسلام يُقبل إذا جنح إليه الطرف الآخر، والقوّة تُعدّ لمنع العدوان لا لابتدائه، ولا يُكره أحدٌ على الدين.",
   see: [

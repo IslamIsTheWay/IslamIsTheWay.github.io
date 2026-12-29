@@ -6,6 +6,7 @@
   titleAr: "جسدك وصحّتك",
   tile: "Halal and wholesome food, moderation, cleanliness, healing, rest, and caring for the body as a trust.",
   tileAr: "الطعام الحلال الطيّب، والاعتدال، والنظافة، والشفاء، والراحة، ورعاية الجسد أمانة.",
+  keys: ["health", "halal food", "eating too much", "overeating", "hygiene", "cleanliness", "healing", "illness", "smoking", "harming my body", "الصحة", "الأكل", "الأكل الحلال", "الإسراف في الأكل", "النظافة", "الطهارة", "الشفاء", "المرض", "العسل", "التدخين", "السجائر", "sleep", "insomnia", "i cannot sleep", "obesity", "diet", "النوم", "الأرق", "لا أستطيع النوم", "مش عارف أنام", "السمنة", "الدايت"],
   lead: "Your body is a trust from Allah: you were given your hearing, your sight and your strength, and you will be asked how you used them. The Quran tells you to eat what is lawful and good, not to forbid yourself what Allah allowed, not to go to excess, to keep clean, and to seek healing — knowing that the One who heals is Allah.\n\nIllness is not something to be ashamed of: Allah eased the rules of prayer and fasting for the sick, because He wants ease for you, not hardship.",
   leadAr: "جسدك أمانةٌ من الله: أُعطيت سمعك وبصرك وقوّتك، وستُسأل كيف استعملتها. والقرآن يأمرك أن تأكل الحلال الطيّب، وألّا تحرّم على نفسك ما أباحه الله، وألّا تُسرف، وأن تحافظ على النظافة، وأن تطلب الشفاء، وأنت تعلم أنّ الشافي هو الله.\n\nوالمرض ليس أمرًا تخجل منه، فقد خفّف الله أحكام الصلاة والصيام عن المريض، لأنّه يريد بك اليسر لا العسر.",
   see: [

@@ -6,6 +6,7 @@
   titleAr: "الإخوة والأقارب",
   tile: "Envy between siblings, forgiving family, inheritance, and keeping ties with relatives who cut you off.",
   tileAr: "الحسد بين الإخوة، والعفو عن الأهل، والميراث، وصلة الأقارب ولو قطعوك.",
+  keys: ["brother", "sister", "siblings fighting", "family ties", "relatives", "cutting ties", "relatives who hurt me", "الإخوة", "أخي", "أختي", "أخويا", "خلاف بين الإخوة", "صلة الرحم", "قطيعة الرحم", "الأقارب", "أقارب يؤذونني", "إخوتي ظلموني"],
   lead: "Some of the Quran's most moving stories are about brothers and sisters: Adam's two sons, where envy ended in the first murder; Yusuf and his brothers, where envy ended in forgiveness; Musa's sister, who watched over him; and Musa and Harun, two brothers who carried one mission together.\n\nFrom them, and from the verses on kinship and inheritance, comes a clear way of living with family: guard against envy, never let a quarrel cut the tie, give every sister and brother their right, forgive generously, and keep visiting the relative who does not visit you.",
   leadAr: "من أكثر قصص القرآن تأثيرًا قصصٌ عن الإخوة والأخوات: ابنا آدم، حيث انتهى الحسد بأوّل جريمة قتل، ويوسف وإخوته، حيث انتهى الحسد بالعفو، وأخت موسى التي رعته من بعيد، وموسى وهارون، أخوان حملا رسالةً واحدة معًا.\n\nومنها، ومن آيات صلة الرحم والميراث، تخرج طريقةٌ واضحة للعيش مع الأهل: احذر الحسد، ولا تجعل خلافًا يقطع الصلة، وأعطِ كلّ أخٍ وأختٍ حقّه، واعفُ بسخاء، واستمرّ في زيارة القريب الذي لا يزورك.",
   see: [

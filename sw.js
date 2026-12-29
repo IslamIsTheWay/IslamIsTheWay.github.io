@@ -176,7 +176,7 @@ const PRECACHE_CONTENT = [
   "./js/reciters.js", "./js/listen.js", "./js/share.js", "./js/surah-names.js",
   /* The Quran in Your Life, verse by verse: the reader's 🌱 "Live this verse"
      button reads its notes from here (written by tools/build-life-pages.py). */
-  "./js/life-index.js"
+  "./js/life-index.js", "./js/life-find.js"
 ];
 
 /* The Quran itself, one file per surah (js/quran-text/1.js …) — 2.2MB in

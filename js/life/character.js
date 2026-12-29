@@ -6,6 +6,7 @@
   titleAr: "حسن الخلق",
   tile: "The Prophet's ﷺ character, honesty, keeping trusts and promises, modesty, humility and gentleness.",
   tileAr: "خلق النبي ﷺ، والصدق، وحفظ الأمانة والوعد، والحياء، والتواضع، واللين.",
+  keys: ["good character", "honesty", "truthfulness", "keeping promises", "amanah", "modesty", "humility", "kindness", "manners", "الأخلاق", "حسن الخلق", "الصدق", "الأمانة", "الوفاء بالوعد", "الوفاء بالعهد", "الحياء", "التواضع", "اللين", "الرفق"],
   lead: "When Allah praised His Messenger ﷺ, He praised his character. Good character is not an extra beside the religion — it is a large part of it: truthfulness, keeping trusts and promises, modesty, humility, gentleness with the rude, and doing what you tell others to do.\n\nThese verses describe the person the Quran wants you to become — on a good day and on a bad one.",
   leadAr: "حين مدح الله رسوله ﷺ، مدح خلقه. فحسن الخلق ليس أمرًا إضافيًّا بجانب الدين، بل جزءٌ كبير منه: الصدق، وحفظ الأمانة والوعد، والحياء، والتواضع، واللين مع من يُسيء، وأن تفعل ما تطلبه من غيرك.\n\nتصف هذه الآيات الإنسان الذي يريد القرآن أن تكونه: في الأيّام الحسنة والصعبة معًا.",
   see: [

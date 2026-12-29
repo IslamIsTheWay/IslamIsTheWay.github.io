@@ -6,6 +6,7 @@
   titleAr: "لسانك",
   tile: "Backbiting, mockery, gossip, lies and oaths — and the good word that grows like a tree.",
   tileAr: "الغيبة، والسخرية، والنميمة، والكذب، والأيمان، والكلمة الطيّبة التي تنمو كالشجرة.",
+  keys: ["backbiting", "gossip", "gheebah", "lying", "insults", "swearing", "mocking people", "bad language", "guard my tongue", "الغيبة", "النميمة", "الكذب", "السخرية", "الشتيمة", "الشتائم", "الألفاظ السيئة", "الكلام على الناس", "الحلف", "اليمين", "حفظ اللسان", "الكلمة الطيبة"],
   lead: "Many sins are done with the tongue, and they are the easiest to commit: a joke at someone's expense, a forwarded rumour, a word about someone who is not there. The Quran reminds you that every word is written down, and that a good word is like a tree whose fruit never stops.\n\nThe Prophet ﷺ summed it up: whoever believes in Allah and the Last Day, let him speak good or stay silent.",
   leadAr: "كثيرٌ من الذنوب يكون باللسان، وهي أسهلها وقوعًا: نكتةٌ على حساب أحد، أو إشاعةٌ يُعاد إرسالها، أو كلمةٌ عن غائب. والقرآن يذكّرك بأنّ كلّ كلمةٍ تُكتب، وأنّ الكلمة الطيّبة كشجرةٍ لا ينقطع ثمرها.\n\nوقد جمع النبي ﷺ ذلك كلّه: من آمن بالله وبيوم الحساب فليقل خيرًا أو ليسكت.",
   see: [

@@ -6,6 +6,7 @@
   titleAr: "السفر والترحال",
   tile: "Setting out in Allah's name, prayer and fasting on the road, travelling to learn, company on the way, a will before you go, and coming home.",
   tileAr: "الخروج باسم الله، والصلاة والصيام في الطريق، والسفر للتعلّم والاعتبار، والرفقة، والوصيّة قبل السفر، والعودة إلى الأهل.",
+  keys: ["travel", "travelling", "journey", "dua for travel", "prayer while travelling", "living abroad", "السفر", "مسافر", "دعاء السفر", "صلاة المسافر", "الغربة", "قصر الصلاة", "الوصية قبل السفر"],
   lead: "The Quran is full of journeys: Ibrahim leaving his people, Musa fleeing to Madyan and later travelling to find a teacher, the caravans of Quraysh in winter and summer. And it speaks to the traveller directly — what to say when you set out, how your prayer and your fast change on the road, what to do about a debt when there is no one to write it down.\n\nIt also tells you to travel with your eyes open: to see how creation began, and what became of the people before you. A journey, in the Quran, is never only a change of place.",
   leadAr: "القرآنُ مليءٌ بالرحلات: إبراهيمُ يفارق قومه، وموسى يفرّ إلى مدين ثم يسافر لاحقًا يطلب معلّمًا، وقوافلُ قريش في الشتاء والصيف. وهو يخاطب المسافرَ مباشرة: ماذا يقول حين يخرج، وكيف تتغيّر صلاتُه وصيامُه في الطريق، وماذا يفعل بالدَّين إذا لم يجد من يكتبه.\n\nويأمرك أيضًا أن تسافر مفتوحَ العينين: لترى كيف بدأ الخلق، وما صار إليه من كانوا قبلك. فالرحلةُ في القرآن ليست انتقالًا من مكانٍ إلى مكانٍ فقط.",
   see: [

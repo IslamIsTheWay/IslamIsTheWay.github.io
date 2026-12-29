@@ -231,8 +231,39 @@ function ssIndex() {
       head: [d.title, d.titleAr].join(" "),
       body: [d.en, d.arabic, d.virtue, d.virtueAr].join(" ") });
   });
+  /* THE QURAN IN YOUR LIFE: a section is found by its `keys` and its
+     summary; a verse of it by its "how to live it" note. The section's keys
+     are phrases people type, so the words of ONE phrase must be together:
+     each phrase is an entry of its own in kList (see ssPass). */
+  if (window.LIFE_INDEX && window.LIFE_FIND) {
+    const I = window.LIFE_INDEX, F = window.LIFE_FIND, un = ssUnHtml;
+    Object.keys(I.s).forEach(function (id) {
+      const s = I.s[id], f = F.s[id] || ["", "", []];
+      add({ kind: "life", url: "life/" + id + ".html", title: s[0] + " " + un(s[1]), titleAr: s[0] + " " + un(s[2]),
+        snip: un(f[0]), snipAr: un(f[1]), keys: f[2].join(" "), head: "", body: [un(s[1]), un(s[2]), un(f[0]), un(f[1])].join(" "),
+        kList: f[2].map(ssSet), raw: ssPlainAr([un(s[2]), un(f[1])].join(" ")) });
+    });
+    I.c.forEach(function (c) {
+      const own = F.c[c[0] + "|" + c[1]] || [], s = I.s[c[0]] || ["", "", ""];
+      const n = c[1].split(":"), su = typeof SURAHS !== "undefined" ? SURAHS[+n[0] - 1] : null;
+      add({ kind: "lifecard", url: "life/" + c[0] + ".html#v-" + c[1].replace(":", "-").replace(/(-\d+)-\d+$/, "$1"),
+        title: (su ? "Surah " + su.name + " " : "") + c[1] + " — " + un(s[1]),
+        titleAr: (su ? "سورة " + su.arabic + " " : "") + ssArNum(c[1]) + " — " + un(s[2]),
+        snip: un(c[2]), snipAr: un(c[3]), keys: own.join(" "), head: "", body: un(c[2]) + " " + un(c[3]),
+        kList: own.map(ssSet), raw: ssPlainAr(un(c[3])) });
+    });
+  }
   SS_INDEX = E;
   return E;
+}
+
+/* The life guide's texts are HTML (a quoted verse, a bold word). */
+function ssUnHtml(h) {
+  return String(h || "").replace(/<[^>]+>/g, "").replace(/&quot;/g, '"').replace(/&#39;/g, "'")
+    .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+}
+function ssArNum(s) {
+  return String(s).replace(/[0-9]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[+d]; });
 }
 
 /* [{ entry, score }] best first. A query of one or two words must match all
@@ -258,11 +289,36 @@ function ssNearIn(set, forms) {
   return false;
 }
 
+/* «غيرة» (jealousy) and «غيره» (other than him) fold to one word. Readers
+   write ه for ة, so a query in ه finds both; a query typed with ة means the
+   word itself, and a life entry's text must hold it so. */
+function ssPlainAr(t) {
+  return String(t || "").replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, "");
+}
+function ssTaWords(query) {
+  return ssPlainAr(query).split(/[^\u0621-\u064A]+/).filter(function (w) { return /..ة$/.test(w); })
+    .map(function (w) { return w.replace(/^(?:وال|بال|فال|كال|لل|ال)/, ""); });
+}
+
 function ssPass(q, need, opts, near) {
-  const out = [];
+  const out = [], ta = opts.ta || [];
   ssIndex().forEach(function (e) {
     if (opts.kinds && opts.kinds.indexOf(e.kind) < 0) return;
     let score = 0, hit = 0, strong = opts.weak ? 1 : 0;
+    /* A life entry: its phrases are matched whole (every word of the query
+       in ONE phrase), or every word of the query in its own text. "bank" of
+       one phrase and "haram" of another never add up to an answer. */
+    if (e.kList) {
+      const all = function (set) {
+        return q.every(function (forms) {
+          return forms.some(function (f) { return set.has(f); }) || (near && ssNearIn(set, forms));
+        });
+      };
+      const inKey = e.kList.some(all);
+      if (inKey) out.push({ entry: e, score: 6 * q.length + 1 });
+      else if (all(e.bSet) && ta.every(function (w) { return e.raw.indexOf(w) >= 0; })) out.push({ entry: e, score: 2 * q.length });
+      return;
+    }
     q.forEach(function (forms) {
       let inK = forms.some(function (f) { return e.kSet.has(f); });
       let inH = !inK && forms.some(function (f) { return e.hSet.has(f); });
@@ -293,6 +349,7 @@ function ssSearch(query, opts) {
   const q = ssWords(query).map(ssForms).filter(function (f) { return f.length; });
   if (!q.length) return [];
   const need = q.length <= 2 ? q.length : Math.ceil(q.length * 0.6);
+  opts = Object.assign({ ta: ssTaWords(query) }, opts);
   const exact = ssPass(q, need, opts, false);
   if (exact.length) return exact;
   return ssPass(q, need, opts, true);
@@ -300,6 +357,8 @@ function ssSearch(query, opts) {
 
 const SS_KINDS = [
   { kind: "section", icon: "🧭", en: "Where the site explains it", ar: "أين يشرحه الموقع", page: "guidance.html", pageEn: "the Guidance page", pageAr: "صفحة التوجيه" },
+  { kind: "life", icon: "🌱", en: "In the Quran in Your Life", ar: "في «القرآن في حياتك»", page: "life.html", pageEn: "the Quran in Your Life", pageAr: "«القرآن في حياتك»" },
+  { kind: "lifecard", icon: "🌿", en: "Verses to live by on this", ar: "آياتٌ تعيش بها في هذا الموضوع", page: "life.html", pageEn: "the Quran in Your Life", pageAr: "«القرآن في حياتك»" },
   { kind: "surah",  icon: "📖", en: "In the Quran",       ar: "في القرآن",          page: "quran.html",           pageEn: "the Quran page",   pageAr: "صفحة القرآن" },
   { kind: "story",  icon: "📜", en: "Stories",            ar: "القصص",              page: "stories.html",         pageEn: "the Stories page", pageAr: "صفحة القصص" },
   { kind: "hadith", icon: "💬", en: "Hadith",             ar: "الأحاديث",           page: "hadith.html",          pageEn: "the Hadith page",  pageAr: "صفحة الحديث" },

@@ -6,6 +6,7 @@
   titleAr: "حين يختلف معك الناس",
   tile: "Unity among Muslims, disagreeing without hatred, calling with wisdom, and living with people of other faiths.",
   tileAr: "وحدة المسلمين، والخلاف دون كراهية، والدعوة بالحكمة، والتعايش مع أهل الأديان الأخرى.",
+  keys: ["disagreement", "unity of muslims", "other religions", "dawah", "non-muslims", "sects", "arguing about religion", "coexistence", "الخلاف", "الاختلاف", "وحدة المسلمين", "غير المسلمين", "الدعوة إلى الله", "أدب الحوار", "الطوائف", "التعصب", "التعايش"],
   lead: "People will always differ — in opinions, in schools of thought, in religion. The Quran does not pretend otherwise: it says people will not stop differing. What it teaches is how: hold together on what Allah has made clear, refer disputes back to Allah and His Messenger, never let a difference turn into hatred or insults, and call others to the truth with wisdom and gentleness.\n\nDisagreement is not the problem. Division, arrogance and hatred are.",
   leadAr: "سيظلّ الناس يختلفون: في الآراء، وفي المذاهب، وفي الأديان. والقرآن لا يتجاهل ذلك، بل يخبر أنّهم لن يتوقّفوا عن الاختلاف. لكنّه يعلّمك كيف تختلف: أن تتمسّكوا معًا بما بيّنه الله، وأن تردّوا النزاع إلى الله ورسوله، وألّا يتحوّل الخلاف إلى كراهيةٍ أو سباب، وأن تدعو غيرك إلى الحقّ بالحكمة واللين.\n\nفالاختلاف ليس هو المشكلة، بل التفرّق والكبر والكراهية.",
   see: [

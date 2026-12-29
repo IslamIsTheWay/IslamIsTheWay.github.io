@@ -6,6 +6,7 @@
   titleAr: "الموت والآخرة",
   tile: "Every soul tastes death; the record, the Scale, the Day when friends become enemies — and the Garden no eye has seen.",
   tileAr: "كلّ نفسٍ تذوق الموت، والكتاب، والميزان، ويومٌ يصير فيه الأصدقاء أعداءً، والجنّة التي لم ترها عين.",
+  keys: ["death", "afterlife", "day of judgement", "paradise", "hell", "fear of death", "accountability", "what happens after death", "الموت", "الآخرة", "يوم القيامة", "الجنة", "النار", "الخوف من الموت", "الميزان", "الحساب", "بعد الموت", "حسن الخاتمة", "scared of dying", "afraid of death", "خائف من الموت", "خايف من الموت", "عذاب القبر", "الاستعداد للموت"],
   lead: "Everything on this page is lived with one eye on the end. Death is certain and its time unknown; after it comes a Day when every deed — even an atom's weight — is weighed, when your own hands and feet speak, and when each person stands alone.\n\nThe Quran describes that Day not to drive you to despair, but to make today count: so that you choose friends who will still be friends then, and race toward a Garden as wide as the heavens and the earth.",
   leadAr: "كلّ ما في هذه الصفحة يُعاش وعينٌ على النهاية. فالموت يقين، ووقته مجهول، وبعده يومٌ يُوزن فيه كلّ عمل، ولو كان بوزن ذرّة، وتنطق فيه يداك ورجلاك، ويقف فيه كلّ إنسانٍ وحده.\n\nوالقرآن يصف ذلك اليوم لا ليُيئسك، بل ليجعل يومك هذا ذا قيمة: لتختار أصدقاء يبقون أصدقاء في ذلك اليوم، ولتسابق إلى جنّةٍ واسعةٍ كسعة السماوات والأرض.",
   see: [

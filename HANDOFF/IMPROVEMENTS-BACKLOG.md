@@ -437,3 +437,15 @@ Photos are on hold except the ones he names (section 0).
   money/women/mind "see", the guidance riba card, the Adam story,
   Recently Added blurb, search words. EN = AR parity. Check what the site's
   riba ruling already says and stay consistent with it.
+* 28 Dec 2026, night: the renaming section SHIPPED — life/names.html
+  (js/life/names.js, 14 cards, part «أنت ونفسك» after «عقلك»), see-links
+  from money/women/mind, its own Recently Added card, home counts 993/35.
+  FOUND WHILE LINKING IT: the site search (search.html, js/sitesearch.js)
+  does not search "The Quran in Your Life" at all (people, stories, hadith,
+  sunnah, adhkar, surahs only), so "الحرية الشخصية", "فوائد البنك",
+  "رشوة", "تعارف" cannot reach life/names.html from the search box. NEXT:
+  a compact life search index written by tools/build-life-pages.py (section
+  title/tile/lead + each card's verse ref and live text, EN and AR), read by
+  sitesearch.js with its existing whole-word/Arabic-folding rules; then a
+  line in Adam's life (js/lives.js) and the riba ruling (js/scholars.js
+  fq-bank-interest has no link field) pointing to the section.

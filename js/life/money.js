@@ -6,6 +6,7 @@
   titleAr: "المال: الكسب والإنفاق والربا",
   tile: "Halal earning, honest trade, interest (riba), gambling, zakat, moderation and contentment.",
   tileAr: "الكسب الحلال، والأمانة في التجارة، والربا، والقمار، والزكاة، والاعتدال، والقناعة.",
+  keys: ["money", "riba", "usury", "bank interest", "gambling", "betting", "zakat", "halal income", "spending", "greed", "poverty", "provision", "rizq", "business", "trade", "المال", "الفلوس", "الربا", "فوائد البنك", "فائدة البنك", "القمار", "المراهنات", "الزكاة", "الكسب الحلال", "الرزق", "الفقر", "الإسراف", "التبذير", "الطمع", "التجارة", "البيع والشراء", "القناعة", "أكل الحرام", "bank loan", "haram money", "halal money", "poor", "i am poor", "قرض من البنك", "قرض بنكي", "فلوس حرام", "مال حرام", "المال الحرام", "فقير", "محتاج فلوس", "ضيق الرزق", "البركة في الرزق"],
   lead: "The Quran speaks about money more than many people expect: how you earn it, how you trade, what you must never touch, what others are owed from it, and where it should sit in your heart. Money is a test and a trust — it was in other hands before you, and will be in other hands after you.\n\nGiving charity, and the manners of debts and loans, have their own section.",
   leadAr: "يتكلّم القرآن عن المال أكثر ممّا يظنّ كثيرٌ من الناس: كيف تكسبه، وكيف تتاجر، وما لا يجوز أن تقترب منه أبدًا، وما لغيرك فيه من حقّ، وأين يكون مكانه في قلبك. فالمال اختبارٌ وأمانة: كان في أيدٍ قبلك، وسيكون في أيدٍ بعدك.\n\nأمّا الصدقة، وآداب الدَّين والقرض، فلها قسمٌ خاصّ.",
   see: [

@@ -13,6 +13,10 @@ cleared afterwards.
 usage (a local server must be running):
     python tools/functest.py              everything
     python tools/functest.py quran        the scenarios whose name contains "quran"
+    python tools/functest.py --part=1/4   the first quarter of them: run the four
+                                          quarters side by side and the 12 minutes
+                                          become three or four (each scenario has a
+                                          browser context of its own)
 """
 import os, sys, re, json, traceback
 from playwright.sync_api import sync_playwright
@@ -1037,6 +1041,47 @@ def guidance_situation_search(ctx):
     pg.wait_for_timeout(400)
     check(len(pg.inner_text("#guidanceResults").strip()) < 5, "Clear did not clear the answer")
     check(pg.input_value("#situationInput") == "", "Clear did not empty the question")
+    return pg
+
+@scenario
+def life_guide_answers_in_every_search(ctx):
+    """29 Dec 2026, the owner: «فوائد البنك» and «الحرية الشخصية» found nothing of
+    The Quran in Your Life, on either search. Both now read it — the words
+    people type, whole phrases only — and a question it was never written for
+    must still not be answered from it. On Guidance a ruling already written
+    keeps its place, and the verses to live by stand under it."""
+    find = "[...document.querySelectorAll('%s a[href*=\"life/\"]')].map(a => a.getAttribute('href').replace(/^.*life\\//, ''))"
+    wanted = [("فوائد البنك", "names.html#v-2-275"), ("الحرية الشخصية", "names.html#v-7-27"), ("رشوة", "names.html#v-2-188"),
+              ("bank interest", "names.html#v-2-275"), ("personal freedom", "names.html#v-7-27"), ("dating", "names.html#v-17-32")]
+    for lang in ("en", "ar"):
+        pg = open_page(ctx, "search.html", lang=lang)
+        for q, card in wanted:
+            pg.evaluate("q => { document.getElementById('searchInput').value = q; runSearch(q); }", q)
+            got = pg.evaluate(find % "#searchResults")
+            check(card in got and "names.html" in got, "%s search: %r did not reach life/%s: %s" % (lang, q, card, got))
+            text = pg.inner_text("#searchResults")
+            check(("In the Quran in Your Life" in text) == (lang == "en"), "%s search: the heading is in the wrong language" % lang)
+        for q in ("صيانة السيارات", "car insurance", "football results"):
+            pg.evaluate("q => { document.getElementById('searchInput').value = q; runSearch(q); }", q)
+            got = pg.evaluate(find % "#searchResults")
+            check(not got, "%s search: %r was answered from the life guide: %s" % (lang, q, got))
+    pg = open_page(ctx, "guidance.html", lang="ar")
+    pg.evaluate("deepSearch = () => {}")
+    def ask(q):
+        return pg.evaluate("""q => { document.getElementById('situationInput').value = q; findGuidance();
+            const o = document.getElementById('guidanceResults'), a = o.querySelector('.gd-answer'), l = o.querySelector('.life-sec-hit');
+            return { ruling: !!a, after: !a || !l || !!(a.compareDocumentPosition(l) & 4), text: o.innerText,
+                     life: [...o.querySelectorAll('a[href*="life/"]')].map(x => x.getAttribute('href').replace(/^.*life\\//, '')) }; }""", q)
+    for q, page, ruling in (("فوائد البنك", "names.html#v-2-275", True), ("الحرية الشخصية", "names.html#v-7-27", False),
+                            ("زوجي غيور", "names.html#v-66-6", False), ("تعبان نفسيا", "hardship.html", False),
+                            ("ازاي اربي ابني", "children.html", True), ("عندي ديون", "giving.html", False), ("I feel anxious", "hardship.html", False)):
+        r = ask(q)
+        check(page in r["life"], "Guidance: %r did not reach life/%s: %s" % (q, page, r["life"]))
+        check(r["ruling"] == ruling and r["after"], "Guidance: %r — the written answer is missing or no longer first" % q)
+    check("التثاؤب" not in ask("تعبان نفسيا")["text"], "«تعبان نفسيا» is answered with the hadith on yawning again")
+    for q in ("ما حكم المولد", "is a tattoo haram", "كم عدد الصلوات في اليوم والليلة عند السفر بالطائرة"):
+        r = ask(q)
+        check(not any("#v-" in x and "travel" not in x and "prayer" not in x for x in r["life"]), "Guidance: %r pulled an unrelated life card: %s" % (q, r["life"]))
     return pg
 
 @scenario
@@ -2139,13 +2184,18 @@ def saved_verses_from_any_page(ctx):
 
 def main():
     want = [a for a in sys.argv[1:] if not a.startswith("--")]
-    passed, failed = [], []
+    part = next((a[7:].split("/") for a in sys.argv[1:] if a.startswith("--part=")), ["1", "1"])
+    part, parts = int(part[0]), int(part[1])
+    passed, failed, at = [], [], 0
     with sync_playwright() as p:
         args = ["--autoplay-policy=no-user-gesture-required"]
         b = (p.chromium.launch(channel=CHANNEL, headless=True, args=args) if CHANNEL
              else p.chromium.launch(headless=True, args=args))
         for fn in SCENARIOS:
             if want and not any(w in fn.__name__ for w in want):
+                continue
+            at += 1
+            if (at - 1) % parts != part - 1:
                 continue
             ctx = b.new_context(viewport={"width": 1280, "height": 900}, service_workers="block")
             blocked = BLOCK if not getattr(fn, "needs_network", False) else ("abacus.jasoncameron.dev", "countapi.mileshilliard.com")

@@ -9,6 +9,7 @@
   titleAr: "اعرف نفسك",
   tile: "Why wrong feels easy and good feels heavy — and how the Quran trains the soul.",
   tileAr: "لماذا يبدو الخطأ سهلًا والخير ثقيلًا، وكيف يربّي القرآن النفس.",
+  keys: ["nafs", "inner self", "self control", "my desires", "weak will", "pride", "arrogance", "ego", "fight my desires", "self discipline", "النفس", "النفس الأمارة بالسوء", "هوى النفس", "اتباع الهوى", "الشهوات", "ضبط النفس", "ضعف الإرادة", "الكبر", "الغرور", "محاسبة النفس", "تزكية النفس", "مجاهدة النفس"],
   lead: "The Quran is honest about us. It says the human soul is hasty, anxious, quick to forget favours, in love with money, and quick to look down on others once it feels it needs no one. It says the soul pulls toward what is easy, even when it is wrong — and that the road to good is uphill.\n\nBut it does not stop at describing. It names three states a soul can be in — the soul that urges wrong, the soul that blames itself, and the soul at peace — and shows how to move from the first to the last. Knowing these pulls is the first step to steering them.",
   leadAr: "القرآن صادقٌ معنا في وصفنا. يقول إنّ النفس عجولة، وجزوعة، تنسى المعروف سريعًا، وتحبّ المال حبًّا شديدًا، وتتكبّر على الناس إذا شعرت أنها لا تحتاج أحدًا. ويقول إنها تميل إلى السهل ولو كان خطأً، وإنّ طريق الخير صعودٌ وعقبة.\n\nلكنه لا يكتفي بالوصف. فهو يذكر ثلاث حالاتٍ للنفس: النفس الأمّارة بالسوء، والنفس اللوّامة، والنفس المطمئنّة، ويبيّن كيف ينتقل الإنسان من الأولى إلى الأخيرة. ومعرفة هذه الميول أوّل خطوةٍ لقيادتها.",
   see: [

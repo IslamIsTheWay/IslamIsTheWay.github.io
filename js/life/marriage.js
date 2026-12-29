@@ -9,6 +9,7 @@
   titleAr: "الزوجان",
   tile: "Tranquillity, affection and mercy — and how to disagree, reconcile, or part with kindness.",
   tileAr: "السكن والمودّة والرحمة، وكيف تختلفان وتتصالحان، أو تفترقان بإحسان.",
+  keys: ["marriage", "husband", "wife", "divorce", "marriage problems", "mahr", "dowry", "choosing a spouse", "reconcile", "engagement", "الزواج", "الجواز", "زوجي", "زوجتي", "مراتي", "جوزي", "الطلاق", "مشاكل زوجية", "المهر", "اختيار الزوج", "اختيار الزوجة", "الصلح بين الزوجين", "الخلع", "المودة والرحمة", "الخطوبة", "husband does not pray", "cheating husband", "infidelity", "not married yet", "late marriage", "fight with my wife", "زوجي لا يصلي", "جوزي مش بيصلي", "الخيانة الزوجية", "تأخر الزواج", "العنوسة", "لم أتزوج بعد", "خلاف مع زوجتي", "خلاف مع زوجي", "خناقة مع مراتي"],
   lead: "The Quran describes marriage with three words: tranquillity, affection and mercy. It calls husband and wife a garment for each other, and the marriage itself “a solemn covenant”. It speaks honestly about what happens when love cools — and asks for kindness even then: patience, mediation from both families, reconciliation, and if it must end, an ending with dignity and no harm.",
   leadAr: "يصف القرآن الزواج بثلاث كلمات: السكن، والمودّة، والرحمة. ويجعل الزوجين لباسًا كلٌّ للآخر، ويسمّي الزواج نفسه {q 4:21 9-10 ميثاقا}. ويتكلّم بصدقٍ عمّا يحدث حين يفتر الحبّ، ويطلب الإحسان حتى حينها: الصبر، والتحكيم من أهل الطرفين، والصلح، وإن كان لا بدّ من الفراق ففراقٌ بكرامةٍ ودون أذى.",
   see: [

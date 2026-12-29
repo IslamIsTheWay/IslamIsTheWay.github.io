@@ -6,6 +6,7 @@
   titleAr: "تربية الأولاد",
   tile: "What to teach them first, how to speak to them, and how to pray for them.",
   tileAr: "ماذا تعلّمهم أوّلًا، وكيف تكلّمهم، وكيف تدعو لهم.",
+  keys: ["raising children", "parenting", "my child", "my son", "my daughter", "teach my children", "children and prayer", "disobedient child", "advice of luqman", "تربية الأولاد", "تربية الأبناء", "ابني", "ابنتي", "بنتي", "أولادي", "تعليم الأولاد الصلاة", "عقوق الأبناء", "وصايا لقمان", "how do i raise my child", "raise my kids", "my child does not listen", "my children do not pray", "stubborn child", "أربي ابني", "أربي بنتي", "أربي أولادي", "كيف أربي أولادي", "ابني عنيد", "ابني مش بيسمع الكلام", "أولادي لا يصلون", "خايف على ولادي"],
   lead: "The Quran does not give parents a list of rules. It gives them conversations: Luqman talking to his son, Ibrahim asking his son's opinion, Yaqub listening to Yusuf's dream. From them comes a whole way of raising a child — what to teach first, how to speak, when to be firm, and when to leave the result to Allah.",
   leadAr: "لا يعطي القرآن الوالدين قائمةً من القواعد، بل يعطيهم حوارات: لقمان يكلّم ابنه، وإبراهيم يسأل ابنه عن رأيه، ويعقوب يستمع لرؤيا يوسف. ومنها تخرج طريقةٌ كاملة في التربية: ماذا تعلّم أوّلًا، وكيف تتكلّم، ومتى تكون حازمًا، ومتى تترك النتيجة لله.",
   see: [

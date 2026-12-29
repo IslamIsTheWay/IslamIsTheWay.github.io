@@ -9,6 +9,7 @@
   titleAr: "أسئلة طفلك عن الله",
   tile: "Who made Allah? Where is He? Why can't we see Him? Answers from the Quran, in a child's words.",
   tileAr: "من خلق الله؟ أين الله؟ لماذا لا نراه؟ أجوبةٌ من القرآن بكلماتٍ يفهمها الطفل.",
+  keys: ["who created allah", "where is allah", "why can we not see allah", "questions children ask", "why did allah create us", "what is the soul", "من خلق الله", "أين الله", "لماذا لا نرى الله", "أسئلة الأطفال", "ابني بيسأل عن ربنا", "لماذا خلقنا الله", "الروح"],
   lead: "Children ask the biggest questions with the simplest words: Who made Allah? Where is He? Why can't I see Him? Do not be afraid of these questions and do not silence them. A question answered well at the start becomes a belief a person holds for the rest of their life.\n\nEach card gives the verse that answers the question, what it means, and words you can actually say to your child.",
   leadAr: "يسأل الأطفال أكبر الأسئلة بأبسط الكلمات: من خلق الله؟ أين الله؟ لماذا لا أراه؟ لا تخف من هذه الأسئلة ولا تُسكتها. فالسؤال الذي يُجاب عنه جوابًا حسنًا في البداية يصير يقينًا يبقى مع الإنسان طول عمره.\n\nفي كلّ بطاقة: الآية التي تجيب عن السؤال، ومعناها، وكلماتٌ تستطيع أن تقولها لطفلك فعلًا.",
   see: [
