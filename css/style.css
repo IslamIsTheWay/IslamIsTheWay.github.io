@@ -8975,22 +8975,15 @@ html.lang-ar .stat-more { margin: 4px 6px 0 0; }
 .stat-more-note.warn { color: var(--warn-soft-ink); font-weight: 600; }
 .stat-place { display: inline-block; min-width: 1.8em; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 
-/* 🌱 Live this verse — the Quran reader's button under a verse the Quran in
-   Your Life holds (.ayah-live), and the same note on the verse pages
-   (.vp-life). Both open onto the card's "Live it" note and a link to it. */
-.ayah-live { margin: 8px 0 2px; }
-.ayah-live-btn { border: 1px solid var(--green-fill); background: var(--green-pale); color: var(--green-dark);
-  border-radius: 999px; padding: 6px 14px; min-height: 36px; font: inherit; font-size: .88rem; font-weight: 600;
-  cursor: pointer; }
-.ayah-live-btn[aria-expanded="true"] { background: var(--green-fill); color: #fff; }
-.ayah-live-panel { margin-top: 8px; }
-.ayah-live-card, .vp-life-card { background: var(--green-pale); border-inline-start: 4px solid var(--green-fill);
+/* 🌱 Live this verse: the note on the verse pages (.vp-life), the same as the
+   one inside the reader's 🧠 box (.xp-ask). */
+.vp-life-card { background: var(--green-pale); border-inline-start: 4px solid var(--green-fill);
   border-radius: 10px; padding: 10px 14px; margin: 0 0 10px; line-height: 1.75; font-size: .95rem; }
-.ayah-live-card p, .vp-life-card p { margin: 0 0 8px; }
-.ayah-live-sec, .vp-life-sec { font-weight: 700; color: var(--green-dark); font-size: .9rem; }
-.ayah-live-range, .vp-life-range { font-size: .84rem; color: var(--text-muted); }
-.ayah-live-more, .vp-life-more { display: inline-block; margin-top: 2px; font-size: .88rem; min-height: 40px; }
-.ayah-live-card .ar-only, .vp-life-card .ar-only { font-family: 'Amiri', serif; font-size: 1.05em; }
+.vp-life-card p { margin: 0 0 8px; }
+.vp-life-sec { font-weight: 700; color: var(--green-dark); font-size: .9rem; }
+.vp-life-range { font-size: .84rem; color: var(--text-muted); }
+.vp-life-more { display: inline-block; margin-top: 2px; font-size: .88rem; min-height: 40px; }
+.vp-life-card .ar-only { font-family: 'Amiri', serif; font-size: 1.05em; }
 .vp-life { margin: 22px 0 8px; }
 .vp-life-h { font-size: 1.15rem; color: var(--green-dark); margin: 0 0 10px; }
 
@@ -9387,6 +9380,45 @@ p.off-when { display: block; margin: 2px 0 8px; }
 .rec-offline { grid-column: 1 / -1; text-align: center; color: var(--text-muted); margin: 8px 0; font-size: .98rem; }
 .rec-need-net { font-size: .9rem; padding: 12px; text-align: center; }
 .rp-note .off-open-link, .off-open-link { font-weight: 600; }
+
+/* ============================================================
+   THE BOX UNDER EVERY VERSE (js/explain.js): the 🧠 button, and the parts
+   that go inside the one box before the tadabbur (.xp-…). Colours are the
+   site's own tokens, so the dark theme needs nothing of its own.
+   ============================================================ */
+.xp-btn { border: 1px solid var(--green-fill); background: var(--green-pale); color: var(--green-dark);
+  border-radius: 999px; padding: 7px 16px; min-height: 40px; margin: 8px 0 2px; font: inherit; font-size: .9rem;
+  font-weight: 600; cursor: pointer; }
+.xp-btn[aria-expanded="true"] { background: var(--green-fill); color: #fff; }
+.xp-btn .ar-only { font-family: 'Amiri', serif; font-size: 1.1em; }
+.xp-wait { color: var(--text-muted); padding: 6px 0; }
+.xp-sec { margin: 0 0 14px; }
+.xp-label { font-weight: 700; color: var(--green-dark); margin: 0 0 6px; }
+.xp p { margin: 0 0 8px; line-height: 1.85; }
+.xp.ar-only { font-family: 'Amiri', serif; font-size: 1.12em; }
+.xp-ask { background: var(--green-pale); border-inline-start: 4px solid var(--green-fill); border-radius: 10px; padding: 12px 16px; }
+.xp-ask p:last-of-type { margin-bottom: 0; }
+.xp-ask .xp-life { display: block; margin-top: 10px; font-weight: 600; font-size: .92em; line-height: 1.6; color: var(--green);
+  text-decoration: underline; text-underline-offset: 4px; }
+.xp-words ul { list-style: none; margin: 0; padding: 0; line-height: 1.95; }
+.xp-words b { color: var(--green-dark); }
+.xp-tie { background: var(--card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 14px; margin: 0 0 8px; }
+.xp-tie-ar { font-size: 1.12em; line-height: 2.05; color: var(--green-dark); }
+.xp-tie-en { line-height: 1.75; }
+.xp-by, .xp-src { font-size: .8rem; color: var(--text-muted); line-height: 1.6; }
+.xp.ar-only .xp-by, .xp.ar-only .xp-src, .xp.ar-only .tad-ref { font-size: .92rem; }
+.xp-more summary, .xp-note summary { cursor: pointer; font-weight: 600; color: var(--green-dark); padding: 6px 0; min-height: 36px; }
+.xp-note-verse { font-style: italic; }
+.xp-see, .xp-under { font: inherit; font-size: .92em; font-weight: 600; text-align: start; color: var(--green-dark); background: none;
+  border: 1px dashed var(--border); border-radius: 9px; padding: 9px 14px; margin: 0 0 12px; cursor: pointer; }
+/* a passage's note is printed once when the whole surah is opened: under its
+   first verse; the others point to it. A verse opened alone shows it whole. */
+.xp-see { display: none; }
+.xp-allopen .xp-see { display: block; }
+.xp-allopen .xp-again { display: none; }
+.tad-deep-head { font-weight: 700; color: #6b57a8; margin: 18px 0 10px; padding-top: 14px; border-top: 1px dashed #ded4f0; }
+:root[data-theme="dark"] .tad-deep-head { color: #bfb5d9; border-top-color: #3a3150; }
+html.lang-ar .tad-deep-head { font-family: 'Amiri', serif; font-size: 1.15rem; }
 
 /* ==== GENERATED by phone-photos.py — do not edit by hand ==== */
 /* The same background photographs, at the size a phone actually draws them.

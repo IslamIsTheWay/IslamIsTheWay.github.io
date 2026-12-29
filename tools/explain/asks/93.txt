@@ -1,0 +1,4 @@
+# What each passage of surah 93 asks of the reader, with an example: from | English | Arabic | example | مثال
+# Written from the verse's meaning in al-Tafsir al-Muyassar; not a ruling. tools/build-explain.py says the format.
+1-3 | When things go quiet, do not think Allah has left you. He told His Prophet ﷺ so, after a silence that hurt. | حين يطول الصمت، لا تظنّ أنّ الله تركك. فقد قالها لنبيّه ﷺ بعد انقطاعٍ آلمه. | You have been praying for a job for months with no answer. You say: He has not left me, and you keep asking and keep applying. | تدعو منذ شهورٍ لتجد عملًا ولا جواب. فتقول: لم يتركني، وتواصل الدعاء وتواصل التقديم.
+6-8 | When you are afraid of tomorrow, count what Allah already carried you through. | حين تخاف من الغد، عُدّ ما حملك الله خلاله من قبل. | You write down three times you thought it was the end, and how each one opened. You keep the paper in your wallet. | تكتب ثلاث مرّاتٍ ظننتَ فيها أنها النهاية، وكيف انفرجت كلّ واحدة. وتحتفظ بالورقة في محفظتك.

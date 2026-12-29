@@ -28,7 +28,7 @@
      beside the 🧠 tadabbur and ITS list. In Al Imran one said ten verses and
      the other five, possibly different ones, and the owner said that
      separates the two and does not deliver the whole meaning: merge them,
-     for the whole Quran. So he has no button. js/quran.js draws ONE box
+     for the whole Quran. So he has no button. js/explain.js draws ONE box
      under each verse (iitwExplainAyahHtml) with the tadabbur first and his
      part inside it, marked 📜 (iitwRaghibAyahHtml); his introduction is
      inside the 🧠 panel (iitwRaghibPanelHtml); and the panel's ONE list of
@@ -333,14 +333,11 @@ function iitwRaghibCoverage(s) {
   return { full: s <= 5 && (idx.full || []).length > 0, none: idx.none.slice() };
 }
 
-/* Called by the 🧠 button when it opens: from then on his notes are fetched
-   part by part as their verses come near the screen. Once per surah opened
-   (openSurah resets _rgWatching, because it draws the boxes anew). */
+/* Called whenever a box, or all of them, has been filled (js/explain.js): his
+   notes are fetched part by part as their verses come near the screen. */
 function iitwRaghibStart(s) {
   var idx = iitwRaghibFor(s);
-  if (!idx || window._rgWatching === s) return;
-  window._rgWatching = s;
-  rgWatchParts(s, rgPrep(s, idx));
+  if (idx) rgWatchParts(s, rgPrep(s, idx));
 }
 
 /* ---------- the notes, one part at a time ---------- */

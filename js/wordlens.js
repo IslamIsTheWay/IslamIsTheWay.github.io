@@ -127,22 +127,36 @@
       });
     }
     /* The per-verse word studies in the tadabbur, which carry a source —
-       usually Ar-Raghib's Al-Mufradat, sometimes with its page. */
-    if (typeof TADABBUR !== "undefined") {
-      Object.keys(TADABBUR).forEach(function (s) {
-        var sur = TADABBUR[s];
-        if (!sur || !sur.ayat) return;
-        sur.ayat.forEach(function (a) {
-          (a.words || []).forEach(function (w) {
-            if (!w.w) return;
-            add(map, w.w, { ar: w.meaningAr, en: w.meaning, translit: w.t,
-                            source: w.source, from: "tadabbur",
-                            where: "quran.html" });
-          });
-        });
-      });
-    }
+       usually Ar-Raghib's Al-Mufradat, sometimes with its page. In a file of
+       their own (js/tadabbur-words.js, tools/build-explain.py), fetched when
+       the first word is selected, so every page has them now and none pays
+       for them before that. */
+    (window.TADABBUR_WORDS || []).forEach(function (w) {
+      add(map, w[0], { ar: w[3], en: w[2], translit: w[1], source: w[4],
+                       from: "tadabbur", where: "quran.html" });
+    });
     return map;
+  }
+
+  /* The tadabbur's words, once. A page that cannot have them (offline, never
+     saved) still answers from what it carries. */
+  var words = null;
+  var STAMP = (function () {
+    var me = (document.currentScript && document.currentScript.src) || "";
+    return me.indexOf("?") >= 0 ? me.slice(me.indexOf("?")) : "";
+  })();
+  function needWords() {
+    if (words) return words;
+    words = new Promise(function (resolve) {
+      if (window.TADABBUR_WORDS) return resolve();
+      var el = document.createElement("script");
+      el.src = "js/tadabbur-words.js" + STAMP;
+      el.onload = function () { INDEX = null; resolve(); };
+      el.onerror = function () { words = null; resolve(); };
+      document.head.appendChild(el);
+      setTimeout(resolve, 2500);            /* a slow connection: answer with what is here */
+    });
+    return words;
   }
 
   function lookup(word) {
@@ -259,7 +273,7 @@
     if (bare(raw).length < 2) return;
     var rect;
     try { rect = sel.getRangeAt(0).getBoundingClientRect(); } catch (e) { return; }
-    show(raw, lookup(raw), rect.left + rect.width / 2, rect.bottom);
+    needWords().then(function () { show(raw, lookup(raw), rect.left + rect.width / 2, rect.bottom); });
   }
 
   document.addEventListener("mouseup", function () { setTimeout(onSelect, 10); });
@@ -269,5 +283,5 @@
     if (panel && !panel.contains(e.target)) close();
   });
 
-  window.iitwWordLens = { lookup: lookup, close: close };
+  window.iitwWordLens = { lookup: lookup, close: close, ready: needWords };
 })();

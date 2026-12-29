@@ -1,0 +1,3 @@
+# What each passage of surah 99 asks of the reader, with an example: from | English | Arabic | example | مثال
+# Written from the verse's meaning in al-Tafsir al-Muyassar; not a ruling. tools/build-explain.py says the format.
+1-6 | The ground itself will tell what was done on it. So let every place you go remember something good about you. | الأرض نفسها ستخبر بما فُعل عليها. فاجعل كلّ مكانٍ تمرّ به يذكر لك خيرًا. | You sit in a park for an hour. Before you leave you pick up the rubbish, even what is not yours, and pray there if the time has come. | تجلس في حديقةٍ ساعة. وقبل أن تمضي تجمع القمامة، حتى ما ليس لك، وتصلّي هناك إن حان الوقت.

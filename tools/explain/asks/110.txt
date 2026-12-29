@@ -1,0 +1,3 @@
+# What each passage of surah 110 asks of the reader, with an example: from | English | Arabic | example | مثال
+# Written from the verse's meaning in al-Tafsir al-Muyassar; not a ruling. tools/build-explain.py says the format.
+1-3 | When success comes, do two things: praise Allah, and ask His forgiveness. Do not let victory make you proud. | حين يأتي النجاح افعل شيئين: سبّح بحمد الله، واستغفره. ولا تجعل النصر يملؤك غرورًا. | Your project succeeds and everyone congratulates you. Before you post about it you say: praise be to Allah, and I ask Allah to forgive me. | ينجح مشروعك ويهنّئك الجميع. فقبل أن تنشر عنه تقول: الحمد لله، وأستغفر الله.

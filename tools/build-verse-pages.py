@@ -162,7 +162,9 @@ def tad_ref(en, ar):
             '<div class="tad-ref ar-only" dir="rtl">' + ar + '</div>')
 
 
-def entry_html(surah, a, explained, meta):
+def entry_html(surah, a, explained, meta, words=""):
+    """words: the hard words' block, which comes straight after the plain
+    sentence — the plain sentence is always the first thing."""
     h = []
     if a.get("plain"):
         h.append('<div class="tad-plain tad-plain-first">'
@@ -170,6 +172,7 @@ def entry_html(surah, a, explained, meta):
                  '<span class="ar-only" dir="rtl">بكلامٍ بسيط</span></div>'
                  '<div class="en-only">' + para(a["plain"]) + '</div>'
                  '<div class="ar-only" dir="rtl">' + para(a.get("plainAr"), True) + '</div></div>')
+    h.append(words)
     if a.get("why"):
         h.append('<div class="tad-sec"><div class="en-only">' + para(a["why"]) + '</div>'
                  '<div class="ar-only">' + para(a.get("whyAr"), True) + '</div>' +
@@ -459,21 +462,95 @@ def life_links():
                 a2 = int(m.group(3)) if m.group(3) else a1
                 card = dict(sec=sid, icon=sec.get("icon", ""), title=html.escape(sec["title"], quote=False),
                             titleAr=html.escape(sec["titleAr"], quote=False), s=s, a1=a1, a2=a2,
-                            anchor="v-%d-%d" % (s, a1), live=life_html(it["live"]), liveAr=life_html(it["liveAr"]))
+                            anchor="v-%d-%d" % (s, a1), live=life_html(it["live"]), liveAr=life_html(it["liveAr"]),
+                            ex=life_html((it.get("ex") or [""])[0]), exAr=life_html((it.get("exAr") or [""])[0]))
                 for a in range(a1, a2 + 1):
                     out.setdefault((s, a), []).append(card)
     return out
 
 
-def life_block(cards, n):
-    """The verse page's "Live this verse" box: each card's note, and the way
-    to the card itself, where its examples and hadith are."""
-    if not cards:
+# ---------------------------------------------------------------- the parts every verse has
+# js/explain/<ar|en>/<surah>.js, written by tools/build-explain.py (run it
+# first): the same parts the reader's 🧠 box shows (js/explain.js), in the same
+# words. Keep the two together.
+XP_BOOKS = {"k": ("Ibn Kathir", "ابن كثير"), "s": ("ash-Shanqiti", "الشنقيطي"),
+            "w": ("Tantawi", "طنطاوي"), "b": ("al-Baghawi", "البغوي")}
+_xp = {}
+
+
+def xp(lang, s):
+    if (lang, s) not in _xp:
+        t = io.open(os.path.join(REPO, "js", "explain", lang, "%d.js" % s), encoding="utf-8").read()
+        _xp[lang, s] = json.loads(t[t.index("]=", t.rindex("EXPLAIN")) + 2: t.rindex("}") + 1])
+    return _xp[lang, s]
+
+
+def xp_words(s, n):
+    """the hard words, word for word from QuranEnc.com, on the Arabic page"""
+    t = (xp("ar", s).get("w") or {}).get(str(n))
+    if not t:
+        return ""
+    rows = []
+    for l in t.split("\n"):
+        if l.strip():
+            w, c, m = l.partition(":")
+            rows.append("<li><b>%s</b>:%s</li>" % (html.escape(w, quote=False), html.escape(m, quote=False)) if c
+                        else "<li>%s</li>" % html.escape(l, quote=False))
+    return ('<div class="xp ar-only" dir="rtl" lang="ar"><div class="xp-sec xp-words"><div class="xp-label">📚 معاني الكلمات</div>'
+            '<ul>%s</ul><div class="xp-src">بنصّها من <a href="https://quranenc.com/ar/browse/arabic_seraj/%d" target="_blank" '
+            'rel="noopener">موسوعة القرآن الكريم QuranEnc.com</a>، الإصدار ١٫٠٫١</div></div></div>' % ("".join(rows), s))
+
+
+def xp_ties(s, n, entry, surahs):
+    """the verses that explain it, but not one the entry already quotes"""
+    has = {m.group(1) for l in (entry or {}).get("links") or [] for m in [re.search(r"(\d+:\d+)", l.get("ref") or "")] if m}
+    out = []
+    for i, lang in enumerate(("en", "ar")):
+        rows = [r for r in (xp(lang, s).get("r") or {}).get(str(n)) or [] if r[0].split("-")[0] not in has]
+        if not rows:
+            return ""
+        h = ""
+        for r in rows:
+            y, v = r[0].split(":")
+            by = [XP_BOOKS[k][i] for k in r[1]]
+            if lang == "ar":
+                h += ('<div class="xp-tie"><div class="xp-tie-ar" dir="rtl"><span class="q-hafs">﴿%s﴾</span></div>'
+                      '<div class="tad-ref">سورة %s (%s:%s)</div><div class="xp-by">استشهد بها هنا: %s</div></div>'
+                      % (r[2], surahs[int(y)]["arabic"], ar_digits(y), ar_digits(v), "، و".join(by)))
+            else:
+                h += ('<div class="xp-tie"><div class="xp-tie-en">“%s”</div><div class="tad-ref">Surah %s (%s)</div>'
+                      '<div class="xp-by">Quoted here by %s</div></div>'
+                      % (html.escape(r[2], quote=False), surahs[int(y)]["name"], r[0], " and ".join(by)))
+        label = (("Verses that explain this one" if len(rows) > 1 else "A verse that explains this one") if lang == "en"
+                 else ("آياتٌ تشرح هذه الآية" if len(rows) > 1 else "آيةٌ تشرح هذه الآية"))
+        out.append('<div class="xp %s-only"%s><div class="xp-sec xp-ties"><div class="xp-label">🔗 %s</div>%s</div></div>'
+                   % (lang, ' dir="rtl" lang="ar"' if lang == "ar" else "", label, h))
+    return "".join(out)
+
+
+def ask_of(lang, s, n):
+    return next((r for r in xp(lang, s).get("a") or [] if r[0] <= n <= r[1]), None)
+
+
+def life_block(cards, n, s):
+    """The verse page's "What this verse asks of you" box: each life card's
+    note with its first example, and the way to the card itself, where its
+    other examples and hadith are — or, for a verse the life guide does not
+    hold, the note written for it (tools/explain/asks/)."""
+    en, ar = ask_of("en", s, n), ask_of("ar", s, n)
+    if not cards and not en:
         return ""
     h = ['<aside class="vp-life" aria-labelledby="vp-life-h">',
-         '<h2 class="vp-life-h" id="vp-life-h"><span class="en-only">🌱 Live this verse</span>'
-         '<span class="ar-only" dir="rtl">🌱 كيف تعيش هذه الآية</span></h2>']
-    for c in cards:
+         '<h2 class="vp-life-h" id="vp-life-h"><span class="en-only">🌱 What this verse asks of you</span>'
+         '<span class="ar-only" dir="rtl">🌱 ماذا تطلب منك الآية</span></h2>']
+    ex = lambda x, t: ('<p class="xp-ex"><b>%s</b> %s</p>' % (t, x)) if x else ""
+    if not cards:
+        joint = ('<p class="vp-life-range"><span class="en-only">Read with verses %d–%d, as one passage.</span>'
+                 '<span class="ar-only" dir="rtl">تُقرأ مع الآيات %s–%s مقطعًا واحدًا.</span></p>'
+                 % (en[0], en[1], ar_digits(en[0]), ar_digits(en[1]))) if en[1] > en[0] else ""
+        h.append('<div class="vp-life-card">%s<div class="en-only"><p>%s</p>%s</div><div class="ar-only" dir="rtl"><p>%s</p>%s</div></div>'
+                 % (joint, en[2], ex(en[3] if len(en) > 3 else "", "For example:"), ar[2], ex(ar[3] if len(ar) > 3 else "", "مثال:")))
+    for c in cards or []:
         joint = ""
         if c["a2"] > c["a1"]:
             joint = ('<p class="vp-life-range"><span class="en-only">Read with verses %d–%d, as one passage.</span>'
@@ -482,12 +559,12 @@ def life_block(cards, n):
         h.append('<div class="vp-life-card">'
                  '<p class="vp-life-sec"><span class="en-only">%s From <a href="life/%s.html">%s</a></span>'
                  '<span class="ar-only" dir="rtl">%s من باب <a href="life/%s.html">%s</a></span></p>%s'
-                 '<div class="en-only"><p>%s</p></div><div class="ar-only" dir="rtl"><p>%s</p></div>'
+                 '<div class="en-only"><p>%s</p>%s</div><div class="ar-only" dir="rtl"><p>%s</p>%s</div>'
                  '<a class="btn btn-primary vp-life-more" href="life/%s.html#%s">'
                  '<span class="en-only">Examples, hadith and more →</span>'
                  '<span class="ar-only" dir="rtl">أمثلة وأحاديث والمزيد ←</span></a></div>'
                  % (c["icon"], c["sec"], c["title"], c["icon"], c["sec"], c["titleAr"], joint,
-                    c["live"], c["liveAr"], c["sec"], c["anchor"]))
+                    c["live"], ex(c["ex"], "For example:"), c["liveAr"], ex(c["exAr"], "مثال:"), c["sec"], c["anchor"]))
     h.append("</aside>\n")
     return "".join(h)
 
@@ -651,8 +728,8 @@ def build():
                  verse,
                  LISTEN % (sn, n),
                  ('<p class="vp-en en-only">“' + en + '”</p>\n') if en else "",
-                 entry_html(sn, a, explained, meta) + rg_html,
-                 life_block(life.get((sn, n)), n),
+                 entry_html(sn, a, explained, meta, xp_words(sn, n)) + xp_ties(sn, n, a, surahs) + rg_html,
+                 life_block(life.get((sn, n)), n, sn),
                  nav)
             files[fname] = page(title, desc, url, header, footer, head, body, stamp, "verse/" + fname,
                                 crumbs_ld([("Quran Library", SITE + "quran.html"),

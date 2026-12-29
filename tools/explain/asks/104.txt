@@ -1,0 +1,3 @@
+# What each passage of surah 104 asks of the reader, with an example: from | English | Arabic | example | مثال
+# Written from the verse's meaning in al-Tafsir al-Muyassar; not a ruling. tools/build-explain.py says the format.
+4-9 | This fire reaches the heart, because the sin was in the heart: contempt for people, and love of counting money. Heal your heart of both now. | هذه النار تصل إلى القلب، لأنّ الذنب كان في القلب: احتقار الناس، وحبّ عدّ المال. فعالج قلبك منهما الآن. | You catch yourself mocking someone's accent. You stop, say sorry, and give something away that same day. | تجد نفسك تسخر من لهجة أحدهم. فتتوقّف، وتعتذر، وتتصدّق بشيءٍ في اليوم نفسه.

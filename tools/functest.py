@@ -692,19 +692,33 @@ def quran_tadabbur_covers_the_long_surahs(ctx):
     each of the seven long surahs (HANDOFF PART 39). This holds the count, and
     proves a new panel renders with its links and its science card."""
     pg = open_page(ctx, "quran.html")
+    # the page loads one surah at a time now (js/tadabbur/<n>.js): the counts
+    # are the hand-written file's, and every surah's own file must agree
+    pg.evaluate("async () => { const t = await (await fetch('js/tadabbur.js')).text(); window.TADABBUR = new Function(t + '\\n;return TADABBUR;')(); }")
     counts = pg.evaluate("[2,3,4,5,6,7,9].map(k => (TADABBUR[k].ayat || []).length)")
     check(min(counts) >= 9, "a long surah has fallen below nine explained verses: %s" % counts)
+    off = pg.evaluate("""async () => {
+      const bad = [];
+      for (const k of Object.keys(TADABBUR)) {
+        const t = await (await fetch('js/tadabbur/' + k + '.js')).text();
+        const w = {}; new Function('window', t)(w);
+        if (JSON.stringify(w.TADABBUR[k].ayat) !== JSON.stringify(TADABBUR[k].ayat)) bad.push(k);
+      }
+      return bad;
+    }""")
+    check(not off, "js/tadabbur/<n>.js differs from js/tadabbur.js in surahs %s: run tools/build-explain.py" % off)
     total = pg.evaluate("Object.keys(TADABBUR).reduce((n,k) => n + (TADABBUR[k].ayat||[]).length, 0)")
     check(total >= 430, "the tadabbur file has %d verse entries, fewer than the 430 written" % total)
     sci = pg.evaluate("Object.keys(MIRACLES).length")
     check(sci >= 13, "the science panel covers %d surahs, fewer than the 13 written" % sci)
     # a new entry, drawn in full: its own words and the verse it links to
-    pg.goto(BASE + "quran.html#surah-9", wait_until="networkidle")
-    pg.wait_for_timeout(2500)
+    pg.goto(BASE + "quran.html#surah-9-6", wait_until="networkidle")
+    pg.wait_for_selector("#ayah-6 .xp-btn", timeout=20000)
+    pg.click("#ayah-6 .xp-btn")
+    pg.wait_for_selector("#ayah-6 .tad-ayah[data-full='1']", timeout=15000)
     shown = pg.evaluate("""() => {
       const p = [...document.querySelectorAll('.tad-ayah')].find(x => /ablighhu|أبلِغه/.test(x.innerText));
       if (!p) return null;
-      p.classList.remove('tad-hidden');
       return { links: p.querySelectorAll('.tad-link').length, words: p.querySelectorAll('.tad-word').length };
     }""")
     check(shown, "the new entry on at-Tawbah 6 did not render")
@@ -1595,59 +1609,103 @@ def staff_stats_say_when_the_counter_fails(ctx):
 def reader_live_this_verse(ctx):
     """The owner (28 November 2026): connect each verse with how to live it —
     "put a button if you want more details... go straight away to that page".
-    Every verse the Quran in Your Life holds gets 🌱 under it in the reader,
-    which opens its "Live it" note in place and links to the card; verse pages
-    show the same note. A verse the guide does not hold gets no button."""
+    Since 29 December the note is inside the verse's one 🧠 box, for every
+    verse: what it asks of you, an example, and for the verses the Quran in
+    Your Life holds, the way to the card. Verse pages show the same note."""
     pg = open_page(ctx, "quran.html#surah-2-255")
-    pg.wait_for_selector("#ayah-255 .ayah-live-btn", timeout=20000)
-    n = pg.evaluate("() => Object.keys(window.LIFE_INDEX.v).length")
-    check(n >= 800, "js/life-index.js holds %d verses" % n)
-    # a verse the guide does not hold: no button (2:1 is Alif Lam Mim)
-    pg.goto(BASE + "quran.html#surah-2-1", wait_until="networkidle")
-    pg.wait_for_selector("#ayah-1", timeout=20000)
-    check(pg.locator("#ayah-1 .ayah-live-btn").count() == 0, "a verse the guide does not hold has a Live button")
-    check(not pg.evaluate("() => !!LIFE_INDEX.v['2:1']"), "the index says the guide holds 2:1")
-    pg.goto(BASE + "quran.html#surah-2-255", wait_until="networkidle")
-    pg.wait_for_selector("#ayah-255 .ayah-live-btn", timeout=20000)
-    pg.click("#ayah-255 .ayah-live-btn")
-    pg.wait_for_timeout(200)
-    panel = pg.locator("#ayah-255 .ayah-live-panel")
-    check(panel.is_visible(), "the Live panel did not open")
-    t = panel.inner_text()
-    check("Read it after every prayer" in t and "From" in t, "the Live note is not the card's: %r" % t[:160])
-    href = pg.get_attribute("#ayah-255 .ayah-live-more", "href")
+    pg.wait_for_selector("#ayah-255 .xp-btn", timeout=20000)
+    check(pg.locator("#ayah-255 .ayah-live-btn").count() == 0, "the 🌱 note has a button of its own beside the verse's 🧠 button")
+    pg.click("#ayah-255 .xp-btn")
+    pg.wait_for_selector("#ayah-255 .xp-ask", timeout=15000)
+    t = pg.inner_text("#ayah-255 .xp-ask")
+    check("Read it after every prayer" in t and "For example:" in t, "the note is not the card's: %r" % t[:160])
+    href = pg.get_attribute("#ayah-255 .xp-life", "href")
     check(href == "life/faith.html#v-2-255", "the link goes to %r" % href)
-    check(pg.get_attribute("#ayah-255 .ayah-live-btn", "aria-expanded") == "true", "the button does not say it is open")
-    # a passage: the button is on each of its verses, and says it is one passage
+    check(pg.get_attribute("#ayah-255 .xp-btn", "aria-expanded") == "true", "the button does not say it is open")
+    # a passage: every verse of it has the note, and it says which verses it is for
     pg.goto(BASE + "quran.html#surah-59-23", wait_until="networkidle")
-    pg.wait_for_selector("#ayah-23 .ayah-live-btn", timeout=20000)
-    pg.click("#ayah-23 .ayah-live-btn")
-    pg.wait_for_timeout(200)
-    t = pg.inner_text("#ayah-23 .ayah-live-panel")
+    pg.wait_for_selector("#ayah-23 .xp-btn", timeout=20000)
+    pg.click("#ayah-23 .xp-btn")
+    pg.wait_for_selector("#ayah-23 .xp-ask", timeout=15000)
+    t = pg.inner_text("#ayah-23 .xp-ask")
     check("verses 22–24" in t, "a verse of a passage does not say it is read with the others: %r" % t[:160])
-    check(pg.get_attribute("#ayah-23 .ayah-live-more", "href") == "life/faith.html#v-59-22",
+    check(pg.get_attribute("#ayah-23 .xp-life", "href") == "life/faith.html#v-59-22",
           "the passage's verse does not link to the passage's card")
     # the link lands on the card
-    pg.click("#ayah-23 .ayah-live-more")
+    pg.click("#ayah-23 .xp-life")
     pg.wait_for_load_state("networkidle")
     pg.wait_for_timeout(800)
     check(pg.url.endswith("life/faith.html#v-59-22"), "the link did not open the card: %s" % pg.url)
     check(pg.evaluate("() => { const r = document.getElementById('v-59-22').getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0; }"),
           "the card is not on screen after following the link")
-    # in Arabic: the button and the note in Arabic, nothing English showing
-    pg.evaluate("() => localStorage.setItem('iitw-lang', 'ar')")
-    pg.goto(BASE + "quran.html#surah-2-255", wait_until="networkidle")
-    pg.wait_for_selector("#ayah-255 .ayah-live-btn", timeout=20000)
-    pg.click("#ayah-255 .ayah-live-btn")
-    pg.wait_for_timeout(200)
-    t = pg.inner_text("#ayah-255 .ayah-live")
-    check("كيف تعيش" in t and not re.search("[A-Za-z]{2,}", t), "the Arabic Live panel shows English: %r" % t[:200])
     # the verse page says the same, and links to the same card
-    pg.evaluate("() => localStorage.setItem('iitw-lang', 'en')")
     pg.goto(BASE + "verse/2-255.html", wait_until="networkidle")
     check(visible_count(pg, ".vp-life") == 1, "the verse page has no Live this verse box")
     check(pg.get_attribute(".vp-life-more", "href") == "life/faith.html#v-2-255", "the verse page links elsewhere")
-    check("Read it after every prayer" in pg.inner_text(".vp-life"), "the verse page's note is not the card's")
+    t = pg.inner_text(".vp-life")
+    check("Read it after every prayer" in t and "For example:" in t, "the verse page's note is not the card's")
+    check(visible_count(pg, ".vp-entry .xp-ties") == 1, "the verse page does not show the verses that explain it")
+    return pg
+
+
+@scenario
+def every_verse_explained_in_one_box(ctx):
+    """js/explain.js, 29 December 2026: a 🧠 button under every verse, and one
+    box: its hard words, what it asks of you, the verses that explain it, the
+    tadabbur and ar-Raghib. Nothing is fetched before a button is pressed, and
+    then only that surah, in that language."""
+    asked = []
+    ctx.on("request", lambda r: asked.append(r.url.split("?")[0]) if re.search("/js/(explain|tadabbur)/", r.url) else None)
+    pg = open_page(ctx, "quran.html#surah-49-12", lang="ar")
+    pg.wait_for_selector("#ayah-12 .xp-btn", timeout=20000)
+    check(not asked, "explanations were fetched before anyone asked for one: %r" % asked[:3])
+    check(not pg.evaluate("[...document.scripts].some(s => /tadabbur\\.js|life-index/.test(s.src))"), "the page loads the whole tadabbur again")
+    none = pg.evaluate("[EXPLAIN_NONE.ar['49'] || '', document.querySelectorAll('#modalBody .xp-btn').length]")
+    check(none[1] == (18 if not none[0] else none[1]) and none[1] > 10, "al-Hujurat: %r buttons for 18 verses" % none)
+    pg.click("#ayah-12 .xp-btn")
+    pg.wait_for_selector("#ayah-12 .tad-ayah[data-full='1']", timeout=15000)
+    check(sorted(u.split("/js/")[1] for u in asked) == ["explain/ar/49.js", "tadabbur/49.js"], "fetched: %r" % asked)
+    check(pg.evaluate("document.querySelectorAll('#modalBody .tad-ayah:not(.tad-hidden)').length") == 1, "one verse's button opened other verses too")
+    box = pg.inner_text("#ayah-12 .tad-ayah")
+    for part in ("معاني الكلمات", "QuranEnc.com", "الإصدار", "ماذا تطلب منك الآية", "مثال:", "تشرح هذه الآية", "استشهد بها هنا", "لِمَ هذه الآية"):
+        check(part in box, "the box on 49:12 lacks «%s»" % part)
+    order = pg.evaluate("[...document.querySelectorAll('#ayah-12 .tad-plain, #ayah-12 .xp-words, #ayah-12 .xp-ask, #ayah-12 .xp-ties, #ayah-12 .tad-deep-head')].map(e => e.className.replace('xp-sec ', '').split(' ')[0])")
+    check(order == ["tad-plain", "xp-words", "xp-ask", "xp-ties", "tad-deep-head"], "the parts stand in another order: %r" % order)
+    # every quoted verse is cut from the Mushaf's own text
+    pg.evaluate("Promise.all([...new Set([...document.querySelectorAll('#ayah-12 .xp-tie .tad-ref')].map(e => +iitwRefParse(e.textContent)[0].s))].map(s => iitwQuranNeed(s)))")
+    pg.wait_for_timeout(500)
+    bad = pg.evaluate("""[...document.querySelectorAll('#ayah-12 .xp-tie')].filter(t => {
+        const r = iitwRefParse(t.querySelector('.tad-ref').textContent)[0];
+        const v = QURAN_TEXT[String(r.s)].a.slice(r.a - 1, r.b).join(' • ').replace(/\\u00a0/g, ' ');
+        const q = t.querySelector('.q-hafs').textContent.replace(/^﴿|﴾$/g, '').replace(/^… | …$/g, '');
+        return v.indexOf(q) < 0; }).length""")
+    check(bad == 0, "%d quoted verses are not the Mushaf's words" % bad)
+    pg.click("#ayah-12 .xp-btn")
+    check(visible_count(pg, "#ayah-12 .tad-ayah") == 0, "the button does not close the box again")
+    # the whole surah: every box; a passage's note printed once, under its first verse
+    pg.goto(BASE + "ar/quran.html#surah-59-1", wait_until="networkidle")
+    pg.wait_for_selector("#ayah-24 .xp-btn", timeout=20000)
+    pg.click("#rqTadBtn")
+    pg.wait_for_selector("#ayah-24 .tad-ayah[data-full='1']", timeout=15000)
+    check(visible_count(pg, "#modalBody .tad-ayah") == pg.evaluate("document.querySelectorAll('#modalBody .xp-btn').length"), "the top button did not open every box")
+    check(visible_count(pg, "#ayah-22 .xp-ask") == 1 and visible_count(pg, "#ayah-23 .xp-ask") == 0 and visible_count(pg, "#ayah-23 .xp-see") == 1,
+          "a passage's note is not printed once, with the way to it from its other verses")
+    en = pg.evaluate("[...document.querySelectorAll('#modalBody .xp')].filter(e => e.getClientRects().length).map(e => e.innerText).join(' ').replace(/QuranEnc\\.com/g, '').match(/[A-Za-z]{3,}/)")
+    check(not en, "English in the Arabic boxes: %r" % en)
+    # a file that cannot be had: what is there is shown, and a way to try again
+    ctx.route("**/js/explain/en/112.js*", lambda r: r.abort())
+    pg.goto(BASE + "quran.html#surah-112-1", wait_until="networkidle")
+    pg.evaluate("localStorage.setItem('iitw-lang', 'en')")
+    pg.goto(BASE + "quran.html?x=1#surah-112-1", wait_until="networkidle")
+    pg.wait_for_selector("#ayah-1 .xp-btn", timeout=20000)
+    pg.click("#ayah-1 .xp-btn")
+    pg.wait_for_selector("#ayah-1 .rg-retry", timeout=15000)
+    check(pg.locator("#ayah-1 .tad-deep-head").count() == 1, "one missing file hid the part that did arrive")
+    ctx.unroute("**/js/explain/en/112.js*")
+    pg.click("#ayah-1 .rg-retry")
+    pg.wait_for_selector("#ayah-1 .tad-ayah[data-full='1'] .xp-ties", timeout=15000)
+    check(visible_count(pg, "#ayah-1 .rg-retry") == 0, "the retry line stayed after the file arrived")
+    check(not [e for e in pg._errors if "SecurityError" not in e], "page errors: %r" % pg._errors[:2])
     return pg
 
 
@@ -1785,6 +1843,7 @@ def every_source_line_reads_in_arabic(ctx):
     This runs the site's own translator over EVERY source line in
     js/tadabbur.js, so a new entry written in English prose fails here."""
     pg = open_page(ctx, "quran.html", lang="ar")
+    pg.evaluate("async () => { const t = await (await fetch('js/tadabbur.js')).text(); window.TADABBUR = new Function(t + '\\n;return TADABBUR;')(); }")
     bad = pg.evaluate("""() => {
       const out = [];
       const latin = t => /[A-Za-z]{2,}/.test(String(t).replace(/«[^«»]*»/g, ""));

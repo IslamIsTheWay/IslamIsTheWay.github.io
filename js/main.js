@@ -2958,13 +2958,14 @@ async function iitwWarmRun(asked) {
   const ar = iitwIsArPage();
   const isPage = u => /^\.\/(?:ar\/)?(?:[a-z-]+\.html|life\/[a-z-]+\.html|verse\/index\.html)?$/.test(u);
   const isAr = u => /^\.\/ar\//.test(u);
-  const isMuy = u => /^\.\/js\/muyassar\//.test(u);
-  const core = info.list.filter(u => !isPage(u) && !isMuy(u));
+  const isMuy = u => /^\.\/js\/(?:muyassar|explain\/ar)\//.test(u);       // read on the Arabic pages only
+  const isXpEn = u => /^\.\/js\/explain\/en\//.test(u);                    // ...and these on the English
+  const core = info.list.filter(u => !isPage(u) && !isMuy(u) && !isXpEn(u));
   const mine = info.list.filter(u => isPage(u) && isAr(u) === ar);
   const other = info.list.filter(u => isPage(u) && isAr(u) !== ar);
-  const muy = info.list.filter(isMuy);
+  const muy = info.list.filter(isMuy), xpEn = info.list.filter(isXpEn);
   const extras = await iitwOfflineExtras();
-  const list = ar ? core.concat(mine, muy, other, extras) : core.concat(mine, other, muy, extras);
+  const list = ar ? core.concat(mine, muy, other, xpEn, extras) : core.concat(mine, xpEn, other, muy, extras);
 
   /* Carrying on from a save cut short, for the same version, worker and
      list: the files before where it stopped were fetched by it, so they

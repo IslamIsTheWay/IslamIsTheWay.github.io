@@ -1,0 +1,3 @@
+# What each passage of surah 97 asks of the reader, with an example: from | English | Arabic | example | مثال
+# Written from the verse's meaning in al-Tafsir al-Muyassar; not a ruling. tools/build-explain.py says the format.
+1-5 | One night is worth more than a lifetime of nights. Look for it in the last ten nights of Ramadan, and do not spend them in the shops. | ليلةٌ واحدة خيرٌ من عمرٍ من الليالي. فاطلبها في العشر الأواخر من رمضان، ولا تقضِها في الأسواق. | You buy the Eid clothes in the first week of Ramadan. In the last ten nights you pray, read, give a little each night, and ask for pardon. | تشتري ملابس العيد في أوّل أسبوعٍ من رمضان. وفي العشر الأواخر تصلّي وتقرأ وتتصدّق كلّ ليلةٍ بالقليل، وتطلب العفو.

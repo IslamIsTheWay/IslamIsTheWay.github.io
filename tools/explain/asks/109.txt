@@ -1,0 +1,3 @@
+# What each passage of surah 109 asks of the reader, with an example: from | English | Arabic | example | مثال
+# Written from the verse's meaning in al-Tafsir al-Muyassar; not a ruling. tools/build-explain.py says the format.
+1-5 | Be clear and calm about whom you worship. You can live well with people of other religions without mixing your worship with theirs. | كن واضحًا وهادئًا في من تعبد. تستطيع أن تحسن العيش مع أهل الأديان الأخرى دون أن تخلط عبادتك بعبادتهم. | Your neighbour invites you to join in a prayer of his religion. You thank him, say: that is not my worship, and you still take him food tomorrow. | يدعوك جارك لتشارك في صلاةٍ من دينه. فتشكره وتقول: هذه ليست عبادتي، وتحمل إليه طعامًا غدًا كعادتك.

@@ -71,7 +71,7 @@
      · An explained verse never opened before (verse/<s>-<a>.html, 884 of
        them in each language, 5MB to download, so not saved in advance)
        opens in the Quran reader at that verse WITH its explanation open:
-       it is the same explanation (js/tadabbur.js), and the reader is saved.
+       it is the same explanation (js/tadabbur/), and the reader is saved.
 
      · The hadith books (cdn.jsdelivr.net) are kept once read, and saved
        whole when the reader asks for it in the «Without internet» panel.
@@ -133,7 +133,7 @@ const PRECACHE_CONTENT = [
   "./courses.html", "./search.html", "./verify.html",
   "./img/icon-512.png",
 
-  "./js/data.js", "./js/quran.js", "./js/tadabbur.js", "./js/concepts.js",
+  "./js/data.js", "./js/quran.js", "./js/explain.js", "./js/tadabbur-index.js", "./js/concepts.js",
   "./js/account.js", "./js/wird.js", "./js/lives.js", "./js/sunnah.js",
   "./js/adhkar.js", "./js/scholars.js", "./js/scholars-books.js",
   "./js/terms.js", "./js/figures.js", "./js/revival.js", "./js/bidah.js",
@@ -152,7 +152,7 @@ const PRECACHE_CONTENT = [
   "./js/misunderstood.js", "./js/morals.js", "./js/pillars.js",
   "./js/places.js", "./js/prayer.js", "./js/sins.js", "./js/standard.js",
   "./js/treasure.js",
-  "./js/tadabbur-tense.js", "./js/verify.js", "./js/who.js", "./js/wordlens.js",
+  "./js/tadabbur-words.js", "./js/verify.js", "./js/who.js", "./js/wordlens.js",
   /* Ar-Raghib's 📜 button. The notes and his full text (js/raghib/) are
      fetched when a reader opens them and cached then, like any page. */
   "./js/raghib-index.js", "./js/raghib.js",
@@ -190,6 +190,13 @@ for (let qs = 1; qs <= 114; qs++) PRECACHE_CONTENT.push("./js/quran-text/" + qs 
    (js/muyassar/<surah>.js, 2.5MB, 650KB over the wire). Without it the
    Arabic reader opened offline with the verses and nothing under them. */
 for (let qs = 1; qs <= 114; qs++) PRECACHE_CONTENT.push("./js/muyassar/" + qs + ".js");
+/* ...and what the 🧠 button under a verse opens (js/explain.js): the
+   tadabbur, one file per surah, and what each verse asks of the reader, its
+   hard words and the verses that explain it, one file per surah and
+   language. About 4MB over the wire in all; main.js fetches the reader's
+   own language first. */
+for (let qs = 1; qs <= 114; qs++) PRECACHE_CONTENT.push("./js/tadabbur/" + qs + ".js");
+for (let qs = 1; qs <= 114; qs++) PRECACHE_CONTENT.push("./js/explain/ar/" + qs + ".js", "./js/explain/en/" + qs + ".js");
 
 /* The Quran in Your Life: life.html and its sections, life/<id>.html. Each
    page carries its verses and explanations in the page itself, so a section
