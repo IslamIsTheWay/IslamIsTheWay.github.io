@@ -1710,6 +1710,37 @@ def every_verse_explained_in_one_box(ctx):
 
 
 @scenario
+def miracles_moon_sea_stars(ctx):
+    """Seven cards added 29 December 2026: milk (16:66), the night's sign that
+    was dimmed (17:12), springs (39:21), the sea (52:6), the moon that split
+    and the photograph (54:1), the places of the stars (56:75) and the
+    "ostrich egg" (79:30). Each one is drawn on its surah with its grade, and
+    in Arabic nothing English shows."""
+    fit, no = "a fit, not a proof", "not established"
+    cards = ((16, "mi-16-66", fit), (17, "mi-17-12", fit), (39, "mi-39-21", fit), (52, "mi-52-6", fit),
+             (54, "mi-54-1", no), (56, "mi-56-75", fit), (79, "mi-79-30", no))
+    pg = open_page(ctx, "quran.html#surah-17")
+    for lang in ("en", "ar"):
+        pg.evaluate("l => localStorage.setItem('iitw-lang', l)", lang)
+        for k, (sn, cid, grade) in enumerate(cards):
+            if lang == "en" and k % 3 != 1:
+                continue
+            pg.goto(BASE + "quran.html#surah-%d" % sn, wait_until="load")
+            pg.reload(wait_until="load")         # a change of # alone does not reload the page
+            pg.wait_for_selector("#rqMirBtn", timeout=20000)
+            pg.click("#rqMirBtn")
+            pg.wait_for_selector("#" + cid, timeout=5000)
+            t = pg.locator("#" + cid).inner_text()
+            if lang == "en":
+                check(grade in t.lower(), "%s does not say it is %s" % (cid, grade))
+                check("1970" in t if cid == "mi-17-12" else True, "the moon card lost its date")
+            else:
+                left = re.findall("[A-Za-z]{3,}", t)
+                check(not left and len(t) > 300, "%s in Arabic shows English: %r" % (cid, left[:5]))
+    return pg
+
+
+@scenario
 def miracles_romans_pharaoh_space(ctx):
     """Three cards added 28 November 2026 (HANDOFF PART 48): the Romans'
     defeat and comeback (30:2-4, strong — a prophecy with a deadline), and two

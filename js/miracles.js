@@ -216,6 +216,26 @@ const MIRACLES = {
            "الجبال","الجذور","الأوتاد","الرواسي","القشرة","الزلازل","تميد"]
   },
   {
+      id: "mi-16-66",
+      ayah: 66,
+      title: "Pure milk, from between what is in the gut and blood",
+      titleAr: "لبنٌ خالصٌ من بين فَرْثٍ ودم",
+      verse: "نُّسۡقِيكُم مِّمَّا فِي بُطُونِهِۦ مِنۢ بَيۡنِ فَرۡثٖ وَدَمٖ لَّبَنًا خَالِصٗا سَآئِغٗا لِّلشَّٰرِبِينَ",
+      verseEn: "We give you drink from what is in their bellies - between excretion and blood - pure milk, palatable to drinkers.",
+      says: "The verse points at the inside of a cow or a sheep and names two things nobody would drink: the half-digested food in the gut, and blood. From **between** the two comes a white, clean drink.",
+      saysAr: "تُشير الآيةُ إلى جوف البقرة والشاة، وتذكر شيئين لا يشربهما أحد: الطعامَ نصفَ المهضوم في الكَرِش، والدم. ومن **بين** الاثنين يخرج شرابٌ أبيضُ نظيف.",
+      classical: "Ibn Kathir explains it from the food: when it is digested in the animal's belly each part goes to its own place, the blood to the veins, the milk to the udder, the waste to its way out, and none of them spoils another. That was reasoning from what people saw when they slaughtered an animal.",
+      classicalAr: "شرحها ابن كثير من جهة الطعام: فإذا نضج في جوف الحيوان ذهب كلُّ جزءٍ إلى مكانه، الدمُ إلى العروق، واللبنُ إلى الضرع، والفضلاتُ إلى مخرجها، ولا يُفسد شيءٌ منها غيره. وكان ذلك فهمًا ممّا يراه الناس حين يذبحون.",
+      science: "Digested food passes from the gut into the lymph and the blood, and the udder draws the raw materials of milk out of the **blood**. So the way to milk does run through both: first what is in the gut, then blood.",
+      scienceAr: "ينتقل الغذاءُ المهضوم من الأمعاء إلى اللمف والدم، ويأخذ الضرعُ موادَّ اللبن من **الدم**. فالطريقُ إلى اللبن يمرّ فعلًا بالاثنين: ما في الأمعاء أوّلًا، ثم الدم.",
+      when: "Gaspare Aselli first saw the vessels that carry food away from the gut on 23 July 1622, in a dog. William Harvey described how the blood goes round the body in 1628.",
+      whenAr: "رأى غاسباري أزيلي الأوعيةَ التي تحمل الغذاء من الأمعاء أوّلَ مرّةٍ في ٢٣ يوليو ١٦٢٢م، في كلب. ووصف وليم هارفي دورانَ الدم في الجسم سنة ١٦٢٨م.",
+      grade: "partial",
+      caution: "Quote it as it stands. The verse says **from between** them, not that milk is made of waste or of blood. And a farmer in the seventh century had seen both inside an animal, so the wording also makes full sense without physiology. What it asks for is written in its first words: there is a lesson for you in cattle.",
+      cautionAr: "انقلها كما هي. فالآيةُ تقول **من بين**، ولا تقول إنّ اللبن مصنوعٌ من الفضلات ولا من الدم. وقد رأى راعي القرن السابع الاثنين في جوف الذبيحة، فالعبارةُ مفهومةٌ تمامًا بلا علم وظائف الأعضاء. والمطلوبُ منك في أوّلها: أنّ لك في الأنعام عبرة.",
+      keys: ["milk","blood","udder","cattle","digestion","Aselli","Harvey","اللبن","الحليب","الدم","الفرث","الضرع","الأنعام","الهضم"]
+    },
+  {
       id: "mi-16-69",
       ayah: 68,
       title: "The bee, and the healing in what comes out of it",
@@ -234,6 +254,27 @@ const MIRACLES = {
       caution: "Two warnings, and the second is the one that gets people caught.\n\nFirst: the verse says healing **in it**, not healing **of everything**. It is not a claim that honey cures every illness, and reading it that way has done real harm.\n\nSecond, and this is the argument to drop: people say the feminine verbs — eat, travel — prove the Quran knew the forager bees are female. They do not. نحل is a collective noun and Arabic treats it as feminine as a matter of ordinary grammar; the same feminine would be used whatever the bees' sex. Quoting that argument hands the other side an easy win, and takes the rest of the card down with it.",
       cautionAr: "تحذيران، والثاني هو الذي يُؤخذ به الناس.\n\nالأوّل: قالت الآيةُ شفاءٌ **فيه**، لا شفاءٌ **من كلّ داء**. فليست دعوى أنّ العسل يشفي كلّ مرض، وقد أضرّ هذا الفهمُ أناسًا.\n\nوالثاني، وهو الحجّةُ التي ينبغي تركُها: يقول بعضُهم إنّ تأنيث الأفعال — كُلي، فاسلكي — دليلٌ على أنّ القرآن علم أنّ النحل العامل إناث. وليس كذلك. فالنحلُ اسمُ جنسٍ جمعيّ تُعامله العربيةُ معاملةَ المؤنّث على القاعدة، ولو كانت ذكورًا لجاء التأنيثُ نفسُه. ومن احتجّ بهذا أعطى خصمَه نصرًا سهلًا، وأسقط معه سائرَ ما في البطاقة.",
       keys: ["bee","honey","healing","shifa","glucose oxidase","manuka","Molan","النحل","العسل","شفاء","دواء","الجروح","المانوكا"]
+    }],
+
+  "17": [{
+      id: "mi-17-12",
+      ayah: 12,
+      title: "The sign of the night effaced — and what the moon used to be",
+      titleAr: "محوُ آية الليل — وكيف كان القمرُ في أوّل أمره",
+      verse: "وَجَعَلۡنَا ٱلَّيۡلَ وَٱلنَّهَارَ ءَايَتَيۡنِۖ فَمَحَوۡنَآ ءَايَةَ ٱلَّيۡلِ وَجَعَلۡنَآ ءَايَةَ ٱلنَّهَارِ مُبۡصِرَةٗ",
+      verseEn: "And We have made the night and day two signs, and We erased the sign of the night and made the sign of the day visible",
+      says: "The night and the day are two signs. One of them was **effaced** — the word used for rubbing out writing, so something was there before — and the other was made to give sight.",
+      saysAr: "الليلُ والنهار آيتان. إحداهما **مُحيت**، والمحوُ كلمةٌ تُقال لإزالة الكتابة، أي إنّ شيئًا كان موجودًا قبل المحو. والأخرى جُعلت مضيئةً يُبصَر بها.",
+      classical: "There are two old readings.\n\n**The sign of the night is the moon.** At-Tabari reports through Ibn Jurayj that Ibn Abbas said the moon used to shine as the sun shines, and that the effacing is the darkness seen in it. He also reports that Ali was asked about the dark marks on the moon and answered that they are its effacing; Ibn Kathir calls those routes good.\n\n**The sign of the night is the night itself**, and its effacing is that it is dark. On this reading the verse does not speak about the moon at all.",
+      classicalAr: "فيها قولان قديمان.\n\n**آيةُ الليل هي القمر.** روى الطبريّ من طريق ابن جريج عن ابن عبّاس: «كان القمر يضيء كما تضيء الشمس»، وأنّ المحو هو السوادُ الذي فيه. وروى أيضًا أنّ عليًّا سُئل عن السواد الذي في القمر فأجاب بأنه محوُه، ووصف ابن كثير تلك الطرق بأنها جيّدة.\n\n**آيةُ الليل هي الليلُ نفسُه**، ومحوُها أنه مظلم. وعلى هذا لا تتكلّم الآيةُ عن القمر أصلًا.",
+      science: "Geologists hold that the young moon was covered by a deep ocean of **molten rock**, for tens to hundreds of millions of years. Molten rock glows. As it cooled, a pale crust formed about 4.4 billion years ago. The dark marks we see with the naked eye came **later**: lava that filled huge basins and set as dark rock, most of it between 3 and 3.5 billion years ago. So the pale face of the moon is the older one, and the dark was laid over it.",
+      scienceAr: "يرى علماءُ الجيولوجيا أنّ القمر في أوّل أمره كان مغطًّى بمحيطٍ عميقٍ من **الصخر المنصهر**، عشراتِ الملايين إلى مئاتِ الملايين من السنين. والصخرُ المنصهر يتوهّج. ولمّا برد تكوّنت قشرةٌ فاتحةٌ قبل نحو ٤٫٤ مليار سنة. أمّا البقعُ الداكنة التي نراها بالعين فجاءت **بعد ذلك**: حممٌ ملأت أحواضًا هائلة وتجمّدت صخرًا داكنًا، أكثرُها بين ٣ و٣٫٥ مليار سنة. فالوجهُ الفاتح هو الأقدم، والسوادُ جاء فوقه.",
+      when: "1970. Two groups, Wood and his colleagues and Smith and his colleagues, worked it out from pale grains of rock that Apollo 11 had brought back in July 1969. If you hear that it was discovered in 2003, it is more than thirty years older than that.",
+      whenAr: "سنة ١٩٧٠م. توصّل إليه فريقان، وود وزملاؤه وسميث وزملاؤه، من حُبيبات صخرٍ فاتحٍ عادت بها أبولّو ١١ في يوليو ١٩٦٩م. وإن سمعتَ أنه اكتُشف سنة ٢٠٠٣م فهو أقدمُ من ذلك بأكثر من ثلاثين سنة.",
+      grade: "partial",
+      caution: "A fit, not a proof, and there are three things to know before you share it.\n\n**One:** the verse has another old reading, in which the moon is not mentioned.\n\n**Two:** the sentence about the moon shining like the sun is a report from Ibn Abbas, not a hadith of the Prophet ﷺ; and Ibn Jurayj, who passes it on, was born after Ibn Abbas died, so a link is missing. What is reported from Ali is stronger, and it is about the dark marks.\n\n**Three:** do not say that the moon was once a sun or a star. It glowed as lava glows, far more weakly than the sun, and there was no one there to see it.\n\nWhat can be said honestly is beautiful enough: early Muslims read the dark on the moon as something that came **after** the light, and the rocks say the same.",
+      cautionAr: "موافقةٌ لا برهان، وقبل أن تنشرها اعرف ثلاثة أشياء.\n\n**الأوّل:** أنّ للآية قولًا قديمًا آخر لا يُذكر فيه القمر.\n\n**الثاني:** أنّ جملة إضاءة القمر كالشمس قولٌ منقولٌ عن ابن عبّاس، وليست حديثًا عن النبيّ ﷺ. وابنُ جريج الذي نقلها وُلد بعد موت ابن عبّاس، ففي السند راوٍ ساقط. والمرويُّ عن عليّ أقوى، وهو في السواد الذي في القمر.\n\n**الثالث:** لا تقل إنّ القمر كان شمسًا أو نجمًا. فقد توهّج كما تتوهّج الحمم، وهو أضعفُ من الشمس بكثير، ولم يكن هناك أحدٌ يراه.\n\nوما يمكن أن يُقال بصدقٍ جميلٌ بما يكفي: المسلمون الأوائل فهموا أنّ سواد القمر جاء **بعد** الضوء، والصخورُ تقول الشيءَ نفسه.",
+      keys: ["moon","effaced","erased","sign of the night","magma ocean","Apollo","lava","dark marks","Ibn Abbas","Ali","القمر","محونا","آية الليل","المحو","السواد","كان القمر يضيء","أبولو","الحمم"]
     }],
 
   "21": [{
@@ -364,6 +405,27 @@ const MIRACLES = {
       keys: ["pairs","azwaj","plants","sexes","antimatter","Dirac","Camerarius","الأزواج","النبات","التزاوج","المادة المضادة","ديراك"]
     }],
 
+  "39": [{
+      id: "mi-39-21",
+      ayah: 21,
+      title: "Rain, threaded into the ground as springs",
+      titleAr: "ماءُ المطر يسلك في الأرض ينابيع",
+      verse: "أَلَمۡ تَرَ أَنَّ ٱللَّهَ أَنزَلَ مِنَ ٱلسَّمَآءِ مَآءٗ فَسَلَكَهُۥ يَنَٰبِيعَ فِي ٱلۡأَرۡضِ",
+      verseEn: "Do you not see that Allah sends down rain from the sky and makes it flow as springs [and rivers] in the earth",
+      says: "The sentence follows one and the same water. It comes down from the sky, then it is **threaded** into the earth, as a thread is passed through beads, and comes out as springs. So the water of a spring was rain.",
+      saysAr: "تتبع الجملةُ ماءً واحدًا. ينزل من السماء، ثم **يُسلَك** في الأرض كما يُسلَك الخيطُ في الخرز، ثم يخرج ينابيع. فماءُ العين كان مطرًا.",
+      classical: "They read it in just this way. Ibn Kathir passes on from Ibn Abbas that there is no water in the earth but that it came down from the sky, and the same from Sa'id ibn Jubayr and ash-Sha'bi. At-Tabari has it from ash-Sha'bi too.",
+      classicalAr: "وهكذا قرؤوها. نقل ابن كثير عن ابن عبّاس: «ليس في الأرض ماءٌ إلا نزل من السماء»، ونقل مثله عن سعيد بن جبير والشعبيّ. ورواه الطبريّ عن الشعبيّ أيضًا.",
+      science: "This is now ordinary geography. Springs and wells, and rivers in the dry months, are fed by rain and melted snow that sank into the ground and moved through it, sometimes for years.",
+      scienceAr: "هذا اليوم من الجغرافيا المعتادة. فالعيونُ والآبار، والأنهارُ في شهور الجفاف، يغذّيها مطرٌ وثلجٌ ذائبٌ نزل في الأرض وسار فيها، وربّما سنين.",
+      when: "In 1580 Bernard Palissy wrote that rain alone is enough to feed springs. In 1674 Pierre Perrault published the first measurement: about **one sixth** of the rain and snow that falls on the upper Seine is enough to keep it flowing for a year. Before that, many followed Aristotle, who thought that the great rivers were fed by air turning into water inside the earth.",
+      whenAr: "كتب برنار باليسي سنة ١٥٨٠م أنّ المطر وحده يكفي لتغذية العيون. ونشر بيير بيرو سنة ١٦٧٤م أوّلَ قياس: نحو **سُدس** ما ينزل من مطرٍ وثلجٍ على أعالي نهر السين يكفي ليجري سنةً كاملة. وقبل ذلك اتّبع كثيرون أرسطو الذي رأى أنّ الأنهار الكبيرة يغذّيها هواءٌ يتحوّل ماءً في جوف الأرض.",
+      grade: "partial",
+      caution: "Why not \"strong\"? Because it was one opinion among others before it was measured; Perrault himself names earlier writers who held it, the Roman Vitruvius among them. What nobody could do was settle the question. The verse states plainly the side that turned out to be right.",
+      cautionAr: "ولماذا ليست «قويّة»؟ لأنه كان رأيًا بين آراء قبل أن يُقاس، وبيرو نفسه يذكر كُتّابًا قبله قالوا به، منهم الرومانيّ فيتروفيوس. وما لم يكن أحدٌ يستطيعه هو أن يحسم المسألة. والآيةُ تقول بوضوحٍ القولَ الذي تبيّن أنه الصواب.",
+      keys: ["rain","springs","groundwater","water cycle","wells","Palissy","Perrault","Aristotle","المطر","الينابيع","العيون","الآبار","المياه الجوفية","دورة الماء","أرسطو"]
+    }],
+
   "51": [{
     id: "mi-51-47",
     ayah: 47,
@@ -385,6 +447,48 @@ const MIRACLES = {
     keys: ["expanding universe","hubble","cosmology","musioon","sky","space","redshift",
            "تمدد الكون","هابل","الفلك","موسعون","السماء","الفضاء","الانزياح"]
   }],
+
+  "52": [{
+      id: "mi-52-6",
+      ayah: 6,
+      title: "The sea set burning",
+      titleAr: "البحرُ المسجور",
+      verse: "وَٱلۡبَحۡرِ ٱلۡمَسۡجُورِ",
+      verseEn: "And [by] the sea filled [with fire],",
+      says: "An oath by the sea, with one word to describe it: **masjur**. In Arabic the word is used of an oven that is stoked with fuel, and also of something filled to the brim.",
+      saysAr: "قسمٌ بالبحر، وفي وصفه كلمةٌ واحدة: **المسجور**. وفي العربيّة يُسجَر التنّورُ أي يُوقَد، ويقال مسجورٌ للمملوء أيضًا.",
+      classical: "They differed over it. Ali, Ibn Abbas, Sa'id ibn Jubayr and Mujahid are quoted for **kindled**: the seas will become fire on the Day of Resurrection. Qatadah said **filled**, and at-Tabari chose that, giving his reason: the sea is not on fire today.",
+      classicalAr: "اختلفوا فيها. فنُقل عن عليٍّ وابن عبّاس وسعيد بن جبير ومجاهد أنه **المُوقَد**: أي تصير البحارُ نارًا يوم القيامة. وقال قتادة: **المملوء**، واختاره الطبريّ وذكر السبب: أنّ البحر ليس موقَدًا اليوم.",
+      science: "There is fire under the sea today. A chain of mountains about 65,000 kilometres long runs along the floor of the oceans, and lava comes up all along it. About three quarters of all the volcanic activity on earth happens there, in the dark, more than two kilometres down in most places.",
+      scienceAr: "تحت البحر نارٌ اليوم. فسلسلةُ جبالٍ طولُها نحو ٦٥ ألف كيلومتر تمتدّ على قاع المحيطات، والحممُ تصعد على طولها. ونحو ثلاثة أرباع النشاط البركانيّ على الأرض يحدث هناك في الظلام، وعلى عمقٍ يزيد على كيلومترين في أكثر المواضع.",
+      when: "In the 1950s, when Marie Tharp and Bruce Heezen drew the first maps of the ocean floor and the rift that runs along those mountains. In 1977 people went down in a small submarine and saw hot springs there with their own eyes.",
+      whenAr: "في خمسينيّات القرن العشرين، حين رسمت ماري ثارب وبروس هيزن أوّلَ خرائط قاع المحيط والشقِّ الممتدّ على تلك الجبال. وفي سنة ١٩٧٧م نزل الناسُ في غوّاصةٍ صغيرة ورأوا بأعينهم ينابيعَ حارّةً هناك.",
+      grade: "partial",
+      caution: "The word has two meanings, and those who chose \"kindled\" were thinking of the Last Day, not of volcanoes. So do not say that the verse announced them. What is striking is at-Tabari's reason: a great scholar set one meaning aside because he could see no fire in the sea, and there was fire in it all the time.",
+      cautionAr: "للكلمة معنيان، ومن اختار «الموقَد» كان يقصد يوم القيامة لا البراكين. فلا تقل إنّ الآية أخبرت بها. واللافتُ هو سببُ الطبريّ: عالمٌ كبيرٌ ترك أحدَ المعنيين لأنه لا يرى في البحر نارًا، وكانت النارُ فيه طوال الوقت.",
+      keys: ["sea","fire","volcano","ocean floor","mid-ocean ridge","Tharp","lava","البحر","المسجور","البراكين","قاع المحيط","النار","الحمم"]
+    }],
+
+  "54": [{
+      id: "mi-54-1",
+      ayah: 1,
+      title: "The moon split — and the photograph that is said to prove it",
+      titleAr: "انشقاقُ القمر — والصورةُ التي يُقال إنها تثبته",
+      verse: "ٱقۡتَرَبَتِ ٱلسَّاعَةُ وَٱنشَقَّ ٱلۡقَمَرُ",
+      verseEn: "The Hour has come near, and the moon has split [in two].",
+      says: "The moon split, and it was a sign of the Hour drawing near. The next verse tells what those who saw it said: passing magic.",
+      saysAr: "انشقّ القمر، وكان ذلك من علامات قُرب الساعة. والآيةُ التالية تخبر بما قاله من رآه: سحرٌ مستمرّ.",
+      classical: "They took it as an event that happened in Makkah in the Prophet's ﷺ lifetime. It is in both Sahihs, from Ibn Mas'ud, Anas and others: the people of Makkah asked for a sign, and he showed them the moon in two parts (al-Bukhari 3636 and 3637, Muslim 2800 and 2802).",
+      classicalAr: "أخذوها على أنها حادثةٌ وقعت بمكّة في حياة النبيّ ﷺ. وهي في الصحيحين عن ابن مسعودٍ وأنسٍ وغيرهما: سأل أهلُ مكّة آيةً فأراهم القمرَ شقّين (البخاريّ ٣٦٣٦ و٣٦٣٧، ومسلم ٢٨٠٠ و٢٨٠٢).",
+      science: "A picture goes round the internet: a long crack on the moon, \"photographed by NASA\", as proof. It shows **Rima Ariadaeus**, a trench about 300 kilometres long, where a strip of the crust sank between two faults. There are others like it, and none of them goes round the moon.",
+      scienceAr: "تنتشر على الإنترنت صورةٌ لشقٍّ طويلٍ على القمر «صوّرته ناسا» على أنها الدليل. وهي صورةُ **ريما أرياديوس**، خندقٍ طولُه نحو ٣٠٠ كيلومتر هبط فيه شريطٌ من القشرة بين صدعين. وعلى القمر غيرُه مثلُه، وليس فيها ما يدور حول القمر.",
+      when: "A scientist of NASA's lunar institute, Brad Bailey, was asked about it on 21 June 2010. He answered that no scientific evidence today reports that the moon was split into parts and put together again.",
+      whenAr: "سُئل عنها عالمٌ في معهد القمر التابع لناسا، براد بيلي، في ٢١ يونيو ٢٠١٠م. فأجاب بأنه لا يوجد اليوم دليلٌ علميٌّ على أنّ القمر انشقّ ثم التأم.",
+      grade: "not-established",
+      caution: "**What is not established is the photograph, not the event.** We believe that the moon split because the Quran says so and the two Sahihs report it. It was a sign for those who stood there that night, and nobody was told that it would leave a mark. Whoever hangs it on a picture from the internet lets it fall with the picture.",
+      cautionAr: "**الذي لا يثبت هو الصورة، لا الحادثة.** فنحن نؤمن بانشقاق القمر لأنّ القرآن أخبر به والصحيحين روياه. وكان آيةً لمن وقف هناك تلك الليلة، ولم يُخبَر أحدٌ بأنه سيترك أثرًا. ومن علّقه بصورةٍ من الإنترنت أسقطه بسقوطها.",
+      keys: ["moon split","split moon","NASA","rille","Rima Ariadaeus","photo","crack","انشقاق القمر","انشق القمر","ناسا","صورة","الشق","أخدود"]
+    }],
 
   "57": [{
     id: "mi-57-25",
@@ -535,6 +639,27 @@ const MIRACLES = {
       keys: ["fingertips","banan","fingerprint","resurrection","bones","Galton","Faulds","البنان","البصمة","الأصابع","البعث","العظام"]
     }],
 
+  "79": [{
+      id: "mi-79-30",
+      ayah: 30,
+      title: "The earth spread out — and the claim about an ostrich egg",
+      titleAr: "والأرض دحاها — ودعوى بيضة النعامة",
+      verse: "وَٱلۡأَرۡضَ بَعۡدَ ذَٰلِكَ دَحَىٰهَآ",
+      verseEn: "And after that He spread the earth.",
+      says: "After raising the sky and making night and day, He **spread out** the earth. The next verse explains it: He brought out of it its water and its pasture.",
+      saysAr: "بعد رفع السماء وجعل الليل والنهار، **دحا** الأرضَ أي بسطها. والآيةُ التالية تشرحها: أخرج منها ماءها ومرعاها.",
+      classical: "At-Tabari: *dahw* in the speech of the Arabs is spreading out, and so said Qatadah and as-Suddi. Ibn Abbas: He brought the water and the pasture out of it and opened the rivers in it. None of them mentions an egg.",
+      classicalAr: "قال الطبريّ: الدحوُ في كلام العرب هو البسط، وبه قال قتادةُ والسدّيّ. وقال ابن عبّاس: أخرج منها الماءَ والمرعى وشقّ فيها الأنهار. ولم يذكر أحدٌ منهم بيضة.",
+      science: "The claim says that the word means \"made it like an ostrich egg\", and so gives the shape of the earth. But the Arabic word near it, *udhiy*, is the hollow that the ostrich **spreads** with its foot in order to lay there: it is named after the spreading, not the egg. And the comparison does not even fit. The earth is very slightly **flattened** at the poles, about one part in three hundred, while an egg is longer than it is wide.",
+      scienceAr: "تقول الدعوى إنّ معناها «جعلها كبيضة النعامة»، وإنّ فيها شكلَ الأرض. لكنّ الكلمة القريبة منها في العربيّة، **الأُدحيّ**، هي الحفرةُ التي **تبسطها** النعامةُ برجلها لتبيض فيها: فسُمّيت بالبسط لا بالبيضة. والتشبيهُ نفسُه لا يصحّ: فالأرضُ **مفلطحةٌ** قليلًا عند القطبين بنحو جزءٍ من ثلاثمئة، والبيضةُ طولُها أكبرُ من عرضها.",
+      when: "That the earth is round was already said by Greek writers about the fifth century BC, and Eratosthenes measured it about 240 BC. So there is no gap here to point at.",
+      whenAr: "القولُ بأنّ الأرض كرويّةٌ موجودٌ عند اليونان منذ نحو القرن الخامس قبل الميلاد، وقاسها إراتوستينس نحو سنة ٢٤٠ قبل الميلاد. فلا فجوةَ هنا يُشار إليها.",
+      grade: "not-established",
+      caution: "It is shared everywhere, and a person with an Arabic dictionary needs one minute to answer it. Quote what the verse does say: the earth was made ready for you, with water and pasture, before you came.",
+      cautionAr: "تنتشر هذه الدعوى في كلّ مكان، ومن عنده معجمٌ عربيٌّ يردّها في دقيقة. فانقل ما تقوله الآيةُ فعلًا: هُيّئت لك الأرضُ بمائها ومرعاها قبل أن تأتي.",
+      keys: ["earth","egg","ostrich","shape of the earth","round earth","daha","الأرض","دحاها","بيضة","النعامة","كروية الأرض","شكل الأرض"]
+    }],
+
   "15": [{
       id: "mi-15-22",
       ayah: 22,
@@ -657,5 +782,26 @@ const MIRACLES = {
       caution: "Graded not-established because the verse does not say it — it says the reverse. A claim that needs a verse read against its own next line hands the doubter an easy win, and costs you the cards that are strong.",
       cautionAr: "وهي «لا تثبت» لأنّ الآية لا تقول ذلك، بل تقول عكسه. والدعوى التي تحتاج أن تُقرأ الآيةُ ضدّ ما بعدها مباشرةً تعطي المشكّكَ نصرًا سهلًا، وتُسقط عنك البطاقاتِ القويّة.",
       keys: ["space travel","space","sultan","regions of the heavens","jinn","astronaut","Gagarin","Moon landing","الفضاء","سلطان","أقطار السماوات","الجن","غزو الفضاء","القمر"]
+    }],
+
+  "56": [{
+      id: "mi-56-75",
+      ayah: 75,
+      title: "By the places of the stars — an oath greater than we know",
+      titleAr: "مواقعُ النجوم — وقسمٌ أعظمُ ممّا نعلم",
+      verse: "فَلَآ أُقۡسِمُ بِمَوَٰقِعِ ٱلنُّجُومِ ۝ وَإِنَّهُۥ لَقَسَمٞ لَّوۡ تَعۡلَمُونَ عَظِيمٌ",
+      verseEn: "Then I swear by the setting of the stars, And indeed, it is an oath - if you could know - [most] great.",
+      says: "The oath is not by the stars but by their **places**. And then something unusual: this oath is called great, \"if you only knew\".",
+      saysAr: "القسمُ ليس بالنجوم بل **بمواقعها**. ثم يأتي شيءٌ لافت: وُصف هذا القسمُ بأنه عظيمٌ «لو تعلمون».",
+      classical: "Mujahid, Qatadah and al-Hasan: the places of the stars in the sky, where they rise and set. At-Tabari chose the places where they **set**. From Ibn Abbas: the Quran itself, which came down part after part, and each part is called *najm*.",
+      classicalAr: "قال مجاهدٌ وقتادةُ والحسن: مواقعُ النجوم في السماء، مطالعُها ومساقطُها. واختار الطبريُّ أنها **مساقطُها**. وعن ابن عبّاس: هي القرآنُ نفسُه، لأنه نزل نجومًا، أي جزءًا بعد جزء.",
+      science: "Light takes time to travel. The light of the nearest star after the sun needs more than four years to reach us, and that of others needs thousands. So when you look up you see each star **where it was**, when that light set out, and not where it is now. What our eyes reach is only the places.",
+      scienceAr: "الضوءُ يحتاج إلى وقتٍ ليصل. فضوءُ أقرب نجمٍ بعد الشمس يحتاج إلى أكثر من أربع سنين ليصلنا، وغيرُه إلى آلاف السنين. فإذا رفعتَ بصرك رأيتَ كلَّ نجمٍ **حيث كان** حين انطلق ضوؤه، لا حيث هو الآن. فما تصل إليه أعينُنا هو المواقعُ فقط.",
+      when: "Ole Rømer showed in 1676 that light takes time to travel. Friedrich Bessel measured the distance to a star for the first time in 1838.",
+      whenAr: "أثبت أوليه رومر سنة ١٦٧٦م أنّ للضوء سرعةً محدودة. وقاس فريدريش بيسل بُعدَ نجمٍ لأوّل مرّةٍ سنة ١٨٣٨م.",
+      grade: "partial",
+      caution: "The word **places** was clear to every Arab who found his way by the stars, and the verse does not mention light. So say: it fits. And do not lose its purpose, which is in the next line: the oath is there to tell you that this is a noble Quran.",
+      cautionAr: "كلمةُ **المواقع** كانت واضحةً لكلّ عربيٍّ يهتدي بالنجوم، والآيةُ لا تذكر الضوء. فقل: هي موافقة. ولا يفُتك مقصودُها، وهو في السطر التالي: جاء القسمُ ليخبرك أنه قرآنٌ كريم.",
+      keys: ["stars","places of the stars","light","speed of light","Romer","Bessel","oath","النجوم","مواقع النجوم","الضوء","سرعة الضوء","القسم"]
     }]
 };
