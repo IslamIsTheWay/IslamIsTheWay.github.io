@@ -24,11 +24,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612292129" />
+  <link rel="stylesheet" href="css/style.css?v=202612292240" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <!-- Installable as an app (PWA). The service worker is network-first and
        cannot cause a stale page — see the note at the top of sw.js. -->
   <link rel="manifest" href="manifest.webmanifest" />
+  <!-- Room between the paragraphs of the long cards (paras() and js/rise.js). -->
+  <style>.tad-ayah .gp + .gp { margin-top: .75em; }</style>
   <meta name="theme-color" content="#1e7e45" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -80,8 +82,8 @@
   <div class="page-hero ph-photo ph-golden">
     <div class="container">
       <h1>The Golden Age of Islam</h1>
-      <p class="en-only">Algebra, optics, surgery, the hospital, the university — who built them, what Europe did with them, and whose name ended up on them.</p>
-      <p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;font-size:1.15rem;margin-top:10px;">الجبر والبصريات والجراحة والبيمارستان والجامعة — من بناها، وماذا صنعت بها أوروبا، وباسم مَن قُيِّدت.</p>
+      <p class="en-only">Algebra, the science of light, surgery, the hospital, the university: who built them, what Europe did with them, and whose name is on them today.</p>
+      <p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;font-size:1.15rem;margin-top:10px;">الجبر، وعلم الضوء، والجراحة، والمستشفى، والجامعة: من بناها، وماذا فعلت بها أوروبا، وباسم مَن هي اليوم.</p>
     </div>
   </div>
 
@@ -136,16 +138,16 @@
     <div class="band-inner reveal">
       <div class="band-arabic"><span class="q-hafs">وَقُل رَّبِّ زِدۡنِي عِلۡمٗا</span></div>
       <h2 class="en-only">“And say: My Lord, increase me in knowledge”</h2>
-      <p class="en-only">Surah Ta-Ha (20:114) — the only thing in the Quran a believer is told to ask for more of.</p>
-      <p class="ar-only" style="direction:rtl;font-family:'Amiri',serif;font-size:1.12rem;margin-top:10px;">سورة طه (٢٠:١١٤) — وهو الشيء الوحيد الذي أُمر النبي ﷺ أن يسأل الله المزيد منه.</p>
+      <p class="en-only">Surah Ta-Ha (20:114). Knowledge is the only thing that the Quran tells the Prophet ﷺ to ask for more of.</p>
+      <p class="ar-only" style="direction:rtl;font-family:'Amiri',serif;font-size:1.12rem;margin-top:10px;">سورة طه (٢٠:١١٤). والعلم هو الشيء الوحيد الذي أمر القرآنُ النبيَّ ﷺ أن يطلب المزيد منه.</p>
     </div>
   </div>
 
   <section id="why">
     <div class="container">
       <div class="context-note">
-        <span class="en-only"><strong>How strong is each claim?</strong> This site states the grading of every hadith, and the same rule is applied here to history. Every card says whether it rests on the man's own surviving book, on his book plus the Latin translation made from it, on later historians only, or whether it is famous but not established. The achievement is large enough that it does not need helping — and stating it exactly is what makes it impossible to answer.</span>
-        <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">درجة كلّ خبر: هذا الموقع يذكر درجة كلّ حديث، وقد طُبّقت القاعدة نفسها هنا على التاريخ. فكلّ بطاقةٍ تبيّن هل الخبر من كتاب الرجل الباقي، أم من كتابه وترجمته اللاتينية، أم من المؤرّخين بعده، أم أنه مشهورٌ غير ثابت. والمنجز أعظم من أن يحتاج إلى عون، وضبطُه على وجهه هو الذي يجعله لا يُدفَع.</span>
+        <span class="en-only"><strong>How sure are we?</strong> This site tells you how strong every hadith is, and here we do the same with history. On every card you can read where the claim comes from: from the man's own book, which still exists; from his book and the Latin translation of it; only from historians who came later; or that it is famous, but nobody has proved it. What they did is big enough. It does not need us to add anything. And when we say it exactly as it was, nobody can deny it.</span>
+        <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;"><strong>كم نحن متأكّدون؟</strong> هذا الموقع يقول لك كم هو قويٌّ كلُّ حديث، ونفعل الشيء نفسه هنا مع التاريخ. فعلى كلّ بطاقةٍ تقرأ من أين جاء الخبر: من كتاب الرجل نفسه، وهو ما زال موجودًا؛ أو من كتابه وترجمته اللاتينيّة؛ أو من مؤرّخين جاؤوا بعده فقط؛ أو أنه مشهورٌ ولم يُثبته أحد. وما فعلوه كبيرٌ بما يكفي. لا يحتاج أن نزيد عليه شيئًا. وحين نقوله كما كان بالضبط، لا يستطيع أحدٌ أن يُنكره.</span>
       </div>
 
       <!-- ===== Why it happened ===== -->
@@ -157,11 +159,11 @@
   <section class="pattern-bg" id="figures">
     <div class="container">
       <h2 class="section-title"><span class="en-only">🏛️ Who Built It</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">🏛️ من بناه</span></h2>
-      <p class="section-sub en-only">Each card carries the name Europe used for him, because a student can study his subject for years under that name and never learn he was a Muslim.</p>
-      <p class="section-sub ar-only" dir="rtl" style="font-family:'Amiri',serif;">في كلّ بطاقةٍ الاسم الذي دعته به أوروبا، لأنّ الطالب قد يدرس فنّه سنين بذلك الاسم ولا يعلم أبدًا أنه مسلم.</p>
+      <p class="section-sub en-only">Each card also gives the name that Europe used. A student can study the subject for years under that name, and never learn that the man behind it was a Muslim.</p>
+      <p class="section-sub ar-only" dir="rtl" style="font-family:'Amiri',serif;">وعلى كلّ بطاقةٍ أيضًا الاسم الذي استعملته أوروبا. فقد يدرس الطالب هذا العلم سنين بذلك الاسم، ولا يعرف أبدًا أنّ الرجل الذي وراءه مسلم.</p>
 
       <div class="gold-search-wrap">
-        <input type="text" id="goldSearch" dir="auto" placeholder="Search — algebra, surgery, optics, the moon…" />
+        <input type="text" id="goldSearch" dir="auto" placeholder="Search: algebra, surgery, light, the moon…" />
       </div>
 
       <div class="adhkar-tabs" id="goldTabs"></div>
@@ -236,9 +238,9 @@
   <section class="pattern-bg">
     <div class="container">
       <div class="gold-next">
-        <h3><span class="en-only">Going further — the way back, from the texts themselves</span><span class="ar-only" dir="rtl">للاستزادة — طريقُ العودة من النصوص نفسها</span></h3>
-        <p class="en-only">This page has told it from our side: what was built, how it was lost, and what was promised. The Guidance page answers the same question from the Quran, the Sunnah and the scholars: why the ummah is in the state it is in, what the Prophet ﷺ said would cause exactly this, and the way back that he named.</p>
-        <p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;line-height:2;">حكت هذه الصفحةُ القصّةَ من جهتنا: ما بُني، وكيف ضاع، وما وُعدنا به. وصفحةُ التوجيه تجيب عن السؤال نفسه من الكتاب والسنة وكلام أهل العلم: لماذا صارت الأمة إلى ما صارت إليه، وما الذي أخبر النبي ﷺ أنه يورث هذا بعينه، والطريق الذي سمّاه للرجوع.</p>
+        <h3><span class="en-only">If you want to know more: the way back, from the Quran and the Sunnah</span><span class="ar-only" dir="rtl">إذا أردتَ أن تعرف أكثر: طريق العودة، من القرآن والسنّة</span></h3>
+        <p class="en-only">This page told you the story: what was built, how it was lost, and what was promised. The Guidance page answers the same question from the Quran, the Sunnah and the scholars: why this ummah is as it is, what the Prophet ﷺ said would bring us to this, and the way back that he named.</p>
+        <p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;line-height:2;">حكت لك هذه الصفحة القصّة: ماذا بُني، وكيف ضاع، وبماذا وُعدنا. وصفحة التوجيه تجيب عن السؤال نفسه من القرآن والسنّة وكلام العلماء: لماذا حال هذه الأمّة هكذا، وماذا قال النبيّ ﷺ إنه سيوصلنا إلى هذا، وطريق العودة الذي سمّاه.</p>
         <a class="btn btn-primary" href="ar/guidance.html#revival"><span class="en-only">Why we fell, and the way back</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">لماذا سقطنا وكيف نعود</span></a>
       </div>
     </div>
@@ -284,18 +286,18 @@
        translations from it, and without it every "Surah Al-Baqarah (2:170)"
        on this page renders half in Arabic and half in English. Every other
        content page already loads it, so it is almost always cached. -->
-  <script src="js/data.js?v=202612292129"></script>
-  <script src="js/golden.js?v=202612292129"></script>
+  <script src="js/data.js?v=202612292240"></script>
+  <script src="js/golden.js?v=202612292240"></script>
   <!-- The closing discussion. Its own file because it is long, and because
        it is prose rather than the data the rest of the page is built from. -->
   <!-- Full lives of the figures, and the women comparison. -->
-  <script src="js/golden-lives.js?v=202612292129"></script>
+  <script src="js/golden-lives.js?v=202612292240"></script>
   <!-- Before you are dazzled: both sides, honestly. -->
-  <script src="js/golden-mirror.js?v=202612292129"></script>
-  <script src="js/golden-closing.js?v=202612292129"></script>
+  <script src="js/golden-mirror.js?v=202612292240"></script>
+  <script src="js/golden-closing.js?v=202612292240"></script>
   <!-- Will we rise again? Shared with judgement.html — one file, two pages,
        and it carries its own renderer so the two cannot drift. -->
-  <script src="js/rise.js?v=202612292129"></script>
+  <script src="js/rise.js?v=202612292240"></script>
   <script>
     // Blank lines in the written text become real paragraphs, the same way
     // the stories page does it.
@@ -308,7 +310,9 @@
        breaks older Safari at parse time and would kill the whole file. */
     function paras(text) {
       return String(text || "").split(/\n\s*\n/)
-        .map(p => `<p>${p.replace(/\n/g, " ")
+        // A line that opens a list item ("· ", "— ", "1. ") starts on its own
+        // line; any other single line break is only how the source is wrapped.
+        .map(p => `<p class="gp">${p.replace(/\n(?=(?:·|—|\d+\.|[٠-٩]+\.)\s)/g, "<br>").replace(/\n/g, " ")
           .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")}</p>`).join("");
     }
 
@@ -900,19 +904,19 @@
        kind of thing they are being told before they decide what to do with
        it. That is the page's rule and these entries do not get an exception. */
     const GL_RANK = {
-      work:    ["From his own surviving book", "من كتابه الباقي", "t-quran"],
-      latin:   ["His book, plus the Latin translation made from it", "كتابه وترجمته اللاتينية", "t-hadith"],
-      history: ["Reported by later historians", "خبرٌ عند المؤرّخين بعده", "t-tafsir"],
-      documented: ["Documented — statute, date or chain", "موثّق — نصٌّ أو تاريخٌ أو إسناد", "t-hadith"],
+      work:    ["From his own book, which still exists", "من كتابه هو، وهو ما زال موجودًا", "t-quran"],
+      latin:   ["From his book and its Latin translation", "من كتابه وترجمته اللاتينيّة", "t-hadith"],
+      history: ["From historians who came later", "من مؤرّخين جاؤوا بعده", "t-tafsir"],
+      documented: ["Documented: you can check it", "موثّق: تستطيع أن تتأكّد منه", "t-hadith"],
       /* Eight entries already carried rank:"reasoning" and it was not a key
          in this table, so glBadge printed nothing for them - argument cards
          sat unlabelled on a page where every sourced card wears a badge.
          The label says exactly what those cards are: they add no new claim,
          they reason from the sourced entries above them. */
-      reasoning: ["Reasoning from what is above — no new claim", "استدلالٌ ممّا تقدّم — لا دعوى جديدة", "t-tafsir"],
+      reasoning: ["Our own thinking about what stands above", "تفكيرٌ منّا فيما سبق", "t-tafsir"],
       quran:   ["The Quran", "قرآن", "t-quran"],
       hadith:  ["Hadith — with its number", "حديث — برقمه", "t-hadith"],
-      notestablished: ["NOT established — do not repeat it", "غير ثابت — لا يُردَّد", "t-ikhtilaf"]
+      notestablished: ["NOT proved. Do not pass it on", "غير ثابت. لا تنقله", "t-ikhtilaf"]
     };
     function glBadge(k) {
       const r = GL_RANK[k]; if (!r) return "";
@@ -924,8 +928,8 @@
       if (!box || typeof GOLDEN_LIVES === "undefined") return;
       let h = `<h2 class="section-title">📖 <span class="en-only">Their full lives</span>
         <span class="ar-only" dir="rtl">سِيَرُهم كاملة</span></h2>
-        <p class="section-sub"><span class="en-only">Born, died, the life actually lived, what he found, and what happened to it afterwards.</span>
-        <span class="ar-only" dir="rtl">المولد والوفاة، والحياة كما عاشها، وما اكتشفه، وما صار إليه بعده.</span></p>`;
+        <p class="section-sub"><span class="en-only">When he was born and when he died, how he lived, what he found, and what became of it.</span>
+        <span class="ar-only" dir="rtl">متى وُلد ومتى مات، وكيف عاش، وماذا اكتشف، وماذا حدث لما اكتشفه بعده.</span></p>`;
 
       Object.keys(GOLDEN_LIVES).forEach(id => {
         const g = GOLDEN_LIVES[id];
@@ -1031,12 +1035,12 @@
     });
   </script>
 
-  <script src="js/wordlens.js?v=202612292129"></script>
+  <script src="js/wordlens.js?v=202612292240"></script>
 
-  <script src="js/resume.js?v=202612292129"></script>
-  <script src="js/main.js?v=202612292129"></script>
-  <script src="js/reading.js?v=202612292129"></script>
-  <script src="js/nav.js?v=202612292129"></script>
-  <script src="js/i18n.js?v=202612292129"></script>
+  <script src="js/resume.js?v=202612292240"></script>
+  <script src="js/main.js?v=202612292240"></script>
+  <script src="js/reading.js?v=202612292240"></script>
+  <script src="js/nav.js?v=202612292240"></script>
+  <script src="js/i18n.js?v=202612292240"></script>
 </body>
 </html>

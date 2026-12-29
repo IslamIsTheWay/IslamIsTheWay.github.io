@@ -27,13 +27,13 @@
    ============================================================ */
 
 const GOLDEN_CLOSING = {
-  title: "So why did we fall — and how do we come back?",
+  title: "So why did we fall, and how do we come back?",
   endTitle: "So what do we do now?",
   endTitleAr: "فماذا نفعل الآن؟",
-  titleAr: "فلماذا سقطنا — وكيف نعود؟",
+  titleAr: "فلماذا سقطنا، وكيف نعود؟",
 
-  lead: "If you have read this far, you have just seen what this ummah built. And the obvious, painful question is the one everybody asks quietly: what happened to us?\n\nBefore the answer, one thing needs saying, because it changes how the rest of this reads. This is not written to make anybody feel ashamed. If you are young, if you feel behind, if you look at other nations and feel small — that feeling is not a sin and it is not a verdict on you. It is information. And almost everything below is fixable by ordinary people doing ordinary things, which is exactly how it was built the first time.",
-  leadAr: "إن كنتَ قرأتَ إلى هنا فقد رأيتَ ما بنته هذه الأمّة. ويبقى السؤال الظاهر المؤلم الذي يسأله كلُّ أحدٍ في نفسه: ماذا جرى لنا؟\n\nوقبل الجواب كلمةٌ لا بدّ منها، فإنها تغيّر قراءة ما بعدها: لم يُكتب هذا ليُخجل أحدًا. فإن كنتَ شابًّا، وإن شعرتَ أنك متأخّر، وإن نظرتَ إلى الأمم فرأيتَ نفسك صغيرًا — فليس هذا الشعور ذنبًا ولا حكمًا عليك، وإنما هو خبر. وأكثر ما دُوّن أدناه ممّا يقدر عليه آحاد الناس بأعمالٍ عادية، وهكذا بُني أولَ مرّة.",
+  lead: "If you have read this far, you have seen what this ummah built. And now comes the painful question that everyone asks quietly: what happened to us?\n\nBefore the answer, one thing has to be said, because it changes how you read the rest. This is not written to make anybody feel ashamed. If you are young, if you feel that you are behind, if you look at other nations and feel small, then that feeling is not a sin, and it does not say who you are. It only tells you something. And ordinary people can repair almost everything below by doing ordinary things. That is exactly how it was built the first time.",
+  leadAr: "إذا قرأتَ حتى هنا فقد رأيتَ ما بنته هذه الأمّة. والآن يأتي السؤال المؤلم الذي يسأله كلُّ إنسانٍ في نفسه: ماذا حدث لنا؟\n\nوقبل الجواب يجب أن نقول شيئًا واحدًا، لأنه يغيّر كيف تقرأ الباقي. لم يُكتب هذا ليُخجل أحدًا. فإذا كنتَ شابًّا، وإذا شعرتَ أنك متأخّر، وإذا نظرتَ إلى أممٍ أخرى فشعرتَ أنك صغير، فهذا الشعور ليس ذنبًا، ولا يقول من أنت. إنه يخبرك بشيءٍ فقط. ويستطيع ناسٌ عاديّون أن يصلحوا كلّ ما في الأسفل تقريبًا بأشياء عاديّة. وهكذا بالضبط بُني أوّل مرّة.",
 
   sections: [
     {
@@ -363,9 +363,9 @@ const GOLDEN_CLOSING = {
     }
   ],
 
-  close: "May Allah return this ummah to the best of its conditions, and make us of those who did the work rather than only mourned it.",
-  closeAr: "اللهمّ ردّ هذه الأمّة إلى أحسن أحوالها، واجعلنا ممّن عمل لا ممّن بكى عليها فقط.",
+  close: "May Allah bring this ummah back to its best state, and make us people who did the work and did not only cry over it.",
+  closeAr: "اللهمّ أعِد هذه الأمّة إلى أحسن حالها، واجعلنا ممّن عملوا، لا ممّن بكَوا عليها فقط.",
 
-  note: "This section is a reminder built on the Quran and on narrations whose grading is stated with each one. It is not a fatwa, and it is not a judgement on any person, nation or people. The criticism in it is aimed at our own choices — at what we decided to copy — and at nobody else.",
-  noteAr: "هذا القسم تذكيرٌ مبنيٌّ على القرآن وعلى مرويّاتٍ مبيَّنةٍ درجتُها مع كلٍّ منها. وليس فتوى، ولا حكمًا على شخصٍ أو أمّةٍ أو شعب. والنقد فيه موجَّهٌ إلى اختياراتنا نحن — إلى ما ارتضينا نقله — لا إلى أحدٍ سوانا."
+  note: "This section is a reminder. It is built on the Quran and on hadiths, and beside each hadith it says how strong it is. It is not a fatwa, and it does not judge any person, any nation or any people. What it criticises is our own choices, the things we decided to copy, and nobody else.",
+  noteAr: "هذا القسم تذكير. وهو مبنيٌّ على القرآن وعلى أحاديث، وبجانب كلّ حديثٍ مكتوبٌ كم هو قويّ. وليس فتوى، ولا يحكم على أيّ شخصٍ أو أمّةٍ أو شعب. والذي ينتقده هو اختياراتنا نحن، أي ما قرّرنا أن نقلّده، ولا أحد غيرنا."
 };
