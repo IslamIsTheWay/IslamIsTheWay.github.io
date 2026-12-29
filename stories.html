@@ -22,7 +22,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612292240" />
+  <link rel="stylesheet" href="css/style.css?v=202612300022" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <!-- Social sharing. Title and description are taken from this
        page's own tags so they cannot drift from what it says. -->
@@ -164,9 +164,9 @@
   </footer>
 
   
-  <script src="js/data.js?v=202612292240"></script>
+  <script src="js/data.js?v=202612300022"></script>
   <!-- The site search's matcher, used by the search box below. -->
-  <script src="js/sitesearch.js?v=202612292240"></script>
+  <script src="js/sitesearch.js?v=202612300022"></script>
   <script>
     // Longer stories are written with blank lines between paragraphs; HTML
     // would collapse those into one block of text, so they become real
@@ -220,7 +220,7 @@
         <dl class="gloss-list">
           ${list.map(g => `<div class="gloss-item">
               <dt dir="rtl">${g.word}</dt>
-              <dd dir="rtl" class="gloss-ar">${g.ar}</dd>
+              <dd dir="rtl" class="gloss-ar ar-only">${g.ar}</dd>
               <dd class="gloss-en en-only">${g.en}</dd>
             </div>`).join("")}
         </dl>
@@ -311,7 +311,7 @@
         <div class="story-title-ar" dir="rtl">${s.titleAr}</div>
 
         <div class="story-body en-only">${paras(s.story)}</div>
-        <div class="story-body-ar" dir="rtl">${paras(s.storyAr)}</div>
+        <div class="story-body-ar ar-only" dir="rtl">${paras(s.storyAr)}</div>
 
         ${s.arabic ? `<p class="story-quote" dir="rtl" data-speak>${s.arabic} <button class="speak-btn" data-lang="ar" title="Listen">&#128266;</button></p>` : ""}
 
@@ -358,7 +358,7 @@
           <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">${sec.ar}</span>
         </h2>
         <p class="en-only">${sec.leadEn}</p>
-        <p dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${sec.leadAr}</p>
+        <p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${sec.leadAr}</p>
         <span class="story-section-count">${PROPHET_STORIES.filter(s => s.section === sec.id).length}</span>
       </div>`;
     }
@@ -480,11 +480,11 @@
     })();
     document.getElementById("storySearch").addEventListener("input", searchStories);
   </script>
-  <script src="js/wordlens.js?v=202612292240"></script>
-  <script src="js/resume.js?v=202612292240"></script>
-  <script src="js/main.js?v=202612292240"></script>
-  <script src="js/reading.js?v=202612292240"></script>
-  <script src="js/nav.js?v=202612292240"></script>
-  <script src="js/i18n.js?v=202612292240"></script>
+  <script src="js/wordlens.js?v=202612300022"></script>
+  <script src="js/resume.js?v=202612300022"></script>
+  <script src="js/main.js?v=202612300022"></script>
+  <script src="js/reading.js?v=202612300022"></script>
+  <script src="js/nav.js?v=202612300022"></script>
+  <script src="js/i18n.js?v=202612300022"></script>
 </body>
 </html>

@@ -1435,8 +1435,7 @@ const GOLDEN_FIGURES = [
 /* ============================================================
    WHAT WAS TAKEN, AND WHOSE NAME ENDED UP ON IT
    ------------------------------------------------------------
-   This is the part the owner of this site asked for, and it is
-   given here the way it deserves to be given: with the receipts.
+   Given here the way it deserves to be given: with the receipts.
 
    A percentage is easy to say and easy to wave away. What cannot
    be waved away is a specific manuscript, a specific date, a

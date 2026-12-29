@@ -205,6 +205,8 @@ const BASICS = {
           extraProofAr: "لَا ضَرَرَ وَلَا ضِرَارَ",
           extraRef: "Sunan Ibn Majah, Chapters on Rulings, Hadith 2340",
           extraRefAr: "سنن ابن ماجه، كتاب الأحكام، حديث ٢٣٤٠",
+          extraStrength: "Outside the two Sahihs — graded Sahih by al-Albani",
+          extraStrengthAr: "خارج الصحيحين — صحّحه الألباني",
           note: "SAY WHICH PART IS WHICH, because that is what makes the ruling usable. The verses and the hadith above are TEXT. \"Therefore smoking is forbidden\" is the scholars' APPLICATION of them to a substance the texts never mention. That application is held by the overwhelming majority today — and some earlier scholars, writing when the harm was genuinely unknown, said only that it was disliked. Knowing that is not a loophole; it is the difference between following a ruling and understanding it.",
           noteAr: "وبيِّن أيُّ الأمرين هو الأمر، فبه يصير الحكمُ نافعًا: فالآياتُ والحديثُ المتقدّمة نصّ. وأمّا قولُهم «فالتدخينُ حرام» فهو تطبيقُ أهل العلم لها على شيءٍ لم تسمّه النصوص. وعلى هذا التطبيق جمهورُ المعاصرين الساحق — وقال بعضُ المتقدّمين ممّن كتبوا والضررُ في زمانهم مجهول: إنه مكروه. ومعرفةُ هذا ليست مخرجًا، وإنما هي الفرقُ بين أن تتّبع حكمًا وأن تفهمه.",
           // 27 Dec 2026: "i want to quit" answered "I want to quit my job" with this card, and bare

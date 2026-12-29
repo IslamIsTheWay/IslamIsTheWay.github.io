@@ -21,9 +21,9 @@
    a critique you can act on beats a grievance you cannot.
 
    `quote` renders as a pulled-out verse or hadith.
-   `dua` renders as a highlighted card — the owner asked that the
-   Prophet's ﷺ own words for protection and steadfastness be made
-   to stand out rather than buried inside a paragraph.
+   `dua` renders as a highlighted card, so that the Prophet's ﷺ
+   own words for protection and steadfastness stand out and are
+   not buried inside a paragraph.
    ============================================================ */
 
 const GOLDEN_CLOSING = {

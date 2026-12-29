@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612292240" />
+  <link rel="stylesheet" href="css/style.css?v=202612300022" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="canonical" href="https://livebythequran.com/judgement.html" />
   <!-- twins: tools/arpages.py -->
@@ -38,6 +38,24 @@
   <!-- Installable as an app (PWA). The service worker is network-first and
        cannot cause a stale page — see the note at the top of sw.js. -->
   <link rel="manifest" href="manifest.webmanifest" />
+  <!-- The story list at the top, and the notes under the stages. -->
+  <style>
+    .j-story-head { text-align: center; max-width: 720px; margin: 6px auto 18px; }
+    .j-story-head h2 { color: var(--green); font-size: 1.45rem; margin-bottom: 6px; }
+    .j-story-head p { color: var(--text-muted); font-size: .95rem; line-height: 1.8; }
+    html.lang-ar .j-story-head h2, html.lang-ar .j-story-head p { font-family: 'Amiri', serif; }
+    html.lang-ar .j-story-head p { font-size: 1.1rem; }
+    .judge-nav { grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+    .judge-step { align-items: flex-start; }
+    .judge-step-label { white-space: normal; font-size: .92rem; min-width: 0; }
+    html.lang-ar .judge-step { text-align: right; }
+    html.lang-ar .judge-step-label small { font-size: 1.12rem; font-weight: 700; color: var(--text-dark); }
+    .js-sum { display: block; margin-top: 3px; font-weight: 400; font-size: .86rem; line-height: 1.6; color: var(--text-muted); }
+    html.lang-ar .js-sum { font-family: 'Amiri', serif; font-size: 1.06rem; line-height: 1.75; }
+    .j-sources { margin: 0 auto 34px; max-width: 900px; }
+    html.lang-ar .j-sources { font-family: 'Amiri', serif; }
+    .judge-note .jn-ar p { font-family: 'Amiri', serif; font-size: 1.05rem; line-height: 2; }
+  </style>
   <meta name="theme-color" content="#1e7e45" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -88,8 +106,8 @@
     <div class="page-hero ph-photo ph-judgement">
     <div class="container">
       <h1>The Day of Judgement</h1>
-      <p class="en-only">Three parts, in the order they happen: what happens to you when you die and in the grave; how the world itself ends; and the Day — from the Trumpet to the gates.</p>
-      <p dir="rtl" style="font-family:'Amiri',serif;font-size:1.15rem;margin-top:10px;">ثلاثةُ أجزاءٍ بترتيب وقوعها: ما يجري لك عند الموت وفي القبر، ثمّ كيف تنتهي الدنيا نفسُها، ثمّ اليوم — من النفخ في الصور إلى الأبواب.</p>
+      <p class="en-only">What happens after we die, from the first moment to the last gate. It comes in three parts: you, in death and in the grave; the world, and how it ends; and then the Day itself.</p>
+      <p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;font-size:1.15rem;margin-top:10px;">ماذا يحدث بعد أن نموت، من أوّل لحظةٍ إلى آخر باب. في ثلاثة أجزاء: أنت، عند الموت وفي القبر. ثمّ الدنيا، وكيف تنتهي. ثمّ يوم القيامة نفسه.</p>
     </div>
   </div>
 
@@ -102,29 +120,33 @@
            (December 2026: the page used to give the fifteen stages, then
            the same journey again step by step, then a third pass of
            questions, then the end of the world — events from before the
-           Day after the Day itself. The owner asked for "0 to 100, not 1,
-           then 5, then 2".) -->
+           Day after the Day itself. Tell it from 0 to 100, never 1, then 5,
+           then 2.) -->
       <nav class="page-toc" aria-label="On this page">
         <span class="page-toc-label"><span class="en-only">On this page</span><span class="ar-only" dir="rtl">في هذه الصفحة</span></span>
         <a href="#part-you" class="toc-part"><span class="en-only">🕯️ You: death and the grave</span><span class="ar-only" dir="rtl">🕯️ أنت: الموت والقبر</span></a>
         <a href="#grave"><span class="en-only">The grave, in full</span><span class="ar-only" dir="rtl">القبر كاملًا</span></a>
         <a href="#endmap" class="toc-part"><span class="en-only">🌍 The world: how it ends</span><span class="ar-only" dir="rtl">🌍 الدنيا: كيف تنتهي</span></a>
         <a href="#signs"><span class="en-only">The signs, in order</span><span class="ar-only" dir="rtl">العلامات بترتيبها</span></a>
-        <a href="#treasure"><span class="en-only">The mountain of gold — a closer look</span><span class="ar-only" dir="rtl">جبل الذهب — نظرةٌ أقرب</span></a>
-        <a href="#places"><span class="en-only">The three places he asked about</span><span class="ar-only" dir="rtl">المواضع الثلاثة</span></a>
+        <a href="#treasure"><span class="en-only">The mountain of gold</span><span class="ar-only" dir="rtl">جبل الذهب</span></a>
+        <a href="#places"><span class="en-only">Three places the Dajjal asked about</span><span class="ar-only" dir="rtl">ثلاثة أماكن سأل عنها الدجّال</span></a>
         <a href="#the-day" class="toc-part"><span class="en-only">⚖️ The Day: from the Trumpet to the gates</span><span class="ar-only" dir="rtl">⚖️ اليوم: من النفخ في الصور إلى الأبواب</span></a>
         <a href="#angels"><span class="en-only">The angels</span><span class="ar-only" dir="rtl">الملائكة</span></a>
         <a href="#alone"><span class="en-only">Standing alone</span><span class="ar-only" dir="rtl">تقف وحدك</span></a>
       </nav>
 
-      <div class="context-note">
-        <span class="en-only"><strong>How this page handles its sources:</strong> a Quranic verse is given with its surah and verse number. A hadith in Sahih al-Bukhari or Sahih Muslim is given with its number. Where something is widely told but sits <strong>outside</strong> the two Sahihs — the names of the two angels of the grave, the descriptions of the Bridge, names given to individual gates — the page says so plainly instead of presenting it as settled. This is not a fatwa, and a qualified scholar should be consulted for rulings.
-        </span><br><span dir="rtl" style="font-family:'Amiri',serif;">طريقة التوثيق في هذه الصفحة: الآية تُذكر بسورتها ورقمها، والحديث في الصحيحين يُذكر برقمه. وما اشتُهر وهو <strong>خارج</strong> الصحيحين — كأسماء ملَكَي القبر، وأوصاف الصراط، وتسمية كل بابٍ — نُصرّح بذلك ولا نُقدّمه على أنه مقطوعٌ به. وهذه الصفحة ليست فتوى، ويُرجع لأهل العلم في الأحكام.</span>
+      <!-- The whole page as one short story: the thirteen stages, a line for
+           each, and Part 2 in the place it falls. Filled by renderStages(). -->
+      <div class="j-story-head">
+        <h2><span class="en-only">⏱️ The whole story in one minute</span><span class="ar-only" dir="rtl">⏱️ القصّة كلّها في دقيقة</span></h2>
+        <p><span class="en-only">Read the lines from top to bottom. Press any of them to go to its full explanation.</span><span class="ar-only" dir="rtl">اقرأ السطور من فوق إلى تحت. واضغط على أيّ سطرٍ لتذهب إلى شرحه كاملًا.</span></p>
       </div>
-
-      <!-- The thirteen stages at a glance, and a chip for Part 2 in the
-           place it falls. Filled by renderStages(). -->
       <div class="judge-nav" id="judgeNav"></div>
+
+      <div class="context-note j-sources">
+        <div class="en-only"><strong>How sure is each thing here?</strong> Every verse has its surah and number, and every hadith has its number. When something famous is not in al-Bukhari or Muslim, the page says so and tells you how strong it is. This page explains. It is not a fatwa.</div>
+        <div class="ar-only" dir="rtl"><strong>ما مدى ثبوت ما في هذه الصفحة؟</strong> كلّ آيةٍ معها اسم سورتها ورقمها، وكلّ حديثٍ معه رقمه. وإذا كان الشيء مشهورًا وليس في البخاريّ ولا مسلم، قالت لك الصفحة ذلك، وذكرت درجته. وهذه الصفحة للشرح، وليست فتوى.</div>
+      </div>
 
       <span id="journey" class="j-alias" aria-hidden="true"></span>
       <div class="j-part" id="part-you">
@@ -132,7 +154,7 @@
         <div class="j-part-text">
           <div class="j-part-eyebrow"><span class="en-only">Part 1 of 3</span><span class="ar-only" dir="rtl">الجزءُ الأوّل من ثلاثة</span></div>
           <h2 class="j-part-title"><span class="en-only">You: death and the grave</span><span class="ar-only" dir="rtl">أنت: الموت والقبر</span></h2>
-          <p class="j-part-lead"><span class="en-only">It starts with one person — you. What happens in the hour you die, and in the grave after it.</span><span class="ar-only" dir="rtl">يبدأ الأمرُ بإنسانٍ واحد — أنت: ما يجري ساعةَ موتك، ثمّ في قبرك بعدها.</span></p>
+          <p class="j-part-lead"><span class="en-only">It starts with one person: you. What happens when you die, and then what happens in the grave.</span><span class="ar-only" dir="rtl">نبدأ بإنسانٍ واحد، هو أنت: ماذا يحدث حين تموت، ثمّ ماذا يحدث في القبر.</span></p>
         </div>
       </div>
       <div id="judgeListA" class="judge-list"></div>
@@ -165,7 +187,7 @@
         <div class="j-part-text">
           <div class="j-part-eyebrow"><span class="en-only">Part 2 of 3</span><span class="ar-only" dir="rtl">الجزءُ الثاني من ثلاثة</span></div>
           <h2 class="j-part-title"><span class="en-only">The world: how it ends</span><span class="ar-only" dir="rtl">الدنيا: كيف تنتهي</span></h2>
-          <p class="j-part-lead"><span class="en-only">Everything above follows <strong>one person</strong> — you — from death into the grave. Meanwhile the world goes on, and it has an end too: the signs before the Hour, where we stand among them now, and the last of them.</span><span class="ar-only" dir="rtl">كلُّ ما سبق يتتبّع <strong>إنسانًا واحدًا</strong> — أنت — من موتك إلى قبرك. وفي أثناء ذلك تمضي الدنيا، ولها نهايةٌ هي الأخرى: العلاماتُ قبل الساعة، وأين نقف منها الآن، وآخرُها.</span></p>
+          <p class="j-part-lead"><span class="en-only">Part 1 was about one person. But the whole world is also moving towards its end. Here are the signs that come before it: what has already happened, where we are now, and what is still to come.</span><span class="ar-only" dir="rtl">كان الجزء الأوّل عن إنسانٍ واحد. والدنيا كلّها أيضًا تسير إلى نهايتها. وهنا العلامات التي تأتي قبل النهاية: ماذا حدث منها، وأين نحن الآن، وماذا بقي.</span></p>
         </div>
       </div>
       <div id="endMapBox"></div>
@@ -233,7 +255,7 @@
         <div class="j-part-text">
           <div class="j-part-eyebrow"><span class="en-only">Part 3 of 3</span><span class="ar-only" dir="rtl">الجزءُ الثالث من ثلاثة</span></div>
           <h2 class="j-part-title"><span class="en-only">The Day: from the Trumpet to the gates</span><span class="ar-only" dir="rtl">اليوم: من النفخ في الصور إلى الأبواب</span></h2>
-          <p class="j-part-lead"><span class="en-only">The last sign has come. What follows is no longer a sign — it is the Hour itself, stage by stage, in the order it happens. Each stage gives what the Quran and the Sunnah say; open <strong>Read it in full</strong> under a stage for the complete narrations.</span><span class="ar-only" dir="rtl">جاءت آخرُ العلامات، وما بعدها ليس علامةً — بل هو الساعةُ نفسُها، مرحلةً مرحلةً على ترتيب وقوعها. في كلّ مرحلةٍ ما جاء في القرآن والسنّة، وافتح <strong>اقرأه كاملًا</strong> تحت المرحلة لتقرأ الروايات بتمامها.</span></p>
+          <p class="j-part-lead"><span class="en-only">The last sign has come, and now the Hour itself begins. This is the Day, step by step. Under some steps there is a button, <strong>Read it in full</strong>, with the longer hadith. One thing to know: no single verse or hadith lists all these steps in a row. This is the order many scholars gave, and in a few places they differ.</span><span class="ar-only" dir="rtl">جاءت آخر العلامات، والآن تبدأ الساعة نفسها. هذا هو اليوم، خطوةً خطوة. وتحت بعض الخطوات زرّ <strong>اقرأه كاملًا</strong>، وفيه الأحاديث الطويلة. وشيءٌ يجب أن تعرفه: لا توجد آيةٌ ولا حديثٌ يذكر هذه الخطوات كلّها بالترتيب. هذا ترتيب كثيرٍ من العلماء، وهم يختلفون في مواضع قليلة.</span></p>
         </div>
       </div>
       <div id="judgeListB" class="judge-list"></div>
@@ -246,11 +268,11 @@
 
   <section class="pattern-bg" id="angels">
     <div class="container">
-      <h2 class="section-title">The Angels <span dir="rtl" style="font-family:'Amiri',serif;">— الملائكة</span></h2>
+      <h2 class="section-title"><span class="en-only">The angels</span><span class="ar-only" dir="rtl">الملائكة</span></h2>
       <div class="divider"></div>
       <p class="section-sub" style="margin-top:18px;">
-        <span class="en-only">Every angel the Prophet ﷺ met or was shown on the night of the Isra and the Mi'raj, every angel named in the Quran, the ones around you every ordinary day — and the famous names that are not established at all. Each point carries its own reference.</span>
-        <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">كلُّ ملَكٍ لقيه النبيُّ ﷺ أو أُريه ليلة الإسراء والمعراج، وكلُّ ملَكٍ سُمّي في القرآن، والذين معك في يومك المعتاد — والأسماء المشهورة التي لا تثبت أبدًا. ومع كلّ نقطةٍ مرجعها.</span>
+        <span class="en-only">The angels named in the Quran, the ones the Prophet ﷺ met on his night journey, and the ones who are with you every day. And some famous names that have no proof at all. Every point has its source.</span>
+        <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">الملائكة الذين سمّاهم القرآن، والذين لقيهم النبيّ ﷺ ليلة الإسراء والمعراج، والذين معك في كلّ يوم. ومعهم أسماءٌ مشهورةٌ لا دليل عليها أبدًا. وكلّ نقطةٍ معها مصدرها.</span>
       </p>
       <div class="adhkar-tabs" id="angelTabs"></div>
       <div id="angelList" class="adhkar-list"></div>
@@ -260,17 +282,17 @@
   <!-- ===== Will we rise again? — a pointer, not a copy =====
        The full section lives on golden.html#rise (js/rise.js), with the
        story of the rise and the fall; this page used to render all of it a
-       second time. Kept here as one line, before the closing, because the
-       owner's point stands: people finish the end of the world and the Day
-       and lose hope, and "is it over for us?" deserves an answer first. -->
+       second time. Kept here as one line, before the closing, because people
+       finish the end of the world and the Day and lose hope, and "is it
+       over for us?" deserves an answer first. -->
   <section id="rise" class="j-pointer-wrap">
     <div class="container">
       <a class="j-pointer" href="golden.html#rise">
         <span class="j-pointer-ico" aria-hidden="true">🌅</span>
         <span class="j-pointer-text">
           <strong><span class="en-only">Will we rise again?</span><span class="ar-only" dir="rtl">هل نعود؟</span></strong>
-          <span class="en-only">What was actually promised to this ummah, from the Quran and the Sunnah — on the Golden Age page.</span>
-          <span class="ar-only" dir="rtl">ما الذي وُعدت به هذه الأمّة حقًّا، من القرآن والسنّة — في صفحة العصر الذهبي.</span>
+          <span class="en-only">What were we really promised? The answer, from the Quran and the Sunnah, is on the Golden Age page.</span>
+          <span class="ar-only" dir="rtl">ماذا وُعدنا حقًّا؟ الجواب من القرآن والسنّة في صفحة العصر الذهبيّ.</span>
         </span>
         <span class="j-pointer-go" aria-hidden="true"><span class="en-only">→</span><span class="ar-only">←</span></span>
       </a>
@@ -336,27 +358,27 @@
   </footer>
 
   
-  <script src="js/data.js?v=202612292240"></script>
-  <script src="js/angels.js?v=202612292240"></script>
+  <script src="js/data.js?v=202612300022"></script>
+  <script src="js/angels.js?v=202612300022"></script>
   <!-- The signs of the Hour (Part 2) and THE_END, the Trumpet scenes that
        open Part 3. -->
-  <script src="js/signs.js?v=202612292240"></script>
-  <script src="js/endmap.js?v=202612292240"></script>
-  <script src="js/judgement.js?v=202612292240"></script>
-  <script src="js/cards.js?v=202612292240"></script>
-  <script src="js/grave.js?v=202612292240"></script>
-  <script src="js/places.js?v=202612292240"></script>
-  <script src="js/treasure.js?v=202612292240"></script>
+  <script src="js/signs.js?v=202612300022"></script>
+  <script src="js/endmap.js?v=202612300022"></script>
+  <script src="js/judgement.js?v=202612300022"></script>
+  <script src="js/cards.js?v=202612300022"></script>
+  <script src="js/grave.js?v=202612300022"></script>
+  <script src="js/places.js?v=202612300022"></script>
+  <script src="js/treasure.js?v=202612300022"></script>
   <!-- The closing discussion: standing alone, and what to do about it. Its
        own file because it is prose rather than stage data. -->
-  <script src="js/judgement-closing.js?v=202612292240"></script>
-  <script src="js/journey.js?v=202612292240"></script>
+  <script src="js/judgement-closing.js?v=202612300022"></script>
+  <script src="js/journey.js?v=202612300022"></script>
   <script>
     /* ---------- الرحلة — one journey step, as a card ----------
        The steps (js/journey.js) no longer have a section of their own: each
        opens inside the stage it belongs to ("Read it in full"), so the page
-       tells the sequence once. Same two layers as before — the detail with
-       its evidence, then a plain-words box in short listed lines. */
+       tells the sequence once. Two parts: what happens, told simply, with
+       its evidence; then a short box, "What does this mean for you?". */
     (function () {
       if (typeof JOURNEY === "undefined") return;
 
@@ -364,8 +386,8 @@
         if (!st.plain) return "";
         const p = st.plain;
         return `<div class="story-plain">
-          <div class="story-plain-head">🟢 <span class="en-only">In plain words</span>
-            <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">بكلماتٍ بسيطة</span></div>
+          <div class="story-plain-head">🟢 <span class="en-only">What does this mean for you?</span>
+            <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">ماذا يعني هذا لك؟</span></div>
           ${p.lead ? `<p class="story-plain-lead en-only">${p.lead}</p>
             <p class="story-plain-lead ar-only" dir="rtl">${p.leadAr}</p>` : ""}
           ${(p.groups || []).map(g => `
@@ -374,8 +396,8 @@
                 <span class="ar-only" dir="rtl">${g.headAr}</span>
               </div>` : ""}
             ${g.note ? `<div class="jr-odd">
-                <div class="jr-odd-h">⚠️ <span class="en-only">This part is not what you would expect</span>
-                  <span class="ar-only" dir="rtl">هذا الموضع على غير ما تتوقّع</span></div>
+                <div class="jr-odd-h">⚠️ <span class="en-only">This part may surprise you</span>
+                  <span class="ar-only" dir="rtl">هذا الجزء قد يفاجئك</span></div>
                 <p class="en-only">${g.note}</p>
                 <p class="ar-only" dir="rtl">${g.noteAr}</p>
               </div>` : ""}
@@ -413,7 +435,7 @@
               <div class="jr-block-h ar-only" dir="rtl">${b.hAr}</div>
               <div class="jr-block-body en-only">${paras(b.en)}</div>
               <div class="jr-block-body ar-only" dir="rtl">${paras(b.ar)}</div>
-              <div class="refs"><span>${b.ref}</span><span>${b.strength}</span></div>
+              ${jSrc(b, "tad-ref")}
             </div>`).join("")}
 
           ${plainBox(st)}
@@ -426,9 +448,9 @@
        Reuses the same card / pulled-quote / dua shapes as the Golden Age
        closing so the two read as one voice across the site.
 
-       The dua cards are the point of the second half: the owner asked that
-       the Prophet's ﷺ own words for protection and steadfastness stand out
-       on the page rather than sit inside a paragraph where they get skimmed. */
+       The dua cards are the point of the second half: the Prophet's ﷺ own
+       words for protection and steadfastness must stand out on the page
+       rather than sit inside a paragraph where they get skimmed. */
     /* **bold** -> <strong>. The data files have always been written with it,
        but nothing on this page converted it, so Arabic readers were served
        the literal asterisks. English was unaffected because the English text
@@ -454,6 +476,14 @@
        sgPlain is declared in a LATER script block and stageHtml runs while
        this one is still executing. Same reason golden.html and stories.html
        each carry their own paras(). */
+    /* A source line: its own Arabic when the data has one (refAr,
+       strengthAr), else one line that js/i18n.js turns into Arabic. */
+    function jSrc(o, cls) {
+      const one = (en, ar) => !en ? "" : ar
+        ? `<span class="en-only">${en}</span><span class="ar-only" dir="rtl">${ar}</span>` : `<span>${en}</span>`;
+      return o.ref || o.strength
+        ? `<div class="refs${cls ? " " + cls : ""}">${one(o.ref, o.refAr)}${one(o.strength, o.strengthAr)}</div>` : "";
+    }
     function jdPlain(en, ar) {
       if (!en) return "";
       return `<div class="tad-plain">
@@ -469,7 +499,7 @@
         <p class="gc-quote-ar" dir="rtl" data-speak>${q.ar}
           <button class="speak-btn" data-lang="ar" title="Listen">&#128266;</button></p>
         <p class="gc-quote-en en-only">${q.en}</p>
-        <div class="refs"><span>${q.ref}</span><span>${q.strength}</span></div>
+        ${jSrc(q)}
       </blockquote>`;
     }
 
@@ -484,7 +514,7 @@
           <span class="en-only">${d.when}</span>
           <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">${d.whenAr}</span>
         </div>
-        <div class="refs"><span>${d.ref}</span><span>${d.strength}</span></div>
+        ${jSrc(d)}
       </div>`;
     }
 
@@ -502,7 +532,7 @@
         <h2 class="section-title">👤 <span class="en-only">${c.title}</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">${c.titleAr}</span></h2>
         <div class="gc-lead">
           <div class="en-only">${closingParas(c.lead)}</div>
-          <div class="gold-body-ar" dir="rtl">${closingParas(c.leadAr)}</div>
+          <div class="gold-body-ar ar-only" dir="rtl">${closingParas(c.leadAr)}</div>
         </div>
         ${alone ? stageHtml(alone, 0) : ""}
         ${c.sections.map(s => `<article class="gc-card" id="${s.id}">
@@ -514,18 +544,18 @@
             </div>
           </div>
           <div class="gc-body en-only">${closingParas(s.body)}</div>
-          <div class="gc-body gold-body-ar" dir="rtl">${closingParas(s.bodyAr)}</div>
+          <div class="gc-body gold-body-ar ar-only" dir="rtl">${closingParas(s.bodyAr)}</div>
           ${jdPlain(s.plain, s.plainAr)}
           ${closingQuote(s.quote)}
           ${closingDua(s.dua)}
         </article>`).join("")}
         <div class="gc-close">
           <p class="en-only">${c.close}</p>
-          <p dir="rtl" style="font-family:'Amiri',serif;font-size:1.2rem;line-height:2.1;">${c.closeAr}</p>
+          <p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;font-size:1.2rem;line-height:2.1;">${c.closeAr}</p>
         </div>
         <div class="context-note" style="margin-top:20px;">
           <span class="en-only">${c.note}</span>
-          <span dir="rtl" style="font-family:'Amiri',serif;">${c.noteAr}</span>
+          <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">${c.noteAr}</span>
         </div>`;
       if (window.applyI18n) window.applyI18n();
     }
@@ -547,30 +577,37 @@
         ${verse ? `<p class="judge-arabic" dir="rtl" data-speak>${verse} <button class="speak-btn" data-lang="ar" title="Listen">&#128266;</button></p>` : ""}
         ${hadith ? `<p class="judge-arabic judge-hadith" dir="rtl" data-speak>«${hadith}» <button class="speak-btn" data-lang="ar" title="Listen">&#128266;</button></p>` : ""}
         <p class="en-only">${p.en}</p>
-        ${p.arSame ? "" : `<p dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${p.ar}</p>`}
+        ${p.arSame ? "" : `<p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${p.ar}</p>`}
         ${p.items ? `<ol class="judge-items">${p.items.map(it =>
             `<li><span class="ji-ar" dir="rtl">${it.ar}</span><span class="ji-en en-only">${it.en}</span></li>`
           ).join("")}</ol>` : ""}
-        ${p.ref ? `<div class="refs"><span>${p.ref}</span></div>` : ""}
+        ${jSrc(p)}
       </div>`;
     }
 
     /* n is the stage's place in the sequence (1-13), counted where it is
        shown; 0 shows no number. `more` is the "Read it in full" fold and
        the "Next" line, built by renderStages() in the last script. */
+    const NOTE_HEAD = {
+      sure: ["&#9888;&#65039;", "How sure is this?", "ما مدى ثبوت هذا؟"],
+      know: ["&#128161;", "Good to know", "معلومةٌ مهمّة"],
+      act:  ["&#9989;", "What to do now", "ماذا تفعل الآن؟"],
+      care: ["&#9995;", "Do not misunderstand this", "لا تفهم هذا خطأً"]
+    };
     function stageHtml(s, n, more) {
+      const nh = NOTE_HEAD[s.noteKind] || NOTE_HEAD.sure;
       return `<article class="judge-card" id="${s.id}">
         ${n ? `<div class="judge-num">${n}</div>` : ""}
         <h2 class="judge-title en-only">${s.title}</h2>
         <div class="judge-title-ar" dir="rtl">${s.titleAr}</div>
         <p class="judge-lead en-only">${s.lead}</p>
-        <p class="judge-lead-ar" dir="rtl">${s.leadAr}</p>
+        <p class="judge-lead-ar ar-only" dir="rtl">${s.leadAr}</p>
         ${jdPlain(s.plain, s.plainAr)}
         ${s.points.map(pointHtml).join("")}
         ${s.note ? `<div class="judge-note">
-            <div class="judge-note-head">&#9888;&#65039; <span class="en-only">On the strength of this</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;font-weight:400;">درجة الثبوت</span></div>
-            <p class="en-only">${s.note}</p>
-            <p dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${s.noteAr}</p>
+            <div class="judge-note-head">${nh[0]} <span class="en-only">${nh[1]}</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;font-weight:400;">${nh[2]}</span></div>
+            <div class="en-only">${closingParas(s.note)}</div>
+            <div class="ar-only jn-ar" dir="rtl">${closingParas(s.noteAr)}</div>
           </div>` : ""}
         ${more || ""}
       </article>`;
@@ -599,22 +636,22 @@
         </div>
         <div class="angel-role">
           <span class="en-only">${a.role}</span>
-          <span dir="rtl" style="font-family:&#39;Amiri&#39;,serif;">${a.roleAr}</span>
+          <span class="ar-only" dir="rtl" style="font-family:&#39;Amiri&#39;,serif;">${a.roleAr}</span>
         </div>
         ${a.arabic ? `<p class="dhikr-arabic" dir="rtl" data-speak>${a.arabic}
           <button class="speak-btn" data-lang="ar" title="Listen">&#128266;</button></p>` : ""}
         <p class="en-only">${a.detail}</p>
         ${a.arSame ? "" /* detailAr is the verse above, again, in ordinary spelling */
-                   : `<p dir="rtl" style="font-family:&#39;Amiri&#39;,serif;line-height:2;">${a.detailAr}</p>`}
+                   : `<p class="ar-only" dir="rtl" style="font-family:&#39;Amiri&#39;,serif;line-height:2;">${a.detailAr}</p>`}
         ${jdPlain(a.plain, a.plainAr)}
         ${(a.points && a.points.length) ? `<ol class="angel-points">${a.points.map(p =>
           `<li>
             <div class="ap-en en-only">${p.en}</div>
-            <div class="ap-ar" dir="rtl">${p.ar}</div>
-            <div class="refs ap-ref"><span>${p.ref}</span></div>
+            <div class="ap-ar ar-only" dir="rtl">${p.ar}</div>
+            ${jSrc(p, "ap-ref")}
           </li>`).join("")}</ol>` : ""}
-        <div class="refs"><span>${a.ref}</span></div>
-        <div class="dhikr-strength">${a.strength}</div>
+        ${jSrc({ ref: a.ref, refAr: a.refAr })}
+        <div class="dhikr-strength">${a.strengthAr ? `<span class="en-only">${a.strength}</span><span class="ar-only" dir="rtl">${a.strengthAr}</span>` : a.strength}</div>
       </article>`;
     }
 
@@ -629,7 +666,7 @@
       host.innerHTML = ANGEL_GROUPS.map(g =>
         `<button type="button" class="adhkar-tab${g.id === angelGroup ? " active" : ""}" data-g="${g.id}">
            ${g.icon} <span class="en-only">${g.en}</span>
-           <span dir="rtl" style="font-family:&#39;Amiri&#39;,serif;">${g.ar}</span>
+           <span class="ar-only" dir="rtl" style="font-family:&#39;Amiri&#39;,serif;">${g.ar}</span>
          </button>`).join("");
       host.querySelectorAll(".adhkar-tab").forEach(b => {
         b.addEventListener("click", () => {
@@ -680,8 +717,8 @@
     }
     const SG_BADGE = {
       quran:  { en: "The Quran", ar: "قرآن", c: "t-quran" },
-      hadith: { en: "Hadith — graded, see reference", ar: "حديث — مع درجته", c: "t-hadith" },
-      tafsir: { en: "A scholar's reading — not revelation", ar: "قول مفسّر — لا وحي", c: "t-tafsir" },
+      hadith: { en: "Hadith, with its source", ar: "حديث، ومعه مصدره", c: "t-hadith" },
+      tafsir: { en: "How a scholar understood it, not a verse or a hadith", ar: "فهمُ عالِم، وليس آيةً ولا حديثًا", c: "t-tafsir" },
       note:   { en: "A note", ar: "تنبيه", c: "t-note" }
     };
     /* Has it happened yet? Asked for directly, and it is the first thing a
@@ -689,10 +726,10 @@
        source grade (sgBadge) on purpose: the hadith can be Sahih while the
        DATING of the event is history, and those are two different claims. */
     const SG_STATUS = {
-      happened: { en: "✔ Already happened", ar: "✔ وقع بالفعل" },
-      notyet:   { en: "⏳ Has not happened yet", ar: "⏳ لم يقع بعد" },
-      mixed:    { en: "◐ Partly happened, partly still to come", ar: "◐ بعضه وقع وبعضه لم يقع" },
-      disputed: { en: "❓ The scholars differ on whether this has happened", ar: "❓ اختلف العلماء: أوقع أم لا" }
+      happened: { en: "✔ Already happened", ar: "✔ حدث بالفعل" },
+      notyet:   { en: "⏳ Has not happened yet", ar: "⏳ لم يحدث بعد" },
+      mixed:    { en: "◐ Partly happened, partly still to come", ar: "◐ حدث بعضه، وبعضه لم يحدث بعد" },
+      disputed: { en: "❓ Scholars differ: has it happened or not?", ar: "❓ اختلف العلماء: هل حدث أم لا؟" }
     };
     function sgBadge(k) {
       const s = SG_BADGE[k]; if (!s) return "";
@@ -717,13 +754,13 @@
       return `<div class="tad-verse-big">
         ${v.ar ? `<div class="tad-verse-ar" dir="rtl" data-speak>${v.ar}</div>` : ""}
         <div class="tad-verse-en en-only">${v.en}</div>
-        <div class="tad-ref" dir="auto">${v.ref}</div></div>`;
+        ${jSrc(v, "tad-ref")}</div>`;
     }
     function sgNotEstablished(en, ar) {
       if (!en) return "";
       return `<div class="tad-differ">
-        <div class="tad-differ-head">⚠️ <span class="en-only">What is said about this that is NOT established</span>
-          <span class="ar-only" dir="rtl">ما يُقال في هذا وليس بثابت</span></div>
+        <div class="tad-differ-head">⚠️ <span class="en-only">People also say this, but it is NOT proven</span>
+          <span class="ar-only" dir="rtl">كلامٌ يقوله الناس وليس ثابتًا</span></div>
         <div class="en-only">${sgParas(en)}</div>
         <div class="ar-only" dir="rtl">${sgParas(ar)}</div></div>`;
     }
@@ -734,15 +771,15 @@
        what a scholar reconciled, and blurring the two is how this subject
        goes wrong. */
     const EM_ORDER = {
-      fixed:     { en: "Order fixed by a text", ar: "الترتيب ثابت بالنصّ", c: "em-fixed" },
-      indicated: { en: "Order strongly indicated", ar: "الترتيب دلالته قويّة", c: "em-ind" },
-      unknown:   { en: "Order unknown — grouped, not sequenced", ar: "الترتيب مجهول — مجموعة لا مرتّبة", c: "em-unk" }
+      fixed:     { en: "The order is clear: a verse or hadith gives it", ar: "الترتيب واضح: جاء في آيةٍ أو حديث", c: "em-fixed" },
+      indicated: { en: "The order is likely, not certain", ar: "الترتيب هو الأرجح، وليس مؤكّدًا", c: "em-ind" },
+      unknown:   { en: "Nobody knows the order of these", ar: "لا أحد يعرف ترتيب هذه", c: "em-unk" }
     };
     const EM_BADGE = {
-      now:     { en: "Happening now", ar: "واقعٌ الآن" },
-      named:   { en: "Named, and not yet", ar: "مسمّاةٌ ولم تقع" },
+      now:     { en: "Happening now", ar: "يحدث الآن" },
+      named:   { en: "We were told, but it has not happened yet", ar: "أُخبرنا بها، ولم تحدث بعد" },
       major:   { en: "The ten major signs", ar: "العلامات العشر الكبرى" },
-      closing: { en: "The closing", ar: "الختام" }
+      closing: { en: "The end", ar: "النهاية" }
     };
 
     function emParas(t) {
@@ -815,6 +852,9 @@
           return `<li class="em-node">
             <h4 class="em-node-t"><span class="en-only">${n.t}</span>
               <span class="ar-only" dir="rtl">${n.tAr}</span></h4>
+            ${n.order ? `<div class="em-ord" style="margin-bottom:8px;"><span class="em-dot ${EM_ORDER[n.order].c}"></span>
+              <span class="en-only">${EM_ORDER[n.order].en}</span>
+              <span class="ar-only" dir="rtl">${EM_ORDER[n.order].ar}</span></div>` : ""}
             ${emPair(emParas(n.detail), emParas(n.detailAr), "em-node-d")}
             <div class="em-means">${emPair(emParas(n.means), emParas(n.meansAr), "em-means-t")}</div>
             ${emSrc(n.ref, n.refAr, n.strength, n.strengthAr)}
@@ -901,8 +941,8 @@
             <div class="ar-only" dir="rtl">${sgParas(i.ar)}</div>
             ${i.quote ? `<div class="tad-verse-ar" dir="rtl" data-speak>${i.quote}</div>` : ""}
             ${i.when ? `<div class="sg-when">
-              <div class="sg-when-label">🗓️ <span class="en-only">When — and how we date it</span>
-                <span class="ar-only" dir="rtl">متى — وبأيّ مستند نُؤرّخه</span></div>
+              <div class="sg-when-label">🗓️ <span class="en-only">When did it happen, and how do we know?</span>
+                <span class="ar-only" dir="rtl">متى حدث؟ وكيف عرفنا؟</span></div>
               <div class="en-only">${sgParas(i.when)}</div>
               <div class="ar-only" dir="rtl">${sgParas(i.whenAr)}</div></div>` : ""}
             ${i.refAr ? `<div class="tad-ref en-only">${i.ref}</div>
@@ -920,11 +960,11 @@
 
       /* The Prophet's own list of ten, in his wording. */
       h += `<div class="tad-surah" style="margin-bottom:22px;">
-        <div class="tad-surah-head">📜 <span class="en-only">The ten, in his own words</span>
-          <span class="ar-only" dir="rtl">العشر بلفظه ﷺ</span></div>
+        <div class="tad-surah-head">📜 <span class="en-only">The ten, in the words of the Prophet ﷺ</span>
+          <span class="ar-only" dir="rtl">العشر، بكلام النبيّ ﷺ</span></div>
         <div class="tad-verse-ar" dir="rtl" data-speak>${SIGNS_INTRO.hadith.ar}</div>
         <div class="tad-link-en en-only">${SIGNS_INTRO.hadith.en}</div>
-        <div class="tad-ref" dir="auto">${SIGNS_INTRO.hadith.ref}</div>${sgBadge("hadith")}
+        ${jSrc(SIGNS_INTRO.hadith, "tad-ref")}${sgBadge("hadith")}
         ${sgPlain(SIGNS_INTRO.hadith.plain, SIGNS_INTRO.hadith.plainAr)}</div>`;
 
       /* Counted out as ten. The hadith names six things, then THREE
@@ -945,8 +985,7 @@
           ${sgPlain(tt.plain, tt.plainAr)}</div>`;
       }
 
-      /* Which comes first and which comes last — the owner asked for this
-         directly. Built so the reader can see what is NAILED DOWN by a text
+      /* Which comes first and which comes last. Built so the reader can see what is NAILED DOWN by a text
          and what is a scholar's reconciliation, rather than one confident
          sequence with no grades on it. */
       const od = SIGNS_INTRO.orderDetail;
@@ -974,7 +1013,7 @@
       (typeof MAJOR_SIGNS !== "undefined" ? MAJOR_SIGNS : []).forEach(s => {
         h += `<div class="tad-ayah" style="display:block;" id="${s.id}">
           <div class="tad-ayah-head"><span class="en-only">${s.order}. ${s.name}</span>
-            <span class="ar-only" dir="rtl">${s.order}. ${s.nameAr}</span></div>
+            <span class="ar-only" dir="rtl">${String(s.order).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d])}. ${s.nameAr}</span></div>
           <!-- The plain sentence opens the card, as it now does on the Quran
                page: a reader who wants one ordinary sentence should not have
                to read the whole sign to reach it. -->
@@ -984,7 +1023,7 @@
           ${(s.points || []).map(p => `<div class="tad-word">
             <div class="en-only">${sgParas(p.en)}</div>
             <div class="ar-only" dir="rtl">${sgParas(p.ar)}</div>
-            <div class="tad-ref" dir="auto">${p.ref}</div></div>`).join("")}
+            ${jSrc(p, "tad-ref")}</div>`).join("")}
           ${sgNotEstablished(s.notEstablished, s.notEstablishedAr)}
           ${sgBadge(s.strength)}</div>`;
       });
@@ -1004,7 +1043,8 @@
           <span class="ar-only" dir="rtl">${s.hAr}</span></div>
         <div class="en-only">${sgParas(s.en)}</div>
         <div class="ar-only" dir="rtl">${sgParas(s.ar)}</div>
-        <div class="tad-ref" dir="auto">${(s.refs || []).join(" &nbsp;·&nbsp; ")}</div>
+        ${jSrc({ ref: (s.refs || []).join(" &nbsp;·&nbsp; "),
+                 refAr: (s.refsAr || []).join(" &nbsp;·&nbsp; ") }, "tad-ref")}
         ${sgPlain(s.plain, s.plainAr)}
         ${sgBadge(s.strength)}</div>`;
     }
@@ -1030,7 +1070,7 @@
        Under each stage, "Read it in full" holds what belongs to it and
        nothing the page says anywhere else. Before adding an item here, check
        the stage card above it and the sections around it do not already
-       say it — that repetition is what the owner asked to be removed. */
+       say it: the page tells everything once. */
     const STAGE_MORE = {
       "j-death":     ["j-soul-taken", "j-ascent", "j-washing"],
       "j-trumpet":   ["THE_END"],
@@ -1104,11 +1144,13 @@
 
       const chip = (s, i) => `<button type="button" class="judge-step" onclick="jumpToStage('${s.id}')">
          <span class="judge-step-num">${i + 1}</span>
-         <span class="judge-step-label"><span class="en-only">${short(s.title)}</span><small dir="rtl">${short(s.titleAr)}</small></span>
+         <span class="judge-step-label"><span class="en-only">${short(s.title)}</span><small dir="rtl">${short(s.titleAr)}</small>
+           <span class="js-sum"><span class="en-only">${s.sum}</span><span class="ar-only" dir="rtl">${s.sumAr}</span></span></span>
        </button>`;
       const world = `<button type="button" class="judge-step judge-step-world" onclick="jumpToStage('endmap')">
          <span class="judge-step-num" aria-hidden="true">🌍</span>
-         <span class="judge-step-label"><span class="en-only">Meanwhile: the world ends</span><small dir="rtl">وفي أثناء ذلك: نهاية الدنيا</small></span>
+         <span class="judge-step-label"><span class="en-only">Meanwhile: the world ends</span><small dir="rtl">وفي أثناء ذلك: تنتهي الدنيا</small>
+           <span class="js-sum"><span class="en-only">Signs come, some small and ten great ones, until the last of them.</span><span class="ar-only" dir="rtl">تأتي العلامات، الصغيرة ثمّ العشر الكبيرة، حتى آخرها.</span></span></span>
        </button>`;
       if (nav) nav.innerHTML = seq.slice(0, PART_ONE).map(chip).join("") + world +
         seq.slice(PART_ONE).map((s, i) => chip(s, i + PART_ONE)).join("");
@@ -1127,12 +1169,12 @@
     });
   </script>
 
-  <script src="js/wordlens.js?v=202612292240"></script>
+  <script src="js/wordlens.js?v=202612300022"></script>
 
-  <script src="js/resume.js?v=202612292240"></script>
-  <script src="js/main.js?v=202612292240"></script>
-  <script src="js/reading.js?v=202612292240"></script>
-  <script src="js/nav.js?v=202612292240"></script>
-  <script src="js/i18n.js?v=202612292240"></script>
+  <script src="js/resume.js?v=202612300022"></script>
+  <script src="js/main.js?v=202612300022"></script>
+  <script src="js/reading.js?v=202612300022"></script>
+  <script src="js/nav.js?v=202612300022"></script>
+  <script src="js/i18n.js?v=202612300022"></script>
 </body>
 </html>

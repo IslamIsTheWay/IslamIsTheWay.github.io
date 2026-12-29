@@ -1,60 +1,48 @@
 /* ============================================================
    THE SIGNS OF THE HOUR — أشراط الساعة
    ------------------------------------------------------------
-   The end of the world, which the Judgement page did not cover.
-   Its fifteen stages begin at "when you die" — so the site had
-   the whole of what happens AFTER a person dies, and nothing at
-   all on how the world itself ends. This fills that.
+   How the world itself ends: the part of the Judgement page between
+   "when you die" and "the Day".
 
-   WHY THIS TOPIC NEEDS THE STRICTEST SOURCING ON THE SITE.
-   No subject in Islam attracts more weak, fabricated and
-   invented material than this one. Dates get predicted, the
-   Dajjal gets a biography, current events get matched to
-   narrations, and every generation is told it is the last one.
-   Almost none of it is established.
-
-   So the rule here is tighter than elsewhere:
-     - the list of ten is the Prophet's ﷺ own list, in Sahih
-       Muslim, and nothing is added to it
-     - each sign carries the Quran verse and/or the hadith with
-       its number where the number is verified
-     - Muslim is cited BY BOOK NAME, never by number: the free
-       hadith collection this site uses numbers Muslim
-       sequentially and that numbering does not match the
-       standard one, so a number would be a guess
-     - `notEstablished` on an entry says plainly what is famous
-       about it and NOT authentic
-
-   Above all: nobody knows when. That is in the Quran twice, and
-   it is the first thing on the page, before any sign is listed —
-   because the single most common misuse of this subject is
-   someone claiming to know the date.
+   The rules for this file, because no other subject collects so many
+   weak and invented stories:
+     - the list of ten is the Prophet's ﷺ own list (Sahih Muslim 2901),
+       and nothing is added to it
+     - every sign carries its verse or its hadith, with the number that
+       sunnah.com prints, checked against the text
+     - a hadith outside the two Sahihs says so, with its grade. Abu
+       Dawud 4286 (the Mahdi brought out against his will) is weak: do
+       not use it
+     - `notEstablished` says what is famous and NOT proven
+     - no date, and no name of a living person, a country or a war
+     - short everyday sentences; an old word is explained where it
+       appears; English and Arabic say the same
    ============================================================ */
 
 const SIGNS_INTRO = {
-  title: "The signs, in order — from the smaller ones to the last",
-  titleAr: "العلاماتُ بترتيبها — من الصغرى إلى آخرها",
+  title: "The signs of the Hour, one by one",
+  titleAr: "علامات الساعة، واحدةً واحدة",
 
-  lead: "Nobody has a timetable for them, and this section does not pretend to. What can be said is the broad shape: the smaller signs are spread across the centuries before — many of them are already behind us — and the ten great signs the Prophet ﷺ listed come at the end, with the last of them named.",
-  leadAr: "لا يملك أحدٌ جدولًا لمواعيدها، ولا يدّعي هذا القسمُ ذلك. والذي يُقال هو صورتُها العامّة: العلاماتُ الصغرى منثورةٌ في القرون التي قبلها — وكثيرٌ منها قد مضى — والعلاماتُ العشرُ الكبرى التي عدّها النبيُّ ﷺ تأتي في آخرها، وآخرُها منصوصٌ عليه.",
+  lead: "First you will read the small signs. Many of them have already happened. After them come the ten big signs, near the end.",
+  leadAr: "ستقرأ أوّلًا العلامات الصغرى، وكثيرٌ منها قد حدث. وبعدها العلامات العشر الكبرى، قرب النهاية.",
 
   /* Deliberately first. The commonest abuse of this subject is a
      date, and the Quran closes that door in two separate places. */
   nobodyKnows: {
-    title: "Nobody knows when — and anyone who tells you a date is wrong",
-    titleAr: "لا أحد يعلم متى — ومن حدّد لك موعدًا فقد أخطأ",
-    en: "Start here, because this is where most of what people say about the end of the world goes wrong.\n\nThe Quran was asked this question directly and answered it directly: they ask you about the Hour, when will it arrive — say, its knowledge is only with my Lord. And in Surah Luqman it is placed in a list of five things whose knowledge belongs to Allah alone.\n\nSo when someone announces a year, matches a war to a narration, or tells you we are certainly the last generation — they are contradicting an explicit verse. That is worth knowing before you read a single sign below, because it is the difference between learning what was actually said and being frightened by what was not.\n\nThe Prophet ﷺ himself was asked when it would be. He did not answer with a date. He answered with a question back — what have you prepared for it.",
-    ar: "ابدأ من هنا، فمن هذا الباب يدخل أكثرُ الخطأ فيما يُقال عن نهاية العالم.\n\nسُئل القرآنُ هذا السؤال صريحًا فأجاب صريحًا: ﴿يَسۡـَٔلُونَكَ عَنِ ٱلسَّاعَةِ أَيَّانَ مُرۡسَىٰهَاۖ قُلۡ إِنَّمَا عِلۡمُهَا عِندَ رَبِّيۖ﴾. وجُعلت في سورة لقمان في جملة خمسٍ لا يعلمها إلا الله.\n\nفمن أعلن سنةً، أو نزّل حربًا على حديث، أو أخبرك أنّا آخر جيلٍ يقينًا، فقد عارض آيةً محكمة. ويحسن علم هذا قبل قراءة علامةٍ واحدةٍ ممّا يأتي، فإنه الفرق بين أن تتعلّم ما قيل وأن تُروَّع بما لم يُقل.\n\nوقد سُئل النبيُّ ﷺ عن الساعة متى هي، فلم يُجب بموعد، وإنما ردّ السؤال: ماذا أعددتَ لها؟",
+    title: "Nobody knows when. Whoever gives you a date is wrong",
+    titleAr: "لا أحد يعلم متى. ومن أعطاك تاريخًا فقد أخطأ",
+    en: "People asked the Prophet ﷺ: “When is the Hour?” Allah told him to answer: only my Lord knows it. You can read the verse below.\n\nSo if someone tells you a year, or says that this war is the sign, or that we are surely the last people, he is speaking against a clear verse.\n\nAnother time a man asked him: “When is the Hour?” The Prophet ﷺ did not give him a date. He asked him: “What have you prepared for it?” (Sahih al-Bukhari 3688). This is the question that matters.",
+    ar: "سأل الناس النبيّ ﷺ: «متى الساعة؟». فأمره الله أن يجيب بأنّ علمها عند الله وحده. وستقرأ الآية هنا بالأسفل.\n\nفإذا أعطاك أحدٌ سنة، أو قال إنّ هذه الحرب هي العلامة، أو إنّنا آخر الناس بالتأكيد، فهو يخالف آيةً واضحة.\n\nومرّةً أخرى سأله رجل: «متى الساعة؟». فلم يعطه النبيّ ﷺ تاريخًا، بل سأله: «وَمَاذَا أَعْدَدْتَ لَهَا؟» (صحيح البخاري ٣٦٨٨). وهذا هو السؤال المهمّ.",
     verses: [
       {
         ar: "يَسۡـَٔلُونَكَ عَنِ ٱلسَّاعَةِ أَيَّانَ مُرۡسَىٰهَاۖ قُلۡ إِنَّمَا عِلۡمُهَا عِندَ رَبِّيۖ لَا يُجَلِّيهَا لِوَقۡتِهَآ إِلَّا هُوَۚ ثَقُلَتۡ فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ لَا تَأۡتِيكُمۡ إِلَّا بَغۡتَةٗۗ",
-        en: "“They ask you about the Hour: when is its arrival? Say: its knowledge is only with my Lord. None will reveal its time except Him. It lies heavy upon the heavens and the earth. It will not come upon you except suddenly.”",
-        ref: "Surah Al-A'raf (7:187)"
+        en: "“They ask you about the Hour: when will it come? Say: only my Lord knows it. Nobody but Him will show it at its time. It is heavy in the heavens and on the earth. It will come to you only suddenly.”",
+        ref: "Surah Al-A'raf (7:187)", refAr: "سورة الأعراف (٧:١٨٧)"
       },
       {
         ar: "إِنَّ ٱللَّهَ عِندَهُۥ عِلۡمُ ٱلسَّاعَةِ",
-        en: "“Indeed, Allah — with Him is knowledge of the Hour.”",
-        ref: "Surah Luqman (31:34)"
+        en: "“Allah alone has the knowledge of the Hour.”",
+        ref: "Surah Luqman (31:34)", refAr: "سورة لقمان (٣١:٣٤)"
       }
     ],
     strength: "quran"
@@ -62,11 +50,11 @@ const SIGNS_INTRO = {
 
   hadith: {
     ar: "إِنَّهَا لَنْ تَقُومَ حَتَّى تَرَوْنَ قَبْلَهَا عَشْرَ آيَاتٍ. فَذَكَرَ الدُّخَانَ وَالدَّجَّالَ وَالدَّابَّةَ وَطُلُوعَ الشَّمْسِ مِنْ مَغْرِبِهَا وَنُزُولَ عِيسَى ابْنِ مَرْيَمَ ﷺ وَيَأْجُوجَ وَمَأْجُوجَ وَثَلَاثَةَ خُسُوفٍ: خَسْفٌ بِالْمَشْرِقِ وَخَسْفٌ بِالْمَغْرِبِ وَخَسْفٌ بِجَزِيرَةِ الْعَرَبِ، وَآخِرُ ذَلِكَ نَارٌ تَخْرُجُ مِنَ الْيَمَنِ تَطْرُدُ النَّاسَ إِلَى مَحْشَرِهِمْ",
-    en: "He came upon them while they were talking and asked what they were discussing. They said: the Hour. He said: “It will not come until you see ten signs before it” — then he mentioned the Smoke, the Dajjal, the Beast, the rising of the sun from its west, the descent of Isa son of Maryam, Gog and Magog, and three landslides: one in the east, one in the west and one in the Arabian peninsula — “and the last of that is a fire that comes out of Yemen and drives the people to their place of gathering.”",
-    ref: "Sahih Muslim, Book of Tribulations and the Signs of the Hour — Hudhayfah ibn Usayd al-Ghifari",
+    en: "The Prophet ﷺ came to the Companions while they were talking. He asked them what they were talking about, and they said: “The Hour.” He said: “It will not come until you see ten signs before it.” Then he named them: the smoke, the Dajjal, the Beast, the sun rising from the west, the coming down of Isa son of Maryam ﷺ, Gog and Magog, and three landslides: one in the east, one in the west and one in the Arabian Peninsula. “And the last of that is a fire that comes out of Yemen and drives the people to the place where they are gathered.”",
+    ref: "Sahih Muslim 2901 — Hudhayfah ibn Usayd al-Ghifari", refAr: "صحيح مسلم ٢٩٠١ — عن حذيفة بن أسيد الغفاري",
     strength: "hadith",
-    plain: "In plain words: the companions were sitting talking about the Hour. He came in, asked what they were discussing, and gave them a list of ten things that come before it.\n\nThis one hadith is where the phrase “the ten major signs” comes from. Everything in the cards below is an expansion of one item on this list — nothing has been added to it.\n\nAnd notice the last few words, because they are the only ordering statement in the whole hadith: “and THE LAST of that is a fire”. He named which one is last. He did not name which one is first.",
-    plainAr: "بكلامٍ بسيط: كان الصحابة جلوسًا يتذاكرون الساعة، فاطّلع عليهم فسألهم فيمَ يتذاكرون، ثم عدّ لهم عشرًا تكون قبلها.\n\nومن هذا الحديث وحده جاءت عبارة «العلامات الكبرى العشر». وكلُّ ما في البطاقات الآتية شرحٌ لبندٍ من بنود هذه القائمة، ولم يُزَد عليها شيء.\n\nوانظر آخر كلماته، فهي الجملة الوحيدة في الحديث كلِّه التي تُرتّب: **«وَآخِرُ ذَلِكَ نَارٌ»**. فسمّى الآخِرة، ولم يُسمِّ الأولى."
+    plain: "This hadith is where the name “the ten big signs” comes from. Every card below explains one thing from it. We added nothing to it.\n\nLook at the last words. The Prophet ﷺ told us which sign is the last one. He did not tell us which one is the first.",
+    plainAr: "من هذا الحديث جاء اسم «العلامات العشر الكبرى». وكلّ بطاقةٍ هنا بالأسفل تشرح شيئًا واحدًا منه. ولم نزد عليه شيئًا.\n\nوانظر إلى آخر كلماته. لقد أخبرنا النبيّ ﷺ أيّ علامةٍ هي الأخيرة. ولم يخبرنا أيّها الأولى."
   },
 
   /* The hadith names six things, then THREE landslides, then the fire.
@@ -75,24 +63,24 @@ const SIGNS_INTRO = {
      that is how the list makes ten, and it is how the scholars counted
      it. */
   theTen: {
-    title: "Counted out as ten — because the landslides are three of them",
-    titleAr: "معدودةً عشرًا — فالخسوف ثلاثةٌ منها",
-    lead: "Read the hadith again and count: six named things, then three landslides, then the fire. Three plus six plus one is ten. This is where people lose the count.",
-    leadAr: "أعِد قراءة الحديث وعُدّ: ستّةٌ مسمّاة، ثم ثلاثةُ خسوف، ثم النار. ثلاثةٌ وستّةٌ وواحد: عشرة. وهنا يضيع العدُّ على الناس.",
+    title: "Let us count them: why are they ten?",
+    titleAr: "لنعدّها: لماذا هي عشر؟",
+    lead: "Six signs, then three landslides, then the fire. Six and three and one make ten.",
+    leadAr: "ستّ علامات، ثمّ ثلاثة خسوف، ثمّ النار. ستّةٌ وثلاثةٌ وواحد: عشرة.",
     items: [
       { en: "The Smoke", ar: "١ · الدُّخَان" },
       { en: "The Dajjal", ar: "٢ · الدَّجَّال" },
       { en: "The Beast of the earth", ar: "٣ · دَابَّة الأرض" },
       { en: "The rising of the sun from its west", ar: "٤ · طلوع الشمس من مغربها" },
-      { en: "The descent of Isa son of Maryam", ar: "٥ · نزول عيسى ابن مريم عليه السلام" },
-      { en: "Gog and Magog — Yajuj and Majuj", ar: "٦ · يأجوج ومأجوج" },
+      { en: "Isa son of Maryam comes down", ar: "٥ · نزول عيسى ابن مريم عليه السلام" },
+      { en: "Gog and Magog (Ya'juj and Ma'juj)", ar: "٦ · يأجوج ومأجوج" },
       { en: "A landslide in the east", ar: "٧ · خَسْفٌ بالمشرق" },
       { en: "A landslide in the west", ar: "٨ · خَسْفٌ بالمغرب" },
       { en: "A landslide in the Arabian peninsula", ar: "٩ · خَسْفٌ بجزيرة العرب" },
-      { en: "The fire that drives the people to the gathering — named in the hadith as THE LAST of them", ar: "١٠ · النار التي تطرد الناس إلى محشرهم — ونُصّ في الحديث على أنها آخرها", mark: true }
+      { en: "The fire that drives people to the gathering: the last one", ar: "١٠ · النار التي تسوق الناس إلى المحشر، وهي الأخيرة", mark: true }
     ],
-    plain: "In plain words: people often say “the ten signs” and then can only name seven or eight. That is because three of the ten are the same kind of event in three different places — the ground swallowing people in the east, in the west, and in Arabia.\n\nCount them as three, and the list comes to ten exactly.",
-    plainAr: "بكلامٍ بسيط: كثيرًا ما يقول الناس «العلامات العشر» ثم لا يُحسنون عدّ أكثر من سبعٍ أو ثمان. وسببُ ذلك أنّ ثلاثًا من العشر حادثةٌ من جنسٍ واحدٍ في ثلاثة مواضع: خسفٌ بالمشرق، وخسفٌ بالمغرب، وخسفٌ بجزيرة العرب.\n\nفعُدَّها ثلاثًا يستقم لك العدد عشرًا تمامًا."
+    plain: "Many people say “the ten signs”, but when they count, they find only seven or eight. Why? Because three of the ten are the same thing in three places: the ground sinks and swallows what is on it.\n\nCount them as three, and you will have ten.",
+    plainAr: "كثيرٌ من الناس يقولون «العلامات العشر»، لكنّهم إذا عدّوها وجدوا سبعًا أو ثمانيًا فقط. لماذا؟ لأنّ ثلاثًا من العشر شيءٌ واحدٌ في ثلاثة أماكن: تهبط الأرض وتبتلع ما عليها.\n\nفعُدّها ثلاثًا، وستجدها عشرًا."
   },
 
   /* WHICH COMES FIRST AND WHICH COMES LAST.
@@ -102,27 +90,27 @@ const SIGNS_INTRO = {
      inside one narration establishes, and what is a scholar's
      reconciliation, are three different things. */
   orderDetail: {
-    title: "So which comes first, and which comes last?",
-    titleAr: "فأيّها أوّل، وأيّها آخر؟",
-    lead: "This is the question everyone asks, and most answers give a confident running order with no evidence attached. Here is what is actually settled, what is likely, and what nobody can tell you.",
-    leadAr: "هذا هو السؤال الذي يسأله كلُّ أحد، وأكثر الأجوبة يسوق ترتيبًا واثقًا بلا دليل. وهذا بيانُ ما ثبت، وما تُرجّحه القرائن، وما لا يستطيع أحدٌ أن يُخبرك به.",
+    title: "Which one comes first, and which one comes last?",
+    titleAr: "أيّها يأتي أوّلًا، وأيّها يأتي آخرًا؟",
+    lead: "Everyone asks this question, and many people answer it with a full list and no proof. Here you will read what is certain, what is likely, and what nobody knows.",
+    leadAr: "الجميع يسأل هذا السؤال، وكثيرٌ من الناس يجيبون عنه بقائمةٍ كاملةٍ بلا دليل. وهنا ستقرأ ما هو مؤكّد، وما هو الأرجح، وما لا يعرفه أحد.",
     blocks: [
       {
-        h: "THE LAST is settled by the text itself",
-        hAr: "الآخِرةُ منصوصةٌ في الحديث نفسه",
-        en: "There is no dispute about the end of the list, because the hadith says it outright: “and the last of that is a fire that comes out of Yemen and drives the people to their place of gathering.”\n\nSo whatever else is uncertain, the closing event is named. After the fire there is nothing further to wait for — the next thing is the Hour itself.",
-        ar: "لا نزاع في آخر القائمة، لأنّ الحديث نصَّ عليه: **وَآخِرُ ذَلِكَ نَارٌ تَخْرُجُ مِنَ الْيَمَنِ تَطْرُدُ النَّاسَ إِلَى مَحْشَرِهِمْ**.\n\nفمهما يكن ما بقي مجهولًا، فالخاتمةُ مسمّاة. وليس بعد النار شيءٌ يُنتظر، وإنما تليها الساعة.",
+        h: "Certain: the fire is the last",
+        hAr: "مؤكّد: النار هي الأخيرة",
+        en: "The hadith says it in clear words: the last of the ten is a fire that comes out of Yemen and drives the people to the place where they are gathered.\n\nAfter this fire there is no other sign. What comes next is the Hour itself.",
+        ar: "قالها الحديث بكلماتٍ واضحة: آخر العشر نارٌ تخرج من اليمن، وتسوق الناس إلى المكان الذي يُجمعون فيه.\n\nوبعد هذه النار ليست هناك علامةٌ أخرى. وما يأتي بعدها هو الساعة نفسها.",
         quote: "وَآخِرُ ذَلِكَ نَارٌ تَخْرُجُ مِنَ الْيَمَنِ تَطْرُدُ النَّاسَ إِلَى مَحْشَرِهِمْ",
-        ref: "Sahih Muslim, Book of Tribulations — Hudhayfah ibn Usayd",
+        ref: "Sahih Muslim 2901 — Hudhayfah ibn Usayd", refAr: "صحيح مسلم ٢٩٠١ — عن حذيفة بن أسيد",
         strength: "hadith"
       },
       {
-        h: "“THE FIRST” is named too — but read carefully WHICH first it means",
-        hAr: "و«الأُولى» مسمّاةٌ أيضًا — ولكن انظر أيَّ أوّلٍ يُقصد",
-        en: "This is the block that misleads people, so read it slowly.\n\nAbdullah ibn Amr said he memorised a hadith from the Messenger of Allah ﷺ and never forgot it: “the first of the signs to appear is the rising of the sun from its west, and the coming out of the Beast upon the people in the forenoon — and whichever of the two comes before the other, the second follows it closely.”\n\nTaken on its own, that sentence sounds as though the sun rising from the west is the first of all ten — which would put the Dajjal, Isa and Gog and Magog AFTER it. That reading is wrong, and the next two blocks show why. Isa عليه السلام descends while repentance is still being accepted, and the sun rising from the west is the moment repentance stops. They cannot be in that order.\n\nWhat the hadith establishes is narrower and still important: the sun and the Beast are the opening pair of the FINAL phase, they arrive almost together, and he did not say which of the two leads — he said explicitly that it does not matter, because the other is right behind it.",
-        ar: "هذه هي البطاقة التي يقع فيها اللبس، فاقرأها على مهل.\n\nقال عبد الله بن عمرو: حفظتُ من رسول الله ﷺ حديثًا لم أنسه بعدُ: **إِنَّ أَوَّلَ الْآيَاتِ خُرُوجًا طُلُوعُ الشَّمْسِ مِنْ مَغْرِبِهَا، وَخُرُوجُ الدَّابَّةِ عَلَى النَّاسِ ضُحًى، وَأَيُّهُمَا مَا كَانَتْ قَبْلَ صَاحِبَتِهَا فَالْأُخْرَى عَلَى إِثْرِهَا قَرِيبًا**.\n\nوظاهرُ الجملة وحدها أنّ طلوع الشمس من مغربها أوّلُ العشر جميعًا، وهذا يقتضي أن يكون الدجّالُ ونزولُ عيسى ويأجوجُ ومأجوجُ **بعده**. وهذه القراءةُ خطأ، وبيانُه في البطاقتين التاليتين: فعيسى عليه السلام ينزل والتوبةُ لا تزال مقبولة، وطلوعُ الشمس من مغربها هو الحدُّ الذي تنقطع عنده التوبة. فلا يستقيم أن يكونا على هذا الترتيب.\n\nوالذي يُثبته الحديث أضيقُ من ذلك وهو مهمّ: أنّ الشمس والدابّة هما مفتتَحُ **الطور الأخير**، وأنهما متقاربان، وأنه لم يُعيّن أيَّهما يسبق، بل صرّح بأنّ ذلك لا يُهمّ لأنّ الأخرى على إثرها قريبًا.",
+        h: "Certain: the sun from the west and the Beast come close together",
+        hAr: "مؤكّد: طلوع الشمس من مغربها والدابّة متقاربتان",
+        en: "Abdullah ibn Amr heard the Prophet ﷺ say: “The first signs to come out are the sun rising from the west, and the Beast coming out to people in the morning. Whichever comes first, the other follows soon after it.”\n\nDoes “first” here mean the first of all ten? No. When the sun rises from the west, the door of repentance closes. But in the time of Isa عليه السلام people still believe, and it is accepted. So Isa comes before that, and the Dajjal comes before Isa. The next two boxes explain it.",
+        ar: "سمع عبد الله بن عمرو النبيَّ ﷺ يقول إنّ أوّل العلامات خروجًا: طلوع الشمس من مغربها، وخروج الدابّة على الناس في الضحى. وأيّهما جاءت أوّلًا، فالأخرى بعدها بقليل.\n\nفهل معنى «أوّل» هنا أنّها أوّل العشر كلّها؟ لا. فحين تطلع الشمس من مغربها يُغلق باب التوبة. أمّا في زمن عيسى عليه السلام فالناس ما زالوا يؤمنون، ويُقبل ذلك منهم. إذن عيسى قبلها، والدجّال قبل عيسى. والبطاقتان التاليتان تشرحان ذلك.",
         quote: "إِنَّ أَوَّلَ الْآيَاتِ خُرُوجًا طُلُوعُ الشَّمْسِ مِنْ مَغْرِبِهَا وَخُرُوجُ الدَّابَّةِ عَلَى النَّاسِ ضُحًى",
-        ref: "Sahih Muslim, Book of Tribulations — Abdullah ibn Amr ibn al-As",
+        ref: "Sahih Muslim 2941 — Abdullah ibn Amr", refAr: "صحيح مسلم ٢٩٤١ — عن عبد الله بن عمرو",
         strength: "hadith"
       },
       {
@@ -131,184 +119,180 @@ const SIGNS_INTRO = {
            the sun has risen from the west. He is right, and the point is a
            proof rather than only a reconciliation — so it is given its own
            block instead of being buried in the scholars' note below. */
-        h: "How we KNOW Isa descends before the sun rises — the door is still open in his time",
-        hAr: "وكيف نعلم أنّ عيسى ينزل قبل طلوع الشمس — فالباب في زمانه مفتوح",
-        en: "This settles the sequence by an argument anyone can follow, and it does not depend on any scholar's opinion.\n\nPut two established texts side by side. First: once the sun rises from its west, faith is no longer accepted from a soul that did not already have it — that is Sahih Muslim, and it is quoted further down this section. Second: when Isa son of Maryam descends, people believe. The Quran says of the People of the Scripture that there is none of them but will surely believe in him before his death, and he rules by this religion, breaks the cross and abolishes the jizyah because there is nobody left to take it from.\n\nSo in Isa's time belief is still being accepted and acted on. After the sun rises from the west it is not. Therefore the descent of Isa must come BEFORE the sun rises from the west — and with it the Dajjal, whom he kills, and Gog and Magog, who are released while he is still on the earth.\n\nThat is not a preference between two opinions. It is two texts that cannot both be true in the other order.",
-        ar: "هذا يحسم الترتيب بحجّةٍ يفهمها كلُّ أحد، ولا تتوقّف على قول عالم.\n\nضَعْ نصّين ثابتين أحدهما إلى جانب الآخر. الأوّل: أنّ الشمس إذا طلعت من مغربها ﴿لَا يَنفَعُ نَفۡسًا إِيمَٰنُهَا لَمۡ تَكُنۡ ءَامَنَتۡ مِن قَبۡلُ﴾ — وهو في صحيح مسلم، ومنقولٌ في آخر هذا القسم. والثاني: أنّ عيسى ابن مريم عليه السلام إذا نزل **آمن الناس**؛ قال الله في أهل الكتاب: ﴿وَإِن مِّنۡ أَهۡلِ ٱلۡكِتَٰبِ إِلَّا لَيُؤۡمِنَنَّ بِهِۦ قَبۡلَ مَوۡتِهِۦۖ﴾، وهو يحكم بهذا الدين ويكسر الصليب ويضع الجزية إذ لا يبقى من تُؤخذ منه.\n\nفالإيمانُ في زمن عيسى مقبولٌ معمولٌ به، وبعد طلوع الشمس من مغربها ليس كذلك. فلزم أن يكون نزولُ عيسى **قبل** طلوع الشمس من مغربها، ومعه الدجّالُ الذي يقتله، ويأجوجُ ومأجوجُ الذين يُفتح عنهم وهو في الأرض.\n\nوليس هذا ترجيحًا بين قولين، وإنما هما نصّان لا يمكن أن يصحّا معًا على الترتيب الآخر.",
+        h: "How do we know that Isa comes before the sun rises from the west?",
+        hAr: "كيف نعرف أنّ عيسى ينزل قبل طلوع الشمس من مغربها؟",
+        en: "Put two texts next to each other.\n\nThe first: when the sun rises from the west, new faith does not help anyone.\n\nThe second: when Isa عليه السلام comes down, people believe. The Quran says that every one of the People of the Book, the Jews and the Christians, will believe in him before his death. Abu Hurairah read this verse when he told people that Isa will come down.\n\nSo in the time of Isa the door is still open. That is why he comes before the sun rises from the west. The Dajjal and Gog and Magog are in his time, so they come before it too.",
+        ar: "ضع نصّين أحدهما بجانب الآخر.\n\nالأوّل: حين تطلع الشمس من مغربها لا ينفع الإيمان الجديد أحدًا: ﴿لَا يَنفَعُ نَفۡسًا إِيمَٰنُهَا لَمۡ تَكُنۡ ءَامَنَتۡ مِن قَبۡلُ﴾.\n\nوالثاني: حين ينزل عيسى عليه السلام يؤمن الناس. قال الله عن أهل الكتاب، وهم اليهود والنصارى: ﴿وَإِن مِّنۡ أَهۡلِ ٱلۡكِتَٰبِ إِلَّا لَيُؤۡمِنَنَّ بِهِۦ قَبۡلَ مَوۡتِهِۦۖ﴾. وكان أبو هريرة يقرأ هذه الآية حين يخبر الناس بنزول عيسى.\n\nإذن في زمن عيسى ما زال الباب مفتوحًا. ولهذا ينزل قبل أن تطلع الشمس من مغربها. والدجّال ويأجوج ومأجوج في زمنه، فهم قبلها أيضًا.",
         quote: "وَإِن مِّنۡ أَهۡلِ ٱلۡكِتَٰبِ إِلَّا لَيُؤۡمِنَنَّ بِهِۦ قَبۡلَ مَوۡتِهِۦۖ",
-        ref: "Surah An-Nisa (4:159) · Isa as a sign of the Hour: Surah Az-Zukhruf (43:61) · The closing of repentance: Sahih Muslim, Book of Faith — Abu Hurairah · His rule: Sahih al-Bukhari 2222 and Sahih Muslim",
+        ref: "Surah An-Nisa (4:159); Sahih al-Bukhari 3448 and 4635", refAr: "سورة النساء (٤:١٥٩)؛ وصحيح البخاري ٣٤٤٨ و٤٦٣٥",
         strength: "quran"
       },
       {
-        h: "The scholars' reconciliation — and it is theirs, not revelation",
-        hAr: "وجهُ الجمع عند العلماء — وهو قولهم لا وحي",
-        en: "The block above proves the ORDER. This one explains why the hadith called the sun “the first” at all, when three enormous events come before it.\n\nIbn Hajar's reconciliation in Fath al-Bari is the one most later scholars followed, and it is this: the signs are of two kinds. There are the great events that still happen within the ordinary running of the world — the Dajjal appears, Isa descends, Gog and Magog are released. And there are the signs that break the natural order itself — the sun reversing, the earth producing a speaking creature. Abdullah ibn Amr's hadith is naming the first of the SECOND kind.\n\nSo the ordinary-world signs come earlier, and the sun and the Beast open the final phase. This page marks that as a scholar's reading, because that is what it is. It resolves the texts well, and it is not itself a text.",
-        ar: "البطاقةُ التي قبل هذه أثبتت **الترتيب**. وهذه تُبيّن لِمَ سُمّي طلوعُ الشمس «أوّل الآيات» أصلًا، وقبله ثلاثُ حوادث عظام.\n\nووجهُ الجمع الذي ذكره ابن حجر في «فتح الباري» هو الذي جرى عليه أكثر المتأخّرين: أنّ الآيات صنفان. صنفٌ عظيمٌ يقع مع بقاء نظام الدنيا على ما هو عليه: خروجُ الدجّال، ونزولُ عيسى، وخروجُ يأجوج ومأجوج. وصنفٌ يخرق نظام الكون نفسه: أن تعود الشمس من مغربها، وأن تُخرج الأرض دابّةً تكلّم الناس. وحديثُ عبد الله بن عمرو إنما يُسمّي أوّل **الصنف الثاني**.\n\nفآياتُ الدنيا المعتادة قبل، والشمسُ والدابّة تفتتحان الطور الأخير. وقد وُسم هذا في هذه الصفحة بأنه قولُ عالم، لأنه كذلك: يجمع بين النصوص جمعًا حسنًا، وليس هو نصًّا.",
-        ref: "Ibn Hajar al-Asqalani, Fath al-Bari — a scholar's reading, not revelation",
+        h: "Then why does the hadith call the sun “the first”?",
+        hAr: "فلماذا سمّى الحديث الشمس «أوّل» العلامات؟",
+        en: "Ibn Hajar wrote the famous explanation of Sahih al-Bukhari, and there he gave an answer. He said that the big signs are of two kinds.\n\nIn the first kind, life on the earth changes. It begins with the Dajjal and ends when Isa عليه السلام dies. In the second kind, the sky itself changes. It begins when the sun rises from the west, and it ends with the Hour. So the sun is the first of the second kind.\n\nThis is how a scholar understood it. It is not a verse or a hadith.",
+        ar: "كتب ابن حجر الشرح المشهور لصحيح البخاري، وأجاب فيه عن هذا السؤال. قال إنّ العلامات الكبرى نوعان.\n\nفي النوع الأوّل تتغيّر الحياة على الأرض. يبدأ بالدجّال، وينتهي بموت عيسى عليه السلام. وفي النوع الثاني تتغيّر السماء نفسها. يبدأ بطلوع الشمس من مغربها، وينتهي بقيام الساعة. فالشمس هي أوّل النوع الثاني.\n\nوهذا فهم عالِم، وليس آيةً ولا حديثًا.",
+        ref: "Ibn Hajar al-Asqalani, Fath al-Bari", refAr: "ابن حجر العسقلاني، «فتح الباري»",
         strength: "tafsir"
       },
       {
-        h: "And a SECOND “first” — the first portent, in another hadith",
-        hAr: "و«أوّلٌ» ثانٍ — أوّلُ الأشراط في حديثٍ آخر",
-        en: "One more hadith names a “first”, and it is easy to set against the one above: the hadith of Abdullah ibn Salam, the scholar of the Jews of Madinah who put three questions to the Prophet ﷺ that he said only a prophet could answer.\n\nHis first question was: what is the first portent of the Hour? The Prophet ﷺ answered: a fire that will gather the people from the east to the west.\n\nNow the honest part. Compare that with the list of ten, where a fire coming out of Yemen driving people to their place of gathering is named as the LAST of them. The scholars discussed this, and the readings are: that they are the same fire, described as first of one series and last of another; or that “first portent” here means the first of the great signs in one respect while the Yemen fire is the last of them in another.\n\nWhat is certain is the text of both narrations. What is not settled is how exactly they line up, and this page does not pretend it is settled.",
-        ar: "وفي حديثٍ آخر «أوّلٌ» ثانٍ، يسهل أن يُعارَض به ما سبق: حديثُ عبد الله بن سلام — عالمِ يهود المدينة — حين سأل النبيَّ ﷺ ثلاثَ مسائل قال إنه لا يعلمهنّ إلا نبيّ.\n\nفكان سؤاله الأوّل: ما أوّل أشراط الساعة؟ فأجابه النبيُّ ﷺ: **نارٌ تحشر الناس من المشرق إلى المغرب**.\n\nوهذا موضع الإنصاف: قابِل ذلك بحديث العشر، وفيه أنّ نارًا تخرج من اليمن تطرد الناس إلى محشرهم هي **آخرها**. وقد تكلّم أهل العلم في ذلك، والأقوال: أنهما نارٌ واحدة وُصفت بأنها أوّل باعتبارٍ وآخر باعتبار؛ أو أنّ «أوّل الأشراط» هنا بمعنًى، ونار اليمن آخر الكبرى بمعنًى آخر.\n\nفالثابت نصُّ الحديثين، وأمّا وجه انتظامهما على التعيين فليس بمحسوم، ولا تدّعي هذه الصفحة حسمه.",
-        ref: "Sahih al-Bukhari 3329 (the first portent) · Sahih Muslim, Book of Tribulations (the fire from Yemen, the last)",
-        refAr: "صحيح البخاري ٣٣٢٩ (أوّل الأشراط) · صحيح مسلم، كتاب الفتن (نار اليمن، آخرها)",
+        h: "Another hadith also says “the first”: a fire",
+        hAr: "وحديثٌ آخر يقول أيضًا «أوّل»: نارٌ",
+        en: "Abdullah ibn Salam was a scholar of the Jews of Madinah. Before he became a Muslim, he asked the Prophet ﷺ three questions, and he said that only a prophet knows the answers. One of them was: “What is the first sign of the Hour?” He ﷺ said: “A fire that gathers the people from the east to the west.”\n\nBut in the hadith of the ten, the fire is the last. How can both be true? Ibn Hajar said: it is the last of the ten signs, and it is the first of the things after which nothing of this world is left. Other scholars gave other answers.\n\nBoth hadith are sahih. How exactly they fit together, nobody can say for sure.",
+        ar: "كان عبد الله بن سلام من علماء اليهود في المدينة. وقبل أن يُسلم سأل النبيّ ﷺ ثلاثة أسئلة، وقال إنّه لا يعرف جوابها إلّا نبيّ. وكان منها: «ما أوّل علامات الساعة؟». فقال ﷺ إنّها نارٌ تجمع الناس من المشرق إلى المغرب.\n\nلكنّ النار في حديث العشر هي الأخيرة. فكيف يصحّ الاثنان؟ قال ابن حجر: هي آخر العلامات العشر، وهي أوّل ما يكون بعده لا يبقى شيءٌ من أمور الدنيا. ولعلماء آخرين أجوبةٌ أخرى.\n\nوالحديثان صحيحان. أمّا كيف يجتمعان بالضبط فلا يستطيع أحدٌ أن يجزم.",
+        ref: "Sahih al-Bukhari 3329; Sahih Muslim 2901; Ibn Hajar, Fath al-Bari",
+        refAr: "صحيح البخاري ٣٣٢٩؛ وصحيح مسلم ٢٩٠١؛ وابن حجر، «فتح الباري»",
         strength: "hadith"
       },
       {
-        h: "The chain in the middle IS established — Dajjal, then Isa, then Gog and Magog",
-        hAr: "والسلسلةُ الوسطى ثابتة: الدجّال، ثم عيسى، ثم يأجوج ومأجوج",
-        en: "Three of the ten are not loose items that could fall anywhere. They are one connected sequence, and they are narrated that way inside a single long hadith in Sahih Muslim — the hadith of an-Nawwas ibn Sam'an.\n\nThe Dajjal appears. Isa son of Maryam descends and it is he who kills him. And while Isa is still on the earth, Gog and Magog are released, and it is his supplication that ends them.\n\nSo you can say with confidence: the Dajjal comes before the descent of Isa, and the descent of Isa comes before Gog and Magog. That is not a guess about ordering — it is the order the events are narrated in, because each one causes the next.",
-        ar: "ثلاثٌ من العشر ليست بنودًا مفكّكةً يجوز وقوعها حيث اتّفق، وإنما هي سلسلةٌ واحدةٌ متّصلة، وقد سِيقت كذلك في حديثٍ واحدٍ طويلٍ في صحيح مسلم: حديثِ النوّاس بن سمعان.\n\nيخرج الدجّال. فينزل عيسى ابن مريم عليه السلام وهو الذي يقتله. وبينما عيسى في الأرض يُفتح عن يأجوج ومأجوج، وبدعائه يُهلكهم الله.\n\nفيصحّ أن يُقال بثقة: الدجّالُ قبل نزول عيسى، ونزولُ عيسى قبل يأجوج ومأجوج. وليس هذا حدسًا في الترتيب، وإنما هو الترتيب الذي سِيقت به الحوادث، لأنّ كلَّ واحدةٍ سببٌ لما بعدها.",
-        ref: "Sahih Muslim, Book of Tribulations — an-Nawwas ibn Sam'an",
+        h: "Certain: the Dajjal, then Isa, then Gog and Magog",
+        hAr: "مؤكّد: الدجّال، ثمّ عيسى، ثمّ يأجوج ومأجوج",
+        en: "One long hadith tells their story from beginning to end. The Dajjal comes out. Isa عليه السلام comes down and kills him. And while Isa is still on the earth, Gog and Magog come out, and Allah ends them after his du'a.\n\nSo you can say it with confidence: first the Dajjal, then Isa, then Gog and Magog.",
+        ar: "حكى حديثٌ طويلٌ واحدٌ قصّتهم من أوّلها إلى آخرها. يخرج الدجّال. فينزل عيسى عليه السلام فيقتله. ثمّ يخرج يأجوج ومأجوج وعيسى ما زال في الأرض، فيدعو الله، فيُنهيهم الله.\n\nفتستطيع أن تقولها وأنت واثق: الدجّال أوّلًا، ثمّ عيسى، ثمّ يأجوج ومأجوج.",
+        ref: "Sahih Muslim 2937 — an-Nawwas ibn Sam'an", refAr: "صحيح مسلم ٢٩٣٧ — عن النوّاس بن سمعان",
         strength: "hadith"
       },
       {
-        h: "And here is the proof the list itself is not an order",
-        hAr: "وهذا هو الدليل على أنّ السرد نفسه ليس ترتيبًا",
-        en: "This is worth seeing, because it settles the question from the text rather than from an opinion.\n\nThe same hadith, from the same companion — Hudhayfah ibn Usayd — is narrated twice in Sahih Muslim, one narration after the other. And the two list the ten in DIFFERENT orders. One begins with the Smoke, the Dajjal and the Beast. The other begins with the three landslides and puts the Smoke fourth.\n\nThe two narrations also differ on the tenth item: one narrator gave it as the descent of Isa, and another as a wind that casts the people into the sea.\n\nIf the listing were a timetable, the same companion could not have narrated it in two sequences. It is a list of what will happen, not a schedule of when — which is exactly why nobody should be given a confident running order for all ten.",
-        ar: "وهذا ممّا ينبغي أن يُرى، لأنه يحسم المسألة من النصّ لا من الرأي.\n\nفالحديثُ نفسه، عن الصحابيّ نفسه — حذيفة بن أسيد — مرويٌّ مرّتين في صحيح مسلم، إحداهما تلو الأخرى. والروايتان تسردان العشر بترتيبين **مختلفين**: إحداهما تبدأ بالدخان والدجّال والدابّة، والأخرى تبدأ بالخسوف الثلاثة وتجعل الدخان رابعًا.\n\nواختلفت الروايتان أيضًا في العاشرة: فجعلها أحد الرواة نزولَ عيسى، وجعلها الآخر ريحًا تُلقي الناس في البحر.\n\nفلو كان السردُ جدولَ مواعيد لما رواه الصحابيُّ الواحد على وجهين. فهي قائمةُ **ما سيقع** لا جدولُ **متى يقع** — ولهذا بعينه لا ينبغي أن يُعطى أحدٌ ترتيبًا واثقًا للعشر جميعًا.",
-        ref: "Sahih Muslim, Book of Tribulations — the two narrations of Hudhayfah ibn Usayd, one after the other",
+        h: "The list of the ten is not in order. Here is the proof",
+        hAr: "قائمة العشر ليست مرتّبة، وهذا هو الدليل",
+        en: "Hudhayfah ibn Usayd told this hadith, and Sahih Muslim gives it in two forms. In the first, the list begins with the smoke, the Dajjal and the Beast. In the second, it begins with the three landslides, and the smoke is number four.\n\nEven one of the signs is different: in the second form, one narrator said that the tenth is Isa عليه السلام coming down, and another said that it is a wind that throws people into the sea.\n\nSo the list tells us what will happen. It does not tell us when.",
+        ar: "روى حذيفة بن أسيد هذا الحديث، وذكره صحيح مسلم بصورتين. في الأولى تبدأ القائمة بالدخان والدجّال والدابّة. وفي الثانية تبدأ بالخسوف الثلاثة، والدخان رقم أربعة.\n\nبل اختلفت علامةٌ منها أيضًا: ففي الصورة الثانية قال أحد الرواة إنّ العاشرة نزول عيسى عليه السلام، وقال الآخر إنّها ريحٌ تُلقي الناس في البحر.\n\nفالقائمة تخبرنا بما سيحدث. ولا تخبرنا متى.",
+        ref: "Sahih Muslim 2901, both forms", refAr: "صحيح مسلم ٢٩٠١، بالصورتين",
         strength: "hadith"
       },
       {
-        h: "AND WHY THEY ARE NUMBERED 1 TO 8 ON THIS PAGE",
-        hAr: "ولِمَ رُقّمت في هذه الصفحة من ١ إلى ٨",
-        en: "This needs saying plainly, because a numbered list looks like a claim and this one is not.\n\n**The numbers on the cards are a reading order, not a timetable.** They are there so a reader can refer to one (\"number four, the sun\") and find it again. They are NOT the sequence in which the events occur, and nobody on earth has that sequence.\n\n**What IS fixed by text:** the fire from Yemen is last, because the hadith says “and the last of that is a fire.” And the sun rising from its west is named as a first in its own narration — which the block above explains carefully, because of which first it means.\n\n**What is strongly indicated but not stated:** the Dajjal, Isa and Ya’juj run together as one connected episode, in that order, because the narrations put them in one another’s stories — Isa descends while the Dajjal is on the earth and kills him, and Ya’juj come out while Isa is still there. That is a linkage the texts make, not an order this page invented.\n\n**What nobody knows:** where the smoke, the beast and the three landslides fall against those. They are named in the same hadith with no order given, and every confident running order you have seen was somebody’s arrangement.\n\n**And one more thing that is not a detail.** The Trumpet is not on this list, because it is not one of the ten. The ten are signs BEFORE the Hour; the Trumpet is the Hour. So the list stops at the fire, and the Trumpet opens Part 3 of this page — the Day itself.",
-        ar: "ويحسن التصريح بهذا، فإنّ القائمة المرقَّمة تبدو دعوى، وليست هذه كذلك.\n\n**فالأرقامُ على البطاقات ترتيبُ قراءةٍ لا جدولُ وقوع.** وُضعت ليُحيل القارئ إلى واحدةٍ منها («الرابعة: الشمس») فيجدها. وليست هي ترتيب وقوع الأحداث، ولا يملك ذلك الترتيبَ أحدٌ على وجه الأرض.\n\n**والثابتُ بالنصّ:** أنّ نار اليمن آخرها، لقوله: «وآخرُ ذلك نارٌ». وأنّ طلوع الشمس من مغربها سُمّي أوّلًا في روايته — وقد حرّر البابُ الذي قبله أيَّ أوّلٍ يُراد.\n\n**والذي تدلّ عليه القرائنُ ولم يُنصّ عليه:** أنّ الدجّال وعيسى ويأجوج متتابعةٌ في نسقٍ واحدٍ على هذا الترتيب، لأنّ الأخبار تُدخل بعضها في قصّة بعض — فينزل عيسى والدجّالُ في الأرض فيقتله، ويخرج يأجوج وعيسى بعدُ حاضر. وهذا ربطٌ صنعته النصوص لا رتّبته هذه الصفحة.\n\n**والذي لا يعلمه أحد:** أين يقع الدخانُ والدابّةُ والخسوفاتُ الثلاث من ذلك. فقد سُمّيت في الحديث نفسِه بلا ترتيب، وكلُّ ترتيبٍ واثقٍ رأيتَه فهو ترتيبُ رجل.\n\n**وأمرٌ أخيرٌ ليس تفصيلًا:** أنّ الصورَ ليس في هذه القائمة، لأنه ليس من العشر. فالعشرُ علاماتٌ **قبل** الساعة، والصورُ هو الساعة. ولذلك تقف القائمةُ عند النار، ويبدأ بالصور الجزءُ الثالث من هذه الصفحة — اليومُ نفسُه.",
-        ref: "Sahih Muslim, Book of Tribulations — Hudhayfah ibn Usayd, the hadith of the ten; Sahih Muslim, Book of Faith — the sun and the beast",
-        refAr: "صحيح مسلم، كتاب الفتن — عن حذيفة بن أسيد، حديثُ العشر؛ وصحيح مسلم، كتاب الإيمان — في الشمس والدابّة",
+        h: "Then why do the cards here have numbers from 1 to 8?",
+        hAr: "فلماذا تحمل البطاقات هنا أرقامًا من ١ إلى ٨؟",
+        en: "The numbers only help you to find a card. They are not the order in which things happen. And there are eight cards for ten signs, because the three landslides share one card.\n\nThe Trumpet has no card here, because it is not one of the ten. The signs come before the Hour, and the Trumpet is the Hour itself. You will find it in part 3 of this page.",
+        ar: "الأرقام تساعدك فقط على أن تجد البطاقة. وليست هي الترتيب الذي تحدث به الأشياء. وهي ثماني بطاقاتٍ لعشر علامات، لأنّ الخسوف الثلاثة في بطاقةٍ واحدة.\n\nوليس للنفخ في الصور بطاقةٌ هنا، لأنّه ليس من العشر. فالعلامات قبل الساعة، والصور هو الساعة نفسها. وستجده في القسم الثالث من هذه الصفحة.",
+        ref: "Sahih Muslim 2901 — Hudhayfah ibn Usayd",
+        refAr: "صحيح مسلم ٢٩٠١ — عن حذيفة بن أسيد",
         strength: "hadith"
       },
       {
-        h: "One more thing that is fixed: after the sun rises from the west, the door shuts",
-        hAr: "وأمرٌ آخر ثابت: إذا طلعت الشمسُ من مغربها أُغلق الباب",
-        en: "This is not about sequence but it belongs here, because it is the reason the order matters at all.\n\nHe ﷺ said: three things, when they appear, a soul's faith will not benefit it if it had not believed before, or earned good in its faith — the rising of the sun from its west, the Dajjal, and the Beast of the earth.\n\nSo these signs are not a countdown to be watched. They mark the point where the offer closes. Everything the rest of this page describes is aimed at what a person does BEFORE that, which is the only part still in anyone's hands.",
-        ar: "وليس هذا في الترتيب، ولكنه موضعه، لأنه سببُ أهمّيّة الترتيب أصلًا.\n\nقال ﷺ: **ثَلَاثٌ إِذَا خَرَجْنَ ﴿لَا يَنفَعُ نَفۡسًا إِيمَٰنُهَا لَمۡ تَكُنۡ ءَامَنَتۡ مِن قَبۡلُ أَوۡ كَسَبَتۡ فِيٓ إِيمَٰنِهَا خَيۡرٗاۗ﴾: طُلُوعُ الشَّمْسِ مِنْ مَغْرِبِهَا، وَالدَّجَّالُ، وَدَابَّةُ الْأَرْضِ**.\n\nفليست هذه الآياتُ عدًّا تنازليًّا يُرقَب، وإنما هي حدُّ انغلاق باب القبول. وكلُّ ما تصفه بقيّةُ هذه الصفحة موجَّهٌ إلى ما يصنعه المرء **قبل ذلك**، وهو وحده الذي ما زال بيد أحد.",
+        h: "Why does the order matter at all? Because a door closes",
+        hAr: "ولماذا يهمّنا الترتيب أصلًا؟ لأنّ بابًا سيُغلق",
+        en: "The Prophet ﷺ named three things. When they have come out, faith will not help a soul that did not believe before: the sun rising from the west, the Dajjal, and the Beast of the earth.\n\nSo the signs are not a guessing game. They show us where the door closes. What you do before that is the part that is still in your hands.",
+        ar: "ذكر النبيّ ﷺ ثلاثة أشياء، إذا خرجت لم ينفع الإيمان من لم يؤمن قبل ذلك: طلوع الشمس من مغربها، والدجّال، ودابّة الأرض.\n\nفالعلامات ليست لعبة تخمين. إنّها ترينا أين يُغلق الباب. وما تفعله قبل ذلك هو الجزء الذي ما زال في يدك.",
         quote: "ثَلَاثٌ إِذَا خَرَجْنَ ﴿لَا يَنفَعُ نَفۡسًا إِيمَٰنُهَا لَمۡ تَكُنۡ ءَامَنَتۡ مِن قَبۡلُ﴾: طُلُوعُ الشَّمْسِ مِنْ مَغْرِبِهَا، وَالدَّجَّالُ، وَدَابَّةُ الْأَرْضِ",
-        ref: "Sahih Muslim, Book of Faith — Abu Hurairah",
+        ref: "Sahih Muslim 158 — Abu Hurairah", refAr: "صحيح مسلم ١٥٨ — عن أبي هريرة",
         strength: "hadith"
       }
     ],
-    notEstablished: "Where the Smoke falls, and where the three landslides fall, is not established by any text. Neither is a full running order for all ten. Anyone who hands you a numbered timetable from one to ten — or matches the signs to current events and tells you which one we are on — has gone past the evidence. The two narrations of the same hadith listing them differently is the clearest proof that no such timetable was given.",
-    notEstablishedAr: "أمّا موضعُ الدخان، وموضعُ الخسوف الثلاثة، فلم يثبت فيه نصّ. وكذلك الترتيبُ الكامل للعشر جميعًا. فمن ناولك جدولًا مرقّمًا من واحدٍ إلى عشرة، أو نزّل الآيات على حوادث الزمان وأخبرك أين نحن منها، فقد تجاوز الدليل. وأصرحُ ما يدلّ على أنه لم يُعطَ جدولٌ أنّ روايتَي الحديث الواحد سردتاها على وجهين.",
-    plain: "In plain words, here is the whole answer — and read the middle part carefully, because this is where people get it backwards.\n\nWHAT WE KNOW, IN ORDER:\n\n1. The Dajjal comes.\n2. Isa عليه السلام descends and kills him.\n3. Gog and Magog are released while Isa is still on the earth, and his supplication ends them.\n4. Then, later, the sun rises from its west and the Beast comes out — these two together open the final phase, and it does not matter which of the two is first, because the other follows immediately.\n5. The fire that drives people to the gathering is THE LAST. The hadith says so outright.\n\nHOW WE KNOW ISA COMES BEFORE THE SUN RISES, and this is the part that settles it: when the sun rises from the west, repentance and faith are no longer accepted. But when Isa descends, people DO believe — the Quran says the People of the Scripture will all believe in him, and he rules by this religion. Belief is still working in his time. So he cannot possibly come after the door has shut. The two texts only fit one way round.\n\nWHAT WE DO NOT KNOW: where the Smoke goes, where the three landslides go, and the exact order of all ten together. The same companion narrated the list in two different orders, which is how you can tell it was never a timetable.\n\nAND WHY IT MATTERS AT ALL: once the sun rises from the west, it is too late for anyone who had not believed. This is not a subject to track. It is a deadline.",
-    plainAr: "بكلامٍ بسيط، هذا هو الجواب كلُّه — وانظر الوسط، فهنا يقع الناس في العكس.\n\n**ما نعلمه مرتّبًا:**\n\n١. يخرج الدجّال.\n٢. ينزل عيسى عليه السلام فيقتله.\n٣. يُفتح عن يأجوج ومأجوج وعيسى في الأرض، فيُهلكهم الله بدعائه.\n٤. ثم بعد ذلك تطلع الشمس من مغربها وتخرج الدابّة، وهما يفتتحان الطور الأخير معًا، ولا يُهمّ أيُّهما أوّل لأنّ الأخرى على إثرها.\n٥. والنارُ التي تطرد الناس إلى محشرهم هي **الآخِرة**، نصَّ الحديث على ذلك.\n\n**وكيف نعلم أنّ عيسى قبل طلوع الشمس؟** وهذا هو الفاصل: إذا طلعت الشمس من مغربها لم تُقبل توبةٌ ولا إيمان. وأمّا حين ينزل عيسى **فالناس يؤمنون**؛ قال الله إنّ أهل الكتاب لا يبقى منهم أحدٌ إلا آمن به، وهو يحكم بهذا الدين. فالإيمانُ في زمانه عاملٌ مقبول. فلا يمكن أن يكون نزولُه بعد انغلاق الباب. والنصّان لا يجتمعان إلا على وجهٍ واحد.\n\n**وما لا نعلمه**: أين يقع الدخان، وأين تقع الخسوف الثلاثة، وترتيبُ العشر جميعًا. وقد روى الصحابيُّ الواحد القائمةَ على وجهين مختلفين، وبهذا تعرف أنها لم تكن جدولَ مواعيد أبدًا.\n\n**ولماذا يهمّ هذا كلُّه؟** لأنّ الشمس إذا طلعت من مغربها فقد فات الأمرُ على من لم يكن آمن. فليس هذا بابًا يُرقَب، وإنما هو **أجَل**."
+    notEstablished: "A full list of the ten signs, numbered from the first to the last. And whoever looks at the news and tells you: “Now we are at this sign.” No text gives us that.",
+    notEstablishedAr: "قائمةٌ كاملةٌ للعلامات العشر، مرقّمةٌ من الأولى إلى الأخيرة. ومن ينظر إلى الأخبار ويقول لك: «نحن الآن عند هذه العلامة». ليس عندنا نصٌّ يعطينا ذلك.",
+    plain: "What do we know?\n\n1. The Dajjal comes out.\n\n2. Isa عليه السلام comes down and kills him.\n\n3. Gog and Magog come out while Isa is still here, and Allah ends them.\n\n4. After that, as scholars understood it, the sun rises from the west and the Beast comes out, close to each other.\n\n5. The fire from Yemen is the last of the ten.\n\nWhat do we not know? Where the smoke and the three landslides fit between these.\n\n**What it means for you:** do not count signs. When the sun rises from the west, it is too late for the one who did not believe. Today it is not too late.",
+    plainAr: "ماذا نعرف؟\n\n١. يخرج الدجّال.\n\n٢. ينزل عيسى عليه السلام فيقتله.\n\n٣. يخرج يأجوج ومأجوج وعيسى ما زال في الأرض، فيُنهيهم الله.\n\n٤. بعد ذلك، كما فهم العلماء، تطلع الشمس من مغربها وتخرج الدابّة، قريبتين بعضهما من بعض.\n\n٥. نار اليمن آخر العشر.\n\nوماذا لا نعرف؟ أين يأتي الدخان والخسوف الثلاثة بين هذه.\n\n**ماذا يعني هذا لك؟** لا تشغل نفسك بعدّ العلامات. فحين تطلع الشمس من مغربها يفوت الوقت على من لم يؤمن. واليوم لم يفت الوقت."
   },
 
-  notice: "Everything below is what the Quran and the two Sahihs actually say. Where something famous is not established, the entry says so. Nothing here is a prediction, and no date is given, because no date was given.",
-  noticeAr: "كلُّ ما يأتي ممّا نطق به القرآن والصحيحان. وحيث كان المشهور غير ثابتٍ نُصّ على ذلك. وليس فيه تنبّؤ، ولا تحديد وقت، لأنه لم يُحدَّد."
+  notice: "Everything here comes from the Quran and the hadith, and the source is written under each part. Where something famous is not proven, we say so. We do not guess the future, and we give no date, because none was given to us.",
+  noticeAr: "كلّ ما هنا من القرآن والحديث، والمصدر مكتوبٌ تحت كلّ جزء. وإذا كان الشيء مشهورًا وهو غير ثابتٍ قلنا ذلك. ونحن لا نخمّن المستقبل، ولا نعطي تاريخًا، لأنّنا لم نُعطَ تاريخًا."
 };
 
 const MAJOR_SIGNS = [
   {
     id: "sg-dajjal",
-    plain: "In plain words: a man will come claiming to be God, and he will be able to do things that look impossible. The Prophet ﷺ warned about him more than about anything else.\n\nThe simplest thing to hold on to: he is blind in one eye. The Prophet ﷺ said Allah is not one-eyed — meaning the man's own defect is the proof he is lying. Whatever he shows you, that stays true.",
-    plainAr: "بكلامٍ بسيط: سيخرج رجلٌ يدّعي أنه ربّ، ويستطيع أن يفعل أشياء تبدو مستحيلة. وقد حذّر منه النبيّ ﷺ أكثر من تحذيره من أيّ شيءٍ آخر.\n\nوأبسط ما تُمسك به: أنه أعورُ العين. قال النبيّ ﷺ: إنّ الله ليس بأعور — أي أنّ عيبه هو نفسه الدليل على كذبه. ومهما أراك، يبقى هذا صحيحًا.",
     order: 1,
     name: "The Dajjal",
-    nameAr: "المسيح الدجّال",
-    lead: "The greatest trial ever put before human beings — and the Prophet ﷺ warned of him more than of anything else.",
-    leadAr: "أعظم فتنةٍ عُرضت على بني آدم، وقد حذّر منه النبيُّ ﷺ أكثر من تحذيره من غيره.",
+    nameAr: "الدجّال",
+    plain: "A man will come and say that he is God. He will do things that look impossible: he tells the sky to rain, and it rains. He is the biggest trial that people will see until the Hour.\n\nOne thing will always show you that he lies: he is blind in one eye, and your Lord is not. Whatever he shows you, remember this.",
+    plainAr: "سيأتي رجلٌ يقول إنّه الربّ. وسيفعل أشياء تبدو مستحيلة: يأمر السماء أن تمطر فتمطر. وهو أكبر فتنةٍ يراها الناس إلى يوم القيامة.\n\nوشيءٌ واحدٌ سيكشف لك كذبه دائمًا: إنّه أعور، لا يرى بإحدى عينيه، وربّك ليس بأعور. فمهما أراك، تذكّر هذا.",
+    lead: "The word “dajjal” means a great liar. Every prophet warned his people about him.",
+    leadAr: "كلمة «دجّال» معناها الكذّاب الكبير. وكلّ نبيٍّ حذّر قومه منه.",
     points: [
-      { en: "He is blind in the right eye, and his eye is like a bulging grape. The Prophet ﷺ said plainly: Allah is not one-eyed — meaning the defect itself is the proof against his claim.",
-        ar: "أعورُ العين اليمنى، عينه كأنها عِنبةٌ طافية. وقال النبيُّ ﷺ صريحًا: إنّ الله ليس بأعور — فالعيبُ نفسه هو الحجّة على بطلان دعواه.",
-        ref: "Sahih al-Bukhari 3439" },
-      { en: "Between his eyes is written kafir — disbeliever — and the narrations say every believer reads it, lettered or not.",
-        ar: "مكتوبٌ بين عينيه «كافر»، وفي الروايات أنّ كلّ مؤمنٍ يقرؤها، كاتبًا كان أو غير كاتب.",
-        ref: "Sahih Muslim, Book of Fitan" },
-      { en: "He is named in the list of ten in Sahih Muslim, and he is the sign the Prophet ﷺ taught his ummah to seek refuge from in every prayer.",
-        ar: "وهو معدودٌ في العشر في صحيح مسلم، وهو الذي علّم النبيُّ ﷺ أمّته أن تستعيذ منه في كلّ صلاة.",
-        ref: "Sahih Muslim, Book of Fitan" },
-      { en: "HOW LONG he stays is given, and the strangest detail in it is about time itself: forty days — one like a year, one like a month, one like a week, and the rest like ordinary days. The companions asked the practical question immediately: the day that is like a year, is one prayer enough for it? He said no — estimate its measure.",
-        ar: "ومُدّتُه مذكورة، وأعجبُ ما فيها في الزمن نفسه: أربعون يومًا — يومٌ كسنة، ويومٌ كشهر، ويومٌ كجمعة، وسائرُ أيّامه كأيّامكم. وسأل الصحابةُ السؤال العمليّ من فورهم: ذلك اليومُ الذي كسنة، أتكفينا فيه صلاةُ يوم؟ قال: لا، **اقدُروا له قدره**.",
-        ref: "Sahih Muslim, Book of Tribulations — the long hadith of an-Nawwas ibn Sam'an" },
-      { en: "The protection given is not a weapon. It is ten verses from the beginning of Surah Al-Kahf, memorised — and the narration says whoever memorises them is protected from him. A sign warned about more than any other, and the defence handed out is a page of the Quran.",
-        ar: "والعصمةُ المذكورة ليست سلاحًا، وإنما عشرُ آياتٍ من أوّل سورة الكهف تُحفظ — وفي الرواية: من حفظها عُصم منه. علامةٌ حُذّر منها أكثرَ من كلّ شيء، والدفعُ المعطى صفحةٌ من القرآن.",
-        ref: "Sahih Muslim, Book of the Travellers' Prayer" },
-      { en: "He is not the last thing that happens, and this is worth holding on to. He is on the earth when Isa عليه السلام descends, and Isa kills him — so the story of the greatest trial ever put before people already has its ending written before it begins.",
-        ar: "وليس هو آخرَ ما يقع، وهذا ممّا يُمسَك به. فهو في الأرض حين ينزل عيسى عليه السلام، فيقتله عيسى — فقصّةُ أعظم فتنةٍ عُرضت على الناس مكتوبةٌ خاتمتُها قبل أن تبتدئ.",
-        ref: "Sahih Muslim, Book of Tribulations — the long hadith of an-Nawwas ibn Sam'an" }
+      { en: "**How do you know him?** He is blind in one eye, and it looks like a grape that stands out. Between his eyes is written “kafir”, which means “disbeliever”. Every believer can read it, even one who cannot read or write.",
+        ar: "**كيف تعرفه؟** هو أعور، وعينه كحبّة عنبٍ بارزة. ومكتوبٌ بين عينيه: «كافر». يقرؤها كلّ مؤمن، حتّى الذي لا يعرف القراءة والكتابة.",
+        ref: "Sahih al-Bukhari 3439 and 7131; Sahih Muslim 2934", refAr: "صحيح البخاري ٣٤٣٩ و٧١٣١؛ وصحيح مسلم ٢٩٣٤" },
+      { en: "**How long does he stay?** Forty days. One day is as long as a year, one as long as a month, one as long as a week, and the other days are like ours. The Companions asked: “On the day that is like a year, is the prayer of one day enough for us?” The Prophet ﷺ said: “No. Work out the times.” So even on that day, the prayer does not stop.",
+        ar: "**كم يبقى؟** أربعين يومًا. يومٌ طوله سنة، ويومٌ طوله شهر، ويومٌ طوله أسبوع، وباقي الأيّام مثل أيّامنا. فسأل الصحابة: «في اليوم الذي كسنة، هل تكفينا صلاة يومٍ واحد؟». فقال النبيّ ﷺ: «لَا، اقْدُرُوا لَهُ قَدْرَهُ»، أي احسبوا أوقات الصلاة. فحتّى في ذلك اليوم لا تتوقّف الصلاة.",
+        ref: "Sahih Muslim 2937 — an-Nawwas ibn Sam'an", refAr: "صحيح مسلم ٢٩٣٧ — عن النوّاس بن سمعان" },
+      { en: "**What protects you?** Learn the first ten verses of Surah Al-Kahf by heart. And at the end of every prayer, before the salam, ask Allah to protect you from the trial of the Dajjal. The Prophet ﷺ told us to do both.",
+        ar: "**ما الذي يحميك منه؟** احفظ أوّل عشر آياتٍ من سورة الكهف. وفي آخر كلّ صلاة، قبل السلام، اطلب من الله أن يحميك من فتنة الدجّال: «وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ». والأمران علّمنا إيّاهما النبيّ ﷺ.",
+        ref: "Sahih Muslim 809 and 588", refAr: "صحيح مسلم ٨٠٩ و٥٨٨" },
+      { en: "**Where can he not go?** He will walk over every land except Makkah and Madinah. Angels stand on every road to them.",
+        ar: "**أين لا يستطيع أن يدخل؟** سيمشي في كلّ بلد، إلّا مكّة والمدينة. فعلى كلّ طريقٍ إليهما ملائكةٌ تحرسه.",
+        ref: "Sahih al-Bukhari 1881; Sahih Muslim 2943", refAr: "صحيح البخاري ١٨٨١؛ وصحيح مسلم ٢٩٤٣" },
+      { en: "**How does it end?** Isa عليه السلام comes down and kills him. So we know the end of this story before it begins.",
+        ar: "**كيف ينتهي أمره؟** ينزل عيسى عليه السلام فيقتله. فنحن نعرف نهاية هذه القصّة قبل أن تبدأ.",
+        ref: "Sahih Muslim 2937 — an-Nawwas ibn Sam'an", refAr: "صحيح مسلم ٢٩٣٧ — عن النوّاس بن سمعان" }
     ],
-    notEstablished: "An enormous amount is said about him that is not in the two Sahihs — where exactly he is now, what year he appears, which modern figure or system he is. The site's five linked Dajjal stories keep to what is established. Matching him to a living person or a current government is not knowledge; it has been done in every century and has been wrong in every century.",
-    notEstablishedAr: "ويُقال فيه كثيرٌ ليس في الصحيحين: أين هو الآن على التعيين، وفي أيّ سنةٍ يخرج، ومن يكون من المعاصرين أو الأنظمة. وقصص الدجّال الخمس المتسلسلة في هذا الموقع تلتزم الثابت. وتنزيلُه على شخصٍ حيٍّ أو دولةٍ قائمة ليس علمًا، وقد صُنع في كلّ قرنٍ فأخطأ أهلُه في كلّ قرن.",
+    notEstablished: "The year in which he comes, and which living man, company or country he is. People made such guesses in every century, and every time they were wrong.",
+    notEstablishedAr: "السنة التي يخرج فيها، وأنّه فلانٌ الحيّ أو شركةٌ أو دولةٌ بعينها. خمّن الناس مثل هذا في كلّ قرن، وأخطؤوا في كلّ مرّة.",
     strength: "hadith"
   },
   {
     id: "sg-isa",
     order: 2,
-    name: "The descent of Isa, son of Maryam",
+    name: "Isa, son of Maryam, comes down",
     nameAr: "نزول عيسى ابن مريم",
-    plain: "In plain words: Isa عليه السلام comes back. Not as a new prophet with a new law — he comes following this one, and the two Sahihs say he breaks the cross, kills the swine and puts an end to war.\n\nHe is the one who kills the Dajjal. And he prays behind the imam of the Muslims — which is the detail that settles what his return actually means.",
-    plainAr: "بكلامٍ بسيط: ينزل عيسى عليه السلام. لا نبيًّا بشريعةٍ جديدة، وإنما متّبعًا لهذه الشريعة، وفي الصحيحين أنه يكسر الصليب ويقتل الخنزير ويضع الحرب.\n\nوهو الذي يقتل الدجّال. ويصلّي خلف إمام المسلمين — وهذه هي اللفتة التي تحسم معنى نزوله.",
-    lead: "He descends as a just ruler — and he comes as a follower of this religion, not with a new one.",
-    leadAr: "ينزل حَكَمًا عدلًا، ويأتي متّبعًا لهذا الدين لا بدينٍ جديد.",
+    plain: "Isa عليه السلام was not killed and did not die on a cross. Allah raised him up to Himself. Near the end he comes back to the earth, as a just ruler. He does not bring a new religion. He follows this one.\n\nHe is the one who kills the Dajjal.",
+    plainAr: "عيسى عليه السلام لم يُقتل ولم يمت على صليب. رفعه الله إليه. وقرب النهاية ينزل إلى الأرض حاكمًا عادلًا. ولا يأتي بدينٍ جديد، بل يتبع هذا الدين.\n\nوهو الذي يقتل الدجّال.",
+    lead: "He is a great prophet, and he will live again among people as a follower of Islam.",
+    leadAr: "هو نبيٌّ عظيم، وسيعيش بين الناس مرّةً أخرى متّبعًا للإسلام.",
     points: [
-      { en: "“By Him in Whose Hand is my soul, the son of Maryam will soon descend among you as a just ruler.” He breaks the cross and abolishes the jizyah — that is, the situation that made it apply ends, because there is one community left.",
-        ar: "«والذي نفسي بيده ليوشِكنّ أن ينزل فيكم ابنُ مريم حَكَمًا عدلًا». فيكسر الصليب ويضع الجزية — أي يرتفع الحال الذي شُرعت له، إذ لم تبقَ إلا مِلّةٌ واحدة.",
-        ref: "Sahih al-Bukhari 2222" },
-      { en: "He is one of the ten named in the hadith of Hudhayfah ibn Usayd.",
-        ar: "وهو أحد العشر المعدودة في حديث حذيفة بن أسيد.",
-        ref: "Sahih Muslim, Book of Fitan" },
-      { en: "WHERE he descends is named: at the white minaret east of Damascus, with his hands on the wings of two angels. The narration is specific in a way the rest of the subject usually is not.",
-        ar: "وموضعُ نزوله مسمًّى: عند المنارة البيضاء شرقيَّ دمشق، واضعًا كفّيه على أجنحة مَلَكين. والرواية في هذا محدَّدةٌ على غير ما جرت عليه عامّةُ هذا الباب.",
-        ref: "Sahih Muslim, Book of Tribulations — the long hadith of an-Nawwas ibn Sam'an" },
-      { en: "He does not stay to rule for ever. The narrations give a limited period on the earth, after which he dies — and he is prayed over and buried by Muslims. A prophet, dying an ordinary human death, in the middle of this ummah.",
-        ar: "ولا يبقى حاكمًا أبدًا، بل في الأخبار مدّةٌ محدودةٌ في الأرض، ثم يموت — فيُصلّى عليه ويُدفن بين المسلمين. نبيٌّ يموت الموتةَ البشريّة المعتادة في وسط هذه الأمّة.",
-        ref: "Sunan Abu Dawud, Book of Battles — outside the two Sahihs" },
-      { en: "The detail that settles what his return MEANS: he refuses to lead the prayer. The imam of the Muslims says come and lead us, and he says no — some of you are leaders over others, as an honour Allah gave this ummah. So the ordinary structure of Muslim life is still standing, and he prays inside it rather than replacing it.",
-        ar: "واللفتةُ التي تحسم معنى نزوله: أنه يأبى أن يؤمّ الناس. يقول له أميرُهم: تعال صلِّ بنا، فيقول: لا، إنّ بعضكم على بعضٍ أمراء، تكرمةَ الله هذه الأمّة. فبناءُ حياة المسلمين المعتاد قائمٌ بعدُ، وهو يصلّي داخله لا بديلًا عنه.",
-        ref: "Sahih Muslim, Book of Faith" }
+      { en: "“By the One in whose hand is my soul, the son of Maryam will soon come down among you as a just judge.” He breaks the cross: he shows people that he is a servant of Allah and not a god. He ends the jizyah, the tax that non-Muslims paid. And there is so much money that nobody takes it.",
+        ar: "«وَالَّذِي نَفْسِي بِيَدِهِ لَيُوشِكَنَّ أَنْ يَنْزِلَ فِيكُمُ ابْنُ مَرْيَمَ حَكَمًا مُقْسِطًا». ويكسر الصليب: أي يُبيّن للناس أنّه عبدٌ لله وليس إلهًا. ويُنهي الجزية، وهي المال الذي كان يدفعه غير المسلمين. ويكثر المال حتّى لا يأخذه أحد.",
+        ref: "Sahih al-Bukhari 2222 — Abu Hurairah", refAr: "صحيح البخاري ٢٢٢٢ — عن أبي هريرة" },
+      { en: "**Where does he come down?** At the white minaret in the east of Damascus, with his hands on the wings of two angels.",
+        ar: "**أين ينزل؟** عند المنارة البيضاء في شرق دمشق، ويداه على أجنحة ملكين.",
+        ref: "Sahih Muslim 2937 — an-Nawwas ibn Sam'an", refAr: "صحيح مسلم ٢٩٣٧ — عن النوّاس بن سمعان" },
+      { en: "**He prays behind a Muslim.** The leader of the Muslims says to him: “Come and lead us in prayer.” He says: “No. You are leaders of one another. This is an honour from Allah to this nation.” So he does not come to replace this religion. He lives by it.",
+        ar: "**يصلّي خلف رجلٍ من المسلمين.** يقول له أمير المسلمين: «تعال صلِّ لنا». فيقول: «لا، إنّ بعضكم على بعضٍ أمراء، تكرمةَ الله هذه الأمّة». فهو لا يأتي ليغيّر هذا الدين، بل ليعيش به.",
+        ref: "Sahih Muslim 156 — Jabir ibn Abdullah", refAr: "صحيح مسلم ١٥٦ — عن جابر بن عبد الله" },
+      { en: "**He dies like every human being.** He stays on the earth for forty years, then he dies, and the Muslims pray over him.",
+        ar: "**يموت كما يموت كلّ إنسان.** يبقى في الأرض أربعين سنة، ثمّ يموت، ويصلّي عليه المسلمون.",
+        ref: "Sunan Abu Dawud 4324 — outside the two Sahihs, graded Sahih by al-Albani", refAr: "سنن أبي داود ٤٣٢٤ — خارج الصحيحين، وصحّحه الألباني" }
     ],
-    notEstablished: "That he descends is established. Detailed timelines of exactly how long he stays, what he does year by year, and precisely where events fall, go well beyond what the two Sahihs give.",
-    notEstablishedAr: "أمّا نزوله فثابت. وأمّا التفاصيل في مدّة مكثه سنةً سنة، وما يصنع في كلّ عام، وتعيين مواضع الأحداث على الدقّة، فوراء ما في الصحيحين.",
+    notEstablished: "The year in which he comes, what he does year by year, and that he will be buried beside the Prophet ﷺ. The reports about his grave are weak.",
+    notEstablishedAr: "السنة التي ينزل فيها، وما يفعله سنةً بسنة، وأنّه سيُدفن بجانب النبيّ ﷺ. فالأخبار عن قبره ضعيفة.",
     strength: "hadith"
   },
   {
     id: "sg-yajuj",
     order: 3,
-    name: "Gog and Magog — Yajuj and Majuj",
+    name: "Gog and Magog — Ya'juj and Ma'juj",
     nameAr: "يأجوج ومأجوج",
-    plain: "In plain words: an enormous number of people are released and spread across the earth, and no army can stand against them. The Quran says they come down from every height.\n\nThey are not defeated in battle. They are ended by something small — the supplication of Isa عليه السلام, after which they die. The pattern is deliberate: what no force could stop is removed without a fight.",
-    plainAr: "بكلامٍ بسيط: يُفتح عن قومٍ لا يقدر أحدٌ على قتالهم، فينتشرون في الأرض، وفي القرآن ﴿وَهُم مِّن كُلِّ حَدَبٖ يَنسِلُونَ﴾.\n\nولا يُهزمون في معركة، وإنما يُنهيهم أمرٌ يسير: دعوةُ عيسى عليه السلام، فيموتون. والنسقُ مقصود: فالذي عجزت عنه القوّةُ رُفع بغير قتال.",
-    lead: "Named in the Quran twice, and released when the barrier that held them is levelled.",
-    leadAr: "سُمّيا في القرآن مرّتين، ويُطلقان حين يُجعل السدُّ الذي حبسهما دكّاء.",
+    plain: "They are a very large number of people, and today a barrier holds them back. When it is opened, they spread over the earth, and nobody can fight them.\n\nThey do not lose a battle. Isa عليه السلام and the believers pray to Allah, and Allah ends them with something very small.",
+    plainAr: "هم عددٌ كبيرٌ جدًّا من الناس، ويحبسهم اليوم سدّ. فإذا فُتح انتشروا في الأرض، ولا يقدر أحدٌ على قتالهم.\n\nوهم لا يُهزمون في معركة. بل يدعو عيسى عليه السلام والمؤمنون الله، فيُنهيهم الله بشيءٍ صغيرٍ جدًّا.",
+    lead: "The Quran speaks about them twice: in Surah Al-Kahf and in Surah Al-Anbiya.",
+    leadAr: "تكلّم القرآن عنهم مرّتين: في سورة الكهف، وفي سورة الأنبياء.",
     points: [
-      { en: "“Until, when Gog and Magog are let loose, and they descend rapidly from every height.”",
+      { en: "“Until, when Gog and Magog are let out, and they come down fast from every high place.”",
         ar: "﴿حَتَّىٰٓ إِذَا فُتِحَتۡ يَأۡجُوجُ وَمَأۡجُوجُ وَهُم مِّن كُلِّ حَدَبٖ يَنسِلُونَ﴾",
-        ref: "Surah Al-Anbiya (21:96)" },
-      { en: "Dhul-Qarnayn, having built the barrier, said: this is a mercy from my Lord — and when the promise of my Lord comes, He will level it. So the barrier's end is itself part of the appointed promise.",
-        ar: "قال ذو القرنين لَمّا بنى السدّ: ﴿هَٰذَا رَحۡمَةٞ مِّن رَّبِّيۖ فَإِذَا جَآءَ وَعۡدُ رَبِّي جَعَلَهُۥ دَكَّآءَۖ﴾. فزوالُ السدّ نفسه من الوعد المضروب.",
-        ref: "Surah Al-Kahf (18:98)" },
-      { en: "The barrier is in the Quran, and so is its end. Dhul-Qarnayn built it from iron and molten copper, and said the thing that matters: “this is a mercy from my Lord — and when the promise of my Lord comes, He will make it level.” The wall was never permanent. It was a delay with a stated expiry.",
-        ar: "والسدُّ في القرآن، ونهايتُه فيه أيضًا. بناه ذو القرنين من زُبَر الحديد والقِطر، ثم قال الذي عليه المدار: ﴿هَٰذَا رَحۡمَةٞ مِّن رَّبِّيۖ فَإِذَا جَآءَ وَعۡدُ رَبِّي جَعَلَهُۥ دَكَّآءَۖ﴾. فما كان السدُّ دائمًا قطّ، وإنما هو تأجيلٌ مضروبٌ له أجل.",
-        ref: "Surah Al-Kahf (18:94-98); Surah Al-Anbiya (21:96-97)" },
-      { en: "Their number is described by what they consume, not by a figure: the first of them pass Lake Tiberias and drink it, and the last arrive and say “there was water here once.” Isa and the believers with him withdraw to the mountain, and it is not an army that ends them — Allah sends a worm in their necks and they die in a single morning.",
-        ar: "وكثرتُهم موصوفةٌ بما يستهلكون لا بعدد: يمرّ أوّلُهم ببحيرة طبريّة فيشربها، ويأتي آخرُهم فيقول: لقد كان بهذه مرّةً ماء. وينحاز عيسى ومن معه إلى الجبل، وليس جيشٌ هو الذي يُنهيهم — بل يُرسل الله دودًا في رقابهم فيموتون موتةَ نفسٍ واحدة في غداةٍ واحدة.",
-        ref: "Sahih Muslim, Book of Tribulations — the long hadith of an-Nawwas ibn Sam'an" }
+        ref: "Surah Al-Anbiya (21:96)", refAr: "سورة الأنبياء (٢١:٩٦)" },
+      { en: "**The barrier.** Dhul-Qarnayn built it from iron and melted copper. Then he said: “This is a mercy from my Lord. And when the promise of my Lord comes, He will make it flat.” So the barrier was never built to last for ever.",
+        ar: "**السدّ.** بناه ذو القرنين من الحديد والنحاس المذاب. ثمّ قال: ﴿هَٰذَا رَحۡمَةٞ مِّن رَّبِّيۖ فَإِذَا جَآءَ وَعۡدُ رَبِّي جَعَلَهُۥ دَكَّآءَۖ﴾. فهذا السدّ لم يُبنَ ليبقى إلى الأبد.",
+        ref: "Surah Al-Kahf (18:94-98)", refAr: "سورة الكهف (١٨:٩٤-٩٨)" },
+      { en: "**How many are they?** The first of them pass by Lake Tiberias and drink what is in it. The last of them pass by and say: “There was water here once.”",
+        ar: "**كم عددهم؟** يمرّ أوّلهم ببحيرة طبريّة فيشربون ما فيها. ويمرّ آخرهم فيقولون: «لقد كان هنا ماءٌ يومًا ما».",
+        ref: "Sahih Muslim 2937 — an-Nawwas ibn Sam'an", refAr: "صحيح مسلم ٢٩٣٧ — عن النوّاس بن سمعان" },
+      { en: "**How do they end?** Isa عليه السلام and the believers are held on the mountain, and they have almost no food. They pray to Allah. He sends worms into the necks of Gog and Magog, and in the morning they are all dead. What no army could stop, a du'a ended.",
+        ar: "**كيف ينتهون؟** يُحاصَر عيسى عليه السلام والمؤمنون في الجبل، ولا يكاد يبقى عندهم طعام. فيدعون الله. فيُرسل الله دودًا في رقاب يأجوج ومأجوج، فيُصبحون موتى كلّهم. فالذي لم يوقفه جيش، أنهاه دعاء.",
+        ref: "Sahih Muslim 2937 — an-Nawwas ibn Sam'an", refAr: "صحيح مسلم ٢٩٣٧ — عن النوّاس بن سمعان" }
     ],
+    notEstablished: "Where the barrier is today, and which people of our time they are. The Quran and the sound hadith do not say it.",
+    notEstablishedAr: "مكان السدّ اليوم، وأيّ شعبٍ من شعوب زماننا هم. فالقرآن والأحاديث الصحيحة لم تذكر ذلك.",
     strength: "quran"
   },
   {
     id: "sg-sun",
-    plain: "In plain words: one morning the sun comes up from the wrong side. Everyone sees it, and at that moment everybody believes — and it is too late for it to help anyone who did not believe before.\n\nWhy it matters to you today: until that happens, the door is open. Allah stretches out His hand at night for whoever sinned in the day, and in the day for whoever sinned at night. The point of this sign is not the sun; it is that the door has a closing time.",
-    plainAr: "بكلامٍ بسيط: في صباحٍ من الصباحات تطلع الشمس من الجهة الخطأ. يراها الناس جميعًا، فيؤمن الجميع في تلك اللحظة — وقد فات الأوان، فلا ينفع إيمانُ من لم يكن آمن قبلها.\n\nولماذا يعنيك هذا اليوم: لأنّ الباب مفتوحٌ إلى أن يقع ذلك. يبسط الله يده بالليل ليتوب مسيء النهار، وبالنهار ليتوب مسيء الليل. فليست العبرة في الشمس، وإنما في أنّ للباب وقتَ إغلاق.",
     order: 4,
-    name: "The sun rising from the west",
+    name: "The sun rises from the west",
     nameAr: "طلوع الشمس من مغربها",
-    lead: "The sign after which the door of repentance closes — and this is the one with the sharpest consequence for a living person.",
-    leadAr: "العلامة التي يُغلق بعدها باب التوبة، وهي أشدّها أثرًا في حقّ الحيّ.",
+    plain: "One morning the sun comes up from the wrong side. Everybody sees it, and everybody believes. But for the one who did not believe before, it is too late.\n\nWhy does this matter to you today? Because until that morning the door is open, day and night.",
+    plainAr: "في صباحٍ من الأيّام تطلع الشمس من الجهة الأخرى. يراها الناس كلّهم، فيؤمنون كلّهم. لكنّ الوقت فات على من لم يؤمن قبل ذلك.\n\nفلماذا يهمّك هذا اليوم؟ لأنّ الباب مفتوحٌ حتّى ذلك الصباح، في الليل والنهار.",
+    lead: "After this sign, the door of repentance closes.",
+    leadAr: "بعد هذه العلامة يُغلق باب التوبة.",
     points: [
-      { en: "“The Hour will not be established until the sun rises from the west. When the people see it, all who are on it will believe — and that is when no soul's faith will benefit it, if it had not believed before.”",
-        ar: "«لا تقوم الساعة حتى تطلع الشمس من مغربها، فإذا طلعت ورآها الناس آمنوا أجمعون، وذلك حين لا ينفع نفسًا إيمانها لم تكن آمنت من قبل».",
-        ref: "Sahih al-Bukhari 4635" },
-      { en: "The Quran states the same rule: on the day some of the signs of your Lord arrive, no soul will benefit from its faith if it had not believed before.",
-        ar: "وقرّر القرآن الحكم نفسه: ﴿يَوۡمَ يَأۡتِي بَعۡضُ ءَايَٰتِ رَبِّكَ لَا يَنفَعُ نَفۡسًا إِيمَٰنُهَا لَمۡ تَكُنۡ ءَامَنَتۡ مِن قَبۡلُ﴾.",
-        ref: "Surah Al-An'am (6:158)" },
-      { en: "Until then the door is open. Allah stretches out His Hand by night so the one who sinned by day may repent, and by day for the one who sinned by night — until the sun rises from the west.",
-        ar: "وقبل ذلك البابُ مفتوح: يبسط اللهُ يده بالليل ليتوب مسيءُ النهار، وبالنهار ليتوب مسيءُ الليل، حتى تطلع الشمس من مغربها.",
-        ref: "Sahih Muslim, Book of Repentance" }
+      { en: "“The Hour will not come until the sun rises from the west. When people see it, everyone on the earth will believe. That is the time when faith will not help a soul that did not believe before.”",
+        ar: "«لَا تَقُومُ السَّاعَةُ حَتَّى تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا، فَإِذَا رَآهَا النَّاسُ آمَنَ مَنْ عَلَيْهَا، فَذَاكَ حِينَ لَا يَنْفَعُ نَفْسًا إِيمَانُهَا لَمْ تَكُنْ آمَنَتْ مِنْ قَبْلُ»",
+        ref: "Sahih al-Bukhari 4635 — Abu Hurairah", refAr: "صحيح البخاري ٤٦٣٥ — عن أبي هريرة" },
+      { en: "The Quran says the same: on the Day when some of the signs of your Lord come, faith will not help a soul that did not believe before.",
+        ar: "والقرآن يقول الشيء نفسه: ﴿يَوۡمَ يَأۡتِي بَعۡضُ ءَايَٰتِ رَبِّكَ لَا يَنفَعُ نَفۡسًا إِيمَٰنُهَا لَمۡ تَكُنۡ ءَامَنَتۡ مِن قَبۡلُ﴾.",
+        ref: "Surah Al-An'am (6:158)", refAr: "سورة الأنعام (٦:١٥٨)" },
+      { en: "**Until then the door is open.** Allah stretches out His hand at night, so that the one who sinned by day can come back. And He stretches it out by day, so that the one who sinned at night can come back. This goes on until the sun rises from the west.",
+        ar: "**والباب مفتوحٌ حتّى ذلك الوقت.** يبسط الله يده في الليل ليتوب من أخطأ في النهار. ويبسط يده في النهار ليتوب من أخطأ في الليل. ويستمرّ هذا حتّى تطلع الشمس من مغربها.",
+        ref: "Sahih Muslim 2759 — Abu Musa", refAr: "صحيح مسلم ٢٧٥٩ — عن أبي موسى" }
     ],
     strength: "hadith"
   },
@@ -317,26 +301,23 @@ const MAJOR_SIGNS = [
     order: 5,
     name: "The Beast of the earth",
     nameAr: "دابّة الأرض",
-    plain: "In plain words: a creature is brought out of the earth and speaks to people. That much is stated in the Quran.\n\nWhat it looks like and where exactly it appears is not established. A great deal is said about it with no sound chain behind it, so this card gives what the verse gives and then stops — which is the honest place to stop.",
-    plainAr: "بكلامٍ بسيط: تخرج دابّةٌ من الأرض تكلّم الناس. وهذا القدرُ منصوصٌ في القرآن.\n\nوأمّا صفتُها وموضعُ خروجها بعينه فغير ثابت. وقد قيل فيها كثيرٌ لا يصحّ إسنادُه، فاقتصرت البطاقةُ على ما في الآية ووقفت — وهذا هو الموقف المنصف.",
-    lead: "A creature brought out of the earth that speaks to people. The Quran states it; the details are not given.",
-    leadAr: "دابّةٌ تُخرَج من الأرض تُكلّم الناس. نصّ عليها القرآن، ولم تُفصَّل.",
+    plain: "Allah will bring a creature out of the earth, and it will speak to people. The Quran says so.\n\nWhat does it look like, and where does it come out? The Quran does not say, and no sahih hadith tells us. So we stop there too.",
+    plainAr: "سيُخرج الله مخلوقًا من الأرض يكلّم الناس. هكذا قال القرآن.\n\nفما شكله؟ ومن أين يخرج؟ لم يقل القرآن ذلك، ولم يخبرنا به حديثٌ صحيح. فنقف نحن أيضًا عند هذا.",
+    lead: "In the Quran it is called “dabbah”, which means a creature that moves on the earth.",
+    leadAr: "سمّاها القرآن «دابّة»، والدابّة كلّ مخلوقٍ يتحرّك على الأرض.",
     points: [
-      { en: "“And when the word befalls them, We will bring forth for them a beast from the earth speaking to them, that the people were not certain of Our signs.”",
-        ar: "﴿وَإِذَا وَقَعَ ٱلۡقَوۡلُ عَلَيۡهِمۡ أَخۡرَجۡنَا لَهُمۡ دَآبَّةٗ مِّنَ ٱلۡأَرۡضِ تُكَلِّمُهُمۡ أَنَّ ٱلنَّاسَ كَانُواْ بِـَٔايَٰتِنَا لَا يُوقِنُونَ﴾",
-        ref: "Surah An-Naml (27:82)" },
-      { en: "It is one of the three the Prophet ﷺ named as the point after which faith no longer benefits one who had not believed: the sun from its setting place, the Dajjal, and the Beast.",
-        ar: "وهي إحدى الثلاث التي عدّها النبيُّ ﷺ ممّا لا ينفع بعده إيمانُ من لم يكن آمن: طلوعُ الشمس من مغربها، والدجّال، ودابّة الأرض.",
-        ref: "Sahih Muslim, Book of Faith" },
-      { en: "The Quran names her and names what she does: “We will bring forth for them a beast from the earth, speaking to them, because the people were not certain of Our signs.” The reason given is not punishment — it is that certainty had gone.",
-        ar: "سمّاها القرآن وسمّى فعلها: ﴿وَإِذَا وَقَعَ ٱلۡقَوۡلُ عَلَيۡهِمۡ أَخۡرَجۡنَا لَهُمۡ دَآبَّةٗ مِّنَ ٱلۡأَرۡضِ تُكَلِّمُهُمۡ أَنَّ ٱلنَّاسَ كَانُواْ بِـَٔايَٰتِنَا لَا يُوقِنُونَ﴾. والعلّةُ المذكورة ليست العقوبة، وإنما ذهابُ اليقين.",
-        ref: "Surah An-Naml (27:82)" },
-      { en: "Her appearance is one of the three the Prophet ﷺ named as closing the door: after them, faith brings no benefit to a soul that did not believe before. Which is what makes her a sign and not a wonder — she does not persuade anybody, because by then persuasion is finished.",
-        ar: "وخروجُها إحدى الثلاث التي سمّاها النبيُّ ﷺ سادّاتٍ للباب: إذا وقعن ﴿لَا يَنفَعُ نَفۡسًا إِيمَٰنُهَا لَمۡ تَكُنۡ ءَامَنَتۡ مِن قَبۡلُ﴾. وبهذا صارت علامةً لا أُعجوبة، فهي لا تُقنع أحدًا، إذ الإقناعُ عندها قد انتهى.",
-        ref: "Sahih Muslim, Book of Faith; Surah Al-An'am (6:158)" }
+      { en: "“And when the word comes true against them, We will bring out for them a creature from the earth that speaks to them, because the people were not sure of Our signs.” The verse also tells us why it comes: people had lost their certainty.",
+        ar: "﴿وَإِذَا وَقَعَ ٱلۡقَوۡلُ عَلَيۡهِمۡ أَخۡرَجۡنَا لَهُمۡ دَآبَّةٗ مِّنَ ٱلۡأَرۡضِ تُكَلِّمُهُمۡ أَنَّ ٱلنَّاسَ كَانُواْ بِـَٔايَٰتِنَا لَا يُوقِنُونَ﴾. والآية تخبرنا أيضًا لماذا تخرج: لأنّ الناس فقدوا يقينهم.",
+        ref: "Surah An-Naml (27:82)", refAr: "سورة النمل (٢٧:٨٢)" },
+      { en: "**When does it come?** Close to the sun rising from the west. Whichever of the two comes first, the other follows soon after it.",
+        ar: "**متى تخرج؟** قريبًا من طلوع الشمس من مغربها. فأيّهما جاءت أوّلًا، جاءت الأخرى بعدها بقليل.",
+        ref: "Sahih Muslim 2941 — Abdullah ibn Amr", refAr: "صحيح مسلم ٢٩٤١ — عن عبد الله بن عمرو" },
+      { en: "**It does not come to convince people.** The Prophet ﷺ counted three things, and when they have come out, new faith does not help: the sun rising from the west, the Dajjal, and the Beast of the earth.",
+        ar: "**وهي لا تأتي لتُقنع الناس.** فقد عدّ النبيّ ﷺ ثلاثة أشياء، إذا خرجت لم ينفع الإيمان الجديد: طلوع الشمس من مغربها، والدجّال، ودابّة الأرض.",
+        ref: "Sahih Muslim 158 — Abu Hurairah", refAr: "صحيح مسلم ١٥٨ — عن أبي هريرة" }
     ],
-    notEstablished: "What it looks like, its size, where exactly it emerges, and what it says word for word — none of that is established in the Quran or the two Sahihs. A great deal has been written describing it. The honest position is that the Quran named it and left it undescribed.",
-    notEstablishedAr: "أمّا هيئتها وقدرها وموضع خروجها على التعيين ونصُّ ما تقوله، فليس شيءٌ من ذلك ثابتًا في القرآن ولا في الصحيحين. وقد كُتب في وصفها كثير. والإنصاف أنّ القرآن سمّاها ولم يصفها.",
+    notEstablished: "Its shape, its size, and the place it comes from. The report that it carries the ring of Sulayman and the staff of Musa is weak (Jami at-Tirmidhi 3187).",
+    notEstablishedAr: "شكلها، وحجمها، والمكان الذي تخرج منه. والخبر الذي يقول إنّ معها خاتم سليمان وعصا موسى ضعيف (جامع الترمذي ٣١٨٧).",
     strength: "quran"
   },
   {
@@ -344,74 +325,62 @@ const MAJOR_SIGNS = [
     order: 6,
     name: "The Smoke",
     nameAr: "الدخان",
-    plain: "In plain words: a smoke covers the people, and the Quran calls it a painful punishment.\n\nThe scholars genuinely differed here: some held it already happened in the Prophet's ﷺ lifetime, in the famine that struck Quraysh, and others that it is still to come. Both positions are held by major scholars, so the card gives both rather than picking one and presenting it as settled.",
-    plainAr: "بكلامٍ بسيط: يغشى الناسَ دخان، وسمّاه القرآن ﴿عَذَابٌ أَلِيمٞ﴾.\n\nوقد اختلف العلماء هنا اختلافًا حقيقيًّا: فمنهم من قال إنه وقع في زمنه ﷺ في سِنِي القحط التي أصابت قريشًا، ومنهم من قال إنه ممّا لم يأتِ بعد. والقولان لأئمّة، فذكرت البطاقةُ القولين ولم تُقدّم أحدهما على أنه المقطوع به.",
-    lead: "A visible smoke covering the people, named in Surah Ad-Dukhan and listed among the ten.",
-    leadAr: "﴿دُخَانٖ مُّبِينٖ ۝ يَغۡشَى ٱلنَّاسَۖ﴾، سُمّي في سورة الدخان وعُدّ في العشر.",
+    plain: "A smoke covers the people, and it hurts them. The Quran calls it a painful punishment.\n\nDid it happen already? Even the Companions differed about it. So we give you both answers.",
+    plainAr: "دخانٌ يغطّي الناس ويؤلمهم. وسمّاه القرآن عذابًا أليمًا.\n\nفهل حدث بالفعل؟ اختلف فيه الصحابة أنفسهم. فنعطيك الجوابين معًا.",
+    lead: "A whole surah has this name: Surah Ad-Dukhan, the Smoke. It is also one of the ten signs.",
+    leadAr: "وفي القرآن سورةٌ بهذا الاسم: سورة الدخان. وهو أيضًا من العلامات العشر.",
     points: [
-      { en: "“So watch for the Day when the sky will bring a visible smoke, covering the people. This is a painful punishment.”",
-        ar: "﴿فَٱرۡتَقِبۡ يَوۡمَ تَأۡتِي ٱلسَّمَآءُ بِدُخَانٖ مُّبِينٖ • يَغۡشَى ٱلنَّاسَۖ هَٰذَا عَذَابٌ أَلِيمٞ﴾",
-        ref: "Surah Ad-Dukhan (44:10-11)" },
-      { en: "It is the first named in the hadith of the ten.",
-        ar: "وهو أوّل ما ذُكر في حديث العشر.",
-        ref: "Sahih Muslim, Book of Fitan" },
-      { en: "The Quran describes it in three short verses, and the third is the one to sit with: the smoke covers the people, they call it a painful punishment, and then they say — “Our Lord, remove the punishment from us; indeed, we are believers.” The belief arrives, and it arrives too late to be belief.",
-        ar: "وصفه القرآن في ثلاث آياتٍ قصار، وثالثتُها موضعُ الوقوف: يغشى الدخانُ الناس، فيسمّونه عذابًا أليمًا، ثم يقولون: ﴿رَّبَّنَا ٱكۡشِفۡ عَنَّا ٱلۡعَذَابَ إِنَّا مُؤۡمِنُونَ﴾. فيأتي الإيمان، ويأتي متأخّرًا عن أن يكون إيمانًا.",
-        ref: "Surah Ad-Dukhan (44:10-12)" },
-      { en: "The scholars differed, and both readings are old. Ibn Mas'ud held it had already happened — the famine over Quraysh, when a starving man saw a haze between himself and the sky. Ibn Abbas and others held it is still to come, and that the ten-signs hadith listing it beside the Dajjal and the sun settles it as future. The second is the reading of most, and the first is not the view of a stranger.",
-        ar: "واختلف أهل العلم، والقولان قديمان. فذهب ابن مسعود إلى أنه قد مضى: جَدْبُ قريشٍ حين كان الجائع يرى بينه وبين السماء كهيئة الدخان. وذهب ابن عباس وغيره إلى أنه منتظَر، وأنّ حديث العشر إذ عدّه مع الدجّال وطلوع الشمس يقضي بأنه مستقبَل. والثاني قولُ الأكثر، والأوّل ليس قولَ غريب.",
-        ref: "Sahih al-Bukhari, Book of Tafsir — Ibn Mas'ud; Sahih Muslim, Book of Tribulations — the hadith of the ten" }
+      { en: "“So wait for the Day when the sky brings a clear smoke that covers the people. This is a painful punishment.” Then the people say: “Our Lord, take the punishment away from us. We believe.”",
+        ar: "﴿فَٱرۡتَقِبۡ يَوۡمَ تَأۡتِي ٱلسَّمَآءُ بِدُخَانٖ مُّبِينٖ • يَغۡشَى ٱلنَّاسَۖ هَٰذَا عَذَابٌ أَلِيمٞ﴾. ثمّ يقول الناس: ﴿رَّبَّنَا ٱكۡشِفۡ عَنَّا ٱلۡعَذَابَ إِنَّا مُؤۡمِنُونَ﴾.",
+        ref: "Surah Ad-Dukhan (44:10-12)", refAr: "سورة الدخان (٤٤:١٠-١٢)" },
+      { en: "**First answer: it has already happened.** Ibn Mas'ud said: Quraysh fought the truth, and then a hard hunger hit them. A man looked at the sky and saw something like smoke, because he was so hungry.",
+        ar: "**الجواب الأوّل: لقد حدث.** قال ابن مسعود: لمّا حاربت قريشٌ الحقّ أصابها جوعٌ شديد. فكان الرجل ينظر إلى السماء فيرى شيئًا كالدخان من شدّة الجوع.",
+        ref: "Sahih al-Bukhari 4774 and 4821 — Ibn Mas'ud", refAr: "صحيح البخاري ٤٧٧٤ و٤٨٢١ — عن ابن مسعود" },
+      { en: "**Second answer: it is still to come.** The Prophet ﷺ counted the smoke among the ten signs before the Hour. So many scholars said that it has not come yet. Ibn Kathir chose this answer.",
+        ar: "**الجواب الثاني: لم يأتِ بعد.** عدّ النبيّ ﷺ الدخان من العلامات العشر التي قبل الساعة. فقال كثيرٌ من العلماء إنّه لم يأتِ بعد. واختار ابن كثير هذا الجواب.",
+        ref: "Sahih Muslim 2901; Tafsir Ibn Kathir on 44:10", refAr: "صحيح مسلم ٢٩٠١؛ وتفسير ابن كثير للآية ٤٤:١٠" }
     ],
-    notEstablished: "The scholars differed on whether this verse refers to a smoke already past — a famine in the time of the Prophet ﷺ in which people saw a haze from hunger, which is the reading reported from Ibn Mas'ud — or to a smoke still to come, which is the reading of those who place it among the ten. Both are held by serious scholars, and this is stated rather than resolved here.",
-    notEstablishedAr: "واختلف أهل العلم: أهذه الآية في دخانٍ قد مضى — وهو الجدب في زمن النبيّ ﷺ حتى كان الرجل يرى كهيئة الدخان من الجوع، وهو المرويّ عن ابن مسعود — أم في دخانٍ آتٍ، وهو قول من عدّه في العشر. والقولان لأئمّة، ويُذكر الخلاف هنا ولا يُقطع فيه.",
+    notEstablished: "That the smoke of a war, a fire or a volcano in our time is this smoke. No verse and no hadith says so.",
+    notEstablishedAr: "أنّ دخان حربٍ أو حريقٍ أو بركانٍ في زماننا هو هذا الدخان. لم تقل ذلك آيةٌ ولا حديث.",
     strength: "quran"
   },
   {
     id: "sg-khusuf",
     order: 7,
     name: "The three landslides",
-    nameAr: "الخسوفات الثلاثة",
-    plain: "In plain words: the earth swallows people in three places — one in the east, one in the west, and one in the Arabian peninsula.\n\nThat is what the hadith says, and it says nothing more. Anyone who tells you which modern city each one is has gone past the text and is guessing.",
-    plainAr: "بكلامٍ بسيط: يُخسف بالناس في ثلاثة مواضع: خسفٌ بالمشرق، وخسفٌ بالمغرب، وخسفٌ بجزيرة العرب.\n\nهذا نصُّ الحديث، ولم يزد عليه. ومن عيّن لك مدينةً بعينها لكلّ خسفٍ فقد تجاوز النصّ وإنما يظنّ.",
-    lead: "One in the east, one in the west, and one in the Arabian peninsula.",
-    leadAr: "خسفٌ بالمشرق، وخسفٌ بالمغرب، وخسفٌ بجزيرة العرب.",
+    nameAr: "الخسوف الثلاثة",
+    plain: "The ground sinks and swallows what is on it. This happens in three places: one in the east, one in the west and one in the Arabian Peninsula.\n\nThis is all that the hadith says about them.",
+    plainAr: "تهبط الأرض وتبتلع ما عليها. ويحدث هذا في ثلاثة أماكن: في المشرق، وفي المغرب، وفي جزيرة العرب.\n\nوهذا كلّ ما قاله الحديث عنها.",
+    lead: "They are three different events, so they count as three of the ten signs.",
+    leadAr: "هي ثلاثة أحداثٍ مختلفة، ولذلك تُحسب ثلاث علاماتٍ من العشر.",
     points: [
-      { en: "Named in the hadith of the ten, in that order, with no further description given.",
-        ar: "ذُكرت في حديث العشر على هذا الترتيب، ولم يُزد عليها وصف.",
-        ref: "Sahih Muslim, Book of Fitan" },
-      { en: "They are three, and the hadith places them: one in the east, one in the west, and one in the Arabian Peninsula. Three separate events, in three named directions — which is why this page counts them as one entry and not as one sign.",
-        ar: "وهي ثلاثة، وقد عيّنها الحديث: خسفٌ بالمشرق، وخسفٌ بالمغرب، وخسفٌ بجزيرة العرب. ثلاثُ وقائعَ في ثلاث جهاتٍ مسمّاة — ولهذا عدّتها هذه الصفحة مدخلًا واحدًا لا علامةً واحدة.",
-        ref: "Sahih Muslim, Book of Tribulations — Hudhayfah ibn Usayd, the hadith of the ten" },
-      { en: "Nothing in the hadith says what causes them, how large they are, or when. People have attached earthquakes to this in every century. The text gives three directions and stops, and this page stops where it stops.",
-        ar: "وليس في الحديث ما يُسبّبها ولا يُقدّر سعتها ولا يؤرّخها. وقد ألحق الناسُ بها الزلازل في كلّ قرن. والنصُّ يذكر ثلاث جهاتٍ ويقف، وتقف هذه الصفحةُ حيث وقف.",
-        ref: "Sahih Muslim, Book of Tribulations" }
+      { en: "The hadith gives three directions. It does not say how big they are, what causes them, or when they come.",
+        ar: "ذكر الحديث ثلاث جهات. ولم يقل كم حجمها، ولا ما سببها، ولا متى تأتي.",
+        ref: "Sahih Muslim 2901 — Hudhayfah ibn Usayd", refAr: "صحيح مسلم ٢٩٠١ — عن حذيفة بن أسيد" }
     ],
-    notEstablished: "Nothing beyond this is established — not when, not exactly where, and not which recorded earthquake in history was or was not one of them. Attaching them to particular modern events is guesswork.",
-    notEstablishedAr: "ولا يثبت وراء هذا شيء: لا الزمان، ولا الموضع على التعيين، ولا أنّ زلزالًا بعينه في التاريخ منها أو ليس منها. وتنزيلُها على وقائع معاصرة ظنٌّ لا علم.",
+    notEstablished: "That an earthquake or a landslide of our time is one of the three, or that a certain city will be hit. This is only a guess.",
+    notEstablishedAr: "أنّ زلزالًا أو انهيارًا أرضيًّا في زماننا واحدٌ من الثلاثة، أو أنّ مدينةً بعينها ستُصاب. هذا تخمينٌ فقط.",
     strength: "hadith"
   },
   {
     id: "sg-nar",
     order: 8,
-    name: "The fire from Yemen — the last of them",
-    nameAr: "نار اليمن — آخرها",
-    plain: "In plain words: the last of the signs is a fire that comes out and drives the people in front of it to the place where they will be gathered.\n\nIt is named as the last one in the Prophet's ﷺ own list — so once it appears, there is nothing further left to wait for.",
-    plainAr: "بكلامٍ بسيط: آخرُ الآيات نارٌ تخرج تسوق الناس أمامها إلى محشرهم.\n\nوقد جُعلت آخرَ ما عدّه ﷺ — فإذا ظهرت فليس بعدها شيءٌ يُنتظر.",
-    lead: "The hadith names this one explicitly as the last: a fire that drives the people to their place of gathering.",
-    leadAr: "نصّ الحديث على أنّ هذه آخرها: نارٌ تطرد الناس إلى محشرهم.",
+    name: "The fire from Yemen, the last sign",
+    nameAr: "نار اليمن، آخر العلامات",
+    plain: "This is the last of the ten signs. A fire comes out of Yemen and drives the people in front of it to the place where they are gathered.\n\nAfter it there is no other sign to wait for.",
+    plainAr: "هذه آخر العلامات العشر. نارٌ تخرج من اليمن، وتسوق الناس أمامها إلى المكان الذي يُجمعون فيه.\n\nوليس بعدها علامةٌ أخرى ننتظرها.",
+    lead: "The hadith itself says that it is the last one.",
+    leadAr: "الحديث نفسه قال إنّها الأخيرة.",
     points: [
-      { en: "“…at the end of which a fire would come out of Yemen and drive the people to their place of assembly.” It is the one sign in the list whose position is stated.",
-        ar: "«…وآخر ذلك نارٌ تخرج من اليمن تطرد الناس إلى محشرهم». وهي العلامة الوحيدة في السرد التي نُصّ على موضعها.",
-        ref: "Sahih Muslim, Book of Fitan" },
-      { en: "It DRIVES them. The verb in the hadith is not that it burns them or destroys them — it herds them, in front of it, to the place of gathering. Nobody is left behind to watch. This is the sign that ends the possibility of being a bystander.",
-        ar: "وهي **تطردهم**. والفعلُ في الحديث ليس أنها تُحرقهم ولا تُهلكهم، وإنما تسوقهم أمامها إلى المحشر. فلا يبقى أحدٌ ينظر. وهذه هي العلامةُ التي تُنهي إمكان أن يكون المرءُ متفرّجًا.",
-        ref: "Sahih Muslim, Book of Tribulations — Hudhayfah ibn Usayd" },
-      { en: "In another wording it gathers them and stays with them — resting where they rest, sleeping where they sleep. Not a disaster that strikes once, but something that travels with the people the whole way.",
-        ar: "وفي لفظٍ آخر أنها تحشرهم وتبيت معهم: تقيل حيث يقيلون، وتبيت حيث يبيتون. فليست نازلةً تقع مرّةً، وإنما شيءٌ يسير مع الناس الطريقَ كلَّه.",
-        ref: "Sahih al-Bukhari, Book of Tribulations; Sahih Muslim, Book of Tribulations" },
-      { en: "And because it is named as the last, it is the only sign with a plain practical use: whatever anyone tells you about the order of the rest, if the fire has not come out, the list is not finished — and if someone claims the list IS finished, this is the one item you can check him against.",
-        ar: "ولأنها سُمّيت آخرًا، فهي العلامةُ الوحيدة ذات الفائدة العمليّة الظاهرة: فمهما قيل لك في ترتيب سائرها، فما لم تخرج النارُ لم تتمّ القائمة — ومن ادّعى أنها **قد** تمّت فهذا البندُ هو الذي تُراجعه به.",
-        ref: "Sahih Muslim, Book of Tribulations — the hadith of the ten" }
+      { en: "“And the last of that is a fire that comes out of Yemen and drives the people to the place where they are gathered.”",
+        ar: "«وَآخِرُ ذَلِكَ نَارٌ تَخْرُجُ مِنَ الْيَمَنِ تَطْرُدُ النَّاسَ إِلَى مَحْشَرِهِمْ»",
+        ref: "Sahih Muslim 2901 — Hudhayfah ibn Usayd", refAr: "صحيح مسلم ٢٩٠١ — عن حذيفة بن أسيد" },
+      { en: "**It drives the people and stays with them.** Where they rest at noon, it rests with them. Where they sleep at night, it stays with them. In the morning and in the evening it is with them.",
+        ar: "**تسوق الناس وتبقى معهم.** إذا استراحوا وقت الظهر استراحت معهم، وإذا باتوا في مكانٍ باتت معهم. وهي معهم في الصباح والمساء.",
+        ref: "Sahih al-Bukhari 6522; Sahih Muslim 2861 — Abu Hurairah", refAr: "صحيح البخاري ٦٥٢٢؛ وصحيح مسلم ٢٨٦١ — عن أبي هريرة" },
+      { en: "**Did he tell people what to do?** Yes. The Companions asked: “What do you tell us to do then?” He ﷺ said: “Go to ash-Sham.” Ash-Sham is the land of Syria, Palestine, Jordan and Lebanon.",
+        ar: "**هل أخبر الناس ماذا يفعلون؟** نعم. سأله الصحابة: «فماذا تأمرنا؟». فقال ﷺ: «عَلَيْكُمْ بِالشَّامِ». والشام هي أرض سوريا وفلسطين والأردنّ ولبنان.",
+        ref: "Jami at-Tirmidhi 2217 — outside the two Sahihs, graded Sahih by al-Albani", refAr: "جامع الترمذي ٢٢١٧ — خارج الصحيحين، وصحّحه الألباني" }
     ],
     strength: "hadith"
   }
@@ -426,46 +395,46 @@ const MAJOR_SIGNS = [
 const MEETING_ALLAH = {
   title: "The moment of meeting Allah",
   titleAr: "لحظة لقاء الله",
-  lead: "Every account of the end arrives at one moment, and the Quran describes it in two directions — the faces that see, and the ones held back.",
-  leadAr: "كلُّ خبرٍ عن النهاية ينتهي إلى لحظةٍ واحدة، وصفها القرآن من جهتين: وجوهٌ تنظر، ووجوهٌ تُحجَب.",
+  lead: "Everything about that Day leads to one moment: people meet their Lord. The Quran shows us two groups: faces that look at Him, and people who are kept away from Him.",
+  leadAr: "كلّ ما نعرفه عن ذلك اليوم يصل إلى لحظةٍ واحدة: يلقى الناس ربّهم. والقرآن يُرينا فريقين: وجوهًا تنظر إليه، وناسًا يُحجبون عنه.",
 
   sections: [
     {
-      h: "The seeing — the highest thing given in Paradise",
-      hAr: "النظر — أعلى ما يُعطاه أهل الجنّة",
-      en: "“Faces, that Day, will be radiant, looking at their Lord.” Two verses, seven words in Arabic, and the scholars of the sunnah took them as they are: the believers will see their Lord.\n\nAnd Surah Yunus adds the word the scholars connected to it: for those who did good is the best, and MORE. Al-husna wa ziyadah — the best reward, and something extra beyond it. The extra was explained by the Prophet ﷺ as looking at the Face of Allah, in Sahih Muslim.\n\nWhich reframes the whole subject. Paradise is not the end of the account. The seeing is.",
-      ar: "﴿وُجُوهٞ يَوۡمَئِذٖ نَّاضِرَةٌ • إِلَىٰ رَبِّهَا نَاظِرَةٞ﴾. آيتان في سبع كلمات، أخذها أهل السنّة على ظاهرها: أنّ المؤمنين يرون ربّهم.\n\nوزادت سورة يونس اللفظ الذي وصله أهل العلم بها: ﴿لِّلَّذِينَ أَحۡسَنُواْ ٱلۡحُسۡنَىٰ وَزِيَادَةٞۖ﴾ — الحسنى وشيءٌ فوقها. وفسّر النبيُّ ﷺ الزيادة بالنظر إلى وجه الله، في صحيح مسلم.\n\nوهذا يقلب النظر في الباب كلّه: فليست الجنّة خاتمة الحساب، وإنما النظر.",
-      ref: "Surah Al-Qiyamah (75:22-23) · Surah Yunus (10:26) · Sahih Muslim, Book of Faith",
+      h: "The best gift in Paradise: to see Allah",
+      hAr: "أجمل ما في الجنّة: أن ترى الله",
+      en: "“Faces, on that Day, will be bright, looking at their Lord.” The Prophet ﷺ said it in clear words too: “You will see your Lord with your own eyes.”\n\nSurah Yunus says that those who did good will have the best reward, “and more”. What is this “more”? The Prophet ﷺ explained it: Allah takes away the veil, and they look at Him. Nothing they were given is dearer to them than this.\n\nSo Paradise is not the last gift. Seeing Him is.",
+      ar: "﴿وُجُوهٞ يَوۡمَئِذٖ نَّاضِرَةٌ • إِلَىٰ رَبِّهَا نَاظِرَةٞ﴾. وقالها النبيّ ﷺ بكلماتٍ واضحةٍ أيضًا: «إِنَّكُمْ سَتَرَوْنَ رَبَّكُمْ عِيَانًا».\n\nوفي سورة يونس: ﴿لِّلَّذِينَ أَحۡسَنُواْ ٱلۡحُسۡنَىٰ وَزِيَادَةٞۖ﴾. فما هذه الزيادة؟ شرحها النبيّ ﷺ: يكشف الله الحجاب، فينظرون إليه. ولم يُعطَوا شيئًا أحبّ إليهم من ذلك.\n\nفليست الجنّة هي آخر الهدايا. بل رؤيته هو سبحانه.",
+      ref: "Surah Al-Qiyamah (75:22-23); Surah Yunus (10:26); Sahih al-Bukhari 7435; Sahih Muslim 181", refAr: "سورة القيامة (٧٥:٢٢-٢٣)؛ وسورة يونس (١٠:٢٦)؛ وصحيح البخاري ٧٤٣٥؛ وصحيح مسلم ١٨١",
       strength: "quran"
     },
     {
-      h: "And the other direction, stated just as plainly",
-      hAr: "والجهة الأخرى، مذكورةٌ بمثل ذلك الوضوح",
-      en: "“No! Indeed, from their Lord, that Day, they will be veiled.” Ash-Shafi'i took this verse as the proof of the first: that being veiled is named as a punishment shows the seeing is a reward — otherwise there would be nothing in being kept from it.\n\nThat is a scholar's inference from two verses, attributed to him by name, and it is worth knowing as his reasoning rather than as a verse in itself.",
-      ar: "﴿كـَلَّآ إِنَّهُمۡ عَن رَّبِّهِمۡ يَوۡمَئِذٖ لَّمَحۡجُوبُونَ﴾. واستدلّ الشافعيّ بهذه الآية على الأولى: أنّ الحجاب لَمّا جُعل عقوبةً دلّ على أنّ النظر ثواب، وإلا لم يكن في المنع منه شيء.\n\nوهذا استنباطُ عالمٍ من آيتين، منسوبٌ إليه باسمه، ويحسن أن يُعلم أنه استدلاله لا أنه نصُّ آية.",
-      ref: "Surah Al-Mutaffifin (83:15)",
+      h: "And those who are kept away from Him",
+      hAr: "والذين يُحجبون عنه",
+      en: "“No! On that Day they will be kept away from their Lord by a veil.” Here, not seeing Allah is a punishment.\n\nThe scholar ash-Shafi'i noticed something beautiful in it. If not seeing Him is a punishment for some people, then seeing Him is a gift for others. This is how he understood the verse. It is not a verse itself.",
+      ar: "﴿كـَلَّآ إِنَّهُمۡ عَن رَّبِّهِمۡ يَوۡمَئِذٖ لَّمَحۡجُوبُونَ﴾. فعدم رؤية الله هنا عقوبة.\n\nولاحظ الإمام الشافعيّ في الآية شيئًا جميلًا. إذا كان الحجاب عنه عقوبةً لقوم، فرؤيته هديّةٌ لقومٍ آخرين. وهذا فهمه للآية، وليس آيةً بذاته.",
+      ref: "Surah Al-Mutaffifin (83:15)", refAr: "سورة المطفّفين (٨٣:١٥)",
       strength: "tafsir"
     },
     {
-      h: "The one request nobody is granted",
-      hAr: "السؤال الوحيد الذي لا يُجاب إليه أحد",
-      en: "“Until, when death comes to one of them, he says: My Lord, send me back — that I might do righteousness in what I left behind.” And the answer is one word: kalla. No.\n\nRead what is being asked for. Not wealth, not more years in general — to be sent back to do something right. It is the most reasonable request a person could make, and it is refused, and the refusal is the shortest word in the verse.\n\nThat is the practical weight of this whole subject. Everything above is a description of a day nobody can prepare for on the day itself. What can be done can only be done now — and “now” is the thing being described as “what I left behind”.",
-      ar: "﴿حَتَّىٰٓ إِذَا جَآءَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ رَبِّ ٱرۡجِعُونِ • لَعَلِّيٓ أَعۡمَلُ صَٰلِحٗا فِيمَا تَرَكۡتُۚ﴾. والجواب كلمةٌ واحدة: ﴿كـَلَّآ﴾.\n\nوانظر المسؤول: ليس مالًا، ولا عمرًا مطلقًا، بل أن يُردَّ ليعمل صالحًا. وهو أوجهُ ما يسأله سائل، ورُدّ، والردُّ أقصرُ كلمةٍ في الآية.\n\nوهذا هو الأثر العمليّ للباب كلّه: فما تقدّم وصفُ يومٍ لا يستطيع أحدٌ أن يستعدّ له فيه. وإنما يُعمل الآن، و«الآن» هو الذي يُسمّى هناك ﴿فِيمَا تَرَكۡتُۚ﴾.",
-      ref: "Surah Al-Mu'minun (23:99-100)",
+      h: "The request that comes too late",
+      hAr: "الطلب الذي يأتي متأخّرًا",
+      en: "When death comes to one of them, he says: “My Lord, send me back, so that I can do good in what I left behind.” The answer is one word: no.\n\nLook at what he asks for. He does not ask for money, or for more years to enjoy. He asks for one more chance to do something good.\n\nYou have this chance today. What he calls “what I left behind” is your life now: this evening, your family, your money, your free hour.",
+      ar: "﴿حَتَّىٰٓ إِذَا جَآءَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ رَبِّ ٱرۡجِعُونِ • لَعَلِّيٓ أَعۡمَلُ صَٰلِحٗا فِيمَا تَرَكۡتُۚ﴾. والجواب كلمةٌ واحدة: ﴿كـَلَّآ﴾.\n\nانظر ماذا يطلب. لا يطلب مالًا، ولا سنواتٍ أخرى ليستمتع بها. يطلب فرصةً واحدةً أخرى ليعمل شيئًا صالحًا.\n\nوهذه الفرصة عندك اليوم. فالذي سمّاه ﴿فِيمَا تَرَكۡتُۚ﴾ هو حياتك الآن: هذا المساء، وعائلتك، ومالك، وساعتك الفارغة.",
+      ref: "Surah Al-Mu'minun (23:99-100)", refAr: "سورة المؤمنون (٢٣:٩٩-١٠٠)",
       strength: "quran"
     },
     {
-      h: "So what is actually asked of you this week",
-      hAr: "فما المطلوب منك في هذا الأسبوع",
-      en: "The Prophet ﷺ was asked when the Hour would be. He did not give a date. He asked the man back: what have you prepared for it? The man said he had not prepared much — but that he loved Allah and His Messenger. And he was told: you are with the one you love.\n\nThat exchange is the whole subject reduced to something a person can act on tonight. Not a calendar. Not a prediction. A question about what you have made ready, and an answer that turns on attachment rather than on quantity.",
-      ar: "سُئل النبيُّ ﷺ عن الساعة متى هي، فلم يُحدّد وقتًا، وإنما ردّ على السائل: «وماذا أعددتَ لها؟» فقال الرجل إنه لم يُعِدّ لها كثير عملٍ، غير أنه يحبّ الله ورسوله. فقيل له: «أنت مع من أحببت».\n\nوهذا الخبر يردّ الباب كلّه إلى ما يعمله المرء الليلة: لا تقويمًا، ولا تنبّؤًا، بل سؤالًا عمّا أعددتَ، وجوابًا مداره على التعلّق لا على الكثرة.",
-      ref: "Sahih al-Bukhari 3688 — Anas ibn Malik",
+      h: "What should you do this week?",
+      hAr: "ماذا تفعل هذا الأسبوع؟",
+      en: "A man asked the Prophet ﷺ: “When is the Hour?” He did not give him a date. He asked him: “What have you prepared for it?” The man said: “Nothing, except that I love Allah and His Messenger.” He ﷺ said: “You will be with those you love.”\n\nSo do not ask “when?”. Ask “what have I prepared?”. Choose one thing that you would love to have with you on that Day, and do it tonight: two rak'ahs, a debt that you pay, a person that you forgive.",
+      ar: "سأل رجلٌ النبيّ ﷺ: «متى الساعة؟». فلم يعطه تاريخًا، بل سأله: «وَمَاذَا أَعْدَدْتَ لَهَا؟». فقال الرجل: «لا شيء، إلّا أنّي أحبّ الله ورسوله». فقال ﷺ: «أَنْتَ مَعَ مَنْ أَحْبَبْتَ».\n\nفلا تسأل: «متى؟». اسأل: «ماذا أعددتُ؟». واختر شيئًا واحدًا تحبّ أن يكون معك في ذلك اليوم، وافعله الليلة: ركعتين، أو دَينًا تردّه، أو شخصًا تسامحه.",
+      ref: "Sahih al-Bukhari 3688 — Anas ibn Malik", refAr: "صحيح البخاري ٣٦٨٨ — عن أنس بن مالك",
       strength: "hadith"
     }
   ],
 
-  notice: "This section explains what the Quran and the two Sahihs say. It is not a fatwa and it is not a prediction. No date is given here because none was given in the revelation.",
-  noticeAr: "هذا القسم في بيان ما جاء في القرآن والصحيحين، وليس فتوى ولا تنبّؤًا. ولم يُذكر فيه وقتٌ لأنه لم يُذكر في الوحي."
+  notice: "This part explains what the Quran and the sahih hadith say. It is not a fatwa, and it does not guess the future.",
+  noticeAr: "هذا القسم يشرح ما قاله القرآن والأحاديث الصحيحة. وليس فتوى، ولا يخمّن المستقبل."
 };
 
 
@@ -491,71 +460,71 @@ const MEETING_ALLAH = {
    ------------------------------------------------------------ */
 
 const THE_END = {
-  title: "The end itself — from the last sign to the raising",
-  titleAr: "النهاية نفسها — من آخر علامةٍ إلى البعث",
-  lead: "What the Quran describes happening between the final sign and the moment everyone stands up again.",
-  leadAr: "ما يصفه القرآن ممّا يقع بين آخر العلامات وبين قيام الناس من جديد.",
+  title: "From the last sign until people rise again",
+  titleAr: "من آخر علامةٍ إلى أن يقوم الناس",
+  lead: "What does the Quran tell us about the time between the last sign and the moment when everyone stands up again?",
+  leadAr: "ماذا يخبرنا القرآن عن الوقت بين آخر علامةٍ واللحظة التي يقوم فيها الجميع؟",
 
   stages: [
     {
-      h: "The blast — and everything alive dies",
-      hAr: "النفخة — فيموت كلُّ حيّ",
-      plain: "In plain words: the horn is blown once and every living thing dies at the same moment. Not gradually, and not in order — at once.\n\nThe Quran makes one exception: except whom Allah wills. That exception is not explained further, and this page does not fill it in.",
-      plainAr: "بكلامٍ بسيط: يُنفخ في الصور نفخةً واحدةً فيموت كلُّ حيٍّ في اللحظة نفسها. لا تدريجًا ولا على ترتيب، بل دفعةً واحدة.\n\nواستثنى القرآن: ﴿إِلَّا مَن شَآءَ ٱللَّهُۖ﴾. ولم يُفسَّر هذا الاستثناء، ولا تملؤه هذه الصفحة من عندها.",
-      en: "The Trumpet is blown and whoever is in the heavens and the earth falls dead, except whom Allah wills. Not destroyed slowly, not across generations — at a sound.\n\nThe Quran does not name who the exceptions are. Several answers have been suggested. The verse says “except whom Allah wills” and stops, and so does this page.",
-      ar: "يُنفخ في الصور فيصعق ﴿مَن فِي ٱلسَّمَٰوَٰتِ وَمَن فِي ٱلۡأَرۡضِ إِلَّا مَن شَآءَ ٱللَّهُۖ﴾. لا هلاكًا على مهل، ولا عبر أجيال، بل عند صوت.\n\nولم يُسمّ القرآن المستثنَين، وقد ذُكرت في تعيينهم أقوال. والآية قالت ﴿إِلَّا مَن شَآءَ ٱللَّهُۖ﴾ ووقفت، وكذلك تقف هذه الصفحة.",
-      verse: { ar: "وَنُفِخَ فِي ٱلصُّورِ فَصَعِقَ مَن فِي ٱلسَّمَٰوَٰتِ وَمَن فِي ٱلۡأَرۡضِ إِلَّا مَن شَآءَ ٱللَّهُۖ", en: "“And the Trumpet will be blown, and whoever is in the heavens and whoever is on the earth will fall dead, except whom Allah wills.”", ref: "Surah Az-Zumar (39:68)" },
+      h: "The first blow: everyone alive dies",
+      hAr: "النفخة الأولى: يموت كلّ حيّ",
+      plain: "One sound, and this life is over for everyone at the same moment. Nobody finishes what he was doing.\n\n**What it means for you:** do not leave the important things for later: a prayer, a “forgive me”, a debt.",
+      plainAr: "صوتٌ واحد، وتنتهي هذه الحياة على الجميع في اللحظة نفسها. ولا يُكمل أحدٌ ما كان يفعله.\n\n**ماذا يعني هذا لك؟** لا تؤجّل الأشياء المهمّة: صلاةً، أو كلمة «سامحني»، أو دَينًا عليك.",
+      en: "The end does not come slowly, year after year. It comes with one sound. Everyone in the heavens and on the earth falls dead.\n\nThe verse adds: “except those whom Allah wills”. Some people tried to guess who they are. But the verse does not name them, so we do not guess.",
+      ar: "لا تأتي النهاية ببطء، سنةً بعد سنة. إنّها تأتي بصوتٍ واحد. فيموت كلّ من في السماوات والأرض.\n\nوتستثني الآية: ﴿إِلَّا مَن شَآءَ ٱللَّهُۖ﴾. وحاول بعض الناس أن يخمّنوا من هم. لكنّ الآية لم تسمّهم، فلا نخمّن نحن.",
+      verse: { ar: "وَنُفِخَ فِي ٱلصُّورِ فَصَعِقَ مَن فِي ٱلسَّمَٰوَٰتِ وَمَن فِي ٱلۡأَرۡضِ إِلَّا مَن شَآءَ ٱللَّهُۖ", en: "“The Trumpet will be blown, and everyone in the heavens and on the earth will fall dead, except those whom Allah wills.”", ref: "Surah Az-Zumar (39:68)", refAr: "سورة الزمر (٣٩:٦٨)" },
       strength: "quran"
     },
     {
-      h: "The mountains, the seas, the sky",
+      h: "The mountains, the seas and the sky",
       hAr: "الجبال والبحار والسماء",
-      plain: "In plain words: the things people treat as the definition of permanence are the first to go. Mountains are moved and become like carded wool, the seas are set on fire, the sky is rolled up.\n\nThe Quran keeps choosing exactly the objects a person would point at to say: that will always be there.",
-      plainAr: "بكلامٍ بسيط: أوّلُ ما يزول هو ما يجعله الناس مثَلًا في الثبات. تُسيَّر الجبال فتكون ﴿كَٱلۡعِهۡنِ ٱلۡمَنفُوشِ﴾، وتُسجَّر البحار، وتُطوى السماء.\n\nوالقرآن يختار في كلّ مرّةٍ الأشياء التي يُشير إليها المرء فيقول: هذه لا تزول.",
-      en: "The Quran describes the world coming apart in short, hard images, and they are worth reading rather than summarised.\n\nThe mountains are set moving and become a mirage. Then they become like carded wool — the lightest thing there is, blown about.\n\nThe seas are set boiling. The sky becomes like molten metal, then splits open, and the stars scatter.\n\nEvery one of these is a verse. What none of them is, is an explanation. The Quran gives the scene, not the mechanism.",
-      ar: "يصف القرآن انفراط العالم بصورٍ قصيرةٍ شديدة، وقراءتها خيرٌ من تلخيصها.\n\nتُسيَّر الجبال فتكون سرابًا، ثم تصير كالعهن المنفوش — أخفّ ما يكون، تذروه الريح.\n\nوتُسجَّر البحار. وتكون السماء كالمُهل، ثم تنشقّ، وتنكدر النجوم.\n\nوكلُّ واحدةٍ من هذه آية. وليست واحدةٌ منها تفسيرًا للكيفيّة: فالقرآن أعطى المشهد ولم يُعطِ الآليّة.",
+      plain: "Everything that looks fixed today will move one day. Only what you did for Allah stays.\n\n**What it means for you:** enjoy your house, your car and your job, but do not build your whole heart on them.",
+      plainAr: "كلّ ما يبدو ثابتًا اليوم سيتحرّك يومًا ما. ولا يبقى إلّا ما عملتَه لله.\n\n**ماذا يعني هذا لك؟** استمتع ببيتك وسيّارتك وعملك، لكن لا تعلّق قلبك كلّه بها.",
+      en: "When we want to say that something never moves, we say: like a mountain. The Quran tells us that exactly these things will go.\n\nThe mountains move and become like soft wool. The seas are set on fire. The sky becomes like melted metal, and then it splits open.\n\nThe Quran shows us the picture. It does not tell us how it happens.",
+      ar: "حين نريد أن نقول إنّ شيئًا لا يتحرّك أبدًا نقول: كالجبل. والقرآن يخبرنا أنّ هذه الأشياء بالذات ستزول.\n\nتتحرّك الجبال وتصير كالصوف الناعم. وتشتعل البحار. وتصير السماء كالمعدن المذاب، ثمّ تنشقّ.\n\nالقرآن يُرينا الصورة. ولا يخبرنا كيف يحدث ذلك.",
       verses: [
-        { ar: "وَسُيِّرَتِ ٱلۡجِبَالُ فَكَانَتۡ سَرَابًا", en: "“And the mountains are set in motion and become a mirage.”", ref: "Surah An-Naba (78:20)" },
-        { ar: "وَتَكُونُ ٱلۡجِبَالُ كَٱلۡعِهۡنِ ٱلۡمَنفُوشِ", en: "“And the mountains will be like carded wool.”", ref: "Surah Al-Qari'ah (101:5)" },
-        { ar: "وَإِذَا ٱلۡبِحَارُ سُجِّرَتۡ", en: "“And when the seas are set boiling.”", ref: "Surah At-Takwir (81:6)" },
-        { ar: "يَوۡمَ تَكُونُ ٱلسَّمَآءُ كَٱلۡمُهۡلِ", en: "“The Day the sky will be like molten metal.”", ref: "Surah Al-Ma'arij (70:8)" },
-        { ar: "فَإِذَا ٱنشَقَّتِ ٱلسَّمَآءُ فَكَانَتۡ وَرۡدَةٗ كَٱلدِّهَانِ", en: "“And when the heaven splits open and becomes rose-coloured like oil.”", ref: "Surah Ar-Rahman (55:37)" }
+        { ar: "وَسُيِّرَتِ ٱلۡجِبَالُ فَكَانَتۡ سَرَابًا", en: "“And the mountains will be moved away and become like a mirage.”", ref: "Surah An-Naba (78:20)", refAr: "سورة النبأ (٧٨:٢٠)" },
+        { ar: "وَتَكُونُ ٱلۡجِبَالُ كَٱلۡعِهۡنِ ٱلۡمَنفُوشِ", en: "“And the mountains will be like soft wool, pulled apart.”", ref: "Surah Al-Qari'ah (101:5)", refAr: "سورة القارعة (١٠١:٥)" },
+        { ar: "وَإِذَا ٱلۡبِحَارُ سُجِّرَتۡ", en: "“And when the seas are set on fire.”", ref: "Surah At-Takwir (81:6)", refAr: "سورة التكوير (٨١:٦)" },
+        { ar: "يَوۡمَ تَكُونُ ٱلسَّمَآءُ كَٱلۡمُهۡلِ", en: "“The Day when the sky will be like melted metal.”", ref: "Surah Al-Ma'arij (70:8)", refAr: "سورة المعارج (٧٠:٨)" },
+        { ar: "فَإِذَا ٱنشَقَّتِ ٱلسَّمَآءُ فَكَانَتۡ وَرۡدَةٗ كَٱلدِّهَانِ", en: "“And when the sky splits open and becomes red like a rose, like oil.”", ref: "Surah Ar-Rahman (55:37)", refAr: "سورة الرحمن (٥٥:٣٧)" }
       ],
-      notEstablished: "A common modern habit is to explain these verses with chemistry or physics — the seas burning explained by separating water into hydrogen and oxygen, or the contraction of time explained by relativity. That is not tafsir, and no early scholar read them that way. It is also a bad trade: a verse tied to a scientific claim rises and falls with that claim. The verses are given here as they are.",
-      notEstablishedAr: "وقد شاع حديثًا تفسير هذه الآيات بالكيمياء أو الفيزياء: كتعليل اشتعال البحار بفصل الماء إلى هيدروجين وأكسجين، أو تعليل تقارب الزمان بالنسبيّة. وليس هذا تفسيرًا، ولا قرأها به أحدٌ من المتقدّمين. وهو صفقةٌ خاسرة: فالآية إذا عُلّقت بدعوى علميّةٍ سقطت بسقوطها. فسِيقت الآيات هنا كما هي.",
+      notEstablished: "Some people today explain these verses with chemistry or physics. They say, for example, that the seas burn because water turns into hydrogen and oxygen. No early scholar said this, and no verse says it. If the theory is wrong one day, people will think that the verse is wrong. So we leave the verses as they are.",
+      notEstablishedAr: "بعض الناس اليوم يفسّرون هذه الآيات بالكيمياء أو الفيزياء. فيقولون مثلًا إنّ البحار تشتعل لأنّ الماء يتحوّل إلى هيدروجين وأكسجين. ولم يقل هذا أحدٌ من العلماء الأوائل، ولا قالته آية. وإذا ظهر يومًا أنّ النظريّة خطأ، فسيظنّ الناس أنّ الآية خطأ. فنترك الآيات كما هي.",
       strength: "quran"
     },
     {
-      h: "The earth left flat and empty — and the question nobody answers",
-      hAr: "الأرض تُترك ممدودةً خالية — والسؤال الذي لا يُجيبه أحد",
-      plain: "In plain words: the earth is left completely level and bare — no buildings, no landmarks, nothing anyone built.\n\nThen a question is asked out loud with nobody left to answer it: to whom belongs the sovereignty today? And it is answered by the One who asked.",
-      plainAr: "بكلامٍ بسيط: تُترك الأرض قاعًا صفصفًا مستويةً عاريةً: لا بناءَ ولا معلَمَ ولا أثرَ لشيءٍ صنعه أحد.\n\nثم يُنادى بسؤالٍ ولا أحد يُجيب: ﴿لِّمَنِ ٱلۡمُلۡكُ ٱلۡيَوۡمَۖ﴾. فيُجيب عنه السائلُ سبحانه.",
-      en: "The earth is stretched out, throws up what is inside it, and empties. No mountain, no landmark, nothing to hide behind.\n\nThen the Quran records a question asked into a world with nobody left in it: “To whom belongs the sovereignty this Day?” There is no one to answer, so the answer comes from the One who asked: “To Allah, the One, the Prevailing.”",
-      ar: "تُمدّ الأرض وتُلقي ما في جوفها وتتخلّى: لا جبل، ولا معلَم، ولا ما يُستتر به.\n\nثم يحكي القرآن سؤالًا يُلقى في عالمٍ لم يبقَ فيه أحد: ﴿لِّمَنِ ٱلۡمُلۡكُ ٱلۡيَوۡمَۖ﴾. فلا مُجيب، فيأتي الجواب من السائل سبحانه: ﴿لِلَّهِ ٱلۡوَٰحِدِ ٱلۡقَهَّارِ﴾.",
+      h: "The earth is flat and empty, and Allah asks one question",
+      hAr: "الأرض فارغةٌ مستوية، والله يسأل سؤالًا واحدًا",
+      plain: "Today many people think that they own something: a house, a company, a country. On that Day nobody owns anything.\n\n**What it means for you:** use what you have while it is still in your hands.",
+      plainAr: "اليوم يظنّ كثيرٌ من الناس أنّهم يملكون شيئًا: بيتًا، أو شركة، أو بلدًا. وفي ذلك اليوم لا يملك أحدٌ شيئًا.\n\n**ماذا يعني هذا لك؟** استعمل ما عندك في الخير وهو ما زال في يدك.",
+      en: "The earth is stretched out. It throws out what is inside it and becomes empty. There is no mountain, no building, no place to hide.\n\nThen the question comes: “Who does the kingdom belong to today?” And the answer: “To Allah, the One, the All-Powerful.” Some scholars said that this is when nobody is left alive to answer. Others said that it is when all people stand before Him.\n\nAnd a sahih hadith says that Allah will hold the earth and fold up the heavens, and say: “I am the King. Where are the kings of the earth?” (Sahih al-Bukhari 4812)",
+      ar: "تُمدّ الأرض، وتُخرج ما في داخلها، وتصير فارغة. فلا جبل، ولا مبنى، ولا مكان يختبئ فيه أحد.\n\nثمّ يأتي السؤال: ﴿لِّمَنِ ٱلۡمُلۡكُ ٱلۡيَوۡمَۖ﴾. والجواب: ﴿لِلَّهِ ٱلۡوَٰحِدِ ٱلۡقَهَّارِ﴾. وقال بعض العلماء إنّ هذا حين لا يبقى أحدٌ حيًّا ليجيب. وقال آخرون إنّه حين يقف الناس كلّهم أمامه.\n\nوفي حديثٍ صحيحٍ أنّ الله يقبض الأرض ويطوي السماوات ثمّ يقول: «أَنَا الْمَلِكُ، أَيْنَ مُلُوكُ الْأَرْضِ؟» (صحيح البخاري ٤٨١٢).",
       verses: [
-        { ar: "وَإِذَا ٱلۡأَرۡضُ مُدَّتۡ • وَأَلۡقَتۡ مَا فِيهَا وَتَخَلَّتۡ", en: "“And when the earth is spread out, and casts out what is within it and becomes empty.”", ref: "Surah Al-Inshiqaq (84:3-4)" },
-        { ar: "لِّمَنِ ٱلۡمُلۡكُ ٱلۡيَوۡمَۖ لِلَّهِ ٱلۡوَٰحِدِ ٱلۡقَهَّارِ", en: "“To whom belongs the sovereignty this Day? To Allah, the One, the Prevailing.”", ref: "Surah Ghafir (40:16)" }
+        { ar: "وَإِذَا ٱلۡأَرۡضُ مُدَّتۡ • وَأَلۡقَتۡ مَا فِيهَا وَتَخَلَّتۡ", en: "“And when the earth is stretched out, and throws out what is in it and becomes empty.”", ref: "Surah Al-Inshiqaq (84:3-4)", refAr: "سورة الانشقاق (٨٤:٣-٤)" },
+        { ar: "لِّمَنِ ٱلۡمُلۡكُ ٱلۡيَوۡمَۖ لِلَّهِ ٱلۡوَٰحِدِ ٱلۡقَهَّارِ", en: "“Who does the kingdom belong to today? To Allah, the One, the All-Powerful.”", ref: "Surah Ghafir (40:16)", refAr: "سورة غافر (٤٠:١٦)" }
       ],
       strength: "quran"
     },
     {
-      h: "Forty — and the one bone that does not decay",
-      hAr: "أربعون — والعظم الذي لا يبلى",
-      plain: "In plain words: there is a gap of forty between the two blasts. Abu Hurairah was asked forty what — forty days, months, years? — and he said: I refuse to answer. That is in al-Bukhari, and it is a companion declining to guess.\n\nAnd one part of the body does not decay: the tailbone. From it the person is put together again — which is why what comes back is you, not a copy of you.",
-      plainAr: "بكلامٍ بسيط: بين النفختين أربعون. وسُئل أبو هريرة: أربعون ماذا؟ أربعون يومًا؟ شهرًا؟ سنة؟ فقال: أبيت. والخبرُ في البخاريّ، وهو صحابيٌّ يمتنع عن الظنّ.\n\nوشيءٌ واحدٌ من البدن لا يبلى: عَجْبُ الذَّنَب. ومنه يُركَّب الخلقُ ثانيةً — ولهذا كان العائدُ **أنت**، لا نسخةً منك.",
-      en: "Between the two blasts there is a gap, and the hadith gives its length as a number with no unit. Abu Hurairah was asked: forty days? He refused to say. Forty months? He refused. Forty years? He refused.\n\nThat refusal is itself worth noticing. The companion who narrated it would not fill in what he had not been told, and neither should anyone else.\n\nIn the same narration: everything of a human being decays except one bone — the coccyx, the very base of the spine — and from it the person is put together again.",
-      ar: "بين النفختين مدّة، وجاء في الحديث عددُها بلا وحدة. سُئل أبو هريرة: أربعون يومًا؟ فأبى. أربعون شهرًا؟ فأبى. أربعون سنة؟ فأبى.\n\nوهذا الإباء نفسه ممّا يُتأمَّل: فالصحابيُّ الراوي امتنع أن يملأ ما لم يُخبَر به، وكذلك ينبغي لغيره.\n\nوفي الحديث نفسه: يبلى كلُّ شيءٍ من الإنسان إلا عظمًا واحدًا، وهو عَجْبُ الذَّنَب، أسفلُ الصلب، ومنه يُركَّب الخلق.",
-      verse: { ar: "", en: "“Between the two blowings of the trumpet there will be forty.” … “Everything of the human body will decay except the coccyx bone, and from it the creation will be put together again.”", ref: "Sahih al-Bukhari 4814 and 4935 — Abu Hurairah" },
+      h: "“Forty”, and one small bone that stays",
+      hAr: "«أربعون»، وعظمٌ صغيرٌ يبقى",
+      plain: "You will come back as yourself, not as a copy of yourself.\n\n**What it means for you:** learn from Abu Hurairah. When someone asks you about the religion and you are not sure, say: “I do not know.”",
+      plainAr: "ستعود أنت نفسك، لا نسخةٌ منك.\n\n**ماذا يعني هذا لك؟** تعلّم من أبي هريرة. إذا سألك أحدٌ عن شيءٍ في الدين ولستَ متأكّدًا، فقل: «لا أعلم».",
+      en: "Between the first blow and the second there are “forty”. Forty what? People asked Abu Hurairah: “Forty days?” He said: “I will not say.” “Forty months?” “I will not say.” “Forty years?” “I will not say.” He would not say something that he was not sure of.\n\nThe same hadith says that everything in the body decays, except one small bone at the bottom of the back. From it people are put together again.",
+      ar: "بين النفخة الأولى والثانية «أربعون». أربعون ماذا؟ سأل الناس أبا هريرة: «أربعون يومًا؟». قال: «أبيتُ»، أي لا أقول. «أربعون شهرًا؟». قال: «أبيتُ». «أربعون سنة؟». قال: «أبيتُ». فلم يقل شيئًا ليس متأكّدًا منه.\n\nوفي الحديث نفسه أنّ كلّ شيءٍ في الجسد يبلى، إلّا عظمًا صغيرًا في أسفل الظهر، اسمه عَجْبُ الذَّنَب. ومنه يُركَّب الناس مرّةً أخرى.",
+      verse: { ar: "", en: "“Between the two blows of the Trumpet there are forty.” … “Everything of a person decays except the tailbone. From it the body is put together again.”", ref: "Sahih al-Bukhari 4814 and 4935; Sahih Muslim 2955 — Abu Hurairah", refAr: "صحيح البخاري ٤٨١٤ و٤٩٣٥؛ وصحيح مسلم ٢٩٥٥ — عن أبي هريرة" },
       strength: "hadith"
     },
     {
-      h: "The raising — rain, and people coming up like plants",
-      hAr: "البعث — مطرٌ، وخروجُ الناس كما ينبت النبات",
-      plain: "In plain words: water is sent down and people grow out of the earth the way plants do after rain.\n\nThe image is chosen on purpose. Reviving dead ground is something everyone has already watched happen — so the argument is not asking you to imagine something new, it is pointing at something you see every year.",
-      plainAr: "بكلامٍ بسيط: يُنزَّل ماءٌ فينبت الناس من الأرض كما ينبت الزرعُ بعد المطر.\n\nوالتشبيهُ مقصود: فإحياءُ الأرض بعد موتها أمرٌ رآه كلُّ أحد. فليست الحجّةُ تطلب منك أن تتخيّل شيئًا جديدًا، وإنما تُشير إلى ما تراه كلّ سنة.",
-      en: "Then rain comes down and human beings grow out of the earth the way vegetation grows. The image in the narrations is agricultural, not mechanical: something is planted, something rains, something comes up.\n\nAnd the ground they are gathered on is described in Sahih al-Bukhari as reddish-white land like a pure loaf of bread — with, the narrator adds, no landmark on it for anybody. Nowhere to go, and nothing to recognise.",
-      ar: "ثم يُنزل الله مطرًا، فينبت الناس من الأرض كما ينبت النبات. والصورة في الأخبار زراعيّةٌ لا آليّة: بذرٌ يُوضع، ومطرٌ ينزل، وخَلقٌ يخرج.\n\nوالأرض التي يُجمعون عليها موصوفةٌ في صحيح البخاري بأنها أرضٌ بيضاء يعلوها حمرة كقُرصة النقيّ — قال الراوي: ليس فيها معلمٌ لأحد. فلا موضعَ يُقصد، ولا شيءَ يُعرَف.",
-      verse: { ar: "", en: "“The people will be gathered on the Day of Resurrection on reddish-white land like a pure loaf of bread.” Sahl added: that land will have no landmark for anybody.", ref: "Sahih al-Bukhari 6521 — Sahl ibn Sa'd" },
+      h: "People come out of the earth like plants",
+      hAr: "يخرج الناس من الأرض كما يخرج النبات",
+      plain: "You see this every year: dry, dead ground, then rain, then green plants. The One who does this can bring you back too.",
+      plainAr: "أنت ترى هذا كلّ سنة: أرضٌ جافّةٌ ميّتة، ثمّ مطر، ثمّ زرعٌ أخضر. والذي يفعل هذا قادرٌ أن يعيدك أنت أيضًا.",
+      en: "Allah sends down water from the sky, and people grow out of the earth the way plants grow after rain (Sahih Muslim 2955).\n\nThen they are gathered on a new ground. It is white with a little red, like a loaf of pure bread. There is no mark on it: no house, no road, nothing that you know.",
+      ar: "يُنزل الله ماءً من السماء، فيخرج الناس من الأرض كما ينبت الزرع بعد المطر (صحيح مسلم ٢٩٥٥).\n\nثمّ يُجمعون على أرضٍ جديدة. لونها أبيض فيه حمرةٌ قليلة، كرغيف الخبز النقيّ. وليس عليها علامة: لا بيت، ولا طريق، ولا شيء تعرفه.",
+      verse: { ar: "", en: "“People will be gathered on the Day of Resurrection on a white land with a little red in it, like a loaf of pure bread.” The narrator added: there is no mark on it for anyone.", ref: "Sahih al-Bukhari 6521 — Sahl ibn Sa'd", refAr: "صحيح البخاري ٦٥٢١ — عن سهل بن سعد" },
       strength: "hadith"
     }
 
@@ -566,139 +535,177 @@ const THE_END = {
    complete list, and it says so. The long popular lists mix authentic
    narrations with weak ones freely, which is what this site does not do. */
 const MINOR_SIGNS = {
-  title: "The smaller signs — some already past",
-  titleAr: "العلامات الصغرى — وبعضها قد مضى",
-  lead: "Not all of it is in the future. Some of these the Prophet ﷺ named as already happening in his own lifetime.",
-  leadAr: "ليس كلُّ ذلك في المستقبل، فبعضها سمّاه النبيُّ ﷺ واقعًا في زمانه.",
+  title: "The small signs: some have already happened",
+  titleAr: "العلامات الصغرى: بعضها قد حدث",
+  lead: "Not all of the signs are in the future. Under each one you will read whether it has happened, and how we know.",
+  leadAr: "ليست كلّ العلامات في المستقبل. وتحت كلّ علامةٍ ستقرأ هل حدثت أم لا، وكيف عرفنا.",
   items: [
-    { en: "His own being sent. He said: “I have been sent, and the Hour, like these two” — and here he did something with his hands, which the narration records and which is the whole point of the statement.\n\nWHAT HE ACTUALLY DID: he held up his index finger and the middle finger beside it, joined together. Two fingers side by side, touching.\n\nAnd that is the meaning. He was not saying the Hour is far. He was saying that between his being sent and the Hour there is only the gap between these two fingers — and the only gap between them is that one is slightly longer than the other. In another wording he said exactly that: they are like these two, and one has almost nothing on the other.\n\nSo the sign is not something still to come. It happened. He himself, standing there, was the sign — and he was showing his companions with his hand how little was left.",
-      ar: "بعثته نفسها. قال ﷺ: «بُعثتُ أنا والساعة كهاتين»، وصنع بيده شيئًا نقلته الرواية، وفيه مقصود الحديث كلّه.\n\nوالذي صنعه: أنه رفع السبّابة والوسطى التي تليها مقرونتين، إصبعين متلاصقتين.\n\nوهذا هو المعنى. فلم يُرد أنّ الساعة بعيدة، وإنما أراد أنّ بين بعثته وبين الساعة قدرَ ما بين هاتين الإصبعين، وليس بينهما إلا فضلُ إحداهما على الأخرى في الطول. وجاء في لفظٍ آخر التصريح بذلك: كهاتين، وما كادت إحداهما تفضل الأخرى.\n\nفالعلامة إذن ليست منتظَرة، بل قد وقعت. وهو ﷺ قائمٌ بينهم كان هو العلامة، وكان يُري أصحابه بيده كم بقي.",
+    {
+      h: "The Prophet ﷺ himself",
+      hAr: "النبيّ ﷺ نفسه",
+      en: "The first sign is that he ﷺ was sent to us. He said: “I was sent, and the Hour, like these two.” And he held his pointing finger and his middle finger close together.\n\nWhat does that mean? The two fingers are neighbours, and there is no other finger between them. He is the last prophet. After him we do not wait for another prophet. What comes next is the Hour.",
+      ar: "أوّل علامةٍ أنّ الله أرسل إلينا النبيّ ﷺ. قال: «بُعِثْتُ أَنَا وَالسَّاعَةُ كَهَاتَيْنِ»، وضمّ إصبعيه: السبّابة والوسطى.\n\nفما معنى ذلك؟ الإصبعان جارتان، وليس بينهما إصبعٌ أخرى. وهو ﷺ آخر الأنبياء، فلا ننتظر بعده نبيًّا آخر. والذي يأتي بعده هو الساعة.",
       status: "happened",
-      when: "Around 610 CE, when revelation began — roughly thirteen years before the migration to Madinah.\n\nThis is the only sign on the whole page that was ALREADY COMPLETE while he was saying it. He was not predicting it; he was standing in it, holding up two fingers.",
-      whenAr: "نحو سنة ٦١٠م، حين ابتدأ الوحي — قبل الهجرة بنحو ثلاث عشرة سنة.\n\nوهذه هي العلامة الوحيدة في الصفحة كلِّها التي كانت **قد تمّت** وهو يتكلّم بها. فما كان يُخبر عن غيب، وإنما كان قائمًا فيها رافعًا إصبعيه.",
-      ref: "Sahih al-Bukhari 6503 and 4936 — Sahl ibn Sa'd", strength: "hadith" },
-    { en: "The splitting of the moon, which Surah Al-Qamar opens with: “The Hour has drawn near, and the moon has split.”",
-      ar: "انشقاق القمر، وقد افتُتحت به سورة القمر: ﴿ٱقۡتَرَبَتِ ٱلسَّاعَةُ وَٱنشَقَّ ٱلۡقَمَرُ﴾.",
+      when: "Around the year 610 CE, when the Quran began to come down to him. That was about thirteen years before he moved to Madinah.",
+      whenAr: "نحو سنة ٦١٠م، حين بدأ القرآن ينزل عليه. وكان ذلك قبل الهجرة إلى المدينة بنحو ثلاث عشرة سنة.",
+      ref: "Sahih al-Bukhari 6503 and 6504; Sahih Muslim 2951 — Sahl ibn Sa'd and Anas",
+      refAr: "صحيح البخاري ٦٥٠٣ و٦٥٠٤؛ وصحيح مسلم ٢٩٥١ — عن سهل بن سعد وأنس",
+      strength: "hadith"
+    },
+    {
+      h: "The moon split in two",
+      hAr: "انشقاق القمر",
+      en: "The people of Makkah asked the Prophet ﷺ to show them a sign. The moon split into two parts, and he said to them: “Be witnesses.”\n\nSurah Al-Qamar begins with it: “The Hour has come near, and the moon has split.”",
+      ar: "طلب أهل مكّة من النبيّ ﷺ أن يُريهم آية. فانشقّ القمر نصفين، وقال لهم: «اشْهَدُوا».\n\nوبهذا تبدأ سورة القمر: ﴿ٱقۡتَرَبَتِ ٱلسَّاعَةُ وَٱنشَقَّ ٱلۡقَمَرُ﴾.",
       status: "happened",
-      when: "In Makkah, before the migration to Madinah. It is narrated in both al-Bukhari and Muslim, from more than one companion, that the people of Makkah asked him for a sign and the moon split in two.\n\nA precise year is NOT given. Some historians place it around five years before the Hijrah, but that is their estimate and not something the narrations fix, so this page does not state a year as though it were established.",
-      whenAr: "بمكّة، قبل الهجرة إلى المدينة. وهو في البخاريّ ومسلم جميعًا، من غير وجه، أنّ أهل مكّة سألوه آيةً فانشقّ القمر فِرقتين.\n\nولم تُحدَّد سنةٌ بعينها. وقدّره بعض المؤرّخين بنحو خمس سنين قبل الهجرة، وذلك تقديرُهم لا تنصّ عليه الرواية، فلا تُثبت هذه الصفحة سنةً كأنها ثابتة.",
-      ref: "Surah Al-Qamar (54:1); also al-Bukhari and Muslim", strength: "quran" },
-    { en: "The contraction of time — that a period passes faster than it used to. It is in the narrations, and it is better kept as it was said than explained with physics.",
-      ar: "تقارب الزمان، وأنّ المدّة تمرّ أسرع ممّا كانت. وهو في الأخبار، وإبقاؤه على ما قيل أولى من تفسيره بالفيزياء.",
+      when: "In Makkah, before the Hijrah. More than one Companion told us about it.\n\nWhich year? The hadith does not say. Some historians said about five years before the Hijrah, but that is only what they thought was likely.",
+      whenAr: "في مكّة، قبل الهجرة. وأخبرنا بذلك أكثر من صحابيّ.\n\nفي أيّ سنة؟ لم يذكر الحديث ذلك. وقال بعض المؤرّخين إنّه كان قبل الهجرة بنحو خمس سنوات، لكنّ هذا هو ما رأوه أقرب فقط.",
+      ref: "Surah Al-Qamar (54:1); Sahih al-Bukhari 3636 and 3637; Sahih Muslim 2800 and 2802",
+      refAr: "سورة القمر (٥٤:١)؛ وصحيح البخاري ٣٦٣٦ و٣٦٣٧؛ وصحيح مسلم ٢٨٠٠ و٢٨٠٢",
+      strength: "quran"
+    },
+    {
+      h: "Time passes quickly",
+      hAr: "يمرّ الوقت بسرعة",
+      en: "The Prophet ﷺ said that near the Hour the times will come close together. Another hadith explains it: a year is like a month, a month is like a week, a week is like a day, a day is like an hour, and an hour is like the time that a small flame burns.",
+      ar: "أخبر النبيّ ﷺ أنّ الزمان يتقارب قبل الساعة. وشرح ذلك حديثٌ آخر: تكون السنة كالشهر، والشهر كالأسبوع، والأسبوع كاليوم، واليوم كالساعة، والساعة كوقت احتراق شعلةٍ صغيرة.",
       status: "disputed",
-      when: "No date can be given, because the scholars do not agree on what it means. Some read it as blessing being removed from time, so that a day passes with nothing achieved in it. Others read it as distances shrinking, which later scholars connected to travel and communication.\n\nThis page will not pick one and attach a century to it. A sign whose meaning is disputed cannot be dated, and claiming otherwise is how people end up announcing that we are certainly the last generation.",
-      whenAr: "لا يُضبط له تاريخ، لأنّ العلماء لم يتّفقوا على معناه. فحمله بعضهم على نزع البركة من الوقت حتى تمضي المدّة ولا يُنجَز فيها شيء. وحمله آخرون على تقارب المسافات، وربطه المتأخّرون بالأسفار ووسائل الاتّصال.\n\nولن تختار هذه الصفحة قولًا ثم تُلحق به قرنًا. فما اختُلف في معناه لا يُؤرَّخ، ومن ادّعى غير ذلك فمن هذا الباب جاء من يُعلن أنّا آخر جيلٍ يقينًا.",
-      ref: "Sahih al-Bukhari, Book of Fitan", strength: "hadith" },
-
-    { h: "The awaited Mahdi — what is established, and what is not",
-      hAr: "المهديّ المنتظَر — ما ثبت منه وما لم يثبت",
-      en: "Almost everyone has heard of him, and almost nobody has been told which parts of what they heard have a chain behind them. So, in order.\n\n**WHAT IS IN THE TWO SAHIHS.** One piece, and it is the piece people usually attach to the Mahdi without realising it is the only strong part: **an army is sent against a man who has taken refuge at the Kaaba, and when they reach al-Bayda' — the open ground between Makkah and Madinah — the earth swallows them.** That is in Sahih Muslim, from Umm Salamah and from Hafsah رضي الله عنهما.\n\nNow read what that text does **not** say. It gives **no number**. It names **no country** they came from. And it does **not name the Mahdi at all** — it says **a man seeking refuge at the House**. Everything beyond that came later.\n\n**WHAT IS OUTSIDE THE TWO SAHIHS.** The narrations that name the Mahdi are in Sunan Abu Dawud, Jami at-Tirmidhi and Sunan Ibn Majah. They say he is from the family of the Prophet ﷺ, that his name matches his, and that he fills the earth with justice as it was filled with injustice (Abu Dawud 4282 and 4285). Umm Salamah's narration adds the detail that people come to a man **who does not want it**, and pledge allegiance to him between the Rukn and the Maqam (Abu Dawud 4286).\n\n**AND THE SCHOLARS DIFFER, GENUINELY.** Ibn Taymiyyah, Ibn Kathir, as-Suyuti and al-Albani held that the reports, taken together, reach a level that must be accepted. Ibn Khaldun examined the chains one by one in his Muqaddimah and found most of them weak. Both positions are real scholarship and neither is fringe. What is agreed is that **no single Mahdi narration is in al-Bukhari or Muslim.**\n\n**HE IS NOT ONE OF THE TEN.** The ten major signs on this page are the ten named in one hadith in Sahih Muslim. He is not among them, and this page will not add him to a list the text did not put him on.\n\n**AND THE TITLE ITSELF IS NOT HIS ALONE.** This quietly settles most of what has been built on the word, and it sits inside a hadith almost every Muslim has already heard. In al-Irbad ibn Sariyah's narration of the farewell exhortation, he صلى الله عليه وسلم said: **عَلَيْكُمْ بِسُنَّتِي وَسُنَّةِ الْخُلَفَاءِ الرَّاشِدِينَ الْمَهْدِيِّينَ مِنْ بَعْدِي** — hold to my sunnah and the sunnah of the rightly guided caliphs after me (Sunan Abu Dawud 4607, outside the two Sahihs, authenticated by al-Albani).\n\nRead the word in the middle. **Al-mahdiyyin** — **the guided ones.** Abu Bakr was a mahdi. Omar was a mahdi. Osman and Ali were mahdiyyin. It is a description Allah gives to a ruler He guides, not the name of a unique office belonging to one man at the end of time. The man at the end of time carries it because it is true of him — exactly as it was true of five men who are already buried.\n\nThat one word takes most of the weight off the question, and it explains something else: the earliest Muslims were not sitting and waiting for anybody. The mahdiyyin were in front of them.\n\n**AND THESE ARE NOT THE TWELVE IMAMS OF THE SHIA.** It has to be said plainly, because a reader who has heard the number used that way will assume it, and the assumption is wrong. The hadith of the twelve is **in both Sahihs** — al-Bukhari 7222 and Sahih Muslim, from Jabir ibn Samurah, who heard it sitting beside his father — and it was written down in our books before that doctrine existed. Three things in the wording rule the reading out:\n\n• **كُلُّهُمْ مِنْ قُرَيْشٍ — all of them from Quraysh.** Quraysh is the whole tribe. The hadith does not say **from my family**, or **from the people of my house**, or **from Ali**. The twelve imams are one narrow line of descent. If that were the meaning, the wording for it existed and was not used.\n\n• **لَا يَزَالُ الدِّينُ قَائِمًا ... أَوْ يَكُونَ عَلَيْكُمُ اثْنَا عَشَرَ خَلِيفَةً** — **the religion remains standing... or there will be over you twelve caliphs.** **Over you.** Ruling. And the religion standing **through** them. Eleven of the twelve imams never ruled anything at all, and the twelfth, by that doctrine's own account, never appeared. A hadith about rulers under whom the religion stays established cannot be describing men who held no authority. **Ibn Kathir argues exactly this**, and Ibn Hajar takes up the claim and rejects it in Fath al-Bari.\n\n• **The scholars who read it name real rulers** — the rightly guided, and after them men such as Mu'awiyah, Ibn az-Zubayr and Omar ibn Abd al-Aziz. Men who actually governed, in recorded history.\n\nSo the matching number is a later claim laid on a hadith that was already ours. That is the reason this page keeps it rather than avoiding it: **a text in both Sahihs is not surrendered because somebody else misuses it.**\n\n**WHERE HE FALLS IN THE ORDER — and this page calls it a reconstruction.** There is a reading, argued carefully, that he comes at the END of a period of Muslim strength rather than at its beginning: that a community rises, unites and rules first, and he is the last of its rulers rather than the man who starts it. Four texts are put together to build it, and every one of them is sound:\n\n• **Twelve rulers, all from Quraysh** — **Sahih al-Bukhari 7222, agreed upon.** Al-Bukhari's wording is **amir**, ruler; Muslim's is **khalifah**.\n\n• **The caliphate of prophethood is thirty years, then Allah gives the dominion to whom He wills** — Sunan Abu Dawud 4646 and 4647, outside the two Sahihs, authenticated by al-Albani. Counted from his death in 11 AH, thirty years lands exactly on al-Hasan's abdication in 41 AH, the Year of Unity. So the twelve cannot simply be the caliphs of history — history's caliphs run into the hundreds, and the rightly guided are five.\n\n• **The caliphate settling in the holy land** — يَا ابْنَ حَوَالَةَ إِذَا رَأَيْتَ الْخِلَافَةَ قَدْ نَزَلَتْ أَرْضَ الْمُقَدَّسَةِ — Sunan Abu Dawud 2535, outside the two Sahihs, authenticated by al-Albani.\n\n• **A secure truce with the Romans, a joint campaign, then their treachery and the Malhamah** — Sunan Abu Dawud 4292, from Dhu Mikhbar. The argument drawn from it is that a truce needs a single body able to make one, and that dozens of separate states cannot sign anything together. That inference is reasonable. It is still an inference, and it is not what the text says.\n\n**WHAT THIS PAGE WILL NOT DO WITH THEM.** The four texts are sound at the grades given. The **arrangement** of them into an order is a scholar's reconstruction, and calling it certain is a step past the evidence. The commentators have never agreed on who the twelve are: Ibn Hajar sets out the positions in Fath al-Bari and declines to settle it, al-Qurtubi held that they had not all appeared yet, and others counted them among rulers long dead. So this page reports the reading, names it as a reading, and refuses to turn it into a timetable.\n\n**BUT ONE THING IN IT HOLDS WHATEVER THE ORDER TURNS OUT TO BE**, because it does not rest on the reconstruction at all: on every reading, a working Muslim community exists before he does. That is not an inference — it is in the narrations themselves, and it is in the section “Will we rise again?” further down this page.",
-      ar: "قد سمع به كلُّ أحدٍ تقريبًا، ولم يُخبَر أحدٌ تقريبًا أيُّ ما سمعه له إسناد. فلنُرتّب.\n\n**ما في الصحيحين.** موضعٌ واحد، وهو الذي يُعلّقه الناس بالمهديّ ولا يدرون أنه القويُّ وحده: **أنّ جيشًا يُبعث إلى رجلٍ عاذ بالبيت، فإذا كانوا بالبيداء — وهي ما بين مكّة والمدينة — خُسف بهم.** وهو في صحيح مسلم عن أمّ سلمة وعن حفصة رضي الله عنهما.\n\nثم انظر ما **لا** يقوله النصّ: ليس فيه **عدد**، ولا **بلدٌ** خرجوا منه، **ولا ذِكرٌ للمهديّ أصلًا** — وإنما فيه: **يَعُوذُ عَائِذٌ بِالْبَيْتِ**. وما وراء ذلك متأخّر.\n\n**وما خارج الصحيحين.** الروايات التي تسمّي المهديّ في سنن أبي داود وجامع الترمذي وسنن ابن ماجه، وفيها أنه من أهل بيت النبيّ ﷺ، وأنّ اسمه يواطئ اسمه، وأنه يملأ الأرض قسطًا وعدلًا كما مُلئت جورًا وظلمًا (أبو داود ٤٢٨٢ و٤٢٨٥). وفي حديث أمّ سلمة زيادةٌ لطيفة: أنّ الناس يأتون رجلًا **وهو كاره**، فيبايعونه بين الركن والمقام (أبو داود ٤٢٨٦).\n\n**واختلف أهل العلم اختلافًا حقيقيًّا.** فذهب ابن تيمية وابن كثير والسيوطي والألباني إلى أنّ الأحاديث بمجموعها تبلغ حدًّا يجب قبوله. ونظر ابن خلدون في «المقدّمة» في أسانيدها حديثًا حديثًا فضعّف أكثرها. والقولان لأهل علمٍ معتبَرين، وليس أحدهما شاذًّا. والمتّفق عليه أنّه **ليس في البخاريّ ولا مسلمٍ حديثٌ واحدٌ يسمّي المهديّ.**\n\n**وليس هو من العشر.** فالعلاماتُ العشر الكبرى في هذه الصفحة هي العشر المسمّاة في حديثٍ واحدٍ عند مسلم، وليس هو فيها، ولن تُدخله هذه الصفحة في قائمةٍ لم يضعه فيها النصّ.\n\n**وليس اللقبُ له وحده.** وهذا الموضعُ يرفع أكثرَ ما بُني على الكلمة، وهو في حديثٍ قد سمعه كلُّ مسلمٍ تقريبًا. ففي حديث العرباض بن سارية في موعظة الوداع قال صلى الله عليه وسلم: **عَلَيْكُمْ بِسُنَّتِي وَسُنَّةِ الْخُلَفَاءِ الرَّاشِدِينَ الْمَهْدِيِّينَ مِنْ بَعْدِي** (سنن أبي داود ٤٦٠٧، خارج الصحيحين، صحّحه الألباني).\n\nفانظر إلى الكلمة في وسطه: **المهديّين.** فأبو بكرٍ مهديّ، وعمرُ مهديّ، وعثمانُ وعليّ مهديّون. فهو وصفٌ يصف اللهُ به من يهديه من الولاة، لا اسمٌ لمنصبٍ ينفرد به رجلٌ واحدٌ في آخر الزمان. وإنما حمَله رجلُ آخر الزمان لأنه صادقٌ عليه، كما صدق على خمسةٍ قد دُفنوا.\n\nوهذه الكلمةُ وحدها ترفع أكثر الثِّقل عن المسألة، وتفسّر أمرًا آخر: أنّ الأوّلين لم يكونوا قاعدين ينتظرون أحدًا. فقد كان المهديّون بين أيديهم.\n\n**وليسوا هم الأئمةَ الاثني عشر عند الشيعة.** ولا بدّ من قوله صراحةً، لأنّ من سمع العدد يُستعمل على ذلك الوجه سيظنّه، والظنُّ خطأ. فحديثُ الاثني عشر **في الصحيحين** — البخاريّ ٧٢٢٢ ومسلم — عن جابر بن سمرة، سمعه وهو جالسٌ مع أبيه، وقد دُوّن في كتبنا قبل أن يوجد ذلك المذهب. وفي لفظه ثلاثةُ أمورٍ تُبطل تلك القراءة:\n\n• **كُلُّهُمْ مِنْ قُرَيْشٍ.** وقريشٌ القبيلةُ كلُّها. ولم يقل: من أهل بيتي، ولا من وَلَدِ عليّ. والأئمةُ الاثنا عشر نسبٌ واحدٌ ضيّق. ولو أُريد ذلك لكان لفظُه موجودًا، ولم يُستعمل.\n\n• **لَا يَزَالُ الدِّينُ قَائِمًا ... أَوْ يَكُونَ عَلَيْكُمُ اثْنَا عَشَرَ خَلِيفَةً.** **عليكم** — أي وُلاةً حاكمين. والدينُ قائمٌ **بهم**. وأحدَ عشرَ من أولئك الأئمة لم يَلُوا شيئًا قطّ، والثاني عشر لم يظهر أصلًا على قولهم. وحديثٌ في وُلاةٍ يقوم بهم الدينُ لا يكون في رجالٍ لم تكن لهم ولاية. **وبهذا احتجّ ابنُ كثير**، وتناول ابنُ حجرٍ الدعوى في «فتح الباري» فردّها.\n\n• **ومن قرأه من أهل العلم سمّى وُلاةً حقيقيّين** — الراشدين، ثم مثل معاوية وابن الزبير وعمر بن عبد العزيز. رجالٌ حكموا فعلًا في تاريخٍ مدوّن.\n\nفتوافقُ العدد دعوى متأخّرةٌ وُضعت على حديثٍ كان عندنا من قبلُ. ولهذا تُبقيه هذه الصفحةُ ولا تتحاماه: **فالنصُّ الذي في الصحيحين لا يُترك لأنّ غيرَنا أساء استعماله.**\n\n**وأين موضعُه من الترتيب — وتسمّيه هذه الصفحةُ تركيبًا.** ثمّ قراءةٌ حُرِّرت: أنّه يأتي في **آخر** مدّةٍ من قوّة المسلمين لا في أوّلها؛ أنّ جماعةً تقوم وتجتمع وتحكم أوّلًا، ثم يكون هو آخِرَ ولاتها لا مُبتدِئَها. ويُجمع لها أربعةُ نصوصٍ، وكلُّها ثابت:\n\n• **اثنا عشرَ أميرًا كلُّهم من قريش** — **صحيح البخاري ٧٢٢٢، وهو متّفقٌ عليه.** ولفظُ البخاريّ «أميرًا» ولفظُ مسلمٍ «خليفة».\n\n• **خلافةُ النبوّة ثلاثون سنةً ثم يؤتي اللهُ المُلكَ من يشاء** — سنن أبي داود ٤٦٤٦ و٤٦٤٧، خارج الصحيحين، صحّحه الألباني. ومن وفاته سنة ١١هـ تقع الثلاثون على تنازُل الحسن سنة ٤١هـ، عامَ الجماعة، على التمام. فلا يستقيم أن يكون الاثنا عشرَ خلفاءَ التاريخ، فإنّ خلفاء التاريخ بالمئات، والراشدين خمسة.\n\n• **نزولُ الخلافة الأرضَ المقدّسة** — يَا ابْنَ حَوَالَةَ إِذَا رَأَيْتَ الْخِلَافَةَ قَدْ نَزَلَتْ أَرْضَ الْمُقَدَّسَةِ — سنن أبي داود ٢٥٣٥، خارج الصحيحين، صحّحه الألباني.\n\n• **مصالحةُ الروم صلحًا آمنًا، ثم غزوٌ مشترك، ثم غدرُهم والملحمة** — سنن أبي داود ٤٢٩٢، عن ذي مِخبر. والمأخوذ منه أنّ الصلح يقتضي جهةً واحدةً تملك أن تصالح، وأنّ دولًا متفرّقةً لا توقّع شيئًا معًا. وهذا استنباطٌ وجيه، ولكنّه استنباطٌ، وليس هو نصَّ الحديث.\n\n**وما لا تصنعه هذه الصفحةُ بها.** النصوصُ الأربعة ثابتةٌ بالدرجات المذكورة. وأمّا **ترتيبُها** على هذا الوجه فإنّما هو تركيبُ ناظرٍ، وتسميتُه قطعيًّا تجاوزٌ للدليل. ولم يتّفق الشرّاح قطّ على من هم الاثنا عشر: فسرد ابنُ حجرٍ الأقوال في «فتح الباري» ولم يقطع، وذهب القرطبيّ إلى أنّهم لم يظهروا بعدُ، وعدّهم قومٌ فيمن مضى. فهذه الصفحةُ تنقل القراءة، وتسمّيها قراءةً، وتأبى أن تجعل منها روزنامة.\n\n**وفيها موضعٌ يبقى على كلّ تقديرٍ للترتيب**، لأنه لا يقوم على التركيب أصلًا: فعلى كلّ قولٍ، ثمّ جماعةٌ مسلمةٌ عاملةٌ قبلَه. وليس هذا استنباطًا، بل هو في نفس الأخبار، وهو في قسم «هل نعود؟» أسفلَ هذه الصفحة.",
+      when: "Nobody can give it a date, because the scholars did not agree on what it means.\n\nSome said: the blessing goes out of time. The day ends, and you have done nothing in it. Others said: far places come near to each other. And later scholars thought of fast travel and of phones.\n\nAll of these are ways to understand it. So we do not choose one of them and say: “This is about our century.”",
+      whenAr: "لا يستطيع أحدٌ أن يعطيه تاريخًا، لأنّ العلماء لم يتّفقوا على معناه.\n\nقال بعضهم: تذهب البركة من الوقت. ينتهي اليوم ولم تفعل فيه شيئًا. وقال آخرون: تصير الأماكن البعيدة قريبة. وفكّر علماء متأخّرون في السفر السريع والهواتف.\n\nوكلّ هذه طرقٌ لفهمه. فلا نختار واحدةً منها ونقول: «هذا عن قرننا».",
+      ref: "Sahih al-Bukhari 7061; Jami at-Tirmidhi 2332 (outside the two Sahihs, graded Sahih by al-Albani)",
+      refAr: "صحيح البخاري ٧٠٦١؛ وجامع الترمذي ٢٣٣٢ (خارج الصحيحين، وصحّحه الألباني)",
+      strength: "hadith",
+      plain: "**What it means for you:** try it tonight. Put the phone in another room for one hour, and read, pray, or sit with your family. You will see how long an hour really is.",
+      plainAr: "**ماذا يعني هذا لك؟** جرّب الليلة. ضع الهاتف في غرفةٍ أخرى ساعةً واحدة، واقرأ، أو صلِّ، أو اجلس مع عائلتك. وسترى كم هي طويلةٌ هذه الساعة."
+    },
+    {
+      h: "The Mahdi: what is sure, and what is not?",
+      hAr: "المهديّ: ما الثابت، وما غير الثابت؟",
+      en: "Almost every Muslim has heard of the Mahdi. The word means “the one whom Allah guides”. Let us see what the hadith say about him, and how strong each one is.\n\n**What is in al-Bukhari and Muslim?** An army marches to attack the Ka'bah, where a man has gone to be safe. When the army is on an open, empty land, the earth swallows it. That is all. The hadith does not call this man the Mahdi. It does not say how many soldiers there are, or which country they come from.\n\n**Where is he called the Mahdi?** In other books, like the Sunan of Abu Dawud. There we read that he is from the family of the Prophet ﷺ, from the children of Fatimah, that he has the same name as the Prophet ﷺ, and that he fills the earth with justice after it was full of injustice (Abu Dawud 4282 and 4284, both accepted by al-Albani).\n\n**Do all scholars accept these hadith?** Ibn Taymiyyah, Ibn Kathir, as-Suyuti and al-Albani said: there are many of them, and together they are strong. Ibn Khaldun looked at them one by one, and he found most of them weak. These are all real scholars.\n\n**Is he one of the ten big signs?** No. The hadith of the ten does not mention him.\n\n**Is he the only “mahdi”?** No. The Prophet ﷺ told us to hold on to his way, and to the way of the rightly guided caliphs after him. His word for them was “al-mahdiyyin”, the guided ones (Abu Dawud 4607, graded Sahih by al-Albani). So Abu Bakr, Umar, Uthman and Ali were guided too, and people did not sit and wait for them.\n\n**Who are the twelve rulers?** He ﷺ said that there will be twelve rulers, all from Quraysh, his tribe (al-Bukhari 7222, Muslim 1821). Are they the twelve imams of the Shia? No. The hadith speaks about people who rule, and it says “from Quraysh”, which is the whole tribe and not one family. Of those twelve imams, only Ali and his son al-Hasan ever ruled. Then who are the twelve? The scholars gave different answers, and nobody can say it for sure.\n\n**When does he come?** Nobody knows. Some people put four things together: the twelve rulers; the thirty years of the first caliphs (Abu Dawud 4646 and 4647); the caliphate reaching the holy land (2535); and a peace with the Romans before a great battle (4292). From this they said: first the Muslims become strong and united, and he comes at the end of that time, not at its beginning. The hadith themselves are accepted. But this order is an idea of people. No hadith says it.\n\n**One thing is sure in every case.** When Isa عليه السلام comes down, he finds Muslims who pray together, with their imam in front of them (Muslim 156). They are people who live their religion every day. They are not sitting and waiting for someone to save them.",
+      ar: "كلّ مسلمٍ تقريبًا سمع بالمهديّ. ومعنى الكلمة: الذي يهديه الله. فلننظر ماذا تقول الأحاديث عنه، وما قوّة كلّ واحدٍ منها.\n\n**ماذا في البخاري ومسلم؟** يسير جيشٌ ليهاجم الكعبة، وقد لجأ إليها رجلٌ يطلب الأمان. فإذا كان الجيش في أرضٍ واسعةٍ خالية ابتلعته الأرض. هذا كلّ شيء. والحديث لا يسمّي هذا الرجل بالمهديّ. ولا يذكر عدد الجنود، ولا البلد الذي جاؤوا منه.\n\n**وأين سُمّي المهديّ؟** في كتبٍ أخرى، مثل سنن أبي داود. وفيها أنّه من عائلة النبيّ ﷺ، من أولاد فاطمة، وأنّ اسمه كاسم النبيّ ﷺ، وأنّه يملأ الأرض عدلًا بعد أن امتلأت ظلمًا (أبو داود ٤٢٨٢ و٤٢٨٤، وقبلهما الألباني).\n\n**هل يقبل كلّ العلماء هذه الأحاديث؟** قال ابن تيمية وابن كثير والسيوطي والألباني: هي كثيرة، وبعضها يقوّي بعضًا. ونظر فيها ابن خلدون واحدًا واحدًا، فوجد أكثرها ضعيفًا. وكلّ هؤلاء علماء حقيقيّون.\n\n**هل هو من العلامات العشر الكبرى؟** لا. حديث العشر لم يذكره.\n\n**هل هو «المهديّ» الوحيد؟** لا. أمرنا النبيّ ﷺ أن نتمسّك بطريقته وبطريقة الخلفاء الراشدين بعده. وسمّاهم «المهديّين»، أي الذين هداهم الله (أبو داود ٤٦٠٧، وصحّحه الألباني). فأبو بكر وعمر وعثمان وعليّ كانوا مهديّين أيضًا، ولم يجلس الناس ينتظرونهم.\n\n**من هم الحكّام الاثنا عشر؟** أخبر ﷺ أنّه سيكون اثنا عشر حاكمًا، كلّهم من قريش، وهي قبيلته (البخاري ٧٢٢٢، ومسلم ١٨٢١). فهل هم الأئمّة الاثنا عشر عند الشيعة؟ لا. فالحديث عن ناسٍ يحكمون، ويقول «من قريش»، وهي القبيلة كلّها لا عائلةٌ واحدة. ولم يحكم من أولئك الأئمّة الاثني عشر إلّا عليٌّ وابنه الحسن. فمن هم الاثنا عشر إذن؟ أعطى العلماء أجوبةً مختلفة، ولا يستطيع أحدٌ أن يجزم.\n\n**متى يأتي؟** لا أحد يعلم. جمع بعض الناس أربعة أشياء معًا: الحكّام الاثني عشر؛ والثلاثين سنةً للخلفاء الأوائل (أبو داود ٤٦٤٦ و٤٦٤٧)؛ ووصول الخلافة إلى الأرض المقدّسة (٢٥٣٥)؛ والصلح مع الروم قبل معركةٍ كبيرة (٤٢٩٢). ثمّ قالوا: يقوى المسلمون ويتّحدون أوّلًا، ويأتي هو في آخر ذلك الزمان لا في أوّله. والأحاديث نفسها مقبولة. لكنّ هذا الترتيب فكرةٌ من الناس، ولم يقله حديث.\n\n**وشيءٌ واحدٌ ثابتٌ في كلّ حال.** حين ينزل عيسى عليه السلام يجد مسلمين يصلّون معًا، وإمامهم أمامهم (مسلم ١٥٦). فهم ناسٌ يعيشون دينهم كلّ يوم. وليسوا جالسين ينتظرون من ينقذهم.",
       quote: "يَعُوذُ عَائِذٌ بِالْبَيْتِ فَيُبْعَثُ إِلَيْهِ بَعْثٌ فَإِذَا كَانُوا بِبَيْدَاءَ مِنَ الْأَرْضِ خُسِفَ بِهِمْ",
       status: "disputed",
-      when: "No date, and nobody has one. What deserves more attention than the date is a detail inside the narrations that almost nobody repeats.\n\n**HE ARRIVES TO A COMMUNITY THAT IS ALREADY STANDING.** In Umm Salamah's narration, people go to him, take him out **while he is unwilling**, and pledge allegiance to him. He does not raise an army from nothing. He does not create the people who follow him. They are already there, already organised enough to find him, and already willing.\n\nAnd in Sahih Muslim, when Isa عليه السلام descends, **the imam of the Muslims is already leading the prayer** — Isa refuses to lead it and prays behind him. Which means that at the very end of this, there is still a functioning congregation with a leader in front of it, doing the ordinary work of Islam.\n\nSo whichever way the reports are graded, they describe the same thing: **a community that is already doing something, which is then given someone to lead it.** That is the opposite of a community waiting to be rescued — and it is why the Guidance page carries a whole section on what waiting for him has cost us.\n\nSee: **Waiting for the Mahdi**, on the Guidance page.",
-      whenAr: "لا تاريخ، ولا يملكه أحد. والذي يستحقّ من الانتباه أكثر من التاريخ لفتةٌ في الأخبار لا يكاد يذكرها أحد.\n\n**إنه يأتي إلى جماعةٍ قائمةٍ من قبله.** ففي حديث أمّ سلمة أنّ الناس يأتونه فيُخرجونه **وهو كاره**، ثم يبايعونه. فليس ينشئ جيشًا من عدم، ولا يخلق من يتّبعه. بل هم قائمون من قبله، منتظمون بقدر ما يجدونه به، راضون به.\n\nوفي صحيح مسلم أنّ عيسى عليه السلام إذا نزل **وجد إمام المسلمين يصلّي بهم**، فيأبى أن يتقدّم ويصلّي خلفه. ومعنى ذلك أنّ في آخر الأمر جماعةً قائمةً لها إمامٌ بين يديها، تعمل عملَ الإسلام المعتاد.\n\nفعلى أيّ وجهٍ صُحّحت الأخبار أو ضُعّفت، فهي تصف شيئًا واحدًا: **جماعةً تعمل من قبلُ، ثم يُساق إليها من يقودها.** وذلك ضدُّ جماعةٍ تنتظر من يُنقذها — ولهذا في صفحة التوجيه قسمٌ كاملٌ فيما كلّفنا انتظارُه.\n\nانظر: **انتظار المهديّ**، في صفحة التوجيه.",
-      ref: "Sahih Muslim, Book of Tribulations and the Portents of the Last Hour — Umm Salamah and Hafsah, on the army swallowed at al-Bayda'; Sunan Abu Dawud 4282, 4285 and 4286 for the Mahdi narrations; Sunan Abu Dawud 4607 for the rightly guided being called mahdiyyin; Sahih al-Bukhari 7222 and Sahih Muslim, Book of Government, for the twelve rulers of Quraysh; Sunan Abu Dawud 4646 and 4647 for the thirty years; Sunan Abu Dawud 2535 and 4292; Ibn Hajar, Fath al-Bari, on who the twelve are; Ibn Khaldun, Al-Muqaddimah, on the chains",
-      refAr: "صحيح مسلم، كتاب الفتن وأشراط الساعة — عن أمّ سلمة وحفصة، في الجيش المخسوف به بالبيداء؛ وسنن أبي داود ٤٢٨٢ و٤٢٨٥ و٤٢٨٦ في أخبار المهديّ؛ وسنن أبي داود ٤٦٠٧ في وصف الراشدين بالمهديّين؛ وصحيح البخاري ٧٢٢٢ وصحيح مسلم، كتاب الإمارة، في الاثني عشر من قريش؛ وسنن أبي داود ٤٦٤٦ و٤٦٤٧ في الثلاثين سنة؛ وسنن أبي داود ٢٥٣٥ و٤٢٩٢؛ وابن حجر في «فتح الباري» فيمن هم الاثنا عشر؛ وابن خلدون في «المقدّمة» في الأسانيد",
+      when: "No hadith gives a date, and nobody has one.\n\nSo do not wait for him with your hands folded. Allah will not ask you: “Did the Mahdi come in your time?” He will ask you what you did.\n\nYou can read more on the Guidance page, under **Waiting for the Mahdi**.",
+      whenAr: "لم يعطِ أيّ حديثٍ تاريخًا، ولا يعرفه أحد.\n\nفلا تنتظره وأنت جالسٌ بلا عمل. لن يسألك الله: «هل جاء المهديّ في زمانك؟». بل سيسألك ماذا عملت.\n\nوتستطيع أن تقرأ أكثر في صفحة التوجيه، تحت عنوان **انتظار المهديّ**.",
+      ref: "The army: Sahih Muslim 2882–2884, Sahih al-Bukhari 2118 · The Mahdi: Sunan Abu Dawud 4282 and 4284 · The guided caliphs: Abu Dawud 4607 · The twelve: Sahih al-Bukhari 7222, Sahih Muslim 1821 · The idea about the order: Abu Dawud 4646, 4647, 2535 and 4292 · Isa and the imam: Sahih Muslim 156 · Ibn Khaldun, al-Muqaddimah",
+      refAr: "الجيش: صحيح مسلم ٢٨٨٢–٢٨٨٤، وصحيح البخاري ٢١١٨ · المهديّ: سنن أبي داود ٤٢٨٢ و٤٢٨٤ · الخلفاء المهديّون: أبو داود ٤٦٠٧ · الاثنا عشر: صحيح البخاري ٧٢٢٢، وصحيح مسلم ١٨٢١ · فكرة الترتيب: أبو داود ٤٦٤٦ و٤٦٤٧ و٢٥٣٥ و٤٢٩٢ · عيسى والإمام: صحيح مسلم ١٥٦ · ابن خلدون، «المقدّمة»",
       strength: "hadith",
-      notEstablished: "Said constantly and established by nothing:\n\n• **A number for the army.** \"Forty thousand\" and other figures are not in the Sahih Muslim text, which gives no number at all.\n\n• **A country they come from.** The text says only that they reach al-Bayda'. Naming a modern state as their origin is an addition, and it is the kind of addition that gets people killed.\n\n• **A date, a year, or a generation.** Every century has produced people certain it was theirs, and every one of them was wrong.\n\n• **A named living person.** More than one man has been declared the Mahdi in history — including in the seizure of the Grand Mosque in 1979, which ended with hundreds dead inside the Haram itself. This is not a harmless guess.\n\n• **That believing in him replaces working.** Nothing in any of these narrations says that.\n\n• **A fixed number of rulers before him.** The twelve are established; who they are has never been agreed on. Building a countdown out of them is a reading, not a text.\n\n• **That he is certainly the last caliph.** No narration says it. It is drawn from the order of events — and Isa عليه السلام leads the people after him in any case.\n\n• **A war, a year, or a named country that begins it.** Reading the politics of the day into the narrations has been done in every generation, always with that morning's news in hand, and it has been wrong every time. The texts name no state and fix no date.",
-      notEstablishedAr: "ممّا يُقال دائمًا ولا يقوم عليه دليل:\n\n• **عددٌ للجيش.** فـ«أربعون ألفًا» وغيرها ليست في نصّ مسلم، وليس فيه عددٌ أبدًا.\n\n• **بلدٌ يخرجون منه.** والنصّ إنما فيه أنهم يبلغون البيداء. وتسميةُ دولةٍ قائمةٍ اليوم زيادةٌ، وهي من الزيادات التي تُسفك بها الدماء.\n\n• **تاريخٌ أو سنةٌ أو جيل.** فما من قرنٍ إلا وفيه من أيقن أنه قرنُه، وقد أخطؤوا جميعًا.\n\n• **شخصٌ حيٌّ بعينه.** فقد ادُّعيت هذه الدعوى لغير واحدٍ في التاريخ، ومنها واقعةُ الحرم سنة ١٣٩٩هـ التي انتهت بمئاتٍ من القتلى في المسجد الحرام نفسه. وليس هذا ظنًّا لا يضرّ.\n\n• **أنّ الإيمان به يُغني عن العمل.** وليس في شيءٍ من هذه الأخبار ذلك.\n\n• **عددٌ معيّنٌ من الولاة قبله.** فالاثنا عشرَ ثابتون، وأمّا من هم فلم يُتّفق عليه أبدًا. وبناءُ تقويمٍ على ذلك قراءةٌ لا نصّ.\n\n• **أنّه قطعًا آخرُ الخلفاء.** ليس في الأخبار ذلك، وإنما يُؤخذ من ترتيب الوقائع، وعيسى عليه السلام يؤمّ الناسَ بعده على كلّ حال.\n\n• **حربٌ أو سنةٌ أو دولةٌ مسمّاةٌ يبتدئ بها الأمر.** فتنزيلُ سياسة اليوم على الأخبار صنيعٌ تكرّر في كلّ جيلٍ وصحيفةُ الصباح في اليد، وقد أخطأ في كلّ مرّة. والنصوصُ لا تسمّي دولةً ولا تحدّد تاريخًا." },
-
-    { h: "Swords and horses at the end of time — what the narrations say, and what they do not",
-      hAr: "السيوف والخيل في آخر الزمان — ما تقوله الأخبار وما لا تقوله",
-      en: "A question asked far more often than it is answered, and it deserves a straight reply: the end-times narrations mention swords, horses, bows and shields. Does that mean the machines stop — that something destroys what people have built, and we go back to fighting the way our grandfathers did?\n\n**WHAT THE NARRATIONS ACTUALLY SAY.** They do name those things. The clearest is this: **سَيُوقِدُ الْمُسْلِمُونَ مِنْ قِسِيِّ يَأْجُوجَ وَمَأْجُوجَ وَنُشَّابِهِمْ وَأَتْرِسَتِهِمْ سَبْعَ سِنِينَ** — the Muslims will burn the bows, arrows and shields of Ya'juj and Ma'juj for seven years (Sunan Ibn Majah 4076, from an-Nawwas ibn Sam'an, outside the two Sahihs, authenticated by al-Albani).\n\nNow read it slowly, because this is the narration people reach for. The bows and shields in it belong to **Ya'juj and Ma'juj**, not to the Muslims. And they are being burned as **firewood**. It does not say the Muslims fought with them, and it does not say anybody had lost anything.\n\n**AND WHAT NO NARRATION SAYS AT ALL.** Not one text — not in the Quran, not in the two Sahihs, not in the four Sunan — says that the machines stop, that the knowledge is lost, that a weapon destroys what was built, or that the world is returned by force to an earlier state. That sentence is not in the religion. It is an inference somebody drew from the vocabulary of the narrations, and **an inference is not a text.** This site does not print one as though it were the other.\n\n**THE TWO READINGS, AND BOTH ARE HELD BY PEOPLE OF KNOWLEDGE.**\n\n• **The literal reading** — that the means genuinely revert, whether by exhaustion, by collapse, or by something not described. Nothing forbids it. The Hour is preceded by upheaval, and the narrations were not obliged to describe our century to us.\n\n• **The idiomatic reading** — that he صلى الله عليه وسلم described war in the words his listeners owned, as the Quran describes riding beasts without that being a ruling against every other way of travelling. On this reading a sword in the narration means fighting, the way **the pen** means writing.\n\nNeither reading is certain, and this page will not pretend one is. What is worth noticing is that **the practical instruction is identical under both**, which is the useful part and the part worth taking away.\n\n**WHAT IS COMMANDED EITHER WAY.** The Prophet صلى الله عليه وسلم climbed the minbar, recited **and prepare against them whatever you are able of power**, and then said three times: **أَلَا إِنَّ الْقُوَّةَ الرَّمْيُ** — indeed, the power is shooting (Sahih Muslim, Book of Government, from Uqbah ibn Amir). He also said: **مَنْ عَلِمَ الرَّمْيَ ثُمَّ تَرَكَهُ فَلَيْسَ مِنَّا** — whoever learns archery and then abandons it is not of us (Sahih Muslim, same book). And of horses: **الْخَيْلُ فِي نَوَاصِيهَا الْخَيْرُ إِلَى يَوْمِ الْقِيَامَةِ** — good is in the forelocks of horses until the Day of Resurrection (Sahih al-Bukhari 2849).\n\nRead that last one again, because it settles the practical question on its own. **Until the Day of Resurrection.** The value he put on the skill was not tied to whether it was still the decisive weapon. So: yes — learn to shoot, learn to ride, keep the body strong. It is a sunnah with its own reward, it needs no prophecy to justify it, and it does not depend on which reading of the narrations turns out to be right.\n\n**AND THE OTHER HALF, WHICH IS EASY TO DROP.** The same verse says **whatever you are able** — and when he named the decisive capability, he named the one that decided battles in **his** century. He did not hand down a permanent list. A community that reads **the power is shooting** as **arrows only** has kept the word and lost the instruction. The Golden Age page argues this at length under **why a religion site is talking about chips and servers**, and it is the same hadith doing the work there.\n\n**A NOTE ON THE SWITCH IN SOMEONE ELSE'S HAND.** People raise a related worry: that the devices we depend on can be reached, shut off or disabled by whoever built them. As a religious claim about the end of time it has no text behind it and this page will not dress it as one. **As a worldly concern it is real, it is documented, and it is already argued properly on this site** — from sovereignty and from being consumers rather than makers, on the Golden Age page. It needs no prophecy to stand up, which is exactly why it is stronger there.",
-      ar: "سؤالٌ يُسأل أكثرَ ممّا يُجاب، ويستحقّ جوابًا صريحًا: أخبارُ آخر الزمان تذكر السيوف والخيل والقِسيّ والتِّرَسة. أفيعني ذلك أنّ الآلاتِ تتوقّف — أنّ شيئًا يُتلف ما بناه الناس، فنعود إلى القتال كما كان أجدادُنا يقاتلون؟\n\n**ما تقوله الأخبارُ فعلًا.** إنّها تذكرها بأسمائها. وأصرحُها: **سَيُوقِدُ الْمُسْلِمُونَ مِنْ قِسِيِّ يَأْجُوجَ وَمَأْجُوجَ وَنُشَّابِهِمْ وَأَتْرِسَتِهِمْ سَبْعَ سِنِينَ** (سنن ابن ماجه ٤٠٧٦، عن النوّاس بن سمعان، خارج الصحيحين، صحّحه الألباني).\n\nثم اقرأه على مهلٍ، فإنّه الخبرُ الذي يُفزع إليه. فالقِسيُّ والتِّرَسةُ فيه **ليأجوج ومأجوج** لا للمسلمين. وهي تُوقَد **حطبًا**. وليس فيه أنّ المسلمين قاتلوا بها، ولا أنّ أحدًا فقد شيئًا.\n\n**وما لا يقوله خبرٌ واحد.** ليس في نصٍّ واحد — لا في القرآن، ولا في الصحيحين، ولا في السنن الأربعة — أنّ الآلات تتوقّف، أو أنّ العلم يُفقَد، أو أنّ سلاحًا يُتلف ما بُني، أو أنّ الدنيا تُردّ قسرًا إلى حالٍ سابقة. هذه الجملةُ ليست من الدين. وإنما هي استنباطٌ استنبطه أحدٌ من ألفاظ الأخبار، **والاستنباطُ ليس نصًّا.** ولا يطبع هذا الموقعُ أحدَهما مكان الآخر.\n\n**والقراءتان، وكلتاهما لأهل علم.**\n\n• **القراءةُ على الظاهر** — أنّ الوسائل ترجع حقيقةً، إمّا بإنهاكٍ أو بانهيارٍ أو بما لم يُوصَف. ولا مانع منه. فالساعةُ تتقدّمها أهوال، ولم تكن الأخبارُ ملزَمةً بأن تصف لنا قرنَنا.\n\n• **القراءةُ على عُرف المخاطَبين** — أنّه صلى الله عليه وسلم وصف القتال بما تملكه ألفاظُ سامعيه، كما يذكر القرآنُ الركوبَ على الدوابّ من غير أن يكون ذلك حكمًا على كلّ ما سواه. وعلى هذا فالسيفُ في الخبر هو القتالُ، كما أنّ **القلم** هو الكتابة.\n\nوليست إحداهما قطعيّةً، ولن تتظاهر هذه الصفحةُ بذلك. والذي يستحقّ الالتفات أنّ **العملَ واحدٌ على القراءتين جميعًا**، وهو المهمّ وهو الذي يُؤخذ.\n\n**وما هو مأمورٌ به على كلّ حال.** صعد النبيُّ صلى الله عليه وسلم المنبر فقرأ ﴿وَأَعِدُّواْ لَهُم مَّا ٱسۡتَطَعۡتُم مِّن قُوَّةٖ﴾ ثم قال ثلاثًا: **أَلَا إِنَّ الْقُوَّةَ الرَّمْيُ** (صحيح مسلم، كتاب الإمارة، عن عقبة بن عامر). وقال: **مَنْ عَلِمَ الرَّمْيَ ثُمَّ تَرَكَهُ فَلَيْسَ مِنَّا** (صحيح مسلم، الكتاب نفسه). وقال في الخيل: **الْخَيْلُ فِي نَوَاصِيهَا الْخَيْرُ إِلَى يَوْمِ الْقِيَامَةِ** (صحيح البخاري ٢٨٤٩).\n\nوأعِد الأخيرَ، فإنّه يفصل في العمليّ وحدَه. **إلى يوم القيامة.** فلم يُعلِّق قيمةَ المهارة على بقائها السلاحَ الحاسم. فنعم: تعلَّم الرميَ، وتعلَّم الركوب، وأبقِ البدنَ قويًّا. سنّةٌ لها أجرُها، ولا تحتاج إلى نبوءةٍ تسوّغها، ولا تتوقّف على أيّ القراءتين صحّت.\n\n**والجزءُ الآخر، ويسهل إسقاطُه.** فالآيةُ نفسُها تقول ﴿مَّا ٱسۡتَطَعۡتُم﴾ — وحين سمّى القوّةَ الحاسمة سمّى ما كان يحسم المعارك في **قرنه هو**. ولم يُنزِل قائمةً دائمة. والأمّةُ التي تقرأ «إنّ القوّةَ الرميُ» أي: السهامَ وحدها، قد حفظت اللفظَ وأضاعت الأمر. وفي صفحة العصر الذهبيّ تحريرُ هذا تحت «لماذا يتكلّم موقعٌ دينيّ عن المعالجات والخوادم»، وهو الحديثُ نفسُه يعمل هناك.\n\n**وكلمةٌ في المفتاح الذي بيد غيرنا.** يذكر الناسُ همًّا قريبًا من هذا: أنّ الأجهزة التي نعتمد عليها يمكن أن تُبلَغ أو تُطفَأ أو تُعطَّل بيد من صنعها. أمّا بوصفه دعوى دينيّةً في آخر الزمان فلا نصّ عليه، ولن تُلبسه هذه الصفحةُ لَبوسَ النصّ. **وأمّا بوصفه همًّا دنيويًّا فهو حقيقيّ وموثّق، وهو محرَّرٌ في هذا الموقع أصلًا** — من جهة السيادة، ومن جهة كوننا مستهلِكين لا صانعين، في صفحة العصر الذهبيّ. ولا يحتاج إلى نبوءةٍ ليقوم، ولذلك هو هناك أقوى.",
+      notEstablished: "• **How many soldiers are in that army.** “Forty thousand” and other numbers are not in the hadith.\n\n• **Which country they come from.** The hadith names no country. When people name one today, innocent people can get hurt.\n\n• **A year, or “our generation”.** In every century some people were sure that it was their time. All of them were wrong.\n\n• **A man who is alive now.** Many men said “I am the Mahdi”, or others said it about them. In 1979 armed men took over the Sacred Mosque in Makkah because of such a claim, and hundreds of people died.\n\n• **That we can stop working because he will come.** No hadith says this.\n\n• **That he is the last caliph.** No hadith says this either.",
+      notEstablishedAr: "• **عدد الجنود في ذلك الجيش.** «أربعون ألفًا» وغيرها من الأرقام ليست في الحديث.\n\n• **البلد الذي جاؤوا منه.** لم يذكر الحديث أيّ بلد. وحين يسمّي الناس اليوم بلدًا قد يتأذّى أبرياء.\n\n• **سنةٌ معيّنة، أو «جيلنا نحن».** في كلّ قرنٍ كان ناسٌ متأكّدين أنّه زمانهم. وأخطؤوا كلّهم.\n\n• **رجلٌ حيٌّ الآن.** كثيرٌ من الرجال قالوا «أنا المهديّ»، أو قاله الناس عنهم. وفي سنة ١٩٧٩م احتلّ مسلّحون المسجد الحرام في مكّة بسبب ادّعاءٍ كهذا، ومات مئات الناس.\n\n• **أنّنا نستطيع أن نترك العمل لأنّه سيأتي.** لم يقل ذلك أيّ حديث.\n\n• **أنّه آخر الخلفاء.** ولم يقل ذلك أيّ حديثٍ أيضًا."
+    },
+    {
+      h: "Swords and horses: will our machines stop working?",
+      hAr: "السيوف والخيل: هل ستتوقّف آلاتنا؟",
+      en: "Some hadith about the end of time speak of swords, horses, bows and shields. So people ask: will our machines stop? Will people fight with swords again?\n\n**What do the hadith say?** One of them says that the Muslims will use the bows, arrows and shields of Gog and Magog as firewood for seven years (Sunan Ibn Majah 4076, graded Sahih by al-Albani). Look well: these weapons belong to Gog and Magog, and people burn them like wood.\n\n**Does any text say that the machines will stop?** We do not know of any verse or any sahih hadith that says it. It is an idea that people get when they read the word “sword”.\n\n**So what does “sword” mean here?** There are two answers. Some say: it is a real sword, and the old weapons will come back. Others say: the Prophet ﷺ used words that his listeners knew, so “sword” means war, just as “the pen” means writing. Nobody can prove one of the two.\n\n**What should you do?** The same thing in both cases. The Prophet ﷺ read the verse about preparing all the strength you can, and said three times: “Strength is shooting” (Sahih Muslim 1917). He warned the one who learns to shoot and then leaves it (1919). And he said that there is good in horses until the Day of Resurrection (Sahih al-Bukhari 2849). So learn useful skills, and keep your body strong.\n\n**The verse says “all that you can”.** In his time, shooting decided the battle. In our time, strength is also knowledge, factories and computers. The Golden Age page speaks about this.\n\n**And can someone far away switch off the devices that we buy from him?** This is a real worry of our time, and you can read about it on the Golden Age page. But no hadith speaks about it.",
+      ar: "بعض الأحاديث عن آخر الزمان تذكر السيوف والخيل والأقواس والدروع. فيسأل الناس: هل ستتوقّف آلاتنا؟ هل سيقاتل الناس بالسيوف من جديد؟\n\n**ماذا تقول الأحاديث؟** في أحدها أنّ المسلمين سيستعملون أقواس يأجوج ومأجوج وسهامهم ودروعهم حطبًا سبع سنين (سنن ابن ماجه ٤٠٧٦، وصحّحه الألباني). فانظر جيّدًا: هذه أسلحة يأجوج ومأجوج، والناس يحرقونها كالخشب.\n\n**هل يقول أيّ نصٍّ إنّ الآلات ستتوقّف؟** لا نعرف آيةً ولا حديثًا صحيحًا يقول ذلك. إنّها فكرةٌ تأتي للناس حين يقرؤون كلمة «سيف».\n\n**فما معنى «السيف» هنا؟** هناك جوابان. قال بعضهم: هو سيفٌ حقيقيّ، وستعود الأسلحة القديمة. وقال آخرون: تكلّم النبيّ ﷺ بكلماتٍ يعرفها من يسمعه، فالسيف معناه الحرب، كما أنّ «القلم» معناه الكتابة. ولا يستطيع أحدٌ أن يُثبت أحد الجوابين.\n\n**فماذا تفعل أنت؟** الشيء نفسه في الحالتين. قرأ النبيّ ﷺ: ﴿وَأَعِدُّواْ لَهُم مَّا ٱسۡتَطَعۡتُم مِّن قُوَّةٖ﴾، ثمّ قال ثلاث مرّات: «أَلَا إِنَّ الْقُوَّةَ الرَّمْيُ» (صحيح مسلم ١٩١٧). وحذّر من تعلّم الرمي ثمّ تركه (١٩١٩). وأخبر أنّ في الخيل خيرًا إلى يوم القيامة (صحيح البخاري ٢٨٤٩). فتعلّم مهاراتٍ نافعة، وحافظ على قوّة جسمك.\n\n**والآية تقول: كلّ ما تستطيعون.** في زمانه كان الرمي هو الذي يحسم المعركة. وفي زماننا القوّة أيضًا علمٌ ومصانع وحواسيب. وصفحة العصر الذهبيّ تتكلّم عن هذا.\n\n**وهل يستطيع أحدٌ من بعيدٍ أن يُطفئ الأجهزة التي نشتريها منه؟** هذا قلقٌ حقيقيٌّ في زماننا، وتستطيع أن تقرأ عنه في صفحة العصر الذهبيّ. لكن لم يتكلّم عنه أيّ حديث.",
       quote: "الْخَيْلُ فِي نَوَاصِيهَا الْخَيْرُ إِلَى يَوْمِ الْقِيَامَةِ",
       status: "disputed",
-      when: "No date, and none is possible — because the question itself is not a dated one. It asks what a whole class of narrations means, not when a single event lands.\n\nWhat is worth adding is why the answer matters more than it looks. A reader who concludes that the tools are going away has been handed a reason to stop caring about them: why learn to build the thing, why fix the thing, why compete at the thing, if it is all coming down anyway. **That is the waiting mindset arriving through a side door**, and it does the same damage as the front one. The Guidance page has the whole argument.\n\nSo the entry above refuses the inference not because the literal reading is impossible, but because the inference has a cost and no text behind it.",
-      whenAr: "لا تاريخ، ولا يمكن أن يكون — لأنّ المسألةَ نفسَها ليست مؤرَّخة. فهي في معنى جنسٍ من الأخبار، لا في وقتِ واقعةٍ بعينها.\n\nوالذي يستحقّ أن يُضاف أنّ الجوابَ أهمُّ ممّا يبدو. فالقارئُ الذي ينتهي إلى أنّ الأدوات زائلةٌ قد أُعطي عذرًا في أن يزهد فيها: فلِمَ يتعلّم صنعتَها، ولِمَ يُصلحها، ولِمَ ينافس فيها، وكلُّها إلى زوال؟ **وهذا هو عقلُ الانتظار داخلًا من بابٍ جانبيّ**، وضررُه ضررُ الباب الأوّل. وفي صفحة التوجيه تحريرُ ذلك كلِّه.\n\nفإنّما رَدَّ ما فوقُ الاستنباطَ لا لأنّ الظاهر ممتنع، بل لأنّ الاستنباط له كُلفةٌ وليس وراءه نصّ.",
-      ref: "Sunan Ibn Majah 4076 — an-Nawwas ibn Sam'an; Sahih Muslim, Book of Government — Uqbah ibn Amir, on shooting; Sahih al-Bukhari 2849 — Abdullah ibn Omar, on horses; Surah Al-Anfal (8:60)",
-      refAr: "سنن ابن ماجه ٤٠٧٦ — عن النوّاس بن سمعان؛ وصحيح مسلم، كتاب الإمارة — عن عقبة بن عامر في الرمي؛ وصحيح البخاري ٢٨٤٩ — عن عبد الله بن عمر في الخيل؛ وسورة الأنفال (٨:٦٠)",
+      when: "This question has no date, because it is not about one event. It is about how we understand some words in the hadith.\n\nBut the answer matters. Someone who thinks “everything will be destroyed anyway” stops learning and stops building. The Prophet ﷺ taught us the opposite: if the Hour comes and you have a small palm tree in your hand, plant it if you can (Musnad Ahmad 12981, graded Sahih by al-Albani).",
+      whenAr: "ليس لهذا السؤال تاريخ، لأنّه ليس عن حدثٍ واحد. إنّه عن فهمنا لبعض الكلمات في الأحاديث.\n\nلكنّ الجواب مهمّ. فمن يظنّ أنّ «كلّ شيءٍ سيُدمَّر على أيّ حال» يترك التعلّم والبناء. والنبيّ ﷺ علّمنا العكس: إذا قامت الساعة وفي يدك نخلةٌ صغيرة، فاغرسها إن استطعت (مسند أحمد ١٢٩٨١، وصحّحه الألباني).",
+      ref: "Sunan Ibn Majah 4076; Sahih Muslim 1917 and 1919; Sahih al-Bukhari 2849; Surah Al-Anfal (8:60)",
+      refAr: "سنن ابن ماجه ٤٠٧٦؛ وصحيح مسلم ١٩١٧ و١٩١٩؛ وصحيح البخاري ٢٨٤٩؛ وسورة الأنفال (٨:٦٠)",
       strength: "hadith",
-      notEstablished: "Said with confidence and resting on nothing:\n\n• **That a weapon, a war or a disaster destroys the world's technology before the Hour.** No text says it. Not one.\n\n• **That the Muslims of that time fight with swords because nothing else is left.** The narration people cite for this has Ya'juj and Ma'juj's own bows being burned as firewood, which is not the same claim at all.\n\n• **That preparing with what is decisive today is somehow against the sunnah.** The verse says **whatever you are able**, and he named the decisive weapon of his own century when he explained it.\n\n• **That any of this is a reason to stop building.** Even if the literal reading were certain, the man holding a sapling at the end of the world was told to plant it.",
-      notEstablishedAr: "ممّا يُقال بثقةٍ ولا يقوم عليه شيء:\n\n• **أنّ سلاحًا أو حربًا أو كارثةً تُتلف تقنيةَ العالم قبل الساعة.** لا نصّ عليه. ولا واحد.\n\n• **أنّ مسلمي ذلك الزمان يقاتلون بالسيوف لأنّه لم يبقَ سواها.** والخبرُ الذي يُستشهد به فيه أنّ قِسيَّ يأجوج ومأجوج أنفسِهم تُوقَد حطبًا، وليست هذه تلك الدعوى.\n\n• **أنّ الإعدادَ بما هو حاسمٌ اليوم مخالفٌ للسنّة.** والآيةُ ﴿مَّا ٱسۡتَطَعۡتُم﴾، وقد سمّى حين فسّرها سلاحَ قرنِه الحاسم.\n\n• **أنّ في شيءٍ من هذا عذرًا في ترك البناء.** ولو صحّ الظاهرُ قطعًا، فإنّ صاحبَ الفسيلة عند قيام الساعة قد أُمر بغرسها." },
-
-    { h: "The barefoot shepherds competing in tall buildings",
-      hAr: "الحُفاة العُراة رِعاءُ الشاء يتطاولون في البنيان",
-      en: "In the hadith of Jibril — the one where he came in human form and asked about Islam, iman and ihsan — he also asked about the Hour. He ﷺ said the one asked knows no more than the one asking, then gave two of its marks: that the slave woman will give birth to her mistress, and that you will see the barefoot, naked, destitute shepherds of sheep competing in raising tall buildings.\n\nThis is one of the most commonly claimed as fulfilled, so it needs care. The second half is the one people point at, and the resemblance to certain places today is obvious enough that it does not need spelling out.",
-      ar: "في حديث جبريل — الذي أتاه في صورة رجلٍ فسأله عن الإسلام والإيمان والإحسان — سأله عن الساعة أيضًا، فقال ﷺ: **مَا الْمَسْئُولُ عَنْهَا بِأَعْلَمَ مِنَ السَّائِلِ**، ثم ذكر من أماراتها: **أَنْ تَلِدَ الْأَمَةُ رَبَّتَهَا، وَأَنْ تَرَى الْحُفَاةَ الْعُرَاةَ الْعَالَةَ رِعَاءَ الشَّاءِ يَتَطَاوَلُونَ فِي الْبُنْيَانِ**.\n\nوهذا من أكثر ما يُدّعى وقوعُه، فيحتاج إلى تحرّز. والجزء الثاني هو الذي يُشار إليه، وشَبَهُه بأحوال بعض البلاد اليوم أظهرُ من أن يُشرح.",
+      notEstablished: "• **That a weapon, a war or a disaster will destroy all technology before the Hour.** We know of no text that says so.\n\n• **That the Muslims will fight with swords because nothing else is left.** In the hadith that people quote for this, the bows belong to Gog and Magog, and they are burned as firewood.\n\n• **That it is against the Sunnah to prepare with modern tools.** The verse says “all that you can”.\n\n• **That this is a reason to stop building.** Remember the small palm tree.",
+      notEstablishedAr: "• **أنّ سلاحًا أو حربًا أو كارثةً ستُدمّر كلّ التقنية قبل الساعة.** لا نعرف نصًّا يقول ذلك.\n\n• **أنّ المسلمين سيقاتلون بالسيوف لأنّه لم يبقَ غيرها.** ففي الحديث الذي يستدلّ به الناس، الأقواس ليأجوج ومأجوج، وهي تُحرق حطبًا.\n\n• **أنّ الاستعداد بالأدوات الحديثة ضدّ السنّة.** فالآية تقول: كلّ ما تستطيعون.\n\n• **أنّ هذا سببٌ لنترك البناء.** تذكّر النخلة الصغيرة."
+    },
+    {
+      h: "Poor shepherds compete in tall buildings",
+      hAr: "رعاة الغنم يتنافسون في المباني العالية",
+      en: "One day the angel Jibril came in the form of a man. He asked the Prophet ﷺ about Islam, about faith, and about ihsan, which is to worship Allah as if you see Him. Then he asked: “When is the Hour?”\n\nThe Prophet ﷺ said: “The one who is asked does not know more than the one who asks.” So he gave him two signs, and no date.\n\n**The first sign:** a slave woman gives birth to the one who owns her. The scholars understood it in different ways. Some said: there will be many slaves. Others said: children will treat their mothers like servants.\n\n**The second sign:** poor shepherds, with no shoes and hardly any clothes, compete with each other in tall buildings.",
+      ar: "ذات يومٍ جاء جبريل في صورة رجل. فسأل النبيّ ﷺ عن الإسلام، وعن الإيمان، وعن الإحسان، وهو أن تعبد الله كأنّك تراه. ثمّ سأله: «متى الساعة؟».\n\nفقال النبيّ ﷺ: «مَا الْمَسْئُولُ عَنْهَا بِأَعْلَمَ مِنَ السَّائِلِ»، أي لستُ أعلم بها منك. فأعطاه علامتين، ولم يعطه تاريخًا.\n\n**العلامة الأولى:** «أَنْ تَلِدَ الْأَمَةُ رَبَّتَهَا»، والأَمَة هي المرأة المملوكة، وربّتها أي سيّدتها. وفهمها العلماء بطرقٍ مختلفة. قال بعضهم: يكثر العبيد. وقال آخرون: يعامل الأولاد أمّهاتهم كالخادمات.\n\n**والعلامة الثانية:** رعاة غنمٍ فقراء، بلا أحذيةٍ ويكادون لا يجدون ثيابًا، يتنافسون في المباني العالية.",
       quote: "وَأَنْ تَرَى الْحُفَاةَ الْعُرَاةَ الْعَالَةَ رِعَاءَ الشَّاءِ يَتَطَاوَلُونَ فِي الْبُنْيَانِ",
       status: "disputed",
-      when: "No date, and this page will not give one — for a reason worth stating.\n\nThe resemblance to the present is striking, and many contemporary scholars have said so. But the scholars also differ on what the first half means: “the slave woman gives birth to her mistress” has been read as the spread of slavery, as children treating their mothers as servants, and in other ways. When half of a sign is disputed, declaring the whole thing fulfilled is a step past the evidence.\n\nAnd there is a general caution that applies here more than anywhere: this hadith has been declared fulfilled in almost every century, by people who were sure. Some of them were looking at real resemblances too.",
-      whenAr: "لا تاريخ، ولن تُعطيه هذه الصفحة، ولسببٍ يستحقّ أن يُقال.\n\nفالشَّبَهُ بالواقع اليوم قويّ، وقد قال بذلك جماعةٌ من أهل العلم المعاصرين. لكن العلماء اختلفوا في معنى الجزء الأوّل: فـ«تلد الأمة ربّتها» حُملت على كثرة السبي، وعلى عقوق الأولاد لأمّهاتهم حتى تصير الأمُّ كالخادم، وعلى غير ذلك. وإذا اختُلف في نصف العلامة فالجزمُ بوقوعها كلِّها تجاوزٌ للدليل.\n\nوثمّ تحذيرٌ عامٌّ هو هنا أوكد: فهذا الحديث أُعلن وقوعُه في كلّ قرنٍ تقريبًا، وقاله واثقون. وقد كان بعضهم ينظر إلى مشابهَ حقيقيّةٍ أيضًا.",
-      ref: "Sahih Muslim, Book of Faith — Umar ibn al-Khattab; also Sahih al-Bukhari 50",
+      when: "There is no date. Many scholars of our time say that the second sign has happened, and it is easy to see why. But people in earlier centuries said the same about their own time, and they were sure too.\n\nAnd the scholars do not agree about the meaning of the first sign. So we do not say that the whole sign is over.",
+      whenAr: "ليس هناك تاريخ. وكثيرٌ من علماء زماننا يقولون إنّ العلامة الثانية قد حدثت، ومن السهل أن نفهم لماذا. لكنّ ناسًا في قرونٍ سابقةٍ قالوا الشيء نفسه عن زمانهم، وكانوا متأكّدين أيضًا.\n\nولم يتّفق العلماء على معنى العلامة الأولى. فلا نقول إنّ العلامة كلّها قد انتهت.",
+      ref: "Sahih Muslim 8 — Umar ibn al-Khattab; Sahih al-Bukhari 50 — Abu Hurairah",
+      refAr: "صحيح مسلم ٨ — عن عمر بن الخطّاب؛ وصحيح البخاري ٥٠ — عن أبي هريرة",
       strength: "hadith",
-      plain: "In plain words: he was asked when the Hour is, and said the one being asked knows no more than the one asking — then gave signs instead of a date.\n\nOne of them: people who were poor barefoot shepherds will end up competing over who builds the tallest building.\n\nMany people say this has clearly happened, and the resemblance is hard to miss. But the other half of the same hadith is disputed among scholars, so this page marks it as disputed rather than declaring it done. Every century has had confident people announcing this one.",
-      plainAr: "بكلامٍ بسيط: سُئل متى الساعة، فقال: ما المسؤول عنها بأعلم من السائل — ثم أعطى علاماتٍ بدل الموعد.\n\nومنها: أنّ رعاة الغنم الفقراء الحُفاة يصيرون يتباهون في البنيان أيُّهم أعلى.\n\nويقول كثيرون إنّ هذا وقع ظاهرًا، والشَّبَهُ قريب. لكن الجزء الآخر من الحديث نفسه مختلَفٌ فيه بين العلماء، فوسمته هذه الصفحة بالخلاف ولم تجزم بوقوعه. وفي كلّ قرنٍ من أعلن وقوع هذا وهو واثق." },
-
-    { h: "Six, and these ARE given in order — count them",
-      hAr: "وستٌّ سِيقت مرتَّبةً — فاعدُدها",
-      en: "This one is worth putting beside the ten, because it is the opposite case. In the hadith of the ten there is no ordering word at all. Here every item is joined to the next with THUMMA — then, and then, and then. So this list IS a sequence, and he said so.\n\nHe said to Awf ibn Malik at Tabuk: count six before the Hour. My death. Then the conquest of Jerusalem. Then a plague that takes you as the murrain takes sheep. Then wealth so abundant that a man is given a hundred dinars and stays angry. Then a tribulation that leaves no Arab house it has not entered. Then a truce between you and the Romans, which they break and come at you under eighty banners, twelve thousand under each.\n\nRead the first two and notice what they are: his own death, and the conquest of Jerusalem. Both happened, and both happened in the order he gave. The list opens with two items his own companions lived to see.",
-      ar: "هذا ممّا يُوضع بجانب العشر، لأنه العكس تمامًا: ففي حديث العشر لا توجد أداةُ ترتيبٍ إطلاقًا، وهنا كلُّ بندٍ معطوفٌ على ما قبله بـ**ثُمَّ**. فهذه القائمةُ سلسلةٌ مرتَّبة، وقد صرّح بذلك.\n\nقال لعوف بن مالك في تبوك: **اعْدُدْ سِتًّا بَيْنَ يَدَىِ السَّاعَةِ: مَوْتِي، ثُمَّ فَتْحُ بَيْتِ الْمَقْدِسِ، ثُمَّ مُوتَانٌ يَأْخُذُ فِيكُمْ كَقُعَاصِ الْغَنَمِ، ثُمَّ اسْتِفَاضَةُ الْمَالِ حَتَّى يُعْطَى الرَّجُلُ مِائَةَ دِينَارٍ فَيَظَلُّ سَاخِطًا، ثُمَّ فِتْنَةٌ لَا يَبْقَى بَيْتٌ مِنَ الْعَرَبِ إِلَّا دَخَلَتْهُ، ثُمَّ هُدْنَةٌ تَكُونُ بَيْنَكُمْ وَبَيْنَ بَنِي الْأَصْفَرِ**.\n\nواقرأ أوّل بندين وانظر ما هما: موتُه هو، وفتحُ بيت المقدس. وقد وقعا، ووقعا على الترتيب الذي ذكره. فافتُتحت القائمةُ ببندين أدركهما أصحابُه أنفسهم.",
+      plain: "**What it means for you:** when money comes, the danger is to live for show: whose house is higher, whose car is newer. Before you buy something, ask yourself: do I need it, or do I want people to see it?",
+      plainAr: "**ماذا يعني هذا لك؟** حين يأتي المال، فالخطر أن تعيش للمظاهر: من بيته أعلى؟ ومن سيّارته أحدث؟ فقبل أن تشتري شيئًا اسأل نفسك: هل أحتاج إليه، أم أريد أن يراه الناس؟"
+    },
+    {
+      h: "Six signs that he ﷺ gave in order",
+      hAr: "ستّ علاماتٍ ذكرها النبيّ ﷺ بالترتيب",
+      en: "The hadith of the ten signs gives no order. This hadith is different. Between one thing and the next he said “then”, and in Arabic this word, “thumma”, means one after the other.\n\nIt was at the time of Tabuk. He said to Awf ibn Malik: “Count six things before the Hour.”\n\n1. My death.\n\n2. Then Jerusalem is opened.\n\n3. Then a disease that kills many of you, the way a disease kills sheep.\n\n4. Then so much money that a man is given a hundred dinars and is still angry.\n\n5. Then a trial that enters every Arab house.\n\n6. Then a peace between you and the Romans. They break it, and they come to you under eighty flags, with twelve thousand men under each flag.",
+      ar: "حديث العلامات العشر لا يعطي ترتيبًا. وهذا الحديث مختلف. فبين كلّ شيءٍ والذي بعده قال «ثُمَّ»، وهذه الكلمة معناها واحدٌ بعد الآخر.\n\nكان ذلك في غزوة تبوك. قال ﷺ لعوف بن مالك أن يعدّ ستّة أشياء قبل الساعة:\n\n١. موتي.\n\n٢. ثمّ يُفتح بيت المقدس.\n\n٣. ثمّ مرضٌ يقتل كثيرًا منكم، كما يقتل المرض الغنم.\n\n٤. ثمّ مالٌ كثيرٌ جدًّا، حتّى يُعطى الرجل مئة دينارٍ فيبقى غاضبًا.\n\n٥. ثمّ فتنةٌ تدخل كلّ بيتٍ من بيوت العرب.\n\n٦. ثمّ صلحٌ بينكم وبين الروم. فينقضونه، ويأتون إليكم تحت ثمانين راية، تحت كلّ رايةٍ اثنا عشر ألف رجل.",
       quote: "اعْدُدْ سِتًّا بَيْنَ يَدَىِ السَّاعَةِ: مَوْتِي، ثُمَّ فَتْحُ بَيْتِ الْمَقْدِسِ",
       status: "mixed",
-      when: "This one has to be answered item by item, because some of it is long past and some has not come.\n\n1. HIS DEATH — happened. Rabi' al-Awwal, 11 AH / 632 CE.\n2. THE CONQUEST OF JERUSALEM — happened. 16 AH / 637 CE, in the caliphate of Umar ibn al-Khattab, who came to receive the city himself.\n3. THE PLAGUE — happened. The plague of Amwas in Syria, 18 AH / 639 CE. It killed a very large number, among them the companions Abu Ubaydah ibn al-Jarrah and Mu'adh ibn Jabal.\n4. WEALTH SO ABUNDANT A MAN IS GIVEN A HUNDRED DINARS AND STAYS ANGRY — the scholars differ. Some applied it to the expansions under Uthman and later under Umar ibn Abd al-Aziz, when the treasury could not find people poor enough to take the zakah. Others hold it is still to come.\n5. A TRIBULATION LEAVING NO ARAB HOUSE UNTOUCHED — many scholars applied this to the killing of Uthman in 35 AH / 656 CE and the civil strife that followed. That is a reading, not a text.\n6. THE TRUCE WITH THE ROMANS, THEN THE BETRAYAL UNDER EIGHTY BANNERS — most hold this has NOT happened. Attempts to fit it to the Crusades or to modern events are not established, and this page does not make one.\n\nA NOTE ON THE DATES THEMSELVES: the hadith is in al-Bukhari, but the dating of these events is HISTORY — at-Tabari, Ibn Kathir and the standard chronicles — not hadith. The first three are as firmly dated as anything in early Islamic history; items 4, 5 and 6 are scholars' applications, and are marked as such.",
-      whenAr: "هذا يُجاب عنه بندًا بندًا، فبعضُه مضى من زمنٍ بعيد وبعضُه لم يأتِ.\n\n**١. موتُه ﷺ** — وقع. ربيع الأوّل سنة ١١هـ / ٦٣٢م.\n**٢. فتحُ بيت المقدس** — وقع. سنة ١٦هـ / ٦٣٧م، في خلافة عمر بن الخطّاب، وقدِم لتسلّمها بنفسه.\n**٣. الطاعون** — وقع. طاعونُ عَمَواس بالشام سنة ١٨هـ / ٦٣٩م، ومات فيه خلقٌ كثير، منهم أبو عبيدة بن الجرّاح ومعاذ بن جبل رضي الله عنهما.\n**٤. استفاضةُ المال حتى يُعطى الرجل مئة دينارٍ فيظلّ ساخطًا** — اختلف العلماء: فمنهم من حمله على اتّساع الفتوح في عهد عثمان ثم في عهد عمر بن عبد العزيز، حين لم يجد بيتُ المال من يأخذ الزكاة. ومنهم من قال إنه لم يقع بعد.\n**٥. فتنةٌ لا يبقى بيتٌ من العرب إلا دخلته** — حمله كثيرون على مقتل عثمان سنة ٣٥هـ / ٦٥٦م وما تلاه من الفتن. وهذا حملٌ لا نصّ.\n**٦. الهدنةُ مع الروم ثم الغدر تحت ثمانين راية** — أكثرُ أهل العلم على أنه **لم يقع**. ومحاولاتُ تنزيله على الحروب الصليبيّة أو على حوادث معاصرة غير ثابتة، ولا تصنع هذه الصفحة شيئًا من ذلك.\n\n**وتنبيهٌ على التواريخ نفسها**: الحديثُ في البخاريّ، وأمّا تأريخُ هذه الحوادث فهو **تاريخ** — الطبريّ وابن كثير وكتب الحوليّات — لا حديث. والثلاثةُ الأُوَل من أثبت ما في تاريخ الإسلام الأوّل ضبطًا؛ وأمّا الرابع والخامس والسادس فتنزيلاتُ علماء، وقد وُسمت بذلك.",
-      ref: "Sahih al-Bukhari 3176 — Awf ibn Malik · The dating: at-Tabari and Ibn Kathir — historical chronicles, not hadith",
+      when: "Let us take them one by one.\n\n1. **His death:** it happened, in 11 AH (632 CE).\n\n2. **Jerusalem:** it happened, around 16 AH (637 CE). Umar ibn al-Khattab came himself to receive the city.\n\n3. **The disease:** many scholars said that this was the plague of Amwas in ash-Sham, in 18 AH (639 CE). Great Companions died in it, like Abu Ubaydah and Mu'adh ibn Jabal.\n\n4. **The money:** scholars differ. Some said that it happened in the time of Uthman, or of Umar ibn Abd al-Aziz. Others said that it is still to come.\n\n5. **The trial in every house:** many scholars said that it began when Uthman was killed, in 35 AH (656 CE).\n\n6. **The peace and the eighty flags:** most scholars say that it has not happened yet.\n\nThe hadith is in al-Bukhari. The years come from history books, not from the hadith.",
+      whenAr: "لنأخذها واحدةً واحدة.\n\n١. **موته ﷺ:** حدث، سنة ١١هـ (٦٣٢م).\n\n٢. **بيت المقدس:** حدث، نحو سنة ١٦هـ (٦٣٧م). وجاء عمر بن الخطّاب بنفسه ليتسلّم المدينة.\n\n٣. **المرض:** قال كثيرٌ من العلماء إنّه طاعون عَمَواس في الشام، سنة ١٨هـ (٦٣٩م). ومات فيه صحابةٌ كبار، مثل أبي عبيدة ومعاذ بن جبل.\n\n٤. **المال:** اختلف العلماء. قال بعضهم إنّه حدث في زمن عثمان، أو في زمن عمر بن عبد العزيز. وقال آخرون إنّه لم يأتِ بعد.\n\n٥. **الفتنة في كلّ بيت:** قال كثيرٌ من العلماء إنّها بدأت حين قُتل عثمان، سنة ٣٥هـ (٦٥٦م).\n\n٦. **الصلح والثمانون راية:** يقول أكثر العلماء إنّ هذا لم يحدث بعد.\n\nوالحديث في صحيح البخاري. أمّا السنوات فمن كتب التاريخ، لا من الحديث.",
+      ref: "Sahih al-Bukhari 3176 — Awf ibn Malik",
+      refAr: "صحيح البخاري ٣١٧٦ — عن عوف بن مالك",
       strength: "hadith",
-      plain: "In plain words: here is a list where he DID give the order, and you can tell because every item is joined with the word “then”.\n\nSix things: his death, the conquest of Jerusalem, a plague, wealth so common that a man given a hundred dinars is still annoyed, a trouble that reaches every home, and a broken treaty.\n\nThe first two already happened, in that order, and his companions were alive for them. Which is the point of putting this beside the ten: when he wanted to give an order, he gave one plainly. In the hadith of the ten he did not.",
-      plainAr: "بكلامٍ بسيط: هذه قائمةٌ **رتّبها** ﷺ، وتعرف ذلك لأنّ كلّ بندٍ معطوفٌ بـ«ثُمَّ».\n\nستّة: موتُه، وفتحُ بيت المقدس، وطاعونٌ، ومالٌ يكثر حتى يُعطى الرجل مئة دينارٍ فيسخط، وفتنةٌ تدخل كلَّ بيت، وهدنةٌ تُنقض.\n\nوقد وقع الأوّلان على هذا الترتيب وأدركهما أصحابُه. وهذا هو المقصود من وضعه بجانب العشر: فإنه إذا أراد الترتيب رتّب صريحًا، ولم يفعل ذلك في حديث العشر." },
-
-    { h: "Al-harj — the killing where neither side knows what it was about",
-      hAr: "الهَرْج — القتلُ الذي لا يدري فيه أحدُ الطرفين فيمَ كان",
-      en: "This one is short, and there is nothing in it that needs interpreting.\n\nHe ﷺ swore to it: **\"By the One in whose hand is my soul, a time will come upon people when the killer will not know why he killed, and the one killed will not know why he was killed.\"**\n\nRead it again. Not that killing becomes common — that is ordinary in history. That **the reason itself disappears from both ends at once.** The man doing it cannot tell you what it is for. Neither can the man it is being done to.\n\nAnd he named al-harj in a list with three other things, in this order: **knowledge is taken away, ignorance appears, tribulations appear, and killing increases.** The sequence is worth noticing, because the first item is the cause of the last. When people are asked \"what is al-harj?\" he did not answer with a word — he **turned his hand**, as if to say: this.",
-      ar: "وهذا قصير، وليس فيه ما يحتاج إلى تأويل.\n\nأقسم عليه ﷺ فقال: **«وَالَّذِي نَفْسِي بِيَدِهِ لَيَأْتِيَنَّ عَلَى النَّاسِ زَمَانٌ لَا يَدْرِي الْقَاتِلُ فِي أَيِّ شَيْءٍ قَتَلَ، وَلَا يَدْرِي الْمَقْتُولُ عَلَى أَيِّ شَيْءٍ قُتِلَ»**.\n\nأعِد قراءتها: ليس أنّ القتل يكثر، فذلك معتادٌ في التاريخ. وإنما أنّ **العلّة نفسها تسقط من الطرفين معًا.** فالفاعلُ لا يستطيع أن يُخبرك فيمَ يفعل، ولا المفعولُ به.\n\nوقد ذكر الهرجَ في نسقٍ مع ثلاثةٍ قبله: **يُقبض العلم، ويظهر الجهل والفتن، ويكثر الهرج.** والترتيبُ جديرٌ بالانتباه، فأوّلُ ما فيه علّةُ آخره. ولمّا سُئل: وما الهرج؟ لم يُجب بلفظ، وإنما **حرّف يده** كأنه يقول: هذا.",
+      plain: "**What it means for you:** look at number four. A man gets a hundred dinars and is angry, because he wants more. You do not have to wait for the end of time to see this. Tonight, count three things that Allah gave you today, and thank Him for them.",
+      plainAr: "**ماذا يعني هذا لك؟** انظر إلى الرابعة. رجلٌ يأخذ مئة دينارٍ فيغضب، لأنّه يريد أكثر. ولا تحتاج أن تنتظر آخر الزمان لترى هذا. فالليلة عُدّ ثلاثة أشياء أعطاك الله إيّاها اليوم، واشكره عليها."
+    },
+    {
+      h: "“Al-harj”: people kill and do not know why",
+      hAr: "«الهَرْج»: قتلٌ لا يعرف أحدٌ سببه",
+      en: "The Prophet ﷺ swore by Allah: a time will come when the one who kills does not know why he killed, and the one who was killed does not know why he was killed.\n\nThere have always been wars and murders. But this is different: nobody can even tell you the reason.\n\nIn another hadith he ﷺ named some things that come before the Hour: good deeds become few, hearts become greedy, trials appear, and “al-harj” becomes common. The Companions asked: “What is al-harj?” He said: “Killing, killing.”",
+      ar: "أقسم النبيّ ﷺ بالله أنّه سيأتي زمانٌ لا يعرف فيه القاتل لماذا قتل، ولا يعرف المقتول لماذا قُتل.\n\nكانت الحروب والقتل موجودةً دائمًا. لكنّ هذا مختلف: لا يستطيع أحدٌ حتّى أن يخبرك بالسبب.\n\nوفي حديثٍ آخر ذكر ﷺ أشياء تأتي قبل الساعة: تقلّ الأعمال الصالحة، وتبخل القلوب، وتظهر الفتن، ويكثر «الهرج». فسأله الصحابة: ما هو؟ فقال: «الْقَتْلُ الْقَتْلُ».",
       quote: "لَا يَدْرِي الْقَاتِلُ فِي أَيِّ شَيْءٍ قَتَلَ، وَلَا يَدْرِي الْمَقْتُولُ عَلَى أَيِّ شَيْءٍ قُتِلَ",
       status: "disputed",
-      when: "No date, and this page will not give one — but it will say what makes this sign different from the others.\n\nMost signs are events you would notice: a moon splits, a sun rises backwards, a beast comes out of the earth. **This one is a condition, not an event.** There is no morning on which it begins. It arrives by degrees, and the people living inside it are the least able to see it, because the missing thing is the reason — and a person who has lost the reason does not experience himself as having lost anything.\n\nWhich is why it is not dated here. You cannot date the year a purpose went missing.",
-      whenAr: "لا تاريخ، ولن تُعطيه هذه الصفحة — غير أنها تقول ما الذي يُفرّق هذه العلامة عن أخواتها.\n\nفأكثرُ العلامات وقائعُ تُرى: ينشقّ قمر، وتطلع شمسٌ من مغربها، وتخرج دابّةٌ من الأرض. **وهذه حالٌ لا واقعة.** وليس لها صباحٌ تبتدئ فيه، وإنما تأتي على درجات، وأهلُها الساكنون فيها أعجزُ الناس عن رؤيتها، لأنّ الغائبَ هو السبب — ومن فقد السبب لا يجد في نفسه أنه فقد شيئًا.\n\nولهذا لم تُؤرَّخ هنا. فلا تُؤرَّخ سنةٌ غاب فيها المعنى.",
-      ref: "Sahih Muslim, Book of Tribulations and the Portents of the Last Hour, Hadith 2908 — Abu Hurairah; Sahih al-Bukhari, Book of Knowledge, Hadith 85 — the gesture of the hand",
-      refAr: "صحيح مسلم، كتاب الفتن وأشراط الساعة، حديث ٢٩٠٨ — عن أبي هريرة؛ وصحيح البخاري، كتاب العلم، حديث ٨٥ — وفيه تحريفُ اليد",
-      strength: "hadith" },
-
-    { h: "People who will call wine, silk and instruments lawful — and be certain they are right",
-      hAr: "أقوامٌ يستحلّون الخمر والحرير والمعازف — وهم على يقينٍ أنهم مصيبون",
-      en: "He ﷺ said: **\"There will certainly be among my ummah peoples who declare lawful illicit relations, and silk, and wine, and musical instruments.\"** It is in Sahih al-Bukhari.\n\nNotice the exact word, because everything turns on it. Not that they **do** these things — people have always done forbidden things and known they were forbidden. **They declare them lawful.** They move the line rather than crossing it, and then stand on the correct side of the new line feeling entirely comfortable.\n\nThat is a different condition from disobedience, and a heavier one. A man who sins and knows it still has somewhere to return to; the door of repentance is where he left it. A man who has decided the thing is not a sin has closed that door without noticing, because you cannot repent from something you have concluded is fine.\n\nAnd the rest of the hadith is what makes it a sign of the times rather than a rebuke: they will be **camped near a mountain**, prosperous, with a shepherd bringing their livestock in the evening — ordinary, comfortable, respectable people. Not villains. **That is the point.**",
-      ar: "قال ﷺ: **«لَيَكُونَنَّ مِنْ أُمَّتِي أَقْوَامٌ يَسْتَحِلُّونَ الْحِرَ وَالْحَرِيرَ وَالْخَمْرَ وَالْمَعَازِفَ»**. وهو في صحيح البخاري.\n\nوانظر اللفظ بعينه، فعليه المدار: ليس أنهم **يفعلونها** — فما زال الناس يفعلون المحرَّم ويعلمون أنه محرَّم. وإنما **يستحلّونها**: ينقلون الحدّ ولا يتخطّونه، ثم يقفون في الجهة الصحيحة من الحدّ الجديد مطمئنّين تمامًا.\n\nوهذه حالٌ غيرُ المعصية وأثقلُ منها. فالعاصي الذي يعلم أنه عاصٍ له مرجع، وبابُ التوبة حيث تركه. وأمّا من قرّر أنّ الشيء ليس بذنبٍ فقد أغلق ذلك الباب وهو لا يشعر، إذ لا يتوب أحدٌ ممّا انتهى إلى أنه لا بأس به.\n\nوتمامُ الحديث هو الذي يجعله علامةَ زمانٍ لا تعييرًا لقوم: أنهم **ينزلون إلى جنب عَلَم** — جبل — في سَعةٍ ورخاء، يروح عليهم راعيهم بسارحةٍ لهم. أناسٌ عاديّون مياسير ذوو وجاهة. لا أشرار. **وهذا هو المقصود.**",
+      when: "There is no date. This is not one event on one day, like the splitting of the moon. It grows slowly, and the people who live in it may not notice it.",
+      whenAr: "ليس هناك تاريخ. فهذا ليس حدثًا في يومٍ واحد، مثل انشقاق القمر. إنّه يكبر ببطء، وقد لا ينتبه إليه الناس الذين يعيشون فيه.",
+      ref: "Sahih Muslim 2908; Sahih al-Bukhari 7061 — both from Abu Hurairah",
+      refAr: "صحيح مسلم ٢٩٠٨؛ وصحيح البخاري ٧٠٦١ — كلاهما عن أبي هريرة",
+      strength: "hadith",
+      plain: "**What it means for you:** before you join a fight, in the street or on the internet, ask: “Do I really know what this is about?” If you do not know, walk away.",
+      plainAr: "**ماذا يعني هذا لك؟** قبل أن تدخل في شجار، في الشارع أو على الإنترنت، اسأل: «هل أعرف حقًّا ما القصّة؟». فإن كنت لا تعرف، فابتعد."
+    },
+    {
+      h: "People who say that forbidden things are allowed",
+      hAr: "ناسٌ يقولون عن الحرام إنّه حلال",
+      en: "The Prophet ﷺ said that some people of his ummah will treat these things as allowed: relations outside marriage, silk, wine and musical instruments. (Silk is forbidden for men.)\n\nLook at the word that he chose. He did not only say that they **do** these things. He said that they call them **allowed**.\n\nWhy is this worse? A person who does something wrong and says “this is wrong, and I am weak” still knows the way back. A person who says “there is nothing wrong with it” does not ask Allah to forgive him, because he thinks that there is nothing to forgive.\n\nThen the hadith speaks about people who camp beside a mountain with their animals. A poor man comes and asks for help. They tell him: “Come back tomorrow.” That same night, Allah punishes them.",
+      ar: "أخبر النبيّ ﷺ أنّ ناسًا من أمّته سيعاملون هذه الأشياء كأنّها حلال: العلاقات خارج الزواج، والحرير، والخمر، والمعازف، وهي آلات الموسيقى. (والحرير حرامٌ على الرجال.)\n\nانظر إلى الكلمة التي اختارها. لم يقل فقط إنّهم **يفعلون** هذه الأشياء. بل قال إنّهم يستحلّونها، أي يقولون إنّها **حلال**.\n\nلماذا هذا أسوأ؟ من يفعل خطأً ويقول «هذا خطأ وأنا ضعيف» ما زال يعرف طريق العودة. ومن يقول «ليس في هذا شيء» لا يطلب من الله أن يغفر له، لأنّه يظنّ أنّه ليس هناك ما يُغفر.\n\nثمّ يتكلّم الحديث عن ناسٍ ينزلون بجانب جبلٍ ومعهم ماشيتهم. فيأتيهم فقيرٌ يطلب المساعدة. فيقولون له: «ارجع إلينا غدًا». وفي الليلة نفسها يعاقبهم الله.",
       quote: "لَيَكُونَنَّ مِنْ أُمَّتِي أَقْوَامٌ يَسْتَحِلُّونَ الْحِرَ وَالْحَرِيرَ وَالْخَمْرَ وَالْمَعَازِفَ",
       status: "disputed",
-      when: "No date. And a warning about how this hadith is used, because it is misused constantly in both directions.\n\n**It is not a licence to accuse people.** The hadith describes a condition — declaring lawful — and no ordinary Muslim who listens to something or wears something has declared anything lawful. Reaching for this narration to label a person is doing the opposite of what it says, and the Guidance page carries a whole section on that double standard.\n\n**And it is not to be waved away either.** Some tried to weaken the chain because of a suspended wording at its start; al-Bukhari included it in his Sahih, and Ibn Hajar, Ibn Salah and Ibn Taymiyyah answered that objection in detail. The ruling on instruments themselves is a genuine disagreement among scholars, and it has its own entry with both sides on the Guidance page. This entry is about the WORD **declare lawful**, which is not disputed by anyone.",
-      whenAr: "لا تاريخ. وتحذيرٌ في طريقة استعمال هذا الحديث، فإنه يُساء استعماله في الجهتين معًا.\n\n**فليس إذنًا في اتّهام الناس.** فالحديث يصف حالًا — وهي الاستحلال — وليس مسلمٌ عاديٌّ سمع شيئًا أو لبس شيئًا قد استحلّ شيئًا. والاحتجاجُ به لوسم رجلٍ بعينه صنيعٌ ضدّ ما فيه، وفي صفحة التوجيه قسمٌ كاملٌ في هذه الازدواجيّة.\n\n**وليس ممّا يُطرح أيضًا.** فقد أعلّه بعضُهم بالتعليق في أوّله؛ وقد أخرجه البخاريُّ في صحيحه، وأجاب عن ذلك ابن حجرٍ وابنُ الصلاح وابنُ تيمية بأجوبةٍ مفصّلة. وأمّا حكمُ المعازف نفسِه فخلافٌ حقيقيٌّ بين أهل العلم، وله مدخلٌ مستقلٌّ بالقولين في صفحة التوجيه. وهذا المدخلُ إنما هو في لفظ **الاستحلال**، ولا ينازع فيه أحد.",
-      ref: "Sahih al-Bukhari, Book of Drinks, Hadith 5590 — Abu Amir or Abu Malik al-Ash'ari",
-      refAr: "صحيح البخاري، كتاب الأشربة، حديث ٥٥٩٠ — عن أبي عامرٍ أو أبي مالكٍ الأشعري",
-      strength: "hadith" },
-
-    { h: "The Euphrates uncovering a mountain of gold",
-      hAr: "حَسْرُ الفرات عن جبلٍ من ذهب",
-      en: "He ﷺ said the Hour will not come until the Euphrates uncovers a mountain of gold, over which people will fight — ninety-nine out of every hundred killed, and every man among them saying: perhaps I will be the one who survives.\n\nThe detail that makes this worth reading is not the gold. It is the sentence at the end. He described what every single person in that fight is thinking, and it is the same thought, and it is the thought that gets ninety-nine of them killed.",
-      ar: "قال ﷺ: **لَا تَقُومُ السَّاعَةُ حَتَّى يَحْسِرَ الْفُرَاتُ عَنْ جَبَلٍ مِنْ ذَهَبٍ، يَقْتَتِلُ النَّاسُ عَلَيْهِ، فَيُقْتَلُ مِنْ كُلِّ مِائَةٍ تِسْعَةٌ وَتِسْعُونَ، وَيَقُولُ كُلُّ رَجُلٍ مِنْهُمْ: لَعَلِّي أَكُونُ أَنَا الَّذِي أَنْجُو**.\n\nوالذي يستحقّ التأمّل ليس الذهب، وإنما الجملةُ الأخيرة: فقد وصف ما يدور في نفس كلّ واحدٍ منهم، وهو خاطرٌ واحد، وهو الخاطرُ الذي يُقتل به تسعةٌ وتسعون.",
+      when: "There is no date.\n\n**Do not use this hadith to attack a person.** Someone who does a wrong thing has not said that it is allowed.\n\n**And do not throw the hadith away.** Some people said that it is weak because of the way al-Bukhari wrote the beginning of its chain. Ibn as-Salah, Ibn Taymiyyah and Ibn Hajar answered them, and said that it is sound.\n\n**And music?** Scholars differ about it. You can read both sides on the Guidance page.",
+      whenAr: "ليس هناك تاريخ.\n\n**لا تستعمل هذا الحديث لتهاجم به أحدًا.** فمن يفعل خطأً لم يقل إنّه حلال.\n\n**ولا ترمِ الحديث.** قال بعض الناس إنّه ضعيفٌ بسبب طريقة البخاري في كتابة أوّل إسناده. فأجابهم ابن الصلاح وابن تيمية وابن حجر، وقالوا إنّه صحيح.\n\n**والموسيقى؟** اختلف فيها العلماء. وتستطيع أن تقرأ القولين في صفحة التوجيه.",
+      ref: "Sahih al-Bukhari 5590 — Abu Amir or Abu Malik al-Ash'ari",
+      refAr: "صحيح البخاري ٥٥٩٠ — عن أبي عامرٍ أو أبي مالكٍ الأشعري",
+      strength: "hadith",
+      plain: "**What it means for you:** if you do something that Allah forbade, do not look for someone who will tell you that it is fine. Say: “My Lord, this is wrong. Help me to stop.” And when a poor person asks you today, do not say “tomorrow”.",
+      plainAr: "**ماذا يعني هذا لك؟** إذا كنت تفعل شيئًا حرّمه الله، فلا تبحث عمّن يقول لك إنّه لا بأس به. قل: «يا ربّ، هذا خطأ، فساعدني أن أتركه». وإذا سألك فقيرٌ اليوم، فلا تقل «غدًا»."
+    },
+    {
+      h: "The Euphrates and a mountain of gold",
+      hAr: "نهر الفرات وجبلٌ من ذهب",
+      en: "The Euphrates is a great river that runs through Turkey, Syria and Iraq. The Prophet ﷺ said that the Hour will not come until it uncovers a mountain of gold. People will fight over it, and ninety-nine of every hundred will be killed. And every man among them says: “Maybe I will be the one who survives.”\n\nAnd what if you are there? He ﷺ told us: do not take anything from it.",
+      ar: "الفرات نهرٌ كبيرٌ يمرّ في تركيا وسوريا والعراق. وأخبر النبيّ ﷺ أنّ الساعة لا تقوم حتّى يكشف هذا النهر عن جبلٍ من ذهب. فيتقاتل الناس عليه، ويُقتل من كلّ مئةٍ تسعةٌ وتسعون. وكلّ رجلٍ منهم يقول: لعلّي أنا الذي أنجو.\n\nوإن كنتَ هناك؟ قال لنا ﷺ: «فَمَنْ حَضَرَهُ فَلَا يَأْخُذْ مِنْهُ شَيْئًا».",
       quote: "وَيَقُولُ كُلُّ رَجُلٍ مِنْهُمْ: لَعَلِّي أَكُونُ أَنَا الَّذِي أَنْجُو",
       status: "notyet",
-      when: "Not yet. The wording settles it: “the Hour will not come UNTIL the Euphrates uncovers a mountain of gold” — so it is still ahead.\n\nBe careful with this one. Every time the Euphrates drops in a drought, the claim circulates that it has begun. The hadith describes a mountain of gold uncovered and a fight over it in which ninety-nine of every hundred are killed. A low river is not that.",
-      whenAr: "لم يقع بعد. واللفظ يحسم ذلك: **لَا تَقُومُ السَّاعَةُ حَتَّى يَحْسِرَ الْفُرَاتُ عَنْ جَبَلٍ مِنْ ذَهَبٍ** — فهو ممّا لم يأتِ.\n\nوتحرَّز في هذا خاصّة: فكلّما انحسر الفرات في سنة جفافٍ شاع أنّ الأمر قد ابتدأ. والحديثُ يصف جبلًا من ذهبٍ يظهر، واقتتالًا يُقتل فيه من كلّ مئةٍ تسعةٌ وتسعون. وانخفاضُ نهرٍ ليس هو ذاك.",
-      ref: "Sahih Muslim, Book of Tribulations — Abu Hurairah",
+      when: "It has not happened yet. In some dry summers the river has little water, and then people write on the internet: “It has started!” But the hadith speaks about a mountain of gold and a great fight over it. A low river is not that.",
+      whenAr: "لم يحدث بعد. في بعض الأصياف الجافّة يقلّ ماء النهر، فيكتب الناس على الإنترنت: «لقد بدأ!». لكنّ الحديث يتكلّم عن جبلٍ من ذهب وقتالٍ كبيرٍ عليه. ونهرٌ ماؤه قليلٌ ليس هو ذلك.",
+      ref: "Sahih Muslim 2894; Sahih al-Bukhari 7119 — Abu Hurairah",
+      refAr: "صحيح مسلم ٢٨٩٤؛ وصحيح البخاري ٧١١٩ — عن أبي هريرة",
       strength: "hadith",
-      plain: "In plain words: the river dries back far enough to expose a mountain of gold, and people fight over it until ninety-nine out of a hundred are dead.\n\nAnd he told us what each of them is thinking while walking into it: maybe I'll be the one who makes it. Every one of them thinks that. That is why they go.",
-      plainAr: "بكلامٍ بسيط: ينحسر النهر حتى يكشف جبلًا من ذهب، فيقتتل الناس عليه حتى يُقتل من كلّ مئةٍ تسعةٌ وتسعون.\n\nوأخبرنا بما يدور في نفس كلّ واحدٍ منهم وهو مقبِل: لعلّي أنا الناجي. وكلُّهم يظنّ ذلك، ولهذا يُقدِمون.",
-      more: { href: "#treasure",
-        en: "A closer look — the two other narrations, where it may be, why the whole world would fight over it, and what we are told to do — has its own section further down this page",
-        ar: "نظرةٌ أقرب — الروايتان الأخريان، وأين قد يكون، ولماذا يقتتل العالمُ كلُّه عليه، وما أُمرنا به — في قسمٍ خاصٍّ أسفلَ هذه الصفحة" } },
-
-    { h: "The fire out of the land of Hijaz — the one that can be dated to the year",
-      hAr: "نارُ الحجاز — وهي التي يُمكن تأريخها بالسنة",
-      en: "This is the clearest case on the page of a sign that was foretold, then happened, and was written down by scholars who were alive when it did.\n\nHe ﷺ said: “The Hour will not come until a fire comes out of the land of Hijaz that lights up the necks of the camels at Busra.” Busra is in southern Syria, hundreds of miles from Madinah.\n\nIn 654 AH a volcanic fissure opened east of Madinah and erupted for weeks. The lava flow is still on the ground there. And the detail that makes this one different from every other claimed fulfilment is that it was not identified centuries later by someone matching events to texts — it was recorded AS IT HAPPENED, by scholars who saw it or heard from those who did, and who said outright that this was the fire of the hadith.",
-      ar: "هذا أوضحُ ما في الصفحة من علامةٍ أُخبر بها ثم وقعت ثم قيّدها علماءُ كانوا أحياءً حين وقعت.\n\nقال ﷺ: **لَا تَقُومُ السَّاعَةُ حَتَّى تَخْرُجَ نَارٌ مِنْ أَرْضِ الْحِجَازِ، تُضِيءُ أَعْنَاقَ الْإِبِلِ بِبُصْرَى**. وبُصرى في جنوب الشام، بينها وبين المدينة مسافاتٌ بعيدة.\n\nوفي سنة ٦٥٤هـ انفتح صَدْعٌ بركانيّ شرقيَّ المدينة فثار أسابيع، وحرّتُه باقيةٌ في الأرض إلى اليوم. والذي يُميّز هذه عن سائر ما يُدّعى وقوعُه أنها لم تُنزَّل على الحديث بعد قرون، وإنما **قُيّدت وهي تقع**، كتبها من رآها أو سمع ممّن رآها، وصرّحوا بأنها نارُ الحديث.",
+      plain: "**What it means for you:** every one of them thinks: “I will be the lucky one.” People think the same today when they gamble, or when someone promises them quick money. If everybody is running after something, stop and ask first.",
+      plainAr: "**ماذا يعني هذا لك؟** كلّ واحدٍ منهم يظنّ: «أنا المحظوظ». والناس اليوم يظنّون الشيء نفسه حين يقامرون، أو حين يعدهم أحدٌ بربحٍ سريع. فإذا كان الجميع يركضون خلف شيء، فتوقّف واسأل أوّلًا.",
+      more: {
+        href: "#treasure",
+        en: "Read more: the other hadith about it, where it may be, and why people would fight over it",
+        ar: "اقرأ المزيد: الأحاديث الأخرى عنه، وأين قد يكون، ولماذا يتقاتل الناس عليه"
+      }
+    },
+    {
+      h: "The fire of Hijaz: a sign whose year we know",
+      hAr: "نار الحجاز: علامةٌ نعرف سنتها",
+      en: "Hijaz is the land where Makkah and Madinah are. The Prophet ﷺ said that the Hour will not come until a fire comes out of the land of Hijaz and lights up the necks of the camels in Busra. Busra is a town in the south of Syria, very far from Madinah.\n\nIn the year 654 AH (1256 CE) a volcano opened in the east of Madinah, and it burned for weeks. The black stone that it left is still there today.\n\nWhat is special here? People did not look for an answer hundreds of years later. Scholars who were alive at that time wrote it down and said: this is the fire of the hadith.",
+      ar: "الحجاز هو الأرض التي فيها مكّة والمدينة. وأخبر النبيّ ﷺ أنّ الساعة لا تقوم حتّى تخرج نارٌ من أرض الحجاز تُضيء أعناق الإبل في بُصرى. وبُصرى بلدةٌ في جنوب سوريا، بعيدةٌ جدًّا عن المدينة.\n\nوفي سنة ٦٥٤هـ (١٢٥٦م) انفتح بركانٌ في شرق المدينة، واستمرّ أسابيع. والحجارة السوداء التي تركها ما زالت هناك إلى اليوم.\n\nفما المميّز هنا؟ لم يبحث الناس عن جوابٍ بعد مئات السنين. بل كتب ذلك علماء كانوا أحياءً في ذلك الوقت، وقالوا: هذه هي نار الحديث.",
       quote: "لَا تَقُومُ السَّاعَةُ حَتَّى تَخْرُجَ نَارٌ مِنْ أَرْضِ الْحِجَازِ، تُضِيءُ أَعْنَاقَ الْإِبِلِ بِبُصْرَى",
       status: "happened",
-      when: "654 AH / 1256 CE, east of Madinah.\n\nWHO RECORDED IT, and this is the point: an-Nawawi was alive at the time and mentions it in his commentary on Sahih Muslim as an event of his own age. Ibn Kathir records it in al-Bidayah wa'n-Nihayah under the year 654. Al-Qurtubi covers it in at-Tadhkirah. Contemporary letters from Madinah described the light it threw.\n\nHOW STRONG IS EACH PART: the hadith is agreed upon — al-Bukhari 7118 and Sahih Muslim. The identification of the 654 AH eruption AS this fire is the judgement of those historians and scholars, which is history rather than revelation. It is unusually strong history — near-contemporary, multiply reported, and with the lava field still visible — but this page keeps the two grades apart, as it does everywhere else.",
-      whenAr: "سنة ٦٥٤هـ / ١٢٥٦م، شرقيَّ المدينة.\n\n**ومن قيّدها؟** وهذا هو المهمّ: كان النوويُّ حيًّا عندها، وذكرها في «شرح صحيح مسلم» على أنها من حوادث عصره. وقيّدها ابن كثير في «البداية والنهاية» في حوادث سنة ٦٥٤. وذكرها القرطبيّ في «التذكرة». ووصفت رسائلُ أهل المدينة في ذلك الوقت الضوءَ الذي ألقته.\n\n**ودرجةُ كلّ جزء**: الحديثُ متّفقٌ عليه — البخاريّ ٧١١٨ ومسلم. وأمّا تعيينُ بركان سنة ٦٥٤هـ بأنه **هو** هذه النار فهو حكمُ أولئك المؤرّخين والعلماء، وهو تاريخٌ لا وحي. وهو تاريخٌ قويٌّ على غير العادة — قريبٌ من زمن الحادثة، متعدّدُ النقل، وحرّتُه ماثلةٌ للعيان — ومع ذلك تُبقي هذه الصفحة الدرجتين متمايزتين كما تصنع في كلّ موضع.",
-      ref: "Sahih al-Bukhari 7118 and Sahih Muslim, Book of Tribulations — Abu Hurairah · The dating: an-Nawawi, Ibn Kathir (al-Bidayah wa'n-Nihayah, year 654) and al-Qurtubi — historical reports, not hadith",
+      when: "In 654 AH / 1256 CE.\n\n**Who wrote about it?** An-Nawawi was alive then, and he wrote that it happened in his time. Al-Qurtubi and Ibn Kathir wrote about it too. And people in Madinah sent letters about the light that they saw.\n\n**How sure is it?** The hadith is in al-Bukhari and Muslim. That this volcano is the fire of the hadith is what these scholars said. It is strong history, but it is not a hadith.",
+      whenAr: "في سنة ٦٥٤هـ / ١٢٥٦م.\n\n**من كتب عنها؟** كان النوويّ حيًّا في ذلك الوقت، وكتب أنّها حدثت في زمانه. وكتب عنها القرطبيّ وابن كثير أيضًا. وأرسل أهل المدينة رسائل عن الضوء الذي رأوه.\n\n**ما مدى التأكّد؟** الحديث في البخاري ومسلم. أمّا أنّ هذا البركان هو نار الحديث فهو كلام هؤلاء العلماء. وهو تاريخٌ قويّ، لكنّه ليس حديثًا.",
+      ref: "Sahih al-Bukhari 7118; Sahih Muslim 2902 — Abu Hurairah · The year: an-Nawawi, al-Qurtubi and Ibn Kathir (history, not hadith)",
+      refAr: "صحيح البخاري ٧١١٨؛ وصحيح مسلم ٢٩٠٢ — عن أبي هريرة · السنة: النوويّ والقرطبيّ وابن كثير (تاريخٌ، لا حديث)",
       strength: "hadith",
-      plain: "In plain words: he said a fire would come out of the land of Hijaz bright enough to light the necks of camels at Busra — a town in southern Syria, a very long way off.\n\nIn 654 AH (1256 CE) a volcano erupted just east of Madinah. The hardened lava is still there today.\n\nWhat makes this one different from the usual claims: scholars who were ALIVE at the time wrote it down and said this is the fire he meant. An-Nawawi was one of them. Nobody had to go looking for a match centuries later.\n\nStill, keep the two things separate — the hadith is in Bukhari and Muslim, and the identification of that particular eruption is the historians' judgement.",
-      plainAr: "بكلامٍ بسيط: أخبر ﷺ أنّ نارًا تخرج من أرض الحجاز يبلغ ضوءُها أن تُضيء أعناق الإبل ببُصرى — وهي بلدةٌ في جنوب الشام على مسافةٍ بعيدة جدًّا.\n\nوفي سنة ٦٥٤هـ (١٢٥٦م) ثار بركانٌ شرقيَّ المدينة، وحرّتُه المتحجّرة باقيةٌ هناك إلى اليوم.\n\nوالذي يُميّزها عن الدعاوى المعتادة: أنّ علماء كانوا **أحياءً** عندها كتبوها وقالوا هذه هي النار التي أخبر عنها، ومنهم النوويّ. فلم يحتج أحدٌ أن يبحث عن مطابقةٍ بعد قرون.\n\nومع ذلك، أبقِ الأمرين متمايزين: الحديثُ في البخاريّ ومسلم، وتعيينُ ذلك البركان بعينه حكمُ المؤرّخين." }
+      plain: "**What it means for you:** he told people about this fire more than six hundred years before it came, and it came. The same man told you about the Day when you will stand before Allah.",
+      plainAr: "**ماذا يعني هذا لك؟** أخبر ﷺ الناس بهذه النار قبل أن تأتي بأكثر من ستّمئة سنة، فجاءت. وهو نفسه الذي أخبرك عن اليوم الذي ستقف فيه أمام الله."
+    }
   ],
-  notEstablished: "The popular lists of minor signs run to a hundred items or more and mix authentic narrations with weak and fabricated ones without distinguishing them. Only a few are given here, and only where the source is solid. A short honest list is worth more than a long one you cannot rely on.",
-  notEstablishedAr: "وتبلغ قوائم العلامات الصغرى المشهورة مئةً فأكثر، ويُخلط فيها الصحيح بالضعيف والموضوع بلا تمييز. فلم يُذكر هنا إلا القليل، وحيث كان المصدر متينًا. وقائمةٌ قصيرةٌ صادقة خيرٌ من طويلةٍ لا يُوثق بها."
+  notEstablished: "Some lists on the internet have a hundred small signs or more. They mix strong hadith with weak ones and with invented ones. Here you find only a few, and only where the source is strong. A short list that you can trust is better than a long one that you cannot.",
+  notEstablishedAr: "بعض القوائم على الإنترنت فيها مئة علامةٍ صغرى أو أكثر. وهي تخلط الأحاديث القويّة بالضعيفة وبالمكذوبة. وهنا تجد القليل فقط، وفي المواضع التي مصدرها قويّ. فقائمةٌ قصيرةٌ تثق بها خيرٌ من طويلةٍ لا تثق بها."
 };
 
 
@@ -729,54 +736,58 @@ const MINOR_SIGNS = {
    ------------------------------------------------------------ */
 
 const JUDGEMENT_DETAIL = {
-  title: "The details — how long, what is asked first, and the crossing",
-  titleAr: "التفاصيل — كم تطول، وعمَّ تُسأل أوّلًا، والعبور",
-  lead: "The questions people actually have about that Day, answered from the Quran and the two Sahihs.",
-  leadAr: "الأسئلة التي تدور في نفوس الناس عن ذلك اليوم، مُجابةً من القرآن والصحيحين.",
+  title: "Questions people ask about that Day",
+  titleAr: "أسئلةٌ يسألها الناس عن ذلك اليوم",
+  lead: "How long is it? What are you asked about first? Who comes out of the Fire? The answers are from the Quran and the hadith.",
+  leadAr: "كم يطول؟ وما أوّل شيءٍ تُسأل عنه؟ ومن يخرج من النار؟ والأجوبة من القرآن والحديث.",
 
   sections: [
     {
       id: "jd-length",
-      plain: "In plain words: the Day is long. Fifty thousand years is the figure the Quran gives.\n\nBut do not get stuck on the arithmetic — that is not what the number is for. It is there so you understand that this is not a quick hearing you stand through. And the same reports say it is made light for the believer, short as the gap between two prayers. So the length is not fixed for everyone: what you carry decides how long it feels.",
-      plainAr: "بكلامٍ بسيط: اليوم طويل، والرقم الذي ذكره القرآن خمسون ألف سنة.\n\nولا تقف عند الحساب، فليس هذا هو المقصود من الرقم. المقصود أن تعرف أنّ الأمر ليس جلسةً قصيرةً تنتهي بسرعة. وفي الأخبار نفسها أنه يُخفَّف على المؤمن حتى يصير كالوقت بين صلاتين. فالطول إذن ليس واحدًا على الجميع: ما تحمله أنت هو الذي يُحدّد كم يطول عليك.",
-      h: "How long is the Day — fifty thousand years",
-      hAr: "كم يطول اليوم — خمسون ألف سنة",
-      en: "The Quran gives the figure directly: a Day whose measure is fifty thousand years. And the Prophet ﷺ used the same number when describing the man who withheld the zakat of his wealth — he is dealt with “during a day the extent of which is fifty thousand years”, and only then is his path shown to him.\n\nThere is a second figure in the Quran — a day whose measure is a thousand years, in Surah As-Sajdah 32:5 — and the scholars discussed the two. The most careful position is that they are not in conflict: they describe different matters, or the same Day measured from different angles. Ibn Abbas was asked about exactly this pairing and is reported to have said they are two different days. What is agreed is that the length is not our length, and that arguing the arithmetic is not the point of either verse.\n\nAnd there is a mercy inside the number that is worth knowing. It is narrated that for the believer that Day will be made light — as short as the time between one prayer and the next. That narration is in the Musnad of Ahmad and is OUTSIDE the two Sahihs, so it is given here as that and not more.",
-      ar: "جاء العدد في القرآن صريحًا: ﴿فِي يَوۡمٖ كَانَ مِقۡدَارُهُۥ خَمۡسِينَ أَلۡفَ سَنَةٖ﴾. واستعمل النبيُّ ﷺ العدد نفسه في وصف مانع زكاة ماله: يُقضى فيه ﴿فِي يَوۡمٖ كَانَ مِقۡدَارُهُۥ خَمۡسِينَ أَلۡفَ سَنَةٖ﴾، ثم يُرى سبيله بعد ذلك.\n\nوفي القرآن عددٌ آخر: يومٌ مقداره ألف سنة، في السجدة ٣٢:٥، وقد تكلّم أهل العلم في الجمع بينهما. وأحوطُ الأقوال أنهما لا يتعارضان: فهما في أمرين مختلفين، أو في اليوم نفسه من جهتين. وقد سُئل ابن عباس عن هذا التقابل بعينه فرُوي عنه أنهما يومان مختلفان. والمتّفق عليه أنّ الطول ليس بطولنا، وأنّ المماحكة في الحساب ليست مقصود الآيتين.\n\nوفي العدد رحمةٌ يحسن علمها: فقد رُوي أنّ ذلك اليوم يُخفَّف على المؤمن حتى يكون كقدر ما بين صلاتين. وهذا في مسند أحمد، وهو خارج الصحيحين، فيُذكر على أنه كذلك لا أكثر.",
-      refs: ["Surah Al-Ma'arij (70:4)", "Surah As-Sajdah (32:5)", "Sahih Muslim, Book of Zakat — Abu Hurairah", "Musnad Ahmad — outside the two Sahihs"],
+      plain: "The number is not there for you to calculate. It tells you that this is not a short meeting that ends quickly.\n\n**What it means for you:** what you carry with you makes that Day long or short. Pay your zakah, and give people their rights before that Day.",
+      plainAr: "هذا الرقم ليس لكي تحسبه. إنّه يقول لك إنّ الأمر ليس لقاءً قصيرًا ينتهي بسرعة.\n\n**ماذا يعني هذا لك؟** ما تحمله معك هو الذي يجعل ذلك اليوم طويلًا أو قصيرًا. فأخرِج زكاتك، وأعطِ الناس حقوقهم قبل ذلك اليوم.",
+      h: "How long is that Day?",
+      hAr: "كم يطول ذلك اليوم؟",
+      en: "The Quran speaks about “a Day whose length is fifty thousand years”. The Prophet ﷺ used the same number for the man who does not pay his zakah: he is punished during that long Day, and then he sees his way.\n\nAnother verse says that a day with your Lord is like a thousand years of our counting. Do the two numbers disagree? No. Scholars said that they speak about two different things. When Ibn Abbas was asked about them, he said that Allah knows best, and that he did not want to say about the Book of Allah something that he did not know.\n\nAnd the believer? A hadith says that for him the Day will feel as short as the time between the noon prayer and the afternoon prayer. It is outside the two Sahihs; al-Hakim narrated it, and al-Albani graded it Sahih.",
+      ar: "يقول القرآن: ﴿فِي يَوۡمٖ كَانَ مِقۡدَارُهُۥ خَمۡسِينَ أَلۡفَ سَنَةٖ﴾، أي طوله خمسون ألف سنة. وذكر النبيّ ﷺ الرقم نفسه للرجل الذي لا يُخرج زكاة ماله: يُعذَّب في ذلك اليوم الطويل، ثمّ يرى طريقه.\n\nوفي آيةٍ أخرى أنّ يومًا عند ربّك كألف سنةٍ من حسابنا. فهل يختلف الرقمان؟ لا. قال العلماء إنّهما عن شيئين مختلفين. ولمّا سُئل ابن عبّاس عنهما قال إنّ الله أعلم بهما، وإنّه يكره أن يقول في كتاب الله ما لا يعلم.\n\nوالمؤمن؟ في حديثٍ أنّ ذلك اليوم يكون عليه قصيرًا، كالوقت بين صلاة الظهر وصلاة العصر. وهو خارج الصحيحين، رواه الحاكم، وصحّحه الألباني.",
+      refs: ["Surah Al-Ma'arij (70:4)", "Surah As-Sajdah (32:5)", "Sahih Muslim 987 — Abu Hurairah", "Al-Mustadrak of al-Hakim 283 — outside the two Sahihs, graded Sahih by al-Albani (Sahih al-Jami' 8193)"],
+      refsAr: ["سورة المعارج (٧٠:٤)", "سورة السجدة (٣٢:٥)", "صحيح مسلم ٩٨٧ — عن أبي هريرة", "المستدرك للحاكم ٢٨٣ — خارج الصحيحين، وصحّحه الألباني (صحيح الجامع ٨١٩٣)"],
       strength: "quran"
     },
     {
       id: "jd-first",
-      plain: "In plain words: the very first case opened between people is not money, not property, not who insulted whom. It is who took a life.\n\nAnd it is wider than murder. Scholars include everyone who had a hand in it — the one who ordered it, the one who helped, the one who stayed silent when a word from him would have stopped it.\n\nWhat to take from it: the things we treat as small — a fight that got out of hand, a rumour that got someone hurt, a road you drove badly on — sit at the FRONT of the queue, not the back. And the other half is the easy half: your own prayer is the first thing looked at, and if it is short, your voluntary prayers are used to fill the gap. That is not a threat. It is being told which two things to fix first.",
-      plainAr: "بكلامٍ بسيط: أوّل قضيّةٍ تُفتح بين الناس ليست مالًا، ولا أرضًا، ولا من شتم من. أوّل شيء: من أزهق روحًا.\n\nوالأمر أوسع من القتل المباشر. أهل العلم يُدخلون فيه كلّ من كان له يد: من أمر، ومن أعان، ومن سكت وكلمةٌ منه كانت تكفي.\n\nوالذي تأخذه من هذا: الأشياء التي نعدّها صغيرة — خصامٌ خرج عن حدّه، وكلامٌ تسبّب في أذى أحد، وقيادةُ سيّارةٍ بغير مبالاة — هذه في **أوّل** الدور لا في آخره. والنصف الثاني سهل: صلاتُك أوّل ما يُنظر فيه، وإن كان فيها نقص أُكمل من النوافل. وليس هذا تخويفًا، وإنما هو إخبارٌ لك بأيّ شيئين تبدأ.",
-      h: "What you are asked FIRST — and there are two different firsts",
-      hAr: "عمَّ تُسأل أوّلًا — وهما أوّلان لا أوّلٌ واحد",
-      en: "This is one of the most useful things on this page, because two authentic reports both say “the first”, and they are not describing the same thing at all.\n\nTHE FIRST OF YOUR OWN DEEDS TO BE RECKONED IS THE PRAYER. If it is sound, the rest of the deeds go well; if it is ruined, the rest are ruined. The narration adds that when a shortfall is found in the obligatory prayers, Allah says: look whether My servant has any voluntary prayers — and the shortfall in the fard is completed from the nawafil. This is narrated by at-Tirmidhi, an-Nasa'i and Abu Dawud, and is OUTSIDE the two Sahihs. It is widely relied on and it is stated here as what it is.\n\nTHE FIRST MATTER JUDGED BETWEEN PEOPLE IS BLOODSHED. That one is in Sahih Muslim, from Ibn Mas'ud: the first thing decided among people on the Day of Judgment will pertain to blood.\n\nPut them side by side and the picture is exact. Between you and Allah, the first thing opened is your prayer. Between you and other people, the first thing opened is what you did to their lives. Neither report contradicts the other, and hearing only one of them leaves a person with half the answer.",
-      ar: "وهذه من أنفع ما في هذه الصفحة، لأنّ خبرين ثابتين كلاهما يقول «أوّل»، وليسا في شيءٍ واحد أصلًا.\n\nأوّلُ ما يُحاسَب به العبد من عمله: الصلاة. فإن صلَحت صلَح سائر عمله، وإن فسَدت فسَد سائره. وفي الخبر أنه إذا انتقص من الفريضة شيء قال الله: انظروا هل لعبدي من تطوّع؟ فيُكمَّل بها ما نقص من الفريضة. أخرجه الترمذي والنسائي وأبو داود، وهو خارج الصحيحين، وعليه عملُ الناس، ويُذكر هنا على حقيقته.\n\nوأوّلُ ما يُقضى بين الناس: الدماء. وهذا في صحيح مسلم عن ابن مسعود: «أوّل ما يُقضى بين الناس يوم القيامة في الدماء».\n\nفإذا قُرن الخبران استبان الأمر على وجهه: فبينك وبين الله يُفتح أوّلًا بابُ صلاتك، وبينك وبين الناس يُفتح أوّلًا ما صنعتَ بأرواحهم. ولا تعارض بينهما، ومن سمع أحدهما وحده فقد بقي معه نصف الجواب.",
-      refs: ["at-Tirmidhi, an-Nasa'i, Abu Dawud — outside the two Sahihs", "Sahih Muslim, Book of Qasamah — Ibn Mas'ud"],
+      plain: "So begin with these two.\n\n**Your prayer:** pray on time, and add two rak'ahs of your own to cover what you miss.\n\n**People's lives:** drive carefully, do not join a fight, and do not spread words that can get someone hurt.",
+      plainAr: "فابدأ بهذين.\n\n**صلاتك:** صلِّ في الوقت، وزد ركعتين من عندك تُكملان ما ينقص.\n\n**وأرواح الناس:** قُد سيّارتك بحذر، ولا تدخل في شجار، ولا تنشر كلامًا قد يؤذي أحدًا.",
+      h: "What are you asked about first?",
+      hAr: "ما أوّل شيءٍ تُسأل عنه؟",
+      en: "Two hadith say “the first”, and they speak about two different things.\n\n**Between you and Allah, the first thing is your prayer.** If it is good, you have won. If something is missing in it, Allah says: “See if My servant has any voluntary prayers.” Then what is missing is completed from them.\n\n**Between you and other people, the first thing is blood:** who was killed, and who killed him.",
+      ar: "في حديثين كلمة «أوّل»، وهما عن شيئين مختلفين.\n\n**بينك وبين الله، أوّل شيءٍ هو صلاتك.** فإن كانت صالحةً فقد نجحت. وإن كان فيها نقصٌ قال الله: انظروا هل لعبدي صلاة تطوّع؟ فيُكمَل النقص منها.\n\n**وبينك وبين الناس، أوّل شيءٍ هو الدماء:** من قُتل؟ ومن قتله؟",
+      refs: ["Jami at-Tirmidhi 413 — outside the two Sahihs, graded Sahih by al-Albani", "Sahih al-Bukhari 6533; Sahih Muslim 1678 — Ibn Mas'ud"],
+      refsAr: ["جامع الترمذي ٤١٣ — خارج الصحيحين، وصحّحه الألباني", "صحيح البخاري ٦٥٣٣؛ وصحيح مسلم ١٦٧٨ — عن ابن مسعود"],
       strength: "hadith"
     },
     {
       id: "jd-out",
-      plain: "In plain words: not everyone who falls stays there. People who believed in Allah alone are brought back out.\n\nAnd the way the angels recognise them is the mark of sujud — the place on the forehead that touched the ground. The Fire is not permitted to eat that one spot. Everything else of them burns; that mark stays, and it is what identifies them.\n\nThen water is poured over them and they grow back the way a seed grows after rain.",
-      plainAr: "بكلامٍ بسيط: ليس كلُّ من سقط يبقى هناك. فالذين كانوا يعبدون الله وحده يُخرجون.\n\nوالذي تعرفهم به الملائكة أثرُ السجود — الموضع من الجبهة الذي لامس الأرض. فالنار لا يُؤذن لها في هذا الموضع وحده. يحترق منهم كلُّ شيءٍ سواه، ويبقى ذلك الأثر، وبه يُعرفون.\n\nثم يُصبّ عليهم ماء فينبتون كما تنبت الحبّة بعد المطر.",
-      h: "Brought back out of the Fire — recognised by one mark",
-      hAr: "الإخراج من النار — ويُعرَفون بعلامةٍ واحدة",
-      en: "Some of those who fall are not left there. When Allah intends mercy on whom He wills among the people of the Fire who worshipped none but Him, the angels are ordered to bring them out.\n\nAnd here is how the angels know them: by the traces of prostration. Allah has forbidden the Fire to consume the marks of sujud on the body of the son of Adam. The Fire eats everything else; that one place it is not permitted to touch. They come out as skeletons, and it is the mark on the forehead that identified them.\n\nThen the Water of Life is poured over them, and they grow the way a seed grows on the bank of a stream — the same agricultural image as the raising.",
-      ar: "وليس كلُّ من سقط يُترك. فإذا أراد الله رحمة من شاء من أهل النار ممّن كان لا يعبد إلا إيّاه، أمر الملائكة أن يُخرجوهم.\n\nوهذا وجهُ معرفة الملائكة إيّاهم: آثارُ السجود. فقد حرّم الله على النار أن تأكل أثر السجود من ابن آدم. فالنار تأكل كلّ شيءٍ منه، وذلك الموضع وحده لا يُؤذن لها فيه. فيخرجون وقد صاروا حُمَمًا، وإنما دلّ عليهم الأثرُ في الجبهة.\n\nثم يُصبّ عليهم ماء الحياة، فينبتون كما تنبت الحبّة في حَمِيل السيل — وهي صورةُ البعث نفسها.",
+      plain: "Your sujud today leaves a mark that the Fire cannot touch.\n\n**What it means for you:** do not leave the prayer, even when you feel far away from Allah. That is when you need it most.",
+      plainAr: "سجودك اليوم يترك أثرًا لا تستطيع النار أن تمسّه.\n\n**ماذا يعني هذا لك؟** لا تترك الصلاة، حتّى حين تشعر أنّك بعيدٌ عن الله. ففي ذلك الوقت تحتاج إليها أكثر.",
+      h: "Some people are brought out of the Fire",
+      hAr: "ناسٌ يُخرجهم الله من النار",
+      en: "Not everyone who enters the Fire stays in it. Some people worshipped Allah alone, but they had many sins. When Allah wants to have mercy on them, He tells the angels to bring them out.\n\nHow do the angels know them? By the marks of sujud. Allah does not let the Fire eat the places that touched the ground in sujud.\n\nThen the Water of Life is poured over them, and they grow again, like a seed on the bank of a stream.",
+      ar: "ليس كلّ من يدخل النار يبقى فيها. فبعض الناس كانوا يعبدون الله وحده، لكن كانت عليهم ذنوبٌ كثيرة. فإذا أراد الله أن يرحمهم أمر الملائكة أن يُخرجوهم.\n\nوكيف تعرفهم الملائكة؟ بآثار السجود. فالله لا يترك النار تأكل المواضع التي لامست الأرض في السجود.\n\nثمّ يُصبّ عليهم ماء الحياة، فينبتون من جديد كما تنبت الحبّة على جانب مجرى الماء.",
       refs: ["Sahih al-Bukhari 806 and 6573 — Abu Hurairah"],
+      refsAr: ["صحيح البخاري ٨٠٦ و٦٥٧٣ — عن أبي هريرة"],
       strength: "hadith"
     },
     {
       id: "jd-last-man",
-      plain: "In plain words: this is the story of the very last person to get into Paradise — the one at the absolute bottom.\n\nHe keeps asking for one small thing, promising not to ask again, then asking again. Anyone would expect him to be refused.\n\nInstead he keeps going until Allah SMILES at him — and then he is let in and told: wish for what you want. He wishes until he runs out of things to wish for, and is told: you get all of that, and the same again on top.\n\nThat is the LAST one in. Read it when you think you are too far gone.",
-      plainAr: "بكلامٍ بسيط: هذه قصّة آخر واحدٍ يدخل الجنّة — الذي في أسفل القائمة تمامًا.\n\nيسأل شيئًا صغيرًا ويعاهد ألّا يسأل غيره، ثم يسأل من جديد. وكلُّ أحدٍ يتوقّع أن يُردّ.\n\nفإذا به يمضي في السؤال حتى **يضحك الله** منه، فيُؤذن له بالدخول ويُقال له: تمنَّ. فيتمنّى حتى تنقطع أمانيه، فيُقال له: لك هذا ومثله معه.\n\nوهذا **آخرهم** دخولًا. اقرأها إذا ظننتَ أنّ أمرك قد فات.",
+      plain: "This is what the last one gets. So do not say: “It is too late for me.”\n\n**What it means for you:** keep asking Allah, again and again, like this man. He never sent him away for asking too much.",
+      plainAr: "هذا ما يأخذه آخر واحد. فلا تقل: «فات الأوان بالنسبة لي».\n\n**ماذا يعني هذا لك؟** استمرّ في سؤال الله، مرّةً بعد مرّة، مثل هذا الرجل. فلم يطرده الله لأنّه سأل كثيرًا.",
       h: "The last man to enter Paradise",
-      hAr: "آخر أهل الجنّة دخولًا",
-      en: "The hadith ends with one man left between Paradise and the Fire, and the exchange is worth reading in full because of how it ends.\n\nHe asks only to have his face turned away from the Fire. Allah says: if I do, will you ask for something else? He swears he will not. His face is turned away.\n\nThen he asks to be brought near the gate of Paradise. Allah says: did you not promise? Woe to you, son of Adam, how treacherous you are. He swears again. He is brought near.\n\nThen he sees what is inside, and stays silent as long as Allah wills — and then asks to enter. And he is reminded of his promise again.\n\nAnd then the line the whole hadith was built for: he keeps asking until ALLAH SMILES because of him, and when Allah smiles at him, He permits him to enter. And he is told: wish. And he wishes until he runs out of wishes — and is told: all of that, and the same again with it, is yours.\n\nThat is the LAST man in. The one at the very bottom of the list.",
-      ar: "يختم الحديث برجلٍ يبقى بين الجنّة والنار، وحقُّ محاورته أن تُقرأ بتمامها لأجل خاتمتها.\n\nيسأل أن يُصرَف وجهه عن النار لا غير. فيقول الله: إن فعلتُ فلعلّك تسأل غير ذلك؟ فيُعطي العهد ألّا يسأل. فيُصرَف وجهه.\n\nثم يسأل أن يُدنى من باب الجنّة. فيقول الله: أليس قد أعطيتَ العهد؟ ويحك يا ابن آدم ما أغدرك! فيعاهد ثانيةً. فيُدنى.\n\nثم يرى ما فيها فيسكت ما شاء الله أن يسكت، ثم يسأل الدخول. فيُذكَّر بعهده مرّةً أخرى.\n\nثم الجملة التي سيق الحديث لأجلها: لا يزال يسأل حتى **يضحك الله** منه، فإذا ضحك منه أذن له بالدخول. ثم يُقال له: تمنَّ. فيتمنّى حتى تنقطع به الأماني، فيُقال: لك ذلك ومثله معه.\n\nوهذا **آخرُ** من يدخل، الذي في أسفل القائمة.",
-      refs: ["Sahih al-Bukhari 6573 — Abu Hurairah"],
+      hAr: "آخر رجلٍ يدخل الجنّة",
+      en: "One man is left between Paradise and the Fire. He asks for one thing only: “My Lord, turn my face away from the Fire.” Allah asks him: “If I do that, will you ask for something else?” He promises that he will not.\n\nThen he sees Paradise, and he asks to come near its gate. Allah reminds him of his promise. He promises again, and he is brought near.\n\nThen he sees the beauty inside. He stays silent for a while, and then he asks to go in. He keeps asking until Allah laughs, in the way that suits His greatness, and lets him in. He is told: “Wish.” He wishes until he has nothing left to wish for. Then he is told: “You have all of that, and as much again.”",
+      ar: "يبقى رجلٌ واحدٌ بين الجنّة والنار. فيطلب شيئًا واحدًا فقط: «يا ربّ، اصرف وجهي عن النار». فيسأله الله: إن فعلتُ ذلك، فهل ستطلب شيئًا آخر؟ فيَعِد ألّا يفعل.\n\nثمّ يرى الجنّة، فيطلب أن يقترب من بابها. فيذكّره الله بوعده. فيَعِد مرّةً أخرى، ويُقرَّب.\n\nثمّ يرى الجمال الذي في داخلها. فيسكت قليلًا، ثمّ يطلب أن يدخل. ولا يزال يطلب حتّى يضحك الله منه، ضحكًا يليق بعظمته، ويُدخله. ثمّ يُقال له: «تمنَّ». فيتمنّى حتّى لا يبقى عنده ما يتمنّاه. فيُقال له: «لك كلّ ذلك، ومثله معه».",
+      refs: ["Sahih al-Bukhari 806 and 6573 — Abu Hurairah"],
+      refsAr: ["صحيح البخاري ٨٠٦ و٦٥٧٣ — عن أبي هريرة"],
       strength: "hadith"
     }
 

@@ -1,109 +1,86 @@
 /* ============================================================
-   الرحلة — FROM YOUR DEATH TO YOUR FINAL HOME, STEP BY STEP
+   الرحلة — FROM DEATH TO PARADISE, STEP BY STEP
    ============================================================
-   The owner's instruction, and it sets the standard for this file:
+   Written for someone who opens a page like this for the first time:
+   short everyday sentences, "you", no word left unexplained, an example
+   from daily life. Every step has two parts:
+     1. what happens, told simply, with the verse or the hadith, its
+        number and how strong it is, and
+     2. the green box "What does this mean for you?": what to do about it.
+        It never tells the step a second time.
 
-     "I want the extreme extreme details... don't forget the simple box for
-      each and every one so it's easier for the simple person to understand.
-      I don't want that page to be hard, like scholars to actually open to
-      search for information. I want normal people to open the page and
-      understand what will happen, based on the references."
+   FOUR RULES. Keep them.
 
-   So every stage here has TWO layers:
-     1. the detail, with the verse or the hadith and its grading, and
-     2. a plain-words box that says the same thing in short lines, listed,
-        with no term left unexplained.
+   1. NOTHING IS HERE WITHOUT A SOURCE. Every block names the verse or the
+      hadith. Where a hadith is outside the two Sahihs, the scholar who
+      graded it is named. What a scholar understood is called that.
 
-   THREE RULES THIS FILE KEEPS, because the subject makes them non-negotiable:
+   2. NO WEAK HADITH as a proof.
 
-   1. NOTHING IS HERE WITHOUT A SOURCE. Every block names the Quran verse or
-      the hadith and where it is. Where a report is outside the two Sahihs,
-      the scholar who authenticated it is named.
+   3. NO GUESSING. Where the texts describe something without explaining
+      how it happens, the page describes it and stops there. No physics,
+      no chemistry.
 
-   2. WEAK IS LABELLED WEAK, beside the strong, never blended into it. A
-      da'if report about the Hereafter is not a small matter: people build
-      their picture of the next life out of these pieces.
+   4. THE SAME IN BOTH LANGUAGES: the same paragraphs, the same facts.
+      Verses are cut from js/quran-text, never typed.
 
-   3. SPECULATION IS NOT SCRIPTURE. The lecture this was built from explains
-      some events with modern physics and chemistry — separating water into
-      hydrogen and oxygen, and so on. That is a speaker's own reasoning. It
-      is NOT in the Quran or the Sunnah and it is not repeated here as though
-      it were. Where the texts describe something without explaining the
-      mechanism, this file describes it and stops there.
-
-   ORDER: the sequence follows the texts — death, the grave, the end of the
-   world, the raising, the standing, the reckoning, the Bridge, and the two
-   destinations.
-
-   WHERE IT SHOWS (December 2026): no longer a separate section. Each step
-   opens under the stage it belongs to on judgement.html ("Read it in
-   full"), so the page tells the sequence once. Steps whose content the page
-   already told elsewhere were removed rather than repeated — the grave
-   section, the Trumpet scenes (THE_END in signs.js), the angels, the
-   intercession card and the "two firsts" question each carry their own.
-   Before adding a step, check the page does not already say it.
+   WHERE IT SHOWS: no section of its own. Each step opens under the stage
+   it belongs to on judgement.html ("Read it in full"), so the page tells
+   the sequence once. Before adding a step, check that the page does not
+   already say it: the grave (js/grave.js), the Trumpet scenes (THE_END in
+   js/signs.js), the angels and the stages themselves (js/judgement.js).
    ============================================================ */
 
 const JOURNEY = [
 
 /* ============================================================
-   PHASE 1 — DEATH AND THE GRAVE
+   DEATH
    ============================================================ */
 {
   id: "j-soul-taken",
   phase: "death",
   icon: "🕯️",
-  title: "The soul is taken — and the angels who come depend on who you were",
-  titleAr: "قبض الروح — والملائكة الذين يحضرون على قدر مَن كنت",
-  lead: "Two completely different arrivals, described in one long hadith. Same event, opposite experience.",
-  leadAr: "حضوران مختلفان تمامًا، جاءا في حديثٍ واحدٍ طويل. الحدث واحد، والتجربة على النقيض.",
+  title: "The angels come for the soul — and who comes depends on how you lived",
+  titleAr: "تأتي الملائكة لتأخذ الروح — ومن يأتي يتوقّف على حياتك",
+  lead: "The Prophet ﷺ told us what a dying person sees, and the people around the bed do not see it. Two people can die in the same hospital room, and two very different things happen.",
+  leadAr: "أخبرنا النبيّ ﷺ بما يراه من يموت، ولا يراه الجالسون حول سريره. قد يموت اثنان في غرفةٍ واحدةٍ في المستشفى، ويحدث لهما شيئان مختلفان تمامًا.",
   body: [
-    { h: "The believer: angels with white faces, and a shroud from Paradise",
-      hAr: "المؤمن: ملائكةٌ بيض الوجوه، وكفنٌ من الجنّة",
-      en: "Al-Bara ibn Azib رضي الله عنه said they went out with the Prophet ﷺ to a funeral, and he sat and spoke. He said that when the believing servant is leaving this world and going to the next, angels come down to him from the sky <strong>with white faces, as if their faces were the sun</strong>. They have with them a shroud from Paradise and perfume from Paradise, and they sit from him as far as the eye can see.\n\nThen the Angel of Death comes and sits at his head and says: <em>“O good soul, come out to forgiveness from Allah and His pleasure.”</em> And the soul <strong>flows out as a drop flows from the mouth of a waterskin</strong>.",
-      ar: "عن البراء بن عازب رضي الله عنه قال: خرجنا مع النبيّ ﷺ في جنازة، فجلس وجلسنا حوله، فقال: إنّ العبد المؤمن إذا كان في انقطاعٍ من الدنيا وإقبالٍ من الآخرة نزل إليه ملائكةٌ من السماء <strong>بيض الوجوه، كأنّ وجوههم الشمس</strong>، معهم كفنٌ من أكفان الجنّة وحَنوطٌ من حَنوط الجنّة، حتى يجلسوا منه مدَّ البصر.\n\nثمّ يجيء ملك الموت عليه السلام حتى يجلس عند رأسه فيقول: أيّتها النفس الطيّبة، اخرجي إلى مغفرةٍ من الله ورضوان. فتخرج <strong>تسيل كما تسيل القطرة من فِي السقاء</strong>.",
-      ref: "Musnad Ahmad 18534, and Sunan Abu Dawud 4753 — the long hadith of al-Bara ibn Azib",
-      strength: "Sahih — authenticated by al-Albani; al-Hakim graded it sahih on the conditions of the two Shaykhs" },
-    { h: "The smell — and this is the part people remember",
-      hAr: "الرائحة — وهذا أكثر ما يعلق في النفوس",
-      en: "When the angels take that soul, they do not leave it in the Angel of Death's hand for an instant before they take it and put it in that shroud and that perfume — and <strong>there comes out of it a scent like the best musk found on the face of the earth</strong>.\n\nThey carry it up, and they do not pass a gathering of angels without their asking: <em>“What is this good soul?”</em> And they say: <em>“So-and-so, son of so-and-so”</em> — calling him by the best of the names he was called by in the world.\n\nFor the wicked soul the same sequence runs in reverse: the angels come <strong>black-faced</strong>, with sackcloth; the soul is torn out <em>“as a skewer with many prongs is pulled out of wet wool”</em>; and when it is taken, <strong>there comes out of it a stench like the foulest smell of a corpse on the face of the earth</strong>. The angels they pass ask: “What is this wicked soul?” and they name him by the worst of his names.",
-      ar: "فإذا أخذها لم يدعوها في يده طرفة عينٍ حتى يأخذوها فيجعلوها في ذلك الكفن وذلك الحَنوط، <strong>ويخرج منها كأطيب نفحة مِسكٍ وُجدت على وجه الأرض</strong>.\n\nفيصعدون بها، فلا يمرّون على ملأٍ من الملائكة إلا قالوا: ما هذه الروح الطيّبة؟ فيقولون: فلان ابن فلان — بأحسن أسمائه التي كان يُسمّى بها في الدنيا.\n\nوأمّا الروح الخبيثة فالترتيب نفسه معكوسًا: تنزل إليه ملائكةٌ <strong>سود الوجوه</strong> معهم المُسوح، وتُنتزع روحه <em>كما يُنتزع السَّفُّود الكثير الشُّعَب من الصوف المبلول</em>، فإذا أُخذت <strong>خرج منها كأنتن ريح جيفةٍ وُجدت على وجه الأرض</strong>، فلا يمرّون بها على ملأٍ من الملائكة إلا قالوا: ما هذه الروح الخبيثة؟ فيقولون: فلان ابن فلان، بأقبح أسمائه التي كان يُسمّى بها في الدنيا.",
-      ref: "The same hadith of al-Bara ibn Azib — Musnad Ahmad 18534, Sunan Abu Dawud 4753",
-      strength: "Sahih — authenticated by al-Albani" }
+    { h: "The believer: faces like the sun",
+      hAr: "المؤمن: وجوهٌ كالشمس",
+      en: "Al-Bara ibn Azib رضي الله عنه was with the Prophet ﷺ at a funeral. They sat down, and he ﷺ told them what happens.\n\nWhen a believer is leaving this world, angels come down to him from the sky. **Their faces are white and bright, as if they were the sun.** They bring a cloth from Paradise for his soul, and perfume from Paradise.\n\nThen the Angel of Death sits by his head and says: “O good soul, come out to forgiveness from Allah and to His pleasure.” And the soul comes out **as easily as a drop of water runs out of a waterskin.** (A waterskin is a leather bag in which people used to keep their water.)",
+      ar: "كان البراء بن عازبٍ رضي الله عنه مع النبيّ ﷺ في جنازة. فجلسوا، وأخبرهم ﷺ بما يحدث.\n\nحين يترك المؤمن هذه الدنيا تنزل إليه ملائكةٌ من السماء. **وجوههم بيضاء مضيئة، كأنّها الشمس.** ومعهم قماشٌ من الجنّة لروحه، وعطرٌ من الجنّة.\n\nثمّ يجلس ملك الموت عند رأسه ويقول: «أيّتها النفس الطيّبة، اخرجي إلى مغفرةٍ من الله ورضوان». فتخرج الروح **بسهولة، كما تسيل قطرة الماء من فم السقاء.** (والسقاء كيسٌ من الجلد كان الناس يحفظون فيه الماء.)",
+      ref: "Musnad Ahmad 18534, the whole hadith; part of it is in Sunan Abi Dawud 4753 — al-Bara ibn Azib",
+      refAr: "مسند أحمد ١٨٥٣٤، وفيه الحديث كاملًا؛ وجزءٌ منه في سنن أبي داود ٤٧٥٣ — عن البراء بن عازب",
+      strength: "Outside the two Sahihs — graded Sahih by al-Albani",
+      strengthAr: "خارج الصحيحين — صحّحه الألباني" },
+    { h: "The angels in the sky ask: what is this good soul?",
+      hAr: "تسأل ملائكة السماء: ما هذه الروح الطيّبة؟",
+      en: "The angels do not leave the soul in the hand of the Angel of Death, not even for the blink of an eye. They wrap it in that cloth and that perfume, **and it smells like the best musk on the earth.** Musk is a very fine perfume.\n\nThen they carry it up. Every group of angels that they pass asks: “What is this good soul?” And they answer with his name: **the most beautiful name that people called him by.**",
+      ar: "لا تترك الملائكة الروح في يد ملك الموت، ولا طرفة عين. يلفّونها في ذلك القماش وذلك العطر، **فتخرج منها رائحةٌ كأطيب مسكٍ على الأرض.** والمسك عطرٌ جميلٌ جدًّا.\n\nثمّ يصعدون بها. وكلّ جماعةٍ من الملائكة يمرّون عليها تسأل: «ما هذه الروح الطيّبة؟» فيجيبون باسمه: **أجمل اسمٍ كان الناس ينادونه به.**",
+      ref: "Musnad Ahmad 18534 — al-Bara ibn Azib",
+      refAr: "مسند أحمد ١٨٥٣٤ — عن البراء بن عازب",
+      strength: "Outside the two Sahihs — graded Sahih by al-Albani",
+      strengthAr: "خارج الصحيحين — صحّحه الألباني" },
+    { h: "The one who rejected Allah: dark faces and rough cloth",
+      hAr: "والذي كفر بالله: وجوهٌ سوداء وقماشٌ خشن",
+      en: "For him everything is the opposite. The angels who come to him have dark faces, and they bring rough cloth made of hair. The Angel of Death says: “O bad soul, come out to the anger of Allah.”\n\nHis soul does not want to come out. It is pulled out **like an iron skewer with many hooks out of wet wool.** Think of how the wool catches on it and tears. It smells like the worst dead body on the earth. And when the angels in the sky ask who it is, the answer is **the ugliest name that he was called by.**",
+      ar: "عنده كلّ شيءٍ بالعكس. الملائكة الذين يأتون إليه وجوههم سوداء، ومعهم قماشٌ خشنٌ من الشعر. ويقول ملك الموت: «أيّتها النفس الخبيثة، اخرجي إلى سخطٍ من الله وغضب».\n\nولا تريد روحه أن تخرج. فتُنزع **كما يُنزع سيخٌ من حديدٍ كثير الخطاطيف من صوفٍ مبلول.** تخيّل كيف يتعلّق به الصوف ويتمزّق. وتكون رائحتها كأسوأ جثّةٍ على الأرض. وحين تسأل ملائكة السماء عنه، يكون الجواب **أقبح اسمٍ كان يُنادى به.**",
+      ref: "Musnad Ahmad 18534 — al-Bara ibn Azib",
+      refAr: "مسند أحمد ١٨٥٣٤ — عن البراء بن عازب",
+      strength: "Outside the two Sahihs — graded Sahih by al-Albani",
+      strengthAr: "خارج الصحيحين — صحّحه الألباني" }
   ],
   plain: {
-    lead: "This is the first thing that happens, and it has already been decided by how you lived. Nothing new is being judged yet — <strong>what arrives simply matches what you were</strong>.",
-    leadAr: "هذا أوّل ما يقع، وقد استقرّ أمره بما عشتَ عليه. فليس هناك حكمٌ جديدٌ بعدُ، <strong>وإنّما جاء ما يوافق ما كنتَ عليه</strong>.",
+    lead: "How you live now decides who comes to you at the end. The angels bring only what fits your life.",
+    leadAr: "طريقة حياتك الآن هي التي تحدّد من يأتي إليك في النهاية. فالملائكة لا تأتي إلّا بما يناسب حياتك.",
     groups: [
-      { head: "If you were a believer",
-        headAr: "إن كنتَ مؤمنًا",
-        points: [
-          { en: "Angels come down <strong>with faces like the sun</strong>, carrying a shroud and perfume from Paradise.",
-            ar: "تنزل ملائكةٌ <strong>وجوههم كالشمس</strong>، معهم كفنٌ وطِيبٌ من الجنّة — و<strong>الكفن</strong> هو الثوب الذي يُلَفّ به الميّت، و<strong>الطِّيب (الحَنوط)</strong> ما يُطيَّب به." },
-          { en: "The Angel of Death speaks to you <strong>gently</strong>: come out to forgiveness and pleasure.",
-            ar: "ويخاطبك ملك الموت <strong>برفق</strong>: اخرجي إلى مغفرةٍ ورضوان." },
-          { en: "The soul <strong>flows out easily</strong> — like a drop running from a waterskin.",
-            ar: "فتخرج الروح <strong>سهلةً</strong> كما تسيل القطرة من فم السقاء." },
-          { en: "And it <strong>smells of musk</strong> — the best scent on earth.",
-            ar: "و<strong>لها ريح المسك</strong>، أطيب ما يوجد على الأرض." }
-        ] },
-      { head: "If you were not",
-        headAr: "وإن كنتَ على غير ذلك",
-        points: [
-          { en: "The angels who come are <strong>black-faced</strong>, and they bring sackcloth.",
-            ar: "تنزل ملائكةٌ <strong>سود الوجوه</strong>، ومعهم <strong>المُسوح</strong> — وهي <strong>ثيابٌ خشنةٌ غليظة</strong> من شَعر، على عكس كفن الجنّة." },
-          { en: "The soul is <strong>dragged out</strong> — the hadith compares it to a many-pronged skewer pulled through wet wool.",
-            ar: "وتُنتزع الروح <strong>انتزاعًا</strong>؛ شبّهه الحديث بـ<strong>السَّفُّود</strong> — وهو <strong>سيخٌ حديدٌ ذو شُعَبٍ كثيرة (كالخطّاف)</strong> — يُنزع من <strong>صوفٍ مبلول</strong>، فيتعلّق به ما يتعلّق ويتمزّق." },
-          { en: "And it <strong>stinks</strong> — the hadith says like the foulest corpse on the earth.",
-            ar: "و<strong>لها نتنٌ</strong>؛ قال الحديث: كأنتن جيفةٍ على وجه الأرض." }
-        ] },
-      { head: "The detail worth stopping at",
-        headAr: "التفصيل الذي يستوقف",
-        points: [
-          { en: "The angels <strong>call you by name</strong> as the soul is carried up — the believer by the best name he was known by, the other by the worst.",
-            ar: "الملائكة <strong>تناديك باسمك</strong> وهي تصعد بالروح: المؤمن بأحسن أسمائه، والآخر بأقبحها." },
-          { en: "So <strong>your reputation among the angels is already settled</strong> before you have been asked a single question.",
-            ar: "فـ<strong>اسمك عند الملائكة قد استقرّ</strong> قبل أن تُسأل سؤالًا واحدًا." }
+      { points: [
+          { en: "It is normal to be afraid of dying. But look at the first words that a believer hears: <strong>forgiveness</strong>, and <strong>pleasure</strong>.",
+            ar: "من الطبيعيّ أن تخاف من الموت. لكن انظر إلى أوّل كلامٍ يسمعه المؤمن: <strong>مغفرة</strong>، و<strong>رضوان</strong>." },
+          { en: "Your name is known up there. Ask yourself tonight: <strong>what would the angels call me?</strong>",
+            ar: "اسمك معروفٌ هناك في السماء. فاسأل نفسك الليلة: <strong>بماذا ستناديني الملائكة؟</strong>" },
+          { en: "Nobody chooses his day. So put right today what you would not like to die with: an old sin, a debt, a quarrel.",
+            ar: "لا أحد يختار يومه. فأصلِح اليوم ما لا تحبّ أن تموت عليه: ذنبًا قديمًا، أو دَينًا، أو خصامًا." }
         ] }
     ]
   }
@@ -112,51 +89,45 @@ const JOURNEY = [
   id: "j-ascent",
   phase: "death",
   icon: "🪜",
-  title: "The soul is carried up through the seven heavens — and a gate is either opened or refused",
-  titleAr: "يُعرَج بالروح إلى السماوات السبع — فيُفتح لها أو يُغلق دونها",
-  lead: "What happens above the sky, and the one sentence that decides whether the gates open.",
-  leadAr: "ما يقع فوق السماء، والكلمة التي بها يُفتح الباب أو يُردّ.",
+  title: "The soul goes up to the sky — does the gate open?",
+  titleAr: "الروح تصعد إلى السماء — فهل يُفتح لها الباب؟",
+  lead: "After death the soul goes up. Then it comes back to the body in the grave. Many people have never heard this part.",
+  leadAr: "بعد الموت تصعد الروح. ثمّ ترجع إلى الجسد في القبر. وكثيرٌ من الناس لم يسمعوا بهذا الجزء.",
   body: [
-    { h: "For the believer: “Write the book of My servant in Illiyyun”",
-      hAr: "في المؤمن: اكتبوا كتاب عبدي في عِلّيّين",
-      en: "The angels carry the soul up, and <strong>ask for it to be opened</strong> at each heaven. It is opened for them, and the close angels of every heaven see it off to the next, until they reach the seventh.\n\nThen Allah عز وجل says: <em>“Write the book of My servant in Illiyyun, and return him to the earth — for from it I created them, to it I return them, and from it I bring them out a second time.”</em>",
-      ar: "فيصعدون بها، فلا يمرّون على سماءٍ إلا <strong>استفتحوا</strong> لها، فيُفتح لهم، فيشيّعها من كلّ سماءٍ مقرّبوها إلى السماء التي تليها، حتى يُنتهى بها إلى السماء السابعة.\n\nفيقول الله عزّ وجلّ: اكتبوا كتاب عبدي في عِلّيّين، وأعيدوه إلى الأرض؛ فإنّي منها خلقتهم، وفيها أعيدهم، ومنها أُخرجهم تارةً أخرى.",
-      ref: "The hadith of al-Bara ibn Azib — Musnad Ahmad 18534, Sunan Abu Dawud 4753",
-      strength: "Sahih — authenticated by al-Albani" },
-    { h: "For the other: the gates of the sky are not opened at all",
-      hAr: "وفي الآخر: لا تُفتح له أبواب السماء",
-      en: "The wicked soul is carried up, and <strong>they ask for it to be opened and it is not opened for it</strong>. Then the Prophet ﷺ recited: <em>“The gates of the heaven will not be opened for them, nor will they enter Paradise until a camel passes through the eye of a needle”</em> (Surah Al-A'raf 7:40).\n\nAllah عز وجل says: <em>“Write his book in Sijjin, in the lowest earth”</em> — and his soul is <strong>flung down</strong>. Then the Prophet ﷺ recited: <em>“And whoever associates partners with Allah, it is as though he fell from the sky and the birds snatched him, or the wind blew him to a far-off place”</em> (Surah Al-Hajj 22:31).",
-      ar: "ويُصعَد بالروح الخبيثة، <strong>فيُستفتح لها فلا يُفتح لها</strong>. ثمّ قرأ النبيُّ ﷺ: ﴿لَا تُفَتَّحُ لَهُمۡ أَبۡوَٰبُ ٱلسَّمَآءِ وَلَا يَدۡخُلُونَ ٱلۡجَنَّةَ حَتَّىٰ يَلِجَ ٱلۡجَمَلُ فِي سَمِّ ٱلۡخِيَاطِۚ﴾ [الأعراف: ٤٠].\n\nفيقول الله عزّ وجلّ: اكتبوا كتابه في سِجِّينٍ في الأرض السفلى، <strong>فتُطرح روحه طرحًا</strong>. ثمّ قرأ: ﴿وَمَن يُشۡرِكۡ بِٱللَّهِ فَكَأَنَّمَا خَرَّ مِنَ ٱلسَّمَآءِ فَتَخۡطَفُهُ ٱلطَّيۡرُ أَوۡ تَهۡوِي بِهِ ٱلرِّيحُ فِي مَكَانٖ سَحِيقٖ﴾ [الحج: ٣١].",
-      ref: "The same hadith; the verses are Surah Al-A'raf 7:40 and Surah Al-Hajj 22:31",
-      strength: "Sahih — authenticated by al-Albani; the two verses are Quran" }
+    { h: "The good soul: every gate opens",
+      hAr: "الروح الطيّبة: كلّ بابٍ يُفتح",
+      en: "The angels carry it to the first sky and ask for the gate to be opened. It opens. The angels of that sky go with it to the next one, and so on, up to the seventh sky.\n\nThen Allah says: “Write the book of My servant in **Illiyyun**, and take him back to the earth. From it I created them, to it I return them, and from it I bring them out once more.”\n\n**What is Illiyyun?** The word comes from “high”. The Quran says that the record of the good people is kept there (83:18–20).",
+      ar: "تصعد بها الملائكة إلى السماء الأولى، ويطلبون أن يُفتح الباب. فيُفتح. وتمشي معها ملائكة تلك السماء إلى السماء التي بعدها، وهكذا حتى السماء السابعة.\n\nثمّ يقول الله: «اكتبوا كتاب عبدي في **علّيّين**، وأعيدوه إلى الأرض، فإنّي منها خلقتهم، وفيها أعيدهم، ومنها أُخرجهم تارةً أخرى».\n\n**ما علّيّون؟** الكلمة من العلوّ، أي الارتفاع. وقال القرآن إنّ كتاب الصالحين محفوظٌ هناك (٨٣:١٨–٢٠).",
+      ref: "Musnad Ahmad 18534 — al-Bara ibn Azib; Surah Al-Mutaffifin (83:18–20)",
+      refAr: "مسند أحمد ١٨٥٣٤ — عن البراء بن عازب؛ سورة المطفّفين (٨٣:١٨–٢٠)",
+      strength: "Outside the two Sahihs — graded Sahih by al-Albani",
+      strengthAr: "خارج الصحيحين — صحّحه الألباني" },
+    { h: "The other soul: the gate stays closed",
+      hAr: "الروح الأخرى: يبقى الباب مغلقًا",
+      en: "The angels take the other soul up too, and ask for the gate to be opened. **It is not opened.** Here the Prophet ﷺ read this verse: “The gates of the sky will not be opened for them, and they will not enter Paradise until a camel goes through the eye of a needle.” (7:40) That means: never.\n\nThen Allah says: “Write his book in **Sijjin**, in the lowest earth”, and his soul is thrown down. Sijjin is close to the Arabic word for a prison.\n\nAnd the Prophet ﷺ read another verse: “Whoever gives Allah partners is like someone who fell from the sky, and the birds snatched him, or the wind threw him down in a place far away.” (22:31)",
+      ar: "وتصعد الملائكة بالروح الأخرى أيضًا، ويطلبون أن يُفتح الباب. **فلا يُفتح لها.** وهنا قرأ النبيّ ﷺ هذه الآية: ﴿لَا تُفَتَّحُ لَهُمۡ أَبۡوَٰبُ ٱلسَّمَآءِ وَلَا يَدۡخُلُونَ ٱلۡجَنَّةَ حَتَّىٰ يَلِجَ ٱلۡجَمَلُ فِي سَمِّ ٱلۡخِيَاطِۚ﴾ (الأعراف: ٤٠). وسَمّ الخياط ثقب الإبرة. فالمعنى: لن يدخلوها أبدًا.\n\nثمّ يقول الله: «اكتبوا كتابه في **سجّين**، في الأرض السفلى»، فتُرمى روحه إلى الأسفل. وسجّين كلمةٌ قريبةٌ من السجن.\n\nوقرأ النبيّ ﷺ آيةً أخرى: ﴿وَمَن يُشۡرِكۡ بِٱللَّهِ فَكَأَنَّمَا خَرَّ مِنَ ٱلسَّمَآءِ فَتَخۡطَفُهُ ٱلطَّيۡرُ أَوۡ تَهۡوِي بِهِ ٱلرِّيحُ فِي مَكَانٖ سَحِيقٖ﴾ (الحجّ: ٣١)، أي من جعل لله شركاء فهو كمن سقط من السماء، فخطفته الطير، أو رمته الريح في مكانٍ بعيد.",
+      ref: "Musnad Ahmad 18534 — al-Bara ibn Azib; Surah Al-A'raf (7:40); Surah Al-Hajj (22:31)",
+      refAr: "مسند أحمد ١٨٥٣٤ — عن البراء بن عازب؛ سورة الأعراف (٧:٤٠)؛ سورة الحجّ (٢٢:٣١)",
+      strength: "The hadith: outside the two Sahihs, graded Sahih by al-Albani. The two verses: Quran",
+      strengthAr: "الحديث: خارج الصحيحين، صحّحه الألباني. والآيتان: قرآن" },
+    { h: "Then both souls come back",
+      hAr: "ثمّ ترجع الروحان",
+      en: "After this, each soul is put back into its body in the grave, the good one and the other one. Then two angels come and ask three questions. That is the next stage on this page.",
+      ar: "بعد هذا تُعاد كلّ روحٍ إلى جسدها في القبر، الطيّبة والأخرى. ثمّ يأتي ملكان ويسألان ثلاثة أسئلة. وهذه هي المرحلة التالية في هذه الصفحة.",
+      ref: "Musnad Ahmad 18534 — al-Bara ibn Azib",
+      refAr: "مسند أحمد ١٨٥٣٤ — عن البراء بن عازب",
+      strength: "Outside the two Sahihs — graded Sahih by al-Albani",
+      strengthAr: "خارج الصحيحين — صحّحه الألباني" }
   ],
   plain: {
-    lead: "Two words are worth learning here, because the rest of this makes more sense once you have them.",
-    leadAr: "كلمتان تُتعلَّمان هنا، وبهما يتّضح ما بعدهما.",
+    lead: "Money does not open that gate. A famous family does not open it, and a big job does not open it.",
+    leadAr: "المال لا يفتح ذلك الباب. ولا تفتحه عائلةٌ مشهورة، ولا وظيفةٌ كبيرة.",
     groups: [
-      { head: "The two words",
-        headAr: "الكلمتان",
-        points: [
-          { en: "<strong>عِلِّيُّون (Illiyyun)</strong> — think of it as <strong>the record book the good people's names are written in</strong>. The word itself comes from <em>uluww</em>, meaning <strong>height</strong> — it is kept up high. Surah Al-Mutaffifin (83:18–19).",
-            ar: "<strong>عِلِّيُّون</strong> — اجعله في ذهنك <strong>السجلّ الذي تُكتب فيه أسماء أهل الخير وأعمالهم</strong>. والكلمة من <em>العُلوّ</em> أي <strong>الارتفاع</strong>، فهو محفوظٌ في الأعلى. سورة المطفّفين (٨٣:١٨–١٩)." },
-          { en: "<strong>سِجِّين (Sijjin)</strong> — <strong>the record book for the wicked</strong>, and the word is connected to <em>sijn</em>, <strong>a prison</strong>. It is kept down in the lowest earth. Surah Al-Mutaffifin (83:7–8).",
-            ar: "<strong>سِجِّين</strong> — <strong>سجلّ أهل الفجور</strong>، والكلمة قريبةٌ من <em>السِّجن</em>، أي <strong>الحبس</strong>. وهو محفوظٌ في الأرض السفلى. سورة المطفّفين (٨٣:٧–٨)." },
-          { en: "So one name means <strong>up</strong> and the other means <strong>locked away below</strong> — the two words are opposites on purpose.",
-            ar: "فاسمٌ معناه <strong>العلوّ</strong>، والآخر معناه <strong>الحبس في الأسفل</strong> — والكلمتان متقابلتان عن قصد." }
-        ] },
-      { head: "What happens, in order",
-        headAr: "ما يقع مرتَّبًا",
-        points: [
-          { en: "The angels carry the soul up and <strong>knock at each heaven</strong> in turn.",
-            ar: "تصعد الملائكة بالروح <strong>فتستفتح كلَّ سماء</strong> سماءً بعد سماء." },
-          { en: "For the believer: <strong>it opens every time</strong>, and the angels of each heaven escort it to the next — all the way to the seventh.",
-            ar: "فأمّا المؤمن <strong>فيُفتح له في كلّ مرّة</strong>، ويشيّعه من كلّ سماءٍ مقرّبوها إلى التي تليها، حتى السابعة." },
-          { en: "For the other: <strong>it does not open at all.</strong> The verse the Prophet ﷺ recited says the gates of the sky are not opened for them.",
-            ar: "وأمّا الآخر <strong>فلا يُفتح له</strong>؛ والآية التي تلاها النبيُّ ﷺ: ﴿لَا تُفَتَّحُ لَهُمۡ أَبۡوَٰبُ ٱلسَّمَآءِ﴾." },
-          { en: "The believer's record is written in Illiyyun. The other's is written in Sijjin, and <strong>his soul is thrown back down</strong> — the Quran compares it to falling from the sky and being snatched by birds.",
-            ar: "فيُكتب كتاب المؤمن في عِلِّيّين، ويُكتب كتاب الآخر في سِجِّين، <strong>وتُطرح روحه</strong> — وشبّه القرآن ذلك بمن ﴿خَرَّ مِنَ ٱلسَّمَآءِ فَتَخۡطَفُهُ ٱلطَّيۡرُ﴾." },
-          { en: "Then <strong>both are returned to the body in the grave.</strong> This is the point most people do not realise: the soul goes up and <strong>comes back</strong>.",
-            ar: "ثمّ <strong>تُعاد كلتاهما إلى الجسد في القبر</strong>. وهذا ما يغيب عن أكثر الناس: تصعد الروح <strong>ثمّ ترجع</strong>." }
+      { points: [
+          { en: "What goes up with you is <strong>what you believed and what you did.</strong>",
+            ar: "الذي يصعد معك هو <strong>ما آمنت به وما عملته.</strong>" },
+          { en: "Your book is being written every day that you live. The good thing that nobody saw is in it too.",
+            ar: "كتابك يُكتب في كلّ يومٍ تعيشه. والخير الذي لم يره أحدٌ مكتوبٌ فيه أيضًا." }
         ] }
     ]
   }
@@ -165,107 +136,91 @@ const JOURNEY = [
   id: "j-washing",
   phase: "death",
   icon: "🤲",
-  title: "Meanwhile, on this side: how your body is washed, wrapped and carried",
-  titleAr: "وفي هذه الجهة: كيف يُغسَّل بدنك ويُكفَّن ويُحمَل",
-  lead: "What the people you leave behind are obliged to do — and every part of it is a sunnah with a text.",
-  leadAr: "ما يجب على من تتركهم خلفك — وكلُّ جزءٍ منه سنّةٌ عليها دليل.",
+  title: "Meanwhile, here: how your body is washed, wrapped and carried",
+  titleAr: "وفي الوقت نفسه هنا: كيف يُغسل جسدك ويُكفَّن ويُحمل",
+  lead: "This is the part that other people do for you. One day you may have to do it for someone you love, so it is good to know it.",
+  leadAr: "هذا هو الجزء الذي يفعله غيرك لك. وقد يأتي يومٌ تفعله أنت لشخصٍ تحبّه، فمن الخير أن تعرفه.",
   body: [
     { h: "The washing",
       hAr: "الغُسل",
-      en: "Umm Atiyyah رضي الله عنها said the Prophet ﷺ came to them when his daughter died and said: <em>“Wash her three times, or five, or more than that if you see fit, with water and lotus leaves, and put camphor — or something of camphor — in the last one.”</em>\n\nThe washing begins with <strong>the right side and the places of wudu</strong>. He ﷺ said: <em>“Begin with the right side and the places of wudu of her.”</em>",
-      ar: "عن أمّ عطيّة رضي الله عنها قالت: دخل علينا النبيُّ ﷺ حين تُوفّيت ابنته فقال: «اغسلنها ثلاثًا أو خمسًا أو أكثر من ذلك إن رأيتنّ ذلك، بماءٍ وسِدر، واجعلن في الآخرة كافورًا أو شيئًا من كافور».\n\nويُبدأ في الغسل بـ<strong>الميامن ومواضع الوضوء</strong>؛ قال ﷺ: «ابدأن بميامنها ومواضع الوضوء منها».",
-      ref: "Sahih al-Bukhari, Book of Funerals, Hadith 1253 and 1254; also narrated by Muslim",
-      strength: "Sahih — Agreed upon (al-Bukhari and Muslim)" },
-    { h: "The shroud, and the one exception",
-      hAr: "الكفن، والاستثناء الوحيد",
-      en: "Aishah رضي الله عنها said the Prophet ﷺ was shrouded in <strong>three white Yemeni cloths of cotton</strong>, among which there was neither a shirt nor a turban.\n\nThere is one case where the ordinary washing and shrouding is <strong>forbidden</strong>: the one who dies in ihram. Of a man who fell from his mount and died, the Prophet ﷺ said: <em>“Wash him with water and lotus leaves, and shroud him in his two garments. Do not perfume him and do not cover his head — for he will be raised on the Day of Resurrection saying the talbiyah.”</em>",
-      ar: "عن عائشة رضي الله عنها أنّ النبيّ ﷺ كُفِّن في <strong>ثلاثة أثوابٍ بيضٍ سَحُوليّة</strong> من كُرسُف، ليس فيها قميصٌ ولا عمامة.\n\nوهناك حالةٌ واحدةٌ يُمنع فيها ذلك: المُحرِم؛ قال ﷺ في الذي وقصته راحلته: «اغسلوه بماءٍ وسِدر، وكفّنوه في ثوبيه، ولا تُحنّطوه ولا تُخمّروا رأسه؛ فإنّه يُبعث يوم القيامة مُلبّيًا».",
-      ref: "Sahih al-Bukhari, Book of Funerals, Hadith 1264 (the shroud) and Hadith 1265–1266 (the one in ihram); also narrated by Muslim",
-      strength: "Sahih — Agreed upon (al-Bukhari and Muslim)" },
-    { h: "Carried quickly, and the reward for those who stay",
-      hAr: "الإسراع بها، وأجر من يبقى",
-      en: "He ﷺ said: <em>“Hurry with the funeral. If it was righteous, it is good that you are advancing it towards. And if it was otherwise, it is an evil you are putting off your necks.”</em>\n\nAnd: <em>“Whoever attends the funeral until it is prayed over has a qirat, and whoever attends it until it is buried has two qirats.”</em> He was asked what the two qirats were, and said: <em>“Like two enormous mountains.”</em>",
-      ar: "قال ﷺ: «أسرعوا بالجنازة؛ فإن تكُ صالحةً فخيرٌ تُقدّمونها إليه، وإن تكُ سوى ذلك فشرٌّ تضعونه عن رقابكم».\n\nوقال ﷺ: «من شهد الجنازة حتى يُصلّى عليها فله قيراط، ومن شهدها حتى تُدفن فله قيراطان». قيل: وما القيراطان؟ قال: «مثل الجبلين العظيمين».",
-      ref: "Sahih al-Bukhari, Book of Funerals, Hadith 1315 (hurry with it) and Hadith 1325 (the two qirats); both also narrated by Muslim",
-      strength: "Sahih — Agreed upon (al-Bukhari and Muslim)" }
+      en: "When one of his daughters died, the Prophet ﷺ told the women who washed her: “Wash her three times, or five, or more than that if you think it is needed, with water and lotus leaves. And put camphor in the last wash.” He also said: “Begin with her right side, and with the parts that are washed in wudu.”\n\n**Lotus leaves** were used like soap. **Camphor** is a white stuff with a clean, strong smell. And the number should be odd: three, five or seven.",
+      ar: "لمّا ماتت إحدى بناته قال النبيّ ﷺ للنساء اللاتي يغسلنها: «اغسلنها ثلاثًا، أو خمسًا، أو أكثر من ذلك إن رأيتنّ ذلك، بماءٍ وسدر، واجعلن في الآخرة كافورًا». وقال أيضًا: «ابدأن بميامنها ومواضع الوضوء منها»، أي بجانبها الأيمن وبالأعضاء التي تُغسل في الوضوء.\n\n**السدر** ورق شجرٍ كانوا يستعملونه مثل الصابون. و**الكافور** مادّةٌ بيضاء رائحتها نظيفةٌ قويّة. ويكون العدد فرديًّا: ثلاثًا أو خمسًا أو سبعًا.",
+      ref: "Sahih al-Bukhari 1253, 1254 and 1255; Sahih Muslim 939 — Umm Atiyyah",
+      refAr: "صحيح البخاري ١٢٥٣ و١٢٥٤ و١٢٥٥؛ وصحيح مسلم ٩٣٩ — عن أمّ عطيّة",
+      strength: "Sahih — agreed upon (al-Bukhari and Muslim)",
+      strengthAr: "صحيح — متّفقٌ عليه (البخاري ومسلم)" },
+    { h: "The cloth",
+      hAr: "الكفن",
+      en: "The Prophet ﷺ himself was wrapped in **three white cotton cloths**, without a shirt and without a turban. That is all. A rich man and a poor man are wrapped in the same simple cloth.\n\nThere is one special case: someone who dies in ihram, in the clothes of the pilgrim. A man fell from his camel at Arafat and died. The Prophet ﷺ said: “Wash him with water and lotus leaves, and wrap him in two cloths. Do not perfume him and do not cover his head, because he will be raised on the Day of Resurrection saying **labbayk**.” Labbayk means “Here I am, O Allah!”, and it is what the pilgrims say.",
+      ar: "كُفِّن النبيّ ﷺ نفسه في **ثلاثة أثوابٍ بيضاء من القطن**، بلا قميصٍ ولا عمامة. هذا كلّ شيء. فالغنيّ والفقير يُلفّان في القماش البسيط نفسه.\n\nوهناك حالةٌ خاصّة: من يموت وهو مُحرِم، أي في ملابس الحجّ. سقط رجلٌ عن جمله في عرفة فمات. فقال النبيّ ﷺ: «اغسلوه بماءٍ وسدر، وكفّنوه في ثوبين، ولا تحنّطوه ولا تخمّروا رأسه، فإنّه يُبعث يوم القيامة ملبّيًا». أي لا تعطّروه ولا تغطّوا رأسه، لأنّه سيقوم وهو يقول **لبّيك**. ومعنى لبّيك «ها أنا ذا يا الله!»، وهي ما يقوله الحجّاج.",
+      ref: "Sahih al-Bukhari 1264 and 1265; Sahih Muslim 941 and 1206 — Aishah and Ibn Abbas",
+      refAr: "صحيح البخاري ١٢٦٤ و١٢٦٥؛ وصحيح مسلم ٩٤١ و١٢٠٦ — عن عائشة وابن عبّاس",
+      strength: "Sahih — agreed upon (al-Bukhari and Muslim)",
+      strengthAr: "صحيح — متّفقٌ عليه (البخاري ومسلم)" },
+    { h: "Do not delay it, and walk with it",
+      hAr: "لا تؤخّرها، وامشِ معها",
+      en: "He ﷺ said: “Hurry with the funeral. If the dead person was good, you are bringing him to something good. And if not, it is something bad that you are taking off your shoulders.”\n\nAnd he ﷺ said that whoever stays with the funeral until the prayer has one **qirat** of reward, and whoever stays until the burial has two. A qirat is a tiny weight that people used for gold. So they asked: “What are the two qirats?” He said: “Like two huge mountains.”",
+      ar: "قال ﷺ: «أسرعوا بالجنازة، فإن تك صالحةً فخيرٌ تقدّمونها إليه، وإن يك سوى ذلك فشرٌّ تضعونه عن رقابكم». أي إن كان الميّت صالحًا فأنتم توصلونه إلى خير، وإن لم يكن كذلك فهو شرٌّ تنزلونه عن أكتافكم.\n\nوقال ﷺ إنّ من بقي مع الجنازة حتى الصلاة فله **قيراطٌ** من الأجر، ومن بقي حتى الدفن فله قيراطان. والقيراط وزنٌ صغيرٌ جدًّا كان الناس يزنون به الذهب. فسألوه: «وما القيراطان؟» قال: «مثل الجبلين العظيمين».",
+      ref: "Sahih al-Bukhari 1315 and 1325; Sahih Muslim 944 and 945 — Abu Hurairah",
+      refAr: "صحيح البخاري ١٣١٥ و١٣٢٥؛ وصحيح مسلم ٩٤٤ و٩٤٥ — عن أبي هريرة",
+      strength: "Sahih — agreed upon (al-Bukhari and Muslim)",
+      strengthAr: "صحيح — متّفقٌ عليه (البخاري ومسلم)" }
   ],
   plain: {
-    lead: "This part is often skipped, but it is the one part of the whole journey that <strong>other people do for you</strong> — and it is the last service anyone can render you.",
-    leadAr: "كثيرًا ما يُتجاوَز هذا الموضع، وهو الوحيد في الرحلة كلّها الذي <strong>يفعله غيرُك عنك</strong>، وهو آخر ما يُسدى إليك.",
+    lead: "One day people will do this for you, and then they will go home. Until that day, you can do it for others.",
+    leadAr: "سيأتي يومٌ يفعل الناس فيه هذا لك، ثمّ يرجعون إلى بيوتهم. وإلى ذلك اليوم تستطيع أن تفعله لغيرك.",
     groups: [
-      { head: "What is done to the body",
-        headAr: "ما يُصنع بالبدن",
-        points: [
-          { en: "<strong>Washed an odd number of times</strong> — three, five, or more — with water and <em>sidr</em> (lotus leaves, used as a cleanser).",
-            ar: "<strong>يُغسَّل وترًا</strong> — ثلاثًا أو خمسًا أو أكثر — بماءٍ و<em>سِدر</em> (ورق النبق يُستعمل للتنظيف)." },
-          { en: "<strong>Camphor in the last washing</strong> — a white substance with a strong clean scent.",
-            ar: "<strong>ويُجعل الكافور في الغسلة الأخيرة</strong>، وهو مادّةٌ بيضاء طيّبة الرائحة." },
-          { en: "Begin with <strong>the right side and the parts washed in wudu</strong>.",
-            ar: "ويُبدأ بـ<strong>الميامن ومواضع الوضوء</strong>." },
-          { en: "Wrapped in <strong>three plain white cloths</strong> — no shirt, no turban. This is how the Prophet ﷺ himself was shrouded.",
-            ar: "ويُكفَّن في <strong>ثلاثة أثوابٍ بيضٍ</strong>، لا قميص ولا عمامة، وهكذا كُفِّن النبيُّ ﷺ." },
-          { en: "<strong>One exception:</strong> someone who dies in ihram is not perfumed and his head is not covered — because he is raised on the Day of Resurrection still saying <em>labbayk</em>.",
-            ar: "<strong>واستثناءٌ واحد:</strong> من مات مُحرِمًا لا يُطيَّب ولا يُغطّى رأسه، فإنّه يُبعث يوم القيامة مُلبّيًا." }
-        ] },
-      { head: "And what the living get out of it",
-        headAr: "وما ينال الأحياءَ من ذلك",
-        points: [
-          { en: "The funeral is <strong>carried quickly</strong>, not delayed.",
-            ar: "<strong>ويُسرَع بالجنازة</strong> ولا تُؤخَّر." },
-          { en: "Whoever prays over it earns <strong>one qirat</strong>; whoever stays until burial earns <strong>two</strong> — and he ﷺ said each is <strong>like an enormous mountain</strong> of reward.",
-            ar: "من صلّى عليها فله <strong>قيراط</strong>، ومن بقي حتى تُدفن فله <strong>قيراطان</strong>، و<strong>القيراط</strong> في الأصل جزءٌ يسير، لكنّه ﷺ فسّره هنا فقال إنّ كلّ واحدٍ منهما <strong>مثل الجبل العظيم</strong> أجرًا." }
+      { points: [
+          { en: "When a neighbour or a colleague dies, <strong>go to the prayer, and stay for the burial if you can.</strong> You give an hour or two, and you get a reward like two mountains.",
+            ar: "إذا مات جارٌ أو زميل، <strong>فاذهب إلى صلاة الجنازة، وابقَ حتى الدفن إن استطعت.</strong> تعطي ساعةً أو ساعتين، وتأخذ أجرًا مثل جبلين." },
+          { en: "Learn how a dead person is washed. In many mosques there is someone who can show you.",
+            ar: "تعلّم كيف يُغسل الميّت. ففي كثيرٍ من المساجد من يستطيع أن يريك." },
+          { en: "Nothing that you own goes into that cloth with you. So send some of it ahead now, as charity.",
+            ar: "لا يدخل معك في ذلك القماش شيءٌ ممّا تملك. فأرسل بعضه أمامك من الآن، صدقةً." }
         ] }
     ]
   }
 },
+
+/* ============================================================
+   THE DAY
+   ============================================================ */
 {
   id: "j-sun-sweat",
   phase: "rising",
   icon: "☀️",
-  title: "The standing — the sun brought near, and sweat to the measure of your deeds",
-  titleAr: "الموقف — تدنو الشمس، ويكون العرق على قدر العمل",
-  lead: "Where everyone is standing, how near the sun comes, and the sweat — measured by what each person did.",
-  leadAr: "أين يقف الناس، وكم تدنو الشمس، والعَرَق — على قدر ما عمل كلُّ أحد.",
+  title: "The heat, and the sweat that goes up",
+  titleAr: "الحرّ، والعرق الذي يرتفع",
+  lead: "How near does the sun come? And why does one person sweat more than the one next to him?",
+  leadAr: "كم تقترب الشمس؟ ولماذا يعرق إنسانٌ أكثر من الذي بجانبه؟",
   body: [
-    { h: "The sun, and the sweat",
-      hAr: "الشمس والعرق",
-      en: "The Prophet ﷺ said: <em>“The sun will be brought near to the creation on the Day of Resurrection until it is about a mile from them.”</em> Sulaym ibn Amir said: by Allah, I do not know whether he meant the distance or the instrument used to apply kohl.\n\n<em>“And people will be in sweat according to their deeds. Among them will be one who is in it up to his ankles, one up to his knees, one up to his waist, and one whom the sweat will bridle completely”</em> — and he ﷺ pointed to his mouth.",
-      ar: "قال النبيُّ ﷺ: «تُدنى الشمس يوم القيامة من الخلق حتى تكون منهم كمقدار ميل». قال سُليم بن عامر: فوالله ما أدري ما يعني بالميل، أمسافة الأرض أم الميل الذي تُكتحل به العين.\n\n«فيكون الناس على قدر أعمالهم في العرق؛ فمنهم من يكون إلى كعبيه، ومنهم من يكون إلى ركبتيه، ومنهم من يكون إلى حَقْويه، ومنهم من يُلجمه العرق إلجامًا» — وأشار ﷺ بيده إلى فيه.",
-      ref: "Sahih Muslim, Book of Paradise, Hadith 2864 — from al-Miqdad ibn al-Aswad",
-      strength: "Sahih — Narrated by Muslim" },
+    { h: "The sun comes close",
+      hAr: "تقترب الشمس",
+      en: "People stand on the empty white land that you read about in the stage before. There is no wall and no tree there, so there is no shade. And everyone is there at the same time, the first people and the last (56:49–50).\n\nThe Prophet ﷺ said: “The sun will be brought near to people on the Day of Resurrection, until it is as far from them as a **mil**.” In Arabic, “mil” can be a mile. It can also be the small stick with which people put kohl on their eyes. The man who passed this hadith on to us said: “By Allah, I do not know which of the two he meant.” **He did not know, so he did not guess.** In both cases the sun is terribly near.",
+      ar: "يقف الناس على الأرض البيضاء الخالية التي قرأت عنها في المرحلة السابقة. ليس فيها حائطٌ ولا شجرة، فلا يوجد ظلّ. والجميع هناك في وقتٍ واحد، أوّل الناس وآخرهم (٥٦:٤٩–٥٠).\n\nقال النبيّ ﷺ: «تُدنى الشمس يوم القيامة من الخلق، حتى تكون منهم كمقدار **ميل**». والميل في العربيّة مسافةٌ على الطريق. وهو أيضًا العود الصغير الذي يضع به الناس الكحل في العين. وقال الرجل الذي نقل إلينا هذا الحديث: «فوالله ما أدري ما يعني بالميل»، أي لا أدري أيّهما أراد. **لم يعرف، فلم يخمّن.** وفي الحالتين هي قريبةٌ جدًّا.",
+      ref: "Sahih Muslim 2864 — al-Miqdad ibn al-Aswad; Surah Al-Waqi'ah (56:49–50)",
+      refAr: "صحيح مسلم ٢٨٦٤ — عن المقداد بن الأسود؛ سورة الواقعة (٥٦:٤٩–٥٠)",
+      strength: "Sahih — narrated by Muslim",
+      strengthAr: "صحيح — رواه مسلم" },
+    { h: "The sweat goes up, not down",
+      hAr: "العرق يصعد ولا ينزل",
+      en: "He ﷺ said that people will be in sweat **according to their deeds.** For some it comes up to the ankles, for others to the knees, for others to the waist. And for some it comes up to the mouth. He ﷺ pointed to his own mouth when he said it.\n\nRead that again, because it is strange. When you sweat today, it runs down and is gone. On that Day it comes up around you, like water in a pool. And two people stand next to each other in the same heat: one has it at his ankles, and the other has it at his mouth. **The difference between them is not the weather. It is what they did.**",
+      ar: "وقال ﷺ إنّ الناس يكونون في العرق **على قدر أعمالهم.** فمنهم من يصل العرق إلى كعبيه، ومنهم من يصل إلى ركبتيه، ومنهم من يصل إلى وسطه. ومنهم من يصل إلى فمه. وأشار ﷺ إلى فمه وهو يقولها.\n\nاقرأ هذا مرّةً أخرى، فهو عجيب. حين تعرق اليوم ينزل العرق ويذهب. أمّا في ذلك اليوم فيرتفع من حولك، كالماء في حوض السباحة. ويقف اثنان جنبًا إلى جنبٍ في الحرّ نفسه: أحدهما عرقه عند كعبيه، والآخر عرقه عند فمه. **والفرق بينهما ليس الجوّ. بل ما عملاه.**",
+      ref: "Sahih Muslim 2864 — al-Miqdad ibn al-Aswad",
+      refAr: "صحيح مسلم ٢٨٦٤ — عن المقداد بن الأسود",
+      strength: "Sahih — narrated by Muslim",
+      strengthAr: "صحيح — رواه مسلم" }
   ],
   plain: {
-    lead: "Two things to picture: the ground everyone is standing on, and the sweat — which does <strong>not</strong> behave the way you expect. (How long the Day lasts is the next card.)",
-    leadAr: "أمران تتصوّرهما: الأرضُ التي يقف عليها الناس، والعَرَقُ — وهو <strong>لا</strong> يجري على ما تتوقّع. (وأمّا كم يطول اليوم ففي البطاقة التالية.)",
+    lead: "On that Day you cannot buy shade. But you can earn it now.",
+    leadAr: "في ذلك اليوم لا تستطيع أن تشتري الظلّ. لكنّك تستطيع أن تكسبه الآن.",
     groups: [
-      { head: "Where you are standing",
-        headAr: "أين تقف",
-        points: [
-          { en: "You are standing on <strong>open, flat ground</strong> with no hills, no trees and <strong>no shade of any kind</strong> — nothing to stand behind or under.",
-            ar: "تقف في <strong>أرضٍ مستويةٍ مكشوفة</strong>، لا جبل فيها ولا شجر و<strong>لا ظلَّ إطلاقًا</strong>، ليس فيها ما تستتر به أو تستظلّ." },
-          { en: "The sun is brought down to <strong>about a mile away</strong>. The narrator himself said he did not know whether the Prophet ﷺ meant the distance or the little rod used to put kohl on the eye — <strong>and he admitted that rather than guess</strong>.",
-            ar: "وتدنو الشمس حتى تكون <strong>كمقدار ميل</strong>. وقال الراوي نفسه إنّه لا يدري: أراد المسافة أم الميل الذي يُكتحل به؟ <strong>فصرّح بعدم علمه ولم يظنّ</strong>." },
-          { en: "And everybody who ever lived is <strong>packed into that one place at the same time</strong> — every human being from Adam onwards, crowded together, with no room.",
-            ar: "ويُحشر <strong>الخلق كلّهم في صعيدٍ واحدٍ في وقتٍ واحد</strong> — كلُّ من عاش منذ آدم، مزدحمين لا يجدون فُسحة." }
-        ] },
-      { head: "The sweat — and read this part slowly, because it is not what you expect",
-        headAr: "العرق — واقرأ هذا على مهل، فإنّه ليس كما تتوقّع",
-        note: "This is the detail people miss. Sweat in this world runs DOWNWARD — off your forehead, down your back, towards the ground. On that Day it does the opposite: it RISES. It gathers on the ground and comes UP the body — first the ankles, then the knees, then the waist, until for some it reaches the mouth. That is why the hadith measures it by how HIGH it has reached on a person, which would make no sense for sweat that runs down and drains away.",
-        noteAr: "هذا ما يغفل عنه الناس. فعرق الدنيا ينزل إلى <strong>أسفل</strong>: عن الجبين، وعلى الظهر، إلى الأرض. وأمّا يوم القيامة فبالعكس: <strong>يعلو</strong>؛ يجتمع في الأرض ثمّ يرتفع في البدن — إلى الكعبين، فالركبتين، فالحَقْوين، حتى يبلغ الفم في بعضهم. ولهذا قدّره الحديث بـ<strong>مبلغه ارتفاعًا</strong> في الإنسان، وهذا لا يستقيم في عرقٍ ينحدر ويذهب.",
-        points: [
-          { en: "Everyone sweats — but <strong>not the same amount</strong>. The measure is <strong>your own deeds</strong>, not the heat.",
-            ar: "يعرق الجميع، ولكن <strong>لا بقدرٍ واحد</strong>؛ والمقياس <strong>عملك أنت</strong> لا شدّة الحرّ." },
-          { en: "Some are in it <strong>up to the ankles</strong>.",
-            ar: "فمنهم من يبلغه <strong>إلى كعبيه</strong>." },
-          { en: "Some <strong>up to the knees</strong>.",
-            ar: "ومنهم <strong>إلى ركبتيه</strong>." },
-          { en: "Some <strong>up to the waist</strong>.",
-            ar: "ومنهم <strong>إلى حَقْويه</strong> — و<strong>الحَقْو</strong> هو <strong>الخَصْر</strong>، أي وسط الجسم عند الحزام." },
-          { en: "And some until the sweat <strong>bridles them</strong> — the Prophet ﷺ pointed to his own mouth as he said it. A bridle is the strap that goes into a horse's mouth: the sweat has risen that far.",
-            ar: "ومنهم من <strong>يُلجمه العرق إلجامًا</strong> — وأشار ﷺ بيده إلى فمه وهو يقولها. و<strong>اللِّجام</strong> هو الحديدة التي تُوضع في <strong>فم الدابّة</strong> لتُقاد بها؛ فالمعنى أنّ العرق بلغ <strong>فمه</strong>." },
-          { en: "So two people stand <strong>side by side in the same heat</strong>, and one is dry to the ankle while the other is drowning in it. <strong>The difference between them is not the weather. It is what they brought.</strong>",
-            ar: "فيقف اثنان <strong>جنبًا إلى جنبٍ في الحرّ نفسه</strong>، فهذا إلى كعبه وذاك يغرق فيه. <strong>وليس الفارق بينهما الجوّ، وإنّما ما قدّماه.</strong>" }
-        ] },
+      { points: [
+          { en: "Seven kinds of people will be in the shade of Allah. You can read about them in the stage <strong>“Seven in the shade of Allah”</strong>. Choose one of the seven and begin today.",
+            ar: "سبعة أنواعٍ من الناس يكونون في ظلّ الله. وتستطيع أن تقرأ عنهم في مرحلة <strong>«سبعةٌ في ظلّ الله»</strong>. فاختر واحدًا من السبعة وابدأ اليوم." },
+          { en: "Are you hot and tired on the way to something good, to the mosque, to your work, to a sick friend? Remember that other heat. It makes this one easier.",
+            ar: "هل أتعبك الحرّ في طريقك إلى خير: إلى المسجد، أو إلى عملك، أو إلى صديقٍ مريض؟ تذكّر ذلك الحرّ الآخر، يهُن عليك هذا." }
+        ] }
     ]
   }
 },
@@ -273,49 +228,39 @@ const JOURNEY = [
   id: "j-hawd",
   phase: "account",
   icon: "🫗",
-  title: "The Basin (الحوض) — a drink after which you are never thirsty again",
-  titleAr: "الحوض — شربةٌ لا تظمأ بعدها أبدًا",
-  lead: "After all that thirst, this is the first relief — and not everyone reaches it.",
-  leadAr: "بعد ذلك العطش كلّه، هذا أوّل الفرج — ولا يبلغه كلُّ أحد.",
+  title: "The Basin — one drink, and you are never thirsty again",
+  titleAr: "الحوض — شربةٌ واحدة، ولا تعطش بعدها أبدًا",
+  lead: "People have been thirsty for a very long time. And then there is water, and the Prophet ﷺ is standing next to it.",
+  leadAr: "عطش الناس وقتًا طويلًا جدًّا. ثمّ يأتي الماء، والنبيّ ﷺ واقفٌ عنده.",
   body: [
-    { h: "What it is",
-      hAr: "ما هو",
-      en: "The Prophet ﷺ said: <em>“My Basin is a month's journey across. Its water is whiter than milk, its scent better than musk, and its drinking-vessels are like the stars of the sky. <strong>Whoever drinks from it will never be thirsty again.</strong>”</em>",
-      ar: "قال النبيُّ ﷺ: «حوضي مسيرة شهر، ماؤه أبيض من اللبن، وريحه أطيب من المسك، وكيزانه كنجوم السماء، <strong>من شرب منه فلا يظمأ أبدًا</strong>».",
-      ref: "Sahih al-Bukhari, Book of Softening the Hearts, Hadith 6579; also Sahih Muslim, Book of Virtues, Hadith 2292 — from Abdullah ibn Amr",
-      strength: "Sahih — Agreed upon (al-Bukhari and Muslim)" },
-    { h: "And the people turned away from it",
-      hAr: "والذين يُذادون عنه",
-      en: "He ﷺ said that men he recognises will be driven away from it, and he will say: <em>“My Lord, my companions!”</em> And it will be said: <em>“You do not know what they invented after you.”</em> So he says: <em>“Away, away with whoever changed after me.”</em>",
-      ar: "وقال ﷺ إنّه يُذاد عنه رجالٌ يعرفهم، فيقول: «أصحابي أصحابي»، فيُقال: «إنّك لا تدري ما أحدثوا بعدك»، فيقول: «سحقًا سحقًا لمن بدّل بعدي».",
-      ref: "Sahih al-Bukhari, Book of Softening the Hearts, Hadith 6582; also narrated by Muslim",
-      strength: "Sahih — Agreed upon (al-Bukhari and Muslim)" }
+    { h: "What is it like?",
+      hAr: "كيف هو؟",
+      en: "The Prophet ﷺ said: “My Basin is a journey of a month. Its water is whiter than milk, it smells better than musk, and its cups are like the stars of the sky. **Whoever drinks from it will never be thirsty again.**”\n\nSo it is not a small pool. You would need a month to go across it. And there are as many cups as there are stars.",
+      ar: "قال النبيّ ﷺ: «حوضي مسيرة شهر، ماؤه أبيض من اللبن، وريحه أطيب من المسك، وكيزانه كنجوم السماء، **من شرب منها فلا يظمأ أبدًا**». والكيزان هي الأكواب، ويظمأ أي يعطش.\n\nفهو ليس بركةً صغيرة. بل تحتاج إلى شهرٍ لتقطعه. وأكوابه كثيرةٌ كالنجوم.",
+      ref: "Sahih al-Bukhari 6579; Sahih Muslim 2292 — Abdullah ibn Amr",
+      refAr: "صحيح البخاري ٦٥٧٩؛ وصحيح مسلم ٢٢٩٢ — عن عبد الله بن عمرو",
+      strength: "Sahih — agreed upon (al-Bukhari and Muslim)",
+      strengthAr: "صحيح — متّفقٌ عليه (البخاري ومسلم)" },
+    { h: "Who is sent away from it?",
+      hAr: "من الذين يُبعدون عنه؟",
+      en: "In the stage above you read that some people will be kept away from him ﷺ. When he is told what they did after him, he says: **“Away, away with those who changed after me!”**\n\nWho are they? The scholar an-Nawawi wrote down three answers. Some said: hypocrites, who only looked like believers. Some said: people who left Islam after he ﷺ died. And some said: Muslims who did big sins, or who added new things to the religion. They are sent away as a punishment, and then Allah may have mercy on them.",
+      ar: "قرأت في المرحلة بالأعلى أنّ بعض الناس يُمنعون من الوصول إليه ﷺ. وحين يُقال له ماذا فعلوا بعده يقول: **«سحقًا سحقًا لمن بدّل بعدي»**، أي بُعدًا لهم.\n\nفمن هم؟ كتب العالِم النوويّ ثلاثة أجوبة. قال بعضهم: هم منافقون، كانوا مؤمنين في الظاهر فقط. وقال بعضهم: هم ناسٌ تركوا الإسلام بعد موته ﷺ. وقال بعضهم: هم مسلمون فعلوا ذنوبًا كبيرة، أو أضافوا إلى الدين أشياء جديدة. فيُبعدون عقوبةً لهم، ثمّ قد يرحمهم الله.",
+      ref: "Sahih al-Bukhari 7050 and 7051; Sahih Muslim 2291 — Sahl ibn Sa'd and Abu Sa'id al-Khudri; an-Nawawi, Sharh Sahih Muslim",
+      refAr: "صحيح البخاري ٧٠٥٠ و٧٠٥١؛ وصحيح مسلم ٢٢٩١ — عن سهل بن سعد وأبي سعيد الخدري؛ والنووي، شرح صحيح مسلم",
+      strength: "The hadith: Sahih, agreed upon. Who they are: what the scholars understood",
+      strengthAr: "الحديث: صحيح، متّفقٌ عليه. ومن هم: ما فهمه العلماء" }
   ],
   plain: {
-    lead: "Remember the state everyone is in by now: <strong>the sun a mile away, no shade, and sweat rising up the body.</strong> This is the first drink after all of that.",
-    leadAr: "تذكّر حال الناس إلى هذا الموضع: <strong>الشمس على قدر ميل، ولا ظلّ، والعرق يعلو في الأبدان</strong>. فهذه أوّل شربةٍ بعد ذلك كلّه.",
+    lead: "You want to meet him ﷺ there. So hold on to what he really taught.",
+    leadAr: "أنت تريد أن تلقاه ﷺ هناك. فتمسّك بما علّمه حقًّا.",
     groups: [
-      { head: "What it is like",
-        headAr: "صفته",
-        points: [
-          { en: "It is <strong>a month's travel across</strong> — not a pool, a landscape.",
-            ar: "<strong>مسيرة شهرٍ عرضًا</strong> — فليس بِرْكةً، بل كالبلد." },
-          { en: "The water is <strong>whiter than milk</strong> and <strong>smells better than musk</strong>.",
-            ar: "وماؤه <strong>أبيض من اللبن</strong>، و<strong>ريحه أطيب من المسك</strong>." },
-          { en: "The cups around it are <strong>as many, and as bright, as the stars</strong>.",
-            ar: "وكيزانه <strong>كنجوم السماء</strong> كثرةً وإضاءة." },
-          { en: "And the promise on it: <strong>one drink, and you are never thirsty again — ever.</strong>",
-            ar: "ووعده: <strong>شربةٌ واحدة فلا تظمأ بعدها أبدًا</strong>." }
-        ] },
-      { head: "The hard part of this hadith",
-        headAr: "الشقّ الصعب من الحديث",
-        points: [
-          { en: "Some people <strong>are driven away from it in front of him ﷺ</strong>, and he recognises them.",
-            ar: "ويُذاد عنه أناسٌ <strong>على مرأًى منه ﷺ</strong> وهو يعرفهم." },
-          { en: "He objects on their behalf — <em>my companions!</em> — and is told: <strong>you do not know what they invented after you.</strong>",
-            ar: "فيشفع لهم: <em>أصحابي!</em> فيُقال: <strong>إنّك لا تدري ما أحدثوا بعدك</strong>." },
-          { en: "So <strong>being counted among his people is not automatic</strong>. What decides it is whether you kept to what he actually left, or changed it.",
-            ar: "فـ<strong>الانتساب إليه ليس ضمانًا</strong>، وإنّما العبرة بحفظ ما تركه أو تبديله." }
+      { points: [
+          { en: "Did someone tell you “this is part of the religion”? Ask him kindly: <strong>did the Prophet ﷺ do it, and where is it written?</strong>",
+            ar: "هل قال لك أحد: «هذا من الدين»؟ فاسأله بلطف: <strong>هل فعله النبيّ ﷺ، وأين هو مكتوب؟</strong>" },
+          { en: "It is not enough to say “I am one of his people”. What counts is to stay on his way until the end.",
+            ar: "لا يكفي أن تقول «أنا من أمّته». المهمّ أن تبقى على طريقه إلى النهاية." },
+          { en: "When you drink cold water on a hot day, say alhamdulillah, and ask Allah for a drink from the Basin.",
+            ar: "حين تشرب ماءً باردًا في يومٍ حارّ، فقل الحمد لله، واسأل الله شربةً من الحوض." }
         ] }
     ]
   }
@@ -324,43 +269,47 @@ const JOURNEY = [
   id: "j-books-scales",
   phase: "account",
   icon: "📜",
-  title: "The book in your hand — and which hand decides everything before you read a word",
-  titleAr: "الكتاب في يدك — وباليد التي تأخذه به يُعلَم المصير قبل أن تقرأ حرفًا",
-  lead: "You know the result from how the book arrives, not from what is written in it.",
-  leadAr: "تعرف النتيجة من كيفيّة وصول الكتاب، لا ممّا فيه.",
+  title: "An easy account or a hard one — and what makes the Scales heavy",
+  titleAr: "حسابٌ سهلٌ أم حسابٌ صعب؟ — وما الذي يُثقل الميزان؟",
+  lead: "Two things happen here, and people often mix them up. First you are given your book. Then your deeds are weighed.",
+  leadAr: "يحدث هنا شيئان، وكثيرًا ما يخلط الناس بينهما. أوّلًا تأخذ كتابك. ثمّ تُوزن أعمالك.",
   body: [
+    { h: "What is an “easy account”?",
+      hAr: "ما هو «الحساب اليسير»؟",
+      en: "The Quran says that the one who gets his book in his right hand will have an easy account, and will go back to his people happy (84:7–9).\n\nAishah رضي الله عنها once heard the Prophet ﷺ say: “Nobody is called to account without being ruined.” She did not understand, so she asked: does Allah not speak of an easy account?\n\nHe ﷺ said: **“That is only the showing.”** Their deeds are shown to them, and they go on. “But whoever is questioned about every detail is ruined.”",
+      ar: "قال القرآن إنّ من يأخذ كتابه بيمينه يكون حسابه سهلًا، ويرجع إلى أهله مسرورًا (٨٤:٧–٩).\n\nوسمعت عائشة رضي الله عنها النبيّ ﷺ مرّةً يقول: «ليس أحدٌ يُحاسَب إلّا هلك». فلم تفهم، فسألته: ألم يذكر الله حسابًا سهلًا؟\n\nفقال ﷺ: **«ذاك العرض»**، أي تُعرض عليهم أعمالهم فقط، ثمّ يمضون. «ومن نوقش الحساب هلك»، أي من سُئل عن كلّ صغيرةٍ وكبيرةٍ هلك.",
+      ref: "Surah Al-Inshiqaq (84:7–9); Sahih al-Bukhari 4939; Sahih Muslim 2876 — Aishah",
+      refAr: "سورة الانشقاق (٨٤:٧–٩)؛ وصحيح البخاري ٤٩٣٩؛ وصحيح مسلم ٢٨٧٦ — عن عائشة",
+      strength: "Quran; and Sahih, agreed upon (al-Bukhari and Muslim)",
+      strengthAr: "قرآن؛ وصحيحٌ متّفقٌ عليه (البخاري ومسلم)" },
+    { h: "The book that comes from behind",
+      hAr: "الكتاب الذي يأتي من الخلف",
+      en: "“And whoever is given his book from behind his back will call out for his own end.” (84:10–11) He wishes that he could die and be finished, so that he does not have to see what is coming.\n\nIn another surah such a person gets his book in his left hand (69:25). Ibn Kathir explained how the two fit together: he takes it with his left hand, and that hand is bent behind his back.",
+      ar: "﴿وَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ وَرَآءَ ظَهۡرِهِۦ • فَسَوۡفَ يَدۡعُواْ ثُبُورٗا﴾ (الانشقاق: ١٠–١١). والثبور هو الهلاك. فهو يتمنّى أن يموت وينتهي، حتى لا يرى ما ينتظره.\n\nوفي سورةٍ أخرى يأخذ مثل هذا الإنسان كتابه بشماله (٦٩:٢٥). وشرح ابن كثير كيف يجتمع الأمران: يأخذه بشماله، وتلك اليد مثنيّةٌ خلف ظهره.",
+      ref: "Surah Al-Inshiqaq (84:10–11); Surah Al-Haqqah (69:25); Tafsir Ibn Kathir on 84:10",
+      refAr: "سورة الانشقاق (٨٤:١٠–١١)؛ سورة الحاقّة (٦٩:٢٥)؛ وتفسير ابن كثير للآية ٨٤:١٠",
+      strength: "Quran; and how Ibn Kathir explained it",
+      strengthAr: "قرآن؛ وشرح ابن كثيرٍ له" },
+    { h: "What is heavy on the Scales?",
+      hAr: "ما الذي يثقل في الميزان؟",
+      en: "**Good character.** The Prophet ﷺ said: “Nothing is heavier on the Scales than good character.”\n\n**And an honest “la ilaha illa Allah”.** He ﷺ told us about a man for whom ninety-nine scrolls are opened. They are full of his sins, and each one is as long as the eye can see. He has no excuse, and he thinks that he is lost. Then a small card is brought out. On it is written: “I bear witness that there is no god but Allah, and that Muhammad is His servant and messenger.” The scrolls are put on one side and the card on the other. **And the card is heavier.**\n\nDoes this mean that the words alone are enough, and that sins do not matter? No. Many people say these words, and some of them are punished. This man said them with a heart that really meant them.",
+      ar: "**حُسن الخُلُق.** قال النبيّ ﷺ: «ما من شيءٍ أثقل في الميزان من حُسن الخُلُق».\n\n**و«لا إله إلّا الله» الصادقة.** أخبرنا ﷺ عن رجلٍ تُفتح له تسعةٌ وتسعون سجلًّا. وهي مليئةٌ بذنوبه، وكلّ واحدٍ منها طويلٌ على مدّ البصر. وليس عنده عذر، فيظنّ أنّه هلك. ثمّ تخرج له بطاقةٌ صغيرةٌ مكتوبٌ فيها: «أشهد أن لا إله إلّا الله، وأشهد أنّ محمّدًا عبده ورسوله». فتوضع السجلّات في جهةٍ والبطاقة في جهة. **فتكون البطاقة أثقل.**\n\nفهل معنى هذا أنّ الكلمة وحدها تكفي، وأنّ الذنوب لا تضرّ؟ لا. فكثيرٌ من الناس يقولون هذه الكلمة، وبعضهم يُعذَّب. أمّا هذا الرجل فقالها بقلبٍ صادق.",
+      ref: "Sunan Abi Dawud 4799 — Abu ad-Darda; Jami' at-Tirmidhi 2639 and Sunan Ibn Majah 4300 — Abdullah ibn Amr",
+      refAr: "سنن أبي داود ٤٧٩٩ — عن أبي الدرداء؛ وجامع الترمذي ٢٦٣٩ وسنن ابن ماجه ٤٣٠٠ — عن عبد الله بن عمرو",
+      strength: "Outside the two Sahihs — both graded Sahih by al-Albani. The last lines: how scholars explain it",
+      strengthAr: "خارج الصحيحين — صحّحهما الألباني. والسطور الأخيرة: شرح العلماء" }
   ],
   plain: {
-    lead: "Two separate things happen here and people mix them up: <strong>you are handed a record</strong>, and then <strong>your deeds are weighed</strong>.",
-    leadAr: "أمران منفصلان يقعان هنا، وكثيرًا ما يُخلط بينهما: <strong>تُعطى الكتاب</strong>، ثمّ <strong>تُوزن الأعمال</strong>.",
+    lead: "Your book is being written now, and the pen is in your hand.",
+    leadAr: "كتابك يُكتب الآن، والقلم في يدك.",
     groups: [
-      { head: "First: the book",
-        headAr: "أوّلًا: الكتاب",
-        note: "Here is the unusual part. You do not find out your result by READING the book. You find out by WHICH HAND it arrives in. The verdict is delivered by the manner of handing it over — before a single line has been read.",
-        noteAr: "وهنا الأمر اللافت: لا تعرف نتيجتك <strong>بقراءة</strong> الكتاب، وإنّما <strong>باليد التي يُدفع بها إليك</strong>. فالحكم يُعلَم من هيئة التسليم قبل أن يُقرأ منه سطرٌ واحد.",
-        points: [
-          { en: "<strong>In the right hand</strong> — the Quran calls it an <em>easy reckoning</em>, which the Prophet ﷺ explained as <strong>simply being shown your deeds and passed</strong>, without being argued with over them. And the man goes back to his family <strong>happy</strong>.",
-            ar: "<strong>باليمين</strong> — وسمّاه القرآن <em>حِسابًا يسيرًا</em>، وفسّره النبيُّ ﷺ بأنّه <strong>أن تُعرَض عليك أعمالك فقط ثمّ تُجاوَز</strong> من غير أن تُناقَش فيها. ثمّ يرجع إلى أهله <strong>فرحًا مسرورًا</strong>." },
-          { en: "<strong>Behind his back</strong> — reaching backwards for it, not taking it in front of him. And the Quran says he will <em>call for thubur</em>: <strong>thubur means ruin and destruction</strong> — he starts calling out for his own end, wishing he were finished with rather than facing what is coming.",
-            ar: "<strong>من وراء ظهره</strong> — يمدّ يده إلى خلفه ليأخذه، لا يتناوله أمامه. وقال القرآن إنّه <em>يدعو ثُبورًا</em>، و<strong>الثُّبور معناه: الهلاك والدمار</strong> — أي يصيح داعيًا على نفسه بالهلاك، يتمنّى أن يُقضى عليه ولا يرى ما هو مُقبِلٌ عليه." },
-          { en: "So the manner of the handover <strong>is the verdict</strong> — and everyone around you can see which it was.",
-            ar: "فطريقة تسليم الكتاب <strong>هي الحكم نفسه</strong> — ومن حولك يرى بأيّ يدٍ أخذتَه." },
-          { en: "What is in it: <strong>everything</strong>. The criminals themselves say it — <em>it leaves nothing small or great except that it has counted it.</em>",
-            ar: "وما فيه: <strong>كلُّ شيء</strong>؛ ويقولها المجرمون أنفسهم: <em>﴿لَا يُغَادِرُ صَغِيرَةٗ وَلَا كَبِيرَةً إِلَّآ أَحۡصَىٰهَاۚ﴾</em>." },
-          { en: "And they <strong>find what they did actually present in front of them</strong> — not a description of it. The deed itself.",
-            ar: "و<strong>يجدون ما عملوا حاضرًا</strong> بين أيديهم، لا وصفًا له، بل العمل نفسه." }
-        ] },
-      { head: "Then: the Scales",
-        headAr: "ثمّ: الموازين",
-        points: [
-          { en: "They are set up <strong>so that nobody is wronged by even a little</strong> — that is what the verse says they are for.",
-            ar: "تُوضع <strong>حتى لا تُظلم نفسٌ شيئًا</strong>، وهذا ما نصّت عليه الآية في الغرض منها." },
-          { en: "How sensitive is it? The Quran gives two measures. <strong>The weight of a mustard seed</strong> — mustard seed is one of the smallest seeds there is, the size of a pinhead. And <strong>the weight of a dharrah</strong>: <strong>dharrah means a speck of dust, or the smallest ant</strong> — the thing you can barely see floating in a beam of sunlight.",
-            ar: "وما مقدار دقّتها؟ ذكر القرآن مقياسين. <strong>﴿مِثۡقَالَ حَبَّةٖ مِّنۡ خَرۡدَلٍ﴾</strong> — و<strong>الخَردل</strong> من <strong>أصغر البذور</strong>، حبّته في حجم رأس الدبّوس. و<strong>مثقال ذرّة</strong> — و<strong>الذرّة</strong> هي <strong>الهباءة الصغيرة جدًّا</strong> التي تراها تسبح في شعاع الشمس، أو النملة الصغيرة." },
-          { en: "Both are chosen to say the same thing: <strong>there is no amount too small to be counted</strong> — of good, or of bad.",
-            ar: "والمقياسان معًا يقولان شيئًا واحدًا: <strong>ليس هناك مقدارٌ أصغر من أن يُحسَب</strong>، لا في الخير ولا في الشرّ." },
-          { en: "So <strong>nothing is too small to count</strong> — which cuts both ways, and is meant to.",
-            ar: "فـ<strong>لا شيء أصغر من أن يُحسب</strong>، وهذا في الجهتين معًا، وذلك مقصود." },
+      { points: [
+          { en: "<strong>Good character begins at home.</strong> Be kind to your parents, your wife or husband, and your children first. There nobody is watching, except Allah.",
+            ar: "<strong>حُسن الخُلُق يبدأ من البيت.</strong> كن طيّبًا مع والديك وزوجك وأولادك أوّلًا. فهناك لا يراك أحدٌ إلّا الله." },
+          { en: "Do not say about a sin “it is only small”, and do not say about a good deed “it is too small”. Both are weighed.",
+            ar: "لا تقل عن ذنب: «هو صغير»، ولا تقل عن خير: «هو قليل». فكلاهما يُوزن." },
+          { en: "Before you sleep, look back at your day for one minute. What would you not like to find in your book? Ask Allah to forgive it, tonight.",
+            ar: "قبل أن تنام، انظر إلى يومك دقيقةً واحدة. ما الذي لا تحبّ أن تجده في كتابك؟ اطلب من الله أن يغفره، الليلة." }
         ] }
     ]
   }
@@ -369,55 +318,47 @@ const JOURNEY = [
   id: "j-najwa",
   phase: "account",
   icon: "🤫",
-  title: "Alone with Allah, behind a screen — and the sins are covered before they are forgiven",
-  titleAr: "النجوى — ويُستَر عليه ثمّ يُغفَر له",
-  lead: "The believer's reckoning is private. The other is announced in front of everyone.",
-  leadAr: "حسابُ المؤمن سِرٌّ، والآخر يُنادى به على رؤوس الخلائق.",
+  title: "Alone with Allah — He hides your sins, and then He forgives them",
+  titleAr: "وحدك مع الله — يستر ذنوبك، ثمّ يغفرها",
+  lead: "The account of a believer stays between him and Allah. This is one of the kindest moments of that Day.",
+  leadAr: "حساب المؤمن يبقى بينه وبين الله. وهذا من أرحم ما في ذلك اليوم.",
   body: [
-    { h: "The private conversation",
-      hAr: "النجوى",
-      en: "Ibn Umar رضي الله عنهما said he heard the Prophet ﷺ say: <em>“Allah will bring the believer near and place His screen over him and cover him. He will say: do you know such a sin? Do you know such a sin? He says: yes, my Lord — until he has made him admit his sins and he sees within himself that he is ruined.</em>\n\n<em>“Allah says: I covered them for you in the world, and I forgive them for you today. Then he is given the book of his good deeds.</em>\n\n<em>“But as for the disbelievers and the hypocrites, the witnesses will say: these are the ones who lied against their Lord. Indeed, the curse of Allah is upon the wrongdoers.”</em>",
-      ar: "عن ابن عمر رضي الله عنهما قال: سمعتُ النبيّ ﷺ يقول: «إنّ الله يُدني المؤمن فيضع عليه كنفه ويستره، فيقول: أتعرف ذنب كذا؟ أتعرف ذنب كذا؟ فيقول: نعم أي ربّ، حتى إذا قرّره بذنوبه ورأى في نفسه أنّه هلك، قال: سترتُها عليك في الدنيا، وأنا أغفرها لك اليوم. فيُعطى كتاب حسناته.\n\nوأمّا الكفّار والمنافقون فيقول الأشهاد: ﴿هَٰٓؤُلَآءِ ٱلَّذِينَ كَذَبُواْ عَلَىٰ رَبِّهِمۡۚ أَلَا لَعۡنَةُ ٱللَّهِ عَلَى ٱلظَّٰلِمِينَ﴾».",
-      ref: "Sahih al-Bukhari, Book of Oppressions, Hadith 2441; also narrated by Muslim in the Book of Repentance — the verse is Surah Hud 11:18",
-      strength: "Sahih — Agreed upon (al-Bukhari and Muslim)" },
-    { h: "And He speaks to each one with no interpreter",
-      hAr: "ويكلّمه ربُّه ليس بينهما ترجمان",
-      en: "The Prophet ﷺ said: <em>“There is not one of you but his Lord will speak to him, with no interpreter between them. He will look to his right and see nothing but what he sent ahead. He will look to his left and see nothing but what he sent ahead. He will look in front of him and see nothing but the Fire facing him. So protect yourselves from the Fire, even with half a date.”</em>",
-      ar: "قال النبيُّ ﷺ: «ما منكم من أحدٍ إلا سيُكلّمه ربُّه ليس بينه وبينه ترجمان، فينظر أيمن منه فلا يرى إلا ما قدّم، وينظر أشأم منه فلا يرى إلا ما قدّم، وينظر بين يديه فلا يرى إلا النار تلقاء وجهه؛ فاتّقوا النار ولو بشقّ تمرة».",
-      ref: "Sahih al-Bukhari, Book of Tawhid, Hadith 7512, and Book of Zakat, Hadith 1413; also narrated by Muslim — from Adiy ibn Hatim",
-      strength: "Sahih — Agreed upon (al-Bukhari and Muslim)" }
+    { h: "The talk that nobody else hears",
+      hAr: "الكلام الذي لا يسمعه غيرهما",
+      en: "Ibn Umar رضي الله عنهما heard the Prophet ﷺ tell it. Allah brings the believer near and covers him. Then He asks: “Do you know this sin? Do you know that sin?” He says: “Yes, my Lord.” It goes on, one sin after another, until he is sure that he is lost.\n\nThen Allah says: **“I covered them for you in the world, and today I forgive them for you.”** And he is given the book of his good deeds.",
+      ar: "سمعه ابن عمر رضي الله عنهما من النبيّ ﷺ. يُدني الله المؤمن، أي يقرّبه، ويستره. ثمّ يسأله: «أتعرف ذنب كذا؟ أتعرف ذنب كذا؟» فيقول: «نعم أيْ ربّ». ويستمرّ ذلك ذنبًا بعد ذنب، حتى يتأكّد أنّه هلك.\n\nفيقول الله: **«سترتها عليك في الدنيا، وأنا أغفرها لك اليوم»**. ثمّ يُعطى كتاب حسناته.",
+      ref: "Sahih al-Bukhari 2441; Sahih Muslim 2768 — Ibn Umar",
+      refAr: "صحيح البخاري ٢٤٤١؛ وصحيح مسلم ٢٧٦٨ — عن ابن عمر",
+      strength: "Sahih — agreed upon (al-Bukhari and Muslim)",
+      strengthAr: "صحيح — متّفقٌ عليه (البخاري ومسلم)" },
+    { h: "And the others",
+      hAr: "وأمّا الآخرون",
+      en: "The disbelievers and the hypocrites are not covered. The same hadith says that the witnesses will say, for everyone to hear: “These are the ones who lied about their Lord. The curse of Allah is on those who do wrong.” (11:18)",
+      ar: "أمّا الكافرون والمنافقون فلا يُسترون. وفي الحديث نفسه أنّ الشهود يقولون، والجميع يسمع: ﴿هَٰٓؤُلَآءِ ٱلَّذِينَ كَذَبُواْ عَلَىٰ رَبِّهِمۡۚ أَلَا لَعۡنَةُ ٱللَّهِ عَلَى ٱلظَّٰلِمِينَ﴾ (هود: ١٨).",
+      ref: "Sahih al-Bukhari 2441; Surah Hud (11:18)",
+      refAr: "صحيح البخاري ٢٤٤١؛ سورة هود (١١:١٨)",
+      strength: "Sahih; and Quran",
+      strengthAr: "صحيح؛ وقرآن" },
+    { h: "Allah will speak to every one of you",
+      hAr: "سيكلّم الله كلّ واحدٍ منكم",
+      en: "The Prophet ﷺ said: “There is none of you whose Lord will not speak to him, with no translator between them. He will look to his right and see only what he did. He will look to his left and see only what he did. He will look in front of him and see only the Fire. So protect yourselves from the Fire, **even with half a date.**”\n\nAnd one of those who passed the hadith on added: **“… even with a kind word.”**",
+      ar: "قال النبيّ ﷺ: «ما منكم أحدٌ إلّا سيكلّمه ربّه، ليس بينه وبينه ترجمان، فينظر أيمن منه فلا يرى إلّا ما قدّم من عمله، وينظر أشأم منه فلا يرى إلّا ما قدّم، وينظر بين يديه فلا يرى إلّا النار تلقاء وجهه، فاتّقوا النار **ولو بشقّ تمرة**». أشأم منه أي عن شماله، وشقّ التمرة نصفها.\n\nوزاد أحد الذين نقلوا الحديث: **«ولو بكلمةٍ طيّبة»**.",
+      ref: "Sahih al-Bukhari 7512 and 1413; Sahih Muslim 1016 — Adiy ibn Hatim",
+      refAr: "صحيح البخاري ٧٥١٢ و١٤١٣؛ وصحيح مسلم ١٠١٦ — عن عديّ بن حاتم",
+      strength: "Sahih — agreed upon (al-Bukhari and Muslim)",
+      strengthAr: "صحيح — متّفقٌ عليه (البخاري ومسلم)" }
   ],
   plain: {
-    lead: "This is one of the most merciful scenes in the whole subject, and it is often told badly. <strong>The believer is not exposed. He is screened.</strong>",
-    leadAr: "هذا من أرحم ما في الباب، وكثيرًا ما يُساء نقله. <strong>فالمؤمن لا يُفضح، بل يُستر</strong>.",
+    lead: "If Allah has hidden your sin from people, do not uncover it yourself. Tell Him, not them.",
+    leadAr: "إذا ستر الله ذنبك عن الناس، فلا تكشفه أنت. قل له هو، ولا تقل لهم.",
     groups: [
-      { head: "What happens to the believer",
-        headAr: "ما يقع للمؤمن",
-        points: [
-          { en: "He is brought <strong>near</strong>, and Allah <strong>puts His screen over him</strong> so that nobody else sees or hears.",
-            ar: "يُدنى، و<strong>يضع الله عليه كنفه</strong> فلا يرى ولا يسمع أحدٌ سواه." },
-          { en: "He is asked, sin by sin: <strong>do you know this one?</strong> And he admits each one.",
-            ar: "ويُسأل ذنبًا ذنبًا: <strong>أتعرف ذنب كذا؟</strong> فيُقرّ بكلّ واحد." },
-          { en: "He reaches the point where <strong>he is certain he is finished</strong>.",
-            ar: "حتى يبلغ الموضع الذي <strong>يوقن فيه أنّه هلك</strong>." },
-          { en: "And then: <strong>“I covered them for you in the world, and I forgive them for you today.”</strong>",
-            ar: "ثمّ يقال له: <strong>«سترتُها عليك في الدنيا، وأنا أغفرها لك اليوم»</strong>." }
-        ] },
-      { head: "And to the other",
-        headAr: "وما يقع للآخر",
-        points: [
-          { en: "There is <strong>no screen</strong>. The witnesses announce it <strong>in front of everyone</strong>: these are the ones who lied against their Lord.",
-            ar: "<strong>لا سِتر</strong>؛ ويقول الأشهاد <strong>على رؤوس الخلائق</strong>: ﴿هَٰٓؤُلَآءِ ٱلَّذِينَ كَذَبُواْ عَلَىٰ رَبِّهِمۡۚ﴾." }
-        ] },
-      { head: "And this happens to every single person",
-        headAr: "وهذا واقعٌ بكلّ أحد",
-        points: [
-          { en: "<strong>“There is not one of you but his Lord will speak to him, with no interpreter between them.”</strong> Not a select few. Everyone.",
-            ar: "<strong>«ما منكم من أحدٍ إلا سيُكلّمه ربُّه ليس بينه وبينه ترجمان»</strong> — لا لطائفةٍ مخصوصة، بل للجميع." },
-          { en: "He looks right: <strong>only what he sent ahead</strong>. Left: <strong>only what he sent ahead</strong>. In front: <strong>the Fire</strong>.",
-            ar: "ينظر عن يمينه <strong>فلا يرى إلا ما قدّم</strong>، وعن شماله <strong>فلا يرى إلا ما قدّم</strong>، وبين يديه <strong>النار</strong>." },
-          { en: "And the Prophet ﷺ ended it with the smallest possible instruction: <strong>“protect yourselves from the Fire, even with half a date.”</strong>",
-            ar: "وختمه ﷺ بأيسر ما يكون من الأمر: <strong>«فاتّقوا النار ولو بشقّ تمرة»</strong>." }
+      { points: [
+          { en: "Do not tell your friends about your sins, and do not post them. The Prophet ﷺ warned us about people who sin at night, and in the morning they tell everyone, although Allah had hidden it (al-Bukhari 6069).",
+            ar: "لا تحكِ ذنوبك لأصدقائك، ولا تنشرها. فقد حذّرنا النبيّ ﷺ ممّن يذنب بالليل ثمّ يخبر الناس في الصباح، وقد ستره الله (البخاري ٦٠٦٩)." },
+          { en: "And do not uncover the sins of others. “Whoever covers a Muslim, Allah will cover him on the Day of Resurrection” (al-Bukhari 2442).",
+            ar: "ولا تكشف ذنوب غيرك. «ومن ستر مسلمًا ستره الله يوم القيامة» (البخاري ٢٤٤٢)." },
+          { en: "Give something small today. And if you have nothing to give, say something kind to somebody.",
+            ar: "أعطِ شيئًا صغيرًا اليوم. وإن لم يكن عندك ما تعطيه، فقل لأحدٍ كلمةً طيّبة." }
         ] }
     ]
   }
@@ -426,57 +367,45 @@ const JOURNEY = [
   id: "j-sirat",
   phase: "end2",
   icon: "🌉",
-  title: "The Bridge over Hell — and the speeds people cross at",
-  titleAr: "الصراط على متن جهنّم — وسرعات الناس عليه",
-  lead: "Everyone crosses. Nobody goes around it. The difference is only how fast.",
-  leadAr: "يمرّ الجميع، ولا مَعدِل عنه. وإنّما الفرق في السرعة.",
+  title: "The Bridge over Hell — and what carries you across",
+  titleAr: "الصراط فوق جهنّم — وما الذي يحملك إلى الجهة الأخرى",
+  lead: "There is no way around it. The only question is how you get across.",
+  leadAr: "لا يوجد طريقٌ حوله. والسؤال الوحيد هو: كيف ستعبره؟",
   body: [
-    { h: "The bridge, the hooks, and the speeds",
-      hAr: "الجسر والكلاليب والسرعات",
-      en: "The Prophet ﷺ said: <em>“The bridge will be set over Hell… and I will be the first of the messengers to cross with his nation. None will speak that Day but the messengers, and the messengers' words that Day will be: O Allah, save, save (اللهم سلّم سلّم).</em>\n\n<em>“In Hell there are hooks like the thorns of the Sa'dan. Have you seen the thorns of the Sa'dan?”</em> They said yes. He said: <em>“They are like the thorns of the Sa'dan, except that none knows their size but Allah. They snatch people according to their deeds.</em>\n\n<em>“Among them is the believer who remains because of his deeds, and among them is the one who is dealt a heavy blow and then delivered.”</em>\n\nAnd of the speeds: they pass <em>“like the blink of an eye, like lightning, like the wind, like birds, like the finest horses and riding-camels. So one is delivered safe and sound, one is scratched and let go, and one is dumped into the Fire of Hell.”</em>",
-      ar: "قال النبيُّ ﷺ: «ويُضرب الجسر على جهنّم… وأكون أوّل من يجوز من الرسل بأمّته، ولا يتكلّم يومئذٍ أحدٌ إلا الرسل، ودعوى الرسل يومئذٍ: اللهمّ سلّم سلّم.\n\nوفي جهنّم كلاليب مثل شوك السَّعدان، هل رأيتم شوك السعدان؟» قالوا: نعم. قال: «فإنّها مثل شوك السعدان، غير أنّه لا يعلم قدر عِظَمها إلا الله، تخطف الناس بأعمالهم.\n\nفمنهم المؤمن بقي بعمله، ومنهم المُجازى حتى يُنجّى».\n\nوفي السرعات: يمرّون «كطرف العين، وكالبرق، وكالريح، وكالطير، وكأجاويد الخيل والركاب؛ فناجٍ مُسلَّم، ومخدوشٌ مُرسَل، ومَكْدوسٌ في نار جهنّم».",
-      ref: "Sahih al-Bukhari, Book of Adhan, Hadith 806; and Sahih Muslim, Book of Faith, Hadith 182 and 183 — from Abu Hurayrah and Abu Sa'id al-Khudri",
-      strength: "Sahih — Agreed upon (al-Bukhari and Muslim)" }
+    { h: "The bridge and its hooks",
+      hAr: "الجسر وخطاطيفه",
+      en: "The Prophet ﷺ said that the bridge is put over Hell, and that he and his people are the first to cross. Nobody speaks at that time except the messengers, and their words are: **“O Allah, keep them safe, keep them safe!”**\n\nOn it there are hooks, like the thorns of a desert plant called sa'dan. But only Allah knows how big they are. They catch people **according to their deeds.**",
+      ar: "قال النبيّ ﷺ إنّ الجسر يُوضع فوق جهنّم، وإنّه هو وأمّته أوّل من يعبر. ولا يتكلّم أحدٌ وقتها إلّا الرسل، وكلامهم: **«اللهمّ سلّم سلّم»**، أي نجِّهم يا الله.\n\nوعليه خطاطيف، مثل شوك نباتٍ في الصحراء اسمه السعدان. لكن لا يعلم كم حجمها إلّا الله. وهي تخطف الناس **على قدر أعمالهم.**",
+      ref: "Sahih al-Bukhari 806; Sahih Muslim 182 — Abu Hurairah",
+      refAr: "صحيح البخاري ٨٠٦؛ وصحيح مسلم ١٨٢ — عن أبي هريرة",
+      strength: "Sahih — agreed upon (al-Bukhari and Muslim)",
+      strengthAr: "صحيح — متّفقٌ عليه (البخاري ومسلم)" },
+    { h: "What carries you is what you did",
+      hAr: "الذي يحملك هو عملك",
+      en: "The first ones go across like lightning. Others follow like the wind, like birds, like fast horses, like men who run. He ﷺ said: **“Their deeds carry them.”** And at the end come people whose deeds are too weak to carry them. One of them can only crawl.\n\nSo there are three kinds: some come across safe, some are scratched and still saved, and some fall into the Fire.\n\nAnd where is the Prophet ﷺ? He is standing at the Bridge, and he is saying: “My Lord, keep them safe, keep them safe!”",
+      ar: "يعبر الأوّلون كالبرق. ويأتي بعدهم غيرهم كالريح، وكالطير، وكالخيل السريعة، وكالرجال الذين يركضون. قال ﷺ: **«تجري بهم أعمالهم»**، أي أعمالهم هي التي تحملهم. وفي الآخر يأتي ناسٌ أعمالهم أضعف من أن تحملهم. ومنهم من لا يستطيع إلّا أن يزحف.\n\nفهم ثلاثة أنواع: من يعبر سالمًا، ومن يُخدش وينجو، ومن يسقط في النار.\n\nوأين النبيّ ﷺ؟ إنّه واقفٌ على الصراط يقول: «ربِّ سلّم سلّم».",
+      ref: "Sahih Muslim 195 — Hudhayfah and Abu Hurairah; Sahih Muslim 183 and Sahih al-Bukhari 7439 — Abu Sa'id al-Khudri",
+      refAr: "صحيح مسلم ١٩٥ — عن حذيفة وأبي هريرة؛ وصحيح مسلم ١٨٣ وصحيح البخاري ٧٤٣٩ — عن أبي سعيد الخدري",
+      strength: "Sahih",
+      strengthAr: "صحيح" },
+    { h: "Two that stand at the sides of the Bridge",
+      hAr: "اثنتان تقفان على جانبي الصراط",
+      en: "In the same hadith in Sahih Muslim there is something that many people have never heard. **Trust and family ties are sent, and they stand on the two sides of the Bridge**, one on the right and one on the left.\n\n**Trust** (amanah) is everything that people left in your hands: their money, their secrets, the work that you are paid for. **Family ties** (rahim) are your relatives, and whether you kept in touch with them.\n\nWhy do they stand there? An-Nawawi wrote: because these two matter so much. And he passed on the words of another scholar: they ask everyone who wants to cross for their right.",
+      ar: "في الحديث نفسه في صحيح مسلم شيءٌ لم يسمع به كثيرٌ من الناس. **تُرسَل الأمانة والرحم، فتقفان على جانبي الصراط**، واحدةٌ عن اليمين وواحدةٌ عن الشمال.\n\n**الأمانة** كلّ ما تركه الناس في يدك: أموالهم، وأسرارهم، والعمل الذي تأخذ عليه أجرًا. و**الرحم** أقاربك، وهل بقيت على صلةٍ بهم.\n\nولماذا تقفان هناك؟ كتب النوويّ: لأنّ أمرهما عظيم. ونقل كلام عالمٍ آخر: إنّهما تطلبان حقّهما من كلّ من يريد أن يعبر.",
+      ref: "Sahih Muslim 195 — Hudhayfah and Abu Hurairah; an-Nawawi, Sharh Sahih Muslim",
+      refAr: "صحيح مسلم ١٩٥ — عن حذيفة وأبي هريرة؛ والنووي، شرح صحيح مسلم",
+      strength: "The hadith: Sahih, narrated by Muslim. Why they stand there: what scholars said",
+      strengthAr: "الحديث: صحيح، رواه مسلم. ولماذا تقفان هناك: كلام العلماء" }
   ],
   plain: {
-    lead: "Two things people get wrong about the Bridge. First, <strong>everybody goes over it</strong>. Second, <strong>the Prophet ﷺ crosses first and then stands there praying for the rest</strong>.",
-    leadAr: "أمران يُخطئ فيهما الناس في الصراط: أوّلهما أنّ <strong>الجميع يمرّون عليه</strong>، والثاني أنّ <strong>النبيّ ﷺ يجوز أوّلًا ثمّ يقف يدعو لمن بعده</strong>.",
+    lead: "The Bridge is still to come, but you are choosing your speed now.",
+    leadAr: "الصراط لم يأتِ بعد، لكنّك تختار سرعتك الآن.",
     groups: [
-      { head: "What is under it and on it",
-        headAr: "ما تحته وما عليه",
-        points: [
-          { en: "It is laid <strong>over Hell</strong>. There is no other route.",
-            ar: "يُضرب <strong>على متن جهنّم</strong>، ولا طريق سواه." },
-          { en: "On it are <strong>hooks like the thorns of the Sa'dan</strong> — a desert plant with hard curved thorns — <strong>except that nobody knows their size but Allah</strong>.",
-            ar: "وعليه <strong>كلاليب مثل شوك السَّعدان</strong> — نبتٌ صحراويٌّ شوكه صُلبٌ مُعقَّف — <strong>غير أنّه لا يعلم قدر عِظَمها إلا الله</strong>." },
-          { en: "They <strong>snatch people according to their deeds</strong>. Not at random.",
-            ar: "و<strong>تخطف الناس بأعمالهم</strong> لا اعتباطًا." }
-        ] },
-      { head: "The speeds — and they are the deeds, not luck",
-        headAr: "السرعات — وهي الأعمال لا الحظّ",
-        points: [
-          { en: "Like <strong>the blink of an eye</strong>.",
-            ar: "<strong>كطرف العين</strong>." },
-          { en: "Like <strong>lightning</strong>.",
-            ar: "و<strong>كالبرق</strong>." },
-          { en: "Like <strong>the wind</strong>.",
-            ar: "و<strong>كالريح</strong>." },
-          { en: "Like <strong>birds</strong>.",
-            ar: "و<strong>كالطير</strong>." },
-          { en: "Like <strong>the finest horses and camels</strong>.",
-            ar: "و<strong>كأجاويد الخيل والركاب</strong>." },
-          { en: "And then the three outcomes in the hadith's own words: <strong>one delivered safe, one scratched and let go, and one dumped into the Fire</strong>.",
-            ar: "ثمّ الأحوال الثلاثة بلفظ الحديث: <strong>ناجٍ مُسلَّم، ومخدوشٌ مُرسَل، ومَكْدوسٌ في النار</strong>." }
-        ] },
-      { head: "And what he ﷺ is doing the whole time",
-        headAr: "وما يصنعه ﷺ في ذلك كلّه",
-        points: [
-          { en: "He crosses <strong>first, with his nation</strong>.",
-            ar: "يجوز <strong>أوّلًا بأمّته</strong>." },
-          { en: "<strong>Nobody speaks that Day except the messengers</strong> — and what they say is two words, repeated: <strong>اللهم سلّم سلّم</strong> — “O Allah, save them, save them.”",
-            ar: "و<strong>لا يتكلّم هناك إلا الرسل</strong>، وكلمتهم مكرّرة: <strong>اللهمّ سلّم سلّم</strong>." },
-          { en: "So he is <strong>already across</strong>, and he is still asking for you.",
-            ar: "فهو <strong>قد جاز</strong>، ولا يزال يسأل لك." }
+      { points: [
+          { en: "<strong>Trust:</strong> give back what is not yours. The money you borrowed, the tool from your neighbour, the hours that your boss pays you for.",
+            ar: "<strong>الأمانة:</strong> أعِد ما ليس لك. المال الذي استلفته، والأداة التي أخذتها من جارك، والساعات التي يدفع لك صاحب العمل أجرها." },
+          { en: "<strong>Family ties:</strong> think of a relative whom you have not called for months. Call today, even if it was his turn.",
+            ar: "<strong>صلة الرحم:</strong> فكّر في قريبٍ لم تتّصل به منذ شهور. اتّصل به اليوم، حتى لو كان الدور عليه." }
         ] }
     ]
   }
@@ -485,154 +414,129 @@ const JOURNEY = [
   id: "j-qantarah",
   phase: "end2",
   icon: "⚖️",
-  title: "The Qantarah — where debts between people are settled, after you thought you were safe",
-  titleAr: "القنطرة — حيث تُقتصّ المظالم بعد أن ظننتَ أنّك نجوت",
-  lead: "You have crossed the Bridge. Paradise is in sight. And there is one more stop.",
-  leadAr: "قد جاوزتَ الصراط، والجنّة تُرى. وبقي موقفٌ واحد.",
+  title: "The last stop, al-Qantarah — people settle what is between them",
+  titleAr: "المحطّة الأخيرة، القنطرة — يصفّي الناس ما بينهم",
+  lead: "You are across the Bridge. Paradise is near. And there is still one stop.",
+  leadAr: "عبرتَ الصراط. والجنّة قريبة. وبقيت محطّةٌ واحدة.",
   body: [
-    { h: "The bridge after the Bridge",
-      hAr: "القنطرة بعد الصراط",
-      en: "The Prophet ﷺ said: <em>“The believers will be delivered from the Fire, and they will be detained on a bridge between Paradise and the Fire. There they will settle with one another the wrongs done between them in the world, until when they are cleaned and purified they will be permitted to enter Paradise.”</em>",
-      ar: "قال النبيُّ ﷺ: «يخلص المؤمنون من النار، فيُحبَسون على قنطرةٍ بين الجنّة والنار، فيُقتصّ لبعضهم من بعضٍ مظالم كانت بينهم في الدنيا، حتى إذا هُذّبوا ونُقّوا أُذن لهم بدخول الجنّة».",
-      ref: "Sahih al-Bukhari, Book of Softening the Hearts, Hadith 6535, and Book of Oppressions, Hadith 2440 — from Abu Sa'id al-Khudri",
-      strength: "Sahih — Narrated by al-Bukhari" },
+    { h: "A small bridge before Paradise",
+      hAr: "جسرٌ صغيرٌ قبل الجنّة",
+      en: "The Prophet ﷺ said that when the believers are safe from the Fire, they are stopped on a small bridge between Paradise and the Fire. There they settle the wrongs that they did to each other in the world. **Only when they are clean are they allowed into Paradise.**\n\nAnd he ﷺ swore by Allah: each of them will find his home in Paradise more easily than he found his home in this world.\n\nBut did people not already pay each other back, in the stage about rights? The scholar al-Qurtubi explained it: these are believers whom Allah knows to have enough good deeds. Even after they have paid, something is left. So they go in.",
+      ar: "قال النبيّ ﷺ إنّ المؤمنين إذا نجوا من النار يُوقَفون على جسرٍ صغيرٍ بين الجنّة والنار. وهناك يصفّون ما كان بينهم من ظلمٍ في الدنيا. **ولا يُؤذن لهم في دخول الجنّة إلّا حين يصيرون أنقياء.**\n\nوأقسم ﷺ بالله: كلّ واحدٍ منهم يعرف بيته في الجنّة أحسن ممّا كان يعرف بيته في الدنيا.\n\nلكن ألم يردّ الناس الحقوق من قبل، في مرحلة الحقوق؟ شرح العالِم القرطبيّ ذلك: هؤلاء مؤمنون علم الله أنّ حسناتهم تكفي. فحتّى بعد أن يدفعوا ما عليهم يبقى لهم شيء. فيدخلون.",
+      ref: "Sahih al-Bukhari 2440 and 6535 — Abu Sa'id al-Khudri; al-Qurtubi's words are in Fath al-Bari",
+      refAr: "صحيح البخاري ٢٤٤٠ و٦٥٣٥ — عن أبي سعيد الخدري؛ وكلام القرطبي في فتح الباري",
+      strength: "Sahih — narrated by al-Bukhari",
+      strengthAr: "صحيح — رواه البخاري" }
   ],
   plain: {
-    lead: "This is the part that should change how you treat people <strong>this week</strong>, and it is the one most people have never heard.",
-    leadAr: "هذا الموضع هو الذي ينبغي أن يغيّر معاملتك للناس <strong>هذا الأسبوع</strong>، وهو أقلّ ما سمع الناس به.",
+    lead: "These are good people, people of Paradise. And still something small between two of them makes them wait.",
+    leadAr: "هؤلاء ناسٌ صالحون، من أهل الجنّة. ومع ذلك يؤخّرهم شيءٌ صغيرٌ بين اثنين منهم.",
     groups: [
-      { head: "What the Qantarah is",
-        headAr: "ما القنطرة",
-        points: [
-          { en: "A <strong>bridge between Paradise and the Fire</strong>, after the Sirat has already been crossed.",
-            ar: "<strong>قنطرةٌ بين الجنّة والنار</strong>، بعد مجاوزة الصراط." },
-          { en: "The believers are <strong>held there</strong> — not thrown back, but <strong>not let in yet either</strong>.",
-            ar: "<strong>يُحبَس عليها المؤمنون</strong> — لا يُردّون، و<strong>لا يُؤذن لهم بعدُ</strong>." },
-          { en: "There, <strong>the wrongs people did to each other are settled</strong> between them.",
-            ar: "وفيها <strong>يُقتصّ بعضهم من بعضٍ في المظالم</strong>." },
-          { en: "Only <strong>when they are cleaned and purified</strong> are they permitted to enter.",
-            ar: "ولا يُؤذن لهم <strong>حتى يُهذَّبوا ويُنقَّوا</strong>." }
-        ] },
+      { points: [
+          { en: "Whom would you not like to meet on that small bridge? Write to him today: <strong>“If I wronged you, please forgive me.”</strong>",
+            ar: "من الذي لا تحبّ أن تلقاه على ذلك الجسر الصغير؟ اكتب إليه اليوم: <strong>«إن كنت ظلمتك فسامحني»</strong>." },
+          { en: "And forgive the one who wronged you. Then there is nothing left for the two of you to stop for.",
+            ar: "وسامح من ظلمك. فلا يبقى بينكما شيءٌ تقفان من أجله." }
+        ] }
     ]
   }
 },
+
+/* ============================================================
+   PARADISE
+   ============================================================ */
 {
   id: "j-paradise-entry",
   phase: "end2",
   icon: "🚪",
-  title: "Eight gates — and the first meal",
-  titleAr: "ثمانية أبواب — وأوّل الطعام",
-  lead: "How many gates there are, who is called from which, and what is served first.",
-  leadAr: "كم بابًا، ومن يُدعى من أيّها، وما يُقدَّم أوّلًا.",
+  title: "Going in — how to have all eight gates open, and the first meal",
+  titleAr: "الدخول — كيف تُفتح لك الأبواب الثمانية كلّها، وأوّل طعام",
+  lead: "Can one person choose any gate he likes? And what do people eat first?",
+  leadAr: "هل يستطيع إنسانٌ أن يختار أيّ بابٍ يحبّ؟ وماذا يأكل الناس أوّلًا؟",
   body: [
-    { h: "Eight gates — and some are called from more than one",
-      hAr: "ثمانية أبواب — ومنهم من يُدعى من أكثر من باب",
-      en: "The Prophet ﷺ said: <em>“Whoever spends a pair of anything in the way of Allah will be called from the gates of Paradise: O servant of Allah, this is good. So whoever was of the people of prayer will be called from the gate of prayer; whoever was of the people of jihad, from the gate of jihad; whoever was of the people of fasting, from the gate of Ar-Rayyan; whoever was of the people of charity, from the gate of charity.”</em>\n\nAbu Bakr رضي الله عنه asked whether anyone would be called from all of them, and he ﷺ said yes — and that he hoped Abu Bakr would be one of them.\n\nAnd he ﷺ said: <em>“In Paradise there are eight gates, among them a gate called Ar-Rayyan, which none enters but those who fast.”</em>",
-      ar: "قال النبيُّ ﷺ: «من أنفق زوجين في سبيل الله نُودي من أبواب الجنّة: يا عبد الله، هذا خير. فمن كان من أهل الصلاة دُعي من باب الصلاة، ومن كان من أهل الجهاد دُعي من باب الجهاد، ومن كان من أهل الصيام دُعي من باب الريّان، ومن كان من أهل الصدقة دُعي من باب الصدقة».\n\nفسأل أبو بكر رضي الله عنه: هل يُدعى أحدٌ من تلك الأبواب كلّها؟ قال: «نعم، وأرجو أن تكون منهم».\n\nوقال ﷺ: «في الجنّة ثمانية أبواب، فيها بابٌ يُسمّى الريّان لا يدخله إلا الصائمون».",
-      ref: "Sahih al-Bukhari, Book of the Beginning of Creation, Hadith 3257, Book of Fasting, Hadith 1896–1897, and Book of the Virtues of the Companions, Hadith 3666; also narrated by Muslim",
-      strength: "Sahih — Agreed upon (al-Bukhari and Muslim)" },
-    { h: "The first thing eaten",
-      hAr: "أوّل ما يُؤكَل",
-      en: "In the long hadith of Abdullah ibn Salam, the Prophet ﷺ was asked what the first thing the people of Paradise eat is, and said: <em>“The extra lobe of the fish's liver (زيادة كبد الحوت).”</em>\n\nAnd of what it is eaten with: the Prophet ﷺ said that on the Day of Resurrection <em>“the earth will be one loaf of bread, which the Almighty will turn over in His hand as one of you turns over his loaf when travelling — a hospitality-gift for the people of Paradise.”</em>",
-      ar: "في حديث عبد الله بن سلام الطويل سُئل النبيُّ ﷺ عن أوّل ما يأكل أهل الجنّة فقال: «<strong>زيادة كبد الحوت</strong>».\n\nوقال ﷺ: «تكون الأرض يوم القيامة خُبزةً واحدة، يتكفّؤها الجبّار بيده كما يتكفّأ أحدكم خُبزته في السفر — نُزُلًا لأهل الجنّة».",
-      ref: "Sahih al-Bukhari, Book of the Stories of the Prophets, Hadith 3329 (the liver); Sahih al-Bukhari, Book of Softening the Hearts, Hadith 6520 (the earth as a loaf); both also in Sahih Muslim",
-      strength: "Sahih — Agreed upon (al-Bukhari and Muslim)" }
+    { h: "All eight gates",
+      hAr: "الأبواب الثمانية كلّها",
+      en: "The Prophet ﷺ said that whoever makes wudu well and then says: “I bear witness that there is no god but Allah, alone, without a partner, and I bear witness that Muhammad is His servant and messenger” — **the eight gates of Paradise are opened for him, and he goes in through whichever he likes.**\n\nIt takes a few seconds. And you make wudu again and again, every day.",
+      ar: "قال النبيّ ﷺ إنّ من توضّأ فأحسن الوضوء ثمّ قال: «أشهد أن لا إله إلّا الله وحده لا شريك له، وأشهد أنّ محمّدًا عبده ورسوله»، **فُتحت له أبواب الجنّة الثمانية، يدخل من أيّها شاء.**\n\nلا يأخذ هذا إلّا ثواني. وأنت تتوضّأ مرّةً بعد مرّة، كلّ يوم.",
+      ref: "Sahih Muslim 234 — Umar and Uqbah ibn Amir",
+      refAr: "صحيح مسلم ٢٣٤ — عن عمر وعقبة بن عامر",
+      strength: "Sahih — narrated by Muslim",
+      strengthAr: "صحيح — رواه مسلم" },
+    { h: "The first meal",
+      hAr: "أوّل طعام",
+      en: "A learned Jewish man asked the Prophet ﷺ: what is brought to them when they enter Paradise? He ﷺ said: **“The extra piece of the liver of the fish.”** (It is a small piece that hangs on the liver.) “And what do they eat after it?” He said: “The ox of Paradise, which used to graze at its edges, is slaughtered for them.” “And what do they drink with it?” He said: “From a spring there called **Salsabil**.”\n\nAnd there is bread. He ﷺ said that on that Day the earth will be one loaf of bread, which the Almighty turns over in His hand, as one of you turns over his bread on a journey. **It is the welcome meal for the people of Paradise.**",
+      ar: "سأل عالِمٌ يهوديٌّ النبيّ ﷺ: ماذا يُقدَّم لهم حين يدخلون الجنّة؟ فقال ﷺ: **«زيادة كبد النون»**. (والنون هو الحوت، وزيادة كبده قطعةٌ صغيرةٌ معلّقةٌ بها.) «فما غذاؤهم على إثرها؟» قال: «يُنحر لهم ثور الجنّة الذي كان يأكل من أطرافها». «فما شرابهم عليه؟» قال: «من عينٍ فيها تُسمّى **سلسبيلًا**».\n\nوهناك خبز. قال ﷺ إنّ الأرض تكون في ذلك اليوم رغيفًا واحدًا، يقلّبه الجبّار بيده، كما يقلّب أحدكم خبزه في السفر. **وهو طعام الضيافة لأهل الجنّة.**",
+      ref: "Sahih Muslim 315 — Thawban; Sahih al-Bukhari 3329 — Anas; Sahih al-Bukhari 6520 and Sahih Muslim 2792 — Abu Sa'id al-Khudri",
+      refAr: "صحيح مسلم ٣١٥ — عن ثوبان؛ وصحيح البخاري ٣٣٢٩ — عن أنس؛ وصحيح البخاري ٦٥٢٠ وصحيح مسلم ٢٧٩٢ — عن أبي سعيد الخدري",
+      strength: "Sahih",
+      strengthAr: "صحيح" }
   ],
   plain: {
-    lead: "Two details here that are often told wrongly — one of them a number.",
-    leadAr: "تفصيلان يُخطئ الناس في نقلهما، وأحدهما عدد.",
+    lead: "The gates are nearer than you think.",
+    leadAr: "الأبواب أقرب ممّا تظنّ.",
     groups: [
-      { head: "The number of gates",
-        headAr: "عدد الأبواب",
-        points: [
-          { en: "<strong>Paradise has EIGHT gates.</strong> Not seven. The hadith says eight explicitly.",
-            ar: "<strong>للجنّة ثمانية أبواب</strong>، لا سبعة؛ والحديث نصٌّ في الثمانية." },
-          { en: "It is <strong>Hell</strong> that has <strong>seven</strong> gates — <em>“It has seven gates”</em> (Surah Al-Hijr 15:44). The two numbers get swapped constantly.",
-            ar: "وإنّما <strong>لجهنّم سبعة أبواب</strong> — ﴿لَهَا سَبۡعَةُ أَبۡوَٰبٖ﴾ [الحجر: ٤٤]. وكثيرًا ما يقع الخلط بين العددين." },
-          { en: "The gates are named for <strong>the deeds</strong>: a gate of prayer, a gate of jihad, a gate of charity, and <strong>Ar-Rayyan</strong> — which <strong>only those who fasted</strong> enter.",
-            ar: "والأبواب مسمّاةٌ بـ<strong>الأعمال</strong>: باب الصلاة، وباب الجهاد، وباب الصدقة، و<strong>الريّان</strong> الذي <strong>لا يدخله إلا الصائمون</strong>." },
-          { en: "And some people are <strong>called from all of them</strong> — the Prophet ﷺ said he hoped Abu Bakr would be one of them.",
-            ar: "ومنهم من <strong>يُدعى من الأبواب كلّها</strong>؛ ورجا النبيُّ ﷺ أن يكون أبو بكر منهم." }
-        ] },
-      { head: "The first meal",
-        headAr: "أوّل الطعام",
-        points: [
-          { en: "The first food is <strong>زيادة كبد الحوت</strong> — the <strong>extra lobe of the fish's liver</strong>, the choicest part of it.",
-            ar: "أوّل الطعام <strong>زيادة كبد الحوت</strong>، وهي أطيب ما فيه." },
-          { en: "And the bread: the Prophet ﷺ said <strong>the earth itself becomes one loaf</strong> on that Day — a welcome-gift for the people of Paradise.",
-            ar: "وأمّا الخبز فقال ﷺ إنّ <strong>الأرض تكون خُبزةً واحدة</strong> يوم القيامة، نُزُلًا لأهل الجنّة." }
+      { points: [
+          { en: "Learn that one sentence by heart, and say it after your next wudu.",
+            ar: "احفظ تلك الجملة الواحدة، وقلها بعد وضوئك القادم." },
+          { en: "When a guest comes to you, you bring him the best that you have. <strong>And there, you are the guest.</strong>",
+            ar: "حين يأتيك ضيفٌ تقدّم له أحسن ما عندك. <strong>وهناك، أنت الضيف.</strong>" }
         ] }
     ]
   }
-}
-,
+},
 {
   id: "j-jannah-life",
   phase: "end2",
   icon: "🏡",
-  title: "Living there — the body you get, the food, the age you stay, and what fills the day",
-  titleAr: "الحياة هناك — البدن الذي تُعطاه، والطعام، والسنّ الذي تثبت عليه، وبِمَ يُقضى اليوم",
-  lead: "What ordinary life in Paradise is actually like, from the texts — not what people imagine.",
-  leadAr: "كيف تكون الحياة المعتادة في الجنّة كما جاءت في النصوص، لا كما يتخيّل الناس.",
+  title: "Life in Paradise — your body, your food, your family, your day",
+  titleAr: "الحياة في الجنّة — جسدك، وطعامك، وأهلك، ويومك",
+  lead: "What is a normal day like there? This is what the Quran and the Prophet ﷺ told us, and not what people make up.",
+  leadAr: "كيف يكون اليوم العاديّ هناك؟ هذا ما أخبرنا به القرآن والنبيّ ﷺ، لا ما يؤلّفه الناس.",
   body: [
-    { h: "The body you enter with",
-      hAr: "البدن الذي تدخل به",
-      en: "The Prophet ﷺ said: <em>“The first group to enter Paradise will be in the form of the moon on the night it is full. They will not spit in it, nor blow their noses, nor relieve themselves. Their vessels and combs will be of gold and silver, their censers of aloeswood, and their sweat will be musk.</em>\n\n<em>“Each of them will have two wives; the marrow of their shins will be seen through the flesh from beauty. There is no disagreement between them and no hatred. Their hearts are as one heart, glorifying Allah morning and evening.”</em>\n\nAnd: <em>“The people of Paradise will enter Paradise hairless, beardless, with their eyes anointed with kohl, aged thirty or thirty-three years.”</em>",
-      ar: "قال النبيُّ ﷺ: «أوّل زمرةٍ تدخل الجنّة على صورة القمر ليلة البدر، لا يبصقون فيها ولا يمتخطون ولا يتغوّطون، آنيتهم وأمشاطهم الذهب والفضّة، ومجامرهم الألوّة، ورشحهم المسك.\n\nولكلّ واحدٍ منهم زوجتان، يُرى مخّ سوقهما من وراء اللحم من الحسن، لا اختلاف بينهم ولا تباغض، قلوبهم قلبٌ واحد، يسبّحون الله بكرةً وعشيًّا».\n\nوقال ﷺ: «يدخل أهل الجنّة الجنّة جُردًا مُردًا مُكحّلين، أبناء ثلاثٍ وثلاثين».",
-      ref: "Sahih al-Bukhari, Book of the Beginning of Creation, Hadith 3245, and Sahih Muslim, Book of Paradise, Hadith 2834 (the first group); Jami at-Tirmidhi 2545 (aged thirty-three)",
-      strength: "The first is Sahih — agreed upon. The report about their age is in at-Tirmidhi and is authenticated by al-Albani; it is outside the two Sahihs" },
-    { h: "Eating, drinking, and no waste at all",
-      hAr: "الأكل والشراب، ولا فضلات",
-      en: "The Companions asked: <em>“Messenger of Allah, do we eat in Paradise?”</em> He said: <em>“Yes, by the One in whose hand is my soul — one of them will be given the strength of a hundred men in eating, drinking, desire and intercourse.”</em> A man asked: <em>“And what happens to what he eats?”</em> He said: <em>“He needs only to sweat and to breathe — and his stomach becomes flat.”</em>\n\nOf the fruit and meat: <em>“And We will provide them with fruit and meat from whatever they desire”</em> (52:22), and its fruit is <em>“neither limited nor forbidden”</em> (56:33) — never out of season and never withheld.",
-      ar: "قال الصحابة: يا رسول الله، أنأكل في الجنّة؟ قال: «نعم، والذي نفسي بيده، إنّ الرجل منهم ليُعطى قوّة مئة رجلٍ في الأكل والشرب والشهوة والجماع». فقال رجل: فما بال ما يأكل؟ قال: «حاجة أحدهم عَرَقٌ يفيض من جلده ونَفَس، فإذا بطنه قد ضَمُر».\n\nوفي الثمر واللحم: ﴿وَأَمۡدَدۡنَٰهُم بِفَٰكِهَةٖ وَلَحۡمٖ مِّمَّا يَشۡتَهُونَ﴾ [الطور: ٢٢]، وثمرها ﴿لَّا مَقۡطُوعَةٖ وَلَا مَمۡنُوعَةٖ﴾ [الواقعة: ٣٣]، فلا ينقطع بفصلٍ ولا يُمنع.",
-      ref: "Musnad Ahmad and the sunan collections (the strength of a hundred and the sweat); Surah At-Tur 52:22; Surah Al-Waqi'ah 56:33",
-      strength: "The hadith is authenticated by al-Albani and sits outside the two Sahihs. The two verses are Quran" },
-    { h: "What is under it, and what is said in it",
-      hAr: "ما تحتها، وما يُقال فيها",
-      en: "The gardens are described again and again as ones <em>“beneath which rivers flow”</em>. And of the four kinds: <em>“rivers of water unaltered, rivers of milk the taste of which never changes, rivers of wine delicious to the drinkers, and rivers of purified honey”</em> (47:15).\n\nAs for what is heard there: <em>“They will hear no ill speech therein, nor any sinful talk — only the saying: peace, peace”</em> (56:25–26). And: <em>“Their call therein will be: Glory to You, O Allah — and their greeting therein: peace. And the last of their call will be: praise be to Allah, Lord of the worlds”</em> (10:10).\n\nAnd the removal of what was between people: <em>“And We will remove whatever is in their breasts of resentment, brothers, on thrones facing one another”</em> (15:47).",
-      ar: "وُصفت الجنّات مرّةً بعد مرّةٍ بأنّها ﴿تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ﴾. وفي أصنافها: ﴿أَنۡهَٰرٞ مِّن مَّآءٍ غَيۡرِ ءَاسِنٖ وَأَنۡهَٰرٞ مِّن لَّبَنٖ لَّمۡ يَتَغَيَّرۡ طَعۡمُهُۥ وَأَنۡهَٰرٞ مِّنۡ خَمۡرٖ لَّذَّةٖ لِّلشَّٰرِبِينَ وَأَنۡهَٰرٞ مِّنۡ عَسَلٖ مُّصَفّٗىۖ﴾ [محمد: ١٥].\n\nوأمّا ما يُسمع فيها: ﴿لَا يَسۡمَعُونَ فِيهَا لَغۡوٗا وَلَا تَأۡثِيمًا • إِلَّا قِيلٗا سَلَٰمٗا سَلَٰمٗا﴾ [الواقعة: ٢٥–٢٦]، و﴿دَعۡوَىٰهُمۡ فِيهَا سُبۡحَٰنَكَ ٱللَّهُمَّ وَتَحِيَّتُهُمۡ فِيهَا سَلَٰمٞۚ وَءَاخِرُ دَعۡوَىٰهُمۡ أَنِ ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ﴾ [يونس: ١٠].\n\nوفي نزع ما كان بين الناس: ﴿وَنَزَعۡنَا مَا فِي صُدُورِهِم مِّنۡ غِلٍّ إِخۡوَٰنًا عَلَىٰ سُرُرٖ مُّتَقَٰبِلِينَ﴾ [الحجر: ٤٧].",
-      ref: "Surah Muhammad 47:15; Surah Al-Waqi'ah 56:25–26; Surah Yunus 10:10; Surah Al-Hijr 15:47",
-      strength: "Quran" }
+    { h: "Your body",
+      hAr: "جسدك",
+      en: "The Prophet ﷺ said that a voice will call to the people of Paradise: **“You will be healthy and never be ill. You will live and never die. You will be young and never grow old. You will be happy and never be sad.”**\n\nThe first group who go in look like the full moon. And another hadith says that everyone there is thirty or thirty-three years old.",
+      ar: "قال النبيّ ﷺ إنّ مناديًا ينادي أهل الجنّة: **«إنّ لكم أن تصحّوا فلا تسقموا أبدًا، وإنّ لكم أن تحيوا فلا تموتوا أبدًا، وإنّ لكم أن تشبّوا فلا تهرموا أبدًا، وإنّ لكم أن تنعموا فلا تبتئسوا أبدًا».** أي لا مرض، ولا موت، ولا شيخوخة، ولا حزن.\n\nوأوّل جماعةٍ تدخل تكون كالقمر ليلة البدر. وفي حديثٍ آخر أنّ كلّ واحدٍ هناك عمره ثلاثون أو ثلاثٌ وثلاثون سنة.",
+      ref: "Sahih Muslim 2837 — Abu Sa'id al-Khudri and Abu Hurairah; Sahih al-Bukhari 3245 and Sahih Muslim 2834 — Abu Hurairah; Jami' at-Tirmidhi 2545 — Mu'adh ibn Jabal",
+      refAr: "صحيح مسلم ٢٨٣٧ — عن أبي سعيد الخدري وأبي هريرة؛ وصحيح البخاري ٣٢٤٥ وصحيح مسلم ٢٨٣٤ — عن أبي هريرة؛ وجامع الترمذي ٢٥٤٥ — عن معاذ بن جبل",
+      strength: "Sahih. The hadith about the age is outside the two Sahihs — graded Hasan by al-Albani",
+      strengthAr: "صحيح. أمّا حديث العمر فخارج الصحيحين — حسّنه الألباني" },
+    { h: "Your food",
+      hAr: "طعامك",
+      en: "“We will give them more and more fruit and meat, whatever they like.” (52:22) The fruit there never runs out, and nobody keeps it from you (56:33). And the Quran speaks of four kinds of rivers: water that never goes bad, milk whose taste never changes, wine that is a joy to those who drink it, and pure honey (47:15). The wine of Paradise makes nobody drunk and gives nobody a headache (56:19).\n\n**This may surprise you:** nobody needs a toilet there. The Prophet ﷺ said that they eat and drink, but they do not go to the toilet and they do not blow their noses. The food leaves the body as a burp and as sweat that smells like musk.",
+      ar: "﴿وَأَمۡدَدۡنَٰهُم بِفَٰكِهَةٖ وَلَحۡمٖ مِّمَّا يَشۡتَهُونَ﴾ (الطور: ٢٢). والفاكهة هناك ﴿لَّا مَقۡطُوعَةٖ وَلَا مَمۡنُوعَةٖ﴾ (الواقعة: ٣٣)، أي لا تنتهي، ولا يمنعها أحدٌ عنك. وذكر القرآن أربعة أنواعٍ من الأنهار: ﴿أَنۡهَٰرٞ مِّن مَّآءٍ غَيۡرِ ءَاسِنٖ وَأَنۡهَٰرٞ مِّن لَّبَنٖ لَّمۡ يَتَغَيَّرۡ طَعۡمُهُۥ وَأَنۡهَٰرٞ مِّنۡ خَمۡرٖ لَّذَّةٖ لِّلشَّٰرِبِينَ وَأَنۡهَٰرٞ مِّنۡ عَسَلٖ مُّصَفّٗىۖ﴾ (محمّد: ١٥). فهي ماءٌ لا يفسد، ولبنٌ لا يتغيّر طعمه، وخمرٌ لذيذةٌ لمن يشربها، وعسلٌ صافٍ. وخمر الجنّة لا تُسكر أحدًا، ولا تسبّب صداعًا (٥٦:١٩).\n\n**وهذا قد يفاجئك:** لا يحتاج أحدٌ هناك إلى الحمّام. قال النبيّ ﷺ إنّهم يأكلون ويشربون، ولا يدخلون الخلاء ولا يمتخطون. ويخرج الطعام من الجسد تجشّؤًا، وعرقًا رائحته كالمسك.",
+      ref: "Surah At-Tur (52:22); Surah Al-Waqi'ah (56:19, 56:33); Surah Muhammad (47:15); Sahih Muslim 2835 — Jabir",
+      refAr: "سورة الطور (٥٢:٢٢)؛ سورة الواقعة (٥٦:١٩، ٥٦:٣٣)؛ سورة محمّد (٤٧:١٥)؛ وصحيح مسلم ٢٨٣٥ — عن جابر",
+      strength: "Quran; and Sahih, narrated by Muslim",
+      strengthAr: "قرآن؛ وصحيحٌ رواه مسلم" },
+    { h: "Your family",
+      hAr: "أهلك",
+      en: "Will you see them again? “Gardens where they will live forever. They will go in, together with those of their parents, their wives and husbands, and their children who were good.” (13:23)\n\nAnd what if your child believed, but did less than you? Then Allah brings him up to you, and takes nothing away from you. This is how Ibn Abbas رضي الله عنهما explained 52:21.\n\nAnd nobody there is angry with anybody. Allah takes every old grudge out of their hearts, and they sit facing each other like brothers (15:47).",
+      ar: "هل ستراهم من جديد؟ ﴿جَنَّٰتُ عَدۡنٖ يَدۡخُلُونَهَا وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۖ﴾ (الرعد: ٢٣). أي يدخلونها ومعهم الصالحون من آبائهم وأزواجهم وأولادهم.\n\nوماذا لو آمن ولدك، وكان عمله أقلّ من عملك؟ يرفعه الله إليك، ولا ينقصك شيئًا. هكذا شرح ابن عبّاس رضي الله عنهما الآية ٥٢:٢١.\n\nولا يغضب أحدٌ هناك من أحد. ينزع الله من قلوبهم كلّ حقدٍ قديم، ويجلسون كالإخوة، وجوه بعضهم إلى بعض: ﴿وَنَزَعۡنَا مَا فِي صُدُورِهِم مِّنۡ غِلٍّ إِخۡوَٰنًا عَلَىٰ سُرُرٖ مُّتَقَٰبِلِينَ﴾ (الحجر: ٤٧).",
+      ref: "Surah Ar-Ra'd (13:23); Surah At-Tur (52:21) and Tafsir Ibn Kathir on it; Surah Al-Hijr (15:47)",
+      refAr: "سورة الرعد (١٣:٢٣)؛ سورة الطور (٥٢:٢١) وتفسير ابن كثيرٍ لها؛ سورة الحجر (١٥:٤٧)",
+      strength: "Quran; and how Ibn Abbas explained it",
+      strengthAr: "قرآن؛ وشرح ابن عبّاسٍ له" },
+    { h: "What you hear, and what you say",
+      hAr: "ماذا تسمع، وماذا تقول",
+      en: "“They will hear no empty talk there and nothing sinful, only the words: peace, peace.” (56:25–26) They say “Glory be to You, O Allah”, they greet each other with “peace”, and the end of what they say is “All praise belongs to Allah, the Lord of the worlds” (10:10). It does not make them tired. The Prophet ﷺ said that praising Allah comes to them **the way breathing comes to you.**\n\nAnd all this is only the part that we can understand. Allah said: “I have prepared for My good servants what no eye has seen, what no ear has heard, and what no heart has ever thought of.”",
+      ar: "﴿لَا يَسۡمَعُونَ فِيهَا لَغۡوٗا وَلَا تَأۡثِيمًا • إِلَّا قِيلٗا سَلَٰمٗا سَلَٰمٗا﴾ (الواقعة: ٢٥–٢٦). أي لا كلامًا فارغًا ولا إثمًا، بل السلام فقط. ﴿دَعۡوَىٰهُمۡ فِيهَا سُبۡحَٰنَكَ ٱللَّهُمَّ وَتَحِيَّتُهُمۡ فِيهَا سَلَٰمٞۚ وَءَاخِرُ دَعۡوَىٰهُمۡ أَنِ ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ﴾ (يونس: ١٠). ولا يتعبهم ذلك. قال النبيّ ﷺ إنّ التسبيح يأتيهم **كما يأتيك النَّفَس.**\n\nوهذا كلّه هو الجزء الذي نستطيع أن نفهمه فقط. قال الله: «أعددتُ لعبادي الصالحين ما لا عينٌ رأت، ولا أذنٌ سمعت، ولا خطر على قلب بشر».",
+      ref: "Surah Al-Waqi'ah (56:25–26); Surah Yunus (10:10); Sahih Muslim 2835 — Jabir; Sahih al-Bukhari 3244 and Sahih Muslim 2824 — Abu Hurairah",
+      refAr: "سورة الواقعة (٥٦:٢٥–٢٦)؛ سورة يونس (١٠:١٠)؛ وصحيح مسلم ٢٨٣٥ — عن جابر؛ وصحيح البخاري ٣٢٤٤ وصحيح مسلم ٢٨٢٤ — عن أبي هريرة",
+      strength: "Quran; and Sahih",
+      strengthAr: "قرآن؛ وصحيح" }
   ],
   plain: {
-    lead: "This is the part that was missing, and it is the part worth wanting. Below is <strong>ordinary life</strong> there — the body, the food, the age, the company, and what actually fills a day.",
-    leadAr: "هذا هو الموضع الذي كان ناقصًا، وهو الذي يُشتاق إليه حقًّا. وفيما يلي <strong>الحياة المعتادة</strong> هناك: البدن، والطعام، والسنّ، والصحبة، وبِمَ يُقضى اليوم.",
+    lead: "Everything that makes you tired here is not there: illness, old age, bills, quarrels, goodbyes.",
+    leadAr: "كلّ ما يتعبك هنا غير موجودٍ هناك: المرض، والكبر، والفواتير، والخصام، والوداع.",
     groups: [
-      { head: "The body you live in there",
-        headAr: "البدن الذي تعيش به",
-        note: "The strange detail worth naming: there is NO WASTE in Paradise at all. No spitting, no blowing the nose, no toilet. You still eat and drink — with the strength of a hundred men — but what you eat leaves the body as a light sweat that smells of musk, and a breath. Nothing about the body there is unpleasant to be near.",
-        noteAr: "والتفصيل اللافت الذي يحسن التصريح به: <strong>لا فضلات في الجنّة أبدًا</strong>؛ لا بُصاق ولا مُخاط (أي ما يخرج من الأنف) ولا <strong>خلاء</strong> (أي لا حاجةَ إلى دخول الحمّام). ومع ذلك تأكل وتشرب — بقوّة مئة رجل — ولكن ما تأكله يخرج <strong>عَرَقًا لطيفًا ريحه المسك ونَفَسًا</strong>. فليس في البدن هناك ما يُستكره منه شيء.",
-        points: [
-          { en: "The first group enters <strong>looking like the full moon</strong>.",
-            ar: "تدخل أوّل زمرةٍ <strong>على صورة القمر ليلة البدر</strong>." },
-          { en: "<strong>Nobody ages.</strong> The report says they are all about <strong>thirty-three</strong> — and they stay that way.",
-            ar: "و<strong>لا يهرم أحد</strong>؛ جاء أنّهم <strong>أبناء ثلاثٍ وثلاثين</strong>، ويبقون كذلك." },
-          { en: "<strong>No illness, no tiredness, no dying.</strong> Nothing wears out.",
-            ar: "و<strong>لا مرض ولا تعب ولا موت</strong>، ولا يبلى شيء." },
-          { en: "Their <strong>sweat is musk</strong>, and their combs and vessels are gold and silver.",
-            ar: "و<strong>رشحهم المسك</strong>، وأمشاطهم وآنيتهم الذهب والفضّة." }
-        ] },
-      { head: "What you eat and drink",
-        headAr: "ما تأكل وتشرب",
-        points: [
-          { en: "The Companions asked this exact question — <em>do we eat in Paradise?</em> — and the answer was <strong>yes</strong>.",
-            ar: "سأل الصحابة هذا السؤال بعينه — <em>أنأكل في الجنّة؟</em> — فكان الجواب: <strong>نعم</strong>." },
-          { en: "<strong>Fruit and meat, whatever you want</strong> — and the fruit is <em>never cut off and never withheld</em>: no season, no shortage, nothing out of reach.",
-            ar: "<strong>فاكهةٌ ولحمٌ ممّا تشتهي</strong>، وثمرها <em>﴿لَّا مَقۡطُوعَةٖ وَلَا مَمۡنُوعَةٖ﴾</em>: لا فصلَ لها ولا انقطاع ولا مانع." },
-          { en: "<strong>Four kinds of rivers</strong>, named in the Quran: <strong>water</strong> that never goes stale, <strong>milk</strong> whose taste never turns, <strong>wine</strong> that is a pleasure to those who drink it — and there is no drunkenness or headache in it — and <strong>purified honey</strong>.",
-            ar: "و<strong>أنهارٌ أربعة</strong> سمّاها القرآن: <strong>ماءٌ</strong> غير آسن، و<strong>لبنٌ</strong> لم يتغيّر طعمه، و<strong>خمرٌ</strong> لذّةٌ للشاربين لا سُكر فيها ولا صُداع، و<strong>عسلٌ</strong> مُصفّى." }
-        ] },
-      { head: "Who you are with, and what a day is like",
-        headAr: "مع من تكون، وكيف يكون اليوم",
-        points: [
-          { en: "<strong>Nobody there dislikes anybody.</strong> Allah says He <em>removes whatever was in their breasts of resentment</em> — so old grudges are not merely forgiven, they are <strong>taken out of you</strong>.",
-            ar: "<strong>لا يبغض أحدٌ أحدًا هناك</strong>؛ قال الله إنّه <em>ينزع ﴿مَا فِي صُدُورِهِم مِّنۡ غِلٍّ﴾</em> — فليست الأحقاد تُغفر فقط، بل <strong>تُنزع منك</strong>." },
-          { en: "They sit <strong>facing one another</strong> — the Quran's own picture of it is brothers on couches, looking at each other.",
-            ar: "ويجلسون <strong>متقابلين</strong>؛ وصورة القرآن لذلك: ﴿إِخۡوَٰنًا عَلَىٰ سُرُرٖ مُّتَقَٰبِلِينَ﴾." },
-          { en: "<strong>You hear nothing ugly.</strong> No pointless talk, no insult, no lie — the Quran says the only thing said is <em>peace, peace</em>.",
-            ar: "و<strong>لا تسمع قبيحًا</strong>: لا لغو ولا تأثيم ولا كذب؛ قال القرآن إنّ الذي يُقال فيها: <em>سلامًا سلامًا</em>." },
-          { en: "And what they say themselves: they begin with <em>Glory to You, O Allah</em>, they greet one another with <em>peace</em>, and <strong>the last of it is: praise be to Allah, Lord of the worlds</strong>.",
-            ar: "وأمّا كلامهم فيبدأ بـ<em>سبحانك اللهمّ</em>، وتحيّتهم بينهم <em>سلام</em>، و<strong>آخر دعواهم: الحمد لله ربّ العالمين</strong>." }
+      { points: [
+          { en: "Have you lost someone who believed? <strong>You can meet again.</strong> Pray for them, give charity for them, and live so that you go to the same place.",
+            ar: "هل فقدت شخصًا كان مؤمنًا؟ <strong>تستطيعان أن تلتقيا من جديد.</strong> ادعُ له، وتصدّق عنه، وعِش بحيث تذهب إلى المكان نفسه." },
+          { en: "Did you give up something haram? You lost nothing. What is there is better, and it does not end.",
+            ar: "هل تركت شيئًا حرامًا؟ لم تخسر شيئًا. فما هناك أحسن، ولا ينتهي." },
+          { en: "Teach your children to pray and to believe. It is the best way to be together forever.",
+            ar: "علّم أولادك الصلاة والإيمان. فهذه أحسن طريقةٍ لتكونوا معًا إلى الأبد." }
         ] }
     ]
   }
@@ -641,35 +545,29 @@ const JOURNEY = [
   id: "j-jannah-greatest",
   phase: "end2",
   icon: "✨",
-  title: "The thing they themselves say is better than everything else in it",
-  titleAr: "ما يقولون هم إنّه أحبّ إليهم ممّا سواه",
-  lead: "After all of it has been given, they are offered one more thing.",
-  leadAr: "بعد أن أُعطوا ذلك كلّه، يُعرض عليهم شيءٌ آخر.",
+  title: "The best thing of all in Paradise",
+  titleAr: "أحسن شيءٍ في الجنّة كلّها",
+  lead: "They already have everything. And then they are asked one more question.",
+  leadAr: "عندهم كلّ شيء. ثمّ يُسألون سؤالًا آخر.",
   body: [
-    { h: "The offer, and the answer",
-      hAr: "العرض والجواب",
-      en: "The Prophet ﷺ said: <em>“When the people of Paradise have entered Paradise, Allah تبارك وتعالى will say: do you want anything more, that I may increase it for you?</em>\n\n<em>“They will say: have You not brightened our faces? Have You not admitted us into Paradise and saved us from the Fire?</em>\n\n<em>“So He will lift the veil — and they will not have been given anything more beloved to them than looking at their Lord عز وجل.”</em>\n\nAnd of the same: <em>“Faces that Day will be radiant, looking at their Lord”</em> (75:22–23). And He says: <em>“For those who did good is the best, and more”</em> (10:26) — which the Prophet ﷺ explained as the looking at His face.",
-      ar: "قال النبيُّ ﷺ: «إذا دخل أهل الجنّة الجنّة، يقول الله تبارك وتعالى: تريدون شيئًا أزيدكم؟\n\nفيقولون: ألم تُبيّض وجوهنا؟ ألم تُدخلنا الجنّة وتُنجّنا من النار؟\n\nفيكشف الحجاب، فما أُعطوا شيئًا أحبّ إليهم من النظر إلى ربّهم عزّ وجلّ».\n\nوفي معناه: ﴿وُجُوهٞ يَوۡمَئِذٖ نَّاضِرَةٌ • إِلَىٰ رَبِّهَا نَاظِرَةٞ﴾ [القيامة: ٢٢–٢٣]، وقوله: ﴿لِّلَّذِينَ أَحۡسَنُواْ ٱلۡحُسۡنَىٰ وَزِيَادَةٞۖ﴾ [يونس: ٢٦]، وفسّرها النبيُّ ﷺ بالنظر إلى وجهه سبحانه.",
-      ref: "Sahih Muslim, Book of Faith, Hadith 181 — from Suhayb ar-Rumi; Surah Al-Qiyamah 75:22–23; Surah Yunus 10:26",
-      strength: "Sahih — Narrated by Muslim; the verses are Quran" }
+    { h: "“Do you want anything more?”",
+      hAr: "«تريدون شيئًا أزيدكم؟»",
+      en: "The Prophet ﷺ said: when the people of Paradise have gone into Paradise, Allah will say: “Do you want anything more from Me?” They will say: “Did You not make our faces bright? Did You not let us into Paradise, and save us from the Fire?” They cannot think of anything else to ask for.\n\nThen the veil is taken away, and they look at their Lord. **Nothing that they were given is dearer to them than this.**\n\nThe Quran tells us about it too: “Faces, on that Day, will be bright, looking at their Lord.” (75:22–23) And: “For those who did good there is the best, and more.” (10:26) “The best” is Paradise. And the Prophet ﷺ read this verse right after the hadith: so “more” is to look at Allah.",
+      ar: "قال النبيّ ﷺ: إذا دخل أهل الجنّة الجنّة يقول الله تبارك وتعالى: «تريدون شيئًا أزيدكم؟» فيقولون: «ألم تبيّض وجوهنا؟ ألم تدخلنا الجنّة وتنجّنا من النار؟» فلا يجدون شيئًا آخر يطلبونه.\n\nثمّ يُكشف الحجاب، فينظرون إلى ربّهم. **وما أُعطوا شيئًا أحبّ إليهم من هذا.**\n\nوأخبرنا القرآن بذلك أيضًا: ﴿وُجُوهٞ يَوۡمَئِذٖ نَّاضِرَةٌ • إِلَىٰ رَبِّهَا نَاظِرَةٞ﴾ (القيامة: ٢٢–٢٣). وقال: ﴿۞ لِّلَّذِينَ أَحۡسَنُواْ ٱلۡحُسۡنَىٰ وَزِيَادَةٞۖ﴾ (يونس: ٢٦). فالحسنى هي الجنّة. وقرأ النبيّ ﷺ هذه الآية بعد الحديث مباشرة: فالزيادة هي النظر إلى الله.",
+      ref: "Sahih Muslim 181 — Suhayb; Surah Al-Qiyamah (75:22–23); Surah Yunus (10:26)",
+      refAr: "صحيح مسلم ١٨١ — عن صهيب؛ سورة القيامة (٧٥:٢٢–٢٣)؛ سورة يونس (١٠:٢٦)",
+      strength: "Sahih, narrated by Muslim; and Quran",
+      strengthAr: "صحيح، رواه مسلم؛ وقرآن" }
   ],
   plain: {
-    lead: "Read the order of this carefully, because it is the whole point of the page.",
-    leadAr: "انظر ترتيب هذا المشهد، فإنّ فيه مقصود الصفحة كلّها.",
+    lead: "Paradise is wonderful. And the best thing in it is to see the One who made it.",
+    leadAr: "الجنّة رائعة. وأحسن ما فيها أن ترى الذي خلقها.",
     groups: [
       { points: [
-          { en: "They are <strong>already inside</strong>. Everything on the previous card has already been given to them.",
-            ar: "هم <strong>قد دخلوا</strong>، وأُعطوا كلّ ما في البطاقة السابقة." },
-          { en: "Then they are asked: <strong>do you want anything more?</strong>",
-            ar: "ثمّ يُقال لهم: <strong>تريدون شيئًا أزيدكم؟</strong>" },
-          { en: "And their answer is that they <strong>cannot think of anything left to ask for</strong> — You brightened our faces, You let us in, You saved us from the Fire. What else is there?",
-            ar: "فيكون جوابهم أنّهم <strong>لا يجدون ما يسألونه بعدُ</strong>: بيّضتَ وجوهنا، وأدخلتنا الجنّة، ونجّيتنا من النار، فماذا بقي؟" },
-          { en: "<strong>Then the veil is lifted, and they look at their Lord.</strong>",
-            ar: "<strong>فيُكشف الحجاب، فينظرون إلى ربّهم</strong>." },
-          { en: "And the hadith's verdict on it: <strong>they were never given anything they loved more than that</strong> — more than the gardens, the rivers, the company, all of it.",
-            ar: "وحكم الحديث على ذلك: <strong>ما أُعطوا شيئًا قطُّ أحبّ إليهم منه</strong> — أحبّ من الجنّات والأنهار والصحبة وذلك كلّه." },
-          { en: "Which tells you what the whole journey was actually for. <strong>Paradise was never the point. It was where the point could finally be reached.</strong>",
-            ar: "وفي هذا بيان ما كانت الرحلة كلّها لأجله: <strong>فما كانت الجنّة هي المقصود، وإنّما هي الموضع الذي يُدرَك فيه المقصود</strong>." }
+          { en: "One night the moon was full, and the Prophet ﷺ said: “You will see your Lord as you see this moon.” And then he told them what to do: <strong>“So if you can, do not miss the prayer before sunrise and the prayer before sunset.”</strong> These are Fajr and Asr (al-Bukhari 554).",
+            ar: "في ليلةٍ كان القمر فيها بدرًا قال النبيّ ﷺ: «إنّكم سترون ربّكم كما ترون هذا القمر». ثمّ أخبرهم ماذا يفعلون: <strong>«فإن استطعتم أن لا تُغلبوا على صلاةٍ قبل طلوع الشمس وقبل غروبها فافعلوا»</strong>. وهما الفجر والعصر (البخاري ٥٥٤)." },
+          { en: "So begin with Fajr tomorrow. Put your phone away early tonight, and set the alarm.",
+            ar: "فابدأ بفجر الغد. ضع هاتفك بعيدًا مبكّرًا الليلة، واضبط المنبّه." }
         ] }
     ]
   }

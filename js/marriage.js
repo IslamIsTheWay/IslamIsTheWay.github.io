@@ -91,6 +91,8 @@ const MARRIAGE = {
           extraProofAr: "إِذَا جَاءَكُمْ مَنْ تَرْضَوْنَ دِينَهُ وَخُلُقَهُ فَأَنْكِحُوهُ، إِلَّا تَفْعَلُوا تَكُنْ فِتْنَةٌ فِي الْأَرْضِ وَفَسَادٌ",
           extraRef: "Jami' at-Tirmidhi, Book of Marriage, Hadith 1085",
           extraRefAr: "جامع الترمذي، كتاب النكاح، حديث ١٠٨٥",
+          extraStrength: "Outside the two Sahihs — graded Hasan by at-Tirmidhi and al-Albani",
+          extraStrengthAr: "خارج الصحيحين — حسّنه الترمذي والألباني",
           note: "A note on that second hadith, because it is nearly always quoted from the wrong place. The familiar wording is at-Tirmidhi 1084 — and at-Tirmidhi himself records that its narrator was contradicted, that al-Layth's mursal version is the more likely one, and that al-Bukhari did not consider that wording preserved. The wording quoted here is 1085, from Abu Hatim al-Muzani, which at-Tirmidhi graded Strong but singly narrated (gharib).",
           noteAr: "تنبيهٌ في الحديث الثاني، فإنه يكاد لا يُنقل إلا من الموضع الخطأ: فاللفظُ المشهور هو عند الترمذي (١٠٨٤)، وقد ذكر الترمذيُّ نفسُه أنّ راويه خُولف، وأنّ رواية الليث المرسلة أشبه، وأنّ البخاريّ لم يعدّ ذلك اللفظ محفوظًا. واللفظُ المذكور هنا هو (١٠٨٥) من حديث أبي حاتم المزنيّ، وقال فيه الترمذي: حسنٌ غريب.",
           keys: ["how to choose a wife", "how to choose a husband", "marriage criteria", "what to look for in a spouse", "should i marry him", "proposal", "khitbah", "family said no", "he is poor",

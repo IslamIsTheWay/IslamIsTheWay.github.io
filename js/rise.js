@@ -3,12 +3,11 @@
    ------------------------------------------------------------
    Will this ummah rise again after the state it is in?
 
-   This exists because the owner asked for it in almost these
-   words: people have lost hope after everything that has
-   happened, and they half-remember a hadith about the ummah
-   coming back — and about rising, then falling again, and then
-   the end. He is remembering real narrations, and the answer is
-   yes, but the evidence has to be sorted carefully.
+   Many people have lost hope after everything that has happened,
+   and they half-remember a hadith about the ummah coming back,
+   and about rising, then falling again, and then the end. The
+   narrations are real, and the answer is yes, but the evidence
+   has to be sorted carefully.
 
    WHY THIS SUBJECT NEEDS MORE DISCIPLINE THAN ANY OTHER ON THE
    SITE. Nothing attracts fabricated material like prophecy about

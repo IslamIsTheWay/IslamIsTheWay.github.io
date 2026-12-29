@@ -6,131 +6,98 @@
    judgement.html (searchPage below), and keeps a one-line pointer
    at #grave.
 
-   ONE FILE, TWO PAGES — AND THAT IS THE POINT. He asked for it
-   on the Judgement page and on the Guidance page. His standing
-   rule is not to write the same words twice, and the way to obey
-   both is a shared dataset rendered in two places, not two
-   copies that drift apart the first time one is corrected.
-   (15 Dec 2026: he then asked that nothing be told in two
-   places at all, so Guidance now points here instead of
-   printing it a second time.)
+   ONE FILE, ONE PLACE. The same words are never written twice on
+   this site. So the section is printed on the Judgement page, and
+   the Guidance page points to it.
 
-   WHAT HE ASKED FOR, and the shape follows it exactly:
+   THE SHAPE. First what the place is, for everyone. Then the
+   believer's grave: it widens, and a door opens on his place in
+   Paradise. Then the warning for the one who did not believe and
+   did not pray: the three questions he cannot answer, the grave
+   that becomes narrow, the door to the Fire. And at the end what
+   can be done today.
 
-     "two different sections... what will happen to you when you
-      are put in your grave. If you were a believer, what will
-      happen to your grave? It will widen up... it will open a
-      door to see your place in heaven.
+   NOTHING IN IT IS INVENTED. Every image on these cards - the
+   door opened to the Fire, the heat and the scorching wind, the
+   grave closing until the ribs interlace, the iron hammer, the
+   scream heard by everything but men and jinn - is quoted from
+   Abu Dawud 4753 and al-Bukhari 1338 and 1374. A page that warns
+   must be more careful with its sources than one that comforts.
 
-      Concentrate more in explaining and implanting fear inside
-      those who didn't work and did not believe and did not pray.
-      There are three questions... you will answer with I don't
-      know. A bad looking creature with a bad smell, a door to
-      hell that shows you where you're going to be. Explain if
-      you'll be tortured, and how — the grave will get tight,
-      your chest bones might get crushed.
+   That a man's deeds come to him in the grave in human form is in
+   the LONGER narration of al-Bara' (Musnad Ahmad 18534), and the
+   cards that mention it say so.
 
-      This is a beginner level, and the end level is in hell.
-      ...mention the verses that explain what will happen and
-      what will disbelievers say at that time."
-
-   SO THE DISBELIEVER'S GROUP IS THE LONGEST ON PURPOSE. Four
-   cards to the believer's three, and the language in it is
-   deliberately plain and physical, because that is what he asked
-   for and because the texts themselves are plain and physical.
-
-   NOTHING IN IT IS INVENTED. Every image on these cards —
-   the door opened to the Fire, the heat and the scorching wind,
-   the grave closing until the ribs interlace, the blind and mute
-   one with the iron mallet, the scream heard by everything but
-   men and jinn, becoming dust and having the soul returned — is
-   quoted from Abu Dawud 4753 and al-Bukhari 1338 and 1374. A
-   page written to frighten must be more careful with its sources
-   than one written to comfort, not less.
-
-   THE ONE THING DELIBERATELY NOT QUOTED. The detail he named —
-   that a man's deeds come to him in the grave in human form,
-   beautiful or hideous — is in the LONGER narration of al-Bara'
-   in Musnad Ahmad. This site does not hold a copy of Ahmad that
-   could be searched by wording, and the rule here is that
-   nothing is quoted from memory. So gr-widen and gr-door say it
-   is reported in the longer narration, name where, and quote no
-   Arabic for it. Everything else on the cards is verified.
-
-   THE `simple` FIELD IS NEW AND IT IS HIS REQUEST TOO:
-     "add a simple box... because some as you have are somehow
-      complicated and not easy to understand."
-   So every card opens with two or three very short sentences in
-   the plainest words available, before anything else. Rendered
-   by plCard as .pl-simple.
+   THE `simple` FIELD: every card opens with two or three very
+   short sentences in the plainest words, before anything else.
+   Rendered by plCard as .pl-simple.
 
    Proofs: al-Bukhari 1338, 1361, 1374, 1377, 1378, 1379; Abu
-   Dawud 4753; at-Tirmidhi 1071, 1376, 2460 with their statuses
-   stated. Verses from this site's own js/quran-text.js.
+   Dawud 4753; at-Tirmidhi 1071, 1376 with their statuses stated. Verses from this site's own js/quran-text.js.
    ============================================================ */
 
 const GRAVE = {
-  title: "The grave — the first stop, and it starts the moment they walk away",
-  titleAr: "القبر — أوّلُ منزل، ويبدأ ساعةَ ينصرفون عنك",
+  title: "The grave — the first stop after death",
+  titleAr: "القبر — أوّل مكانٍ بعد الموت",
   searchPage: "judgement.html",
-  intro: "Between dying and the Day of Judgement there is a place the Quran gives a name: al-barzakh, the barrier. It is not sleep and it is not storage. Two things happen there — a questioning, and then either an ease or a punishment — and both begin before the mourners have reached their cars. This section sets out both, from the texts, without softening either one.",
-  introAr: "بين الموت ويوم القيامة موضعٌ سمّاه القرآنُ باسمه: البرزخ. وليس نومًا ولا مستودعًا. يقع فيه أمران: سؤال، ثم نعيمٌ أو عذاب. وكلاهما يبدأ قبل أن يبلغ المشيّعون سيّاراتِهم. وهذا القسم يبسط الأمرين من النصوص، لا يُهوّن واحدًا منهما.",
+  intro: "Between death and the Day of Judgement there is a time and a place. The Quran calls it al-barzakh, which means the barrier.\n\nTwo things happen there. First, questions. Then comfort, or punishment. It begins when the people who buried you walk away.\n\nYou will read the good news first, then the warning, and at the end: what you can do today.",
+  introAr: "بين الموت ويوم القيامة وقتٌ ومكان، سمّاه القرآن البرزخ، ومعناه الحاجز.\n\nويحدث فيه شيئان: أسئلة، ثمّ راحةٌ أو عذاب. ويبدأ ذلك حين يمشي الذين دفنوك.\n\nستقرأ الخبر السعيد أوّلًا، ثمّ التحذير، وفي الآخر: ماذا تستطيع أن تفعل اليوم.",
 
   groups: [
     {
       id: "gg-what", icon: "🚪",
-      title: "First — what this place is",
-      titleAr: "أوّلًا — ما هذا الموضع؟",
-      lead: "Two cards, and they apply to everybody. What follows them divides in two.",
-      leadAr: "بطاقتان تعمّان كلَّ أحد، ثم ينقسم ما بعدهما قسمين.",
+      title: "First: what is this place?",
+      titleAr: "أوّلًا: ما هذا المكان؟",
+      lead: "These two cards are for everyone. After them, the road splits in two.",
+      leadAr: "هاتان البطاقتان لكلّ الناس. وبعدهما ينقسم الطريق إلى طريقين.",
       items: [
         {
           id: "gr-what", icon: "⏸️",
-          title: "Al-Barzakh — the Quran names it, and it has already begun",
-          titleAr: "البرزخ — سمّاه القرآنُ باسمه، وقد بدأ",
-          simple: "When you die you do not sleep until the Day. You go somewhere in between. The Quran calls it the barzakh — a barrier. And there is no coming back from it.",
-          simpleAr: "إذا متَّ لا تنام إلى يوم القيامة، بل تنتقل إلى موضعٍ بين الاثنين. سمّاه القرآنُ البرزخ، أي الحاجز. ولا رجوع منه.",
-          plain: "The verse is one of the most frightening in the Quran, and most people have read it without noticing what it is describing.\n\nA man is dying. He sees what is in front of him. And he asks for one thing — send me back, so I can do something good with what I left behind. The answer is a single word: NO.\n\nThen: \"it is only a word he is saying\" — meaning he does not mean it as a real intention, he means it as panic. And behind them is a BARZAKH, a barrier, until the Day they are raised.",
-          plainAr: "الآيةُ من أشدّ ما في القرآن، ويقرؤها أكثرُ الناس ولا ينتبهون إلى ما تصف.\n\nرجلٌ يموت، فيرى ما بين يديه، فيسأل شيئًا واحدًا: أن يُردّ ليعمل صالحًا فيما ترك. فيكون الجوابُ كلمةً واحدة: ﴿كـَلَّآ﴾.\n\nثم: ﴿إِنَّهَا كَلِمَةٌ هُوَ قَآئِلُهَاۖ﴾ — أي ليست عزمًا صادقًا، وإنما هي فزع. ﴿وَمِن وَرَآئِهِم بَرۡزَخٌ إِلَىٰ يَوۡمِ يُبۡعَثُونَ﴾.",
-          example: "So the request everybody assumes they will get to make has already been made, and answered, and the answer is recorded so that we would read it BEFORE we are in the position to make it.\n\nAnd note who is speaking. Not a criminal. Not somebody who denied Allah out loud. Just a man who reached the end and realised he had left things undone.",
-          exampleAr: "فالطلبُ الذي يظنّ كلُّ أحدٍ أنه سيتاح له قد طُلب، وأُجيب عنه، وسُجّل الجوابُ لنقرأه قبل أن نبلغ الموضع الذي يُطلب فيه.\n\nوانظر إلى القائل: ليس مجرمًا، ولا جاحدًا صرّح بجحوده، وإنما رجلٌ بلغ النهاية فتبيّن له أنه ترك أمورًا لم يعملها.",
+          title: "Al-barzakh — the time between death and the Day",
+          titleAr: "البرزخ — الوقت بين الموت ويوم القيامة",
+          simple: "When you die, you do not come back here. You wait in a place between this life and the next. The Quran calls it al-barzakh.",
+          simpleAr: "إذا متَّ فلن ترجع إلى هنا. تنتظر في مكانٍ بين هذه الدنيا والآخرة. سمّاه القرآن البرزخ.",
+          plain: "The Quran shows us a person at the moment of death. He sees what is coming, and he asks for one thing: to go back, so that he can do the good he did not do.\n\nThe answer is one word: no. The time for work is over, and these are only words he is saying.\n\nAnd there is a barrier, until the Day when everyone is raised.",
+          plainAr: "يُرينا القرآن إنسانًا في لحظة موته. يرى ما أمامه، فيطلب شيئًا واحدًا: أن يرجع ليعمل الخير الذي لم يعمله.\n\nوالجواب كلمةٌ واحدة: ﴿كـَلَّآ﴾. انتهى وقت العمل، وهذا مجرّد كلامٍ يقوله: ﴿إِنَّهَا كَلِمَةٌ هُوَ قَآئِلُهَاۖ﴾.\n\nوهناك حاجزٌ إلى يوم يقوم الناس: ﴿وَمِن وَرَآئِهِم بَرۡزَخٌ إِلَىٰ يَوۡمِ يُبۡعَثُونَ﴾.",
+          example: "Think of a student when the exam time ends. He remembers the answer and asks for one more minute. But the papers have already been collected.\n\nAllah told us about that minute while we still have time. Ibn Kathir says these verses are about the one who refused to believe, and also about the one who neglected what Allah told him to do.",
+          exampleAr: "مثل طالبٍ انتهى وقت امتحانه، فتذكّر الجواب وطلب دقيقةً أخرى. لكنّ الأوراق جُمعت.\n\nأخبرنا الله بتلك الدقيقة ونحن ما زلنا في الوقت. وقال ابن كثير: هذه الآيات في الكافر، وفي من قصّر في أمر الله أيضًا.",
           proof: "Until, when death comes to one of them, he says: My Lord, send me back, that I might do righteousness in that which I left behind. No! It is only a word he is saying; and behind them is a barrier until the Day they are resurrected.",
           proofAr: "حَتَّىٰٓ إِذَا جَآءَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ رَبِّ ٱرۡجِعُونِ ۝ لَعَلِّيٓ أَعۡمَلُ صَٰلِحٗا فِيمَا تَرَكۡتُۚ كـَلَّآۚ إِنَّهَا كَلِمَةٌ هُوَ قَآئِلُهَاۖ وَمِن وَرَآئِهِم بَرۡزَخٌ إِلَىٰ يَوۡمِ يُبۡعَثُونَ",
           ref: "Surah Al-Mu'minun (23:99-100)",
           refAr: "سورة المؤمنون (٢٣:٩٩-١٠٠)",
           strength: "The Quran",
           strengthAr: "القرآن الكريم",
-          extraProof: "The grave is either a garden from the gardens of Paradise, or a pit from the pits of the Fire.",
-          extraProofAr: "الْقَبْرُ رَوْضَةٌ مِنْ رِيَاضِ الْجَنَّةِ، أَوْ حُفْرَةٌ مِنْ حُفَرِ النَّارِ",
-          extraRef: "Jami' at-Tirmidhi, Hadith 2460",
-          extraRefAr: "جامع الترمذي، حديث ٢٤٦٠",
-          note: "The wording \"a garden or a pit\" is outside the two Sahihs — at-Tirmidhi narrated it and graded it gharib. The MEANING of it, that the grave already goes one of two ways, is established in al-Bukhari and Muslim and is what the rest of this section quotes.",
-          noteAr: "ولفظُ «روضةٌ أو حفرة» خارج الصحيحين، رواه الترمذي وقال: غريب. وأمّا معناه — أنّ القبر يصير إلى إحدى حالين — فثابتٌ في البخاري ومسلم، وهو الذي يُنقل في بقيّة هذا القسم.",
+          extraProof: "The grave is the first stop of the Hereafter. If a person is safe from it, what comes after it is easier. And if he is not safe from it, what comes after it is harder.",
+          extraProofAr: "إِنَّ الْقَبْرَ أَوَّلُ مَنَازِلِ الْآخِرَةِ، فَإِنْ نَجَا مِنْهُ فَمَا بَعْدَهُ أَيْسَرُ مِنْهُ، وَإِنْ لَمْ يَنْجُ مِنْهُ فَمَا بَعْدَهُ أَشَدُّ مِنْهُ",
+          extraRef: "Jami' at-Tirmidhi 2308 and Sunan Ibn Majah 4267, from 'Uthman ibn 'Affan", extraStrength: "Outside the two Sahihs — graded Hasan (good) by al-Albani",
+          extraRefAr: "جامع الترمذي ٢٣٠٨، وسنن ابن ماجه ٤٢٦٧، عن عثمان بن عفّان", extraStrengthAr: "خارج الصحيحين — حسّنه الألباني",
+          note: "You may hear this sentence as a hadith: “The grave is a garden from the gardens of Paradise, or a pit from the pits of the Fire.” It is in at-Tirmidhi (2460), but its chain is very weak. The meaning is still true, because al-Bukhari (1379) says that every dead person is shown his place, in Paradise or in the Fire, every morning and evening.",
+          noteAr: "قد تسمع هذه الجملة على أنها حديث: «القبر روضةٌ من رياض الجنّة، أو حفرةٌ من حفر النار». وهي في جامع الترمذي (٢٤٦٠)، لكنّ سندها ضعيفٌ جدًّا. ومعناها صحيح، ففي البخاري (١٣٧٩) أنّ كلّ ميّتٍ يُعرض عليه مكانه، في الجنّة أو في النار، صباحًا ومساءً.",
           keys: ["barzakh", "what happens after death", "between death and judgement", "life in the grave", "send me back", "rabbi irjioon", "is death the end", "what happens when you die",
                  "البرزخ", "ماذا بعد الموت", "بين الموت والقيامة", "الحياة في القبر", "رب ارجعون", "هل الموت نهاية", "ماذا يحدث بعد الموت"]
         },
         {
           id: "gr-questions", icon: "❓",
-          title: "The three questions — and nobody can revise for them",
-          titleAr: "الأسئلة الثلاثة — ولا يستطيع أحدٌ أن يستعدّ لها بالحفظ",
-          simple: "Two angels sit you up in the grave and ask three questions: Who is your Lord? What is your religion? Who is this man who was sent to you? You cannot memorise the answers. They come out of how you actually lived.",
-          simpleAr: "يأتيك ملكان فيُجلسانك في قبرك ويسألانك ثلاثًا: من ربّك؟ وما دينك؟ ومن هذا الرجل الذي بُعث فيكم؟ ولا تُحفظ هذه الأجوبة، وإنما تخرج من طريقة عيشك.",
-          plain: "The detail that stops people is the timing. He ﷺ said the dead man HEARS THE FOOTSTEPS of the people who buried him as they walk away. That is when it starts — not in a thousand years, not at the Trumpet. While the family is still at the graveside.\n\nThen two angels come, sit him up, and ask.\n\nAnd this is the part nobody can prepare for by learning the words. Two men can say the identical sentence, and only one of them will be able to say it there.",
-          plainAr: "والذي يوقف الناسَ في هذا هو الوقت: قال ﷺ إنّ الميّت ليسمع قرعَ نعال الذين دفنوه وهم منصرفون. فهناك يبدأ الأمر — لا بعد ألف سنة، ولا عند النفخ في الصور، بل والأهلُ ما زالوا عند القبر.\n\nثم يأتيه ملكان فيُقعدانه فيسألانه.\n\nوهذا هو الذي لا يُستعدّ له بحفظ الألفاظ: فقد يقول رجلان الجملةَ نفسها، ولا يقدر على قولها هناك إلا واحد.",
-          example: "Why can he not just say it? Because the answer is not being tested — the man is. He is being asked to state, with no help, no crowd and nothing left to gain, what he actually built his life on. A man who never once in sixty years stood up for a prayer is being asked what his religion is.\n\nThe Prophet ﷺ said the verse \"Allah keeps firm those who believe with the firm word\" was revealed about exactly this moment. Being kept firm is something done TO you there, on the strength of what you did here.",
-          exampleAr: "ولمَ لا يقولها؟ لأنّ المُختبَر ليس الجواب، وإنما الرجلُ نفسه. يُطلب منه أن يقرّر — بلا معين ولا جمعٍ ولا شيءٍ يُرجى — على أيِّ شيءٍ بنى عمره. فيُسأل عن دينه رجلٌ لم يقم إلى صلاةٍ مرّةً واحدةً في ستّين سنة.\n\nوقد أخبر ﷺ أنّ قوله تعالى ﴿يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ بِٱلۡقَوۡلِ ٱلثَّابِتِ﴾ نزلت في هذا الموضع بعينه. فالتثبيتُ شيءٌ يُفعل بك هناك، بما فعلتَه هنا.",
+          title: "The three questions — the answers come from your life",
+          titleAr: "الأسئلة الثلاثة — والجواب يأتي من حياتك",
+          simple: "Two angels come and ask you three things: Who is your Lord? What is your religion? Who is this man who was sent to you?",
+          simpleAr: "يأتيك مَلَكان، ويسألانك ثلاثة أسئلة: من ربّك؟ وما دينك؟ ومن هذا الرجل الذي أُرسل إليكم؟",
+          plain: "The people who buried you walk away, and you hear their footsteps. That is when it starts. Two angels come, make you sit up, and ask you.\n\nThe words are easy. A child can learn them. But learning the words is not enough. Allah helps a person to say them there, if he believed them and lived by them here.",
+          plainAr: "يمشي الذين دفنوك، وأنت تسمع صوت أقدامهم. عندها يبدأ الأمر. يأتيك مَلَكان، فيُجلسانك ويسألانك.\n\nوالكلمات سهلة، يحفظها الطفل. لكنّ حفظ الكلمات لا يكفي. يُعين الله الإنسان على قولها هناك، إذا آمن بها وعاش بها هنا.",
+          example: "If someone asks you your mother's name, you answer without thinking. You never sat down to learn it. You lived with her. The answers in the grave are like that: what you lived with comes to your tongue easily.\n\nAnd Allah promised this help. The verse says that He keeps the believers firm with the firm word, and the Prophet ﷺ said that it is about the questions in the grave.",
+          exampleAr: "لو سألك أحدٌ عن اسم أمّك لأجبتَ بلا تفكير. لم تجلس يومًا لتحفظه، بل عشتَ معها. وكذلك الجواب في القبر: ما عشتَ معه يأتي على لسانك بسهولة.\n\nوقد وعدنا الله بهذا العون: ﴿يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ بِٱلۡقَوۡلِ ٱلثَّابِتِ﴾. وقال النبيّ ﷺ إنّ هذه الآية في سؤال القبر.",
           proof: "When the servant is placed in his grave and his companions turn away — and he hears the striking of their sandals — two angels come to him and sit him up and say to him: what did you use to say about this man, Muhammad ﷺ?",
           proofAr: "إِنَّ الْعَبْدَ إِذَا وُضِعَ فِي قَبْرِهِ وَتَوَلَّى عَنْهُ أَصْحَابُهُ — وَإِنَّهُ لَيَسْمَعُ قَرْعَ نِعَالِهِمْ — أَتَاهُ مَلَكَانِ فَيُقْعِدَانِهِ فَيَقُولَانِ: مَا كُنْتَ تَقُولُ فِي هَذَا الرَّجُلِ مُحَمَّدٍ ﷺ؟",
-          ref: "Sahih al-Bukhari, Book of Funerals, Hadith 1338 and 1374",
-          refAr: "صحيح البخاري، كتاب الجنائز، حديث ١٣٣٨ و١٣٧٤",
+          ref: "Sahih al-Bukhari 1338 and 1374; Sahih Muslim 2870, from Anas ibn Malik",
+          refAr: "صحيح البخاري ١٣٣٨ و١٣٧٤، وصحيح مسلم ٢٨٧٠، عن أنس بن مالك",
           strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
           strengthAr: "صحيح — متفق عليه (البخاري ومسلم)",
           extraProof: "Two angels come to him and sit him up and say: who is your Lord? He says: my Lord is Allah. They say: what is your religion? He says: my religion is Islam. They say: who is this man who was sent among you? He says: he is the Messenger of Allah ﷺ. They say: and how did you know? He says: I read the Book of Allah, and I believed in it and affirmed it.",
           extraProofAr: "وَيَأْتِيهِ مَلَكَانِ فَيُجْلِسَانِهِ فَيَقُولَانِ لَهُ: مَنْ رَبُّكَ؟ فَيَقُولُ: رَبِّيَ اللَّهُ. فَيَقُولَانِ لَهُ: مَا دِينُكَ؟ فَيَقُولُ: دِينِيَ الْإِسْلَامُ. فَيَقُولَانِ لَهُ: مَا هَذَا الرَّجُلُ الَّذِي بُعِثَ فِيكُمْ؟ فَيَقُولُ: هُوَ رَسُولُ اللَّهِ ﷺ. فَيَقُولَانِ: وَمَا يُدْرِيكَ؟ فَيَقُولُ: قَرَأْتُ كِتَابَ اللَّهِ فَآمَنْتُ بِهِ وَصَدَّقْتُ",
-          extraRef: "Sunan Abu Dawud, Hadith 4753",
-          extraRefAr: "سنن أبي داود، حديث ٤٧٥٣",
-          note: "The names Munkar and Nakir come from a narration of at-Tirmidhi, not from al-Bukhari or Muslim. The questioning itself is in both Sahihs. Both facts are stated here as they are.",
-          noteAr: "وتسميةُ المَلَكين «منكرًا ونكيرًا» من رواية الترمذي لا من البخاري ومسلم، والسؤالُ نفسه في الصحيحين. ويُذكر الأمران كما هما.",
+          extraRef: "Sunan Abu Dawud, Hadith 4753", extraStrength: "Outside the two Sahihs — graded Sahih by al-Albani",
+          extraRefAr: "سنن أبي داود، حديث ٤٧٥٣", extraStrengthAr: "خارج الصحيحين — صحّحه الألباني",
+          note: "Many people call the two angels Munkar and Nakir. These names are in at-Tirmidhi (1071, graded Hasan by al-Albani), not in al-Bukhari or Muslim. The questions themselves are in both.",
+          noteAr: "كثيرٌ من الناس يسمّون المَلَكين «منكرًا ونكيرًا». والاسمان في جامع الترمذي (١٠٧١، وحسّنه الألباني)، وليسا في البخاري ولا مسلم. أمّا السؤال نفسه ففي الاثنين.",
           keys: ["three questions in the grave", "munkar and nakir", "questions of the grave", "who is your lord", "what is your religion", "two angels", "will i be able to answer",
                  "اسئلة القبر", "الاسئلة الثلاثة", "منكر ونكير", "من ربك", "ما دينك", "الملكان", "هل اقدر اجاوب", "سؤال القبر"]
         }
@@ -139,21 +106,21 @@ const GRAVE = {
 
     {
       id: "gg-believer", icon: "🌿",
-      title: "If you were a believer — what happens then",
-      titleAr: "إن كنتَ مؤمنًا — فماذا يكون؟",
-      lead: "Three cards. Read them, and then read the group after them, because the two were narrated together in the same breath and are meant to be read that way.",
-      leadAr: "ثلاثُ بطاقات. اقرأها ثم اقرأ ما بعدها، فقد رُويا معًا في نفَسٍ واحد، وحقُّهما أن يُقرآ كذلك.",
+      title: "For the one who believed: the good news",
+      titleAr: "لمن آمن: الخبر السعيد",
+      lead: "Three cards about how good the grave can be.",
+      leadAr: "ثلاث بطاقاتٍ عن القبر حين يكون راحة.",
       items: [
         {
           id: "gr-answer", icon: "💬",
-          title: "He answers — and is told to sleep",
-          titleAr: "فيُجيب — ثم يُقال له: نَمْ",
-          simple: "The believer answers the three questions. A voice from the sky says: my servant has told the truth. Then he is told to sleep, the way a bridegroom sleeps — the deepest, safest sleep there is.",
-          simpleAr: "يُجيب المؤمنُ عن الثلاث، فينادي منادٍ من السماء: صدق عبدي. ثم يُقال له: نَمْ كنومة العروس — وهو أعمقُ نومٍ وأأمنُه.",
-          plain: "He is asked, and he answers, and then something happens that is easy to miss: a caller from the SKY confirms it. \"My servant has told the truth. Spread out for him from Paradise, clothe him from Paradise, and open for him a door to Paradise.\"\n\nHe is not judged by the two angels in front of him. The verdict comes from above them, and it comes immediately.",
-          plainAr: "يُسأل فيُجيب، ثم يقع ما يسهل أن يُغفل: ينادي منادٍ من السماء بالتصديق: «أن قد صدق عبدي، فأفرِشوه من الجنّة، وألبِسوه من الجنّة، وافتحوا له بابًا إلى الجنّة».\n\nفلم يحكم عليه المَلَكان اللذان بين يديه، وإنما جاء الحكمُ من فوقهما، وجاء من فوره.",
-          example: "And then the instruction that people who love this hadith always remember: SLEEP — the sleep of a bridegroom, whom nobody wakes but the person dearest to him.\n\nSit with what that means for the fear people carry about the grave. For the one who arrives with something, it is not a prison and not a wait. It is described as the best night's sleep a human being ever gets.",
-          exampleAr: "ثم الأمرُ الذي يحفظه كلُّ من أحبّ هذا الحديث: «نَمْ» — نومةَ العروس الذي لا يوقظه إلا أحبُّ أهله إليه.\n\nوانظر ما يصنعه هذا بالخوف الذي يحمله الناسُ من القبر: فهو لمن جاء بشيءٍ ليس سجنًا ولا انتظارًا، وإنما وُصف بأنه أحسنُ نومةٍ ينامها إنسان.",
+          title: "He answers, and he is told: sleep",
+          titleAr: "يجيب، فيُقال له: نَمْ",
+          simple: "The believer answers. A voice from the sky says: My servant told the truth. Then he is told to sleep, safe and happy.",
+          simpleAr: "يجيب المؤمن، فينادي صوتٌ من السماء: صدق عبدي. ثمّ يُقال له: نَمْ، آمنًا سعيدًا.",
+          plain: "The two angels ask, but the last word does not come from them. It comes from the sky: My servant told the truth. Give him a bed from Paradise and clothes from Paradise, and open a door for him to Paradise.\n\nSo he does not have to wait and worry. He is told the result right there.",
+          plainAr: "المَلَكان يسألان، لكنّ الكلمة الأخيرة ليست منهما. تأتي من السماء: صدق عبدي، فأعطوه فراشًا من الجنّة ولباسًا من الجنّة، وافتحوا له بابًا إلى الجنّة.\n\nفلا ينتظر ولا يقلق. يعرف النتيجة في مكانه.",
+          example: "Many people are afraid of the grave, and that is natural. But look at the believer in this hadith. He is so happy that he wants to go back and tell his family. He is told: sleep, like a newly married person whom nobody wakes except the one who loves them most.\n\nSo for him the grave is not a prison. It is rest.",
+          exampleAr: "كثيرٌ من الناس يخافون من القبر، وهذا طبيعيّ. لكن انظر إلى المؤمن في هذا الحديث. من فرحه يريد أن يرجع ليخبر أهله، فيُقال له: نَمْ كما ينام العروس، لا يوقظه إلا أحبّ أهله إليه.\n\nفالقبر عنده ليس سجنًا. هو راحة.",
           proof: "A caller calls from the sky: my servant has spoken the truth — so spread out for him from Paradise, and clothe him from Paradise, and open for him a door to Paradise.",
           proofAr: "فَيُنَادِي مُنَادٍ مِنَ السَّمَاءِ: أَنْ قَدْ صَدَقَ عَبْدِي، فَأَفْرِشُوهُ مِنَ الْجَنَّةِ، وَأَلْبِسُوهُ مِنَ الْجَنَّةِ، وَافْتَحُوا لَهُ بَابًا إِلَى الْجَنَّةِ",
           ref: "Sunan Abu Dawud, Hadith 4753",
@@ -162,21 +129,21 @@ const GRAVE = {
           strengthAr: "خارج الصحيحين — رواه أبو داود وأحمد من طرق، وصحّحه الألباني",
           extraProof: "Sleep as a bridegroom sleeps, whom none awakens but the dearest of his family to him.",
           extraProofAr: "نَمْ كَنَوْمَةِ الْعَرُوسِ الَّذِي لَا يُوقِظُهُ إِلَّا أَحَبُّ أَهْلِهِ إِلَيْهِ",
-          extraRef: "Jami' at-Tirmidhi, Book of Funerals, Hadith 1071",
-          extraRefAr: "جامع الترمذي، كتاب الجنائز، حديث ١٠٧١",
+          extraRef: "Jami' at-Tirmidhi, Book of Funerals, Hadith 1071", extraStrength: "Outside the two Sahihs — graded Hasan (good) by al-Albani",
+          extraRefAr: "جامع الترمذي، كتاب الجنائز، حديث ١٠٧١", extraStrengthAr: "خارج الصحيحين — حسّنه الألباني",
           keys: ["believer in the grave", "what happens to a believer", "sleep of the bridegroom", "my servant told the truth", "good grave", "grave of a believer",
                  "المؤمن في قبره", "نومة العروس", "صدق عبدي", "قبر المؤمن", "ماذا يحدث للمؤمن"]
         },
         {
           id: "gr-widen", icon: "🌅",
-          title: "The grave widens, and a door opens onto Paradise",
-          titleAr: "فيُفسح له قبرُه، ويُفتح له بابٌ إلى الجنّة",
-          simple: "His grave is made wide. A door is opened onto Paradise, and its air and its scent come in through it. He can see into it as far as his eyes reach.",
-          simpleAr: "يُوسَّع عليه قبرُه، ويُفتح له بابٌ إلى الجنّة، فيأتيه من رَوحها وطِيبها، ويُفتح له فيها مدَّ بصره.",
-          plain: "Three things, all in the narration, and each one is physical:\n\nTHE DOOR. Opened onto Paradise, so that what comes through it is its fragrance and its cool air. Not a description read to him — a smell in the place where he is.\n\nTHE VIEW. \"And it is opened for him as far as his sight reaches.\" He can see where he is going, from where he is.\n\nAND THE SPACE. Qatadah, who narrates from Anas in al-Bukhari, adds: \"and it was mentioned to us that his grave is made spacious for him.\"",
-          plainAr: "ثلاثةُ أمور، كلُّها في الرواية، وكلُّها حسّيّة:\n\nالباب: يُفتح إلى الجنّة، فيأتيه منها رَوحُها وطِيبها. ليس وصفًا يُتلى عليه، بل رائحةٌ في الموضع الذي هو فيه.\n\nوالمنظر: «ويُفتح له فيها مدَّ بصره». فيرى إلى أين هو صائر، وهو في موضعه.\n\nوالسَّعة: زاد قتادةُ راويًا عن أنسٍ في البخاري: «وذُكر لنا أنه يُفسح له في قبره».",
-          example: "And there is a second thing, from a separate hadith in al-Bukhari, that is not once but twice a day, every day, for however long the barzakh lasts: his seat is shown to him MORNING AND EVENING. \"If he is of the people of Paradise, then from the people of Paradise... and it is said: this is your seat until Allah raises you on the Day of Resurrection.\"\n\nSo it is not one glimpse. It is a view he is given every single morning and every single evening, of a place already assigned to him, that he cannot lose.",
-          exampleAr: "وثَمَّ أمرٌ ثانٍ من حديثٍ آخر في البخاري، وهو لا مرّةً واحدةً بل مرّتين في كلِّ يوم ما بقي البرزخ: يُعرض عليه مقعدُه بالغداة والعشيّ. «إن كان من أهل الجنّة فمن أهل الجنّة... ويُقال: هذا مقعدُك حتى يبعثك الله يوم القيامة».\n\nفليست نظرةً واحدة، وإنما هو منظرٌ يُعطاه كلَّ صباحٍ وكلَّ مساء، لموضعٍ قد كُتب له لا يفوته.",
+          title: "His grave becomes wide, and a door opens to Paradise",
+          titleAr: "يتّسع قبره، ويُفتح له بابٌ إلى الجنّة",
+          simple: "A wide place, a good smell, and he can see where he is going.",
+          simpleAr: "مكانٌ واسع، ورائحةٌ طيّبة، ويرى المكان الذي سيذهب إليه.",
+          plain: "Three things come to him:\n\n**A door.** It opens to Paradise, and its air and its good smell reach him.\n\n**Space.** His grave is made wide for him.\n\n**A view.** Every morning and every evening he is shown his own place in Paradise, and he is told: this is your place, until Allah raises you on the Day of Resurrection.",
+          plainAr: "ثلاثة أشياء تأتيه:\n\n**باب.** يُفتح له إلى الجنّة، فيصل إليه هواؤها ورائحتها الطيّبة.\n\n**ومكانٌ واسع.** يُوسَّع له قبره.\n\n**ومنظر.** يرى مكانه في الجنّة كلّ صباحٍ وكلّ مساء، ويُقال له: هذا مكانك حتى يبعثك الله يوم القيامة.",
+          example: "It is like a person who has been given a new house. He has not moved in yet, but he looks at it every day, and he knows that nobody can take it from him.",
+          exampleAr: "مثل من أُعطي بيتًا جديدًا. لم يسكنه بعد، لكنّه ينظر إليه كلّ يوم، ويعلم أنّ أحدًا لن يأخذه منه.",
           proof: "So there comes to him of its fragrance and its sweet air, and it is opened for him as far as his sight can reach.",
           proofAr: "فَيَأْتِيهِ مِنْ رَوْحِهَا وَطِيبِهَا، وَيُفْتَحُ لَهُ فِيهَا مَدَّ بَصَرِهِ",
           ref: "Sunan Abu Dawud, Hadith 4753",
@@ -187,21 +154,21 @@ const GRAVE = {
           extraProofAr: "إِنَّ أَحَدَكُمْ إِذَا مَاتَ عُرِضَ عَلَيْهِ مَقْعَدُهُ بِالْغَدَاةِ وَالْعَشِيِّ، إِنْ كَانَ مِنْ أَهْلِ الْجَنَّةِ فَمِنْ أَهْلِ الْجَنَّةِ، وَإِنْ كَانَ مِنْ أَهْلِ النَّارِ فَمِنْ أَهْلِ النَّارِ، فَيُقَالُ: هَذَا مَقْعَدُكَ حَتَّى يَبْعَثَكَ اللَّهُ يَوْمَ الْقِيَامَةِ",
           extraRef: "Sahih al-Bukhari, Book of Funerals, Hadith 1379",
           extraRefAr: "صحيح البخاري، كتاب الجنائز، حديث ١٣٧٩",
-          note: "You will also hear that a man's deeds come to him there in the form of a person — beautiful of face and clothing and scent — who says: I am your righteous deeds. That detail is in the LONGER narration of al-Bara' recorded in Musnad Ahmad. It is not in al-Bukhari, Muslim or the wording of Abu Dawud quoted above, and this site does not hold a copy of Ahmad it could check word by word — so it is named here and no Arabic is quoted for it. Everything else on this card is verified.",
-          noteAr: "وستسمع أيضًا أنّ عملَ الرجل يأتيه هناك في صورة إنسانٍ حسنِ الوجه والثياب والريح فيقول: أنا عملُك الصالح. وهذه الزيادة في الرواية الطويلة لحديث البراء عند الإمام أحمد في المسند. وليست في البخاري ولا مسلم ولا في لفظ أبي داود المتقدّم، وليس عند هذا الموقع نسخةٌ من المسند يقابل عليها اللفظ — فذُكرت ولم يُنقل لها لفظٌ عربيّ. وسائرُ ما في هذه البطاقة موثَّق.",
+          note: "A longer narration of the same hadith (Musnad Ahmad 18534) adds something beautiful. A man comes to him with a beautiful face, beautiful clothes and a good smell, and says: Be happy with what pleases you. He asks: Who are you? The man says: I am your good deeds.",
+          noteAr: "وفي روايةٍ أطول للحديث نفسه (مسند أحمد ١٨٥٣٤) شيءٌ جميل. يأتيه رجلٌ حسن الوجه، حسن الثياب، طيّب الريح، فيقول: «أبشر بالذي يسرّك». فيسأله: من أنت؟ فيقول: «أنا عملك الصالح».",
           keys: ["grave widens", "door to paradise", "grave of the believer", "smell of paradise", "seat shown morning and evening", "he sees his place", "good news in the grave",
                  "يوسع قبره", "باب الى الجنة", "قبر المؤمن", "ريح الجنة", "يعرض عليه مقعده", "يرى مكانه", "بشرى في القبر"]
         },
         {
           id: "gr-taken", icon: "🕊️",
-          title: "And how the soul is taken from him in the first place",
-          titleAr: "وكيف تُقبض روحُه ابتداءً",
-          simple: "The angels who come for a believer greet him with peace. The Quran says they tell him: peace be upon you — enter Paradise for what you used to do.",
-          simpleAr: "الملائكةُ الذين يأتون المؤمنَ يُسلّمون عليه. قال تعالى إنهم يقولون له: ﴿سَلَٰمٌ عَلَيۡكُمُ ٱدۡخُلُواْ ٱلۡجَنَّةَ بِمَا كُنتُمۡ تَعۡمَلُونَ﴾.",
-          plain: "Everything above begins before the burial. The Quran describes the moment of death twice — once for each kind of person — and the difference is not in the pain. It is in who arrives.\n\nFor the believer: the angels take him TAYYIBIN — in a good and pure state — and they SAY SALAM to him. The first words he hears in the next world are a greeting.\n\nAnd elsewhere: those who said \"our Lord is Allah\" and then stood firm, the angels descend on them saying: do not fear, and do not grieve, and receive good news of the Paradise you were promised.",
-          plainAr: "وكلُّ ما تقدّم يبدأ قبل الدفن. وقد وصف القرآنُ لحظة الموت مرّتين — لكلِّ صنفٍ مرّة — والفرقُ ليس في الألم، وإنما فيمن يحضر.\n\nفالمؤمن تتوفّاه الملائكةُ ﴿طَيِّبِينَ﴾، ويقولون له: ﴿سَلَٰمٌ عَلَيۡكُمُ﴾. فأوّلُ ما يسمعه في الدار الآخرة سلام.\n\nوفي موضعٍ آخر: ﴿ٱلَّذِينَ قَالُواْ رَبُّنَا ٱللَّهُ ثُمَّ ٱسۡتَقَٰمُواْ تَتَنَزَّلُ عَلَيۡهِمُ ٱلۡمَلَٰٓئِكَةُ أَلَّا تَخَافُواْ وَلَا تَحۡزَنُواْ وَأَبۡشِرُواْ بِٱلۡجَنَّةِ ٱلَّتِي كُنتُمۡ تُوعَدُونَ﴾.",
-          example: "And the most-quoted of all of them, which is read at funerals for a reason: \"O soul at rest, return to your Lord, well-pleased and pleasing to Him. So enter among My servants, and enter My Paradise.\"\n\nRead the order in that verse. Well-pleased comes first — she is content — and then pleasing. The state she is in when called is the state she built.",
-          exampleAr: "وأشهرُها جميعًا، والذي يُقرأ في الجنائز لعلّة: ﴿يَٰٓأَيَّتُهَا ٱلنَّفۡسُ ٱلۡمُطۡمَئِنَّةُ ۝ ٱرۡجِعِيٓ إِلَىٰ رَبِّكِ رَاضِيَةٗ مَّرۡضِيَّةٗ ۝ فَٱدۡخُلِي فِي عِبَٰدِي ۝ وَٱدۡخُلِي جَنَّتِي﴾.\n\nوانظر الترتيب: ﴿رَاضِيَةٗ﴾ أوّلًا — فهي راضية — ثم ﴿مَّرۡضِيَّةٗ﴾. فالحالُ التي تُنادى عليها هي الحالُ التي بَنَتها.",
+          title: "The angels take his soul, and they greet him",
+          titleAr: "تأخذ الملائكة روحه وتسلّم عليه",
+          simple: "The angels who come for a believer say to him: Peace be upon you.",
+          simpleAr: "الملائكة الذين يأتون المؤمن يقولون له: ﴿سَلَٰمٌ عَلَيۡكُمُ ٱدۡخُلُواْ ٱلۡجَنَّةَ بِمَا كُنتُمۡ تَعۡمَلُونَ﴾.",
+          plain: "All of this starts before the burial, at the moment of death. The Quran says that the angels take the souls of good people gently, with a greeting, and tell them to enter Paradise because of what they did.\n\nIn another place the Quran speaks about people who said “Our Lord is Allah” and then stayed firm. The angels come down to them and tell them not to be afraid, not to be sad, and to be happy with the Paradise they were promised.",
+          plainAr: "يبدأ هذا كلّه قبل الدفن، في لحظة الموت. يخبرنا القرآن أنّ الملائكة تأخذ أرواح الطيّبين بلطف، وتبدأهم بالسلام: ﴿سَلَٰمٌ عَلَيۡكُمُ﴾، وتبشّرهم بالجنّة لأنهم عملوا الخير.\n\nوفي موضعٍ آخر يتكلّم القرآن عن ناسٍ آمنوا بالله ثمّ ثبتوا. تنزل عليهم الملائكة، فتُذهب عنهم الخوف والحزن، وتبشّرهم بالجنّة: ﴿ٱلَّذِينَ قَالُواْ رَبُّنَا ٱللَّهُ ثُمَّ ٱسۡتَقَٰمُواْ تَتَنَزَّلُ عَلَيۡهِمُ ٱلۡمَلَٰٓئِكَةُ أَلَّا تَخَافُواْ وَلَا تَحۡزَنُواْ وَأَبۡشِرُواْ بِٱلۡجَنَّةِ ٱلَّتِي كُنتُمۡ تُوعَدُونَ﴾.",
+          example: "When you arrive in a new country, you feel better if someone kind is waiting for you at the door. For a believer, the first words he hears in the next life are words of peace.\n\nThe verse below is also about this moment. Allah calls the soul that found rest in Him, and tells it to come back to Him, happy, and with Him happy with it.",
+          exampleAr: "حين تصل إلى بلدٍ جديد، ترتاح إذا وجدتَ عند الباب من يستقبلك بلطف. والمؤمن أوّل ما يسمعه في الآخرة كلمة سلام.\n\nوهذه الآية أيضًا عن تلك اللحظة. ينادي الله النفس التي اطمأنّت به، ويطلب منها أن ترجع إليه، وهي راضيةٌ والله راضٍ عنها: ﴿يَٰٓأَيَّتُهَا ٱلنَّفۡسُ ٱلۡمُطۡمَئِنَّةُ ۝ ٱرۡجِعِيٓ إِلَىٰ رَبِّكِ رَاضِيَةٗ مَّرۡضِيَّةٗ ۝ فَٱدۡخُلِي فِي عِبَٰدِي ۝ وَٱدۡخُلِي جَنَّتِي﴾.",
           proof: "The ones whom the angels take in death, being good and pure — they say: peace be upon you. Enter Paradise for what you used to do.",
           proofAr: "ٱلَّذِينَ تَتَوَفَّىٰهُمُ ٱلۡمَلَٰٓئِكَةُ طَيِّبِينَ يَقُولُونَ سَلَٰمٌ عَلَيۡكُمُ ٱدۡخُلُواْ ٱلۡجَنَّةَ بِمَا كُنتُمۡ تَعۡمَلُونَ",
           ref: "Surah An-Nahl (16:32)",
@@ -220,21 +187,21 @@ const GRAVE = {
 
     {
       id: "gg-other", icon: "🔥",
-      title: "And if you were not — read this one slowly",
-      titleAr: "وإن لم تكن — فاقرأ هذا على مهل",
-      lead: "Four cards, and they are longer than the three above them on purpose. Everything in them is quoted; nothing is added for effect.",
-      leadAr: "أربعُ بطاقات، وهي أطولُ من الثلاث التي قبلها قصدًا. وكلُّ ما فيها منقول، ولم يُزد فيها شيءٌ للتهويل.",
+      title: "For the one who refused: the warning",
+      titleAr: "لمن رفض الإيمان: التحذير",
+      lead: "Five cards, and they are hard to read. Everything in them comes from the Quran and the hadith. Nothing was added to frighten you.",
+      leadAr: "خمس بطاقات، وهي صعبة القراءة. كلّ ما فيها من القرآن والحديث، ولم نزد شيئًا لنخيفك.",
       items: [
         {
           id: "gr-idontknow", icon: "😶",
-          title: "\"Haah… haah… I don't know\"",
-          titleAr: "«هاهْ… هاهْ… لا أدري»",
-          simple: "He is asked the same three questions. He cannot answer any of them. He says: haah, haah, I do not know. Then a voice from the sky says: he has lied.",
-          simpleAr: "يُسأل الأسئلةَ الثلاثة نفسَها فلا يستطيع جوابًا، فيقول: هاهْ هاهْ لا أدري. فينادي منادٍ من السماء: أنْ كذب.",
-          plain: "The sound in the narration is not a word. It is the noise a person makes when he is trying to produce an answer and nothing comes. HAAH. HAAH. Three times for the first question, then twice for the second, then twice for the third.\n\nAnd in al-Bukhari's wording the hypocrite says something even worse, because it is so recognisable: I DO NOT KNOW — I USED TO SAY WHAT THE PEOPLE SAID.\n\nHe is told: \"You did not know, and you did not follow those who knew.\"",
-          plainAr: "الصوتُ في الرواية ليس كلمة، وإنما هو ما يُخرجه الإنسانُ وهو يحاول أن يأتي بجوابٍ فلا يأتيه شيء: هاهْ. هاهْ. ثلاثًا في الأولى، ثم مرّتين في الثانية، ثم مرّتين في الثالثة.\n\nوفي لفظ البخاري يقول المنافقُ ما هو أشدّ، لأنه أشدُّ شبهًا بحالنا: «لا أدري، كنتُ أقول ما يقول الناس».\n\nفيُقال له: «لا دَرَيْتَ وَلَا تَلَيْتَ».",
-          example: "Stop on that sentence, because it is the most frightening one on this page and it is not about an atheist. \"I used to say what the people said.\"\n\nThat is a man who prayed when everyone prayed. Who fasted because the family fasted. Who said the right words at funerals. Who never denied anything out loud and never chose anything either. He has a Muslim name and a Muslim funeral, and when the question comes there is nothing behind the name to answer with.\n\nHe is not asked to recite. He is asked what he KNEW — and repeating a room is not knowing.",
-          exampleAr: "قِف عند هذه الجملة، فهي أشدُّ ما في هذه الصفحة، وليست في ملحد: «كنتُ أقول ما يقول الناس».\n\nهذا رجلٌ صلّى حين صلّى الناس، وصام لأنّ الأهل صاموا، وقال الكلام المناسب في العزاء، ولم يجحد شيئًا قطُّ ولم يختر شيئًا أبدًا. له اسمٌ مسلمٌ وجنازةٌ مسلمة، فإذا جاء السؤالُ لم يكن وراء الاسم ما يُجاب به.\n\nولم يُطلب منه أن يستظهر، وإنما سُئل عمّا كان يعلم — وترديدُ ما في المجلس ليس علمًا.",
+          title: "“I don't know. I used to say what people said.”",
+          titleAr: "«لا أدري، كنتُ أقول ما يقول الناس»",
+          simple: "He is asked the same three questions, and he has no answer.",
+          simpleAr: "يُسأل الأسئلة الثلاثة نفسها، وليس عنده جواب.",
+          plain: "He tries to speak, but no answer comes out. He only says: haah, haah, I don't know.\n\nThen he says something that should make all of us stop and think: I used to say what people said.\n\nSo he repeated the words, but he never believed them in his heart.",
+          plainAr: "يحاول أن يتكلّم فلا يخرج منه جواب. يقول فقط: هاه، هاه، لا أدري.\n\nثمّ يقول كلامًا يجب أن نقف عنده كلّنا: كنتُ أقول ما يقول الناس.\n\nفكان يردّد الكلمات، ولم يؤمن بها في قلبه.",
+          example: "Think of a man who prays when his friends pray, and stops when they stop. He fasts because everyone in the house is fasting. He repeats what he hears, and never asks himself if it is true.\n\nThe hadith is about the hypocrite and the disbeliever. But it leaves each of us with a good question: if nobody around me prayed, would I still pray?",
+          exampleAr: "تخيّل رجلًا يصلّي إذا صلّى أصحابه، ويترك إذا تركوا. ويصوم لأنّ كلّ من في البيت صائم. يردّد ما يسمعه، ولا يسأل نفسه أبدًا: هل هذا حقّ؟\n\nوالحديث عن المنافق والكافر. لكنّه يترك لكلٍّ منّا سؤالًا نافعًا: لو لم يكن حولي أحدٌ يصلّي، فهل كنتُ سأصلّي؟",
           proof: "As for the hypocrite and the disbeliever, it is said to him: what did you use to say about this man? He says: I do not know, I used to say what the people said. So it is said to him: you did not know, and you did not follow those who knew.",
           proofAr: "وَأَمَّا الْمُنَافِقُ وَالْكَافِرُ فَيُقَالُ لَهُ: مَا كُنْتَ تَقُولُ فِي هَذَا الرَّجُلِ؟ فَيَقُولُ: لَا أَدْرِي، كُنْتُ أَقُولُ مَا يَقُولُ النَّاسُ. فَيُقَالُ: لَا دَرَيْتَ وَلَا تَلَيْتَ",
           ref: "Sahih al-Bukhari, Book of Funerals, Hadith 1374",
@@ -243,21 +210,21 @@ const GRAVE = {
           strengthAr: "صحيح — متفق عليه (البخاري ومسلم)",
           extraProof: "They say to him: who is your Lord? He says: haah, haah, haah — I do not know. They say to him: what is your religion? He says: haah, haah — I do not know. They say: who is this man who was sent among you? He says: haah, haah — I do not know. Then a caller calls from the sky: he has lied.",
           extraProofAr: "فَيَقُولَانِ: مَنْ رَبُّكَ؟ فَيَقُولُ: هَاهْ هَاهْ هَاهْ لَا أَدْرِي. فَيَقُولَانِ لَهُ: مَا دِينُكَ؟ فَيَقُولُ: هَاهْ هَاهْ لَا أَدْرِي. فَيَقُولَانِ: مَا هَذَا الرَّجُلُ الَّذِي بُعِثَ فِيكُمْ؟ فَيَقُولُ: هَاهْ هَاهْ لَا أَدْرِي. فَيُنَادِي مُنَادٍ مِنَ السَّمَاءِ: أَنْ كَذَبَ",
-          extraRef: "Sunan Abu Dawud, Hadith 4753",
-          extraRefAr: "سنن أبي داود، حديث ٤٧٥٣",
+          extraRef: "Sunan Abu Dawud, Hadith 4753", extraStrength: "Outside the two Sahihs — graded Sahih by al-Albani",
+          extraRefAr: "سنن أبي داود، حديث ٤٧٥٣", extraStrengthAr: "خارج الصحيحين — صحّحه الألباني",
           keys: ["i dont know in the grave", "cant answer the questions", "hypocrite in the grave", "i said what people said", "failed the questions", "what if i cant answer",
                  "لا ادري في القبر", "لا استطيع الجواب", "المنافق في القبر", "كنت اقول ما يقول الناس", "لا دريت ولا تليت", "ماذا لو لم اجب"]
         },
         {
           id: "gr-door", icon: "🚨",
-          title: "A door is opened — onto the Fire",
-          titleAr: "ويُفتح له بابٌ — إلى النار",
-          simple: "The same door, opening the other way. It is opened onto the Fire, and its heat and its burning wind come in through it. He is given a bed from the Fire and clothing from the Fire.",
-          simpleAr: "البابُ نفسه، ولكن إلى الجهة الأخرى: يُفتح إلى النار، فيأتيه من حَرّها وسَمومها. ويُفرَش له من النار ويُلبَس من النار.",
-          plain: "\"He has lied. So spread out for him from the Fire, and clothe him from the Fire, and open for him a door to the Fire.\"\n\nRead it beside the believer's version and it is word for word the same sentence with one noun changed. The bed, the clothing, the door — the same three things, from the other place.\n\nAnd then: \"there comes to him of its heat and its samum.\" Samum is the scorching wind — the word the Quran uses for the wind of Hell.",
-          plainAr: "«أنْ كذب، فأفرِشوه من النار، وألبِسوه من النار، وافتحوا له بابًا إلى النار».\n\nاقرأها إلى جانب رواية المؤمن تجدها الجملة نفسها حرفًا بحرف، لم يتغيّر فيها إلا اسمٌ واحد: الفراش واللباس والباب — الثلاثةُ أنفسُها، من الموضع الآخر.\n\nثم: «فيأتيه من حَرّها وسَمومها». والسَّمومُ الريحُ الحارّة، وهو اللفظُ الذي وصف به القرآنُ ريحَ جهنّم.",
-          example: "And this door is not a threat about later. The Quran states plainly that a punishment is happening in the barzakh, and it does it by putting a BEFORE and an AFTER in the same verse.\n\nOf Pharaoh's people: \"The Fire — they are exposed to it morning and evening. AND ON THE DAY THE HOUR APPEARS: make the people of Pharaoh enter the severest punishment.\"\n\nSo they are being shown the Fire morning and evening — and the Hour has not come yet. The severest punishment is a separate thing, on a later day. What is happening now is the smaller one.",
-          exampleAr: "وليس هذا البابُ وعيدًا بما سيأتي، فقد نصّ القرآنُ على وقوع العذاب في البرزخ، ونصّ عليه بأن جعل «قبلَ» و«بعدَ» في آيةٍ واحدة.\n\nقال في آل فرعون: ﴿ٱلنَّارُ يُعۡرَضُونَ عَلَيۡهَا غُدُوّٗا وَعَشِيّٗاۚ وَيَوۡمَ تَقُومُ ٱلسَّاعَةُ أَدۡخِلُوٓاْ ءَالَ فِرۡعَوۡنَ أَشَدَّ ٱلۡعَذَابِ﴾.\n\nفهم يُعرضون على النار غدوًّا وعشيًّا — والساعةُ لم تقم بعد. وأشدُّ العذاب أمرٌ آخر في يومٍ آخر. والذي يجري الآن هو الأصغر.",
+          title: "A door opens to the Fire",
+          titleAr: "يُفتح له بابٌ إلى النار",
+          simple: "The believer's door opens to Paradise. His door opens to the Fire, and its heat reaches him.",
+          simpleAr: "باب المؤمن يُفتح إلى الجنّة. وبابه هو يُفتح إلى النار، فيصل إليه حرّها.",
+          plain: "He is given the same three things, but from the other place: a bed from the Fire, clothes from the Fire, and a door to the Fire. Its heat and its hot wind come in to him.\n\nThe Quran also tells us that there is punishment before the Day of Judgement. It says that Pharaoh's people are shown the Fire every morning and every evening. Then it speaks about the Day the Hour comes, and a punishment that is worse. So the first one is now, and the second one is later.",
+          plainAr: "يُعطى الأشياء الثلاثة نفسها، لكن من المكان الآخر: فراشًا من النار، ولباسًا من النار، وبابًا إلى النار، يدخل منه حرّها وريحها الساخنة.\n\nويخبرنا القرآن أيضًا أنّ هناك عذابًا قبل يوم القيامة. قال إنّ قوم فرعون يرون النار كلّ صباحٍ وكلّ مساء. ثمّ تكلّم عن يوم تقوم الساعة، وعن عذابٍ أشدّ. فالأوّل الآن، والثاني بعد ذلك.",
+          example: "It is like a man who is locked up before his trial. He has not been moved to the big prison yet, but he sees it from his window every day.",
+          exampleAr: "مثل من يُحبس قبل محاكمته. لم يُنقل إلى السجن الكبير بعد، لكنّه يراه من نافذته كلّ يوم.",
           proof: "He has lied. So spread out for him from the Fire, and clothe him from the Fire, and open for him a door to the Fire. So there comes to him of its heat and its scorching wind.",
           proofAr: "أَنْ كَذَبَ، فَأَفْرِشُوهُ مِنَ النَّارِ، وَأَلْبِسُوهُ مِنَ النَّارِ، وَافْتَحُوا لَهُ بَابًا إِلَى النَّارِ. فَيَأْتِيهِ مِنْ حَرِّهَا وَسَمُومِهَا",
           ref: "Sunan Abu Dawud, Hadith 4753",
@@ -268,21 +235,21 @@ const GRAVE = {
           extraProofAr: "ٱلنَّارُ يُعۡرَضُونَ عَلَيۡهَا غُدُوّٗا وَعَشِيّٗاۚ وَيَوۡمَ تَقُومُ ٱلسَّاعَةُ أَدۡخِلُوٓاْ ءَالَ فِرۡعَوۡنَ أَشَدَّ ٱلۡعَذَابِ",
           extraRef: "Surah Ghafir (40:46)",
           extraRefAr: "سورة غافر (٤٠:٤٦)",
-          note: "The same longer narration in Musnad Ahmad describes his deeds coming to him in the form of a man, hideous of face and clothing and foul of smell, who tells him that what is coming is bad. As on the believer's card, that detail is named here and no Arabic is quoted for it, because this site cannot check the wording of Ahmad against a copy.",
-          noteAr: "وفي الرواية الطويلة نفسِها عند أحمد أنّ عملَه يأتيه في صورة رجلٍ قبيح الوجه والثياب منتنِ الريح يبشّره بالذي يسوءه. وكما في بطاقة المؤمن: تُذكر ولا يُنقل لها لفظٌ عربيّ، لأنّ الموقع لا يستطيع مقابلة لفظ المسند على نسخة.",
+          note: "In the longer narration (Musnad Ahmad 18534), a man also comes to him with an ugly face, ugly clothes and a bad smell, and says: I am your bad deeds.",
+          noteAr: "وفي الرواية الأطول (مسند أحمد ١٨٥٣٤) يأتيه أيضًا رجلٌ قبيح الوجه، قبيح الثياب، كريه الريح، فيقول: «أنا عملك الخبيث».",
           keys: ["door to hell in the grave", "punishment of the grave", "adhab al qabr", "fire in the grave", "heat of hell", "exposed morning and evening", "is grave punishment real",
                  "باب الى النار", "عذاب القبر", "النار في القبر", "حر جهنم", "يعرضون عليها غدوا وعشيا", "هل عذاب القبر حق"]
         },
         {
           id: "gr-squeeze", icon: "🧱",
-          title: "The grave closes on him until his ribs interlace",
-          titleAr: "ويُضيَّق عليه قبرُه حتى تختلف فيه أضلاعُه",
-          simple: "The believer's grave is made wide. His is made narrow. It presses in on him until the ribs of one side pass through the ribs of the other.",
-          simpleAr: "قبرُ المؤمن يُوسَّع، وقبرُ هذا يُضيَّق. يضغط عليه حتى تدخل أضلاعُ أحد جانبيه في أضلاع الآخر.",
-          plain: "The wording is nine words in Arabic and it does not need explaining: \"and his grave is constricted upon him until his ribs interlace.\"\n\nTAKHTALIF means to cross over one another — to be pushed past each other out of place. Put your hands flat and interlock the fingers. That is what the word describes, and it is describing a ribcage.",
-          plainAr: "اللفظُ كلماتٌ يسيرة ولا يحتاج إلى شرح: «ويُضيَّق عليه قبرُه حتى تختلف فيه أضلاعُه».\n\nومعنى «تختلف» أن يدخل بعضُها في بعض ويزول كلٌّ عن موضعه. ضُمّ كفّيك وشبّك أصابعك: هذا هو الذي يصفه اللفظ، وهو يصف قفصًا صدريًّا.",
-          example: "And this is the point at which to say the thing this whole section is for.\n\nEverything on this card is happening to a body that is already dead. It cannot faint. It cannot pass out from the pain. It cannot bleed to death and be finished. Death was the exit in this world; there, it has already been used.\n\nThat is the difference between any suffering you have ever heard of and this one. Every pain here ends, one way or another. This one was designed not to.",
-          exampleAr: "وهنا موضعُ قول الذي وُضع له هذا القسم كلُّه:\n\nكلُّ ما في هذه البطاقة يقع على بدنٍ ميّتٍ أصلًا. لا يُغشى عليه، ولا يفقد وعيه من الألم، ولا ينزف حتى ينتهي. فالموتُ كان مخرجَ الدنيا، وقد استُعمل.\n\nوهذا هو الفرق بين كلِّ ألمٍ سمعتَ به وبين هذا: فكلُّ ألمٍ هنا ينتهي على وجهٍ من الوجوه، وهذا وُضع على ألّا ينتهي.",
+          title: "His grave becomes narrow",
+          titleAr: "يضيق عليه قبره",
+          simple: "The believer's grave becomes wide. His grave closes in on him until his ribs go into each other.",
+          simpleAr: "قبر المؤمن يتّسع. وقبره هو يضيق عليه، حتى تدخل ضلوعه بعضها في بعض.",
+          plain: "Put the fingers of one hand between the fingers of the other hand. That is the picture the hadith gives of his ribs.\n\nIt is a hard picture, and it is serious. The Prophet ﷺ himself used to ask Allah, in his prayer, to protect him from the punishment of the grave.\n\nBut there is a way to be safe from it, and you will find it at the end of this section.",
+          plainAr: "أدخِل أصابع يدك بين أصابع يدك الأخرى. هذه هي الصورة التي يعطيها الحديث لضلوعه.\n\nصورةٌ صعبة، والأمر جادّ. والنبيّ ﷺ نفسه كان يطلب من الله في صلاته أن يحميه من عذاب القبر.\n\nلكنّ النجاة منه ممكنة، وستجد طريقها في آخر هذا القسم.",
+          example: "The verse below speaks about a narrow, hard life for the one who turns away from Allah. Ibn Kathir explains that it starts here, in this world. A person may wear what he wants, eat what he wants and live where he wants, but his chest is tight and his heart finds no rest.",
+          exampleAr: "الآية التي تحت هذا الكلام تتكلّم عن حياةٍ ضيّقةٍ صعبةٍ لمن أعرض عن الله. ويشرح ابن كثير أنها تبدأ هنا، في الدنيا. قد يلبس الإنسان ما شاء، ويأكل ما شاء، ويسكن حيث شاء، لكنّ صدره ضيّق وقلبه لا يجد راحة.",
           proof: "And his grave is constricted upon him until his ribs interlace within it.",
           proofAr: "وَيُضَيَّقُ عَلَيْهِ قَبْرُهُ حَتَّى تَخْتَلِفَ فِيهِ أَضْلَاعُهُ",
           ref: "Sunan Abu Dawud, Hadith 4753",
@@ -293,21 +260,21 @@ const GRAVE = {
           extraProofAr: "وَمَنۡ أَعۡرَضَ عَن ذِكۡرِي فَإِنَّ لَهُۥ مَعِيشَةٗ ضَنكٗا وَنَحۡشُرُهُۥ يَوۡمَ ٱلۡقِيَٰمَةِ أَعۡمَىٰ",
           extraRef: "Surah Ta-Ha (20:124)",
           extraRefAr: "سورة طه (٢٠:١٢٤)",
-          note: "A number of the early scholars, among them Ibn Mas'ud and Abu Hurayrah, read \"a constricted life\" in 20:124 as the punishment of the grave specifically — because the verse then moves on to the Day of Resurrection as a separate thing after it. Others read it as a narrowed life in this world. Both readings are held; this is a tafsir difference and not a text, and it is marked as one.",
-          noteAr: "وذهب جماعةٌ من السلف، منهم ابنُ مسعود وأبو هريرة، إلى أنّ ﴿مَعِيشَةٗ ضَنكٗا﴾ في آية طه (١٢٤) هي عذابُ القبر بعينه — لأنّ الآية انتقلت بعدها إلى يوم القيامة أمرًا آخر. وحملها آخرون على ضِيق العيش في الدنيا. والقولان محفوظان، وهذا خلافٌ في التفسير لا نصّ، وقد بُيِّن أنه كذلك.",
+          note: "Other early Muslims, such as Ibn Mas'ud and Abu Sa'id al-Khudri, said that the narrow life in this verse is the punishment of the grave. At-Tabari chose this meaning. Both explanations are in the books of tafsir.",
+          noteAr: "وقال آخرون من المسلمين الأوائل، منهم ابن مسعود وأبو سعيد الخدري، إنّ الحياة الضيّقة في هذه الآية هي عذاب القبر. واختار الطبري هذا المعنى. والشرحان موجودان في كتب التفسير.",
           keys: ["grave squeezing", "grave gets tight", "ribs crushed", "pressure of the grave", "narrow grave", "constricted life", "does the grave squeeze you",
                  "ضمة القبر", "ضيق القبر", "تختلف اضلاعه", "يضيق عليه قبره", "معيشة ضنكا", "هل يضيق القبر"]
         },
         {
           id: "gr-hammer", icon: "🔨",
-          title: "The one with the iron mallet — and it does not happen once",
-          titleAr: "الأعمى الأبكم ومعه المِرزبّة — وليست مرّةً واحدة",
-          simple: "One is appointed for him, blind and mute, holding an iron mallet. If a mountain were struck with it, it would turn to dust. He is struck once. He becomes dust. Then his soul is returned to him — and it begins again.",
-          simpleAr: "يُقيَّض له أعمى أبكم معه مِرزبّةٌ من حديد، لو ضُرب بها جبلٌ لصار ترابًا. فيضربه ضربةً فيصير ترابًا. ثم تُعاد فيه الروح — ويبدأ الأمرُ من جديد.",
-          plain: "Read the narration's own words for the size of it: \"if a mountain were struck with it, it would become dust.\"\n\nHe is struck one blow. He screams — and the scream is heard by everything between the east and the west, EXCEPT men and jinn. Every animal, every bird, everything that hears, hears it. The two kinds who could still act on the warning are the only two who are not allowed to hear it.\n\nHe becomes dust. And then: THEN THE SOUL IS RETURNED TO HIM.",
-          plainAr: "اقرأ لفظ الرواية في مقدارها: «لو ضُرب بها جبلٌ لصار ترابًا».\n\nفيضربه ضربةً واحدة، فيصيح صيحةً يسمعها ما بين المشرق والمغرب إلا الثقلين. فكلُّ دابّةٍ وكلُّ طائرٍ وكلُّ ما يسمع يسمعها؛ والصنفان اللذان يمكن أن يعملا بالنذير هما وحدهما اللذان مُنعا من سماعها.\n\nفيصير ترابًا. ثم: «ثم تُعاد فيه الروح».",
-          example: "That last line is the whole card, and it is why this is worse than any death.\n\nHe was reduced to dust. That should be the end. It is not the end — the soul is put back, and the body is restored, so that it can be done again. And again. For however long the barzakh lasts, which for some people will be thousands of years.\n\nAnd he is deliberately blind and mute. There is nobody to look at, and nobody to be answered by, and no possibility of being reasoned with.\n\nHe ﷺ chose to warn about all of this while sitting at an open grave, and the Companions were so still, al-Bara' said, that it was \"as though birds were on our heads.\"",
-          exampleAr: "والسطرُ الأخير هو البطاقةُ كلُّها، وبه صار هذا أشدَّ من كلِّ موت:\n\nصار ترابًا، وحقُّ ذلك أن يكون النهاية. وليس هو النهاية — فتُعاد الروح، ويُردّ البدن، ليقع الأمرُ مرّةً أخرى. ثم أخرى. ما بقي البرزخ، وهو لبعض الناس ألوفُ السنين.\n\nوجُعل أعمى أبكم قصدًا: فلا أحدَ يُنظر إليه، ولا أحدَ يُجيب، ولا سبيل إلى مراجعة.\n\nوقد اختار ﷺ أن يحذّر من هذا كلِّه وهو جالسٌ عند قبرٍ مفتوح، وسكن الصحابةُ حتى قال البراء: «كأنّما على رؤوسنا الطير».",
+          title: "The blow of the iron hammer",
+          titleAr: "الضربة بالمطرقة الحديد",
+          simple: "He is struck with an iron hammer, and he screams. Everything near him hears it, except people and jinn.",
+          simpleAr: "يُضرب بمطرقةٍ من حديد، فيصرخ. ويسمع صرخته كلّ ما حوله، إلا الإنس والجنّ.",
+          plain: "Al-Bukhari's hadith says that he is struck one blow between his ears, and he screams.\n\nAbu Dawud's narration tells us more about the hammer. If a mountain were hit with it, the mountain would become dust. The one who holds it cannot see and cannot speak. The man becomes dust, and then his soul is returned to him.\n\nWhy do we not hear it? The Prophet ﷺ said that if he were not afraid that we would stop burying our dead, he would ask Allah to let us hear it (Sahih Muslim 2868).",
+          plainAr: "في حديث البخاري أنه يُضرب ضربةً واحدةً بين أذنيه، فيصرخ.\n\nوفي رواية أبي داود وصفٌ أكثر للمطرقة. لو ضُرب بها جبلٌ لصار ترابًا. والذي يمسكها لا يرى ولا يتكلّم. فيصير الرجل ترابًا، ثمّ تُعاد إليه روحه.\n\nولماذا لا نسمع نحن؟ قال النبيّ ﷺ إنه لولا خوفه أن نترك دفن موتانا، لدعا الله أن يُسمعنا (صحيح مسلم ٢٨٦٨).",
+          example: "The Prophet ﷺ said that all the animals hear this punishment (Sahih al-Bukhari 6366). We walk past the graves talking about our lunch, and we hear nothing. So he told us about it in words, so that we would know.\n\nAl-Bara' was there. He said they were sitting beside a grave that was not finished yet, so quiet that it was as if birds were on their heads.",
+          exampleAr: "قال النبيّ ﷺ إنّ البهائم كلّها تسمع هذا العذاب (صحيح البخاري ٦٣٦٦). أمّا نحن فنمرّ بالقبور ونتكلّم عن الغداء، ولا نسمع شيئًا. فأخبرنا هو بالكلام، حتى نعرف.\n\nوكان البراء حاضرًا. قال إنهم كانوا جالسين عند قبرٍ لم ينتهِ حفره بعد، ساكنين كأنّ الطير على رؤوسهم.",
           proof: "Then there is appointed for him one blind and mute, with him an iron mallet — if a mountain were struck with it, it would become dust. He strikes him with it a blow that everything between the east and the west hears, except men and jinn, and he becomes dust. Then the soul is returned to him.",
           proofAr: "ثُمَّ يُقَيَّضُ لَهُ أَعْمَى أَبْكَمُ مَعَهُ مِرْزَبَّةٌ مِنْ حَدِيدٍ، لَوْ ضُرِبَ بِهَا جَبَلٌ لَصَارَ تُرَابًا. فَيَضْرِبُهُ بِهَا ضَرْبَةً يَسْمَعُهَا مَا بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ إِلَّا الثَّقَلَيْنِ فَيَصِيرُ تُرَابًا. ثُمَّ تُعَادُ فِيهِ الرُّوحُ",
           ref: "Sunan Abu Dawud, Hadith 4753",
@@ -323,14 +290,14 @@ const GRAVE = {
         },
         {
           id: "gr-said", icon: "🗣️",
-          title: "And what he says at that point — the Quran records it four times",
-          titleAr: "وماذا يقول عندها — سجّله القرآنُ أربع مرّات",
-          simple: "He asks to be sent back. He asks for a short delay. He wishes he had never been anything at all — he wishes he were dust. Every one of these is a sentence the Quran puts in his mouth, in advance.",
-          simpleAr: "يسأل أن يُردّ. ويسأل تأخيرًا يسيرًا. ويتمنّى ألّا يكون شيئًا أصلًا — يتمنّى أن يكون ترابًا. وكلُّ هذه جملٌ وضعها القرآنُ في فمه سلفًا.",
-          plain: "1. \"MY LORD, SEND ME BACK, that I might do righteousness in that which I left behind.\" Answered: no. (23:99-100)\n\n2. \"MY LORD, IF ONLY YOU WOULD DELAY ME for a brief term, so I could give charity and be among the righteous.\" And the verse after it says: Allah will never delay a soul when its time has come. (63:10-11)\n\n3. \"OH, I WISH THAT I WERE DUST.\" Said by the disbeliever when he sees what his hands sent ahead. (78:40)\n\n4. And when the angels come at the very start, striking their faces and their backs: \"TASTE THE PUNISHMENT OF THE BURNING.\" (8:50)",
-          plainAr: "١. ﴿رَبِّ ٱرۡجِعُونِ ۝ لَعَلِّيٓ أَعۡمَلُ صَٰلِحٗا فِيمَا تَرَكۡتُۚ﴾. والجواب: ﴿كـَلَّآ﴾. [المؤمنون ٩٩-١٠٠]\n\n٢. ﴿رَبِّ لَوۡلَآ أَخَّرۡتَنِيٓ إِلَىٰٓ أَجَلٖ قَرِيبٖ فَأَصَّدَّقَ وَأَكُن مِّنَ ٱلصَّٰلِحِينَ﴾. ثم الآيةُ بعدها: ﴿وَلَن يُؤَخِّرَ ٱللَّهُ نَفۡسًا إِذَا جَآءَ أَجَلُهَاۚ﴾. [المنافقون ١٠-١١]\n\n٣. ﴿وَيَقُولُ ٱلۡكَافِرُ يَٰلَيۡتَنِي كُنتُ تُرَٰبَۢا﴾ — يقولها حين ينظر ما قدّمت يداه. [النبأ ٤٠]\n\n٤. وحين تأتيه الملائكةُ في أوّل الأمر يضربون وجهه وظهره: ﴿وَذُوقُواْ عَذَابَ ٱلۡحَرِيقِ﴾. [الأنفال ٥٠]",
-          example: "Take the third one on its own, because it is the strangest wish in the Quran.\n\nHE WANTS TO BE DUST. Not to be forgiven — he is past asking for that. Not to be given another life. He wants never to have been given a soul at all; he wants to be the same as the ground he was buried in, so that there would be nothing there to punish.\n\nThat is the wish. And it is refused too, because he is not dust — he was made a person, and a person is answerable.\n\nEvery one of these four sentences was written down before you were born so that you would read them while you are still in a position to make them unnecessary.",
-          exampleAr: "خذ الثالثة وحدها، فهي أغربُ أمنيّةٍ في القرآن:\n\nيريد أن يكون ترابًا. لا أن يُغفر له — فقد جاوز طلب ذلك. ولا أن يُعطى عمرًا آخر. وإنما يريد ألّا يكون قد أُعطي روحًا أصلًا؛ يريد أن يكون كالأرض التي دُفن فيها، حتى لا يكون هناك ما يُعذَّب.\n\nهذه هي الأمنيّة، وهي مردودةٌ أيضًا؛ لأنه ليس ترابًا — بل جُعل إنسانًا، والإنسانُ مسؤول.\n\nوهذه الجملُ الأربع كُتبت كلُّها قبل أن تُولد لتقرأها وأنت بعدُ في موضعٍ تستطيع فيه أن تجعلها غيرَ لازمة.",
+          title: "Three wishes that come too late",
+          titleAr: "ثلاث أمنياتٍ تأتي متأخّرة",
+          simple: "He asks to go back. He asks for a little more time. He wishes he were dust. The Quran told us these words early, so that we do not have to say them.",
+          simpleAr: "يطلب أن يرجع. ويطلب وقتًا قليلًا. ويتمنّى لو كان ترابًا. أخبرنا القرآن بهذا الكلام من الآن، حتى لا نقوله نحن.",
+          plain: "1. **To go back.** At the moment of death he asks to return and do the good he left. The answer is no. (23:99-100)\n\n2. **A little more time.** He asks for a short time to give charity and be one of the good people. But Allah does not delay anyone when his time comes. This verse speaks to the believers: give before that moment. (63:10-11)\n\n3. **To be dust.** On the Day of Judgement, when the disbeliever sees what he did, he wishes he had never been a person at all. (78:40)",
+          plainAr: "١. **أن يرجع.** يطلب عند الموت أن يعود ليعمل الخير الذي تركه: ﴿رَبِّ ٱرۡجِعُونِ ۝ لَعَلِّيٓ أَعۡمَلُ صَٰلِحٗا فِيمَا تَرَكۡتُۚ﴾. والجواب: ﴿كـَلَّآ﴾. [المؤمنون ٩٩-١٠٠]\n\n٢. **وقتٌ قليل.** يطلب وقتًا قصيرًا ليتصدّق ويكون من أهل الخير: ﴿رَبِّ لَوۡلَآ أَخَّرۡتَنِيٓ إِلَىٰٓ أَجَلٖ قَرِيبٖ فَأَصَّدَّقَ وَأَكُن مِّنَ ٱلصَّٰلِحِينَ﴾. لكنّ الله لا يؤخّر أحدًا جاء وقته: ﴿وَلَن يُؤَخِّرَ ٱللَّهُ نَفۡسًا إِذَا جَآءَ أَجَلُهَاۚ﴾. وهذه الآية تخاطب المؤمنين: أنفقوا قبل تلك اللحظة. [المنافقون ١٠-١١]\n\n٣. **أن يكون ترابًا.** يوم القيامة، حين يرى الكافر ما عمل، يتمنّى لو لم يكن إنسانًا أصلًا: ﴿وَيَقُولُ ٱلۡكَافِرُ يَٰلَيۡتَنِي كُنتُ تُرَٰبَۢا﴾. [النبأ ٤٠]",
+          example: "Look at the second one. He does not ask for a long life. He asks for a little time, to give some charity and to do some good. You have that little time now. What he will beg for then, you can do today, even with something small.",
+          exampleAr: "انظر إلى الثانية. لا يطلب عمرًا طويلًا. يطلب وقتًا قليلًا ليتصدّق بشيءٍ ويعمل خيرًا. وهذا الوقت القليل عندك الآن. فما سيتمنّاه هو يومها، تستطيع أن تفعله أنت اليوم، ولو بشيءٍ صغير.",
           proof: "And the disbeliever will say: oh, I wish that I were dust.",
           proofAr: "وَيَقُولُ ٱلۡكَافِرُ يَٰلَيۡتَنِي كُنتُ تُرَٰبَۢا",
           ref: "Surah An-Naba (78:40)",
@@ -349,21 +316,21 @@ const GRAVE = {
 
     {
       id: "gg-scale", icon: "📏",
-      title: "Two things to be clear about before you close this",
-      titleAr: "أمران يجب أن يُحرَّرا قبل أن تُغلق هذا",
-      lead: "One about size, and one about who this actually happens to.",
-      leadAr: "أحدُهما في المقدار، والآخر فيمن يقع به هذا حقًّا.",
+      title: "Two things you should know",
+      titleAr: "شيئان يجب أن تعرفهما",
+      lead: "One is about what comes after the grave. The other is about sins that we think are small.",
+      leadAr: "واحدٌ عمّا يأتي بعد القبر، والآخر عن ذنوبٍ نظنّها صغيرة.",
       items: [
         {
           id: "gr-levels", icon: "🪜",
-          title: "This is the first level. It is not the last one.",
-          titleAr: "هذا هو المستوى الأوّل، وليس الأخير",
-          simple: "Everything on this page happens before the Day of Judgement has even started. It is the smaller punishment. The Fire itself comes afterwards, and the Quran calls that one the severest.",
-          simpleAr: "كلُّ ما في هذه الصفحة يقع قبل أن يبدأ يومُ القيامة أصلًا، وهو العذابُ الأدنى. وأمّا النارُ نفسُها فبعده، وسمّاها القرآنُ ﴿أَشَدَّ ٱلۡعَذَابِ﴾.",
-          plain: "Go back to 40:46 and read the two halves in order. Exposed to the Fire morning and evening — that is now, in the barzakh. And on the Day the Hour appears: make them enter THE SEVEREST PUNISHMENT.\n\nSo the grave is not the sentence. It is the holding. The sentence comes after the Day, after the questioning, after the scales and the records and the bridge.\n\nEverything described on the cards above — the narrowing, the mallet, the heat through the door — is the LESSER of the two.",
-          plainAr: "ارجع إلى آية غافر واقرأ نصفيها على ترتيبهما: ﴿ٱلنَّارُ يُعۡرَضُونَ عَلَيۡهَا غُدُوّٗا وَعَشِيّٗاۚ﴾ — وهذا الآن في البرزخ. ﴿وَيَوۡمَ تَقُومُ ٱلسَّاعَةُ أَدۡخِلُوٓاْ ءَالَ فِرۡعَوۡنَ أَشَدَّ ٱلۡعَذَابِ﴾.\n\nفليس القبرُ هو الحكم، وإنما هو الحبسُ الاحتياطيّ. وأمّا الحكمُ فبعد اليوم، وبعد السؤال، وبعد الموازين والصحف والصراط.\n\nوكلُّ ما وُصف في البطاقات المتقدّمة — الضيقُ والمِرزبّة والحرُّ من الباب — هو الأصغرُ من الاثنين.",
-          example: "That is the sentence this whole section was written to make land, and there is no way to soften it: what you have just read is the part that comes BEFORE the punishment.\n\nSo whoever reads this page and thinks he can bear it has misunderstood the arithmetic. He has been shown the corridor, not the room.\n\nAnd the door out of both of them is the same door, it is open right now, and it takes a decision this evening rather than a plan.",
-          exampleAr: "وهذه هي الجملةُ التي كُتب لأجلها هذا القسمُ كلُّه، ولا سبيل إلى تهوينها: أنّ الذي قرأتَه الآن هو ما قبل العذاب.\n\nفمن قرأ هذه الصفحة فظنّ أنه يحتملها فقد أخطأ الحساب؛ إنما عُرض عليه الممرّ لا الغرفة.\n\nوالبابُ الخارجُ منهما جميعًا بابٌ واحد، وهو مفتوحٌ الآن، ويحتاج إلى قرارٍ هذا المساء لا إلى خطّة.",
+          title: "The grave is only the beginning",
+          titleAr: "القبر هو البداية فقط",
+          simple: "All of this happens before the Day of Judgement. What comes after it is bigger, for the good and for the bad.",
+          simpleAr: "كلّ هذا يحدث قبل يوم القيامة. وما بعده أكبر، في الخير وفي الشرّ.",
+          plain: "Look at the verse about Pharaoh's people again. Every morning and every evening they are shown the Fire: that is now, before the Hour. Then, on the Day the Hour comes, they enter the worst punishment. So the punishment of the grave is the smaller one.\n\nIt is the same for the believer, the other way. The door, the wide grave and the good smell are only a small part. Paradise itself comes after them.",
+          plainAr: "انظر مرّةً أخرى إلى الآية التي عن قوم فرعون: ﴿ٱلنَّارُ يُعۡرَضُونَ عَلَيۡهَا غُدُوّٗا وَعَشِيّٗاۚ﴾. هذا الآن، قبل الساعة. ثمّ تقول الآية: ﴿وَيَوۡمَ تَقُومُ ٱلسَّاعَةُ أَدۡخِلُوٓاْ ءَالَ فِرۡعَوۡنَ أَشَدَّ ٱلۡعَذَابِ﴾. فعذاب القبر هو الأصغر.\n\nوالمؤمن كذلك في الجهة الأخرى. الباب، والقبر الواسع، والرائحة الطيّبة، كلّها جزءٌ صغير. والجنّة نفسها تأتي بعدها.",
+          example: "'Uthman, may Allah be pleased with him, used to cry beside a grave until his beard was wet. Someone asked him: you hear about Paradise and Hell and you do not cry, and you cry at this? He said that the Prophet ﷺ taught him: the grave is the first stop, and whoever is safe from it will find what comes after it easier (at-Tirmidhi 2308).",
+          exampleAr: "كان عثمان رضي الله عنه يبكي عند القبر حتى تبتلّ لحيته. فقيل له: تُذكر الجنّة والنار فلا تبكي، وتبكي من هذا؟ فقال إنّ النبيّ ﷺ علّمه أنّ القبر أوّل منزل، ومن نجا منه فما بعده أسهل (جامع الترمذي ٢٣٠٨).",
           proof: "The Fire — they are exposed to it morning and evening. And the Day the Hour appears: make the people of Pharaoh enter the severest punishment.",
           proofAr: "ٱلنَّارُ يُعۡرَضُونَ عَلَيۡهَا غُدُوّٗا وَعَشِيّٗاۚ وَيَوۡمَ تَقُومُ ٱلسَّاعَةُ أَدۡخِلُوٓاْ ءَالَ فِرۡعَوۡنَ أَشَدَّ ٱلۡعَذَابِ",
           ref: "Surah Ghafir (40:46)",
@@ -371,25 +338,25 @@ const GRAVE = {
           strength: "The Quran",
           strengthAr: "القرآن الكريم",
           link: "judgement.html#the-day",
-          linkEn: "What comes after it: the Day, stage by stage →",
-          linkAr: "وما بعده: اليوم، منزلةً منزلة ←",
+          linkEn: "What comes next: the Day itself, step by step →",
+          linkAr: "ماذا بعد القبر؟ يوم القيامة، خطوةً خطوة ←",
           keys: ["is the grave worse than hell", "levels of punishment", "before the day of judgement", "lesser punishment", "what comes after the grave", "adhab al adna",
                  "هل عذاب القبر اشد", "مراتب العذاب", "قبل يوم القيامة", "العذاب الادنى", "ماذا بعد القبر", "اشد العذاب"]
         },
         {
           id: "gr-small", icon: "💧",
-          title: "And it is not only for the great sins",
-          titleAr: "وليس للكبائر وحدها",
-          simple: "He passed two graves and said both were being punished — and not for something they thought was big. One did not shield himself from his urine. The other carried people's words between them.",
-          simpleAr: "مرّ ﷺ بقبرين فقال: إنهما ليُعذَّبان، وما يُعذَّبان في كبير. أمّا أحدُهما فكان لا يستتر من بوله، وأمّا الآخر فكان يمشي بالنميمة.",
-          plain: "This hadith is in al-Bukhari and it is the one that removes every excuse.\n\nNeither man was an idolater. Neither had killed anyone. One was careless about splashes of urine on his clothes — a matter of purity, the kind of thing a person shrugs at. The other repeated to one person what another had said about him.\n\n\"And they are not being punished for something great\" — meaning, in their own estimation. It was great enough.",
-          plainAr: "هذا الحديثُ في البخاري، وهو الذي يرفع كلَّ عذر.\n\nلم يكن واحدٌ منهما مشركًا، ولا قاتلًا. وإنما كان أحدُهما يتساهل في إصابة البول ثوبَه — وهو بابُ طهارة، ممّا يتهاون فيه الناس. وكان الآخرُ ينقل إلى الرجل ما قيل فيه.\n\nوقوله «وما يُعذَّبان في كبير» أي في كبيرٍ عندهما. وقد كان كبيرًا بما يكفي.",
-          example: "Now put that beside the section above. The narrowing, the door, the mallet — those were described for the one who could not answer at all. And here are two men who presumably could answer, being punished for two habits that would not make anybody's list.\n\nWhich means the question this page leaves you with is not \"am I a disbeliever?\" Almost nobody reading this is asking that. It is: what am I doing every single day that I have decided is not big?",
-          exampleAr: "ثم ضَعْ هذا إلى جانب القسم المتقدّم: فالضيقُ والبابُ والمِرزبّة إنما وُصفت لمن لم يستطع جوابًا. وهذان رجلان يُفترض أنهما يُجيبان، ويُعذَّبان بخصلتين لا تردان في عدِّ أحد.\n\nومعنى ذلك أنّ السؤال الذي تتركك به هذه الصفحة ليس: أكافرٌ أنا؟ فلا يكاد يسأل هذا أحدٌ ممّن يقرأ. وإنما هو: ما الذي أفعله كلَّ يومٍ وقد قرّرتُ أنه ليس بكبير؟",
+          title: "Not only for the big sins",
+          titleAr: "وليس للذنوب الكبيرة المشهورة وحدها",
+          simple: "The Prophet ﷺ passed by two graves and said that both people in them were being punished. One used to carry bad talk between people. The other did not keep himself clean from his urine.",
+          simpleAr: "مرّ النبيّ ﷺ بقبرين، فقال إنّ من فيهما يُعذَّبان. أحدهما كان ينقل كلام السوء بين الناس. والآخر كان لا يحترز من بوله.",
+          plain: "These two men are not said to have killed or stolen. One of them told people what others had said about them, and so people began to hate each other. The other was careless when he used the toilet, so he was not clean for prayer.\n\nThe Prophet ﷺ said that they were not being punished for something big. Then he said: yes, it is. Scholars explain that the two men thought it was small, or that it was easy to avoid, but it was big with Allah.",
+          plainAr: "لم يُذكر أنّ هذين الرجلين قتلا أو سرقا. أحدهما كان يخبر الناس بما قاله غيرهم عنهم، فيكره بعضهم بعضًا. والآخر كان يتهاون عند قضاء الحاجة، فلا يكون طاهرًا للصلاة.\n\nوقال النبيّ ﷺ إنهما لا يُعذَّبان في شيءٍ كبير. ثمّ قال: بلى. ويشرح العلماء ذلك بأنّ الرجلين كانا يظنّانه صغيرًا، أو كان تركه سهلًا عليهما، وهو عند الله كبير.",
+          example: "Today it may be a screenshot. Someone writes something about your friend in a group, and you send it to him: look what he said about you. It takes two seconds, and two friends become enemies. That is what one of these men used to do.",
+          exampleAr: "واليوم قد تكون صورةً من شاشة الهاتف. يكتب أحدهم شيئًا عن صديقك في مجموعة، فترسلها إليه: انظر ماذا قال عنك. ثانيتان فقط، ويصير الصديقان عدوّين. وهذا ما كان يفعله أحد الرجلين.",
           proof: "He passed by two graves and said: they are both being punished, and they are not being punished for something great. Then he said: rather — one of them used to go about with tale-carrying, and the other did not shield himself from his urine.",
           proofAr: "مَرَّ ﷺ عَلَى قَبْرَيْنِ فَقَالَ: إِنَّهُمَا لَيُعَذَّبَانِ، وَمَا يُعَذَّبَانِ مِنْ كَبِيرٍ. ثُمَّ قَالَ: بَلَى، أَمَّا أَحَدُهُمَا فَكَانَ يَسْعَى بِالنَّمِيمَةِ، وَأَمَّا أَحَدُهُمَا فَكَانَ لَا يَسْتَتِرُ مِنْ بَوْلِهِ",
-          ref: "Sahih al-Bukhari, Book of Funerals, Hadith 1378",
-          refAr: "صحيح البخاري، كتاب الجنائز، حديث ١٣٧٨",
+          ref: "Sahih al-Bukhari 1378 and 6055; Sahih Muslim 292, from Ibn 'Abbas",
+          refAr: "صحيح البخاري ١٣٧٨ و٦٠٥٥، وصحيح مسلم ٢٩٢، عن ابن عبّاس",
           strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
           strengthAr: "صحيح — متفق عليه (البخاري ومسلم)",
           keys: ["punished for small things", "two graves", "urine and gossip", "small sins punished", "is it only for kafir", "am i safe", "minor sins grave",
@@ -400,52 +367,52 @@ const GRAVE = {
 
     {
       id: "gg-today", icon: "🕯️",
-      title: "So what do you do today",
-      titleAr: "فماذا تصنع اليوم؟",
-      lead: "Fear that produces nothing is wasted. Two cards, and both of them are things you can start before you sleep.",
-      leadAr: "خوفٌ لا يُنتج شيئًا خوفٌ ضائع. بطاقتان، وكلتاهما ممّا يمكن أن تبدأه قبل أن تنام.",
+      title: "What can you do today?",
+      titleAr: "ماذا تفعل اليوم؟",
+      lead: "Two cards. You can start with both of them tonight.",
+      leadAr: "بطاقتان، وتستطيع أن تبدأ بهما الليلة.",
       items: [
         {
           id: "gr-protect", icon: "🛡️",
-          title: "What he ﷺ actually told us to do about it",
-          titleAr: "بمَ أمرنا ﷺ في هذا",
-          simple: "He asked for protection from the punishment of the grave inside every prayer, and told the Companions to do the same. Say it. And leave behind something that keeps working after you.",
-          simpleAr: "كان يستعيذ من عذاب القبر في كلِّ صلاة، وأمر أصحابه بذلك. فقلها. واترك خلفك ما يبقى عملُه بعدك.",
-          plain: "FIRST: the dua, inside the prayer, before the salam. He ﷺ said it himself and taught it — \"O Allah, I seek refuge in You from the punishment of the grave.\" A man who says that in five prayers a day says it thirty-five times a week without adding a minute to anything.\n\nSECOND: the deeds that do not stop when you do. He ﷺ said that when a person dies his deeds are cut off except from three — an ongoing charity, knowledge that people benefit from, and a righteous child who prays for him.\n\nThose three keep depositing into the account of a man who can no longer earn anything.",
-          plainAr: "الأوّل: الدعاء في الصلاة قبل السلام. قاله ﷺ وعلّمه: «اللهمّ إني أعوذ بك من عذاب القبر». ومن قالها في خمس صلواتٍ قالها خمسًا وثلاثين مرّةً في الأسبوع من غير أن يزيد على وقته دقيقة.\n\nوالثاني: الأعمالُ التي لا تنقطع بانقطاعك. قال ﷺ إنّ الإنسان إذا مات انقطع عمله إلا من ثلاث: صدقةٍ جارية، أو علمٍ يُنتفع به، أو ولدٍ صالحٍ يدعو له.\n\nفهذه الثلاثُ تظلّ تُودِع في حساب رجلٍ لم يعد يقدر أن يكسب شيئًا.",
-          example: "And a third thing, which is the one this whole page has been arguing for: the two graves were punished for urine and for gossip. So the protection is not only a dua and an endowment. It is the two habits.\n\nWash properly. Stop carrying what one person said about another. Those are not small acts of piety — those are the two that were named.",
-          exampleAr: "وأمرٌ ثالث، وهو الذي يحاجّ له هذا القسمُ كلُّه: أنّ القبرين إنما عُذّبا في البول والنميمة. فليست الوقايةُ دعاءً ووقفًا فقط، وإنما هي الخصلتان.\n\nفأحسِن الطهارة، وكُفَّ عن نقل كلام الناس بعضهم إلى بعض. وليستا نافلتين صغيرتين، وإنما هما الاثنتان اللتان سُمّيتا.",
+          title: "What the Prophet ﷺ taught us to do",
+          titleAr: "ماذا علّمنا النبيّ ﷺ أن نفعل؟",
+          simple: "Say one short dua in every prayer. Leave something good that goes on after you. And stay away from the two habits above.",
+          simpleAr: "قُل دعاءً قصيرًا في كلّ صلاة. واترك شيئًا طيّبًا يستمرّ بعدك. وابتعد عن العادتين اللتين قرأتَ عنهما.",
+          plain: "**First, the dua.** At the end of the prayer, after the tashahhud and before the salam, he ﷺ told us to ask Allah to protect us from four things: the punishment of Hell, the punishment of the grave, the trials of life and death, and the trial of the Dajjal (Sahih Muslim 588).\n\n**Second, something that goes on after you.** When a person dies, his work stops, except three things: charity that keeps helping, knowledge that people use, and a good child who prays for him.\n\n**Third, the two habits.** Clean yourself well after the toilet, and do not carry bad talk from one person to another.",
+          plainAr: "**أوّلًا، الدعاء.** في آخر الصلاة، بعد التشهّد وقبل السلام، أمرنا ﷺ أن نطلب من الله أن يحمينا من أربعة أشياء: عذاب جهنّم، وعذاب القبر، وفتن الحياة والموت، وفتنة الدجّال (صحيح مسلم ٥٨٨).\n\n**ثانيًا، شيءٌ يستمرّ بعدك.** إذا مات الإنسان توقّف عمله إلا من ثلاثة: صدقةٌ يستمرّ نفعها، وعلمٌ ينتفع به الناس، وولدٌ صالحٌ يدعو له.\n\n**ثالثًا، العادتان.** نظّف نفسك جيّدًا بعد قضاء الحاجة، ولا تنقل كلام السوء من شخصٍ إلى آخر.",
+          example: "Charity that goes on can be small: a water cooler in your street, a share in a well, a Quran in a mosque, a wheelchair for a hospital. Knowledge that goes on can be one thing you taught your child, or something useful you sent to a friend and he acted on it.",
+          exampleAr: "الصدقة المستمرّة قد تكون صغيرة: مبرّد ماءٍ في شارعك، أو سهمٌ في بئر، أو مصحفٌ في مسجد، أو كرسيٌّ متحرّكٌ لمستشفى. والعلم المستمرّ قد يكون شيئًا واحدًا علّمته لابنك، أو كلامًا نافعًا أرسلته إلى صديقٍ فعمل به.",
           proof: "O Allah, I seek refuge in You from the punishment of the grave.",
           proofAr: "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ",
           ref: "Sahih al-Bukhari, Book of Funerals, Hadith 1377",
           refAr: "صحيح البخاري، كتاب الجنائز، حديث ١٣٧٧",
           strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
           strengthAr: "صحيح — متفق عليه (البخاري ومسلم)",
-          extraProof: "When a person dies, his deeds are cut off from him except three: an ongoing charity, knowledge that is benefited from, and a righteous child who supplicates for him.",
-          extraProofAr: "إِذَا مَاتَ الْإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثٍ: صَدَقَةٍ جَارِيَةٍ، أَوْ عِلْمٍ يُنْتَفَعُ بِهِ، أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ",
-          extraRef: "Jami' at-Tirmidhi, Hadith 1376",
-          extraRefAr: "جامع الترمذي، حديث ١٣٧٦",
+          extraProof: "When a person dies, his deeds stop, except three: a charity that goes on, knowledge that people benefit from, or a righteous child who prays for him.",
+          extraProofAr: "إِذَا مَاتَ الْإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثَةٍ: إِلَّا مِنْ صَدَقَةٍ جَارِيَةٍ، أَوْ عِلْمٍ يُنْتَفَعُ بِهِ، أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ",
+          extraRef: "Sahih Muslim 1631, from Abu Hurayrah",
+          extraRefAr: "صحيح مسلم ١٦٣١، عن أبي هريرة",
           keys: ["protection from grave punishment", "dua for the grave", "how to avoid punishment of the grave", "sadaqah jariyah", "ongoing charity", "what saves you in the grave", "dua before salam",
                  "الحماية من عذاب القبر", "دعاء عذاب القبر", "كيف انجو من عذاب القبر", "صدقة جارية", "علم ينتفع به", "ولد صالح", "ما ينجيك في القبر"]
         },
         {
           id: "gr-choice", icon: "🪞",
-          title: "Which of the two do you want to be lying there?",
-          titleAr: "فأيَّ الرجلين تريد أن تكون؟",
-          simple: "Both men in this section are in a hole in the ground. Both were washed and carried and buried by people who loved them. From the outside there is no difference at all. The difference is entirely what they did before they got there.",
-          simpleAr: "كلا الرجلين في هذا القسم في حفرةٍ في الأرض. وكلاهما غُسّل وحُمل ودُفن بأيدي من أحبّوه. ولا فرق بينهما من الخارج أبدًا. وإنما الفرقُ كلُّه فيما عملاه قبل أن يبلغا ذلك.",
-          plain: "Two graves. Same soil, same shroud, same prayer said over both. One is widened and one is narrowed, and nobody standing at the surface could tell you which is which.\n\nThat is the honest end of this section. Not a threat — a description of where a life is settled, and of the fact that it is settled by then.\n\nYou are, right now, in the only part of this that you control.",
-          plainAr: "قبران: التربةُ واحدة، والكفنُ واحد، والصلاةُ التي صُلّيت عليهما واحدة. يُوسَّع أحدُهما ويُضيَّق الآخر، ولا يستطيع واقفٌ على وجه الأرض أن يخبرك أيُّهما أيّ.\n\nوهذه خاتمةُ القسم بصدق: ليست تهديدًا، وإنما هي وصفٌ للموضع الذي يُحسم فيه أمرُ العمر، وأنه يكون قد حُسم عنده.\n\nوأنت الآن في الجزء الوحيد من هذا الذي تملكه.",
-          example: "So the question is not theoretical and it is not for later. If you were buried this Friday, which of the two cards above describes what happens at the graveside?\n\nAnd whatever the answer is, it is not fixed yet. That is the entire reason this was told to us in advance and in this much detail — a man who is already in the grave does not need to be warned about the grave. You do.",
-          exampleAr: "فالسؤال ليس نظريًّا ولا هو لغدٍ: لو دُفنتَ الجمعةَ القادمة، فأيُّ البطاقتين المتقدّمتين يصف ما يجري عند قبرك؟\n\nومهما يكن الجواب فإنه لم يُقفل بعد. وهذا هو سببُ إخبارنا بهذا سلفًا وبهذا التفصيل كلِّه: فالذي صار في قبره لا يحتاج أن يُنذَر بالقبر. وإنما تحتاجه أنت.",
+          title: "Two graves that look the same from outside",
+          titleAr: "قبران متشابهان من الخارج",
+          simple: "The difference between them is what each person did before he got there.",
+          simpleAr: "الفرق بينهما هو ما عمله كلّ واحدٍ قبل أن يصل إلى هناك.",
+          plain: "The same earth, the same white cloth, the same prayer over both. One grave becomes wide and the other becomes narrow, and nobody standing above them can know.\n\nThis was not told to us so that we would guess about other people. It was told to us for ourselves.",
+          plainAr: "ترابٌ واحد، وكفنٌ واحد، وصلاةٌ واحدة. ثمّ يتّسع قبرٌ ويضيق الآخر، ولا يعرف ذلك أحدٌ من الواقفين فوقهما.\n\nولم نُخبَر بهذا لنظنّ الظنون في غيرنا. أُخبرنا به من أجل أنفسنا.",
+          example: "Ask yourself one question tonight: if it were today, what would I want to have fixed? A prayer I keep missing, a person I hurt, money that is not mine. Choose one, and begin with it tomorrow morning. A person in the grave can no longer do that. You still can.",
+          exampleAr: "اسأل نفسك الليلة سؤالًا واحدًا: لو كان اليوم، فما الذي كنتُ أتمنّى أن أكون قد أصلحته؟ صلاةٌ أتركها، أو إنسانٌ آذيته، أو مالٌ ليس لي. اختر واحدًا، وابدأ به غدًا في الصباح. من في القبر لم يعد يستطيع ذلك. وأنت ما زلت تستطيع.",
           proof: "Allah keeps firm those who believe with the firm word, in the life of this world and in the Hereafter.",
           proofAr: "يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ بِٱلۡقَوۡلِ ٱلثَّابِتِ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا وَفِي ٱلۡأٓخِرَةِۖ",
-          ref: "Surah Ibrahim (14:27) — and he ﷺ said this was revealed about the questioning in the grave: Sahih al-Bukhari, Hadith 1369",
-          refAr: "سورة إبراهيم (١٤:٢٧) — وقال ﷺ إنها نزلت في سؤال القبر: صحيح البخاري، حديث ١٣٦٩",
-          strength: "The Quran, and a Sahih hadith for the occasion of its revelation",
-          strengthAr: "القرآن الكريم، وحديثٌ صحيح في سبب نزولها",
-          note: "Read the verse once more. Being kept firm THERE is described as something Allah does — and the same verse says He does it for \"those who believe\", in the life of this world FIRST and in the Hereafter after it. The firmness you are given at the questioning is the firmness you practised here. That is the whole answer to \"what do I do today.\"",
-          noteAr: "أعد قراءة الآية: فالتثبيتُ هناك فعلُ الله — والآيةُ نفسُها تجعله للذين آمنوا ﴿فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا﴾ أوّلًا ثم ﴿وَفِي ٱلۡأٓخِرَةِۖ﴾. فالثباتُ الذي تُعطاه عند السؤال هو الثباتُ الذي تمرّنتَ عليه هنا. وهذا هو جوابُ «ماذا أصنع اليوم» كلُّه.",
+          ref: "Surah Ibrahim (14:27). The Prophet ﷺ said it is about the questions in the grave (Sahih al-Bukhari 1369)",
+          refAr: "سورة إبراهيم (١٤:٢٧). وقال النبيّ ﷺ إنها في سؤال القبر (صحيح البخاري ١٣٦٩)",
+          strength: "The Quran, and a Sahih hadith that explains it",
+          strengthAr: "القرآن الكريم، ومعه حديثٌ صحيحٌ يشرحها",
+          note: "Read the verse once more. Allah makes the believers firm in this life first, and then in the next. So the small steps you take today are also a help for you there.",
+          noteAr: "اقرأ الآية مرّةً أخرى. يثبّت الله المؤمنين في الدنيا أوّلًا، ثمّ في الآخرة. فالخطوات الصغيرة التي تمشيها اليوم عونٌ لك هناك أيضًا.",
           keys: ["which one will i be", "am i ready to die", "what if i died today", "how do i prepare for death", "i am scared of the grave", "i want to change", "where do i start",
                  "اي الرجلين اكون", "هل انا مستعد للموت", "لو مت اليوم", "كيف استعد للموت", "اخاف من القبر", "اريد ان اتغير", "من اين ابدا"]
         }
@@ -453,6 +420,6 @@ const GRAVE = {
     }
   ],
 
-  closing: "Nothing in this section was written to frighten you for its own sake, and nothing in it was added for effect — every image on the hard cards is quoted from al-Bukhari or from Abu Dawud's narration of al-Bara', and where a famous detail could not be verified it was named and left unquoted. The reason to read it is the one the Prophet ﷺ gave when he sat at an open grave and told his Companions this: it is being described in advance because in advance is the only time the description is any use.",
-  closingAr: "لم يُكتب شيءٌ في هذا القسم للتخويف لذاته، ولم يُزد فيه شيءٌ للتهويل — فكلُّ صورةٍ في البطاقات الشديدة منقولةٌ من البخاري أو من رواية أبي داود لحديث البراء، وما لم يمكن توثيقُه من المشهور سُمّي ولم يُنقل بلفظه. وإنما عِلّةُ قراءته هي التي ذكرها النبيُّ ﷺ حين جلس عند قبرٍ مفتوحٍ فحدّث أصحابه بهذا: أنه يُوصف سلفًا، لأنّ السلف هو الوقتُ الوحيد الذي ينفع فيه الوصف."
+  closing: "If this section made you afraid, that is not a bad thing, as long as it makes you do something. The Prophet ﷺ told his companions about the grave while they were alive, so that they would get ready.\n\nAnd do not lose hope. Allah is kinder to His servants than a mother is to her child (Sahih al-Bukhari 5999), and He accepts repentance until the soul reaches the throat (at-Tirmidhi 3537, graded Hasan by al-Albani). So begin with the one thing you chose.",
+  closingAr: "إن أخافك هذا القسم فليس ذلك سيّئًا، ما دام يدفعك إلى العمل. حدّث النبيّ ﷺ أصحابه عن القبر وهم أحياء، حتى يستعدّوا.\n\nولا تفقد الأمل. فالله أرحم بعباده من الأمّ بولدها (صحيح البخاري ٥٩٩٩)، ويقبل التوبة ما لم تصل الروح إلى الحلق (جامع الترمذي ٣٥٣٧، وحسّنه الألباني). فابدأ بالشيء الواحد الذي اخترته."
 };

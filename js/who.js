@@ -246,6 +246,8 @@ const WHO = {
           extraProofAr: "إِنَّ عِظَمَ الْجَزَاءِ مَعَ عِظَمِ الْبَلَاءِ، وَإِنَّ اللَّهَ إِذَا أَحَبَّ قَوْمًا ابْتَلَاهُمْ، فَمَنْ رَضِيَ فَلَهُ الرِّضَا، وَمَنْ سَخِطَ فَلَهُ السَّخَطُ",
           extraRef: "Jami' at-Tirmidhi, Chapters on Zuhd, Hadith 2396",
           extraRefAr: "جامع الترمذي، أبواب الزهد، حديث ٢٣٩٦",
+          extraStrength: "Outside the two Sahihs — graded Hasan by at-Tirmidhi and al-Albani",
+          extraStrengthAr: "خارج الصحيحين — حسّنه الترمذي والألباني",
           note: "That second narration is outside the two Sahihs — at-Tirmidhi graded it Strong but singly narrated (gharib), and it is graded Strong by later scholars. The first, in al-Bukhari and Muslim, carries the ruling on its own and needs no support.",
           noteAr: "والحديثُ الثاني خارج الصحيحين — قال فيه الترمذي: حسنٌ غريب، وحسّنه من بعده. والأوّلُ في الصحيحين، وهو قائمٌ بنفسه لا يحتاج إلى عاضد.",
           keys: ["why is my life so hard", "why is allah testing me", "i am suffering", "what do i get for this pain", "reward for hardship", "does allah still love me", "illness reward", "sabr",

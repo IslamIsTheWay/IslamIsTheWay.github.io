@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612292240" />
+  <link rel="stylesheet" href="css/style.css?v=202612300022" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="canonical" href="https://livebythequran.com/ar/prophets.html" />
   <!-- twins: tools/arpages.py -->
@@ -137,8 +137,8 @@
     </div>
   </footer>
 
-  <script src="js/data.js?v=202612292240"></script>
-  <script src="js/lives.js?v=202612292240"></script>
+  <script src="js/data.js?v=202612300022"></script>
+  <script src="js/lives.js?v=202612300022"></script>
   <script>
     const grid = document.getElementById("prophetsGrid");
     /* Searched with the site's one person scorer (iitwScorePeople in
@@ -202,7 +202,7 @@
         <div class="life-part">
           ${head(icon, enHead, arHead)}
           ${en ? `<p class="en-only">${en}</p>` : ""}
-          ${ar ? `<p dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${ar}</p>` : ""}
+          ${ar ? `<p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${ar}</p>` : ""}
         </div>` : "";
       return `
         <button type="button" class="life-toggle" data-life="${id}"><span class="en-only">📖 Read the full story</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">📖 اقرأ القصة كاملة</span></button>
@@ -210,7 +210,7 @@
           ${L.message ? `<div class="life-message">
               ${head("📣", "His message", "رسالته")}
               <p class="en-only">${L.message}</p>
-              <p dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${L.messageAr}</p>
+              <p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${L.messageAr}</p>
             </div>` : ""}
           ${part("🕰️", "The world he was sent into", "الحال التي بُعث فيها", L.before, L.beforeAr)}
           ${part("🌙", "How his call began", "كيف بدأت دعوته", L.islam, L.islamAr)}
@@ -281,7 +281,7 @@
                  is a hadith and is printed as one, in «» */
               /[\u06E1\u06E2\u06ED\u0656\u0657\u065E]/.test(p.quran) ? p.quran : "«" + p.quran + "»"} <button class="speak-btn" data-lang="ar" title="Listen">🔊</button></p>
             <p class="en-only">${p.en}</p>
-            ${p.arSame ? "" : `<p dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${p.ar}</p>`}
+            ${p.arSame ? "" : `<p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${p.ar}</p>`}
             <div class="refs"><span>${p.ref}</span></div>
           </div>`).join("")}
         </div>
@@ -289,13 +289,13 @@
         <div class="declarations">
           <h3 class="decl-head"><span class="en-only">${ONE_RELIGION.declarationsTitle}</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;font-weight:400;">${ONE_RELIGION.declarationsTitleAr}</span></h3>
           <p class="en-only">${ONE_RELIGION.declarationsIntro}</p>
-          <p dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${ONE_RELIGION.declarationsIntroAr}</p>
+          <p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${ONE_RELIGION.declarationsIntroAr}</p>
           <div class="decl-grid">
             ${ONE_RELIGION.declarations.map(d => `<div class="decl-card">
               <div class="decl-who"><span class="en-only">${d.who}</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;font-weight:400;">${d.whoAr}</span></div>
               <p class="decl-arabic" dir="rtl" data-speak>${d.quran} <button class="speak-btn" data-lang="ar" title="Listen">🔊</button></p>
               <p class="en-only">${d.en}</p>
-              ${d.arSame ? "" : `<p dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${d.ar}</p>`}
+              ${d.arSame ? "" : `<p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;line-height:2;">${d.ar}</p>`}
               <div class="refs"><span>${d.ref}</span></div>
             </div>`).join("")}
           </div>
@@ -306,11 +306,11 @@
     if (window.applyI18n) window.applyI18n();
     document.getElementById("prophetSearch").addEventListener("input", e => renderProphets(e.target.value));
   </script>
-  <script src="js/wordlens.js?v=202612292240"></script>
-  <script src="js/resume.js?v=202612292240"></script>
-  <script src="js/main.js?v=202612292240"></script>
-  <script src="js/reading.js?v=202612292240"></script>
-  <script src="js/nav.js?v=202612292240"></script>
-  <script src="js/i18n.js?v=202612292240"></script>
+  <script src="js/wordlens.js?v=202612300022"></script>
+  <script src="js/resume.js?v=202612300022"></script>
+  <script src="js/main.js?v=202612300022"></script>
+  <script src="js/reading.js?v=202612300022"></script>
+  <script src="js/nav.js?v=202612300022"></script>
+  <script src="js/i18n.js?v=202612300022"></script>
 </body>
 </html>

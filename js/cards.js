@@ -2,21 +2,14 @@
    THE GROUPED-CARD RENDERER — مُصيّر البطاقات المشترك
    Loaded by guidance.html and by judgement.html.
 
-   WHY IT IS A FILE AND NOT INLINE. The grave section is asked
-   for on both pages, and the owner's standing rule is that the
-   same words are never written twice. One dataset rendered in
-   two places obeys that; two copies of a renderer do not, and
-   they drift the first time one of them is corrected.
+   WHY IT IS A FILE AND NOT INLINE. Two pages draw cards of this
+   shape, and two copies of a renderer drift apart the first time
+   one of them is corrected.
 
    Everything here was inline in guidance.html and moved across
    unchanged, with one addition: `simple`.
 
-   THE `simple` FIELD IS HIS REQUEST, in his words:
-
-     "add a simple box... because some as you have are somehow
-      complicated and not easy to understand."
-
-   So a card may open with two or three very short sentences in
+   THE `simple` FIELD: a card may open with two or three very short sentences in
    the plainest words available, rendered above the title's own
    explanation. It is optional — cards without it are unchanged.
 
@@ -33,6 +26,7 @@
        example?, exampleAr?,
        proof?, proofAr?, ref?, refAr?, strength?, strengthAr?,
        extraProof?, extraProofAr?, extraRef?, extraRefAr?,
+       extraStrength?, extraStrengthAr? (only when it is not a verse, al-Bukhari or Muslim),
        note?, noteAr?,              <- rendered by renderGrouped
        link?, linkEn?, linkAr?,
        keys: [] }
@@ -59,6 +53,21 @@
         ${(str || strAr) ? `<div class="pl-grade"><span class="en-only">${str || ""}</span><span class="ar-only" dir="rtl">${strAr || str || ""}</span></div>` : ""}
       </div>`;
     }
+    /* The second proof has a grade of its own. It used to be given the first
+       one's, so a verse could be labelled "Outside the two Sahihs" and a
+       hadith "The Quran" (58 cards, found 29 Dec 2026). A verse and the two
+       Sahihs name themselves; anything else says so in extraStrength. */
+    function plSecond(it) {
+      const r = it.extraRef || "";
+      const b = /Sahih al-Bukhari/.test(r), m = /Sahih Muslim/.test(r);
+      const g = it.extraStrength ? [it.extraStrength, it.extraStrengthAr]
+        : /^Surah/.test(r) ? ["The Quran", "القرآن الكريم"]
+        : b && m ? ["Sahih — in al-Bukhari and Muslim", "صحيح — في البخاري ومسلم"]
+        : b ? ["Sahih — narrated by al-Bukhari", "صحيح — رواه البخاري"]
+        : m ? ["Sahih — narrated by Muslim", "صحيح — رواه مسلم"] : ["", ""];
+      return plProof({ p: it.extraProof, pa: it.extraProofAr, r: r, ra: it.extraRefAr, s: g[0], sa: g[1] },
+        "p", "pa", "r", "ra", "s", "sa");
+    }
     function plCard(it) {
       return `<div class="pl-card" id="${it.id}">
         <div class="pl-card-head">
@@ -79,7 +88,7 @@
           ${plPair(it.example, it.exampleAr)}
         </div>` : ""}
         ${plProof(it, "proof", "proofAr", "ref", "refAr", "strength", "strengthAr")}
-        ${plProof(it, "extraProof", "extraProofAr", "extraRef", "extraRefAr", "strength", "strengthAr")}
+        ${plSecond(it)}
         ${it.link ? `<a class="pl-go" href="${it.link}"><span class="en-only">${it.linkEn}</span><span class="ar-only" dir="rtl">${it.linkAr}</span></a>` : ""}
       </div>`;
     }

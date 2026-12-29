@@ -768,7 +768,7 @@ def judgement_stages_and_journey(ctx):
     check(pg.evaluate("!/The end itself/.test(document.getElementById('signsBox').textContent)"),
           "the signs section still retells the end")
     first = pg.evaluate("[...document.querySelectorAll('#signsBox .tad-surah-head')].map(e => e.textContent)[0] || ''")
-    check("smaller signs" in first, "the smaller signs no longer come first in the signs section: %r" % first)
+    check("small signs" in first, "the small signs no longer come first in the signs section: %r" % first)
     check(pg.evaluate("(() => { const c = document.querySelector('#aloneBox > .judge-card'); return !!c && c.id === 'j-alone' && !c.querySelector('.judge-num'); })()"),
           "the closing does not open with the unnumbered 'stand alone' card")
     pg.click("#j-bridge .judge-more > summary")
@@ -808,7 +808,7 @@ def judgement_mountain_of_gold(ctx):
     check(-5 < top < 400, "a link to judgement.html#tr-ice did not land on the card (top %d)" % top)
     switch_language(pg)
     txt = pg.inner_text("#jTreasureBox")
-    check("جبلُ الذهب" in txt and "The mountain of gold" not in txt and "In plain words" not in txt,
+    check("جبل الذهب" in txt and "The mountain of gold" not in txt and "In plain words" not in txt,
           "the section is not in Arabic after switching: " + txt[:80])
     return pg
 
@@ -1140,11 +1140,12 @@ def guidance_no_fragment_answers(ctx):
         pg.wait_for_timeout(1500)
         return pg.inner_text("#guidanceResults")
     out = ask("The mountain of gold at\u060c the end of the time.")
-    check("take nothing from it" in out, "the owner's question did not reach the mountain of gold")
+    check("Take nothing from it" in out, "the owner's question did not reach the mountain of gold")
+    check("**" not in out, "the answer shows raw asterisks: " + out[max(0, out.find("**") - 60):][:140])
     for junk in ("Hoarding and Withholding Charity", "two qirat", "End the night with Witr", "Feeding animals"):
         check(junk not in out, "a one-word match is back under the answer: " + junk)
     out = ask("جبل الذهب في آخر الزمان")
-    check("take nothing from it" in out or "فلا يأخذ منه شيئًا" in out, "the Arabic of the question lost the mountain of gold")
+    check("Take nothing from it" in out or "ألّا نأخذ منه شيئًا" in out, "the Arabic of the question lost the mountain of gold")
     for q in ("what happens at the end of time", "علامات آخر الزمان"):
         out = ask(q)
         check("The map of the end of time" in out, "%r did not get the map of the end of time" % q)
