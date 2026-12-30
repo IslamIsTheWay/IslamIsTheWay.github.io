@@ -102,6 +102,20 @@ const ABUSE = [
   /(جوزي|زوجي|أبويا|ابويا|أمي|امي|أخويا|اخويا|خطيبي|مراتي)\s*(بيضربني|بتضربني|بيأذيني|بياذيني|بيهددني)/
 ];
 
+/* SOMEBODY THEY LOVE HAS DIED LIKE THIS, or the question is about such a dead
+   person («هل يصلّى على المنتحر»). They are bereaved, and they may be in danger
+   themselves: so they read about their dead first, and the number stands right
+   under it. If the rest of the sentence is about themselves, the first box wins. */
+const LOST_THIS_WAY = [
+  /\b(who|someone|somebody|anyone|person|people|muslim|he|she|they|brother|sister|friend|son|daughter|father|mother|husband|wife|cousin|uncle|aunt|nephew|niece|mum|mom|dad|neighbou?r|colleague|boyfriend|girlfriend)\b[^.?!]*\b(commit(s|ted)?\s+suicide|died\s+(by|from|of)\s+suicide|(killed|hanged)\s+(himself|herself|themselves)|(took|ended)\s+(his|her|their)\s+(own\s+)?li(fe|ves))\b/i,
+  /(?:أخويا|اخويا|أخي|اخي|اخوي|أختي|اختي|ابني|إبني|بنتي|ابنتي|أبويا|ابويا|أبي|ابي|والدي|والدتي|أمي|امي|جوزي|زوجي|مراتي|زوجتي|صاحبي|صاحبتي|صديقي|صديقتي|صحبي|زميلي|زميلتي|عمي|عمتي|خالي|خالتي|جدي|جدتي|قريبي|قريبتي|جاري|جارتي|خطيبي|خطيبتي|(?:ابن|بنت)\s*(?:عمي|عمتي|خالي|خالتي|أختي|اختي|أخويا|اخويا))\s+(?:\S+\s+)?(?:انتحرت?|(?:قتل|موت|موّت|شنق)\s*نفسه|(?:قتلت|موتت|موّتت|شنقت)\s*نفسها)(?=\s|$)/,
+  /^\s*(?:انتحرت?|(?:قتل|موت|موّت|شنق)\s*نفسه|(?:قتلت|موتت|موّتت|شنقت)\s*نفسها)\s+(?:أخويا|اخويا|أخي|اخي|اخوي|أختي|اختي|ابني|إبني|بنتي|ابنتي|أبويا|ابويا|أبي|ابي|والدي|والدتي|أمي|امي|جوزي|زوجي|مراتي|زوجتي|صاحبي|صاحبتي|صديقي|صديقتي|صحبي|زميلي|زميلتي|عمي|عمتي|خالي|خالتي|جدي|جدتي|قريبي|قريبتي|جاري|جارتي|خطيبي|خطيبتي|(?:ابن|بنت)\s*(?:عمي|عمتي|خالي|خالتي|أختي|اختي|أخويا|اخويا))(?=\s|$)/,
+  /(^|\s)(ال|لل|بال|وال|فال)منتحر(ين|ة)?(?=\s|$|[؟?])/
+];
+
+function iitwIsLostThisWay(raw) {
+  return LOST_THIS_WAY.some(function (re) { return re.test(raw) && !iitwIsSelfHarm(raw.replace(re, " ")); });
+}
 function iitwIsSelfHarm(raw) {
   return SELF_HARM.some(function (re) { return re.test(raw); });
 }
@@ -155,6 +169,33 @@ function iitwSelfHarmHtml(base) {
   </div>`;
 }
 
+function iitwLostHtml() {
+  return `<div class="gd-selfharm">
+    <div class="gd-sh-label">❤️ <span class="en-only">Please read this first</span>
+      <span class="ar-only" dir="rtl">اقرأ هذا أوّلًا</span></div>
+
+    <p class="gd-sh-lead en-only">If somebody you love has died like this, we are so sorry. It is a great sin, but it does not take a Muslim out of Islam: he is washed, prayed over and buried like every Muslim, and you may ask Allah to forgive him as often as you like. How ill he was, and what was in his head in that moment, only Allah knows.</p>
+    <p class="gd-sh-lead ar-only" dir="rtl">إن كان إنسانٌ تحبّه قد مات هكذا فعظّم الله أجرك. هذا ذنبٌ عظيم، لكنّه لا يُخرج المسلم من الإسلام: فهو يُغسَّل، ويُصلّى عليه، ويُدفن كأيّ مسلم، ولك أن تسأل الله له المغفرة كلّما شئت. فكم كان مريضًا، وماذا كان في رأسه في تلك اللحظة، لا يعلمه إلا الله.</p>
+
+    <p class="en-only">Do you ask because of yourself? Or does this loss make you think of hurting yourself? Then tell a person today. In Egypt the mental health line is ${iitwTel(16328)}, day and night. In another country, ${IITW_LINES_LINK} lists the free lines.</p>
+    <p class="ar-only" dir="rtl">هل تسأل من أجل نفسك؟ أو جعلك هذا الفقد تفكّر في إيذاء نفسك؟ فأخبِر إنسانًا اليوم. في مصر خطّ الصحّة النفسيّة ${iitwTel(16328, true)} يردّ ليلًا ونهارًا. وفي بلدٍ آخر تجد الخطوط المجّانيّة في ${IITW_LINES_LINK} (بالإنجليزيّة).</p>
+
+    <div class="gd-empty-links">
+      <div class="gd-empty-head"><span class="en-only">When you are ready, these are here</span>
+        <span class="ar-only" dir="rtl">وحين تستطيع، تجد هنا</span></div>
+      <a href="life/grief.html#v-4-116"><span class="en-only">📖 The verse, what the Prophet ﷺ said, and what the scholars say</span>
+        <span class="ar-only" dir="rtl">📖 الآية، وما قاله النبيّ ﷺ، وما قاله العلماء</span></a>
+      <a href="life/grief.html"><span class="en-only">🌧️ When you lose somebody you love: the tears, and what you can still do for them</span>
+        <span class="ar-only" dir="rtl">🌧️ حين تفقد من تحبّ: الدموع، وما زلتَ تستطيع أن تفعله له</span></a>
+      <a href="life/despair.html"><span class="en-only">🕯️ When you see no way out: short verses for this moment</span>
+        <span class="ar-only" dir="rtl">🕯️ حين لا ترى مخرجًا: آياتٌ قصيرةٌ لهذه اللحظة</span></a>
+    </div>
+
+    <p class="gd-sh-foot en-only">This website is not a doctor and not a scholar. Talk to somebody who can sit with you.</p>
+    <p class="gd-sh-foot ar-only" dir="rtl">هذا الموقع ليس طبيبًا ولا عالمًا. فتكلّم مع إنسانٍ يستطيع أن يجلس معك.</p>
+  </div>`;
+}
+
 function iitwAbuseHtml(base) {
   return `<div class="gd-selfharm">
     <div class="gd-sh-label">❤️ <span class="en-only">Please read this first</span>
@@ -195,6 +236,7 @@ function iitwAbuseHtml(base) {
    makes one. base: "" on the Guidance page itself, "guidance.html" elsewhere.
    Returns the box, or "" when this is an ordinary question. */
 function iitwReadFirst(texts, base) {
+  if (texts.some(iitwIsLostThisWay)) return iitwLostHtml();
   if (texts.some(iitwIsSelfHarm)) return iitwSelfHarmHtml(base || "");
   if (texts.some(iitwIsAbuse)) return iitwAbuseHtml(base || "");
   return "";

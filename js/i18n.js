@@ -26,10 +26,10 @@ const AR = {
   "Guidance": "التوجيه",
   "Quran in Life": "القرآن في حياتك",
   "The Quran in Your Life": "القرآن في حياتك",
-  "1150 verses across 44 areas of life — faith, prayer, family, money, neighbours, justice, your tongue, the earth — each with what it says, how to live it, and examples from an ordinary day.":
-    "١١٥٠ آيةً في ٤٤ بابًا من أبواب الحياة — الإيمان، والصلاة، والأسرة، والمال، والجيران، والعدل، واللسان، والأرض — ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ.",
-  "How to live by the Quran, one area of life at a time: 1150 verses in 44 sections, each with what it says, how to live it, examples from an ordinary day, and the Sunnah beside it — every verse in the Mushaf's own text and every hadith with its reference.":
-    "كيف تعيش بالقرآن، بابًا بابًا من أبواب الحياة: ١١٥٠ آيةً في ٤٤ قسمًا، ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ، والسنّة بجانبها — كلّ آيةٍ بنصّ المصحف نفسه، وكلّ حديثٍ بمرجعه.",
+  "1267 verses across 52 areas of life — faith, prayer, family, money, neighbours, justice, your tongue, the earth — each with what it says, how to live it, and examples from an ordinary day.":
+    "١٢٦٧ آيةً في ٥٢ بابًا من أبواب الحياة — الإيمان، والصلاة، والأسرة، والمال، والجيران، والعدل، واللسان، والأرض — ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ.",
+  "How to live by the Quran, one area of life at a time: 1267 verses in 52 sections, each with what it says, how to live it, examples from an ordinary day, and the Sunnah beside it — every verse in the Mushaf's own text and every hadith with its reference.":
+    "كيف تعيش بالقرآن، بابًا بابًا من أبواب الحياة: ١٢٦٧ آيةً في ٥٢ قسمًا، ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ، والسنّة بجانبها — كلّ آيةٍ بنصّ المصحف نفسه، وكلّ حديثٍ بمرجعه.",
   "Start reading": "ابدأ القراءة",
   "When the forbidden is called by another name": "حين يُسمّى الحرام بغير اسمه",
   "Satan’s oldest trick, from the tree in the Garden to today: riba called interest, uncovering called freedom, a bribe called a tip. Each card puts the new name beside the name Allah and His Messenger ﷺ gave the same thing, with the verse and an authentic hadith.":

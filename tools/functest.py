@@ -1067,15 +1067,25 @@ def life_guide_answers_in_every_search(ctx):
     find = "[...document.querySelectorAll('%s a[href*=\"life/\"]')].map(a => a.getAttribute('href').replace(/^.*life\\//, ''))"
     wanted = [("فوائد البنك", "names.html#v-2-275"), ("الحرية الشخصية", "names.html#v-7-27"), ("رشوة", "names.html#v-2-188"),
               ("bank interest", "names.html#v-2-275"), ("personal freedom", "names.html#v-7-27"), ("dating", "names.html#v-17-32")]
+    # the eight areas of 30 Dec 2026, in the words people type
+    wanted += [("فقدت ابني", "grief.html#v-52-21"), ("هل العياط على الميت حرام", "grief.html#v-12-84"), ("اكتب وصيتي ازاي", "inheritance.html#v-2-180"),
+               ("my brothers took my inheritance", "inheritance.html#v-4-13"), ("الطلاق بالتلاتة", "divorce.html#v-65-1"), ("child custody", "divorce.html#v-2-233"),
+               ("ليه ربنا سايب الظالم", "injustice.html#v-11-102"), ("gaza", "injustice.html"), ("الجمبري حلال", "food.html#v-5-96"), ("is pork haram", "food.html#v-5-3"),
+               ("is botox haram", "looks.html#v-4-119"), ("الحجاب صعب عليا", "looks.html#v-33-59"), ("ببدأ ومش بكمل", "habits.html#v-11-112"),
+               ("how to stop procrastinating", "habits.html"), ("نجحت في الامتحان", "success.html"), ("i am afraid to be happy", "success.html#v-10-58")]
     for lang in ("en", "ar"):
         pg = open_page(ctx, "search.html", lang=lang)
         for q, card in wanted:
             pg.evaluate("q => { document.getElementById('searchInput').value = q; runSearch(q); }", q)
             got = pg.evaluate(find % "#searchResults")
-            check(card in got and "names.html" in got, "%s search: %r did not reach life/%s: %s" % (lang, q, card, got))
+            check(card in got and ("names.html" in got or not card.startswith("names")), "%s search: %r did not reach life/%s: %s" % (lang, q, card, got))
             text = pg.inner_text("#searchResults")
-            check(("In the Quran in Your Life" in text) == (lang == "en"), "%s search: the heading is in the wrong language" % lang)
-        for q in ("صيانة السيارات", "car insurance", "football results"):
+            check(("In the Quran in Your Life" in text or "Verses to live by on this" in text) == (lang == "en"), "%s search: the heading for %r is in the wrong language" % (lang, q))
+        # written for these very words: no card joins only because it "will write" too
+        pg.evaluate("q => { document.getElementById('searchInput').value = q; runSearch(q); }", "how to write a will")
+        got = [g for g in pg.evaluate(find % "#searchResults") if "#" in g]
+        check(got == ["inheritance.html#v-2-180"], "%s search: \"how to write a will\" brings other cards: %s" % (lang, got))
+        for q in ("صيانة السيارات", "car insurance", "football results", "are cats haram", "lost my keys", "فقدت محفظتي"):
             pg.evaluate("q => { document.getElementById('searchInput').value = q; runSearch(q); }", q)
             got = pg.evaluate(find % "#searchResults")
             check(not got, "%s search: %r was answered from the life guide: %s" % (lang, q, got))
@@ -1095,7 +1105,15 @@ def life_guide_answers_in_every_search(ctx):
     check("التثاؤب" not in ask("تعبان نفسيا")["text"], "«تعبان نفسيا» is answered with the hadith on yawning again")
     for q in ("ما حكم المولد", "is a tattoo haram", "كم عدد الصلوات في اليوم والليلة عند السفر بالطائرة"):
         r = ask(q)
-        check(not any("#v-" in x and "travel" not in x and "prayer" not in x for x in r["life"]), "Guidance: %r pulled an unrelated life card: %s" % (q, r["life"]))
+        check(not any("#v-" in x and not re.match("travel|prayer|looks", x) for x in r["life"]), "Guidance: %r pulled an unrelated life card: %s" % (q, r["life"]))
+    for q, page in (("فقدت ابني", "grief"), ("اخواتي اكلوا ورثي", "inheritance"), ("اتطلقت وحاسة اني فشلت", "divorce"), ("الظالم مبسوط وانا تعبان", "injustice"),
+                    ("لحوم في اوروبا", "food"), ("i hate my looks", "looks"), ("ببدأ ومش بكمل", "habits"), ("خايف افرح", "success")):
+        r = ask(q)
+        check(any(x.startswith(page + ".html") for x in r["life"]), "Guidance: %r did not reach life/%s: %s" % (q, page, r["life"]))
+    # "lost" is not "lust", "hair" is not "heir": the skeleton is for Arabic words in Latin letters
+    for q, page in (("lost my keys", "desire"), ("white hair", "inheritance")):
+        r = ask(q)
+        check(not any(x.startswith(page) for x in r["life"]), "Guidance: %r is answered from life/%s again" % (q, page))
     return pg
 
 @scenario
@@ -1133,6 +1151,23 @@ def read_this_first(ctx):
                     check(not left, "%s: the box shows English in Arabic mode: %s" % (page, left[:5]))
             for q in no:
                 check(not pg.evaluate(js, q)["box"], "%s (%s): %r opened the box of a person in danger" % (page, lang, q))
+    # the one left behind asks about HIM: answered first, and asked about himself too (30 Dec 2026)
+    gone = [("اخويا انتحر", True), ("هل يصلى على المنتحر", True), ("my brother killed himself", True),
+            ("can we pray for someone who committed suicide", True), ("اخويا انتحر وعايز اموت", False)]
+    for page, (box, call, out) in ask.items():
+        for lang in ("en", "ar"):
+            pg = open_page(ctx, page, lang=lang)
+            if page == "guidance.html":
+                pg.evaluate("deepSearch = () => {}")
+            for q, his in gone:
+                r = pg.evaluate("q => { document.getElementById('%s').value = q; %s; const b = document.querySelector('#%s .gd-selfharm:not(.gd-grief)');"
+                                "return b ? { links: [...b.querySelectorAll('a')].map(a => a.getAttribute('href')), text: b.innerText } : null; }" % (box, call, out), q)
+                check(r and "tel:16328" in r["links"], "%s (%s): %r has no box with a number to call" % (page, lang, q))
+                if r:
+                    check(any("grief.html#v-4-116" in h for h in r["links"]) == his, "%s (%s): %r got the wrong one of the two boxes" % (page, lang, q))
+                    if lang == "ar":
+                        left = [w for w in re.findall(r"[A-Za-z]{2,}", r["text"]) if w not in ("findahelpline", "com")]
+                        check(not left, "%s: the box for the bereaved shows English in Arabic mode: %s" % (page, left[:5]))
     # its links land on something real, from the search page too
     pg = open_page(ctx, "search.html", lang="en")
     pg.evaluate("q => { document.getElementById('searchInput').value = q; runSearch(q); }", "i want to die")
@@ -2138,7 +2173,7 @@ def life_guide_sections_and_arabic(ctx):
             check(got["list"] == got["cards"] and got["lost"] == 0, "%s: its list of moments does not lead to its cards: %r" % (pg2, got))
         else:
             check(got["chips"] >= got["cards"], "%s: a verse has no chip: %r" % (pg2, got))
-    check(timed >= 9, "only %d areas open with their moments" % timed)
+    check(timed >= 17, "only %d areas open with their moments" % timed)
     # Listen plays the card's own verse
     first = cards[0]["id"].split("-")
     pg.evaluate("() => { window.__played = []; }")

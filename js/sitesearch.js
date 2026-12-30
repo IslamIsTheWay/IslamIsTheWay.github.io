@@ -92,6 +92,11 @@ function ssForms(raw) {
   return [SS_SYN[w] || w];
 }
 
+/* «هل الجمبري حلال», "is pork haram": the word that asks is not part of the
+   subject, and the life guide's phrases name the subject. */
+const SS_ASK = new Set([].concat.apply([], ["haram", "halal", "forbidden", "prohibited", "permissible", "permitted", "allowed",
+  "حرام", "حلال", "حكم", "يجوز", "ينفع", "جائز", "محرم", "ممنوع"].map(ssForms)));
+
 function ssWords(text) {
   return String(text || "")
     /* Written as escapes on purpose: typed as characters, this class came
@@ -107,6 +112,8 @@ function ssSet(text) {
   ssWords(text).forEach(function (w) { ssForms(w).forEach(function (f) { s.add(f); }); });
   return s;
 }
+
+function ssLen(text) { return ssWords(text).length; }
 
 /* THE SECTIONS THAT ANSWER A SUBJECT. A great deal of this site is written
    as sections rather than as entries — zakat, inheritance, marriage, the
@@ -172,6 +179,8 @@ const SS_SECTIONS = [
    "golden age science scientists inventions civilisation civilization الذهبي العصر العلوم الاختراعات الحضارة"],
   ["verify.html", "Check a hadith before you forward it", "تحقَّق من الحديث قبل أن تُرسله",
    "verify check authentic fake fabricated forwarded real hadith تحقق موضوع مكذوب حديث"],
+  ["index.html#feedback", "Write to us", "راسلنا",
+   "contact us email feedback suggestion complaint تواصل تواصلوا راسلنا راسلونا اتصل اتصلوا بنا اقتراح شكوى ملاحظات"],
   ["quran.html", "Read and listen to the Quran", "اقرأ القرآن واستمع إليه",
    "quran recitation reciter mushaf wird listen القرآن تلاوة قارئ المصحف الورد استماع"],
   ["hadith.html", "The full collections of al-Bukhari and Muslim", "صحيحا البخاري ومسلم كاملين",
@@ -241,7 +250,7 @@ function ssIndex() {
       const s = I.s[id], f = F.s[id] || ["", "", []];
       add({ kind: "life", url: "life/" + id + ".html", title: s[0] + " " + un(s[1]), titleAr: s[0] + " " + un(s[2]),
         snip: un(f[0]), snipAr: un(f[1]), keys: f[2].join(" "), head: "", body: [un(s[1]), un(s[2]), un(f[0]), un(f[1])].join(" "),
-        kList: f[2].map(ssSet), kSaid: ssSaid(f[2]), raw: ssPlainAr([un(s[2]), un(f[1])].join(" ")) });
+        kList: f[2].map(ssSet), kLen: f[2].map(ssLen), kSaid: ssSaid(f[2]), raw: ssPlainAr([un(s[2]), un(f[1])].join(" ")) });
     });
     I.c.forEach(function (c) {
       const own = F.c[c[0] + "|" + c[1]] || [], s = I.s[c[0]] || ["", "", ""];
@@ -250,7 +259,7 @@ function ssIndex() {
         title: (su ? "Surah " + su.name + " " : "") + c[1] + " — " + un(s[1]),
         titleAr: (su ? "سورة " + su.arabic + " " : "") + ssArNum(c[1]) + " — " + un(s[2]),
         snip: un(c[2]), snipAr: un(c[3]), keys: own.join(" "), head: "", body: un(c[2]) + " " + un(c[3]),
-        kList: own.map(ssSet), kSaid: ssSaid(own), raw: ssPlainAr(un(c[3])) });
+        kList: own.map(ssSet), kLen: own.map(ssLen), kSaid: ssSaid(own), raw: ssPlainAr(un(c[3])) });
     });
   }
   SS_INDEX = E;
@@ -326,15 +335,19 @@ function ssPass(q, need, opts, near) {
        in ONE phrase), or every word of the query in its own text. "bank" of
        one phrase and "haram" of another never add up to an answer. */
     if (e.kList) {
-      const all = function (set) {
-        return q.every(function (forms) {
+      const all = function (words, set) {
+        return words.every(function (forms) {
           return forms.some(function (f) { return set.has(f); }) || (near && ssNearIn(set, forms));
         });
       };
-      const inKey = e.kList.some(all);
-      if (inKey) out.push({ entry: e, score: 6 * q.length + 1 });
-      else if (opts.said && e.kSaid.some(function (k) { return opts.said.indexOf(k) >= 0; })) out.push({ entry: e, score: 6 * q.length });
-      else if (all(e.bSet) && ta.every(function (w) { return e.raw.indexOf(w) >= 0; })) out.push({ entry: e, score: 2 * q.length });
+      /* a subject left with one word must BE the phrase: "are cats haram" is
+         not a question about the superstition of the "black cat" */
+      const inKey = e.kList.some(function (set, i) {
+        return all(q, set) || (!!opts.subject && (opts.subject.length > 1 || e.kLen[i] === 1) && all(opts.subject, set));
+      });
+      const inSaid = !!opts.said && e.kSaid.some(function (k) { return opts.said.indexOf(k) >= 0; });
+      if (inKey || inSaid) out.push({ entry: e, score: 6 * q.length + (inKey ? 1 : 0), key: true, own: q.length > 1 || inSaid });
+      else if (all(q, e.bSet) && ta.every(function (w) { return e.raw.indexOf(w) >= 0; })) out.push({ entry: e, score: 2 * q.length });
       return;
     }
     q.forEach(function (forms) {
@@ -354,7 +367,12 @@ function ssPass(q, need, opts, near) {
     });
     if (hit >= need && strong > 0) out.push({ entry: e, score: score });
   });
-  return out.sort(function (a, b) { return b.score - a.score; });
+  /* A life card was written for these very words: one that only happens to
+     hold them somewhere in its text adds nothing. "How to write a will"
+     brought every card that says "you will write". */
+  const own = out.some(function (x) { return x.own; });
+  return out.filter(function (x) { return !own || x.key || !x.entry.kList; })
+    .sort(function (a, b) { return b.score - a.score; });
 }
 
 /* ONE LETTER WRONG. The exact search runs first and is unchanged, so a reader
@@ -367,7 +385,8 @@ function ssSearch(query, opts) {
   const q = ssWords(query).map(ssForms).filter(function (f) { return f.length; });
   if (!q.length) return [];
   const need = q.length <= 2 ? q.length : Math.ceil(q.length * 0.6);
-  opts = Object.assign({ ta: ssTaWords(query), said: ssSay(query) }, opts);
+  const subject = q.filter(function (forms) { return !forms.some(function (f) { return SS_ASK.has(f); }); });
+  opts = Object.assign({ ta: ssTaWords(query), said: ssSay(query), subject: subject.length && subject.length < q.length ? subject : null }, opts);
   const exact = ssPass(q, need, opts, false);
   if (exact.length) return exact;
   return ssPass(q, need, opts, true);

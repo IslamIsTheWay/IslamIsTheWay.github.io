@@ -211,12 +211,13 @@ for (let qs = 1; qs <= 114; qs++) PRECACHE_CONTENT.push("./js/explain/ar/" + qs 
    js/life/, not this. */
 const LIFE_SECTIONS = [
   "faith", "prayer", "hajj", "repentance", "hardship", "phone", "despair",
-  "addiction", "desire", "doubts", "bullying", "rumours", "racism", "magic",
-  "self", "youth", "envy", "character", "tongue", "mind", "names",
-  "health", "time", "parents", "marriage", "women", "children", "questions",
-  "siblings", "giving", "money", "work", "neighbours", "friends", "justice",
-  "hurt", "weak", "differ", "community", "leadership", "nations", "earth",
-  "travel", "hereafter"
+  "addiction", "desire", "doubts", "bullying", "injustice", "rumours", "racism",
+  "magic", "self", "youth", "habits", "envy", "looks", "character",
+  "tongue", "mind", "names", "health", "food", "time", "success",
+  "parents", "marriage", "women", "children", "questions", "siblings", "divorce",
+  "grief", "inheritance", "giving", "money", "work", "neighbours", "friends",
+  "justice", "hurt", "weak", "differ", "community", "leadership", "nations",
+  "earth", "travel", "hereafter"
 ];
 PRECACHE_CONTENT.push("./life.html");
 for (const id of LIFE_SECTIONS) PRECACHE_CONTENT.push("./life/" + id + ".html");

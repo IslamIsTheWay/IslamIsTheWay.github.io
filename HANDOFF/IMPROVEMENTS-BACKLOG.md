@@ -450,7 +450,7 @@ Photos are on hold except the ones he names (section 0).
   line in Adam's life (js/lives.js) and the riba ruling (js/scholars.js
   fq-bank-interest has no link field) pointing to the section.
 
-### 29-30 December 2026: the four stages he asked for (state when he closed the laptop)
+### 29-30 December 2026: the four stages he asked for
 
 His order: the whole site; Golden Age and Judgement in simple words; the tafsir on the
 Quran page and more miracles; new areas in "The Quran in your life"; above all, spread.
@@ -465,16 +465,28 @@ Quran page and more miracles; new areas in "The Quran in your life"; above all, 
 - One language at a time in English mode on Judgement, Golden Age, Guidance, Prophets,
   Sunnah, Stories, Companions, Courses; no raw ** in Guidance answers any more.
 
-**Written, not published:** nine new areas (98 cards) in tools/life-drafts/. Its README has
-the steps to publish them and the eight areas still to write. START THERE.
+- **Seventeen new areas in "The Quran in Your Life" (200 cards), 30 December:** phone, desire,
+  addiction, despair, doubts, magic, rumours, bullying, racism (e705a6f34); then grief,
+  inheritance, divorce, injustice, food, looks, habits, success. The guide now has 52 areas,
+  906 cards, 1,267 different verses. Every new card opens with its moment ("When ..."), and
+  the hub asks "What is on your mind today?" with 22 doors.
+- Search and Guidance read whole sentences: a phrase of a card met whole decides; a card that
+  only shares a word is left out; "is X haram" asks about X; "lost" is no longer "lust" and
+  "profit" no longer "prophet" (IITW_PLAIN_EN in guidance.html).
+- js/readfirst.js: the box for a person in danger, and a second one for somebody whose
+  relative took his own life. Both print telephone numbers; look the numbers up again
+  (Egypt 16328, 16000, 15115) every few months.
+
+How a new area is written: tools/life-drafts/README.md.
 
 **Still open, in this order**
-1. Publish the nine areas, then write the other eight.
+1. A page of its own for the scientific miracles (they live inside the Quran page only, so
+   Google has no address for them).
 2. js/scholars.js `fq-bank-interest` says "the scholars are agreed": some official bodies in
    Egypt allowed fixed bank returns, so state the difference honestly.
-3. Home page cards (index.html, story-1, story-2, revival, rise, gc-consumer) in simple words.
-4. Arabic source lines: tidy step in iitwTranslateReference (js/i18n.js): Latin commas and
-   digits, a detached waw, "abu/abi". Do it in the same release as 1 (both rewrite all pages).
-5. offlinecheck, sitecheck, contrastaudit and searchcheck on the current build.
-6. ar-Raghib in plain Arabic; new explained verses; the QuranEnc translation picker.
-7. Ask him: may sitemap-ar.xml be submitted in Search Console, and may IndexNow be run?
+3. The moment line (`when` / `whenAr`) for the older 706 cards of the life guide.
+4. Home page cards (index.html, story-1, story-2, revival, rise, gc-consumer) in simple words.
+5. Guidance: a person's name first («قصة ابي بكر»), ghusl words, the Dajjal pointer.
+6. offlinecheck, sitecheck, contrastaudit and searchcheck on the current build.
+7. ar-Raghib in plain Arabic; new explained verses; the QuranEnc translation picker.
+8. Ask him: may sitemap-ar.xml be submitted in Search Console, and may IndexNow be run?
