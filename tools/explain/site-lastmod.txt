@@ -42,7 +42,7 @@ companions.html 10cd35b0 2026-12-30
 companions/abdullah-amr.html ab1e82dd 2026-12-30
 companions/abdullah-masud.html 66df1e9a 2026-12-30
 companions/abdur-rahman.html c094e8fe 2026-12-30
-companions/abu-ayyub.html 861fd6b6 2026-12-30
+companions/abu-ayyub.html 841cb83b 2026-12-30
 companions/abu-bakr.html 06efe903 2026-12-30
 companions/abu-darda.html bedba460 2026-12-30
 companions/abu-dharr.html 2ef27d81 2026-12-30
@@ -370,7 +370,7 @@ prophets/yunus.html 34dc9d13 2026-12-30
 prophets/yusha.html 377d972b 2026-12-30
 prophets/yusuf.html feaa1b6e 2026-12-30
 prophets/zakariya.html 60562be5 2026-12-30
-quran.html f6c15537 2026-12-30
+quran.html 01f108c2 2026-12-30
 search.html df9d9d44 2026-12-30
 stories.html 8cf33088 2026-12-30
 stories/abu-dharr-slave.html 278e357d 2026-12-30
