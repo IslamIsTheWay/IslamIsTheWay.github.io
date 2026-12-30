@@ -36,13 +36,16 @@ else:
 urls = [u for u in urls if u.startswith("https://%s/" % HOST)]
 print("pages to submit:", len(urls))
 
-body = json.dumps({"host": HOST, "key": KEY, "keyLocation": "https://%s/%s.txt" % (HOST, KEY),
-                   "urlList": urls[:10000]}).encode("utf-8")
-req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, method="POST",
-                             headers={"Content-Type": "application/json; charset=utf-8"})
-try:
-    with urllib.request.urlopen(req, timeout=60) as r:
-        print("IndexNow answered:", r.status, r.reason, "(200/202 = accepted)")
-except urllib.error.HTTPError as e:
-    print("IndexNow answered:", e.code, e.reason, e.read()[:300].decode("utf-8", "replace"))
-    sys.exit(1)
+# IndexNow takes 10,000 addresses at a time; the two sitemaps hold more.
+for i in range(0, len(urls), 10000):
+    part = urls[i:i + 10000]
+    body = json.dumps({"host": HOST, "key": KEY, "keyLocation": "https://%s/%s.txt" % (HOST, KEY),
+                       "urlList": part}).encode("utf-8")
+    req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, method="POST",
+                                 headers={"Content-Type": "application/json; charset=utf-8"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            print(len(part), "pages, IndexNow answered:", r.status, r.reason, "(200/202 = accepted)")
+    except urllib.error.HTTPError as e:
+        print(len(part), "pages, IndexNow answered:", e.code, e.reason, e.read()[:300].decode("utf-8", "replace"))
+        sys.exit(1)

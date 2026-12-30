@@ -9421,6 +9421,21 @@ p.off-when { display: block; margin: 2px 0 8px; }
 .xp-ask p:last-of-type { margin-bottom: 0; }
 .xp-ask .xp-life { display: block; margin-top: 10px; font-weight: 600; font-size: .92em; line-height: 1.6; color: var(--green);
   text-decoration: underline; text-underline-offset: 4px; }
+/* What the verse says, in simple words, is the first thing in the box and the
+   easiest to read: larger, on the card's own white. Then the story, and the
+   example with its wrong and its right. */
+.xp-says { background: var(--card); border: 1px solid var(--border); border-inline-start: 4px solid var(--gold); border-radius: 10px;
+  padding: 14px 18px; }
+.xp-says p { font-size: 1.08em; line-height: 1.95; margin: 0; }
+.xp-story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; }
+.xp-story p, .xp-day p { margin: 0 0 6px; }
+.xp-day { border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; }
+.xp-day .xp-no, .xp-day .xp-yes { border-radius: 8px; padding: 8px 12px; margin: 6px 0 0; background: var(--card); }
+.xp-day .xp-no { border-inline-start: 4px solid #c0564b; }
+.xp-day .xp-yes { border-inline-start: 4px solid var(--green-fill); }
+.xp-near summary { cursor: pointer; font-weight: 600; color: var(--green-dark); padding: 9px 0; min-height: 40px; }
+.xp-near p { margin: 0 0 10px; }
+.xp-allopen .xp-near { display: none; }
 .xp-words ul { list-style: none; margin: 0; padding: 0; line-height: 1.95; }
 .xp-words b { color: var(--green-dark); }
 .xp-tie { background: var(--card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 14px; margin: 0 0 8px; }
@@ -9466,6 +9481,9 @@ html.lang-ar .tad-deep-head { font-family: 'Amiri', serif; font-size: 1.15rem; }
 .sp-ar .q-hafs { font-size: 1em; line-height: inherit; }
 .sp-mean { margin: 8px 0 2px; line-height: 1.85; }
 .sp-mean.ar-only { font-size: 1.12em; line-height: 1.95; }
+.surah-page .xp-says, .surah-page .xp-story, .surah-page .xp-day { margin: 8px 0 12px; }
+.vp-told { margin: 0 0 6px; }
+.vp-told h2 { font-size: 1.15rem; color: var(--green-dark); margin: 0 0 8px; }
 .sp-n { display: inline-block; padding: 9px 0; font-size: .9rem; font-weight: 600; color: var(--green-dark); }
 .sp-ask { background: var(--green-pale); border-inline-start: 4px solid var(--green-fill); border-radius: 10px;
   padding: 12px 16px; margin: 4px 0 22px; line-height: 1.8; }

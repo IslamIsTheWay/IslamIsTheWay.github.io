@@ -214,7 +214,7 @@ judgement/how-will-the-world-end.html fb12cbbe 2026-12-30
 judgement/questions-in-the-grave.html 726cbd21 2026-12-30
 judgement/seven-in-the-shade-of-allah.html f4c6a5a2 2026-12-30
 judgement/small-signs-of-the-hour.html 7718ef8b 2026-12-30
-judgement/ten-major-signs-of-the-hour.html ec138722 2026-12-30
+judgement/ten-major-signs-of-the-hour.html c62280e0 2026-12-30
 judgement/the-beast-of-the-earth.html 0fa2d52e 2026-12-30
 judgement/the-book-of-deeds.html 47885632 2026-12-30
 judgement/the-bridge-and-the-basin.html 5ee3d303 2026-12-30
@@ -352,7 +352,7 @@ prophets/hud.html e17d68d7 2026-12-30
 prophets/ibrahim.html cf6711b9 2026-12-30
 prophets/idris.html 367e0923 2026-12-30
 prophets/ilyas.html 136cfaa8 2026-12-30
-prophets/isa.html 81d1dcf2 2026-12-30
+prophets/isa.html 2035ece4 2026-12-30
 prophets/ishaq.html 00b9f456 2026-12-30
 prophets/ismail.html dbb2a473 2026-12-30
 prophets/lut.html 46d2c12a 2026-12-30
@@ -370,7 +370,7 @@ prophets/yunus.html 34dc9d13 2026-12-30
 prophets/yusha.html 377d972b 2026-12-30
 prophets/yusuf.html 55c841b1 2026-12-30
 prophets/zakariya.html 239eba7e 2026-12-30
-quran.html b6b4eb9c 2026-12-30
+quran.html 8f2b67ff 2026-12-30
 search.html df9d9d44 2026-12-30
 stories.html 8cf33088 2026-12-30
 stories/abu-dharr-slave.html 278e357d 2026-12-30

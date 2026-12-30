@@ -518,6 +518,89 @@ def xp_words(s, n):
             'rel="noopener">موسوعة القرآن الكريم QuranEnc.com</a>، الإصدار ١٫٠٫١</div></div></div>' % ("".join(rows), s))
 
 
+def told(lang, s):
+    """what each verse of the surah says, in simple words: [0, verse 1, verse 2 …]
+    (tools/explain/simple/), or None for a surah that is not told yet"""
+    return xp(lang, s).get("p")
+
+
+def told_parts(lang, s, n, label=True, once=False):
+    """What the verse says, the story behind it and an example from the day:
+    saysHtml, storyHtml and dayHtml in js/explain.js, in the same words. once: on
+    a surah's page a story stands under the first of its verses and an example
+    under the last, not under each."""
+    x, ar = xp(lang, s), lang == "ar"
+    num = ar_digits if ar else str
+    says = '<div class="xp-label">💬 %s</div>' % ("ماذا تقول الآية بكلامٍ بسيط" if ar else "What this verse says, in simple words")
+    h = '<div class="xp-sec xp-says">%s<p>%s</p></div>' % (says if label else "", x["p"][n])
+    for a, b, text, source, kind in x.get("y") or []:
+        if not a <= n <= b or once and n != a:
+            continue
+        name = (("💡 معلومةٌ تساعدك" if ar else "💡 Good to know") if kind else
+                (("📖 القصّة وراء الآيات %s–%s" if ar else "📖 The story behind verses %s–%s") % (num(a), num(b)) if b > a else
+                 ("📖 القصّة وراء الآية" if ar else "📖 The story behind this verse")))
+        h += ('<div class="xp-sec xp-story"><div class="xp-label">%s</div><p>%s</p><div class="tad-ref">%s</div></div>'
+              % (name, text, source))
+    for a, b, when, wrong, right in x.get("x") or []:
+        if not a <= n <= b or once and n != b:
+            continue
+        h += ('<div class="xp-sec xp-day"><div class="xp-label">☀️ %s</div><p>%s</p><p class="xp-no"><b>❌ %s</b> %s</p>'
+              '<p class="xp-yes"><b>✅ %s</b> %s</p></div>'
+              % ("مثالٌ من يومك" if ar else "An example from your day", when, "الخطأ:" if ar else "Wrong:", wrong,
+                 "الصواب:" if ar else "Right:", right))
+    return ('<div class="xp ar-only" dir="rtl" lang="ar">%s</div>' if ar else '<div class="xp en-only">%s</div>') % h
+
+
+def near_html(lang, s, n):
+    """the verse before and the verse after, in simple words (nearHtml in js/explain.js)"""
+    p, ar = told(lang, s), lang == "ar"
+    rows = "".join('<p><b><a href="verse/%d-%d.html">%s %s</a>:</b> %s</p>'
+                   % (s, v, ("قبلها، الآية" if v < n else "بعدها، الآية") if ar else ("Before it, verse" if v < n else "After it, verse"),
+                      ar_digits(v) if ar else v, p[v]) for v in (n - 1, n + 1) if 1 <= v < len(p))
+    if not rows:
+        return ""
+    return (('<div class="xp ar-only" dir="rtl" lang="ar">%s</div>' if ar else '<div class="xp en-only">%s</div>')
+            % ('<details class="xp-sec xp-near"><summary>↕ %s</summary>%s</details>'
+               % ("الآية التي قبلها والتي بعدها، بكلامٍ بسيط" if ar else "The verse before it and the one after it, in simple words", rows)))
+
+
+def told_html(s, n):
+    """The first thing on the page of a verse whose surah is told in simple
+    words. THE OWNER, 30 December 2026, on 4:77-78: "I tried to understand, and I
+    did not… it says what it wants from the whole passage, but not what this
+    verse says\"."""
+    if not told("en", s):
+        return ""
+    return ('<section class="vp-told"><h2><span class="en-only">💬 What verse %d says, in simple words</span>'
+            '<span class="ar-only" dir="rtl">💬 ماذا تقول الآية %s بكلامٍ بسيط</span></h2>%s</section>\n'
+            % (n, ar_digits(n), "".join(told_parts(l, s, n, label=False) for l in ("en", "ar"))))
+
+
+def ask_block(cards, n, s):
+    """What the verse asks, after what it says: the reader's own 🌱 part
+    (askHtml in js/explain.js), with the way to its cards in the life guide."""
+    en, ar = ask_of("en", s, n), ask_of("ar", s, n)
+    if not cards and not en:
+        return ""
+    h = ['<aside class="vp-life" aria-labelledby="vp-life-h">',
+         '<h2 class="vp-life-h" id="vp-life-h"><span class="en-only">🌱 What this verse asks of you</span>'
+         '<span class="ar-only" dir="rtl">🌱 ماذا تطلب منك الآية</span></h2><div class="vp-life-card">']
+    if en:
+        if en[1] > en[0]:
+            h.append('<p class="vp-life-range"><span class="en-only">Read with verses %d–%d, as one passage.</span>'
+                     '<span class="ar-only" dir="rtl">تُقرأ مع الآيات %s–%s مقطعًا واحدًا.</span></p>'
+                     % (en[0], en[1], ar_digits(en[0]), ar_digits(en[1])))
+        own = any(r[0] <= n <= r[1] for r in xp("en", s).get("x") or [])      # its example is above, with the wrong and the right
+        ex = lambda r, t: '<p class="xp-ex"><b>%s</b> %s</p>' % (t, r[3]) if len(r) > 3 and r[3] and not own else ""
+        h.append('<div class="en-only"><p>%s</p>%s</div><div class="ar-only" dir="rtl"><p>%s</p>%s</div>'
+                 % (en[2], ex(en, "For example:"), ar[2], ex(ar, "مثال:")))
+    for c in cards or []:
+        h.append('<a class="btn btn-primary vp-life-more" href="life/%s.html#%s"><span class="en-only">More examples, and hadith: %s →</span>'
+                 '<span class="ar-only" dir="rtl">أمثلةٌ وأحاديث أكثر: %s ←</span></a> ' % (c["sec"], c["anchor"], c["title"], c["titleAr"]))
+    h.append("</div></aside>\n")
+    return "".join(h)
+
+
 def verse_href(ref):
     """'24:30-31' -> the page of its first verse"""
     return "verse/%s.html" % ref.split("-")[0].replace(":", "-")
@@ -564,11 +647,14 @@ MUY_SRC = ('<div class="xp-src">من «التفسير الميسّر»، الص�
 
 
 def meaning_html(s, n, en):
-    """what the verse says: Saheeh International in English, the Muyassar in Arabic"""
+    """what the verse says, as published: Saheeh International in English, the
+    Muyassar in Arabic -> (English, Arabic)"""
     i, j = muy_group(s, n)
     label = "المعنى" if i == j else "معنى الآيات %s–%s معًا" % (ar_digits(i), ar_digits(j))
+    if told("ar", s):
+        label += " في «التفسير الميسّر»"
     return ((('<p class="vp-en en-only">“%s”<span class="vp-src">Translation of the meaning: Saheeh International</span></p>\n' % en)
-             if en else "") +
+             if en else ""),
             '<div class="vp-mean ar-only" dir="rtl" lang="ar"><p><b>%s:</b> %s</p>%s</div>\n'
             % (label, html.escape(muyassar(s)[n - 1], quote=False), MUY_SRC % s))
 
@@ -886,6 +972,16 @@ def verse_titles(meta, s, n):
 def verse_descs(meta, s, n, en, entry, asks):
     """our own words, each page's its own: the plain sentence where there is
     one, else the verse's opening and what it asks"""
+    if told("en", s):
+        out = []
+        for lang, head in (("en", "Quran %d:%d in simple words: " % (s, n)),
+                           ("ar", "الآية %s من سورة %s بكلامٍ بسيط: " % (ar_digits(n), meta["arabic"]))):
+            p, k = told(lang, s), n + 1
+            t = p[n]
+            while len(t) < 100 and k < len(p):          # a short verse, with the ones after it
+                t, k = t + " " + p[k], k + 1
+            out.append(plain_text(html.unescape(head + t), 158))
+        return tuple(out)
     if entry and entry.get("plain") and entry.get("plainAr"):
         return plain_text(entry["plain"], 155), plain_text(entry["plainAr"], 155)
     first = "“%s” — " % plain_text(en, 62) if en else ""
@@ -939,9 +1035,15 @@ def verse_body(sn, n, meta, qt, entry, ayat, cards, surahs, miracles=()):
     if not entry and "rg-none" in rg:
         rg = ""
     parts = xp_ties(sn, n, entry, surahs) + xp_notes(sn, n) + rg
-    life = life_block(cards, n, sn)
+    simple = told_html(sn, n)
+    mean = meaning_html(sn, n, en)
+    life = ask_block(cards, n, sn) if simple else life_block(cards, n, sn)
+    if simple:                          # then the verses around it, then the published meaning, then the rest
+        life += "".join(near_html(l, sn, n) for l in ("en", "ar")) + mean[1]
     box = '<div class="tad-ayah vp-entry" style="display:block;">%s</div>\n'
-    if entry:
+    if entry and simple:
+        inner = life + box % (entry_html(sn, dict(entry, plain=""), None, meta, xp_words(sn, n)) + parts)
+    elif entry:
         inner = box % (entry_html(sn, entry, None, meta, xp_words(sn, n)) + parts) + life
     else:
         u = under_entry(ayat, n)
@@ -951,7 +1053,7 @@ def verse_body(sn, n, meta, qt, entry, ayat, cards, surahs, miracles=()):
                       'with verse %d →</span><span class="ar-only" dir="rtl">🧠 شُرحت كلمةً كلمةً مع الآية %s ←</span></a>'
                       % (sn, u, u, ar_digits(u)))
         inner = life + (box % parts if parts else "")
-    inner += miracle_html(miracles)
+    inner = simple + inner + miracle_html(miracles)
     nav = '<nav class="vp-pager">'
     if n > 1:
         nav += ('<a href="verse/%d-%d.html"><span class="en-only">← Verse %d</span>'
@@ -968,8 +1070,8 @@ def verse_body(sn, n, meta, qt, entry, ayat, cards, surahs, miracles=()):
     # so its Arabic is never written twice. Its sentence is the plain one, or
     # what the verse asks (never one that quotes the Mushaf inside it: the
     # picture draws the sentence in the page's own typeface).
-    own = [((entry or {}).get(k) or "", a[2] if a and "q-hafs" not in a[2] else "") for k, a in
-           (("plain", asks[0]), ("plainAr", asks[1]))]
+    own = [((told(l, sn) or [""] * (n + 1))[n] or (entry or {}).get(k) or "", a[2] if a and "q-hafs" not in a[2] else "") for l, k, a in
+           (("en", "plain", asks[0]), ("ar", "plainAr", asks[1]))]
     nav += ('<div class="vp-share"><button type="button" class="share-verse" data-surah="%d" data-ayah="%d"'
             ' data-verse-from=".vp-verse .q-hafs" data-ref="%s" data-ref-ar="%s" data-plain="%s" data-plain-ar="%s">'
             '<span class="en-only">Share as a picture</span><span class="ar-only" dir="rtl">شارك صورة</span></button></div>'
@@ -991,7 +1093,7 @@ def verse_body(sn, n, meta, qt, entry, ayat, cards, surahs, miracles=()):
         '<div class="tad-verse-ar vp-verse" dir="rtl" lang="ar"><span class="q-hafs">﴿%s﴾</span></div>\n'
         '%s%s%s%s\n</div></section>'
         % (sn, meta["name"], meta["arabic"], n, ar_digits(n), h1[0], h1[1], verse,
-           LISTEN % (sn, n), meaning_html(sn, n, en), inner, nav)), rg
+           LISTEN % (sn, n), mean[0] if simple else "".join(mean), inner, nav)), rg
 
 
 # ---------------------------------------------------------------- the surah page
@@ -1016,11 +1118,17 @@ def surah_body(sn, meta, qt, surahs, story):
          '<h1 class="vp-title"><span class="en-only">Surah %s: every verse, in simple words</span>'
          '<span class="ar-only" dir="rtl">تفسير سورة %s بكلامٍ بسيط، آيةً آيةً</span></h1>\n'
          % (meta["name"], meta["arabic"], meta["name"], meta["arabic"]),
-         '<p class="vp-lead"><span class="en-only">Surah %d of the Quran, “%s”: %d verses, %s. Here is each verse with its '
-         'meaning and, under each passage, 🌱 what it asks of you today, with an example. The link under a verse opens its own '
-         'page: the verses that explain it, and more.</span>'
-         '<span class="ar-only" dir="rtl">السورة رقم %s في المصحف، %s، وعدد آياتها %s. هنا كلّ آيةٍ ومعناها، وتحت كلّ مقطعٍ 🌱 ما '
-         'يطلبه منك اليوم بمثالٍ من الحياة. والرابط تحت الآية يفتح صفحتها: معاني كلماتها، والآيات التي تشرحها، والمزيد.</span></p>\n'
+         ('<p class="vp-lead"><span class="en-only">Surah %d of the Quran, “%s”: %d verses, %s. Here is each verse with what it '
+          'says in simple words, the story behind it, an example from an ordinary day, and 🌱 what it asks of you. The link under a '
+          'verse opens its own page: the verses that explain it, and more.</span>'
+          '<span class="ar-only" dir="rtl">السورة رقم %s في المصحف، %s، وعدد آياتها %s. هنا كلّ آيةٍ وماذا تقول بكلامٍ بسيط، والقصّة '
+          'وراءها، ومثالٌ من يومك، و🌱 ما تطلبه منك. والرابط تحت الآية يفتح صفحتها: معاني كلماتها، والآيات التي تشرحها، والمزيد.</span></p>\n'
+          if told("en", sn) else
+          '<p class="vp-lead"><span class="en-only">Surah %d of the Quran, “%s”: %d verses, %s. Here is each verse with its '
+          'meaning and, under each passage, 🌱 what it asks of you today, with an example. The link under a verse opens its own '
+          'page: the verses that explain it, and more.</span>'
+          '<span class="ar-only" dir="rtl">السورة رقم %s في المصحف، %s، وعدد آياتها %s. هنا كلّ آيةٍ ومعناها، وتحت كلّ مقطعٍ 🌱 ما '
+          'يطلبه منك اليوم بمثالٍ من الحياة. والرابط تحت الآية يفتح صفحتها: معاني كلماتها، والآيات التي تشرحها، والمزيد.</span></p>\n')
          % (sn, meta["meaning"], last,
             "revealed in Makkah" if makkan else "revealed in Madinah",
             ar_digits(sn), "مكّيّة" if makkan else "مدنيّة", ar_digits(last)),
@@ -1045,7 +1153,9 @@ def surah_body(sn, meta, qt, surahs, story):
     for n in range(1, last + 1):
         i, j = muy_group(sn, n)
         mean = ""
-        if n == j:
+        if told("en", sn):
+            mean = "".join(told_parts(l, sn, n, label=False, once=True) for l in ("en", "ar"))
+        elif n == j:
             mean = ('<p class="sp-mean ar-only" dir="rtl">%s%s</p>'
                     % ("" if i == j else "<b>معنى الآيات %s–%s معًا:</b> " % (ar_digits(i), ar_digits(j)),
                        html.escape(muy[n - 1], quote=False)))
@@ -1056,12 +1166,20 @@ def surah_body(sn, meta, qt, surahs, story):
                     ('<p class="sp-mean en-only">%s</p>' % e[n - 1]) if e[n - 1] else "", mean, sn, n, sn, n, ar_digits(n)))
         for a, b, (x, y) in ends.get(n, []):
             one = a == b
+            if any(r[0] <= b and r[1] >= a for r in xp("en", sn).get("x") or []):
+                x, y = x[:3], y[:3]         # the passage has its examples above, with the wrong and the right
             h.append('<div class="sp-ask"><p class="en-only"><b>🌱 What %s of you:</b> %s</p><p class="ar-only" dir="rtl"><b>🌱 %s:</b> %s</p>%s%s</div>\n'
                      % ("verse %d asks" % a if one else "verses %d–%d ask" % (a, b), x[2],
                         "ماذا تطلب منك الآية %s" % ar_digits(a) if one else "ماذا تطلب منك الآيات %s–%s" % (ar_digits(a), ar_digits(b)), y[2],
                         ('<p class="xp-ex en-only"><b>For example:</b> %s</p>' % x[3]) if len(x) > 3 and x[3] else "",
                         ('<p class="xp-ex ar-only" dir="rtl"><b>مثال:</b> %s</p>' % y[3]) if len(y) > 3 and y[3] else ""))
-    h.append('<p class="xp-src en-only">Translation of the meaning: Saheeh International.</p><div class="ar-only" dir="rtl">%s</div>\n' % (MUY_SRC % sn))
+    if told("en", sn):
+        h.append('<p class="xp-src en-only">Translation of the meaning: Saheeh International. What each verse says in simple words is written for '
+                 'this site from its meaning in al-Tafsir al-Muyassar, checked in Ibn Kathir where it is hard.</p>'
+                 '<p class="xp-src ar-only" dir="rtl">الشرح بكلامٍ بسيط كُتب لهذا الموقع من معنى الآيات في «التفسير الميسّر»، مع الرجوع إلى '
+                 'تفسير ابن كثير فيما يصعب.</p>\n')
+    else:
+        h.append('<p class="xp-src en-only">Translation of the meaning: Saheeh International.</p><div class="ar-only" dir="rtl">%s</div>\n' % (MUY_SRC % sn))
     nav = '<nav class="vp-pager">'
     if sn > 1:
         p = surahs[sn - 1]

@@ -1578,8 +1578,8 @@ def verse_pages_and_share_card(ctx):
     # a verse page: its own title, the verse, the plain sentence first, a way back to the reader
     pg = open_page(ctx, "verse/2-255.html")
     check("Ayat al-Kursi" in pg.title(), "verse/2-255.html does not carry the verse's name in its title")
-    first = pg.evaluate("() => document.querySelector('.vp-entry').firstElementChild.className")
-    check("tad-plain" in first, "the plain sentence is not the first thing in the explanation (%s)" % first)
+    first = pg.evaluate("() => (document.querySelector('.vp-told') || document.querySelector('.vp-entry').firstElementChild).className")
+    check("vp-told" in first or "tad-plain" in first, "the plain words are not the first thing in the explanation (%s)" % first)
     check(pg.evaluate("() => !!document.querySelector('.vp-verse .q-hafs')"), "the verse is not in the Mushaf font")
     check(pg.evaluate("() => !!document.querySelector('a.vp-reader[href=\"quran.html#surah-2-255\"]')"),
           "the verse page has no way back to the reader")
@@ -1755,7 +1755,8 @@ def reader_live_this_verse(ctx):
     pg.click("#ayah-255 .xp-btn")
     pg.wait_for_selector("#ayah-255 .xp-ask", timeout=15000)
     t = pg.inner_text("#ayah-255 .xp-ask")
-    check("Read it after every prayer" in t and "For example:" in t, "the note is not the card's: %r" % t[:160])
+    day = visible_count(pg, "#ayah-255 .xp-day") > 0            # a surah told in simple words has its example above
+    check("Read it after every prayer" in t and (day or "For example:" in t), "the note is not the card's: %r" % t[:160])
     href = pg.get_attribute("#ayah-255 .xp-life", "href")
     check(href == "life/faith.html#v-2-255", "the link goes to %r" % href)
     check(pg.get_attribute("#ayah-255 .xp-btn", "aria-expanded") == "true", "the button does not say it is open")
@@ -1780,7 +1781,7 @@ def reader_live_this_verse(ctx):
     check(visible_count(pg, ".vp-life") == 1, "the verse page has no Live this verse box")
     check(pg.get_attribute(".vp-life-more", "href") == "life/faith.html#v-2-255", "the verse page links elsewhere")
     t = pg.inner_text(".vp-life")
-    check("Read it after every prayer" in t and "For example:" in t, "the verse page's note is not the card's")
+    check("Read it after every prayer" in t and (visible_count(pg, ".vp-told .xp-day") > 0 or "For example:" in t), "the verse page's note is not the card's")
     check(visible_count(pg, ".vp-entry .xp-ties") == 1, "the verse page does not show the verses that explain it")
     return pg
 
@@ -1804,10 +1805,12 @@ def every_verse_explained_in_one_box(ctx):
     check(sorted(u.split("/js/")[1] for u in asked) == ["explain/ar/49.js", "tadabbur/49.js"], "fetched: %r" % asked)
     check(pg.evaluate("document.querySelectorAll('#modalBody .tad-ayah:not(.tad-hidden)').length") == 1, "one verse's button opened other verses too")
     box = pg.inner_text("#ayah-12 .tad-ayah")
-    for part in ("معاني الكلمات", "QuranEnc.com", "الإصدار", "ماذا تطلب منك الآية", "مثال:", "تشرح هذه الآية", "استشهد بها هنا", "لِمَ هذه الآية"):
+    told = pg.evaluate("!!window.EXPLAIN['ar49'].p")
+    for part in ("معاني الكلمات", "QuranEnc.com", "الإصدار", "ماذا تطلب منك الآية", "مثالٌ من يومك" if told else "مثال:", "تشرح هذه الآية", "استشهد بها هنا", "لِمَ هذه الآية"):
         check(part in box, "the box on 49:12 lacks «%s»" % part)
-    order = pg.evaluate("[...document.querySelectorAll('#ayah-12 .tad-plain, #ayah-12 .xp-words, #ayah-12 .xp-ask, #ayah-12 .xp-ties, #ayah-12 .tad-deep-head')].map(e => e.className.replace('xp-sec ', '').split(' ')[0])")
-    check(order == ["tad-plain", "xp-words", "xp-ask", "xp-ties", "tad-deep-head"], "the parts stand in another order: %r" % order)
+    order = pg.evaluate("[...document.querySelectorAll('#ayah-12 .xp-says, #ayah-12 .tad-plain, #ayah-12 .xp-words, #ayah-12 .xp-ask, #ayah-12 .xp-ties, #ayah-12 .tad-deep-head')].map(e => e.className.replace('xp-sec ', '').split(' ')[0])")
+    check(order == (["xp-says", "xp-ask", "xp-words", "xp-ties", "tad-deep-head"] if told else ["tad-plain", "xp-words", "xp-ask", "xp-ties", "tad-deep-head"]),
+          "the parts stand in another order: %r" % order)
     # every quoted verse is cut from the Mushaf's own text
     pg.evaluate("Promise.all([...new Set([...document.querySelectorAll('#ayah-12 .xp-tie .tad-ref')].map(e => +iitwRefParse(e.textContent)[0].s))].map(s => iitwQuranNeed(s)))")
     pg.wait_for_timeout(500)
@@ -1843,6 +1846,61 @@ def every_verse_explained_in_one_box(ctx):
     pg.wait_for_selector("#ayah-1 .tad-ayah[data-full='1'] .xp-ties", timeout=15000)
     check(visible_count(pg, "#ayah-1 .rg-retry") == 0, "the retry line stayed after the file arrived")
     check(not [e for e in pg._errors if "SecurityError" not in e], "page errors: %r" % pg._errors[:2])
+    return pg
+
+
+@scenario
+def a_verse_says_its_own_meaning_first(ctx):
+    """The owner, 30 December 2026, on 4:77-78: "it tells me what it wants from
+    the whole passage, but not what THIS verse says… I did not understand what
+    came before it, so how can I understand what comes after? Use simple words,
+    and examples: this is wrong, because the Quran says it is wrong." So in a
+    surah that is told (tools/explain/simple/) the box opens with what this
+    verse says, then the story, then an example with its wrong and its right,
+    then what it asks; and the verses around it stand one tap away. The verse's
+    page and the surah's page say the same words."""
+    repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    line = next(l for l in open(os.path.join(repo, "tools", "explain", "simple", "4.txt"), encoding="utf-8") if l.startswith("78 |"))
+    want = {"en": line.split("|")[1].strip(), "ar": line.split("|")[2].strip()}
+    flat = lambda t: re.sub(r"\s+", " ", t).strip()
+    for lang in ("en", "ar"):
+        pg = open_page(ctx, "quran.html#surah-4-78", lang=lang)
+        pg.wait_for_selector("#ayah-78 .xp-btn", timeout=20000)
+        pg.click("#ayah-78 .xp-btn")
+        pg.wait_for_selector("#ayah-78 .tad-ayah[data-full='1'] .xp-says", timeout=15000)
+        check(want[lang] in flat(pg.inner_text("#ayah-78 .xp-says")), "the box does not say what 4:78 says (%s)" % lang)
+        parts = pg.evaluate("[...document.querySelectorAll('#ayah-78 .tad-ayah .xp-sec')].filter(e => e.getClientRects().length).map(e => e.className.replace('xp-sec ', '').split(' ')[0])")
+        check(parts[:4] == ["xp-says", "xp-day", "xp-ask", "xp-near"], "the parts of the box stand in another order (%s): %r" % (lang, parts))
+        check(visible_count(pg, "#ayah-78 .xp-day .xp-no") == 1 and visible_count(pg, "#ayah-78 .xp-day .xp-yes") == 1, "the example does not show the wrong and the right (%s)" % lang)
+        check(visible_count(pg, "#ayah-78 .tad-plain-first") == 0, "the old sentence is still there beside the new one (%s)" % lang)
+        pg.click("#ayah-78 .xp-near summary")
+        near = pg.inner_text("#ayah-78 .xp-near")
+        check(("77" in near and "79" in near) if lang == "en" else ("٧٧" in near and "٧٩" in near), "the verses around it are not one tap away (%s)" % lang)
+        check(not pg._errors, "errors in the reader: %s" % pg._errors[:2])
+        if lang == "ar":            # every box open: a story once, under its first verse; an example once, under its last
+            pg.click("#rqTadBtn")
+            pg.wait_for_selector("#ayah-10 .tad-ayah[data-full='1']", timeout=20000)
+            r = pg.evaluate("""() => { const seen = (v, c) => [...document.querySelectorAll('#ayah-' + v + ' ' + c)].filter(e => e.getClientRects().length).length;
+                return { ex: [8, 9, 10].map(v => seen(v, '.xp-day')), near: seen(78, '.xp-near'), says: document.querySelectorAll('#modalBody .xp-says').length }; }""")
+            check(r["ex"] == [0, 0, 1], "with every box open, the example on 4:8-10 is printed %r times" % r["ex"])
+            check(r["near"] == 0 and r["says"] == 176, "with every box open: %r" % r)
+        pg.close()
+        # the verse's own page, and the surah's: the same words
+        pg = open_page(ctx, "verse/4-78.html", lang=lang)
+        check(want[lang] in flat(pg.inner_text(".vp-told .xp-says")), "the verse's page does not say what 4:78 says (%s)" % lang)
+        top = pg.evaluate("(() => { const y = s => { const e = [...document.querySelectorAll(s)].find(e => e.getClientRects().length); return e ? e.getBoundingClientRect().top : null; }; return ['.vp-verse', '.vp-told', '.vp-life', '.vp-entry'].map(y); })()")
+        check(None not in top and top == sorted(top), "the verse's page stands in another order (%s): %r" % (lang, top))
+        desc = pg.get_attribute("meta[name=description]", "content")
+        check(desc.startswith("Quran 4:78 in simple words: Death will reach you" if lang == "en" else "الآية ٧٨ من سورة النساء بكلامٍ بسيط: "), "its description: " + desc[:90])
+        check(not pg._errors, "errors on the verse's page: %s" % pg._errors[:2])
+        pg.goto(BASE + ("ar/" if lang == "ar" else "") + "surah/4.html", wait_until="networkidle")
+        check(visible_count(pg, ".xp-says") == 176, "the surah's page tells %d of 176 verses (%s)" % (visible_count(pg, ".xp-says"), lang))
+        check(want[lang] in flat(pg.inner_text("#v78 .xp-says")), "the surah's page does not say what 4:78 says (%s)" % lang)
+        pg.close()
+    # a story with its source, which opens on a tap like every reference of the site
+    pg = open_page(ctx, "verse/4-65.html")
+    check(visible_count(pg, ".vp-told .xp-story") >= 1, "4:65 has lost its story")
+    pg.wait_for_selector(".vp-told .xp-story .tad-ref.rp-on, .vp-told .xp-story .rp-on", timeout=8000)
     return pg
 
 

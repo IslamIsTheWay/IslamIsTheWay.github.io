@@ -9,10 +9,15 @@
    empty box (iitwExplainAyahHtml). The box is filled when it is first opened,
    and everything that explains the verse is inside it, in this order:
 
-     💬 the verse in plain words                (the tadabbur, js/quran.js)
-     📚 its hard words                          (Arabic page)
-     🌱 what it asks of you, with an example    (and the way to its card in
+     💬 what this verse says, in simple words   (every verse has its own; a
+                                                 surah not told yet shows the
+                                                 tadabbur's, js/quran.js)
+     📖 the story behind it, 💡 a fact that helps
+     ☀️ an example from your day: ❌ and ✅
+     🌱 what it asks of you                     (and the way to its card in
                                                  The Quran in Your Life)
+     ↕ the verse before it and the one after it, in simple words
+     📚 its hard words                          (Arabic page)
      📝 a translator's notes                    (English page, where the
                                                  tadabbur has not reached)
      🔗 the verses that explain it
@@ -23,6 +28,12 @@
    2026, about two panels that "separate the two and do not deliver the whole
    meaning". Until 29 December the 🌱 note had a button and a panel of its own
    under 1,026 verses; it is inside the box now, on every verse.
+
+   THE OWNER, 30 December 2026, after reading the box on 4:77-78: "it tells
+   me what it wants from the whole passage, but not what THIS verse says… I
+   did not understand what came before it, so how can I understand what comes
+   after?" So what a verse says stands first, on its own, with the story, an
+   example that shows the wrong and the right, and the verses around it.
 
    The 🧠 button at the top of the surah opens every box at once. A passage's
    note is then printed once, under its first verse (.xp-again, .xp-see); a
@@ -108,6 +119,52 @@
       '<div class="xp-src">بنصّها من <a href="' + QE + 'ar/browse/arabic_seraj/' + s + '" target="_blank" rel="noopener">موسوعة القرآن الكريم QuranEnc.com</a>، الإصدار ١٫٠٫١</div></div>';
   }
 
+  /* What this verse says. "" for a surah that is not told in simple words yet. */
+  function saysHtml(x, a) {
+    var ar = lang() === "ar";
+    if (!x.p || !x.p[a]) return "";
+    return '<div class="xp-sec xp-says"><div class="xp-label">💬 ' + (ar ? "ماذا تقول الآية بكلامٍ بسيط" : "What this verse says, in simple words") +
+      '</div><p>' + x.p[a] + '</p></div>';
+  }
+
+  function onIt(rows, a) { return (rows || []).filter(function (r) { return a >= r[0] && a <= r[1]; }); }
+
+  /* With every box open, a story is printed under the first of its verses and
+     an example under the last, where the reader has read them all. */
+  function storyHtml(x, a) {
+    var ar = lang() === "ar";
+    return onIt(x.y, a).map(function (r) {
+      var many = r[1] > r[0], range = num(r[0]) + "–" + num(r[1]);
+      var label = r[4] ? "💡 " + (ar ? "معلومةٌ تساعدك" : "Good to know")
+        : "📖 " + (many ? (ar ? "القصّة وراء الآيات " + range : "The story behind verses " + range) : (ar ? "القصّة وراء الآية" : "The story behind this verse"));
+      return '<div class="xp-sec xp-story' + (many && a !== r[0] ? " xp-again" : "") + '"><div class="xp-label">' + label + '</div><p>' + r[2] +
+        '</p><div class="tad-ref">' + r[3] + '</div></div>';
+    }).join("");
+  }
+
+  function dayHtml(x, a) {
+    var ar = lang() === "ar";
+    return onIt(x.x, a).map(function (r) {
+      return '<div class="xp-sec xp-day' + (r[1] > r[0] && a !== r[1] ? " xp-again" : "") + '"><div class="xp-label">☀️ ' +
+        (ar ? "مثالٌ من يومك" : "An example from your day") + '</div><p>' + r[2] + '</p>' +
+        '<p class="xp-no"><b>❌ ' + (ar ? "الخطأ:" : "Wrong:") + '</b> ' + r[3] + '</p>' +
+        '<p class="xp-yes"><b>✅ ' + (ar ? "الصواب:" : "Right:") + '</b> ' + r[4] + '</p></div>';
+    }).join("");
+  }
+
+  /* The verse before and the verse after: many a verse answers the one before
+     it. Not when the whole surah is open: they stand above and below then. */
+  function nearHtml(x, a) {
+    var ar = lang() === "ar", h = "";
+    if (!x.p || x.p.length < 3) return "";
+    [a - 1, a + 1].forEach(function (v) {
+      if (v < 1 || !x.p[v]) return;
+      h += '<p><b>' + (v < a ? (ar ? "قبلها، الآية " : "Before it, verse ") : (ar ? "بعدها، الآية " : "After it, verse ")) + num(v) + ":</b> " + x.p[v] + '</p>';
+    });
+    return '<details class="xp-sec xp-near"><summary>↕ ' + (ar ? "الآية التي قبلها والتي بعدها، بكلامٍ بسيط" : "The verse before it and the one after it, in simple words") +
+      '</summary>' + h + '</details>';
+  }
+
   function askOf(x, a) { return (x.a || []).filter(function (r) { return a >= r[0] && a <= r[1]; })[0] || null; }
 
   function askHtml(x, s, a) {
@@ -118,7 +175,7 @@
                      : (ar ? "ماذا تطلب منك الآية" : "What this verse asks of you");
     var again = many && a !== r[0];
     var h = '<div class="xp-sec xp-ask' + (again ? " xp-again" : "") + '"><div class="xp-label">🌱 ' + label + '</div>';
-    if (r) h += '<p>' + r[2] + '</p>' + (r[3] ? '<p class="xp-ex"><b>' + (ar ? "مثال:" : "For example:") + '</b> ' + r[3] + '</p>' : "");
+    if (r) h += '<p>' + r[2] + '</p>' + (r[3] && !onIt(x.x, a).length ? '<p class="xp-ex"><b>' + (ar ? "مثال:" : "For example:") + '</b> ' + r[3] + '</p>' : "");
     cards.forEach(function (c) {
       h += '<a class="xp-life" href="life/' + c[0] + '.html#' + c[1] + '">' +
         (ar ? "أمثلةٌ وأحاديث أكثر في «القرآن في حياتك»: " + c[2] + " ←" : "More examples, and hadith, in The Quran in Your Life: " + c[2] + " →") + '</a>';
@@ -183,7 +240,9 @@
     var L = lang(), x = data(s);
     if (!x) return "";
     var e = entryOf(s, a).entry;
-    var inner = (L === "ar" ? wordsHtml(x, s, a) : "") + askHtml(x, s, a) + (L === "en" ? noteHtml(x, s, a) : "") + tiesHtml(x, e, s, a);
+    var says = saysHtml(x, a), words = L === "ar" ? wordsHtml(x, s, a) : "";
+    var inner = (says ? says + storyHtml(x, a) + dayHtml(x, a) + askHtml(x, s, a) + nearHtml(x, a) + words : words + askHtml(x, s, a)) +
+      (L === "en" ? noteHtml(x, s, a) : "") + tiesHtml(x, e, s, a);
     return '<div class="xp ' + L + '-only" data-xp="' + L + '"' + (L === "ar" ? ' dir="rtl" lang="ar"' : ' dir="ltr" lang="en"') + '>' + inner + '</div>';
   }
 
@@ -211,7 +270,8 @@
   function fill(box, s, a, ok) {
     var under = entryOf(s, a).under;
     var t = (typeof iitwTadabburFor === "function") ? iitwTadabburFor(s) : null;
-    box.innerHTML = headHtml(s, a) + (t ? iitwTadPlainHtml(t, a) : "") + '<div class="xp-all">' + xpHtml(s, a) + '</div>' +
+    var told = (data(s) || {}).p;
+    box.innerHTML = headHtml(s, a) + (t && !told ? iitwTadPlainHtml(t, a) : "") + '<div class="xp-all">' + xpHtml(s, a) + '</div>' +
       (t ? iitwTadabburAyahHtml(t, a) : "") +
       (under ? '<button type="button" class="xp-under" onclick="iitwJumpToTadabburVerse(' + under + ')">🧠 ' +
         both("Explained word by word together with verse " + under + " ↑", "شُرحت كلمةً كلمةً مع الآية " + toArabicDigits(under) + " ↑") + '</button>' : "") +
@@ -374,7 +434,10 @@
     var s = surah.n, verses = window.iitwExplainedVerses(s), x = data(s) || {};
     var rg = (typeof iitwRaghibCoverage === "function") ? iitwRaghibCoverage(s) : null;
     var h = '<div class="tad-coverage">';
-    h += '<p>' + (x.full
+    h += '<p>' + (x.p
+      ? both("Under every verse of this surah, 🧠 opens what that verse says in simple words, the story behind it, an example from an ordinary day, what it asks of you, and the verses that explain it.",
+             "تحت كلّ آيةٍ من هذه السورة، يفتح زرّ 🧠 ماذا تقول الآية بكلامٍ بسيط، والقصّة وراءها، ومثالًا من يومك، وما تطلبه منك، ومعاني كلماتها، والآيات التي تشرحها.")
+      : x.full
       ? both("Under every verse of this surah, 🧠 opens what it asks of you, with an example, and the verses that explain it.",
              "تحت كلّ آيةٍ من هذه السورة، يفتح زرّ 🧠 معاني كلماتها، وما تطلبه منك مع مثال، والآيات التي تشرحها.")
       : both("Under the verses of this surah, 🧠 opens the verses that explain each one and, where it is written, what it asks of you.",
@@ -392,8 +455,8 @@
           (none.length ? "، إلا " + (none.length > 1 ? "الآيات " : "الآية ") + none.map(toArabicDigits).join("، ") + " فلم يصلنا من كلامه عليها شيء" : "") + ".");
     }
     h += '<p class="xp-src">' +
-      both("What a verse asks of you is written for this site from its meaning in al-Tafsir al-Muyassar; it is not a ruling. The verses that explain it are the ones Ibn Kathir, ash-Shanqiti (Adwa’ al-Bayan), Tantawi (al-Wasit) or al-Baghawi quote on that verse, named under each.",
-           "«ماذا تطلب منك الآية» كُتب لهذا الموقع من معناها في «التفسير الميسّر»، وليس فتوى. والآيات التي تشرحها هي التي استشهد بها عندها ابن كثير، أو الشنقيطي في «أضواء البيان»، أو طنطاوي في «الوسيط»، أو البغوي، واسمُ من استشهد بها تحت كلٍّ منها.") + '</p>';
+      both("What a verse says in simple words, the examples, and what it asks of you are written for this site from its meaning in al-Tafsir al-Muyassar, checked in Ibn Kathir where it is hard; they are not a ruling. The verses that explain it are the ones Ibn Kathir, ash-Shanqiti (Adwa’ al-Bayan), Tantawi (al-Wasit) or al-Baghawi quote on that verse, named under each.",
+           "«ماذا تقول الآية» والأمثلة و«ماذا تطلب منك الآية» كُتبت لهذا الموقع من معناها في «التفسير الميسّر»، مع الرجوع إلى ابن كثير فيما يصعب، وليست فتوى. والآيات التي تشرحها هي التي استشهد بها عندها ابن كثير، أو الشنقيطي في «أضواء البيان»، أو طنطاوي في «الوسيط»، أو البغوي، واسمُ من استشهد بها تحت كلٍّ منها.") + '</p>';
     return h + '</div>';
   };
 })();
