@@ -366,11 +366,11 @@ prophets/shuayb.html bb38f0a5 2026-12-30
 prophets/sulaiman.html bb3732c3 2026-12-30
 prophets/yahya.html 8e3aac16 2026-12-30
 prophets/yaqub.html 1e63aa55 2026-12-30
-prophets/yunus.html 34dc9d13 2026-12-30
+prophets/yunus.html b1936881 2026-12-30
 prophets/yusha.html 377d972b 2026-12-30
 prophets/yusuf.html feaa1b6e 2026-12-30
 prophets/zakariya.html 60562be5 2026-12-30
-quran.html 01f108c2 2026-12-30
+quran.html 4895202b 2026-12-30
 search.html df9d9d44 2026-12-30
 stories.html 8cf33088 2026-12-30
 stories/abu-dharr-slave.html 278e357d 2026-12-30
