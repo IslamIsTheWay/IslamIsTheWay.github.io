@@ -707,7 +707,7 @@ def mine(path):
     return path == "life.html" or path.startswith("life/")
 
 
-def sitemap_text(files, days):
+def sitemap_text(days):
     """The site's own rows, then these pages, then the verse and surah pages'
     rows — the order build-verse-pages.py keeps too (it keeps every row that is
     not its own, then writes its own after them), so neither undoes the other."""
@@ -718,7 +718,7 @@ def sitemap_text(files, days):
     root = [l for l in lines if not ours(l) and not theirs(l)]
     verse = [l for l in lines if theirs(l)]
     rows = []
-    for name in sorted(files, key=lambda n: (n != "life.html", n)):
+    for name in sorted(days, key=lambda n: (n != "life.html", n)):
         rows.append("  <url><loc>%s%s</loc><lastmod>%s</lastmod><priority>%s</priority></url>"
                     % (SITE, name, days[name], "0.9" if name == "life.html" else "0.8"))
     return NL.join(root + rows + verse + ["</urlset>"]) + NL
@@ -866,13 +866,16 @@ def main():
         return count_claims(load()[1], fix="--set-counts" in sys.argv)
     files, sections = build()
     marks, days = bvp.site_days(files, mine)
-    sm = sitemap_text(files, days)
+    count = len(files)
+    files = bvp.each_language(files)
+    extra = bvp.stale_files(files, ["life"])
+    sm = sitemap_text(days)
     sw = sw_text(sections)
     li = life_index_js(sections)
     lf = life_find_js(sections)
     if "--check" in sys.argv:
         stale = [n for n, c in files.items()
-                 if not os.path.exists(os.path.join(REPO, n)) or io.open(os.path.join(REPO, n), encoding="utf-8").read() != c]
+                 if not os.path.exists(os.path.join(REPO, n)) or io.open(os.path.join(REPO, n), encoding="utf-8").read() != c] + extra
         if io.open(os.path.join(REPO, "sitemap.xml"), encoding="utf-8").read() != sm:
             stale.append("sitemap.xml")
         if io.open(os.path.join(REPO, "sw.js"), encoding="utf-8").read() != sw:
@@ -888,13 +891,12 @@ def main():
         if stale:
             print("life pages out of date (%d): run python tools/build-life-pages.py" % len(stale))
             return 1
-        print("life pages: up to date (%d)" % len(files))
+        print("life pages: up to date (%d in each language)" % count)
         return 0
-    os.makedirs(OUT, exist_ok=True)
-    keep = {n.split("/")[-1] for n in files if n.startswith("life/")}
-    for old in os.listdir(OUT):
-        if old.endswith(".html") and old not in keep:
-            os.remove(os.path.join(OUT, old))
+    for d in ("life", "ar/life"):
+        os.makedirs(os.path.join(REPO, d), exist_ok=True)
+    for old in extra:
+        os.remove(os.path.join(REPO, old))
     for name, content in files.items():
         io.open(os.path.join(REPO, name), "w", encoding="utf-8", newline="").write(content)
     io.open(os.path.join(REPO, "sitemap.xml"), "w", encoding="utf-8", newline="").write(sm)

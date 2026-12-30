@@ -49,12 +49,13 @@ def check(cond, msg):
         raise Fail(msg)
 
 
-# The pages with an Arabic address (tools/arpages.py, TOP plus life/ and
-# verse/). An Arabic reader is ON that address: the English one sends him
+# The pages with an Arabic address (tools/arpages.py: TOP, and every page in its
+# FOLDERS). An Arabic reader is ON that address: the English one sends him
 # there, so a test in Arabic opens it directly (twin=False opens the English
 # address and lets the redirect happen, which is what the redirect tests want).
 AR_TWIN = re.compile(r"^(?:(?:index|quran|prophets|companions|hadith|sunnah|stories|judgement|golden|guidance|"
-                     r"life|miracles|verify|courses|search)\.html|(?:life|miracles)/[a-z0-9-]+\.html|verse/[0-9a-z-]+\.html|surah/[0-9]+\.html)(?=$|[?#])")
+                     r"life|miracles|verify|courses|search|topics)\.html|(?:life|miracles|verse|surah|answers|prophets|companions|stories|"
+                     r"hadith|golden|judgement|angels|sunnah|adhkar)/[a-z0-9-]+\.html)(?=$|[?#])")
 
 
 def ar_address(page):
@@ -152,7 +153,7 @@ def arabic_pages_have_their_own_address(ctx):
     # links a script draws later are pointed at the twins too
     pg.goto(BASE + "ar/life/character.html", wait_until="networkidle")
     pg.wait_for_timeout(600)
-    pg.click(".rp-on")
+    pg.click(".lq-ref.rp-on")           # a verse's: its card holds links (a hadith's holds none)
     pg.wait_for_selector(".ref-peek a", timeout=15000)
     links = pg.evaluate("[...document.querySelectorAll('.ref-peek a')].map(a => a.getAttribute('href'))")
     check(links and all(l.startswith("ar/") for l in links), "the reference card links out of Arabic: %r" % links)
@@ -750,7 +751,7 @@ def judgement_stages_and_journey(ctx):
     ids = pg.evaluate("[...document.querySelectorAll('section[id]')].map(s => s.id)")
     got = [i for i in ids if i in want]
     check(got == want, "the sections are out of order: %s" % got)
-    nums = pg.evaluate("[...document.querySelectorAll('#judgeListA .judge-num, #judgeListB .judge-num')].map(e => +e.textContent)")
+    nums = pg.evaluate("[...document.querySelectorAll('#judgeListA .judge-num .en-only, #judgeListB .judge-num .en-only')].map(e => +e.textContent)")
     check(nums == list(range(1, 14)), "the stages are not numbered 1 to 13 in order: %s" % nums)
     check(pg.evaluate("!document.getElementById('journeyTabs') && !document.getElementById('detailBox')"),
           "the separate journey / detail sections are back")
@@ -1920,6 +1921,10 @@ def a_ruling_has_an_address_and_names_both_sides(ctx):
     the Sunnah. The money pages of the life guide lead to it."""
     for lang in ("en", "ar"):
         pg = open_page(ctx, "guidance.html#ruling-fq-bank-interest", lang=lang)
+        try:        # js/main.js settles an arrival with a second pass 0.7 s after the load: on a busy machine the first look came before it
+            pg.wait_for_function("(() => { const e = document.getElementById('ruling-fq-bank-interest'); const t = e ? e.getBoundingClientRect().top : 1e6; return t >= -5 && t < 400; })()", timeout=5000)
+        except Exception:
+            pass    # the check below says where it stands
         r = pg.evaluate("""() => { const e = document.getElementById('ruling-fq-bank-interest'); return e && e.getClientRects().length
             ? { top: Math.round(e.getBoundingClientRect().top), text: e.innerText, terms: [...e.querySelectorAll('.term-ar')].map(x => x.textContent.trim()) } : null; }""")
         check(r and -5 <= r["top"] < 400, "the link to one ruling does not open it (%s): %s" % (lang, r and r["top"]))
@@ -2015,6 +2020,127 @@ def miracle_pages_found_and_honest(ctx):
     for q in never:
         got = pg.evaluate(find, q)
         check(not got, "the site search: %r found a card on the Quran and science: %s" % (q, got))
+    return pg
+
+
+TOPIC_FOLDERS = ("answers", "prophets", "companions", "stories", "hadith", "golden", "judgement", "angels", "sunnah", "adhkar")
+
+
+@scenario
+def every_topic_has_a_page(ctx):
+    """30 December 2026, tools/build-topic-pages.py: a question, a prophet, a
+    Companion, a story, a hadith, a stage of the Day… each has an address of
+    its own in each language, so that a search engine has something to show
+    for "is music haram" and «قصة سيدنا موسى». topics.html lists them all;
+    each holds ONE language, menu included, before any script runs; the
+    language switch goes to the same thing in the other language; and every
+    source line opens the same verses and hadith in both languages."""
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    there = {d: sorted(f for f in os.listdir(os.path.join(root, d)) if f.endswith(".html")) for d in TOPIC_FOLDERS}
+    for d in TOPIC_FOLDERS:
+        check(there[d] == sorted(f for f in os.listdir(os.path.join(root, "ar", d)) if f.endswith(".html")), "%s/ and ar/%s/ hold different pages" % (d, d))
+    pg = open_page(ctx, "topics.html")
+    listed = pg.evaluate("[...document.querySelectorAll('main a[href*=\"/\"], .tp-page a[href*=\"/\"], section a[href*=\"/\"]')].map(a => a.getAttribute('href').split('#')[0])")
+    missing = [d + "/" + f for d in TOPIC_FOLDERS for f in there[d] if d + "/" + f not in listed]
+    check(not missing, "topics.html does not list %d pages: %s" % (len(missing), missing[:4]))
+    want = pg.evaluate("""async () => { const s = document.createElement('script'); s.src = 'js/data.js'; await new Promise(r => { s.onload = r; document.head.appendChild(s); });
+        return { prophets: PROPHETS.length, companions: COMPANIONS.length, stories: PROPHET_STORIES.length, hadith: HADITHS.length }; }""")
+    check(all(len(there[k]) == n for k, n in want.items()), "not one page for each: data.js has %s" % want)
+    # what is WRITTEN in each page, before any script: one language, its menu too
+    left = pg.evaluate("""async pages => { const P = new DOMParser(), bad = [];
+        const one = async u => { const ar = u.startsWith('ar/'), t = await (await fetch(u)).text(), d = P.parseFromString(t, 'text/html');
+          const h1 = d.querySelectorAll('h1').length, main = d.querySelector('h1') && d.querySelector('h1').textContent;
+          if (h1 !== 1 || d.documentElement.lang !== (ar ? 'ar' : 'en') || d.querySelector('.' + (ar ? 'en' : 'ar') + '-only') || !d.querySelector('meta[name=description]').content
+              || d.querySelector('link[rel=canonical]').getAttribute('href') !== 'https://livebythequran.com/' + u) return bad.push([u, 'head']);
+          if (/[A-Za-z]{3}/.test(main) === ar) bad.push([u, main]);
+          if (ar && /[A-Za-z]{3}/.test(d.querySelector('header').textContent)) bad.push([u, 'menu', d.querySelector('header').textContent.match(/[A-Za-z]{3,}/)[0]]); };
+        for (let i = 0; i < pages.length; i += 24) await Promise.all(pages.slice(i, i + 24).map(one));
+        return bad; }""", [x + d + "/" + f for x in ("", "ar/") for d in TOPIC_FOLDERS for f in there[d]] + ["ar/life/money.html", "ar/verse/2-255.html", "ar/surah/67.html", "ar/miracles/moon-split.html"])
+    check(not left, "%d pages are not whole in their own language: %s" % (len(left), left[:4]))
+    # every source line of the generated pages: the same verses and hadith in both languages
+    every = [d + "/" + f for d in TOPIC_FOLDERS + ("life", "miracles") for f in sorted(os.listdir(os.path.join(root, d))) if f.endswith(".html")]
+    n, differ = pg.evaluate("""async pages => { const P = new DOMParser(), bad = []; let n = 0;
+        const SEL = '.refs, .tad-ref, .lq-ref, .rv-ev-ref, .hadith-meta, .gold-ref, .tf-ref, .pl-ref, .mis-ref, .mis-say-ref, .ap-ref, .rg-qref, .life-sources li, .tp-src, .tp-refs li';
+        const get = async u => { const d = P.parseFromString(await (await fetch(u)).text(), 'text/html');
+          return [...d.querySelectorAll(SEL)].filter(e => !e.querySelector(SEL)).map(e => iitwRefParse(e.textContent).map(r => r.key).sort().join(' ')).filter(Boolean); };
+        for (let i = 0; i < pages.length; i += 24) await Promise.all(pages.slice(i, i + 24).map(async u => { const [a, b] = await Promise.all([get(u), get('ar/' + u)]); n += a.length;
+          const k = a.findIndex((x, j) => x !== b[j]); if (k >= 0 || a.length !== b.length) bad.push([u, a[k], b[k]]); }));
+        return [n, bad]; }""", every)
+    check(n > 1200 and not differ, "source lines that open something else in Arabic (of %d): %s" % (n, differ[:4]))
+    check(not pg._errors, "errors on topics.html: %s" % pg._errors[:2])
+    pg.close()
+    # one page, used: the short answer first, a source that opens, and the switch
+    pg = open_page(ctx, "answers/is-music-haram.html", lang="ar")
+    order = pg.evaluate("[...document.querySelectorAll('.tp-page h1, .tp-page h2')].map(h => h.textContent.trim())")
+    check(order and "الموسيقى" in order[0] and "الإجابة المختصرة" in order[1], "the short answer does not come first: %s" % order[:3])
+    pg.click(".tp-src.rp-on >> nth=0")
+    pg.wait_for_selector(".ref-peek .rp-item", timeout=10000)
+    pg.keyboard.press("Escape")
+    switch_language(pg)
+    check(pg.url.endswith("/answers/is-music-haram.html") and "/ar/" not in pg.url, "the switch left the question: " + pg.url)
+    check(not pg._errors, "errors on the answer's page: %s" % pg._errors[:2])
+    return pg
+
+
+@scenario
+def cards_lead_to_their_own_page(ctx):
+    """30 December 2026: under each prophet, Companion, story, hadith, question,
+    stage… of the main pages stands a link to the page that holds it alone, in
+    the language being read; and the end of the page lists them all."""
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    count = lambda d: len([f for f in os.listdir(os.path.join(root, d)) if f.endswith(".html")])
+    want = {"prophets.html": count("prophets"), "companions.html": count("companions"), "hadith.html": count("hadith"), "golden.html": count("golden"), "sunnah.html": count("sunnah")}
+    for page in ("prophets.html", "companions.html", "hadith.html", "golden.html", "sunnah.html", "stories.html", "judgement.html", "guidance.html"):
+        lang = "ar" if page in ("companions.html", "golden.html", "judgement.html", "guidance.html") else "en"
+        pg = open_page(ctx, page, lang=lang)
+        r = pg.evaluate("""() => ({ cards: [...document.querySelectorAll('.own-page a')].map(a => a.getAttribute('href')),
+            list: [...document.querySelectorAll('#topics a')].map(a => a.getAttribute('href')) })""")
+        check(r["cards"] and r["list"], "%s: no link to a page of its own" % page)
+        wrong = [h for h in r["cards"] + r["list"] if h.startswith("ar/") != (lang == "ar") or not os.path.exists(os.path.join(root, h.split("#")[0]))]
+        check(not wrong, "%s (%s): links that leave the language or lead nowhere: %s" % (page, lang, wrong[:3]))
+        if page in want:
+            check(len(set(r["cards"])) == want[page], "%s: %d cards with a link, %d pages" % (page, len(set(r["cards"])), want[page]))
+        check(not pg._errors, "errors on %s: %s" % (page, pg._errors[:2]))
+        pg.close()
+    pg = open_page(ctx, "prophets.html", lang="ar")
+    pg.evaluate("document.querySelector('.own-page a[href$=\"/yunus.html\"]').click()")
+    pg.wait_for_url("**/ar/prophets/yunus.html", timeout=10000)
+    check("يونس" in pg.inner_text("h1"), "the card of Yunus opened something else: " + pg.inner_text("h1"))
+    return pg
+
+
+@scenario
+def search_understands_how_people_ask(ctx):
+    """30 December 2026: "people won't search with word to word". The site's
+    search knew a name only when nothing else was typed with it: «قصة سيدنا
+    يوسف», «من هو عمر بن الخطاب» and "story of prophet Musa" found nobody. The
+    first result must be the page about it, and a general word ("patience",
+    «الحساب») must not be answered by an angel or an astronomer."""
+    first = {"قصة سيدنا يوسف": "prophets/yusuf", "من هو عمر بن الخطاب": "companions/umar", "قصة ابو بكر الصديق": "companions/abu-bakr", "بحث عن خديجة رضي الله عنها": "companions/khadijah",
+             "story of prophet musa": "prophets/musa", "who was khalid ibn al walid": "companions/khalid", "jesus in the quran": "prophets/isa", "ام المؤمنين عائشة": "companions/aisha",
+             "قصة ام سلمة": "companions/umm-salamah", "النبي صاحب الحوت": "prophets/yunus", "هل الموسيقى حرام": "answers/is-music-haram", "النقاب فرض ولا لأ": "answers/is-niqab-obligatory",
+             "is hijab mandatory": "answers/", "does islam allow beating wives": "answers/does-islam-oppress-women", "is islam violent": "answers/is-islam-a-religion-of-terror",
+             "الصراط": "judgement/the-bridge-and-the-basin", "قصة الدجال": "judgement/the-dajjal", "ملك الموت": "angels/the-angel-of-death", "angel gabriel": "angels/jibril",
+             "who invented algebra": "golden/khwarizmi", "who invented the camera": "golden/ibn-al-haytham", "ابن سينا": "golden/ibn-sina", "anger in islam": "life/hurt", "sahaba": "companions"}
+    never = {"patience": "angels/", "الصبر": "angels/", "الحساب": "golden/", "inheritance": "golden/", "is honey halal": "life/money", "after prayer": "angels/", "women": "golden/"}
+    pg = open_page(ctx, "search.html")
+    find = """q => { document.getElementById('searchInput').value = q; runSearch(q);
+        return [...document.querySelectorAll('#searchResults a[href]')].map(a => a.getAttribute('href').replace('.html', '')).filter(h => h.indexOf('guidance?q=') < 0); }"""
+    for q, url in first.items():
+        got = pg.evaluate(find, q)
+        check(got and got[0].startswith(url), "the site search: %r is answered first by %s, not %s" % (q, got[:3], url))
+    for q, url in never.items():
+        got = pg.evaluate(find, q)
+        check(not [h for h in got if h.startswith(url)], "the site search: %r is answered by %s" % (q, [h for h in got if h.startswith(url)][:2]))
+    check(not pg._errors, "errors on the search page: %s" % pg._errors[:2])
+    pg.close()
+    pg = open_page(ctx, "prophets.html", lang="ar")          # the page's own box asks the same scorer
+    box = pg.evaluate("""() => { const i = document.querySelector('input[type=search], input[type=text], #prophetSearch, .search-box input'); if (!i) return null;
+        i.value = 'قصة سيدنا يونس'; i.dispatchEvent(new Event('input', { bubbles: true })); return i.id || 'x'; }""")
+    if box:
+        pg.wait_for_timeout(500)
+        shown = pg.evaluate("[...document.querySelectorAll('.own-page a')].filter(a => a.getClientRects().length).map(a => a.getAttribute('href'))")
+        check(shown and shown[0].endswith("/yunus.html"), "the Prophets page: «قصة سيدنا يونس» shows %s" % shown[:3])
     return pg
 
 
@@ -2256,12 +2382,14 @@ def life_guide_sections_and_arabic(ctx):
     target = pg.evaluate("() => document.querySelectorAll('.lq-whens a')[5].getAttribute('href').split('#')[1]")
     pg.click(".lq-whens a >> nth=5")
     # the site scrolls smoothly, and a long page takes a while: wait for the
-    # card to stop moving rather than for a fixed time
+    # card to stop moving rather than for a fixed time (on a busy computer it
+    # stands still for a moment BEFORE it sets off, too: not taken for the end
+    # while it is still far away)
     top = pg.evaluate("""async id => { let last = null;
-        for (let i = 0; i < 40; i++) {
+        for (let i = 0; i < 60; i++) {
           await new Promise(r => setTimeout(r, 150));
           const t = document.getElementById(id).getBoundingClientRect().top;
-          if (last !== null && Math.abs(t - last) < 0.5) return t;
+          if (last !== null && Math.abs(t - last) < 0.5 && t < 400) return t;
           last = t;
         }
         return last; }""", target)
@@ -2513,7 +2641,7 @@ def references_open_where_you_are(ctx):
     pg = open_page(ctx, "life/character.html", lang="ar")
     pg.wait_for_selector(".lq-ref.rp-on", timeout=10000)
     check(pg.evaluate("iitwRefParse('Sahih Muslim, Book of Prayer').length") == 0, "a reference with no number became tappable")
-    pg.evaluate("[...document.querySelectorAll('.lq-ref.rp-on')].find(e => /68:4/.test(e.textContent)).click()")
+    pg.evaluate("[...document.querySelectorAll('.lq-ref.rp-on')].find(e => /سورة القلم، الآية ٤(?![٠-٩])/.test(e.textContent)).click()")
     pg.wait_for_selector(".ref-peek .rp-ayah", timeout=10000)
     card = pg.inner_text(".ref-peek")
     check("سورة القلم" in card and "الآية ٤" in card, "the verse card does not name its surah and verse: " + card[:80])
@@ -2523,7 +2651,9 @@ def references_open_where_you_are(ctx):
     check("التفسير الميسّر" in card, "the verse card does not name the Muyassar")
     pg.keyboard.press("Escape")
     check(pg.evaluate("!document.querySelector('.ref-peek')"), "Escape did not close the card")
-    pg.evaluate("localStorage.setItem('iitw-lang','en'); iitwApply('en')")
+    pg.close()
+    pg = open_page(ctx, "life/character.html")      # each address holds one language (30 Dec 2026)
+    pg.wait_for_selector(".tad-ref.rp-on", timeout=10000)
     pg.evaluate("[...document.querySelectorAll('.tad-ref.rp-on')].find(e => /3559/.test(e.textContent)).click()")
     pg.wait_for_function("document.querySelectorAll('.ref-peek .rp-hadith').length >= 2", timeout=10000)
     first = pg.evaluate("IITW_MUSLIM_NUM['2321'][0]")

@@ -7,19 +7,15 @@
   <title>الذباب في القرآن — «وإن يسلبهم الذباب شيئا»، سورة الحج</title>
   <meta name="description" content="تقول الآية: إن أخذ الذباب منهم شيئًا لم يقدروا أن يستردّوه. والذباب يُذيب طعامه قبل أن يمتصّه." />
   <link rel="canonical" href="https://livebythequran.com/ar/miracles/fly.html" />
-  <!-- twins: tools/arpages.py -->
   <link rel="alternate" hreflang="en" href="https://livebythequran.com/miracles/fly.html" />
   <link rel="alternate" hreflang="ar" href="https://livebythequran.com/ar/miracles/fly.html" />
   <link rel="alternate" hreflang="x-default" href="https://livebythequran.com/miracles/fly.html" />
-  <!-- /twins -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612301623" />
+  <link rel="stylesheet" href="css/style.css?v=202612301831" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
-  <!-- Social sharing. Title and description are taken from this
-       page's own tags so they cannot drift from what it says. -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="عِش بالقرآن" />
   <meta property="og:locale" content="ar_AR" />
@@ -34,20 +30,12 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="الذباب في القرآن — «وإن يسلبهم الذباب شيئا»، سورة الحج" />
   <meta name="twitter:description" content="تقول الآية: إن أخذ الذباب منهم شيئًا لم يقدروا أن يستردّوه. والذباب يُذيب طعامه قبل أن يمتصّه." />
-  <!-- Installable as an app (PWA). The service worker is network-first and
-       cannot cause a stale page — see the note at the top of sw.js. -->
   <link rel="manifest" href="manifest.webmanifest" />
   <meta name="theme-color" content="#1e7e45" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="عِش بالقرآن" />
-  <!-- The theme is stamped on <html> BEFORE anything is painted: without
-       this the page flashes white and then turns dark, which reads as a
-       fault. A reader who has not chosen follows the phone (js/reading.js). -->
-  <script>/* Storage blocked (private browsing, strict settings) must not break the site: every page reads its
-     language, theme and progress from localStorage, and an unguarded read THREW — i18n stopped, the Arabic page
-     stayed English, the language switch did nothing. A reader with no storage gets one that lasts the visit. */
-  (function(){function mem(){var d={};return{getItem:function(k){return Object.prototype.hasOwnProperty.call(d,k)?d[k]:null},setItem:function(k,v){d[k]=String(v)},removeItem:function(k){delete d[k]},clear:function(){d={}},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}}}["localStorage","sessionStorage"].forEach(function(n){try{window[n].getItem("iitw")}catch(e){try{Object.defineProperty(window,n,{value:mem(),configurable:true,writable:true})}catch(e2){}}})})();</script>
+  <script>(function(){function mem(){var d={};return{getItem:function(k){return Object.prototype.hasOwnProperty.call(d,k)?d[k]:null},setItem:function(k,v){d[k]=String(v)},removeItem:function(k){delete d[k]},clear:function(){d={}},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}}}["localStorage","sessionStorage"].forEach(function(n){try{window[n].getItem("iitw")}catch(e){try{Object.defineProperty(window,n,{value:mem(),configurable:true,writable:true})}catch(e2){}}})})();</script>
   <script>(function(){try{var t=localStorage.getItem("iitw-theme");if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}document.documentElement.setAttribute("data-theme",t);var s=parseFloat(localStorage.getItem("iitw-text-scale"));if(s>1&&s<1.6){document.documentElement.style.fontSize=(s*100)+"%";}}catch(e){}})();</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الإعجاز العلمي في القرآن","item":"https://livebythequran.com/ar/miracles.html"},{"@type":"ListItem","position":2,"name":"ما يأخذه الذباب لا يعود"}]}</script>
   <script>try{localStorage.setItem("iitw-lang","ar")}catch(e){}</script>
@@ -57,88 +45,90 @@
     <div class="nav-wrap">
       <a href="ar/index.html" class="brand">
         <img class="logo-mosque" src="img/logo-emblem.png" alt="Live by the Quran" width="46" height="46" />
-        <span class="brand-name">Live by the Quran</span>
+        <span class="brand-name">عِش بالقرآن</span>
       </a>
-      <button class="nav-toggle" aria-label="Toggle navigation">
+      <button class="nav-toggle" aria-label="فتح القائمة وإغلاقها">
         <span></span><span></span><span></span>
       </button>
       <nav class="main-nav">
-        <a href="ar/index.html">Home</a>
-        <a href="ar/quran.html">Quran</a>
-        <a href="ar/prophets.html">Prophets</a>
-        <a href="ar/companions.html">Companions</a>
-        <a href="ar/hadith.html">Hadith</a>
-        <a href="ar/sunnah.html">Sunnah</a>
-        <a href="ar/stories.html">Stories</a>
-        <a href="ar/judgement.html">Judgement Day</a>
-        <a href="ar/golden.html">Golden Age</a>
-        <a href="ar/guidance.html">Guidance</a>
-        <a href="ar/life.html">Quran in Life</a>
-        <a href="ar/miracles.html">Scientific Miracles</a>
-        <a href="ar/verify.html">Verify</a>
-        <a href="ar/courses.html">Courses</a>
-        <a href="ar/search.html">Search</a>
-        <a href="login.html" class="nav-login">Login</a>
+        <a href="ar/index.html">الرئيسية</a>
+        <a href="ar/quran.html">القرآن</a>
+        <a href="ar/prophets.html">الأنبياء</a>
+        <a href="ar/companions.html">الصحابة</a>
+        <a href="ar/hadith.html">الحديث</a>
+        <a href="ar/sunnah.html">السنة</a>
+        <a href="ar/stories.html">القصص</a>
+        <a href="ar/judgement.html">يوم القيامة</a>
+        <a href="ar/golden.html">العصر الذهبي</a>
+        <a href="ar/guidance.html">التوجيه</a>
+        <a href="ar/life.html">القرآن في حياتك</a>
+        <a href="ar/miracles.html">الإعجاز العلمي</a>
+        <a href="ar/topics.html">كلّ المواضيع</a>
+        <a href="ar/verify.html">تحقَّق</a>
+        <a href="ar/courses.html">الدورات</a>
+        <a href="ar/search.html">البحث</a>
+        <a href="login.html" class="nav-login">تسجيل الدخول</a>
       </nav>
     </div>
   </header>
 <section class="lq-page mp-page"><div class="container">
-<nav class="vp-crumbs"><a href="ar/miracles.html"><span class="en-only">Scientific miracles</span><span class="ar-only" dir="rtl">الإعجاز العلمي</span></a> › <a href="ar/miracles.html#g-living"><span class="en-only">Animals and plants</span><span class="ar-only" dir="rtl">الحيوان والنبات</span></a></nav>
-<h1 class="lq-title mp-title"><span class="en-only">The fly in the Quran</span><span class="ar-only" dir="rtl">الذباب في القرآن</span></h1>
-<p class="mp-sub"><span class="en-only">What the fly takes does not come back</span><span class="ar-only" dir="rtl">ما يأخذه الذباب لا يعود</span></p>
-<div class="mp-grade mir-card-partial"><span class="mir-grade mir-partial"><span class="en-only">A fit, not a proof</span><span class="ar-only" dir="rtl">موافقةٌ لا برهان</span></span><p><span class="en-only">The verse goes well with what we know today. But it also has an old meaning that needs no science.</span><span class="ar-only" dir="rtl">الآية توافق ما نعرفه اليوم. لكنّ لها أيضًا معنًى قديمًا لا يحتاج إلى علم.</span></p></div>
+<nav class="vp-crumbs"><a href="ar/miracles.html"><span class="ar-only" dir="rtl">الإعجاز العلمي</span></a> › <a href="ar/miracles.html#g-living"><span class="ar-only" dir="rtl">الحيوان والنبات</span></a></nav>
+<h1 class="lq-title mp-title"><span class="ar-only" dir="rtl">الذباب في القرآن</span></h1>
+<p class="mp-sub"><span class="ar-only" dir="rtl">ما يأخذه الذباب لا يعود</span></p>
+<div class="mp-grade mir-card-partial"><span class="mir-grade mir-partial"><span class="ar-only" dir="rtl">موافقةٌ لا برهان</span></span><p><span class="ar-only" dir="rtl">الآية توافق ما نعرفه اليوم. لكنّ لها أيضًا معنًى قديمًا لا يحتاج إلى علم.</span></p></div>
 <div class="tad-verse-ar lq-verse" dir="rtl" lang="ar"><span class="q-hafs">﴿وَإِن يَسۡلُبۡهُمُ ٱلذُّبَابُ شَيۡـٔٗا لَّا يَسۡتَنقِذُوهُ مِنۡهُۚ ضَعُفَ ٱلطَّالِبُ وَٱلۡمَطۡلُوبُ﴾</span></div>
-<p class="lq-ref"><span class="en-only">Al-Hajj 22:73</span><span class="ar-only" dir="rtl">سورة الحج، الآية ٧٣</span></p>
-<div class="vp-listen lq-listen" data-surah="22" data-ayah="73" data-to="73"><button type="button" class="vp-listen-btn"><span aria-hidden="true">▶</span> <span class="en-only">Listen</span><span class="ar-only" dir="rtl">استمع</span></button><p class="vp-listen-msg" role="status" hidden></p></div>
-<p class="lq-en en-only">“And if the fly should steal away from them a [tiny] thing, they could not recover it from him. Weak are the pursuer and pursued.”</p>
+<p class="lq-ref"><span class="ar-only" dir="rtl">سورة الحج، الآية ٧٣</span></p>
+<div class="vp-listen lq-listen" data-surah="22" data-ayah="73" data-to="73"><button type="button" class="vp-listen-btn"><span aria-hidden="true">▶</span> <span class="ar-only" dir="rtl">استمع</span></button><p class="vp-listen-msg" role="status" hidden></p></div>
 
-<div class="mp-short"><h2 class="lq-label"><span aria-hidden="true">💡</span> <span class="en-only">In one line</span><span class="ar-only" dir="rtl">الخلاصة</span></h2><p><span class="en-only">If a fly takes something from them, they cannot get it back, the verse says. And a fly turns its food to liquid before it sucks it in.</span><span class="ar-only" dir="rtl">تقول الآية: إن أخذ الذباب منهم شيئًا لم يقدروا أن يستردّوه. والذباب يُذيب طعامه قبل أن يمتصّه.</span></p></div>
-<div class="mp-block mp-says"><h2 class="lq-label"><span aria-hidden="true">📖</span> <span class="en-only">What the verse says</span><span class="ar-only" dir="rtl">ماذا تقول الآية</span></h2><div class="en-only"><p>The verse speaks of those whom people call on beside Allah. All of them together cannot make a single fly. And <strong>if the fly takes something from them, they cannot get it back</strong>. Both are weak: the one who chases, and the one who is chased.</p></div><div class="ar-only"><p dir="rtl">الآية عمّن يدعوهم الناس من دون الله. لو اجتمعوا كلّهم ما خلقوا ذبابةً واحدة. وإن أخذ الذباب منهم شيئًا <span class="q-hafs">﴿لَّا يَسۡتَنقِذُوهُ مِنۡهُ﴾</span>، أي لا يستردّونه. فكلاهما ضعيف: من يطلب، ومن يُطلب.</p></div></div>
-<div class="mp-block mp-classical"><h2 class="lq-label"><span aria-hidden="true">🕰️</span> <span class="en-only">How the first Muslims understood it</span><span class="ar-only" dir="rtl">كيف فهمها المسلمون الأوائل</span></h2><div class="en-only"><p>People used to put perfume on their idols, and the fly came and took some of it. Ibn Kathir: the idol cannot get it back, and that from one of the weakest of creatures.</p></div><div class="ar-only"><p dir="rtl">كان الناس يضعون الطيب على أصنامهم، فيأتي الذباب ويأخذ منه. قال ابن كثير: لا يقدر الصنم أن يستردّه، وهو من أضعف المخلوقات.</p></div></div>
-<div class="mp-block mp-science"><h2 class="lq-label"><span aria-hidden="true">🔬</span> <span class="en-only">What we know today</span><span class="ar-only" dir="rtl">ماذا نعرف اليوم</span></h2><div class="en-only"><p>A house fly cannot bite or chew. It puts its spit on a grain of sugar, the sugar melts, and the fly sucks it in. So what it took is no longer what it was. Even if you caught the fly at once, you could not take your grain of sugar back.</p></div><div class="ar-only"><p dir="rtl">ذبابة البيت لا تعضّ ولا تمضغ. تضع لعابها على حبّة السكّر فتذوب، ثم تمتصّها. فالذي أخذته لم يعد كما كان. ولو أمسكت الذبابة في الحال لما استطعت أن تستردّ حبّة السكّر.</p></div></div>
-<div class="mp-block mp-when"><h2 class="lq-label"><span aria-hidden="true">📅</span> <span class="en-only">Since when we know it</span><span class="ar-only" dir="rtl">منذ متى نعرفه</span></h2><div class="en-only"><p>George Graham-Smith described the mouth of the fly in detail in 1911, when doctors were beginning to see that flies carry illness.</p></div><div class="ar-only"><p dir="rtl">وصف جورج غراهام سميث فم الذبابة بالتفصيل سنة ١٩١١م، حين بدأ الأطبّاء يرون أنّ الذباب ينقل المرض.</p></div></div>
-<div class="mp-block mp-caution"><h2 class="lq-label"><span aria-hidden="true">⚠️</span> <span class="en-only">Before you share it</span><span class="ar-only" dir="rtl">قبل أن تنشرها</span></h2><div class="en-only"><p>The verse was complete on the first day: a statue cannot run after a fly. It says nothing about spit. So this is a small fit, not a proof. Its real question is for you: why ask someone who cannot help himself?</p></div><div class="ar-only"><p dir="rtl">كانت الآية مفهومةً كاملةً من أوّل يوم: الصنم لا يجري وراء ذبابة. ولم تذكر اللعاب. فهذه موافقةٌ صغيرةٌ لا برهان. وسؤالها الحقيقيّ لك أنت: لماذا تطلب ممّن لا ينفع نفسه؟</p></div></div>
-<p class="lq-links"><a href="ar/verse/22-73.html"><span class="en-only">The whole verse and its meaning →</span><span class="ar-only" dir="rtl">الآية كاملةً ومعناها ←</span></a> · <a href="ar/quran.html#surah-22-73"><span class="en-only">Open it in the Quran reader</span><span class="ar-only" dir="rtl">افتحها في المصحف</span></a></p>
-<div class="vp-share"><button type="button" class="share-verse" data-surah="22" data-ayah="73" data-path="miracles/fly.html" data-verse-from=".lq-verse .q-hafs" data-ref="Al-Hajj 22:73" data-ref-ar="سورة الحج، الآية ٧٣" data-plain="If a fly takes something from them, they cannot get it back, the verse says. And a fly turns its food to liquid before it sucks it in." data-plain-ar="تقول الآية: إن أخذ الذباب منهم شيئًا لم يقدروا أن يستردّوه. والذباب يُذيب طعامه قبل أن يمتصّه."><span class="en-only">Share as a picture</span><span class="ar-only" dir="rtl">شارك صورة</span></button></div>
-<nav class="vp-pager lq-pager"><a href="ar/miracles/honey.html"><span class="en-only">← Honey, and the healing in it</span><span class="ar-only" dir="rtl">→ العسل، وما فيه من شفاء</span></a><a href="ar/miracles.html" class="vp-reader"><span class="en-only">All the verses</span><span class="ar-only" dir="rtl">كلّ الآيات</span></a><a href="ar/miracles/spider.html"><span class="en-only">The weakest house is the spider's →</span><span class="ar-only" dir="rtl">أضعف البيوت: بيت العنكبوت ←</span></a></nav>
+
+<div class="mp-short"><h2 class="lq-label"><span aria-hidden="true">💡</span> <span class="ar-only" dir="rtl">الخلاصة</span></h2><p><span class="ar-only" dir="rtl">تقول الآية: إن أخذ الذباب منهم شيئًا لم يقدروا أن يستردّوه. والذباب يُذيب طعامه قبل أن يمتصّه.</span></p></div>
+<div class="mp-block mp-says"><h2 class="lq-label"><span aria-hidden="true">📖</span> <span class="ar-only" dir="rtl">ماذا تقول الآية</span></h2><div class="ar-only"><p dir="rtl">الآية عمّن يدعوهم الناس من دون الله. لو اجتمعوا كلّهم ما خلقوا ذبابةً واحدة. وإن أخذ الذباب منهم شيئًا <span class="q-hafs">﴿لَّا يَسۡتَنقِذُوهُ مِنۡهُ﴾</span>، أي لا يستردّونه. فكلاهما ضعيف: من يطلب، ومن يُطلب.</p></div></div>
+<div class="mp-block mp-classical"><h2 class="lq-label"><span aria-hidden="true">🕰️</span> <span class="ar-only" dir="rtl">كيف فهمها المسلمون الأوائل</span></h2><div class="ar-only"><p dir="rtl">كان الناس يضعون الطيب على أصنامهم، فيأتي الذباب ويأخذ منه. قال ابن كثير: لا يقدر الصنم أن يستردّه، وهو من أضعف المخلوقات.</p></div></div>
+<div class="mp-block mp-science"><h2 class="lq-label"><span aria-hidden="true">🔬</span> <span class="ar-only" dir="rtl">ماذا نعرف اليوم</span></h2><div class="ar-only"><p dir="rtl">ذبابة البيت لا تعضّ ولا تمضغ. تضع لعابها على حبّة السكّر فتذوب، ثم تمتصّها. فالذي أخذته لم يعد كما كان. ولو أمسكت الذبابة في الحال لما استطعت أن تستردّ حبّة السكّر.</p></div></div>
+<div class="mp-block mp-when"><h2 class="lq-label"><span aria-hidden="true">📅</span> <span class="ar-only" dir="rtl">منذ متى نعرفه</span></h2><div class="ar-only"><p dir="rtl">وصف جورج غراهام سميث فم الذبابة بالتفصيل سنة ١٩١١م، حين بدأ الأطبّاء يرون أنّ الذباب ينقل المرض.</p></div></div>
+<div class="mp-block mp-caution"><h2 class="lq-label"><span aria-hidden="true">⚠️</span> <span class="ar-only" dir="rtl">قبل أن تنشرها</span></h2><div class="ar-only"><p dir="rtl">كانت الآية مفهومةً كاملةً من أوّل يوم: الصنم لا يجري وراء ذبابة. ولم تذكر اللعاب. فهذه موافقةٌ صغيرةٌ لا برهان. وسؤالها الحقيقيّ لك أنت: لماذا تطلب ممّن لا ينفع نفسه؟</p></div></div>
+<p class="lq-links"><a href="ar/verse/22-73.html"><span class="ar-only" dir="rtl">الآية كاملةً ومعناها ←</span></a> · <a href="ar/quran.html#surah-22-73"><span class="ar-only" dir="rtl">افتحها في المصحف</span></a></p>
+<div class="vp-share"><button type="button" class="share-verse" data-surah="22" data-ayah="73" data-path="miracles/fly.html" data-verse-from=".lq-verse .q-hafs" data-ref="Al-Hajj 22:73" data-ref-ar="سورة الحج، الآية ٧٣" data-plain="If a fly takes something from them, they cannot get it back, the verse says. And a fly turns its food to liquid before it sucks it in." data-plain-ar="تقول الآية: إن أخذ الذباب منهم شيئًا لم يقدروا أن يستردّوه. والذباب يُذيب طعامه قبل أن يمتصّه."><span class="ar-only" dir="rtl">شارك صورة</span></button></div>
+<nav class="vp-pager lq-pager"><a href="ar/miracles/honey.html"><span class="ar-only" dir="rtl">→ العسل، وما فيه من شفاء</span></a><a href="ar/miracles.html" class="vp-reader"><span class="ar-only" dir="rtl">كلّ الآيات</span></a><a href="ar/miracles/spider.html"><span class="ar-only" dir="rtl">أضعف البيوت: بيت العنكبوت ←</span></a></nav>
 </div></section>
 <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <h4>Live by the Quran</h4>
-        <p class="en-only">Learn Islam from its sources — the Quran and the authentic Sunnah.</p>
+        <h4>عِش بالقرآن</h4>
+        
         <p class="ar-only" dir="rtl">تعلَّم الإسلام من مصادره — القرآن والسنّة الصحيحة.</p>
       </div>
       <div>
-        <h4>Explore</h4>
+        <h4>استكشف</h4>
         <ul>
-          <li><a href="ar/quran.html">Quran</a></li>
-          <li><a href="ar/hadith.html">Hadith</a></li>
-          <li><a href="ar/sunnah.html">Sunnah</a></li>
-          <li><a href="ar/verify.html">Verify</a></li>
-          <li><a href="ar/guidance.html">Guidance</a></li>
-          <li><a href="ar/life.html">The Quran in Your Life</a></li>
-          <li><a href="ar/miracles.html">Scientific Miracles</a></li>
+          <li><a href="ar/quran.html">القرآن</a></li>
+          <li><a href="ar/hadith.html">الحديث</a></li>
+          <li><a href="ar/sunnah.html">السنة</a></li>
+          <li><a href="ar/verify.html">تحقَّق</a></li>
+          <li><a href="ar/guidance.html">التوجيه</a></li>
+          <li><a href="ar/life.html">القرآن في حياتك</a></li>
+          <li><a href="ar/miracles.html">الإعجاز العلمي</a></li>
+          <li><a href="ar/topics.html">كلّ المواضيع</a></li>
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h4>تواصل معنا</h4>
         <ul>
-          <li><a href="ar/miracles/fly.html#feedback">Send feedback</a></li>
+          <li><a href="ar/miracles/fly.html#feedback">أرسل ملاحظاتك</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2026 Live by the Quran. All rights reserved.</p>
+      <p>© 2026 عِش بالقرآن. جميع الحقوق محفوظة.</p>
     </div>
   </footer>
-  <script src="js/share.js?v=202612301623"></script>
-  <script src="js/main.js?v=202612301623"></script>
-  <script src="js/reciters.js?v=202612301623"></script>
-  <script src="js/listen.js?v=202612301623"></script>
-  <script src="js/reading.js?v=202612301623"></script>
-  <script src="js/nav.js?v=202612301623"></script>
-  <script src="js/surah-names.js?v=202612301623"></script>
-  <script src="js/i18n.js?v=202612301623"></script>
+  <script src="js/share.js?v=202612301831"></script>
+  <script src="js/main.js?v=202612301831"></script>
+  <script src="js/reciters.js?v=202612301831"></script>
+  <script src="js/listen.js?v=202612301831"></script>
+  <script src="js/reading.js?v=202612301831"></script>
+  <script src="js/nav.js?v=202612301831"></script>
+  <script src="js/surah-names.js?v=202612301831"></script>
+  <script src="js/i18n.js?v=202612301831"></script>
 </body>
 </html>

@@ -187,7 +187,7 @@ const FIQH_RULINGS = [
         viewAr: "قال بمثل قوله، وبيّن أن الحديثين درجتان من الوعيد لا أن أحدهما يقيّد الآخر.",
         work: "Ash-Sharh al-Mumti'", workAr: "«الشرح الممتع»" }
     ],
-    difference: "Some scholars, including a number of the earlier jurists, read the second hadith as restricting the first — i.e. the prohibition applies where there is arrogance, and without it the matter is disliked rather than forbidden. Ibn Baz and Ibn Uthaymeen rejected that reading. Both views are held by real scholars; the stricter one is the position of the two scholars this page cites most.",
+    difference: "Some scholars, including a number of the earlier jurists, read the second hadith as restricting the first — i.e. the prohibition applies where there is arrogance, and without it the matter is disliked rather than forbidden. Ibn Baz and Ibn Uthaymeen rejected that reading. Both views are held by real scholars; the stricter one is the position of the two scholars this site cites most.",
     differenceAr: "وذهب بعض أهل العلم، ومنهم جماعةٌ من المتقدمين، إلى أن الحديث الثاني يقيّد الأول — فالتحريم عند الخيلاء، وبدونها كراهة لا تحريم. وردّ ابن باز وابن عثيمين هذا الحمل. والقولان قال بهما أهل علم، والأشدّ هو قول الشيخين المذكورين هنا.",
     verify: "binbaz.org.sa and binothaimeen.net.",
     verifyAr: "binbaz.org.sa و binothaimeen.net.",
@@ -203,15 +203,15 @@ const FIQH_RULINGS = [
     titleAr: "من ترك الصلاة سنين — ماذا يصنع الآن",
     question: "I did not pray for years. Do I have to make all of them up?",
     questionAr: "تركتُ الصلاة سنين، فهل يلزمني قضاؤها كلها؟",
-    answer: "This is one of the most common questions asked of both Ibn Baz and Ibn Uthaymeen, and their answer is not the one most people expect — and it is a merciful one.",
-    answerAr: "هذا من أكثر ما سُئل عنه الشيخان ابن باز وابن عثيمين، وجوابهما ليس ما يتوقعه أكثر الناس — وفيه رحمةٌ وسَعة.",
+    answer: "Two things are agreed: repent, and start praying today. What the scholars differ about is the years that have passed. Most of them say: make them up, a little every day. Others say: someone who left prayer on purpose for years is not asked to count and repeat; he repents, and prays much from now on.",
+    answerAr: "اتّفقوا على أمرين: أن تتوب، وأن تبدأ الصلاة من اليوم. واختلفوا في السنين التي مضت. فأكثرهم يقولون: اقضها، شيئًا كلّ يوم. وآخرون يقولون: من ترك الصلاة عمدًا سنين لا يُطالَب بعدّها وقضائها، بل يتوب ويُكثر من الصلاة من الآن.",
     points: [
-      { en: "One who abandoned prayer entirely, deliberately, for a long period is not required to count up the years and repeat them. What is required is sincere repentance, and to begin praying now and keep to it.",
-        ar: "من ترك الصلاة بالكلية عمدًا مدةً طويلة فلا يُكلَّف بإحصاء السنين وقضائها، وإنما عليه التوبة الصادقة والبدء بالمحافظة عليها من الآن." },
-      { en: "This is different from missing a prayer by sleeping or forgetting — that one IS made up as soon as you remember, and the Prophet ﷺ did exactly that.",
-        ar: "ويختلف هذا عمّن فاتته صلاةٌ بنومٍ أو نسيان، فتلك تُقضى متى ذكرها، وقد فعله النبي ﷺ." },
-      { en: "Increasing voluntary prayer afterwards is encouraged, to make up in worth what cannot be made up in count.",
-        ar: "ويُستحبّ الإكثار من النوافل بعد ذلك، جبرًا للنقص الذي لا يمكن قضاؤه عددًا." }
+      { en: "What most scholars say, and Egypt's Dar al-Ifta: the missed prayers are a debt, and repentance alone does not pay it. Guess how many years you missed, and with every prayer of today pray one of the same kind from the past, for as long as it takes. In that time these prayers are enough, instead of the voluntary ones.",
+        ar: "قول أكثر العلماء، وعليه دار الإفتاء المصرية: الصلوات الفائتة دَينٌ عليك، ولا تكفي التوبة وحدها. قدّر السنين التي تركتها، وصلِّ مع كلّ صلاةٍ حاضرةٍ واحدةً مثلها ممّا فات، حتى تُكمل المدّة. ويكفيك ذلك في هذه المدّة عن النوافل." },
+      { en: "What Ibn Taymiyyah, Ibn Baz and Ibn Uthaymeen say: someone who left prayer on purpose, for a long time, is not asked to count the years and repeat them. He repents sincerely, keeps to the prayer from now on, and prays many voluntary prayers.",
+        ar: "قول ابن تيمية وابن باز وابن عثيمين: من ترك الصلاة عمدًا مدّةً طويلةً لا يُكلَّف بعدّ السنين وقضائها، وإنما يتوب توبةً صادقة، ويحافظ على الصلاة من الآن، ويُكثر من النوافل." },
+      { en: "If you missed a prayer because you slept or forgot, nobody differs: pray it as soon as you remember, as the Prophet ﷺ did.",
+        ar: "أمّا من فاتته صلاةٌ بنومٍ أو نسيانٍ فلا خلاف: يصلّيها متى ذكرها، وقد فعله النبيّ ﷺ." }
     ],
     evidence: [
       { en: "Whoever forgets a prayer, let him pray it when he remembers it — there is no expiation for it but that. (In Muslim's narration: \"whoever forgets a prayer or sleeps through it\".)",
@@ -219,6 +219,14 @@ const FIQH_RULINGS = [
         ref: "Sahih al-Bukhari, Book of the Times of Prayer, Hadith 597 — Sahih, agreed upon", refAr: "صحيح البخاري، كتاب مواقيت الصلاة، حديث ٥٩٧ — صحيح، متفق عليه" }
     ],
     scholars: [
+      { name: "Abu Hanifah, Malik and ash-Shafi'i", nameAr: "أبو حنيفة ومالك والشافعيّ",
+        view: "Whoever missed a prayer makes it up, whether he forgot it or left it on purpose.",
+        viewAr: "من فاتته صلاةٌ قضاها، نسيها أو تركها عمدًا.",
+        work: "al-Ayni, al-Binayah 2/582, quoted in fatwa 8167 of Egypt's Dar al-Ifta", workAr: "العينيّ، «البناية» ٢/٥٨٢، نقلته فتوى دار الإفتاء المصرية رقم ٨١٦٧" },
+      { name: "Egypt's Dar al-Ifta", nameAr: "دار الإفتاء المصرية",
+        view: "Making the prayers up is a duty, whatever the reason was, and repentance alone does not lift it. The easy way: with each prayer of the day, one of the same kind from the past.",
+        viewAr: "القضاء واجبٌ أيًّا كان سبب الترك، ولا تُسقطه التوبة وحدها. والطريقة السهلة: مع كلّ صلاةٍ من صلوات اليوم صلاةٌ من جنسها ممّا فات.",
+        work: "dar-alifta.org, fatwas 8167 (2017) and 6581 (2006)", workAr: "dar-alifta.org، الفتوى ٨١٦٧ (٢٠١٧) والفتوى ٦٥٨١ (٢٠٠٦)" },
       { name: "Ibn Baz", nameAr: "الشيخ عبد العزيز بن باز",
         view: "Answered that the one who left prayer for years repents and starts afresh; he is not asked to make up what he abandoned.",
         viewAr: "أجاب بأن من ترك الصلاة سنين يتوب ويستأنف، ولا يُطالَب بقضاء ما ترك.",
@@ -228,12 +236,12 @@ const FIQH_RULINGS = [
         viewAr: "انتهى إلى مثله، معلِّلًا بأن العبادة المؤقتة إذا تُركت عمدًا لم تُقبل خارج وقتها، فلم يبقَ إلا التوبة.",
         work: "Majmu' Fatawa wa Rasa'il Ibn Uthaymeen", workAr: "«مجموع فتاوى ورسائل ابن عثيمين»" }
     ],
-    difference: "A number of scholars did hold that the missed prayers must be made up. But the position above is that of Ibn Taymiyyah, Ibn Baz and Ibn Uthaymeen, and it is the one usually given today to someone returning to prayer. Nobody, on either view, says the answer is to give up because the number is too large.",
-    differenceAr: "وذهب جماعةٌ من أهل العلم إلى وجوب القضاء. لكن القول المتقدم هو قول ابن تيمية وابن باز وابن عثيمين، وهو الذي يُفتى به غالبًا لمن رجع إلى الصلاة. ولم يقل أحدٌ على القولين إن الحلّ ترك الأمر لكثرة العدد.",
-    verify: "binbaz.org.sa and binothaimeen.net.",
-    verifyAr: "binbaz.org.sa و binothaimeen.net.",
+    difference: "The difference is old and real. Most scholars, Abu Hanifah, Malik and ash-Shafi'i among them, say the missed prayers must be made up, and this is the official fatwa in Egypt. It is also the safer one. Ibn Taymiyyah, Ibn Baz and Ibn Uthaymeen say that repentance and praying from now on are enough. Nobody, on either side, says: give up because the number is too big.",
+    differenceAr: "الخلاف قديمٌ وحقيقيّ. فأكثر العلماء، ومنهم أبو حنيفة ومالك والشافعيّ، على وجوب قضاء ما فات، وهي الفتوى الرسمية في مصر، وهو الأحوط. وقال ابن تيمية وابن باز وابن عثيمين: تكفي التوبة والمحافظة على الصلاة من الآن. ولم يقل أحدٌ من الفريقين: اترك الأمر لأنّ العدد كبير.",
+    verify: "dar-alifta.org for the first view (fatwas 8167 and 6581); binbaz.org.sa and binothaimeen.net for the second.",
+    verifyAr: "dar-alifta.org للقول الأول (الفتوى ٨١٦٧ والفتوى ٦٥٨١)؛ و binbaz.org.sa و binothaimeen.net للقول الثاني.",
     keys: ["missed prayers", "left prayer", "didnt pray", "years without praying", "make up prayers", "qada", "returning to prayer",
-           "قضاء الصلوات", "ترك الصلاة", "تارك الصلاة", "فاتتني الصلاة", "العودة إلى الصلاة"]
+           "قضاء الصلوات", "الصلوات الفائتة", "قضاء الفوائت", "ترك الصلاة", "تارك الصلاة", "فاتتني الصلاة", "العودة إلى الصلاة"]
   },
   {
     id: "fq-waswas",
@@ -446,8 +454,8 @@ const FIQH_RULINGS = [
     titleAr: "الموسيقى — الحكم وبيان الخلاف على وجهه",
     question: "Is listening to music forbidden?",
     questionAr: "هل سماع الموسيقى حرام؟",
-    answer: "This is a question where being honest matters more than being brief. The majority position among the scholars, and the position of both scholars this page relies on, is that instrumental music is forbidden — but a real minority of scholars disagreed, and pretending otherwise helps nobody.",
-    answerAr: "هذه مسألةٌ الإنصاف فيها أولى من الاختصار. فقول الجمهور، وهو قول الشيخين المعتمدين في هذه الصفحة، تحريم المعازف — وخالف في ذلك جماعةٌ من أهل العلم، وإخفاء ذلك لا ينفع أحدًا.",
+    answer: "This is a question where being honest matters more than being brief. The majority position among the scholars, Ibn Baz and Ibn Uthaymeen with them, is that instrumental music is forbidden — but a real minority of scholars disagreed, and pretending otherwise helps nobody.",
+    answerAr: "هذه مسألةٌ الإنصاف فيها أولى من الاختصار. فقول الجمهور، ومعهم ابن باز وابن عثيمين، تحريم المعازف — وخالف في ذلك جماعةٌ من أهل العلم، وإخفاء ذلك لا ينفع أحدًا.",
     points: [
       { en: "The duff (a simple frame drum) is excepted by agreement for weddings and Eid, on the strength of narrations in the two Sahihs.",
         ar: "الدفّ مستثنًى بالاتفاق في العرس والعيد، لما ثبت في الصحيحين." },
@@ -604,16 +612,16 @@ const FIQH_RULINGS = [
     ],
     scholars: [
       { name: "Ibn Baz", nameAr: "الشيخ عبد العزيز بن باز",
-        view: "Held that a traveller shortens as long as he does not intend to settle, and that joining is for need rather than as a routine — a man who has stopped and is comfortable should pray each prayer in its time.",
-        viewAr: "يرى أنّ المسافر يقصر ما لم ينوِ الإقامة، وأنّ الجمع للحاجة لا على وجه الاعتياد، فمن نزل واستراح صلّى كلّ صلاةٍ في وقتها.",
-        work: "Majmu' Fatawa Ibn Baz", workAr: "«مجموع فتاوى ابن باز»" },
+        view: "If you reach the town you were going to and intend to stay there more than four days, you pray in full. If you do not know when your business will end, you keep shortening, even past four days. And joining is for need, not a routine: someone who has stopped and is at ease prays each prayer in its time.",
+        viewAr: "إذا وصل المسافر إلى البلد التي قصدها ونوى الإقامة فيها أكثر من أربعة أيام أتمّ الصلاة. ومن لا يدري متى تنقضي حاجته يقصر ولو زادت إقامته على أربعة أيام. والجمع للحاجة لا على وجه الاعتياد: فمن نزل واستراح صلّى كلّ صلاةٍ في وقتها.",
+        work: "binbaz.org.sa, fatwa 5024; Majmu' Fatawa Ibn Baz", workAr: "binbaz.org.sa، فتوى ٥٠٢٤؛ «مجموع فتاوى ابن باز»" },
       { name: "Ibn Uthaymeen", nameAr: "الشيخ محمد بن صالح العثيمين",
-        view: "The same, and he stressed the distinction people most often miss: shortening is the stronger and easier of the two, joining is the narrower.",
-        viewAr: "على مثل قوله، وشدّد على الفرق الذي يغفل عنه أكثر الناس: أنّ القصر أوسع وأيسر، والجمع أضيق.",
+        view: "Chose the view of Ibn Taymiyyah: there is no fixed number of days, and you shorten for as long as you are a traveller. He also stressed the difference people miss: shortening is the wider and easier of the two, joining is the narrower.",
+        viewAr: "اختار قول ابن تيمية: ليس للقصر عددٌ محدّدٌ من الأيام، فالمسافر يقصر ما دام مسافرًا. وشدّد على الفرق الذي يغفل عنه أكثر الناس: أنّ القصر أوسع وأيسر، والجمع أضيق.",
         work: "Ash-Sharh al-Mumti'", workAr: "«الشرح الممتع»" }
     ],
-    difference: "How long the concession lasts is a genuine and old disagreement. Many scholars held that if you intend to stay more than four days you pray in full, and this is the position of the majority including Ibn Baz and Ibn Uthaymeen. Ibn Taymiyyah held that a traveller keeps shortening as long as he has not taken the place as a residence, even for a long stay — and a number of contemporary scholars followed him in that. The weight of the scholars is with the first, but the second is a serious position held by a major imam, and someone acting on it is not acting without evidence.",
-    differenceAr: "ومدّة بقاء الرخصة خلافٌ حقيقيٌّ قديم. فذهب كثيرٌ من أهل العلم إلى أنّ من نوى إقامة أكثر من أربعة أيام أتمّ، وهو قول الجمهور، وعليه ابن باز وابن عثيمين. وذهب ابن تيمية إلى أنّ المسافر يقصر ما لم يتّخذ البلد وطنًا وإن طالت إقامته، وتبعه على ذلك عددٌ من المعاصرين. والأكثرون على الأول، والثاني قولٌ معتبرٌ لإمامٍ كبير، ومن عمل به لم يعمل بلا دليل.",
+    difference: "How long does it last? This is an old and real difference. Most scholars (the Malikis, Shafi'is and Hanbalis, and Ibn Baz in our time) say: if you intend to stay more than four days, you pray in full. Ibn Taymiyyah said that a traveller keeps shortening as long as he has not made the place his home, however long he stays, and Ibn Uthaymeen chose this. The first is the safer one and most hold it. The second is the view of great scholars, and they have their evidence.",
+    differenceAr: "كم يومًا يبقى القصر؟ هذا خلافٌ قديمٌ وحقيقيّ. فأكثر العلماء (المالكية والشافعية والحنابلة، ومعهم ابن باز من المعاصرين) يقولون: من نوى الإقامة أكثر من أربعة أيام أتمّ الصلاة. وقال ابن تيمية: المسافر يقصر ما لم يتّخذ البلد وطنًا، مهما طالت إقامته، واختاره ابن عثيمين. والأوّل أحوط وعليه الأكثرون. والثاني قول علماء كبار، ولهم دليلهم.",
     verify: "Read the wording of each scholar at binbaz.org.sa and binothaimeen.net, and ask someone who knows your circumstances.",
     verifyAr: "راجع كلام كلّ عالمٍ بنصّه في binbaz.org.sa و binothaimeen.net، واسأل من يعرف حالك.",
     keys: ["travel", "travelling", "journey", "shorten", "qasr", "combine", "join prayers", "jam", "work trip", "flight", "abroad",
@@ -732,8 +740,8 @@ const FIQH_RULINGS = [
     titleAr: "«ذنوبي أعظم من أن تُغفر» — وهذا ممّا يجيب عنه أهل العلم بقولٍ واحد",
     question: "I have done things I cannot say out loud. Is there any point in repenting? I feel it is too late for me.",
     questionAr: "فعلتُ ما لا أستطيع أن أذكره. فهل للتوبة معنى؟ أشعر أنّ الأوان قد فات عليّ.",
-    answer: "On almost every page of this section the scholars are shown disagreeing. On this one they do not. Despairing of Allah's mercy is not humility and it is not the fear of a righteous person — the Quran names it as a characteristic of those who have gone astray, and the texts about the size of Allah's forgiveness are among the most emphatic in the entire religion.",
-    answerAr: "في كلّ صفحةٍ من هذا الباب تقريبًا يُعرض اختلاف أهل العلم، وفي هذه لا يختلفون. فاليأس من رحمة الله ليس تواضعًا ولا هو خوف الصالحين، بل سمّاه القرآن من صفات الضالّين، ونصوص سَعة المغفرة من أشدّ ما في الدين توكيدًا.",
+    answer: "On almost every question here the scholars are shown disagreeing. On this one they do not. Despairing of Allah's mercy is not humility and it is not the fear of a righteous person — the Quran names it as a characteristic of those who have gone astray, and the texts about the size of Allah's forgiveness are among the most emphatic in the entire religion.",
+    answerAr: "في كلّ مسألةٍ من هذا الباب تقريبًا يُعرض اختلاف أهل العلم، وفي هذه لا يختلفون. فاليأس من رحمة الله ليس تواضعًا ولا هو خوف الصالحين، بل سمّاه القرآن من صفات الضالّين، ونصوص سَعة المغفرة من أشدّ ما في الدين توكيدًا.",
     points: [
       { en: "The verse is addressed to those who went furthest, and it uses the word ALL: \"Say: O My servants who have transgressed against themselves, do not despair of the mercy of Allah. Indeed Allah forgives all sins.\"",
         ar: "والآية خطابٌ لمن بلغ أقصى ما يُبلغ، وفيها لفظ العموم: ﴿قُلۡ يَٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُواْ عَلَىٰٓ أَنفُسِهِمۡ لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ﴾." },

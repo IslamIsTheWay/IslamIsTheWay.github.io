@@ -33,7 +33,7 @@ const SS_STOP_EN = new Set((
 const SS_STOP_AR = new Set(["في", "من", "على", "عن", "الى", "إلى", "ما", "ماذا", "هل", "كيف", "لماذا", "متى",
   "اين", "أين", "هو", "هي", "ان", "أن", "إن", "لا", "يا", "انا", "أنا", "عند", "مع", "هذا", "هذه", "ذلك",
   "تلك", "التي", "الذي", "كل", "كان", "او", "أو", "ثم", "قد", "لم", "لن", "اريد", "أريد", "بدي", "ابغى",
-  "شو", "ايش", "وش", "شنو", "حكم", "عن"]);
+  "شو", "ايش", "وش", "شنو", "حكم", "عن", "ولا", "لأ", "لا؟", "ايه", "إيه", "يعني", "ليه", "ازاي", "إزاي"]);
 
 /* One word for one thing. Applied to the query AND to the text alike, so a
    fold can only ever join a word to its own spelling or to the name the
@@ -95,7 +95,15 @@ function ssForms(raw) {
 /* «هل الجمبري حلال», "is pork haram": the word that asks is not part of the
    subject, and the life guide's phrases name the subject. */
 const SS_ASK = new Set([].concat.apply([], ["haram", "halal", "forbidden", "prohibited", "permissible", "permitted", "allowed",
-  "حرام", "حلال", "حكم", "يجوز", "ينفع", "جائز", "محرم", "ممنوع"].map(ssForms)));
+  "allow", "allows", "permit", "permits", "obligatory", "mandatory", "compulsory", "fard", "sin", "sinful",
+  "حرام", "حلال", "حكم", "يجوز", "ينفع", "جائز", "محرم", "ممنوع", "فرض", "واجب", "بيقول", "يقول"].map(ssForms)));
+/* "Anger in Islam", «بر الوالدين في الإسلام», «قصة الدجال», "who invented
+   algebra": a word that only says where to look, what kind of text is
+   wanted, or that somebody made it. */
+const SS_ABOUT = new Set([].concat.apply([], ["islam", "islamic", "muslim", "muslims", "quran", "quranic", "meaning", "definition",
+  "invented", "inventor", "invent", "discovered", "discover", "الاسلام", "الإسلام", "اسلام", "القرآن", "القران", "معنى", "تعريف",
+  "story", "stories", "قصة", "قصص", "حكاية", "بحث", "موضوع",
+  "اخترع", "مخترع", "اكتشف", "مكتشف"].map(ssForms)).concat(["للاطفال"]));
 
 function ssWords(text) {
   return String(text || "")
@@ -179,6 +187,10 @@ const SS_SECTIONS = [
    "euphrates furat gold mountain treasure arctic greenland ice melting oil nuclear unity الفرات فرات جبل ذهب الذهب كنز القطب غرينلاند الجليد ذوبان النفط نووية نووي"],
   ["judgement.html#angels", "The angels", "الملائكة",
    "angel angels jibril mikail israfil الملائكة ملك جبريل ميكائيل إسرافيل"],
+  ["companions.html", "The Companions: 65 lives, each on a page of its own", "الصحابة: ٦٥ سيرة، لكلٍّ منهم صفحة",
+   "companions sahaba sahabah الصحابة صحابة الصحابيات"],
+  ["prophets.html", "The prophets, from Adam to Muhammad ﷺ", "الأنبياء، من آدم إلى محمد ﷺ",
+   "prophets anbiya الأنبياء أنبياء الرسل"],
   ["golden.html", "The Golden Age of Islam — the scholars and what they built", "العصر الذهبي للإسلام — العلماء وما بنوا",
    "golden age science scientists inventions civilisation civilization الذهبي العصر العلوم الاختراعات الحضارة"],
   ["verify.html", "Check a hadith before you forward it", "تحقَّق من الحديث قبل أن تُرسله",
@@ -211,34 +223,42 @@ function ssIndex() {
       keys: s.name + " " + s.name.replace(/^(al|an|ar|as|at|ad|ash|az)-/i, "") + " " + s.arabic + " " + s.meaning,
       head: "", body: "" });
   });
+  /* The page that holds one thing alone (js/topics-index.js, on the Search
+     page): a hadith used to lead to the top of the Hadith page, and the
+     reader looked for it there. Without that file, the main page. */
+  const own = function (folder, id, main) {
+    return (typeof window.iitwTopic === "function" && window.iitwTopic(folder, id)) || main;
+  };
   if (typeof PROPHET_STORIES !== "undefined") PROPHET_STORIES.forEach(function (s) {
     /* The section a story sits in names what it teaches ("mercy",
        "الرحمة"), so its name counts as a key of every story in it. */
     const sec = (typeof STORY_SECTIONS !== "undefined" &&
                  STORY_SECTIONS.filter(function (x) { return x.id === s.section; })[0]) || {};
-    add({ kind: "story", id: s.id, url: "stories.html#" + s.id, title: s.title, titleAr: s.titleAr,
+    add({ kind: "story", id: s.id, url: own("stories", s.id, "stories.html#" + s.id), title: s.title, titleAr: s.titleAr,
       snip: s.theme || "", snipAr: s.themeAr || "",
       keys: (s.keys || []).join(" ") + " " + (s.groupTitle || "") + " " + (s.groupTitleAr || "") +
             " " + (sec.en || "") + " " + (sec.ar || ""),
       head: [s.title, s.titleAr, s.theme, s.themeAr].join(" "),
       body: [s.story, s.storyAr, s.lesson, s.lessonAr].join(" ") });
   });
-  if (typeof HADITHS !== "undefined") HADITHS.forEach(function (h) {
-    add({ kind: "hadith", url: "hadith.html", title: h.title || h.topic, titleAr: h.titleAr || "",
+  if (typeof HADITHS !== "undefined") HADITHS.forEach(function (h, i) {
+    add({ kind: "hadith", url: own("hadith", i, "hadith.html"), title: h.title || h.topic, titleAr: h.titleAr || "",
       snip: h.text, snipAr: h.arabic, ref: h.ref, refAr: h.refAr,
       keys: (h.keys || []).join(" ") + " " + (h.topic || ""),
       head: [h.title, h.titleAr].join(" "),
       body: [h.text, h.arabic, h.explain, h.explainAr].join(" ") });
   });
-  if (typeof SUNNAH !== "undefined") SUNNAH.forEach(function (s) {
-    add({ kind: "sunnah", url: "sunnah.html", title: s.title, titleAr: s.titleAr,
+  if (typeof SUNNAH !== "undefined") SUNNAH.forEach(function (s, i) {
+    const page = own("sunnah", s.cat, "");
+    add({ kind: "sunnah", url: page ? page + "#s-" + i : "sunnah.html", title: s.title, titleAr: s.titleAr,
       snip: s.detail, snipAr: s.detailAr, ref: s.ref, refAr: s.refAr,
       keys: (s.keys || []).join(" "),
       head: [s.title, s.titleAr].join(" "),
       body: [s.detail, s.detailAr, s.arabic].join(" ") });
   });
   if (typeof ADHKAR !== "undefined") ADHKAR.forEach(function (d) {
-    add({ kind: "dhikr", url: "guidance.html#adhkar", title: d.title, titleAr: d.titleAr,
+    const page = own("adhkar", d.cat, "");
+    add({ kind: "dhikr", url: page ? page + "#d-" + d.id : "guidance.html#adhkar", title: d.title, titleAr: d.titleAr,
       snip: d.en, snipAr: d.arabic, ref: d.ref, refAr: d.refAr,
       keys: (d.keys || []).join(" "),
       head: [d.title, d.titleAr].join(" "),
@@ -275,6 +295,19 @@ function ssIndex() {
     add({ kind: "miracle", url: "miracles/" + c[0] + ".html", title: c[3], titleAr: c[4], snip: c[5], snipAr: c[6],
       ref: g[0], refAr: g[1], keys: c[7].join(" "), head: "", body: c[3] + " " + c[4],
       kList: c[7].map(ssSet), kLen: c[7].map(ssLen), kSaid: ssSaid(c[7]), raw: ssPlainAr(c[4]) });
+  });
+  /* THE QUESTIONS, THE JUDGEMENT, THE ANGELS AND THE GOLDEN AGE, each with a
+     page of its own (tools/build-topic-pages.py). Until 30 December 2026 this
+     search knew them only as sections: «الصراط», "algebra" and "is Islam
+     violent" led to the top of a long page. Their phrases are matched whole,
+     like the life guide's (see ssPass). */
+  if (window.TOPICS_INDEX) [["answers", "answer"], ["judgement", "judge"], ["angels", "judge"], ["golden", "golden"]].forEach(function (f) {
+    (window.TOPICS_INDEX[f[0]] || []).forEach(function (r) {
+      if (!r[6]) return;
+      add({ kind: f[1], url: f[0] + "/" + r[1] + ".html", title: r[2], titleAr: r[3], snip: r[4], snipAr: r[5],
+        keys: r[6].join(" "), head: "", body: [r[2], r[3], r[4], r[5]].join(" "),
+        kList: r[6].map(ssSet), kLen: r[6].map(ssLen), kSaid: ssSaid(r[6]), raw: ssPlainAr([r[3], r[5]].join(" ")) });
+    });
   });
   SS_INDEX = E;
   return E;
@@ -313,11 +346,24 @@ function ssArNum(s) {
    own stories with this); opts.weak lets a match stand on the text alone,
    which is right INSIDE one page, where the reader has already chosen the
    subject, and wrong across the whole site. */
+/* A word the site itself uses is spelt as it was meant: "honey" is not a slip
+   of the finger for "money", though one letter lies between them. */
+let SS_KNOWN = null;
+function ssKnown(forms) {
+  if (!SS_KNOWN) {
+    SS_KNOWN = new Set();
+    ssIndex().forEach(function (e) {
+      [e.kSet, e.hSet, e.bSet].concat(e.kList || []).forEach(function (s) { if (s) s.forEach(function (w) { SS_KNOWN.add(w); }); });
+    });
+  }
+  return forms.some(function (f) { return SS_KNOWN.has(f); });
+}
+
 /* Is one of the query's spellings within a typing slip of a word in this
    set? Only asked when an exact search found nothing, and only for words long
    enough that a slip does not turn them into a different word. */
 function ssNearIn(set, forms) {
-  if (typeof iitwNearWord !== "function") return false;
+  if (typeof iitwNearWord !== "function" || ssKnown(forms)) return false;
   for (let i = 0; i < forms.length; i++) {
     const f = forms[i];
     if (f.length < 4) continue;
@@ -361,12 +407,18 @@ function ssPass(q, need, opts, near) {
          whole phrase, and never through the card's title; it does not answer
          "is honey halal" (subject); it does not speak for the life guide
          (own), which has its own cards; and a short word is not a slip of
-         the finger away from it: «الذهب» (gold) is not «الشهب» (meteors). */
-      const mir = e.kind === "miracle";
+         the finger away from it: «الذهب» (gold) is not «الشهب» (meteors).
+         The same for every page that is not the life guide's: "algebra",
+         «الصراط», «الموسيقى» are phrases there by themselves. */
+      const mir = e.kind.indexOf("life") !== 0;
+      /* What is asked about, without the words that ask: «النقاب فرض ولا لأ»
+         for the guide and the questions; for the rest (never a miracle's
+         card) only "in Islam", "who invented". */
+      const about = !mir || e.kind === "answer" ? opts.subject : e.kind !== "miracle" ? opts.about : null;
       if (mir && near && q.length === 1 && q[0].some(function (f) { return f.length < 5; })) return;
       const inKey = e.kList.some(function (set, i) {
         return ((!mir || q.length > 1 || e.kLen[i] === 1) && all(q, set)) ||
-               (!mir && !!opts.subject && (opts.subject.length > 1 || e.kLen[i] === 1) && all(opts.subject, set));
+               (!!about && (about.length > 1 || e.kLen[i] === 1) && all(about, set));
       });
       const inSaid = !!opts.said && e.kSaid.some(function (k) { return opts.said.indexOf(k) >= 0; });
       if (inKey || inSaid) out.push({ entry: e, score: 6 * q.length + (inKey ? 1 : 0), key: true, own: !mir && (q.length > 1 || inSaid) });
@@ -384,8 +436,11 @@ function ssPass(q, need, opts, near) {
         inH = !inK && ssNearIn(e.hSet, forms);
         inB = !inK && !inH && ssNearIn(e.bSet, forms);
       }
-      if (inK) { score += 6; hit++; strong++; }
-      else if (inH) { score += 4; hit++; strong++; }
+      /* "Is coffee haram": «haram» among a page's keys does not make the
+         page about coffee. The word asked about must be the strong one. */
+      const counts = !opts.subject || opts.subject.indexOf(forms) >= 0;
+      if (inK) { score += 6; hit++; if (counts) strong++; }
+      else if (inH) { score += 4; hit++; if (counts) strong++; }
       else if (inB) { score += 1; hit++; }
     });
     if (hit >= need && strong > 0) out.push({ entry: e, score: score });
@@ -408,17 +463,29 @@ function ssSearch(query, opts) {
   const q = ssWords(query).map(ssForms).filter(function (f) { return f.length; });
   if (!q.length) return [];
   const need = q.length <= 2 ? q.length : Math.ceil(q.length * 0.6);
-  const subject = q.filter(function (forms) { return !forms.some(function (f) { return SS_ASK.has(f); }); });
-  opts = Object.assign({ ta: ssTaWords(query), said: ssSay(query), subject: subject.length && subject.length < q.length ? subject : null }, opts);
+  const without = function (sets) {
+    const left = q.filter(function (forms) { return !forms.some(function (f) { return sets.some(function (s) { return s.has(f); }); }); });
+    return left.length && left.length < q.length ? left : null;
+  };
+  opts = Object.assign({ ta: ssTaWords(query), said: ssSay(query), subject: without([SS_ASK, SS_ABOUT]), about: without([SS_ABOUT]) }, opts);
   const exact = ssPass(q, need, opts, false);
   if (exact.length) return exact;
+  /* «قصص الصحابة», "stories of the companions": nothing holds every word, so
+     without the ones that only say what kind of text is wanted. */
+  if (opts.about) {
+    const left = ssPass(opts.about, opts.about.length <= 2 ? opts.about.length : Math.ceil(opts.about.length * 0.6), opts, false);
+    if (left.length) return left;
+  }
   return ssPass(q, need, opts, true);
 }
 
 const SS_KINDS = [
+  { kind: "answer", icon: "❓", en: "Questions and answers", ar: "أسئلةٌ وأجوبتها", page: "topics.html#t-answers", pageEn: "all the questions", pageAr: "كلّ الأسئلة" },
+  { kind: "judge", icon: "⚖️", en: "The Day of Judgement and the angels", ar: "يوم القيامة والملائكة", page: "topics.html#t-judgement", pageEn: "all the pages on it", pageAr: "كلّ صفحاته" },
   { kind: "section", icon: "🧭", en: "Where the site explains it", ar: "أين يشرحه الموقع", page: "guidance.html", pageEn: "the Guidance page", pageAr: "صفحة التوجيه" },
   { kind: "life", icon: "🌱", en: "In the Quran in Your Life", ar: "في «القرآن في حياتك»", page: "life.html", pageEn: "the Quran in Your Life", pageAr: "«القرآن في حياتك»" },
   { kind: "lifecard", icon: "🌿", en: "Verses to live by on this", ar: "آياتٌ تعيش بها في هذا الموضوع", page: "life.html", pageEn: "the Quran in Your Life", pageAr: "«القرآن في حياتك»" },
+  { kind: "golden", icon: "🏛️", en: "The Golden Age of Islam", ar: "العصر الذهبيّ للإسلام", page: "golden.html", pageEn: "the Golden Age page", pageAr: "صفحة العصر الذهبيّ" },
   { kind: "miracle", icon: "🔬", en: "The Quran and what science found", ar: "القرآن وما اكتشفه العلم", page: "miracles.html", pageEn: "the scientific miracles page", pageAr: "صفحة الإعجاز العلمي" },
   { kind: "surah",  icon: "📖", en: "In the Quran",       ar: "في القرآن",          page: "quran.html",           pageEn: "the Quran page",   pageAr: "صفحة القرآن" },
   { kind: "story",  icon: "📜", en: "Stories",            ar: "القصص",              page: "stories.html",         pageEn: "the Stories page", pageAr: "صفحة القصص" },
@@ -447,7 +514,7 @@ function ssRender(query, host) {
     if (!list.length) return;
     html += `<div class="ss-block"><h3 class="ss-head">${k.icon}
         <span class="en-only">${k.en}</span><span class="ar-only" dir="rtl">${k.ar}</span>
-        <span class="ss-count">${list.length}</span></h3>`;
+        <span class="ss-count"><span class="en-only">${list.length}</span><span class="ar-only">${ssArNum(list.length)}</span></span></h3>`;
     list.slice(0, 4).forEach(function (h) {
       const e = h.entry;
       html += `<a class="ss-item" href="${ssEsc(e.url)}">
@@ -457,9 +524,11 @@ function ssRender(query, host) {
         </a>`;
     });
     if (list.length > 4) {
+      /* topics.html is a list to look through, without a search of its own */
+      const look = k.page.indexOf("topics.html") === 0;
       html += `<a class="ss-more" href="${k.page}">
-          <span class="en-only">${list.length - 4} more — open ${k.pageEn} and search there</span>
-          <span class="ar-only" dir="rtl">و${list.length - 4} غيرها — افتح ${k.pageAr} وابحث فيها</span></a>`;
+          <span class="en-only">${list.length - 4} more — open ${k.pageEn}${look ? "" : " and search there"}</span>
+          <span class="ar-only" dir="rtl">و${ssArNum(list.length - 4)} غيرها — افتح ${k.pageAr}${look ? "" : " وابحث فيها"}</span></a>`;
     }
     html += `</div>`;
   });

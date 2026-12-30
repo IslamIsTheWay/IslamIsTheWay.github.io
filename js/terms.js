@@ -272,7 +272,8 @@ function iitwTermIndex() {
 const IITW_NOT_TERMS = [
   /[ء-ي]*م[ً-ْ]*ح[ً-ْ]*ر[ً-ِْ]*ّ[ً-ْ]*م[ء-ْ]*/g,
   /[ء-ي]*سنة(?=[ ،]*[٠-٩0-9])/g,
-  /([٠-٩0-9]|ألف|مئة|مائة|كلّ?|منذ)[ ،]+سنة(?![ء-ي])/g
+  /([٠-٩0-9]|ألف|مئة|مائة|كلّ?|منذ)[ ،]+سنة(?![ء-ي])/g,
+  /[ء-ي]*جماعة[\u064B-\u0652]* من(?![ء-ي])/g        // «جماعةٌ من أهل العلم»: a group of people, not the prayer in jama'ah
 ];
 function iitwArabicWords(text) {
   text = IITW_NOT_TERMS.reduce((s, rx) => s.replace(rx, " "), String(text || ""));

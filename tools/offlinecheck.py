@@ -18,7 +18,7 @@ signal, which is not the same thing as airplane mode.
     python -X utf8 tools/offlinecheck.py --ar      Arabic reader
     python -X utf8 tools/offlinecheck.py --books   also save the hadith books first
 
-IT RUNS ITS OWN SERVER (port 8797), because "offline" must be offline for
+IT RUNS ITS OWN SERVER (port 8797; 8798 with --ar), because "offline" must be offline for
 the service worker too: the browser's own offline switch does not stop
 requests the worker makes, and a test that left them running would pass
 with the connection still there. So the connection is cut by STOPPING the
@@ -33,9 +33,9 @@ import json, os, re, socket, subprocess, sys, time
 from playwright.sync_api import sync_playwright
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PORT = 8797
-BASE = "http://localhost:%d/" % PORT
 AR = "--ar" in sys.argv
+PORT = 8798 if AR else 8797              # the two languages can run side by side
+BASE = "http://localhost:%d/" % PORT
 BOOKS = "--books" in sys.argv
 P = "ar/" if AR else ""
 results = []
@@ -264,9 +264,18 @@ def run(errors, inbox, server):
         page("Search: a name", P + "search.html?q=" + ("موسى" if AR else "Musa"), None, 2500)
         page("Verify", P + "verify.html")
 
-        # a page that is not saved: the not-saved page, in the reader's language, styled, its links at the root
+        # the page of one thing (answers/, prophets/ …) never opened before: the main page that holds the same thing
+        page("All topics", P + "topics.html", has("a[href*='answers/']", 10))
+        for name, path, main in (("an answer's own page", "answers/is-music-haram.html", "guidance.html"),
+                                 ("a prophet's own page", "prophets/yusuf.html", "prophets.html"),
+                                 ("a stage of the Judgement", "judgement/the-scales.html", "judgement.html")):
+            page(name + " never opened before (opens where the site holds it)", P + path,
+                 (lambda m: lambda: ((P + m) in pg.url, "landed on " + pg.url))(main), 1800)
+
+        # a page that is not saved and stands nowhere else: the not-saved page, in the reader's language, styled,
+        # its links at the root
         try:
-            pg.goto(BASE + P + "life/no-such-page.html", wait_until="load", timeout=30000)
+            pg.goto(BASE + P + "nowhere/no-such-page.html", wait_until="load", timeout=30000)
             pg.wait_for_timeout(800)
             got = pg.evaluate("""(() => ({ title: document.title, lang: document.documentElement.lang,
                 rules: [...document.styleSheets].reduce((n, s) => { try { return n + s.cssRules.length } catch (e) { return n } }, 0),

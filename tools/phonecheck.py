@@ -23,7 +23,11 @@ PAGES = ["index.html", "quran.html", "guidance.html", "judgement.html", "golden.
          # the Quran in Your Life: the guide, and its longest section
          "life.html", "life/money.html",
          # the Quran and what science found: the list, and one card
-         "miracles.html", "miracles/moon-split.html"]
+         "miracles.html", "miracles/moon-split.html",
+         # a page for each topic: the list of them, and one of each make
+         "topics.html", "answers/is-music-haram.html", "prophets/musa.html", "companions/khadijah.html", "stories/dajjal-forty-days.html",
+         "hadith/your-mother-then-your-father.html", "judgement/small-signs-of-the-hour.html", "angels/angels-in-the-quran.html",
+         "sunnah/prayer.html", "adhkar/morning-and-evening-adhkar.html", "golden/khwarizmi.html"]
 WIDTH = 375
 MIN_TAP = 36          # CSS px of hit area. Apple asks 44 and the stylesheet
                       # gives 44 to every control it can; 36 is the floor a

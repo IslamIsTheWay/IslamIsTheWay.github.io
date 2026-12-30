@@ -726,22 +726,56 @@ HEAD_NOISE = re.compile(r"\n?[ \t]*<!--.*?-->|/\*.*?\*/\s*", re.S)
 MOULD = dict(rel="dir/@PATH@.html", title="@TITLE.EN@", desc="@DESC.EN@", title_ar="عنوانٌ@هنا", desc_ar="وصفٌ@هنا", ld="@LD@", body="@BODY@")
 
 
-def mould(head, header, footer, stamp, scripts, ctx):
+ROOT_REL = "@PATH@.html"        # a page that is not in a folder: topics.html, life.html
+
+
+def mould(head, header, footer, stamp, scripts, ctx, rel=None):
     """A page's two addresses, finished but for its own words: the English and,
-    through tools/arpages.py, its Arabic twin; one language in each."""
-    m = MOULD
+    through tools/arpages.py, its Arabic twin; one language in each. rel is
+    ROOT_REL for a page of the site's root (head without its <base>)."""
+    m = dict(MOULD, rel=rel or MOULD["rel"])
     src = page(m["title"], m["desc"], SITE + m["rel"], header, footer, head, m["body"], stamp, m["rel"],
                '  <script type="application/ld+json">%s</script>\n' % m["ld"], scripts_list=scripts,
                title_ar=m["title_ar"], desc_ar=m["desc_ar"], by_content=True)
+    return two_addresses(src, m["rel"], ctx)
+
+
+def two_addresses(src, rel, ctx):
+    """A finished page that holds both languages -> [the English address, the
+    Arabic one], each with its own language alone. A search engine reads what
+    is written, not what is hidden: a page with both languages in it, one of
+    them hidden, is half a page in the wrong language to it."""
     out = []
-    for t, drop in ((arpages.HINT_RE.sub("", src), "ar-only"), (arpages.arabic(src, m["rel"], ctx), "en-only")):
+    for t, drop in ((arpages.HINT_RE.sub("", src), "ar-only"), (arpages.arabic(src, rel, ctx), "en-only")):
         i = t.index("</head>")
         out.append(HEAD_NOISE.sub("", t[:i]) + only(t[i:], drop))
     return out
 
 
-def fill(form, rel, title, desc, ld, body, arabic=False):
-    m = MOULD
+def each_language(files):
+    """{path: page with both languages} -> {path: English, ar/path: Arabic},
+    for the builders of life/ and miracles/, whose pages are not poured into a
+    mould (30 December 2026: until then those pages carried both languages)."""
+    ctx = {"pages": set(arpages.twins()) | set(files), "SURAH_AR": {},
+           "AR": load_const(os.path.join(REPO, "js", "i18n.js"), "AR")}
+    out = {}
+    for rel, src in files.items():
+        out[rel], out["ar/" + rel] = two_addresses(src, rel, ctx)
+    return out
+
+
+def stale_files(files, folders):
+    """pages in these folders (and under ar/) that no builder writes any more"""
+    out = []
+    for d in [x + f for f in folders for x in ("", "ar/")]:
+        p = os.path.join(REPO, d)
+        out += [d + "/" + f for f in (sorted(os.listdir(p)) if os.path.isdir(p) else [])
+                if f.endswith(".html") and d + "/" + f not in files]
+    return out
+
+
+def fill(form, rel, title, desc, ld, body, arabic=False, root=False):
+    m = dict(MOULD, rel=ROOT_REL) if root else MOULD
     return (form.replace(m["title_ar" if arabic else "title"], html.escape(title, quote=True))
                 .replace(m["desc_ar" if arabic else "desc"], html.escape(desc, quote=True))
                 .replace(m["rel"], rel).replace(m["ld"], ld).replace(m["body"], body))
@@ -1082,7 +1116,7 @@ def build():
     miracles = miracle_links()
     pages |= {"miracles/%s.html" % c["slug"] for cards in miracles.values() for c in cards}
     pages |= {"verse/%d-%d.html" % (s, n) for s, m in surahs.items() for n in range(1, m["verses"] + 1)}
-    ctx = {"pages": pages, "AR": {}, "SURAH_AR": {}}
+    ctx = {"pages": pages, "AR": load_const(os.path.join(REPO, "js", "i18n.js"), "AR"), "SURAH_AR": {}}
     moulds = {k: mould(head, header, footer, stamp, k and SCRIPTS + RG_SCRIPTS, ctx) for k in (False, True)}
     # links to a page with a twin, in the words this file and the tadabbur write
     # (arpages.relink, which reads any page, is 20 times slower)
@@ -1198,6 +1232,9 @@ def site_days(files, mine):
     return "".join("%s %s %s\n" % (p, rows[p][0], rows[p][1]) for p in sorted(rows)), days
 
 
+BUILT = ("life.html", "miracles.html", "topics.html")     # pages of the root that a builder writes
+
+
 def root_days(sm):
     """The day each MAIN page (index.html, quran.html, …) last changed. What
     such a page says is mostly drawn from its own scripts, so the page counts
@@ -1208,15 +1245,15 @@ def root_days(sm):
     files = {}
     for loc in re.findall(r"<loc>%s([a-z-]*(?:\.html)?)</loc>" % re.escape(SITE), sm):
         name = loc or "index.html"
-        if name in ("life.html", "miracles.html") or not os.path.exists(os.path.join(REPO, name)):
-            continue            # those two are written, and dated, by their own builders
+        if name in BUILT or not os.path.exists(os.path.join(REPO, name)):
+            continue            # written, and dated, by their own builders
         t = io.open(os.path.join(REPO, name), encoding="utf-8").read()
         body = re.sub(r"\?v=\d+", "", t[t.index("<main") if "<main" in t else t.index("</header>"): t.rindex("</body>")])
         own = sorted(set(re.findall(r'src="js/([a-z0-9-]+\.js)', t)) - shared)
         marks = [hashlib.md5(io.open(os.path.join(REPO, "js", j), "rb").read().replace(b"\r\n", b"\n")).hexdigest()
                  for j in own if os.path.exists(os.path.join(REPO, "js", j))]
         files[name] = "<section>" + body + " ".join(marks) + "</section>"
-    return site_days(files, lambda p: "/" not in p and p not in ("life.html", "miracles.html"))
+    return site_days(files, lambda p: "/" not in p and p not in BUILT)
 
 
 def sitemap_text(files, days, roots=None):

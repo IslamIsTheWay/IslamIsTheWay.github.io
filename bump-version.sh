@@ -54,9 +54,14 @@ run tools/build-life-pages.py
 # js/miracles.js, with the life guide's parts, so after it.
 run tools/build-miracle-pages.py
 
-# The Arabic twins (ar/<page>, sitemap-ar.xml, the hreflang links), copied
-# from the finished English pages, so this runs last: after the stamp and
-# after both generators. See tools/arpages.py.
+# A page for each prophet, Companion, story, hadith, question, stage of the
+# Day… (answers/, prophets/, … and topics.html), in both languages, and the
+# list of them at the end of each main page. After the pages it links to.
+run tools/build-topic-pages.py
+
+# The Arabic twins of the hand-written pages (ar/<page>), copied from the
+# finished English ones, and sitemap-ar.xml for all of them, so this runs
+# last: after the stamp and after every generator. See tools/arpages.py.
 run tools/arpages.py
 
 if [ -n "$FAILED" ]; then echo "!! NOT READY TO COMMIT — failed:$FAILED"; exit 1; fi

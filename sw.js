@@ -75,6 +75,11 @@
        reader is saved. A surah's page (surah/<n>.html) opens the reader at
        that surah.
 
+     · The page of one thing (a prophet, a hadith, a question: the folders
+       of tools/build-topic-pages.py, since 30 December 2026) is not saved in
+       advance either: the main page that holds the same thing is, and it
+       opens there.
+
      · The hadith books (cdn.jsdelivr.net) are kept once read, and saved
        whole when the reader asks for it in the «Without internet» panel.
        The Google typefaces are kept once loaded.
@@ -179,6 +184,11 @@ const PRECACHE_CONTENT = [
   /* The Quran in Your Life, verse by verse: the reader's 🌱 "Live this verse"
      button reads its notes from here (written by tools/build-life-pages.py). */
   "./js/life-index.js", "./js/life-find.js", "./js/miracles-index.js", "./js/readfirst.js",
+  /* The pages of one thing (answers/, prophets/, hadith/ …): the list of
+     them, and their names, which the site search and the cards of the main
+     pages read. The pages themselves are not saved in advance (see
+     IITW_MAIN_OF below). */
+  "./topics.html", "./js/topics-index.js",
   /* The verse and surah pages carry no version in themselves; this tells
      their scripts which one the site is (written by bump-version.sh). */
   "./js/stamp.js"
@@ -246,7 +256,7 @@ for (const id of MIRACLE_PAGES) PRECACHE_CONTENT.push("./miracles/" + id + ".htm
    tools/arpages.py: its --check compares. */
 const AR_TOP = ["index.html", "quran.html", "prophets.html", "companions.html", "hadith.html",
   "sunnah.html", "stories.html", "judgement.html", "golden.html", "guidance.html",
-  "life.html", "miracles.html", "verify.html", "courses.html", "search.html"];
+  "life.html", "miracles.html", "topics.html", "verify.html", "courses.html", "search.html"];
 PRECACHE_CONTENT.push("./ar/");
 for (const p of AR_TOP) PRECACHE_CONTENT.push("./ar/" + p);
 for (const id of LIFE_SECTIONS) PRECACHE_CONTENT.push("./ar/life/" + id + ".html");
@@ -494,9 +504,6 @@ function iitwNotSaved(req, url) {
   /* A surah's page: the reader at that surah. */
   const su = /^(ar\/)?surah\/(\d{1,3})\.html$/.exec(path);
   if (su) return iitwGoTo(scope + (su[1] || "") + "quran.html#surah-" + su[2], false);
-  /* An Arabic page not saved yet whose English twin is: the English page,
-     which shows Arabic in place for a reader who chose Arabic (the twins'
-     redirect is told to stay, so it does not send the reader back here). */
   const ar = /^ar\/(.*)$/.exec(path);
   const html = s => new Response(s, { headers: { "Content-Type": "text/html; charset=utf-8" } });
   const offline = () => caches.match("./offline.html").then(r => r ? r.text() : null).then(t => {
@@ -508,12 +515,36 @@ function iitwNotSaved(req, url) {
     if (ar) t = t.replace('<html lang="en">', '<html lang="ar" dir="rtl" class="lang-ar">');
     return html(t);
   });
-  if (ar) {
-    const en = scope + (ar[1] || "index.html");
-    return caches.match(en, { ignoreSearch: true }).then(hit => hit ? iitwGoTo(en, true) : offline());
+  /* A HAND-WRITTEN Arabic page not saved yet whose English twin is: the
+     English page, which shows Arabic in place for a reader who chose Arabic
+     (the twins' redirect is told to stay, so it does not send the reader
+     back here). The generated pages hold one language each: their English
+     address has no Arabic to show. */
+  const inPlace = p => {
+    const name = p.split("#")[0];
+    if (!ar || IITW_ONE_LANGUAGE.indexOf(name) >= 0) return offline();
+    return caches.match(scope + name, { ignoreSearch: true }).then(hit => hit ? iitwGoTo(scope + p, true) : offline());
+  };
+  /* The page of one thing: the main page that holds the same thing. */
+  const one = /^(?:ar\/)?([a-z]+)\/([a-z0-9-]+)\.html$/.exec(path);
+  if (one && IITW_MAIN_OF[one[1]]) {
+    const main = IITW_MAIN_OF[one[1]].replace("*", one[2]), at = scope + (ar ? "ar/" : "") + main;
+    return caches.match(at.split("#")[0], { ignoreSearch: true }).then(hit => hit ? iitwGoTo(at, false) : inPlace(main));
   }
-  return offline();
+  return inPlace(ar ? ar[1] || "index.html" : path);
 }
+
+/* Where a page that holds one thing stands in the site's main pages ("*" is
+   its file name). The life guide's and the miracles' own pages are saved;
+   they are here for a reader whose copy is not complete yet. */
+const IITW_MAIN_OF = {
+  life: "life.html", miracles: "miracles.html", answers: "guidance.html#rulings", prophets: "prophets.html",
+  companions: "companions.html", stories: "stories.html#*", hadith: "hadith.html", golden: "golden.html#g-*",
+  judgement: "judgement.html", angels: "judgement.html#angels", sunnah: "sunnah.html", adhkar: "guidance.html#adhkar",
+  verse: "quran.html", surah: "quran.html"      /* their lists; one verse or surah is answered above */
+};
+/* The generated pages of the root: one language in each (BUILT in tools/arpages.py). */
+const IITW_ONE_LANGUAGE = ["life.html", "miracles.html", "topics.html"];
 
 /* A page that sends the reader on; the address's query and hash go along
    unless the target names its own. */

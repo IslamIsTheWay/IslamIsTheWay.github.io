@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612301623" />
+  <link rel="stylesheet" href="css/style.css?v=202612301831" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="canonical" href="https://livebythequran.com/ar/prophets.html" />
   <!-- twins: tools/arpages.py -->
@@ -59,36 +59,37 @@
     <div class="nav-wrap">
       <a href="ar/index.html" class="brand">
         <img class="logo-mosque" src="img/logo-emblem.png" alt="Live by the Quran" width="46" height="46" />
-        <span class="brand-name">Live by the Quran</span>
+        <span class="brand-name">عِش بالقرآن</span>
       </a>
-      <button class="nav-toggle" aria-label="Toggle navigation">
+      <button class="nav-toggle" aria-label="فتح القائمة وإغلاقها">
         <span></span><span></span><span></span>
       </button>
       <nav class="main-nav">
-        <a href="ar/index.html">Home</a>
-        <a href="ar/quran.html">Quran</a>
-        <a href="ar/prophets.html">Prophets</a>
-        <a href="ar/companions.html">Companions</a>
-        <a href="ar/hadith.html">Hadith</a>
-        <a href="ar/sunnah.html">Sunnah</a>
-        <a href="ar/stories.html">Stories</a>
-        <a href="ar/judgement.html">Judgement Day</a>
-        <a href="ar/golden.html">Golden Age</a>
-        <a href="ar/guidance.html">Guidance</a>
-        <a href="ar/life.html">Quran in Life</a>
-        <a href="ar/miracles.html">Scientific Miracles</a>
-        <a href="ar/verify.html">Verify</a>
-        <a href="ar/courses.html">Courses</a>
-        <a href="ar/search.html">Search</a>
-        <a href="login.html" class="nav-login">Login</a>
+        <a href="ar/index.html">الرئيسية</a>
+        <a href="ar/quran.html">القرآن</a>
+        <a href="ar/prophets.html">الأنبياء</a>
+        <a href="ar/companions.html">الصحابة</a>
+        <a href="ar/hadith.html">الحديث</a>
+        <a href="ar/sunnah.html">السنة</a>
+        <a href="ar/stories.html">القصص</a>
+        <a href="ar/judgement.html">يوم القيامة</a>
+        <a href="ar/golden.html">العصر الذهبي</a>
+        <a href="ar/guidance.html">التوجيه</a>
+        <a href="ar/life.html">القرآن في حياتك</a>
+        <a href="ar/miracles.html">الإعجاز العلمي</a>
+        <a href="ar/topics.html">كلّ المواضيع</a>
+        <a href="ar/verify.html">تحقَّق</a>
+        <a href="ar/courses.html">الدورات</a>
+        <a href="ar/search.html">البحث</a>
+        <a href="login.html" class="nav-login">تسجيل الدخول</a>
       </nav>
     </div>
   </header>
 
   <div class="page-hero ph-photo ph-prophets">
     <div class="container">
-      <h1>Prophets in Islam</h1>
-      <p>Allah sent many prophets throughout history to guide humanity. Below are the twenty-five named in the Quran, and four more known from the Sunnah and the scholars — in the order they were sent, from Adam to Muhammad ﷺ — with brief biographies and references for deeper study.</p>
+      <h1>الأنبياء في الإسلام</h1>
+      <p>أرسل الله أنبياء كثيرين على مدى التاريخ لهداية البشرية. وفيما يلي الخمسة والعشرون المذكورون في القرآن، وأربعةٌ غيرهم عُرفوا من السنّة وكلام العلماء — على ترتيب بعثتهم، من آدم إلى محمد ﷺ — مع نبذة عن سِيَرهم ومراجع للاستزادة.</p>
     </div>
   </div>
 
@@ -96,51 +97,60 @@
     <div class="container">
       <div id="oneReligion" style="max-width:900px;margin:0 auto 44px;"></div>
       <div class="search-row" style="max-width:600px;margin:0 auto 32px;">
-        <input type="text" id="prophetSearch" placeholder="Search by name (e.g. Musa, Ibrahim) — Arabic works too" dir="auto" style="width:100%;padding:14px 20px;border:1px solid #ddd;border-radius:10px;font-size:1rem;">
+        <input type="text" id="prophetSearch" placeholder="ابحث بالاسم (مثل: موسى، إبراهيم) — والإنجليزية تصلح أيضًا" dir="auto" style="width:100%;padding:14px 20px;border:1px solid #ddd;border-radius:10px;font-size:1rem;">
       </div>
       <div class="people-grid" id="prophetsGrid"></div>
     </div>
   </section>
 
+  <!-- topics: tools/build-topic-pages.py -->
+  <section class="tp-end" id="topics"><div class="container">
+    <details class="tp-more"><summary><span aria-hidden="true">🌟</span> <span class="en-only">Stories of the prophets: each on a page of its own (29)</span><span class="ar-only" dir="rtl">قصص الأنبياء: كلٌّ في صفحةٍ وحده (٢٩)</span></summary><ul class="tp-list"><li><a href="ar/prophets/adam.html" data-for="prophets:adam"><span class="en-only">The story of Prophet Adam</span><span class="ar-only" dir="rtl">قصة سيدنا آدم عليه السلام</span></a></li><li><a href="ar/prophets/idris.html" data-for="prophets:idris"><span class="en-only">The story of Prophet Idris</span><span class="ar-only" dir="rtl">قصة سيدنا إدريس عليه السلام</span></a></li><li><a href="ar/prophets/nuh.html" data-for="prophets:nuh"><span class="en-only">The story of Prophet Nuh (Noah)</span><span class="ar-only" dir="rtl">قصة سيدنا نوح عليه السلام</span></a></li><li><a href="ar/prophets/hud.html" data-for="prophets:hud"><span class="en-only">The story of Prophet Hud</span><span class="ar-only" dir="rtl">قصة سيدنا هود عليه السلام</span></a></li><li><a href="ar/prophets/salih.html" data-for="prophets:salih"><span class="en-only">The story of Prophet Salih</span><span class="ar-only" dir="rtl">قصة سيدنا صالح عليه السلام</span></a></li><li><a href="ar/prophets/ibrahim.html" data-for="prophets:ibrahim"><span class="en-only">The story of Prophet Ibrahim (Abraham)</span><span class="ar-only" dir="rtl">قصة سيدنا إبراهيم عليه السلام</span></a></li><li><a href="ar/prophets/lut.html" data-for="prophets:lut"><span class="en-only">The story of Prophet Lut (Lot)</span><span class="ar-only" dir="rtl">قصة سيدنا لوط عليه السلام</span></a></li><li><a href="ar/prophets/ismail.html" data-for="prophets:ismail"><span class="en-only">The story of Prophet Ismail (Ishmael)</span><span class="ar-only" dir="rtl">قصة سيدنا إسماعيل عليه السلام</span></a></li><li><a href="ar/prophets/ishaq.html" data-for="prophets:ishaq"><span class="en-only">The story of Prophet Ishaq (Isaac)</span><span class="ar-only" dir="rtl">قصة سيدنا إسحاق عليه السلام</span></a></li><li><a href="ar/prophets/yaqub.html" data-for="prophets:yaqub"><span class="en-only">The story of Prophet Yaqub (Jacob)</span><span class="ar-only" dir="rtl">قصة سيدنا يعقوب عليه السلام</span></a></li><li><a href="ar/prophets/yusuf.html" data-for="prophets:yusuf"><span class="en-only">The story of Prophet Yusuf (Joseph)</span><span class="ar-only" dir="rtl">قصة سيدنا يوسف عليه السلام</span></a></li><li><a href="ar/prophets/ayyub.html" data-for="prophets:ayyub"><span class="en-only">The story of Prophet Ayyub (Job)</span><span class="ar-only" dir="rtl">قصة سيدنا أيوب عليه السلام</span></a></li><li><a href="ar/prophets/shuayb.html" data-for="prophets:shuayb"><span class="en-only">The story of Prophet Shuayb</span><span class="ar-only" dir="rtl">قصة سيدنا شعيب عليه السلام</span></a></li><li><a href="ar/prophets/musa.html" data-for="prophets:musa"><span class="en-only">The story of Prophet Musa (Moses)</span><span class="ar-only" dir="rtl">قصة سيدنا موسى عليه السلام</span></a></li><li><a href="ar/prophets/harun.html" data-for="prophets:harun"><span class="en-only">The story of Prophet Harun (Aaron)</span><span class="ar-only" dir="rtl">قصة سيدنا هارون عليه السلام</span></a></li><li><a href="ar/prophets/dawud.html" data-for="prophets:dawud"><span class="en-only">The story of Prophet Dawud (David)</span><span class="ar-only" dir="rtl">قصة سيدنا داود عليه السلام</span></a></li><li><a href="ar/prophets/sulaiman.html" data-for="prophets:sulaiman"><span class="en-only">The story of Prophet Sulaiman (Solomon)</span><span class="ar-only" dir="rtl">قصة سيدنا سليمان عليه السلام</span></a></li><li><a href="ar/prophets/ilyas.html" data-for="prophets:ilyas"><span class="en-only">The story of Prophet Ilyas (Elijah)</span><span class="ar-only" dir="rtl">قصة سيدنا إلياس عليه السلام</span></a></li><li><a href="ar/prophets/al-yasa.html" data-for="prophets:al-yasa"><span class="en-only">The story of Prophet Al-Yasa (Elisha)</span><span class="ar-only" dir="rtl">قصة سيدنا اليسع عليه السلام</span></a></li><li><a href="ar/prophets/dhul-kifl.html" data-for="prophets:dhul-kifl"><span class="en-only">The story of Prophet Dhul-Kifl</span><span class="ar-only" dir="rtl">قصة سيدنا ذو الكفل عليه السلام</span></a></li><li><a href="ar/prophets/yunus.html" data-for="prophets:yunus"><span class="en-only">The story of Prophet Yunus (Jonah)</span><span class="ar-only" dir="rtl">قصة سيدنا يونس عليه السلام</span></a></li><li><a href="ar/prophets/zakariya.html" data-for="prophets:zakariya"><span class="en-only">The story of Prophet Zakariya (Zechariah)</span><span class="ar-only" dir="rtl">قصة سيدنا زكريا عليه السلام</span></a></li><li><a href="ar/prophets/yahya.html" data-for="prophets:yahya"><span class="en-only">The story of Prophet Yahya (John the Baptist)</span><span class="ar-only" dir="rtl">قصة سيدنا يحيى عليه السلام</span></a></li><li><a href="ar/prophets/isa.html" data-for="prophets:isa"><span class="en-only">The story of Prophet Isa (Jesus)</span><span class="ar-only" dir="rtl">قصة سيدنا عيسى عليه السلام</span></a></li><li><a href="ar/prophets/muhammad.html" data-for="prophets:muhammad"><span class="en-only">The life of Prophet Muhammad ﷺ</span><span class="ar-only" dir="rtl">سيرة النبيّ محمّد ﷺ مختصرة</span></a></li><li><a href="ar/prophets/shith.html" data-for="prophets:shith"><span class="en-only">Shith (Seth), the son of Adam: what do we know about him?</span><span class="ar-only" dir="rtl">شيث بن آدم عليه السلام: ماذا نعرف عنه؟</span></a></li><li><a href="ar/prophets/yusha.html" data-for="prophets:yusha"><span class="en-only">The story of Yusha ibn Nun (Joshua)</span><span class="ar-only" dir="rtl">قصة يوشع بن نون عليه السلام</span></a></li><li><a href="ar/prophets/samuel.html" data-for="prophets:samuel"><span class="en-only">The story of Shamwil (Samuel), Talut and Jalut</span><span class="ar-only" dir="rtl">قصة شمويل عليه السلام وطالوت وجالوت</span></a></li><li><a href="ar/prophets/danyal.html" data-for="prophets:danyal"><span class="en-only">The story of Danyal (Daniel): what is reported, and what is not certain</span><span class="ar-only" dir="rtl">قصة دانيال عليه السلام: ما يُروى وما لا يثبت</span></a></li></ul></details>
+    <p class="tp-note"><a href="ar/topics.html"><span class="en-only">All topics of the site →</span><span class="ar-only" dir="rtl">كلّ مواضيع الموقع ←</span></a></p>
+    <script>/* a card's link to its own page, out of the list above */window.iitwOwnPage=function(f,i){var a=document.querySelector('#topics [data-for="'+f+":"+i+'"]');return a?'<p class="own-page"><a href="'+a.getAttribute("href")+'"><span class="en-only">Open it on a page of its own, easy to send</span><span class="ar-only" dir="rtl">افتحها في صفحةٍ وحدها، يسهل إرسالها</span></a></p>':""}</script>
+  </div></section>
+  <!-- /topics -->
+
   <footer>
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>Live by the Quran</h4>
-          <p>A resource for learning the Quran, the Prophets, and the Companions of Prophet Muhammad ﷺ — built to inform, inspire, and guide.</p>
+          <h4>عِش بالقرآن</h4>
+          <p>موقع لتعلّم القرآن الكريم وسيرة الأنبياء وصحابة النبي ﷺ — للتعليم والإلهام والتوجيه.</p>
         </div>
         <div>
-          <h4>Explore</h4>
+          <h4>استكشف</h4>
           <ul>
-            <li><a href="ar/quran.html">Quran Library</a></li>
-            <li><a href="ar/prophets.html">Prophets in Islam</a></li>
-            <li><a href="ar/companions.html">Companions</a></li>
-            <li><a href="ar/hadith.html">Hadith</a></li>
-            <li><a href="ar/sunnah.html">Sunnah</a></li>
-            <li><a href="ar/stories.html">Stories of the Prophet صلى الله عليه وسلم</a></li>
-            <li><a href="ar/judgement.html">The Day of Judgement</a></li>
-            <li><a href="ar/golden.html">The Golden Age of Islam</a></li>
-            <li><a href="ar/guidance.html">Guidance</a></li>
-            <li><a href="ar/life.html">The Quran in Your Life</a></li>
-            <li><a href="ar/miracles.html">Scientific Miracles</a></li>
-            <li><a href="ar/courses.html">Courses</a></li>
-            <li><a href="ar/search.html">Search</a></li>
+            <li><a href="ar/quran.html">مكتبة القرآن</a></li>
+            <li><a href="ar/prophets.html">الأنبياء في الإسلام</a></li>
+            <li><a href="ar/companions.html">الصحابة</a></li>
+            <li><a href="ar/hadith.html">الحديث</a></li>
+            <li><a href="ar/sunnah.html">السنة</a></li>
+            <li><a href="ar/stories.html">قصص النبي ﷺ</a></li>
+            <li><a href="ar/judgement.html">يوم القيامة</a></li>
+            <li><a href="ar/golden.html">العصر الذهبي للإسلام</a></li>
+            <li><a href="ar/guidance.html">التوجيه</a></li>
+            <li><a href="ar/life.html">القرآن في حياتك</a></li>
+            <li><a href="ar/miracles.html">الإعجاز العلمي</a></li>
+            <li><a href="ar/topics.html">كلّ المواضيع</a></li>
+            <li><a href="ar/courses.html">الدورات</a></li>
+            <li><a href="ar/search.html">البحث</a></li>
           </ul>
         </div>
         <div>
-          <h4>Contact</h4>
+          <h4>تواصل معنا</h4>
           <ul>
-            <li><a href="#feedback">Send feedback</a></li>
-            <li>Islamic Wisdom for Every Heart</li>
+            <li><a href="#feedback">أرسل ملاحظاتك</a></li>
+            <li>حكمة الإسلام لكل قلب</li>
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">© 2026 Live by the Quran. All rights reserved.</div>
+      <div class="footer-bottom">© 2026 عِش بالقرآن. جميع الحقوق محفوظة.</div>
     </div>
   </footer>
 
-  <script src="js/data.js?v=202612301623"></script>
-  <script src="js/lives.js?v=202612301623"></script>
+  <script src="js/data.js?v=202612301831"></script>
+  <script src="js/lives.js?v=202612301831"></script>
   <script>
     const grid = document.getElementById("prophetsGrid");
     /* Searched with the site's one person scorer (iitwScorePeople in
@@ -181,6 +191,7 @@
                   ? `<li><span class="en-only">${r}</span><span class="ar-only" dir="rtl">${p.refsAr[i]}</span></li>`
                   : `<li>${r}</li>`).join("")}</ul>
               </div>
+              ${window.iitwOwnPage ? iitwOwnPage("prophets", p.id) : ""}
             </div>
           `;
           grid.appendChild(card);
@@ -308,11 +319,11 @@
     if (window.applyI18n) window.applyI18n();
     document.getElementById("prophetSearch").addEventListener("input", e => renderProphets(e.target.value));
   </script>
-  <script src="js/wordlens.js?v=202612301623"></script>
-  <script src="js/resume.js?v=202612301623"></script>
-  <script src="js/main.js?v=202612301623"></script>
-  <script src="js/reading.js?v=202612301623"></script>
-  <script src="js/nav.js?v=202612301623"></script>
-  <script src="js/i18n.js?v=202612301623"></script>
+  <script src="js/wordlens.js?v=202612301831"></script>
+  <script src="js/resume.js?v=202612301831"></script>
+  <script src="js/main.js?v=202612301831"></script>
+  <script src="js/reading.js?v=202612301831"></script>
+  <script src="js/nav.js?v=202612301831"></script>
+  <script src="js/i18n.js?v=202612301831"></script>
 </body>
 </html>

@@ -26,6 +26,8 @@ const AR = {
   "Guidance": "التوجيه",
   "Quran in Life": "القرآن في حياتك",
   "Scientific Miracles": "الإعجاز العلمي",
+  "Toggle navigation": "فتح القائمة وإغلاقها",
+  "All Topics": "كلّ المواضيع",
   "Scientific miracles in the Quran": "الإعجاز العلمي في القرآن",
   "The Quran in Your Life": "القرآن في حياتك",
   "1267 verses across 52 areas of life — faith, prayer, family, money, neighbours, justice, your tongue, the earth — each with what it says, how to live it, and examples from an ordinary day.":
@@ -54,6 +56,9 @@ const AR = {
   "A resource for learning the Quran, the Prophets, and the Companions of Prophet Muhammad ﷺ — built to inform, inspire, and guide.":
     "موقع لتعلّم القرآن الكريم وسيرة الأنبياء وصحابة النبي ﷺ — للتعليم والإلهام والتوجيه.",
   "Clear": "مسح",
+
+  // ---- Source lines the word-by-word rules below cannot finish: whole, by hand (30 December 2026) ----
+  "Sahih Muslim, Book of Tribulations and the Portents of the Last Hour (Kitab al-Fitan wa Ashrat as-Sa'ah) — narrated by Fatimah bint Qays; the description of his eye is in Sahih al-Bukhari, Book of Afflictions, Hadith 7131, and the angels guarding Madinah in Hadith 1879": "صحيح مسلم، كتاب الفتن وأشراط الساعة — روته فاطمة بنت قيس؛ ووصف عينه في صحيح البخاري، كتاب الفتن، حديث ٧١٣١، وحراسة الملائكة للمدينة في حديث ١٨٧٩",
 
   // ---- Home ----
   "Unlock the Wisdom of the Quran": "اكتشف حكمة القرآن الكريم",
@@ -1048,7 +1053,7 @@ const AR_PARTS = [
   ["The wording about its size is", "واللفظ الذي في عِظَمه"],
   ["The first is Sahih", "الأوّل صحيح"],
   ["the description of his eye is in", "ووصف عينه في"],
-  ["the angels guarding Madinah in", "وحراسة الملائكة للمدينة في"],
+  [/(?:\band )?the angels guarding Madinah in\b/g, "وحراسة الملائكة للمدينة في"],
   ["also narrated by Muslim in", "وأخرجه مسلمٌ أيضًا في"],
   ["also narrated by Muslim", "وأخرجه مسلمٌ أيضًا"],
   ["both also in Sahih Muslim", "وكلاهما في صحيح مسلم"],
@@ -1155,6 +1160,7 @@ const AR_PARTS = [
   [/\bSunan Abu Dawud\b/g, "سنن أبي داود"],
   [/\bSunan an-Nasa'i\b/g, "سنن النسائي"],
   [/\bSunan Ibn Majah\b/g, "سنن ابن ماجه"],
+  [/\band in Musnad Ahmad\b/g, "وفي مسند أحمد"],
   [/\bMusnad Ahmad\b/g, "مسند أحمد"],
   [/\bMuwatta Imam Malik\b/g, "موطأ الإمام مالك"],
   [/\bMustadrak al-Hakim\b/g, "مستدرك الحاكم"],
@@ -1248,6 +1254,10 @@ const AR_PARTS = [
   [/\bal-Maqrizi\b/g, "المقريزي"],
   [/\bAbu Shamah\b/g, "أبو شامة"],
   [/\bTamim ad-Dari\b/g, "تميم الداري"],
+  [/\bAbu Bakrah\b/g, "أبو بكرة"],
+  [/\bHudhayfah\b/g, "حذيفة"],
+  [/\bMa'mar ibn Abdullah\b/g, "معمر بن عبد الله"],
+  [/\bOne of the wives of the Prophet\b/g, "إحدى أزواج النبيّ"],
 
   [/Book of Remembrance/g, "كتاب الذكر والدعاء"],
   [/Book of Purification/g, "كتاب الطهارة"],
@@ -1302,6 +1312,9 @@ const AR_PARTS = [
   // Trailing narrator and grading phrases that appear on the same lines.
   [/\balso narrated by\b/g, "ورواه أيضًا"],
   [/\bnarrated by Ahmad\b/g, "رواه أحمد"],
+  /* a woman narrated it: «روته», not «رواه» */
+  [/\b[Nn]arrated by (?=(?:عائشة|أمّ? |إحدى|Umm |Hafsah|Asma|Fatimah|Safiyyah|Zaynab|Maymunah|Juwayriyah))/g, "روته "],
+  [/\bFatimah bint Qays\b/g, "فاطمة بنت قيس"],
   [/\bnarrated by\b/g, "رواه"],
   [/\bgraded weak by\b/g, "وضعّفه"],
   [/\bThe scholars differ\b/g, "والخلاف فيه ثابت"],
@@ -1377,6 +1390,7 @@ const AR_PARTS = [
   [/\bhistorical accounts of his life\b/g, "روايات تاريخية عن حياته"],
   [/\bhistorical accounts\b/g, "روايات تاريخية"],
   [/\bin Ibn Hisham's Sira\b/g, "في سيرة ابن هشام"],
+  [/\bin Ibn Hisham\b/g, "في ابن هشام"],
   [/\bIbn Hisham\b/g, "ابن هشام"],
   [/\bIbn Majah\b/g, "ابن ماجه"],
   [/\bal-Hakim\b/g, "الحاكم"],
@@ -1491,7 +1505,7 @@ function iitwTidyArabicRef(t) {
   return t
     .replace(/\s*,(?=\s|$)/g, "،")
     .replace(/\s*;(?=\s|$)/g, "؛")
-    .replace(/(^|[\s(])و\s+(?=[\u0621-\u064A])/g, "$1و")
+    .replace(/(^|[\s(])و\s+(?=[\u0621-\u064A0-9٠-٩])/g, "$1و")
     .replace(/((?:^|\s)و?(?:عن|حديث|رواية|إلى|سنن)\s+)أبو(?=\s)/g, "$1أبي")
     // and the digits of the sources typed in Arabic by hand: «حديث ١٣٥»
     .replace(/[0-9]/g, d => "٠١٢٣٤٥٦٧٨٩"[+d]);
@@ -1517,11 +1531,12 @@ function iitwTidyArabicRef(t) {
      its own page (also on the life/ and verse/ pages, which have <base>).
    ============================================================ */
 const IITW_AR_PAGE = /^\/ar\//.test(location.pathname);
-/* The hand-written pages with a twin. Every life/, miracles/ and verse/ page has one
-   too. The same list as TOP in tools/arpages.py: its --check compares. */
+/* The pages of the root with a twin. Every page of the folders named in
+   iitwTwinHref has one too. The same lists as TOP and FOLDERS in
+   tools/arpages.py: its --check compares. */
 const IITW_TWIN_TOP = ["index.html", "quran.html", "prophets.html", "companions.html", "hadith.html",
   "sunnah.html", "stories.html", "judgement.html", "golden.html", "guidance.html",
-  "life.html", "miracles.html", "verify.html", "courses.html", "search.html"];
+  "life.html", "miracles.html", "topics.html", "verify.html", "courses.html", "search.html"];
 
 /* "quran.html#surah-2-255" -> "ar/quran.html#surah-2-255"; null when the
    link is not to a page with a twin. The same rule as twin_href() in
@@ -1536,7 +1551,7 @@ function iitwTwinHref(raw) {
   if (path === "." || path === "./") path = "index.html";
   else if (path.indexOf("./") === 0) path = path.slice(2);
   if (!path || path.indexOf("ar/") === 0) return null;
-  if (IITW_TWIN_TOP.indexOf(path) < 0 && !/^(?:life|miracles|verse|surah)\/[a-z0-9-]+\.html$/.test(path)) return null;
+  if (IITW_TWIN_TOP.indexOf(path) < 0 && !/^(?:life|miracles|verse|surah|answers|prophets|companions|stories|hadith|golden|judgement|angels|sunnah|adhkar)\/[a-z0-9-]+\.html$/.test(path)) return null;
   return lead + "ar/" + path + rest;
 }
 

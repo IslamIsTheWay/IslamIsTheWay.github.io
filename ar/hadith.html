@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612301623" />
+  <link rel="stylesheet" href="css/style.css?v=202612301831" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <style>
     .collection-tabs { display:flex; gap:12px; justify-content:center; margin-bottom:28px; flex-wrap:wrap; }
@@ -90,35 +90,36 @@
     <div class="nav-wrap">
       <a href="ar/index.html" class="brand">
         <img class="logo-mosque" src="img/logo-emblem.png" alt="Live by the Quran" width="46" height="46" />
-        <span class="brand-name">Live by the Quran</span>
+        <span class="brand-name">عِش بالقرآن</span>
       </a>
-      <button class="nav-toggle" aria-label="Toggle navigation">
+      <button class="nav-toggle" aria-label="فتح القائمة وإغلاقها">
         <span></span><span></span><span></span>
       </button>
       <nav class="main-nav">
-        <a href="ar/index.html">Home</a>
-        <a href="ar/quran.html">Quran</a>
-        <a href="ar/prophets.html">Prophets</a>
-        <a href="ar/companions.html">Companions</a>
-        <a href="ar/hadith.html">Hadith</a>
-        <a href="ar/sunnah.html">Sunnah</a>
-        <a href="ar/stories.html">Stories</a>
-        <a href="ar/judgement.html">Judgement Day</a>
-        <a href="ar/golden.html">Golden Age</a>
-        <a href="ar/guidance.html">Guidance</a>
-        <a href="ar/life.html">Quran in Life</a>
-        <a href="ar/miracles.html">Scientific Miracles</a>
-        <a href="ar/verify.html">Verify</a>
-        <a href="ar/courses.html">Courses</a>
-        <a href="ar/search.html">Search</a>
-        <a href="login.html" class="nav-login">Login</a>
+        <a href="ar/index.html">الرئيسية</a>
+        <a href="ar/quran.html">القرآن</a>
+        <a href="ar/prophets.html">الأنبياء</a>
+        <a href="ar/companions.html">الصحابة</a>
+        <a href="ar/hadith.html">الحديث</a>
+        <a href="ar/sunnah.html">السنة</a>
+        <a href="ar/stories.html">القصص</a>
+        <a href="ar/judgement.html">يوم القيامة</a>
+        <a href="ar/golden.html">العصر الذهبي</a>
+        <a href="ar/guidance.html">التوجيه</a>
+        <a href="ar/life.html">القرآن في حياتك</a>
+        <a href="ar/miracles.html">الإعجاز العلمي</a>
+        <a href="ar/topics.html">كلّ المواضيع</a>
+        <a href="ar/verify.html">تحقَّق</a>
+        <a href="ar/courses.html">الدورات</a>
+        <a href="ar/search.html">البحث</a>
+        <a href="login.html" class="nav-login">تسجيل الدخول</a>
       </nav>
     </div>
   </header>
 
   <div class="page-hero ph-photo ph-hadith">
     <div class="container">
-      <h1>Hadith Collection</h1>
+      <h1>مجموعة الأحاديث</h1>
       <p class="en-only">The complete Sahih al-Bukhari (~7,563 hadith) and Sahih Muslim (~7,500 hadith) — the two most authentic collections of the sayings of Prophet Muhammad ﷺ. Browse book by book, or search in Arabic or English.</p>
       <p class="ar-only" dir="rtl">صحيحا البخاري (نحو ٧٥٦٣ حديثًا) ومسلم (نحو ٧٥٠٠ حديث) كاملين — أصحّ كتابين في حديث النبي ﷺ. تصفّح الكتب كتابًا كتابًا، أو ابحث بالعربية أو بالإنجليزية.</p>
     </div>
@@ -127,61 +128,70 @@
   <section>
     <div class="container">
       <div class="hadith-search-box">
-        <input type="text" id="hadithSearch" placeholder="Search in English or Arabic…" dir="auto" />
+        <input type="text" id="hadithSearch" placeholder="ابحث بالعربية أو بالإنجليزية…" dir="auto" />
       </div>
       <div id="arVoiceBar"></div>
       <div id="searchInfo" class="search-info" style="display:none;"></div>
 
       <div class="collection-tabs" id="collectionTabs">
-        <button class="active" data-col="curated">Highlights</button>
-        <button data-col="bukhari">Sahih al-Bukhari</button>
-        <button data-col="muslim">Sahih Muslim</button>
+        <button class="active" data-col="curated">مختارات</button>
+        <button data-col="bukhari">صحيح البخاري</button>
+        <button data-col="muslim">صحيح مسلم</button>
       </div>
 
       <div id="contentArea">
-        <div class="loading-msg" id="loadingMsg" style="display:none;"><span class="en-only">Loading hadith collection... Please wait.</span><span class="ar-only" dir="rtl">جارٍ تحميل الكتاب… انتظر قليلًا.</span></div>
+        <div class="loading-msg" id="loadingMsg" style="display:none;"><span class="en-only">جارٍ تحميل مجموعة الأحاديث... يُرجى الانتظار.</span><span class="ar-only" dir="rtl">جارٍ تحميل الكتاب… انتظر قليلًا.</span></div>
       </div>
     </div>
   </section>
+
+  <!-- topics: tools/build-topic-pages.py -->
+  <section class="tp-end" id="topics"><div class="container">
+    <details class="tp-more"><summary><span aria-hidden="true">📜</span> <span class="en-only">Hadith explained: each on a page of its own (55)</span><span class="ar-only" dir="rtl">شرح الأحاديث: كلٌّ في صفحةٍ وحده (٥٥)</span></summary><ul class="tp-list"><li><a href="ar/hadith/actions-are-by-intentions.html" data-for="hadith:0"><span class="en-only">“Actions are by intentions”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «إنما الأعمال بالنيات»</span></a></li><li><a href="ar/hadith/allah-looks-at-your-hearts-and-deeds.html" data-for="hadith:14"><span class="en-only">“Allah does not look at your faces and your money”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «إن الله لا ينظر إلى صوركم وأموالكم»</span></a></li><li><a href="ar/hadith/going-to-a-fortune-teller.html" data-for="hadith:52"><span class="en-only">“Whoever goes to a fortune teller and asks him about something”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «من أتى عرافا فسأله عن شيء لم تقبل له صلاة أربعين ليلة»</span></a></li><li><a href="ar/hadith/seeking-knowledge-is-an-obligation.html" data-for="hadith:9"><span class="en-only">“Seeking knowledge is a duty on every Muslim”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «طلب العلم فريضة على كل مسلم»</span></a></li><li><a href="ar/hadith/a-path-of-knowledge-is-a-path-to-paradise.html" data-for="hadith:16"><span class="en-only">“Whoever takes a road to look for knowledge”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «من سلك طريقا يلتمس فيه علما سهل الله له به طريقا إلى الجنة»</span></a></li><li><a href="ar/hadith/best-of-you-learn-and-teach-the-quran.html" data-for="hadith:22"><span class="en-only">“The best of you are those who learn the Quran and teach it”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «خيركم من تعلم القرآن وعلمه»</span></a></li><li><a href="ar/hadith/the-strong-one-controls-his-anger.html" data-for="hadith:5"><span class="en-only">“The strong one is not the wrestler”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «ليس الشديد بالصرعة»</span></a></li><li><a href="ar/hadith/most-beloved-deeds-are-the-constant-ones.html" data-for="hadith:7"><span class="en-only">“The deeds Allah loves most are the regular ones, even if they are small”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «أحب الأعمال إلى الله أدومها وإن قل»</span></a></li><li><a href="ar/hadith/five-before-five.html" data-for="hadith:13"><span class="en-only">“Use five things before five”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «اغتنم خمسا قبل خمس»</span></a></li><li><a href="ar/hadith/be-in-this-world-like-a-stranger.html" data-for="hadith:18"><span class="en-only">“Be in this world like a stranger or a traveller”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «كن في الدنيا كأنك غريب أو عابر سبيل»</span></a></li><li><a href="ar/hadith/richness-of-the-soul.html" data-for="hadith:25"><span class="en-only">“Being rich is being content”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «ولكن الغنى غنى النفس»</span></a></li><li><a href="ar/hadith/leave-what-does-not-concern-you.html" data-for="hadith:26"><span class="en-only">“Part of being a good Muslim is leaving what does not concern you”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «من حسن إسلام المرء تركه ما لا يعنيه»</span></a></li><li><a href="ar/hadith/do-not-become-angry.html" data-for="hadith:27"><span class="en-only">“Do not become angry”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «لا تغضب»</span></a></li><li><a href="ar/hadith/modesty-brings-only-good.html" data-for="hadith:28"><span class="en-only">“Modesty brings nothing but good”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «الحياء لا يأتي إلا بخير»</span></a></li><li><a href="ar/hadith/what-is-arrogance.html" data-for="hadith:47"><span class="en-only">“Nobody with an atom's weight of arrogance in his heart will enter Paradise”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «لا يدخل الجنة من كان في قلبه مثقال ذرة من كبر»</span></a></li><li><a href="ar/hadith/speak-good-or-remain-silent.html" data-for="hadith:3"><span class="en-only">“Say something good, or be silent”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «فليقل خيرا أو ليصمت»</span></a></li><li><a href="ar/hadith/guard-your-tongue-and-chastity.html" data-for="hadith:11"><span class="en-only">“Whoever guards his tongue and his chastity, I promise him Paradise”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «من يضمن لي ما بين لحييه وما بين رجليه أضمن له الجنة»</span></a></li><li><a href="ar/hadith/a-believer-does-not-curse.html" data-for="hadith:17"><span class="en-only">“The believer does not insult, curse or use dirty words”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «ليس المؤمن بالطعان ولا اللعان»</span></a></li><li><a href="ar/hadith/backbiting-even-if-it-is-true.html" data-for="hadith:45"><span class="en-only">“Do you know what backbiting is?”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «أتدرون ما الغيبة؟»</span></a></li><li><a href="ar/hadith/tale-carriers.html" data-for="hadith:50"><span class="en-only">“No one who carries tales between people will enter Paradise”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «لا يدخل الجنة نمام»</span></a></li><li><a href="ar/hadith/truthfulness-leads-to-paradise.html" data-for="hadith:54"><span class="en-only">“Telling the truth leads to goodness, and goodness leads to Paradise”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «إن الصدق يهدي إلى البر»</span></a></li><li><a href="ar/hadith/your-mother-then-your-father.html" data-for="hadith:30"><span class="en-only">“Your mother, then your mother, then your mother, then your father”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «من أحق الناس بحسن صحابتي؟ قال: أمك»</span></a></li><li><a href="ar/hadith/cutting-family-ties.html" data-for="hadith:32"><span class="en-only">“The one who cuts his family ties will not enter Paradise”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «لا يدخل الجنة قاطع رحم»</span></a></li><li><a href="ar/hadith/best-of-you-to-his-family.html" data-for="hadith:33"><span class="en-only">“The best of you are the best to their families”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «خيركم خيركم لأهله»</span></a></li><li><a href="ar/hadith/love-for-your-brother-what-you-love-for-yourself.html" data-for="hadith:1"><span class="en-only">“None of you believes until he loves for his brother what he loves for himself”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه»</span></a></li><li><a href="ar/hadith/best-of-you-are-the-best-in-character.html" data-for="hadith:2"><span class="en-only">“The best of you are those with the best manners”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «إن من خياركم أحسنكم أخلاقا»</span></a></li><li><a href="ar/hadith/love-for-your-neighbour-what-you-love-for-yourself.html" data-for="hadith:6"><span class="en-only">“None of you believes until he loves for his neighbour what he loves for himself”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «حتى يحب لجاره ما يحب لنفسه»</span></a></li><li><a href="ar/hadith/the-believer-who-mixes-with-people.html" data-for="hadith:10"><span class="en-only">“The believer who mixes with people and is patient with their harm”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «المؤمن الذي يخالط الناس ويصبر على أذاهم»</span></a></li><li><a href="ar/hadith/a-man-follows-the-religion-of-his-friend.html" data-for="hadith:23"><span class="en-only">“A person follows the way of his close friend”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «الرجل على دين خليله»</span></a></li><li><a href="ar/hadith/be-generous-to-your-neighbour.html" data-for="hadith:37"><span class="en-only">“Whoever believes in Allah and the Last Day is good to his neighbour”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «من كان يؤمن بالله واليوم الآخر فليكرم جاره»</span></a></li><li><a href="ar/hadith/covering-a-muslims-faults.html" data-for="hadith:38"><span class="en-only">“Whoever covers a Muslim's fault, Allah covers his”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «من ستر مسلما ستره الله في الدنيا والآخرة»</span></a></li><li><a href="ar/hadith/religion-is-sincere-advice.html" data-for="hadith:41"><span class="en-only">“Religion is sincere advice”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «الدين النصيحة»</span></a></li><li><a href="ar/hadith/smiling-is-charity.html" data-for="hadith:4"><span class="en-only">“Your smile at your brother is charity”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «تبسمك في وجه أخيك لك صدقة»</span></a></li><li><a href="ar/hadith/feed-people-and-spread-salam.html" data-for="hadith:8"><span class="en-only">“Feed people, and greet those you know and those you do not know”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «تطعم الطعام، وتقرأ السلام على من عرفت ومن لم تعرف»</span></a></li><li><a href="ar/hadith/best-of-people-are-most-useful-to-people.html" data-for="hadith:12"><span class="en-only">“The best people are the most useful to people”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «خير الناس أنفعهم للناس»</span></a></li><li><a href="ar/hadith/make-things-easy-not-hard.html" data-for="hadith:15"><span class="en-only">“Make things easy, and do not make them hard”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «يسروا ولا تعسروا»</span></a></li><li><a href="ar/hadith/show-mercy-to-those-on-earth.html" data-for="hadith:19"><span class="en-only">“Show mercy to those on earth, and the One in heaven will show you mercy”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «ارحموا من في الأرض يرحمكم من في السماء»</span></a></li><li><a href="ar/hadith/relieving-a-believers-hardship.html" data-for="hadith:20"><span class="en-only">“Whoever takes one worry away from a believer”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «من نفس عن مؤمن كربة من كرب الدنيا»</span></a></li><li><a href="ar/hadith/whoever-shows-no-mercy.html" data-for="hadith:21"><span class="en-only">“Allah shows no mercy to those who show people no mercy”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «لا يرحم الله من لا يرحم الناس»</span></a></li><li><a href="ar/hadith/whoever-cheats-us.html" data-for="hadith:31"><span class="en-only">“Whoever cheats us is not one of us”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «من غشنا فليس منا»</span></a></li><li><a href="ar/hadith/a-believers-soul-and-his-debt.html" data-for="hadith:42"><span class="en-only">“The soul of a believer is held by his debt until it is paid”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «نفس المؤمن معلقة بدينه حتى يقضى عنه»</span></a></li><li><a href="ar/hadith/the-wet-grain.html" data-for="hadith:48"><span class="en-only">“Why did you not put it on top, so that people see it?”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «أفلا جعلته فوق الطعام كي يراه الناس؟»</span></a></li><li><a href="ar/hadith/bribery.html" data-for="hadith:49"><span class="en-only">“He ﷺ cursed the one who gives a bribe and the one who takes it”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «الراشي والمرتشي»</span></a></li><li><a href="ar/hadith/hoarding-to-raise-prices.html" data-for="hadith:51"><span class="en-only">“Only a sinner holds goods back to raise the price”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «لا يحتكر إلا خاطئ»</span></a></li><li><a href="ar/hadith/men-imitating-women.html" data-for="hadith:29"><span class="en-only">“Men who imitate women, and women who imitate men”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «المتشبهين من الرجال بالنساء والمتشبهات من النساء بالرجال»</span></a></li><li><a href="ar/hadith/the-muslim-harms-nobody.html" data-for="hadith:34"><span class="en-only">“A Muslim is the one whose tongue and hand do not harm people”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «المسلم من سلم المسلمون من لسانه ويده»</span></a></li><li><a href="ar/hadith/every-intoxicant-is-forbidden.html" data-for="hadith:35"><span class="en-only">“Everything that makes you drunk is haram”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «كل مسكر خمر وكل خمر حرام»</span></a></li><li><a href="ar/hadith/oppression-is-darkness.html" data-for="hadith:36"><span class="en-only">“Injustice will be darkness on the Day of Judgement”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «الظلم ظلمات يوم القيامة»</span></a></li><li><a href="ar/hadith/no-harm-and-no-returning-harm.html" data-for="hadith:40"><span class="en-only">“No harm, and no answering harm with harm”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «لا ضرر ولا ضرار»</span></a></li><li><a href="ar/hadith/tattoos-and-eyebrows.html" data-for="hadith:43"><span class="en-only">“Allah has cursed the women who tattoo and those who get tattooed”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «لعن الله الواشمات والمستوشمات»</span></a></li><li><a href="ar/hadith/the-seven-destroyers.html" data-for="hadith:44"><span class="en-only">“Keep away from the seven destroyers”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «اجتنبوا السبع الموبقات»</span></a></li><li><a href="ar/hadith/false-testimony.html" data-for="hadith:46"><span class="en-only">“Shall I tell you about the biggest of the great sins?”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «ألا أنبئكم بأكبر الكبائر؟»</span></a></li><li><a href="ar/hadith/if-fatimah-stole.html" data-for="hadith:53"><span class="en-only">“If Fatimah, the daughter of Muhammad, stole”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «لو أن فاطمة بنت محمد سرقت لقطعت يدها»</span></a></li><li><a href="ar/hadith/questions-on-the-day-of-judgement.html" data-for="hadith:24"><span class="en-only">“Nobody will move on the Day of Judgement until he is asked”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «لا تزول قدما عبد يوم القيامة»</span></a></li><li><a href="ar/hadith/follow-a-bad-deed-with-a-good-one.html" data-for="hadith:39"><span class="en-only">“Fear Allah wherever you are, and follow a bad deed with a good one”: the meaning of the hadith</span><span class="ar-only" dir="rtl">شرح حديث «اتق الله حيثما كنت، وأتبع السيئة الحسنة تمحها»</span></a></li></ul></details>
+    <p class="tp-note"><a href="ar/topics.html"><span class="en-only">All topics of the site →</span><span class="ar-only" dir="rtl">كلّ مواضيع الموقع ←</span></a></p>
+    <script>/* a card's link to its own page, out of the list above */window.iitwOwnPage=function(f,i){var a=document.querySelector('#topics [data-for="'+f+":"+i+'"]');return a?'<p class="own-page"><a href="'+a.getAttribute("href")+'"><span class="en-only">Open it on a page of its own, easy to send</span><span class="ar-only" dir="rtl">افتحها في صفحةٍ وحدها، يسهل إرسالها</span></a></p>':""}</script>
+  </div></section>
+  <!-- /topics -->
 
   <footer>
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>Live by the Quran</h4>
-          <p>A resource for learning the Quran, the Prophets, and the Companions of Prophet Muhammad ﷺ — built to inform, inspire, and guide.</p>
+          <h4>عِش بالقرآن</h4>
+          <p>موقع لتعلّم القرآن الكريم وسيرة الأنبياء وصحابة النبي ﷺ — للتعليم والإلهام والتوجيه.</p>
         </div>
         <div>
-          <h4>Explore</h4>
+          <h4>استكشف</h4>
           <ul>
-            <li><a href="ar/quran.html">Quran Library</a></li>
-            <li><a href="ar/prophets.html">Prophets in Islam</a></li>
-            <li><a href="ar/companions.html">Companions</a></li>
-            <li><a href="ar/hadith.html">Hadith</a></li>
-            <li><a href="ar/sunnah.html">Sunnah</a></li>
-            <li><a href="ar/stories.html">Stories of the Prophet صلى الله عليه وسلم</a></li>
-            <li><a href="ar/judgement.html">The Day of Judgement</a></li>
-            <li><a href="ar/golden.html">The Golden Age of Islam</a></li>
-            <li><a href="ar/guidance.html">Guidance</a></li>
-            <li><a href="ar/life.html">The Quran in Your Life</a></li>
-            <li><a href="ar/miracles.html">Scientific Miracles</a></li>
-            <li><a href="ar/courses.html">Courses</a></li>
-            <li><a href="ar/search.html">Search</a></li>
+            <li><a href="ar/quran.html">مكتبة القرآن</a></li>
+            <li><a href="ar/prophets.html">الأنبياء في الإسلام</a></li>
+            <li><a href="ar/companions.html">الصحابة</a></li>
+            <li><a href="ar/hadith.html">الحديث</a></li>
+            <li><a href="ar/sunnah.html">السنة</a></li>
+            <li><a href="ar/stories.html">قصص النبي ﷺ</a></li>
+            <li><a href="ar/judgement.html">يوم القيامة</a></li>
+            <li><a href="ar/golden.html">العصر الذهبي للإسلام</a></li>
+            <li><a href="ar/guidance.html">التوجيه</a></li>
+            <li><a href="ar/life.html">القرآن في حياتك</a></li>
+            <li><a href="ar/miracles.html">الإعجاز العلمي</a></li>
+            <li><a href="ar/topics.html">كلّ المواضيع</a></li>
+            <li><a href="ar/courses.html">الدورات</a></li>
+            <li><a href="ar/search.html">البحث</a></li>
           </ul>
         </div>
         <div>
-          <h4>Contact</h4>
+          <h4>تواصل معنا</h4>
           <ul>
-            <li><a href="#feedback">Send feedback</a></li>
-            <li>Islamic Wisdom for Every Heart</li>
+            <li><a href="#feedback">أرسل ملاحظاتك</a></li>
+            <li>حكمة الإسلام لكل قلب</li>
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">© 2026 Live by the Quran. All rights reserved.</div>
+      <div class="footer-bottom">© 2026 عِش بالقرآن. جميع الحقوق محفوظة.</div>
     </div>
   </footer>
 
-  <script src="js/data.js?v=202612301623"></script>
+  <script src="js/data.js?v=202612301831"></script>
   <script>
     const API_BASE = "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions";
     const contentArea = document.getElementById("contentArea");
@@ -241,6 +251,7 @@
           ${h.arabic ? `<p style="font-family:'Amiri',serif;font-size:1.2rem;line-height:2;direction:rtl;text-align:right;color:var(--green-dark);margin:8px 0 10px;">${h.arabic} <button class="speak-btn" data-lang="ar" style="border:none;background:none;cursor:pointer;font-size:1.1rem;" title="Listen in Arabic">🔊</button></p>` : ""}
           <p class="hadith-text en-only">"${h.text}" <button class="speak-btn" data-lang="en" style="border:none;background:none;cursor:pointer;font-size:1.1rem;" title="Listen in English">🔊</button></p>
           <div class="hadith-meta"><span class="en-only">Narrated by <strong>${h.narrator}</strong><br>${h.ref}</span><span class="ar-only" dir="rtl">${h.refAr || h.ref}</span></div>
+          ${window.iitwOwnPage ? iitwOwnPage("hadith", HADITHS.indexOf(h)) : ""}
         </div>`;
     }
     function renderCurated() {
@@ -733,6 +744,7 @@
               ${h.explainAr ? `<p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;line-height:1.95;">${h.explainAr}</p>` : ""}
             </div>` : ""}
             <div class="hadith-meta"><span class="en-only">Narrated by <strong>${h.narrator}</strong><br>${h.ref}</span><span class="ar-only" dir="rtl">${h.refAr || h.ref}</span></div>
+            ${window.iitwOwnPage ? iitwOwnPage("hadith", HADITHS.indexOf(h)) : ""}
           </div>`;
         }).join("");
         results.unshift({ _curatedHtml: curHtml, _count: curatedScored.length });
@@ -822,11 +834,11 @@
 
     renderCurated();
   </script>
-  <script src="js/wordlens.js?v=202612301623"></script>
-  <script src="js/resume.js?v=202612301623"></script>
-  <script src="js/main.js?v=202612301623"></script>
-  <script src="js/reading.js?v=202612301623"></script>
-  <script src="js/nav.js?v=202612301623"></script>
-  <script src="js/i18n.js?v=202612301623"></script>
+  <script src="js/wordlens.js?v=202612301831"></script>
+  <script src="js/resume.js?v=202612301831"></script>
+  <script src="js/main.js?v=202612301831"></script>
+  <script src="js/reading.js?v=202612301831"></script>
+  <script src="js/nav.js?v=202612301831"></script>
+  <script src="js/i18n.js?v=202612301831"></script>
 </body>
 </html>

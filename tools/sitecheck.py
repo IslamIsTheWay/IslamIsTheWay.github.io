@@ -31,7 +31,10 @@ PAGES = ["index.html", "quran.html", "hadith.html", "sunnah.html", "stories.html
          "guidance.html", "companions.html", "prophets.html", "judgement.html",
          "golden.html", "verify.html", "courses.html", "search.html", "login.html",
          "meeting.html", "offline.html", "staff.html", "angels.html",
-         "life.html", "life/money.html", "miracles.html", "miracles/moon-split.html"]
+         "life.html", "life/money.html", "miracles.html", "miracles/moon-split.html",
+         "topics.html", "answers/is-music-haram.html", "prophets/musa.html", "companions/khadijah.html",
+         "stories/dajjal-description-nawwas.html", "hadith/your-mother-then-your-father.html", "judgement/the-dajjal.html",
+         "angels/angels-in-the-quran.html", "sunnah/prayer.html", "adhkar/morning-and-evening-adhkar.html", "golden/khwarizmi.html"]
 BLOCKED = ("abacus.jasoncameron.dev", "countapi.mileshilliard.com")
 
 # Answers that are expected and handled, not faults. GitHub allows 60 anonymous
@@ -80,6 +83,8 @@ def scroll_through(pg):
 
 
 pages = [a for a in sys.argv[1:] if not a.startswith("--")] or PAGES
+# --part=1/2 : half of the four rounds (desktop and phone, each in both languages), to run beside the other half
+PART = next((tuple(int(x) for x in a[7:].split("/")) for a in sys.argv[1:] if a.startswith("--part=")), (1, 1))
 problems = 0
 external = set()
 with sync_playwright() as p:
@@ -87,6 +92,8 @@ with sync_playwright() as p:
     for vp_name, vp, mobile in (("desktop", {"width": 1280, "height": 900}, False),
                                 ("phone", {"width": 390, "height": 844}, True)):
         for lang in ("ar", "en"):
+            if (2 * mobile + (lang == "en")) % PART[1] != PART[0] - 1:
+                continue
             ctx = b.new_context(viewport=vp, is_mobile=mobile, has_touch=mobile, service_workers="block")
             for host in BLOCKED:
                 ctx.route("**" + host + "**", lambda r: r.abort())
@@ -117,7 +124,8 @@ with sync_playwright() as p:
                     found += ["broken image: " + x for x in sorted(set(d["brokenImg"]))]
                     found += ["duplicate id: " + x for x in d["dupIds"]]
                     found += ["no name: " + x for x in sorted(set(d["unnamed"]))[:8]]
-                    found += ["missing anchor: " + x for x in sorted(set(d["anchorsMissing"]))]
+                    # #offline and #saved open a panel (js/main.js, js/nav.js): there is no such place on the page
+                    found += ["missing anchor: " + x for x in sorted(set(d["anchorsMissing"]) - {"#offline", "#saved"})]
                     if d["overflow"] > 2:
                         found.append("wider than the screen by %dpx" % d["overflow"])
                     for href in set(d["links"]):
@@ -135,7 +143,8 @@ with sync_playwright() as p:
             ctx.close()
     b.close()
 
-with open(os.path.join(HERE, "tools", ".external-links.json"), "w", encoding="utf-8") as f:
-    json.dump(sorted(external), f, ensure_ascii=False, indent=1)
+if PART == (1, 1):
+    with open(os.path.join(HERE, "tools", ".external-links.json"), "w", encoding="utf-8") as f:
+        json.dump(sorted(external), f, ensure_ascii=False, indent=1)
 print("\nproblems: %d   (external links seen: %d, in tools/.external-links.json)" % (problems, len(external)))
 sys.exit(1 if problems else 0)

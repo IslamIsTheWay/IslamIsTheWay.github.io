@@ -24,7 +24,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612301623" />
+  <link rel="stylesheet" href="css/style.css?v=202612301831" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <!-- Installable as an app (PWA). The service worker is network-first and
        cannot cause a stale page — see the note at the top of sw.js. -->
@@ -54,35 +54,36 @@
     <div class="nav-wrap">
       <a href="ar/index.html" class="brand">
         <img class="logo-mosque" src="img/logo-emblem.png" alt="Live by the Quran" width="46" height="46" />
-        <span class="brand-name">Live by the Quran</span>
+        <span class="brand-name">عِش بالقرآن</span>
       </a>
-      <button class="nav-toggle" aria-label="Toggle navigation">
+      <button class="nav-toggle" aria-label="فتح القائمة وإغلاقها">
         <span></span><span></span><span></span>
       </button>
       <nav class="main-nav">
-        <a href="ar/index.html">Home</a>
-        <a href="ar/quran.html">Quran</a>
-        <a href="ar/prophets.html">Prophets</a>
-        <a href="ar/companions.html">Companions</a>
-        <a href="ar/hadith.html">Hadith</a>
-        <a href="ar/sunnah.html">Sunnah</a>
-        <a href="ar/stories.html">Stories</a>
-        <a href="ar/judgement.html">Judgement Day</a>
-        <a href="ar/golden.html">Golden Age</a>
-        <a href="ar/guidance.html">Guidance</a>
-        <a href="ar/life.html">Quran in Life</a>
-        <a href="ar/miracles.html">Scientific Miracles</a>
-        <a href="ar/verify.html">Verify</a>
-        <a href="ar/courses.html">Courses</a>
-        <a href="ar/search.html">Search</a>
-        <a href="login.html" class="nav-login">Login</a>
+        <a href="ar/index.html">الرئيسية</a>
+        <a href="ar/quran.html">القرآن</a>
+        <a href="ar/prophets.html">الأنبياء</a>
+        <a href="ar/companions.html">الصحابة</a>
+        <a href="ar/hadith.html">الحديث</a>
+        <a href="ar/sunnah.html">السنة</a>
+        <a href="ar/stories.html">القصص</a>
+        <a href="ar/judgement.html">يوم القيامة</a>
+        <a href="ar/golden.html">العصر الذهبي</a>
+        <a href="ar/guidance.html">التوجيه</a>
+        <a href="ar/life.html">القرآن في حياتك</a>
+        <a href="ar/miracles.html">الإعجاز العلمي</a>
+        <a href="ar/topics.html">كلّ المواضيع</a>
+        <a href="ar/verify.html">تحقَّق</a>
+        <a href="ar/courses.html">الدورات</a>
+        <a href="ar/search.html">البحث</a>
+        <a href="login.html" class="nav-login">تسجيل الدخول</a>
       </nav>
     </div>
   </header>
 
   <div class="page-hero ph-photo ph-golden">
     <div class="container">
-      <h1>The Golden Age of Islam</h1>
+      <h1>العصر الذهبي للإسلام</h1>
       <p class="en-only">Algebra, the science of light, surgery, the hospital, the university: who built them, what Europe did with them, and whose name is on them today.</p>
       <p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;font-size:1.15rem;margin-top:10px;">الجبر، وعلم الضوء، والجراحة، والمستشفى، والجامعة: من بناها، وماذا فعلت بها أوروبا، وباسم مَن هي اليوم.</p>
     </div>
@@ -169,7 +170,7 @@
 
       <div class="adhkar-tabs" id="goldTabs"></div>
       <div id="goldList" class="gold-list"></div>
-      <p id="goldEmpty" class="no-results" style="display:none;"><span class="en-only">Nothing matches those words.</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">لا يوجد ما يطابق هذه الكلمات.</span></p>
+      <p id="goldEmpty" class="no-results" style="display:none;"><span class="en-only">لا يوجد ما يطابق هذه الكلمات.</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">لا يوجد ما يطابق هذه الكلمات.</span></p>
     </div>
   </section>
 
@@ -242,45 +243,54 @@
         <h3><span class="en-only">If you want to know more: the way back, from the Quran and the Sunnah</span><span class="ar-only" dir="rtl">إذا أردتَ أن تعرف أكثر: طريق العودة، من القرآن والسنّة</span></h3>
         <p class="en-only">This page told you the story: what was built, how it was lost, and what was promised. The Guidance page answers the same question from the Quran, the Sunnah and the scholars: why this ummah is as it is, what the Prophet ﷺ said would bring us to this, and the way back that he named.</p>
         <p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;line-height:2;">حكت لك هذه الصفحة القصّة: ماذا بُني، وكيف ضاع، وبماذا وُعدنا. وصفحة التوجيه تجيب عن السؤال نفسه من القرآن والسنّة وكلام العلماء: لماذا حال هذه الأمّة هكذا، وماذا قال النبيّ ﷺ إنه سيوصلنا إلى هذا، وطريق العودة الذي سمّاه.</p>
-        <a class="btn btn-primary" href="ar/guidance.html#revival"><span class="en-only">Why we fell, and the way back</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">لماذا سقطنا وكيف نعود</span></a>
+        <a class="btn btn-primary" href="ar/guidance.html#revival"><span class="en-only">لماذا سقطنا وكيف نعود</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">لماذا سقطنا وكيف نعود</span></a>
       </div>
     </div>
   </section>
+
+  <!-- topics: tools/build-topic-pages.py -->
+  <section class="tp-end" id="topics"><div class="container">
+    <details class="tp-more"><summary><span aria-hidden="true">🔭</span> <span class="en-only">Muslim scientists: each on a page of its own (41)</span><span class="ar-only" dir="rtl">علماء المسلمين: كلٌّ في صفحةٍ وحده (٤١)</span></summary><ul class="tp-list"><li><a href="ar/golden/khwarizmi.html" data-for="golden:g-khwarizmi"><span class="en-only">Who was al-Khwarizmi?</span><span class="ar-only" dir="rtl">من هو الخوارزمي؟</span></a></li><li><a href="ar/golden/kindi.html" data-for="golden:g-kindi"><span class="en-only">Who was al-Kindi?</span><span class="ar-only" dir="rtl">من هو الكندي؟</span></a></li><li><a href="ar/golden/khayyam.html" data-for="golden:g-khayyam"><span class="en-only">Who was Omar Khayyam?</span><span class="ar-only" dir="rtl">من هو عمر الخيّام؟</span></a></li><li><a href="ar/golden/kashi.html" data-for="golden:g-kashi"><span class="en-only">Who was al-Kashi?</span><span class="ar-only" dir="rtl">من هو جمشيد الكاشي؟</span></a></li><li><a href="ar/golden/uqlidisi.html" data-for="golden:g-uqlidisi"><span class="en-only">Who was al-Uqlidisi?</span><span class="ar-only" dir="rtl">من هو أبو الحسن الإقليدسي؟</span></a></li><li><a href="ar/golden/karaji.html" data-for="golden:g-karaji"><span class="en-only">Who were al-Karaji and as-Samaw'al?</span><span class="ar-only" dir="rtl">من هما الكرجي والسموأل؟</span></a></li><li><a href="ar/golden/thabit.html" data-for="golden:g-thabit"><span class="en-only">Who was Thabit ibn Qurra?</span><span class="ar-only" dir="rtl">من هو ثابت بن قُرّة؟</span></a></li><li><a href="ar/golden/battani.html" data-for="golden:g-battani"><span class="en-only">Who was al-Battani?</span><span class="ar-only" dir="rtl">من هو البتّاني؟</span></a></li><li><a href="ar/golden/biruni.html" data-for="golden:g-biruni"><span class="en-only">Who was al-Biruni?</span><span class="ar-only" dir="rtl">من هو البيروني؟</span></a></li><li><a href="ar/golden/zarqali.html" data-for="golden:g-zarqali"><span class="en-only">Who was az-Zarqali (Arzachel)?</span><span class="ar-only" dir="rtl">من هو الزرقالي؟</span></a></li><li><a href="ar/golden/tusi.html" data-for="golden:g-tusi"><span class="en-only">Who was Nasir ad-Din at-Tusi?</span><span class="ar-only" dir="rtl">من هو نصير الدين الطوسي؟</span></a></li><li><a href="ar/golden/ibn-ash-shatir.html" data-for="golden:g-ibn-ash-shatir"><span class="en-only">Who was Ibn ash-Shatir?</span><span class="ar-only" dir="rtl">من هو ابن الشاطر؟</span></a></li><li><a href="ar/golden/ulugh-beg.html" data-for="golden:g-ulugh-beg"><span class="en-only">Who was Ulugh Beg?</span><span class="ar-only" dir="rtl">من هو أُلُغ بك؟</span></a></li><li><a href="ar/golden/sufi.html" data-for="golden:g-sufi"><span class="en-only">Who was Abd ar-Rahman as-Sufi (Azophi)?</span><span class="ar-only" dir="rtl">من هو عبد الرحمن الصوفي؟</span></a></li><li><a href="ar/golden/farghani.html" data-for="golden:g-farghani"><span class="en-only">Who was al-Farghani (Alfraganus)?</span><span class="ar-only" dir="rtl">من هو الفرغاني؟</span></a></li><li><a href="ar/golden/ibn-yunus.html" data-for="golden:g-ibn-yunus"><span class="en-only">Who was Ibn Yunus?</span><span class="ar-only" dir="rtl">من هو ابن يونس المصري؟</span></a></li><li><a href="ar/golden/razi.html" data-for="golden:g-razi"><span class="en-only">Who was Abu Bakr ar-Razi (Rhazes)?</span><span class="ar-only" dir="rtl">من هو أبو بكر الرازي؟</span></a></li><li><a href="ar/golden/ibn-sina.html" data-for="golden:g-ibn-sina"><span class="en-only">Who was Ibn Sina (Avicenna)?</span><span class="ar-only" dir="rtl">من هو ابن سينا؟</span></a></li><li><a href="ar/golden/zahrawi.html" data-for="golden:g-zahrawi"><span class="en-only">Who was az-Zahrawi (Abulcasis)?</span><span class="ar-only" dir="rtl">من هو أبو القاسم الزهراوي؟</span></a></li><li><a href="ar/golden/ibn-an-nafis.html" data-for="golden:g-ibn-an-nafis"><span class="en-only">Who was Ibn an-Nafis?</span><span class="ar-only" dir="rtl">من هو ابن النفيس؟</span></a></li><li><a href="ar/golden/ibn-zuhr.html" data-for="golden:g-ibn-zuhr"><span class="en-only">Who was Ibn Zuhr (Avenzoar)?</span><span class="ar-only" dir="rtl">من هو ابن زُهر؟</span></a></li><li><a href="ar/golden/ibn-rushd.html" data-for="golden:g-ibn-rushd"><span class="en-only">Who was Ibn Rushd (Averroes)?</span><span class="ar-only" dir="rtl">من هو ابن رشد؟</span></a></li><li><a href="ar/golden/ibn-al-baitar.html" data-for="golden:g-ibn-al-baitar"><span class="en-only">Who was Ibn al-Baitar?</span><span class="ar-only" dir="rtl">من هو ابن البيطار؟</span></a></li><li><a href="ar/golden/ibn-al-haytham.html" data-for="golden:g-ibn-al-haytham"><span class="en-only">Who was Ibn al-Haytham (Alhazen)?</span><span class="ar-only" dir="rtl">من هو الحسن بن الهيثم؟</span></a></li><li><a href="ar/golden/khazini.html" data-for="golden:g-khazini"><span class="en-only">Who was al-Khazini?</span><span class="ar-only" dir="rtl">من هو عبد الرحمن الخازني؟</span></a></li><li><a href="ar/golden/farisi.html" data-for="golden:g-farisi"><span class="en-only">Who was Kamal ad-Din al-Farisi?</span><span class="ar-only" dir="rtl">من هو كمال الدين الفارسي؟</span></a></li><li><a href="ar/golden/jabir.html" data-for="golden:g-jabir"><span class="en-only">Who was Jabir ibn Hayyan (Geber)?</span><span class="ar-only" dir="rtl">من هو جابر بن حيّان؟</span></a></li><li><a href="ar/golden/jazari.html" data-for="golden:g-jazari"><span class="en-only">Who was al-Jazari?</span><span class="ar-only" dir="rtl">من هو بديع الزمان الجزري؟</span></a></li><li><a href="ar/golden/banu-musa.html" data-for="golden:g-banu-musa"><span class="en-only">Who were the Banu Musa brothers?</span><span class="ar-only" dir="rtl">من هم بنو موسى بن شاكر؟</span></a></li><li><a href="ar/golden/ibn-firnas.html" data-for="golden:g-ibn-firnas"><span class="en-only">Who was Abbas ibn Firnas?</span><span class="ar-only" dir="rtl">من هو عبّاس بن فرناس؟</span></a></li><li><a href="ar/golden/taqi-ad-din.html" data-for="golden:g-taqi-ad-din"><span class="en-only">Who was Taqi ad-Din?</span><span class="ar-only" dir="rtl">من هو تقيّ الدين محمد بن معروف؟</span></a></li><li><a href="ar/golden/sinan.html" data-for="golden:g-sinan"><span class="en-only">Who was Mimar Sinan?</span><span class="ar-only" dir="rtl">من هو معمار سنان؟</span></a></li><li><a href="ar/golden/idrisi.html" data-for="golden:g-idrisi"><span class="en-only">Who was al-Idrisi?</span><span class="ar-only" dir="rtl">من هو الإدريسي؟</span></a></li><li><a href="ar/golden/ibn-battuta.html" data-for="golden:g-ibn-battuta"><span class="en-only">Who was Ibn Battuta?</span><span class="ar-only" dir="rtl">من هو ابن بطّوطة؟</span></a></li><li><a href="ar/golden/piri-reis.html" data-for="golden:g-piri-reis"><span class="en-only">Who was Piri Reis?</span><span class="ar-only" dir="rtl">من هو بيري ريس؟</span></a></li><li><a href="ar/golden/ibn-khaldun.html" data-for="golden:g-ibn-khaldun"><span class="en-only">Who was Ibn Khaldun?</span><span class="ar-only" dir="rtl">من هو ابن خلدون؟</span></a></li><li><a href="ar/golden/farabi.html" data-for="golden:g-farabi"><span class="en-only">Who was al-Farabi (Alpharabius)?</span><span class="ar-only" dir="rtl">من هو الفارابي؟</span></a></li><li><a href="ar/golden/qarawiyyin.html" data-for="golden:g-qarawiyyin"><span class="en-only">Who was Fatima al-Fihri?</span><span class="ar-only" dir="rtl">من هي فاطمة الفهريّة؟</span></a></li><li><a href="ar/golden/bimaristan.html" data-for="golden:g-bimaristan"><span class="en-only">What was a bimaristan? The hospitals of the Muslims</span><span class="ar-only" dir="rtl">ما هو البيمارستان؟ مستشفيات المسلمين الأولى</span></a></li><li><a href="ar/golden/paper.html" data-for="golden:g-paper"><span class="en-only">How did paper reach the world?</span><span class="ar-only" dir="rtl">كيف وصل الورق إلى العالم؟ المسلمون وصناعة الورق</span></a></li><li><a href="ar/golden/nizamiyya.html" data-for="golden:g-nizamiyya"><span class="en-only">What were the Nizamiyya schools?</span><span class="ar-only" dir="rtl">ما هي المدارس النظاميّة؟</span></a></li></ul></details>
+    <p class="tp-note"><a href="ar/topics.html"><span class="en-only">All topics of the site →</span><span class="ar-only" dir="rtl">كلّ مواضيع الموقع ←</span></a></p>
+    <script>/* a card's link to its own page, out of the list above */window.iitwOwnPage=function(f,i){var a=document.querySelector('#topics [data-for="'+f+":"+i+'"]');return a?'<p class="own-page"><a href="'+a.getAttribute("href")+'"><span class="en-only">Open it on a page of its own, easy to send</span><span class="ar-only" dir="rtl">افتحها في صفحةٍ وحدها، يسهل إرسالها</span></a></p>':""}</script>
+  </div></section>
+  <!-- /topics -->
 
   <footer>
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>Live by the Quran</h4>
-          <p>A resource for learning the Quran, the Prophets, and the Companions of Prophet Muhammad ﷺ — built to inform, inspire, and guide.</p>
+          <h4>عِش بالقرآن</h4>
+          <p>موقع لتعلّم القرآن الكريم وسيرة الأنبياء وصحابة النبي ﷺ — للتعليم والإلهام والتوجيه.</p>
         </div>
         <div>
-          <h4>Explore</h4>
+          <h4>استكشف</h4>
           <ul>
-            <li><a href="ar/quran.html">Quran Library</a></li>
-            <li><a href="ar/prophets.html">Prophets in Islam</a></li>
-            <li><a href="ar/companions.html">Companions</a></li>
-            <li><a href="ar/hadith.html">Hadith</a></li>
-            <li><a href="ar/sunnah.html">Sunnah</a></li>
-            <li><a href="ar/stories.html">Stories of the Prophet صلى الله عليه وسلم</a></li>
-            <li><a href="ar/judgement.html">The Day of Judgement</a></li>
-            <li><a href="ar/golden.html">The Golden Age of Islam</a></li>
-            <li><a href="ar/guidance.html">Guidance</a></li>
-            <li><a href="ar/life.html">The Quran in Your Life</a></li>
-            <li><a href="ar/miracles.html">Scientific Miracles</a></li>
-            <li><a href="ar/courses.html">Courses</a></li>
-            <li><a href="ar/search.html">Search</a></li>
+            <li><a href="ar/quran.html">مكتبة القرآن</a></li>
+            <li><a href="ar/prophets.html">الأنبياء في الإسلام</a></li>
+            <li><a href="ar/companions.html">الصحابة</a></li>
+            <li><a href="ar/hadith.html">الحديث</a></li>
+            <li><a href="ar/sunnah.html">السنة</a></li>
+            <li><a href="ar/stories.html">قصص النبي ﷺ</a></li>
+            <li><a href="ar/judgement.html">يوم القيامة</a></li>
+            <li><a href="ar/golden.html">العصر الذهبي للإسلام</a></li>
+            <li><a href="ar/guidance.html">التوجيه</a></li>
+            <li><a href="ar/life.html">القرآن في حياتك</a></li>
+            <li><a href="ar/miracles.html">الإعجاز العلمي</a></li>
+            <li><a href="ar/topics.html">كلّ المواضيع</a></li>
+            <li><a href="ar/courses.html">الدورات</a></li>
+            <li><a href="ar/search.html">البحث</a></li>
           </ul>
         </div>
         <div>
-          <h4>Contact</h4>
+          <h4>تواصل معنا</h4>
           <ul>
-            <li><a href="#feedback">Send feedback</a></li>
-            <li>Islamic Wisdom for Every Heart</li>
+            <li><a href="#feedback">أرسل ملاحظاتك</a></li>
+            <li>حكمة الإسلام لكل قلب</li>
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">© 2026 Live by the Quran. All rights reserved.</div>
+      <div class="footer-bottom">© 2026 عِش بالقرآن. جميع الحقوق محفوظة.</div>
     </div>
   </footer>
 
@@ -288,18 +298,18 @@
        translations from it, and without it every "Surah Al-Baqarah (2:170)"
        on this page renders half in Arabic and half in English. Every other
        content page already loads it, so it is almost always cached. -->
-  <script src="js/data.js?v=202612301623"></script>
-  <script src="js/golden.js?v=202612301623"></script>
+  <script src="js/data.js?v=202612301831"></script>
+  <script src="js/golden.js?v=202612301831"></script>
   <!-- The closing discussion. Its own file because it is long, and because
        it is prose rather than the data the rest of the page is built from. -->
   <!-- Full lives of the figures, and the women comparison. -->
-  <script src="js/golden-lives.js?v=202612301623"></script>
+  <script src="js/golden-lives.js?v=202612301831"></script>
   <!-- Before you are dazzled: both sides, honestly. -->
-  <script src="js/golden-mirror.js?v=202612301623"></script>
-  <script src="js/golden-closing.js?v=202612301623"></script>
+  <script src="js/golden-mirror.js?v=202612301831"></script>
+  <script src="js/golden-closing.js?v=202612301831"></script>
   <!-- Will we rise again? Shared with judgement.html — one file, two pages,
        and it carries its own renderer so the two cannot drift. -->
-  <script src="js/rise.js?v=202612301623"></script>
+  <script src="js/rise.js?v=202612301831"></script>
   <script>
     // Blank lines in the written text become real paragraphs, the same way
     // the stories page does it.
@@ -529,6 +539,7 @@
           <span class="en-only">${f.strength}</span>
           <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">${f.strengthAr}</span>
         </div>
+        ${window.iitwOwnPage ? iitwOwnPage("golden", f.id) : ""}
       </article>`;
     }
 
@@ -1037,12 +1048,12 @@
     });
   </script>
 
-  <script src="js/wordlens.js?v=202612301623"></script>
+  <script src="js/wordlens.js?v=202612301831"></script>
 
-  <script src="js/resume.js?v=202612301623"></script>
-  <script src="js/main.js?v=202612301623"></script>
-  <script src="js/reading.js?v=202612301623"></script>
-  <script src="js/nav.js?v=202612301623"></script>
-  <script src="js/i18n.js?v=202612301623"></script>
+  <script src="js/resume.js?v=202612301831"></script>
+  <script src="js/main.js?v=202612301831"></script>
+  <script src="js/reading.js?v=202612301831"></script>
+  <script src="js/nav.js?v=202612301831"></script>
+  <script src="js/i18n.js?v=202612301831"></script>
 </body>
 </html>

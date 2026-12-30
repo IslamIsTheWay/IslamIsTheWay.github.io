@@ -38,7 +38,7 @@
     { en: "Read and learn", ar: "اقرأ وتعلّم",
       pages: ["miracles.html", "prophets.html", "stories.html", "sunnah.html", "companions.html", "courses.html"] },
     { en: "Check and find", ar: "تحقّق وابحث",
-      pages: ["guidance.html", "verify.html", "search.html", "index.html"] }
+      pages: ["guidance.html", "topics.html", "verify.html", "search.html", "index.html"] }
   ];
 
   /* Put the five in PRIMARY's order, just before `before`. */
@@ -402,7 +402,7 @@
   "use strict";
 
   var SEL = ".refs, .tad-ref, .lq-ref, .rv-ev-ref, .hadith-meta, .gold-ref, .tf-ref, " +
-            ".pl-ref, .mis-ref, .mis-say-ref, .ap-ref, .rg-qref, .life-sources li";
+            ".pl-ref, .mis-ref, .mis-say-ref, .ap-ref, .rg-qref, .life-sources li, .tp-src, .tp-refs li";
   var API = "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions";
   var STAMP = "";
   try {
@@ -442,7 +442,7 @@
     "Nasa['\u2019]?i", "Ibn\\s+Majah", "Ahmad",
     "البخاري", "مسلم", "أبو\\s+داود", "أبي\\s+داود", "الترمذي", "النسائي", "ابن\\s+ماجه", "أحمد"
   ].join("|") + ")", "g");
-  var NUMS = "(\\d{1,5}(?:\\s*(?:,|،|and|&|و)\\s*\\d{1,5})*)";
+  var NUMS = "(\\d{1,5}(?:\\s*(?:[,،]\\s*(?:and|و)?|and|&|و)\\s*\\d{1,5})*)";      /* «٥٦٧٨، و٥٦٨٤» */
   var FULL_NUM = new RegExp("^\\s*[,،]?\\s*(?:(?:Book|Kitab|كتاب)[^,،\\d]*[,،]\\s*)?" +
                             "(?:(?:Hadith|hadith|No\\.?|no\\.|#|حديث|رقم)\\s*)?\\(?\\s*" + NUMS);
   var BARE_NUM = new RegExp("^\\s*[,،]?\\s*\\(?\\s*" + NUMS);
@@ -461,8 +461,35 @@
     return String(t || "")
       .replace(/[\u0660-\u0669]/g, function (d) { return String(d.charCodeAt(0) - 0x660); })
       .replace(/[\u06F0-\u06F9]/g, function (d) { return String(d.charCodeAt(0) - 0x6F0); })
-      .replace(/[\u200e\u200f\u061c]/g, "")
+      .replace(/[\u200e\u200f\u061c\u064B-\u0652\u0640]/g, "")      /* marks: «الترمذيّ» is «الترمذي» */
       .replace(/(\d)\s*[\u2013\u2012]\s*(\d)/g, "$1-$2");
+  }
+
+  /* «سورة القلم، الآية ٤», «سورة الصافّات ١٠٢–١٠٦», «مع الآيات ٥ و٧ و٩» (of the
+     surah the line begins with), «الآية ٣٢ من سورة الأنبياء»: how an Arabic page
+     says it. Until 30 December 2026 the English half ("68:4") stood in the same
+     line and was the one that was read; now a page holds one language. The
+     names are the site's own (js/surah-names.js, or data.js). */
+  var BY_NAME = new RegExp("(?:سورة\\s+([^\\d،,:؛()\\n]{1,24}?)\\s*[،,]?\\s*(?:الآي(?:ة|تان|تين|ات)\\s+)?|الآي(?:ة|تان|تين|ات)\\s+)" +
+    "(\\d{1,3}(?:\\s*(?:-|إلى|و)\\s*\\d{1,3})*)(?![\\d:])(?!\\s*آي)" +
+    "(?:\\s+من\\s+سورة\\s+([^\\d،,:؛()\\s]+(?:\\s+[^\\d،,:؛()\\s]+)?))?", "g");
+  var surahNo = null;
+  function foldName(w) {
+    return w.replace(/[\u064B-\u0652\u0670\u0640]/g, "").replace(/[أإآٱ]/g, "ا").replace(/ى/g, "ي").replace(/\s+/g, " ").trim();
+  }
+  function surahOf(name) {
+    if (!surahNo) {
+      var L = window.IITW_SURAH_LIST ||
+              (typeof SURAHS !== "undefined" ? SURAHS.map(function (s) { return [s.name, s.arabic]; }) : null);
+      if (!L) return 0;
+      surahNo = {};
+      L.forEach(function (x, i) { surahNo[foldName(x[1])] = i + 1; });
+    }
+    return surahNo[foldName(name)] || 0;
+  }
+  function namesMissing(t) {
+    BY_NAME.lastIndex = 0;
+    return !surahNo && !window.IITW_SURAH_LIST && typeof SURAHS === "undefined" && BY_NAME.test(norm(t));
   }
 
   /* Every reference in a line, in the order it names them, each once —
@@ -470,13 +497,28 @@
   function parse(text) {
     var t = norm(text), out = [], seen = {}, m;
     var q = /(^|[^\d:.\/])(\d{1,3}):(\d{1,3})(?:\s*-\s*(\d{1,3}))?(?![\d:])/g;
-    while ((m = q.exec(t))) {
-      var s = +m[2], a = +m[3], b = m[4] ? +m[4] : a;
-      if (s < 1 || s > 114 || a < 1 || b < a || b > VC[s - 1]) continue;
+    function verse(s, a, b, at) {
+      if (s < 1 || s > 114 || a < 1 || b < a || b > VC[s - 1]) return;
       var kq = "q:" + s + ":" + a + "-" + b;
-      if (seen[kq]) continue;
+      if (seen[kq]) return;
       seen[kq] = 1;
-      out.push({ k: "q", s: s, a: a, b: b, key: kq, at: m.index });
+      out.push({ k: "q", s: s, a: a, b: b, key: kq, at: at });
+    }
+    while ((m = q.exec(t))) verse(+m[2], +m[3], m[4] ? +m[4] : +m[3], m.index);
+    var first = 0;                      /* the surah the line is about */
+    BY_NAME.lastIndex = 0;
+    while ((m = BY_NAME.exec(t))) {
+      var su = m[1] ? surahOf(m[1]) : m[3] ? surahOf(m[3]) : first;
+      if (m[3] && !su) {                /* «آل عمران» is two words, «لقمان والآية» is one */
+        var one = m[3].split(/\s/)[0];
+        su = surahOf(one);
+        BY_NAME.lastIndex -= m[3].length - one.length;
+      }
+      if (!first) first = su;
+      var parts = m[2].split(/\s*و\s*/).map(function (x) { return x.split(/\s*(?:-|إلى)\s*/).map(Number); });
+      if (parts.length === 2 && parts[0].length === 1 && parts[1].length === 1 && parts[1][0] === parts[0][0] + 1)
+        parts = [[parts[0][0], parts[1][0]]];                         /* «الآيتان ٥ و٦» */
+      parts.forEach(function (x) { verse(su, x[0], x[x.length - 1], m.index); });
     }
     var hits = [];
     BOOK_RE.lastIndex = 0;
@@ -513,6 +555,7 @@
     for (var i = 0; i < list.length; i++) {
       var el = list[i];
       if (el.hasAttribute("data-rp")) continue;
+      if (namesMissing(el.textContent)) { needNames().then(queue, function () {}); continue; }
       var ok = !el.querySelector(SEL) && usable(el) && parse(el.textContent).length > 0;
       el.setAttribute("data-rp", ok ? "1" : "0");
       if (ok) {
@@ -927,7 +970,7 @@
     }
   }
   function siteUrl(path) {
-    var base = location.origin + location.pathname.replace(/\/(life|miracles|verse|surah)\/[^\/]*$/, "/").replace(/[^\/]*$/, "");
+    var base = location.origin + location.pathname.replace(/\/(life|miracles|verse|surah|answers|prophets|companions|stories|hadith|golden|judgement|angels|sunnah|adhkar)\/[^\/]*$/, "/").replace(/[^\/]*$/, "");
     return base + path;
   }
 

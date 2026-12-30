@@ -33,7 +33,7 @@
         en: "The Prophet ﷺ said: “Any person whom Allah puts in charge of others, and who dies on the day he dies while deceiving them, Allah will forbid Paradise to him.”",
         ar: "قال النبي ﷺ: «ما من عبدٍ يسترعيه الله رعيّة، يموت يوم يموت وهو غاشٌّ لرعيّته، إلا حرّم الله عليه الجنّة».",
         src: "Sahih al-Bukhari 7151 and Sahih Muslim 142 — from Ma'qil ibn Yasar",
-        srcAr: "صحيح البخاري ٧١٥٠ وصحيح مسلم ١٤٢ — عن معقل بن يسار رضي الله عنه",
+        srcAr: "صحيح البخاري ٧١٥١ وصحيح مسلم ١٤٢ — عن معقل بن يسار رضي الله عنه",
         s: "hadith" }] },
     { v: "4:59",
       when: "When your manager tells you to do something wrong.",

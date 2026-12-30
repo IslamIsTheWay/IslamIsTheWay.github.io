@@ -142,9 +142,12 @@ def main():
         page = ctx.new_page()
         for pagename, box, results, submit, good, typo, expect, lang in CASES:
             try:
-                page.goto(BASE + pagename, wait_until="domcontentloaded")
+                # the language is chosen BEFORE the page opens: a page with the
+                # other language stored moves to its twin, and a reload in the
+                # middle of that move is something no reader does
+                page.goto(BASE + "robots.txt", wait_until="domcontentloaded")
                 page.evaluate("l => localStorage.setItem('iitw-lang', l)", lang)
-                page.reload(wait_until="domcontentloaded")
+                page.goto(BASE + pagename, wait_until="load")
                 page.wait_for_timeout(700)
                 ask(page, box, submit, good)
                 ok_good = fold(expect) in page.evaluate(READ, results)

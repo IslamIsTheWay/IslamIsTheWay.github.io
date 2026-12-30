@@ -1001,7 +1001,7 @@ const MISUNDERSTOOD = {
           plain: "In plain words: calling someone a hypocrite is a ruling on what is inside them, and nobody can see that. Usamah killed a man in battle who said the shahadah with a spear over him, certain he was lying — and the Prophet ﷺ said: \"did you open his heart?\" If that was refused there, it is refused about a Muslim who prays and then slips. Say \"this act is wrong.\" Never say \"this person is a hypocrite.\"",
           plainAr: "بعبارة أخرى: تسميةُ الرجل منافقًا حكمٌ على ما في جوفه، ولا يراه أحد. قتل أسامةُ في معركةٍ رجلًا قال الشهادة والرمحُ عليه، موقنًا أنه كاذب — فقال النبيُّ ﷺ: «أفلا شققتَ عن قلبه؟». فإذا مُنع ذلك هناك فهو في مسلمٍ يصلّي ثم يزلّ أمنع. قل: هذا الفعل خطأ. ولا تقل: هذا الرجل منافق.",
           ref: "Sahih Muslim, Book of Faith — Usamah ibn Zayd; also Sahih al-Bukhari, Book of the Military Expeditions, Hadith 4269",
-          refAr: "صحيح مسلم، كتاب الإيمان — عن أسامة بن زيد؛ ورواه البخاري في كتاب المغازي، حديث ٤٢٦٩",
+          refAr: "صحيح مسلم، كتاب الإيمان — عن أسامة بن زيد؛ وصحيح البخاري، كتاب المغازي، حديث ٤٢٦٩",
           strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
           strengthAr: "صحيح — متفق عليه (البخاري ومسلم)"
         },

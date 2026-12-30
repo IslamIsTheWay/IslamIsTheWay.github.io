@@ -34,7 +34,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612301623" />
+  <link rel="stylesheet" href="css/style.css?v=202612301831" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <!-- Installable as an app (PWA). The service worker is network-first and
        cannot cause a stale page — see the note at the top of sw.js. -->
@@ -62,43 +62,44 @@
     <div class="nav-wrap">
       <a href="ar/index.html" class="brand">
         <img class="logo-mosque" src="img/logo-emblem.png" alt="Live by the Quran" width="46" height="46" />
-        <span class="brand-name">Live by the Quran</span>
+        <span class="brand-name">عِش بالقرآن</span>
       </a>
-      <button class="nav-toggle" aria-label="Toggle navigation">
+      <button class="nav-toggle" aria-label="فتح القائمة وإغلاقها">
         <span></span><span></span><span></span>
       </button>
       <nav class="main-nav">
-        <a href="ar/index.html">Home</a>
-        <a href="ar/quran.html">Quran</a>
-        <a href="ar/prophets.html">Prophets</a>
-        <a href="ar/companions.html">Companions</a>
-        <a href="ar/hadith.html">Hadith</a>
-        <a href="ar/sunnah.html">Sunnah</a>
-        <a href="ar/stories.html">Stories</a>
-        <a href="ar/judgement.html">Judgement Day</a>
-        <a href="ar/golden.html">Golden Age</a>
-        <a href="ar/guidance.html">Guidance</a>
-        <a href="ar/life.html">Quran in Life</a>
-        <a href="ar/miracles.html">Scientific Miracles</a>
-        <a href="ar/verify.html">Verify</a>
-        <a href="ar/courses.html">Courses</a>
-        <a href="ar/search.html">Search</a>
-        <a href="login.html" class="nav-login">Login</a>
+        <a href="ar/index.html">الرئيسية</a>
+        <a href="ar/quran.html">القرآن</a>
+        <a href="ar/prophets.html">الأنبياء</a>
+        <a href="ar/companions.html">الصحابة</a>
+        <a href="ar/hadith.html">الحديث</a>
+        <a href="ar/sunnah.html">السنة</a>
+        <a href="ar/stories.html">القصص</a>
+        <a href="ar/judgement.html">يوم القيامة</a>
+        <a href="ar/golden.html">العصر الذهبي</a>
+        <a href="ar/guidance.html">التوجيه</a>
+        <a href="ar/life.html">القرآن في حياتك</a>
+        <a href="ar/miracles.html">الإعجاز العلمي</a>
+        <a href="ar/topics.html">كلّ المواضيع</a>
+        <a href="ar/verify.html">تحقَّق</a>
+        <a href="ar/courses.html">الدورات</a>
+        <a href="ar/search.html">البحث</a>
+        <a href="login.html" class="nav-login">تسجيل الدخول</a>
       </nav>
     </div>
   </header>
 
   <section class="hero">
     <div class="container">
-      <h1>Unlock the Wisdom of the Quran</h1>
+      <h1>اكتشف حكمة القرآن الكريم</h1>
       <!-- ===== ASK OR SEARCH (preview) =====
            One box for everything: a question about your life goes to the
            Guidance page, a name or a subject to the site search. Both pages
            hand over to each other when they have nothing. -->
       <form class="ask-box" id="askBox" role="search" action="ar/search.html" method="get" autocomplete="off">
-        <input id="askInput" name="q" type="search" dir="auto" enterkeyhint="search" aria-label="Ask or search"
-          placeholder="Ask or search: patience, Yusuf, I feel anxious…" />
-        <button type="submit" class="ask-go"><span aria-hidden="true">🔎</span><span class="en-only">Search</span><span class="ar-only" dir="rtl">ابحث</span></button>
+        <input id="askInput" name="q" type="search" dir="auto" enterkeyhint="search" aria-label="اسأل أو ابحث"
+          placeholder="اسأل أو ابحث: الصبر، يوسف، أشعر بالقلق…" />
+        <button type="submit" class="ask-go"><span aria-hidden="true">🔎</span><span class="en-only">البحث</span><span class="ar-only" dir="rtl">ابحث</span></button>
       </form>
       <div class="ask-chips">
         <a class="ask-chip" href="ar/guidance.html?q=I%20feel%20anxious" data-to="guidance" data-q="I feel anxious" data-q-ar="أشعر بالقلق"><span class="en-only">I feel anxious</span><span class="ar-only" dir="rtl">أشعر بالقلق</span></a>
@@ -119,15 +120,15 @@
         <!-- Listen (js/listen.js): both verses, one after the other, in the
              reciter the reader chose in the Quran reader. No picker here — the
              top of the home page stays simple; the verse pages have one. -->
-        <div class="vp-listen hero-verse-listen" data-surah="59" data-ayah="19" data-to="20"><button type="button" class="vp-listen-btn"><span aria-hidden="true">▶</span> <span class="en-only">Listen</span><span class="ar-only" dir="rtl">استمع</span></button><p class="vp-listen-msg" role="status" hidden></p></div>
+        <div class="vp-listen hero-verse-listen" data-surah="59" data-ayah="19" data-to="20"><button type="button" class="vp-listen-btn"><span aria-hidden="true">▶</span> <span class="en-only">استمع</span><span class="ar-only" dir="rtl">استمع</span></button><p class="vp-listen-msg" role="status" hidden></p></div>
         <p class="hero-verse-en en-only">“And be not like those who forgot Allah, so He made them forget themselves. Those are the defiantly disobedient. Not equal are the companions of the Fire and the companions of Paradise. The companions of Paradise — they are the attainers [of success].”</p>
         <p class="hero-verse-plain"><span class="en-only">Whoever forgets Allah ends up forgetting himself — his time, his purpose, and what he was made for. And the two roads do not end in the same place: the people of Paradise are the ones who truly win.</span><span class="ar-only" dir="rtl">من نسيَ الله انتهى به الأمرُ إلى أن ينسى نفسه: وقتَه، وغايتَه، وما خُلق من أجله. والطريقان لا ينتهيان إلى مكانٍ واحد: أصحابُ الجنّة هم الفائزون حقًّا.</span></p>
         <a class="hero-verse-more" href="ar/verse/59-19.html"><span class="en-only">Read the explanation →</span><span class="ar-only" dir="rtl">اقرأ الشرح ←</span></a>
         <button type="button" class="share-verse hero-verse-share" data-surah="59" data-ayah="19" data-verse-from=".hero-verse-ar .q-hafs" data-ref="Al-Hashr 59:19–20" data-ref-ar="سورة الحشر، الآيتان ١٩ و٢٠" data-plain="Whoever forgets Allah ends up forgetting himself — his time, his purpose, and what he was made for. And the two roads do not end in the same place: the people of Paradise are the ones who truly win." data-plain-ar="من نسيَ الله انتهى به الأمرُ إلى أن ينسى نفسه: وقتَه، وغايتَه، وما خُلق من أجله. والطريقان لا ينتهيان إلى مكانٍ واحد: أصحابُ الجنّة هم الفائزون حقًّا."><span class="en-only">Share as a picture</span><span class="ar-only" dir="rtl">شارك صورة</span></button>
       </figure>
       <div class="cta-row">
-        <a href="ar/quran.html" class="btn btn-primary">Open the Quran Library</a>
-        <a href="ar/guidance.html" class="btn btn-outline">Ask About Your Situation</a>
+        <a href="ar/quran.html" class="btn btn-primary">افتح مكتبة القرآن</a>
+        <a href="ar/guidance.html" class="btn btn-outline">اسأل عن حالتك</a>
       </div>
     </div>
   </section>
@@ -154,7 +155,7 @@
        subject card, where check-counts.sh keeps them true. -->
   <section id="live-quran" class="live-quran">
     <div class="container">
-      <h2 class="section-title"><span class="en-only">Live by the Quran</span><span class="ar-only" dir="rtl">عِش بالقرآن</span></h2>
+      <h2 class="section-title"><span class="en-only">عِش بالقرآن</span><span class="ar-only" dir="rtl">عِش بالقرآن</span></h2>
       <p class="section-sub"><span class="en-only">The Quran was sent to be lived, not only recited. Choose the part of your life you are in today: every verse comes with what it says, how to live it, and examples from an ordinary day.</span><span class="ar-only" dir="rtl">نزل القرآن ليُعاش، لا ليُتلى فقط. اختر باب حياتك الذي تعيشه اليوم، ومع كلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ.</span></p>
       <div class="divider"></div>
       <div class="live-grid live-chips">
@@ -229,7 +230,7 @@
           <summary>
             <span class="door-icon" aria-hidden="true">📖</span>
             <span class="door-text">
-              <span class="door-title"><span class="en-only">The Quran</span><span class="ar-only" dir="rtl">القرآن الكريم</span></span>
+              <span class="door-title"><span class="en-only">القرآن</span><span class="ar-only" dir="rtl">القرآن الكريم</span></span>
               <span class="door-desc"><span class="en-only">Read and listen, and see why each verse is worded as it is.</span><span class="ar-only" dir="rtl">اقرأ واستمع، واعرف لماذا جاءت كلّ آيةٍ بألفاظها.</span></span>
             </span>
             <span class="door-chev" aria-hidden="true">⌄</span>
@@ -255,6 +256,7 @@
           <ul class="door-links">
             <li><a href="ar/guidance.html"><span class="en-only">Ask about your situation</span><span class="ar-only" dir="rtl">اسأل عن حالك</span></a></li>
             <li><a href="ar/guidance.html#rulings"><span class="en-only">Is this allowed or not?</span><span class="ar-only" dir="rtl">هل هذا جائزٌ أم لا؟</span></a></li>
+            <li><a href="ar/topics.html#t-answers"><span class="en-only">Questions people ask, each with a short answer first</span><span class="ar-only" dir="rtl">أسئلةٌ يسألها الناس، ولكلٍّ منها إجابةٌ مختصرةٌ أوّلًا</span></a></li>
             <li><a href="ar/guidance.html#zakat"><span class="en-only">How much zakat do I actually owe?</span><span class="ar-only" dir="rtl">كم يلزمني من الزكاة حقًّا؟</span></a></li>
             <li><a href="ar/guidance.html#pm-qadar"><span class="en-only">If everything is written, why should I even try?</span><span class="ar-only" dir="rtl">إذا كان كلُّ شيءٍ مكتوبًا فلماذا أسعى؟</span></a></li>
             <li><a href="ar/verify.html"><span class="en-only">I was sent something and I don't know if it's true</span><span class="ar-only" dir="rtl">وصلتني رسالةٌ ولا أدري أصحيحةٌ هي</span></a></li>
@@ -301,7 +303,7 @@
             <span class="door-chev" aria-hidden="true">⌄</span>
           </summary>
           <ul class="door-links">
-            <li><a href="ar/stories.html"><span class="en-only">Stories of the Prophet ﷺ</span><span class="ar-only" dir="rtl">قصص النبيّ ﷺ</span></a></li>
+            <li><a href="ar/stories.html"><span class="en-only">قصص النبي ﷺ</span><span class="ar-only" dir="rtl">قصص النبيّ ﷺ</span></a></li>
             <li><a href="ar/prophets.html"><span class="en-only">The prophets, from Adam to Muhammad ﷺ</span><span class="ar-only" dir="rtl">الأنبياء، من آدم إلى محمد ﷺ</span></a></li>
             <li><a href="ar/companions.html"><span class="en-only">The companions</span><span class="ar-only" dir="rtl">الصحابة</span></a></li>
           </ul>
@@ -332,7 +334,7 @@
             <span class="door-chev" aria-hidden="true">⌄</span>
           </summary>
           <ul class="door-links">
-            <li><a href="ar/golden.html"><span class="en-only">The Golden Age of Islam</span><span class="ar-only" dir="rtl">العصر الذهبيّ للإسلام</span></a></li>
+            <li><a href="ar/golden.html"><span class="en-only">العصر الذهبي للإسلام</span><span class="ar-only" dir="rtl">العصر الذهبيّ للإسلام</span></a></li>
             <li><a href="ar/guidance.html#revival"><span class="en-only">Why did we fall — and how do we come back?</span><span class="ar-only" dir="rtl">لماذا سقطنا — وكيف نعود؟</span></a></li>
             <li><a href="ar/golden.html#rise"><span class="en-only">Will we rise again? What was really promised</span><span class="ar-only" dir="rtl">هل نعود؟ ماذا وُعدنا حقًّا</span></a></li>
             <li><a href="ar/guidance.html#mis-waiting"><span class="en-only">Why shouldn't we just wait for the Mahdi?</span><span class="ar-only" dir="rtl">لماذا لا ننتظر المهديّ ليُصلح كلَّ شيء؟</span></a></li>
@@ -443,7 +445,7 @@
     <div class="container">
       <div class="tf-head">
         <span class="tf-badge">🧠 <span class="en-only">Tadabbur</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">تدبّر</span></span>
-        <h2 class="section-title">Not just what the verse says — why it says it that way</h2>
+        <h2 class="section-title">لا ما تقوله الآية فحسب — بل لماذا قالته هكذا</h2>
         <p class="section-sub">
           <span class="en-only">Open any surah and press <strong>🧠 Explain this verse</strong> under a verse: what it asks of you, with an example from daily life, and the verses that explain it. For more than a thousand verses you are also told why the verse sits where it does, why <em>this</em> word and not its near-synonym, where else the Quran uses it, and the verse in another surah that finishes the thought this one leaves open. Many verses now also carry <strong>why they are in that tense</strong> — why the past is used for a thing that has not happened, why the imperfect where something repeats, and what would change if it said the other.</span>
           <span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;font-size:1.05rem;">افتح أيّ سورة، واضغط <strong>🧠 شرح الآية</strong> تحت الآية: معاني كلماتها، وماذا تطلب منك مع مثالٍ من الحياة، والآيات التي تشرحها. وفي أكثر من ألف آيةٍ تجد أيضًا: لماذا جاءت الآية في موضعها، ولماذا هذه الكلمة دون قريبتها، وأين استعملها القرآن في غيرها، والآية التي تُتِمّ المعنى في سورة أخرى. وفي كثيرٍ من الآيات الآن <strong>لِمَ جاء الفعل بهذه الصيغة</strong> — لِمَ الماضي فيما لم يقع، ولِمَ المضارع حيث يتكرّر، وماذا يتغيّر لو قيل بالوجه الآخر.</span>
@@ -481,8 +483,8 @@
       </details>
 
       <div class="tf-cta">
-        <a href="ar/quran.html" class="btn btn-primary">Open the Quran and try it</a>
-        <a href="ar/quran.html" class="btn btn-outline btn-small">Browse all 114 surahs</a>
+        <a href="ar/quran.html" class="btn btn-primary">افتح المصحف وجرّبه</a>
+        <a href="ar/quran.html" class="btn btn-outline btn-small">تصفّح السور المئة والأربع عشرة</a>
       </div>
     </div>
   </section>
@@ -490,7 +492,7 @@
   <section class="photo-band pb-night">
     <div class="band-inner reveal">
       <div class="band-arabic"><span class="q-hafs">وَمَن يَتَّقِ ٱللَّهَ يَجۡعَل لَّهُۥ مَخۡرَجٗا</span></div>
-      <h2 class="en-only">Knowledge That Brings Peace to the Heart</h2>
+      <h2 class="en-only">علمٌ تطمئن به القلوب</h2>
       <h2 class="ar-only" dir="rtl">علمٌ تطمئنّ به القلوب</h2>
       <p class="en-only">Every verse, every hadith, and every story on this site comes with its full reference — so you can read, verify, and reflect with confidence.</p>
       <p class="ar-only" style="direction:rtl;font-family:'Amiri',serif;font-size:1.12rem;margin-top:10px;">كل آية وحديث وقصة في هذا الموقع مع مرجعها الكامل — لتقرأ وتتحقق وتتدبر بثقة واطمئنان.</p>
@@ -499,8 +501,8 @@
 
   <section class="pattern-bg">
     <div class="container">
-      <h2 class="section-title">Recently Added</h2>
-      <p class="section-sub">The newest additions to the site — each one written from the source, with its reference and its grading.</p>
+      <h2 class="section-title">أحدث الإضافات</h2>
+      <p class="section-sub">أحدث ما أُضيف إلى الموقع — كلُّ مادةٍ مكتوبة من أصلها، ومعها مرجعها ودرجتها.</p>
       <div class="divider"></div>
       <br>
       <div class="grid h-scroll" id="recentGrid"></div>
@@ -511,13 +513,13 @@
 
   <section class="pattern-bg">
     <div class="container">
-      <h2 class="section-title">Words of the Prophet ﷺ</h2>
-      <p class="section-sub">A glimpse from our Hadith collection, primarily from Sahih al-Bukhari — the most authentic collection of the Prophet's sayings.</p>
+      <h2 class="section-title">من أقوال النبي ﷺ</h2>
+      <p class="section-sub">لمحة من مجموعة الأحاديث، أكثرها من صحيح البخاري — أصحّ كتب الحديث في أقوال النبي ﷺ.</p>
       <div class="divider"></div>
       <br>
       <div class="hadith-grid" id="hadithPreview"></div>
       <div style="text-align:center; margin-top: 36px;">
-        <a href="ar/hadith.html" class="btn btn-primary">View All Hadith</a>
+        <a href="ar/hadith.html" class="btn btn-primary">اطّلع على جميع الأحاديث</a>
       </div>
     </div>
   </section>
@@ -525,7 +527,7 @@
   <section class="photo-band pb-beach">
     <div class="band-inner reveal">
       <div class="band-arabic"><span class="q-hafs">إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرٗا</span></div>
-      <h2 class="en-only">Indeed, With Hardship Comes Ease</h2>
+      <h2 class="en-only">إنّ مع العسر يسرًا</h2>
       <h2 class="ar-only" dir="rtl">فرجٌ بعد ضيق</h2>
       <p class="en-only">Wherever you are in the world, and whatever you are going through, there is guidance here for you — in both Arabic and English.</p>
       <p class="ar-only" style="direction:rtl;font-family:'Amiri',serif;font-size:1.12rem;margin-top:10px;">أينما كنت في العالم، ومهما كان ما تمر به، ستجد هنا ما يهديك — بالعربية والإنجليزية.</p>
@@ -534,24 +536,24 @@
 
   <section>
     <div class="container">
-      <h2 class="section-title">Common Questions</h2>
+      <h2 class="section-title">أسئلة شائعة</h2>
       <div class="divider"></div>
       <br>
       <div class="faq-list">
-        <details class="faq-item"><summary>What can I find in the Quran Library?</summary><p>All 114 surahs with their Arabic names, meanings, number of verses, and whether they were revealed in Makkah or Madinah. Open any surah to read it in Arabic with an English translation, choose from 16 reciters, and follow along by Mushaf page.</p></details>
-        <details class="faq-item"><summary>How do I know a hadith here is authentic?</summary><p>Every hadith on this site carries its grading and names the scholar behind it — "Sahih — Narrated by al-Bukhari", "Sahih — Agreed upon". Anything outside Sahih al-Bukhari and Sahih Muslim is labelled as such, and material taken from the historical sira is marked as history rather than hadith. Where something well known is not authentic, the site says so on the entry itself.</p></details>
-        <details class="faq-item"><summary>What is on the Stories page?</summary><p>57 moments from the life of the Prophet ﷺ. Each was located in the text of Sahih al-Bukhari or Sahih Muslim before it was written here, and each carries the Arabic he spoke, the reference, the grading, and what the situation teaches — in both languages.</p></details>
-        <details class="faq-item"><summary>What does the Day of Judgement page cover?</summary><p>14 stages in three parts, in the order they happen — your death and the grave, how the world ends, and the Day from the Trumpet to the gates — built on the Quran and hadith from the two Sahihs. Where a widely repeated detail sits outside them — the names of the angels of the grave, for instance — the page states that plainly instead of presenting it as settled.</p></details>
-        <details class="faq-item"><summary>How do I find something for my own situation?</summary><p>On the Guidance page, describe what you are going through by typing or speaking, in Arabic or English. The site searches the Quranic themes, the Sunnah, the worship steps, the full Bukhari and Muslim collections, and the lives of the Prophets and Companions, and shows what relates to it with full references. It is not a fatwa — read each verse in its full surah and consult a qualified scholar.</p></details>
-        <details class="faq-item"><summary>Is the content free to access?</summary><p>Yes. All content on Live by the Quran is free, intended for learning, reflection, and sharing knowledge of Islam with others.</p></details>
+        <details class="faq-item"><summary>ماذا أجد في مكتبة القرآن؟</summary><p>جميع السور الـ114 بأسمائها العربية ومعانيها وعدد آياتها، وهل نزلت بمكة أم بالمدينة. افتح أي سورة لتقرأها بالعربية مع الترجمة الإنجليزية، واختر من ستة عشر قارئًا، وتابع القراءة بصفحات المصحف.</p></details>
+        <details class="faq-item"><summary>كيف أعرف أن الحديث هنا صحيح؟</summary><p>كل حديث في الموقع مذكورةٌ درجته ومعها اسم من صحّحه — «صحيح — رواه البخاري»، «صحيح — متفق عليه». وما كان خارج الصحيحين نُصّ على ذلك، وما كان من كتب السيرة بُيّن أنه تاريخ لا حديث. وإذا كان الأمر مشهورًا وهو غير ثابت، صرّح الموقع بذلك في موضعه.</p></details>
+        <details class="faq-item"><summary>ماذا في صفحة القصص؟</summary><p>سبعةٌ وخمسون موقفًا من حياة النبي ﷺ. كلُّ موقف وُجد في نص صحيح البخاري أو صحيح مسلم قبل كتابته هنا، ومعه لفظه العربي ومرجعه ودرجته وما يُستفاد منه — باللغتين.</p></details>
+        <details class="faq-item"><summary>ماذا تتناول صفحة يوم القيامة؟</summary><p>أربع عشرة مرحلةً في ثلاثة أجزاء بترتيب وقوعها — موتُك وقبرُك، ثمّ كيف تنتهي الدنيا، ثمّ اليوم من النفخ في الصور إلى الأبواب — مبنيّةٌ على القرآن وأحاديث الصحيحين. وما اشتُهر من التفاصيل وهو خارجهما — كأسماء ملَكَي القبر مثلاً — تُصرّح الصفحة بذلك ولا تُقدّمه على أنه مقطوعٌ به.</p></details>
+        <details class="faq-item"><summary>كيف أجد ما يناسب حالي؟</summary><p>في صفحة التوجيه، اكتب ما تمرّ به أو قله بصوتك، بالعربية أو الإنجليزية. يبحث الموقع في المعاني القرآنية والسنن وخطوات العبادة وصحيحَي البخاري ومسلم كاملين وسِيَر الأنبياء والصحابة، ويعرض لك ما يتعلق بحالك مع مراجعه كاملة. وهذا ليس فتوى — اقرأ كل آية في سورتها كاملة وارجع إلى أهل العلم.</p></details>
+        <details class="faq-item"><summary>هل المحتوى مجاني؟</summary><p>نعم. كلُّ ما في «عِش بالقرآن» مجاني، غايته التعلّم والتدبّر ونشر العلم بالإسلام.</p></details>
       </div>
     </div>
   </section>
 
   <section>
     <div class="container">
-      <h2 class="section-title">Houses of Allah Around the World</h2>
-      <p class="section-sub">بيوت الله في أنحاء العالم — from Makkah and Madinah to Istanbul, Casablanca and Abu Dhabi.</p>
+      <h2 class="section-title">بيوت الله في أنحاء العالم</h2>
+      <p class="section-sub">بيوت الله في أنحاء العالم — من مكة والمدينة إلى إسطنبول والدار البيضاء وأبوظبي.</p>
       <div class="divider"></div>
       <br>
       <div class="mosque-gallery">
@@ -569,26 +571,26 @@
 
   <section class="pattern-bg">
     <div class="container" style="text-align:center;">
-      <h2 class="section-title">Community Reflections</h2>
+      <h2 class="section-title">مشاركات المجتمع</h2>
       <div class="divider"></div>
-      <p class="section-sub" style="margin-top:18px;">We invite you to share your personal stories, questions, and reflections on faith. Your voice adds to the strength of our community, fostering deeper connection and mutual support.</p>
+      <p class="section-sub" style="margin-top:18px;">ندعوك لمشاركة قصصك وأسئلتك وخواطرك في الإيمان. صوتك يزيد مجتمعنا قوة، ويعمّق الصلة والتعاون بيننا.</p>
       <!-- This button used to point at search.html, which is the PERSON search:
            a reader invited to share a reflection landed on a box that looks up
            Companions by name. The form the paragraph is describing is the
            feedback section main.js injects above the footer of every page. -->
-      <a href="#feedback" class="btn btn-primary">Share a Reflection</a>
+      <a href="#feedback" class="btn btn-primary">شارك خاطرة</a>
     </div>
   </section>
 
   <section class="contact-band">
     <div class="band-inner reveal">
       <div class="band-arabic"><span class="q-hafs">وَتَعَاوَنُواْ عَلَى ٱلۡبِرِّ وَٱلتَّقۡوَىٰۖ</span></div>
-      <h2>Get in Touch</h2>
-      <p class="en-only">Questions about a course, a correction to something you read, or an idea to make this site better — we would be glad to hear from you.</p>
+      <h2>تواصل معنا</h2>
+      <p class="en-only">سؤال عن دورة، أو تصويب لما قرأت، أو فكرة لتحسين الموقع — يسعدنا تواصلك معنا.</p>
       <p class="ar-only" dir="rtl" style="font-family:'Amiri',serif;font-size:1.1rem;">سؤال عن دورة، أو تصويب لما قرأت، أو فكرة لتحسين الموقع — يسعدنا تواصلك معنا.</p>
       <div class="contact-lines">
-        <span>🎓 <a href="ar/courses.html" style="text-decoration:underline;">Browse the courses</a></span>
-        <span>💬 <a href="#feedback" style="text-decoration:underline;">Send feedback</a></span>
+        <span>🎓 <a href="ar/courses.html" style="text-decoration:underline;">تصفّح الدورات</a></span>
+        <span>💬 <a href="#feedback" style="text-decoration:underline;">أرسل ملاحظاتك</a></span>
       </div>
     </div>
   </section>
@@ -598,7 +600,7 @@
        admin publishes at least one, so the page never shows an empty shell. -->
   <section id="recitationsSection" class="recitations-section" style="display:none;">
     <div class="container">
-      <h2 class="section-title">Recitations Worth Hearing</h2>
+      <h2 class="section-title">تلاوات تستحق السماع</h2>
       <div class="divider"></div>
       <p class="section-sub" style="margin-top:18px;">
         <span class="en-only">A few recitations chosen for the beauty of the reading and the weight of the verses. Listen with an unhurried heart, then read the passage in its full surah.</span>
@@ -612,48 +614,49 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>Live by the Quran</h4>
-          <p>A resource for learning the Quran, the Prophets, and the Companions of Prophet Muhammad ﷺ — built to inform, inspire, and guide.</p>
+          <h4>عِش بالقرآن</h4>
+          <p>موقع لتعلّم القرآن الكريم وسيرة الأنبياء وصحابة النبي ﷺ — للتعليم والإلهام والتوجيه.</p>
         </div>
         <div>
-          <h4>Explore</h4>
+          <h4>استكشف</h4>
           <ul>
-            <li><a href="ar/quran.html">Quran Library</a></li>
-            <li><a href="ar/prophets.html">Prophets in Islam</a></li>
-            <li><a href="ar/companions.html">Companions</a></li>
-            <li><a href="ar/hadith.html">Hadith</a></li>
-            <li><a href="ar/sunnah.html">Sunnah</a></li>
-            <li><a href="ar/stories.html">Stories of the Prophet صلى الله عليه وسلم</a></li>
-            <li><a href="ar/judgement.html">The Day of Judgement</a></li>
-            <li><a href="ar/golden.html">The Golden Age of Islam</a></li>
-            <li><a href="ar/guidance.html">Guidance</a></li>
-            <li><a href="ar/life.html">The Quran in Your Life</a></li>
-            <li><a href="ar/miracles.html">Scientific Miracles</a></li>
-            <li><a href="ar/courses.html">Courses</a></li>
-            <li><a href="ar/search.html">Search</a></li>
+            <li><a href="ar/quran.html">مكتبة القرآن</a></li>
+            <li><a href="ar/prophets.html">الأنبياء في الإسلام</a></li>
+            <li><a href="ar/companions.html">الصحابة</a></li>
+            <li><a href="ar/hadith.html">الحديث</a></li>
+            <li><a href="ar/sunnah.html">السنة</a></li>
+            <li><a href="ar/stories.html">قصص النبي ﷺ</a></li>
+            <li><a href="ar/judgement.html">يوم القيامة</a></li>
+            <li><a href="ar/golden.html">العصر الذهبي للإسلام</a></li>
+            <li><a href="ar/guidance.html">التوجيه</a></li>
+            <li><a href="ar/life.html">القرآن في حياتك</a></li>
+            <li><a href="ar/miracles.html">الإعجاز العلمي</a></li>
+            <li><a href="ar/topics.html">كلّ المواضيع</a></li>
+            <li><a href="ar/courses.html">الدورات</a></li>
+            <li><a href="ar/search.html">البحث</a></li>
           </ul>
         </div>
         <div>
-          <h4>Contact</h4>
+          <h4>تواصل معنا</h4>
           <ul>
-            <li><a href="#feedback">Send feedback</a></li>
-            <li>Islamic Wisdom for Every Heart</li>
+            <li><a href="#feedback">أرسل ملاحظاتك</a></li>
+            <li>حكمة الإسلام لكل قلب</li>
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">© 2026 Live by the Quran. All rights reserved.</div>
+      <div class="footer-bottom">© 2026 عِش بالقرآن. جميع الحقوق محفوظة.</div>
     </div>
   </footer>
 
-  <script src="js/data.js?v=202612301623"></script>
+  <script src="js/data.js?v=202612301831"></script>
   <!-- The daily box needs the sunnah practices and the Quran
        commitment. wird.js is read only if a commitment exists; it is
        small and shares the storage with the Quran page. -->
-  <script src="js/sunnah.js?v=202612301623"></script>
-  <script src="js/wird.js?v=202612301623"></script>
+  <script src="js/sunnah.js?v=202612301831"></script>
+  <script src="js/wird.js?v=202612301831"></script>
   <!-- IITW_VERSE_PAGES: the daily "verse to reflect on" (js/daily.js). -->
-  <script src="js/surah-names.js?v=202612301623"></script>
-  <script src="js/daily.js?v=202612301623"></script>
+  <script src="js/surah-names.js?v=202612301831"></script>
+  <script src="js/daily.js?v=202612301831"></script>
   <script>
     /* ---------- The numbers strip ----------
        COUNTED, not typed. data.js is the only data file the home page loads
@@ -834,13 +837,13 @@
       hadithPreview.appendChild(card);
     });
   </script>
-  <script src="js/wordlens.js?v=202612301623"></script>
-  <script src="js/recent.js?v=202612301623"></script>
-  <script src="js/resume.js?v=202612301623"></script>
-  <script src="js/share.js?v=202612301623"></script>
-  <script src="js/main.js?v=202612301623"></script>
-  <script src="js/reciters.js?v=202612301623"></script>
-  <script src="js/listen.js?v=202612301623"></script>
+  <script src="js/wordlens.js?v=202612301831"></script>
+  <script src="js/recent.js?v=202612301831"></script>
+  <script src="js/resume.js?v=202612301831"></script>
+  <script src="js/share.js?v=202612301831"></script>
+  <script src="js/main.js?v=202612301831"></script>
+  <script src="js/reciters.js?v=202612301831"></script>
+  <script src="js/listen.js?v=202612301831"></script>
   <script>
     /* ---------- Recommended recitations ----------
        Reads what the admin published in data/site-config.json. Runs after
@@ -948,9 +951,9 @@
       if (window.applyI18n) window.applyI18n();
     })();
   </script>
-  <script src="js/reading.js?v=202612301623"></script>
-  <script src="js/nav.js?v=202612301623"></script>
-  <script src="js/i18n.js?v=202612301623"></script>
-  <script src="js/home.js?v=202612301623"></script>
+  <script src="js/reading.js?v=202612301831"></script>
+  <script src="js/nav.js?v=202612301831"></script>
+  <script src="js/i18n.js?v=202612301831"></script>
+  <script src="js/home.js?v=202612301831"></script>
 </body>
 </html>

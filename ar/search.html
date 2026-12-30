@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png" />
   <link rel="apple-touch-icon" href="img/logo-emblem.png" />
-  <link rel="stylesheet" href="css/style.css?v=202612301623" />
+  <link rel="stylesheet" href="css/style.css?v=202612301831" />
   <link rel="preload" href="fonts/UthmanicHafs_V18.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="canonical" href="https://livebythequran.com/ar/search.html" />
   <!-- twins: tools/arpages.py -->
@@ -59,35 +59,36 @@
     <div class="nav-wrap">
       <a href="ar/index.html" class="brand">
         <img class="logo-mosque" src="img/logo-emblem.png" alt="Live by the Quran" width="46" height="46" />
-        <span class="brand-name">Live by the Quran</span>
+        <span class="brand-name">عِش بالقرآن</span>
       </a>
-      <button class="nav-toggle" aria-label="Toggle navigation">
+      <button class="nav-toggle" aria-label="فتح القائمة وإغلاقها">
         <span></span><span></span><span></span>
       </button>
       <nav class="main-nav">
-        <a href="ar/index.html">Home</a>
-        <a href="ar/quran.html">Quran</a>
-        <a href="ar/prophets.html">Prophets</a>
-        <a href="ar/companions.html">Companions</a>
-        <a href="ar/hadith.html">Hadith</a>
-        <a href="ar/sunnah.html">Sunnah</a>
-        <a href="ar/stories.html">Stories</a>
-        <a href="ar/judgement.html">Judgement Day</a>
-        <a href="ar/golden.html">Golden Age</a>
-        <a href="ar/guidance.html">Guidance</a>
-        <a href="ar/life.html">Quran in Life</a>
-        <a href="ar/miracles.html">Scientific Miracles</a>
-        <a href="ar/verify.html">Verify</a>
-        <a href="ar/courses.html">Courses</a>
-        <a href="ar/search.html">Search</a>
-        <a href="login.html" class="nav-login">Login</a>
+        <a href="ar/index.html">الرئيسية</a>
+        <a href="ar/quran.html">القرآن</a>
+        <a href="ar/prophets.html">الأنبياء</a>
+        <a href="ar/companions.html">الصحابة</a>
+        <a href="ar/hadith.html">الحديث</a>
+        <a href="ar/sunnah.html">السنة</a>
+        <a href="ar/stories.html">القصص</a>
+        <a href="ar/judgement.html">يوم القيامة</a>
+        <a href="ar/golden.html">العصر الذهبي</a>
+        <a href="ar/guidance.html">التوجيه</a>
+        <a href="ar/life.html">القرآن في حياتك</a>
+        <a href="ar/miracles.html">الإعجاز العلمي</a>
+        <a href="ar/topics.html">كلّ المواضيع</a>
+        <a href="ar/verify.html">تحقَّق</a>
+        <a href="ar/courses.html">الدورات</a>
+        <a href="ar/search.html">البحث</a>
+        <a href="login.html" class="nav-login">تسجيل الدخول</a>
       </nav>
     </div>
   </header>
 
   <div class="page-hero ph-photo ph-search">
     <div class="container">
-      <h1><span class="en-only">Search the site</span><span class="ar-only" dir="rtl">ابحث في الموقع</span></h1>
+      <h1><span class="en-only">ابحث في الموقع</span><span class="ar-only" dir="rtl">ابحث في الموقع</span></h1>
       <p class="en-only">Type a name or a subject, the way you would say it — Musa, Aisha, patience, zakat, the Dajjal, sleep. People come first; everything else the site carries on it is listed underneath.</p>
       <p class="ar-only" dir="rtl">اكتب اسمًا أو موضوعًا كما تقوله — موسى، عائشة، الصبر، الزكاة، الدجال، النوم. يظهر الأشخاص أوّلًا، ثم كلُّ ما في الموقع عن الموضوع تحتهم.</p>
     </div>
@@ -96,21 +97,21 @@
   <section>
     <div class="container">
       <form class="search-box" id="searchForm" onsubmit="return false;">
-        <input type="text" id="searchInput" placeholder="Search (e.g. Yusuf, Khalid) — Arabic works too" dir="auto" autocomplete="off" />
-        <button type="submit" id="searchBtn">Search</button>
+        <input type="text" id="searchInput" placeholder="ابحث (مثل: يوسف، خالد) — والإنجليزية تصلح أيضًا" dir="auto" autocomplete="off" />
+        <button type="submit" id="searchBtn">البحث</button>
       </form>
 
       <!-- Each chip in both languages: the names were bare English, so the
            Arabic page showed "Aisha", "Bilal" and "Khalid ibn al-Walid". -->
       <div class="search-tags">
-        <span class="en-only" style="background:none;cursor:default;padding:0;">Try:</span><span class="ar-only" dir="rtl" style="background:none;cursor:default;padding:0;">جرّب:</span>
+        <span class="en-only" style="background:none;cursor:default;padding:0;">جرّب:</span><span class="ar-only" dir="rtl" style="background:none;cursor:default;padding:0;">جرّب:</span>
         <!-- ...and each searches in the reader's language: the Arabic chip
              searched the English name, filled the box with "Ibrahim" and
              echoed «Ibrahim» back on the Arabic page. -->
-        <span onclick="quickSearch('Muhammad', 'محمد')"><span class="en-only">Muhammad ﷺ</span><span class="ar-only">محمد ﷺ</span></span>
-        <span onclick="quickSearch('Ibrahim', 'إبراهيم')"><span class="en-only">Ibrahim</span><span class="ar-only">إبراهيم</span></span>
-        <span onclick="quickSearch('Musa', 'موسى')"><span class="en-only">Musa</span><span class="ar-only">موسى</span></span>
-        <span onclick="quickSearch('Abu Bakr', 'أبو بكر')"><span class="en-only">Abu Bakr</span><span class="ar-only">أبو بكر</span></span>
+        <span onclick="quickSearch('Muhammad', 'محمد')"><span class="en-only">محمد ﷺ</span><span class="ar-only">محمد ﷺ</span></span>
+        <span onclick="quickSearch('Ibrahim', 'إبراهيم')"><span class="en-only">إبراهيم</span><span class="ar-only">إبراهيم</span></span>
+        <span onclick="quickSearch('Musa', 'موسى')"><span class="en-only">موسى</span><span class="ar-only">موسى</span></span>
+        <span onclick="quickSearch('Abu Bakr', 'أبو بكر')"><span class="en-only">أبو بكر</span><span class="ar-only">أبو بكر</span></span>
         <span onclick="quickSearch('Aisha', 'عائشة')"><span class="en-only">Aisha</span><span class="ar-only">عائشة</span></span>
         <span onclick="quickSearch('Bilal', 'بلال')"><span class="en-only">Bilal</span><span class="ar-only">بلال</span></span>
         <span onclick="quickSearch('patience', 'الصبر')"><span class="en-only">Patience</span><span class="ar-only">الصبر</span></span>
@@ -126,60 +127,62 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>Live by the Quran</h4>
-          <p>A resource for learning the Quran, the Prophets, and the Companions of Prophet Muhammad ﷺ — built to inform, inspire, and guide.</p>
+          <h4>عِش بالقرآن</h4>
+          <p>موقع لتعلّم القرآن الكريم وسيرة الأنبياء وصحابة النبي ﷺ — للتعليم والإلهام والتوجيه.</p>
         </div>
         <div>
-          <h4>Explore</h4>
+          <h4>استكشف</h4>
           <ul>
-            <li><a href="ar/quran.html">Quran Library</a></li>
-            <li><a href="ar/prophets.html">Prophets in Islam</a></li>
-            <li><a href="ar/companions.html">Companions</a></li>
-            <li><a href="ar/hadith.html">Hadith</a></li>
-            <li><a href="ar/sunnah.html">Sunnah</a></li>
-            <li><a href="ar/stories.html">Stories of the Prophet صلى الله عليه وسلم</a></li>
-            <li><a href="ar/judgement.html">The Day of Judgement</a></li>
-            <li><a href="ar/golden.html">The Golden Age of Islam</a></li>
-            <li><a href="ar/guidance.html">Guidance</a></li>
-            <li><a href="ar/life.html">The Quran in Your Life</a></li>
-            <li><a href="ar/miracles.html">Scientific Miracles</a></li>
-            <li><a href="ar/courses.html">Courses</a></li>
-            <li><a href="ar/search.html">Search</a></li>
+            <li><a href="ar/quran.html">مكتبة القرآن</a></li>
+            <li><a href="ar/prophets.html">الأنبياء في الإسلام</a></li>
+            <li><a href="ar/companions.html">الصحابة</a></li>
+            <li><a href="ar/hadith.html">الحديث</a></li>
+            <li><a href="ar/sunnah.html">السنة</a></li>
+            <li><a href="ar/stories.html">قصص النبي ﷺ</a></li>
+            <li><a href="ar/judgement.html">يوم القيامة</a></li>
+            <li><a href="ar/golden.html">العصر الذهبي للإسلام</a></li>
+            <li><a href="ar/guidance.html">التوجيه</a></li>
+            <li><a href="ar/life.html">القرآن في حياتك</a></li>
+            <li><a href="ar/miracles.html">الإعجاز العلمي</a></li>
+            <li><a href="ar/topics.html">كلّ المواضيع</a></li>
+            <li><a href="ar/courses.html">الدورات</a></li>
+            <li><a href="ar/search.html">البحث</a></li>
           </ul>
         </div>
         <div>
-          <h4>Contact</h4>
+          <h4>تواصل معنا</h4>
           <ul>
-            <li><a href="#feedback">Send feedback</a></li>
-            <li>Islamic Wisdom for Every Heart</li>
+            <li><a href="#feedback">أرسل ملاحظاتك</a></li>
+            <li>حكمة الإسلام لكل قلب</li>
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">© 2026 Live by the Quran. All rights reserved.</div>
+      <div class="footer-bottom">© 2026 عِش بالقرآن. جميع الحقوق محفوظة.</div>
     </div>
   </footer>
 
-  <script src="js/data.js?v=202612301623"></script>
+  <script src="js/data.js?v=202612301831"></script>
   <!-- The full biographies. Without this a search result showed only the
        three-line summary, even for the 94 people this site has a complete
        life written for. main.js reads FULL_LIVES when building a card, so
        this must load before it. -->
-  <script src="js/lives.js?v=202612301623"></script>
+  <script src="js/lives.js?v=202612301831"></script>
   <!-- The rest of the site, for the search under the people: the Sunnah
        practices and the adhkar live in their own files. -->
-  <script src="js/sunnah.js?v=202612301623"></script>
-  <script src="js/adhkar.js?v=202612301623"></script>
-  <script src="js/readfirst.js?v=202612301623"></script>
-  <script src="js/life-index.js?v=202612301623"></script>
-  <script src="js/life-find.js?v=202612301623"></script>
-  <script src="js/miracles-index.js?v=202612301623"></script>
-  <script src="js/sitesearch.js?v=202612301623"></script>
-  <script src="js/wordlens.js?v=202612301623"></script>
-  <script src="js/resume.js?v=202612301623"></script>
-  <script src="js/main.js?v=202612301623"></script>
-  <script src="js/reading.js?v=202612301623"></script>
-  <script src="js/nav.js?v=202612301623"></script>
-  <script src="js/i18n.js?v=202612301623"></script>
+  <script src="js/sunnah.js?v=202612301831"></script>
+  <script src="js/adhkar.js?v=202612301831"></script>
+  <script src="js/readfirst.js?v=202612301831"></script>
+  <script src="js/life-index.js?v=202612301831"></script>
+  <script src="js/life-find.js?v=202612301831"></script>
+  <script src="js/topics-index.js?v=202612301831"></script>
+  <script src="js/miracles-index.js?v=202612301831"></script>
+  <script src="js/sitesearch.js?v=202612301831"></script>
+  <script src="js/wordlens.js?v=202612301831"></script>
+  <script src="js/resume.js?v=202612301831"></script>
+  <script src="js/main.js?v=202612301831"></script>
+  <script src="js/reading.js?v=202612301831"></script>
+  <script src="js/nav.js?v=202612301831"></script>
+  <script src="js/i18n.js?v=202612301831"></script>
   <script>
     const input = document.getElementById("searchInput");
     const form = document.getElementById("searchForm");

@@ -23,16 +23,26 @@ AN ARABIC TWIN is the English page, copied, with:
     scripts draw later;
   * a line in its <head> that records Arabic as the reader's language, so
     the scripts that read the choice directly agree with the address.
-The text itself is translated in the browser as before; most of the content
-is already written in both languages (.en-only / .ar-only).
+  * the words that stand in the page once, in English (the menu, the end of
+    the page, headings, buttons), written in Arabic from js/i18n.js's own
+    dictionary (arabic_words, 30 December 2026). Until then a browser did it
+    after the page had loaded: a search engine that runs no script read an
+    Arabic page with an English menu, and a reader on a slow line saw it.
+What scripts draw later is still translated in the browser, by the same
+dictionary; most of the content is written in both languages (.en-only /
+.ar-only).
 
 THE ENGLISH PAGE gets the hreflang links and one line after them: a reader
 who chose Arabic is sent to the Arabic address before anything is drawn.
 Crawlers are never sent (they keep no stored choice anyway).
 
-WHICH PAGES: TOP below, every life/, miracles/, verse/ and surah/ page. Pages that
-are not for search (login, staff, meeting, offline, 404, home-preview, the
-angels redirect) have no twin and still switch language in place.
+WHICH PAGES: TOP below and every page of FOLDERS. Pages that are not for
+search (login, staff, meeting, offline, 404, home-preview, the angels
+redirect) have no twin and still switch language in place.
+
+WHO WRITES THEM: this file writes the twins of the HAND-WRITTEN pages of the
+root. Every generated page is written with its twin by its own builder, one
+language in each (bvp.each_language and bvp.mould, with arabic() below).
 
 THE TRAPS, all met on the life/ and verse/ pages before:
   * Under <base>, href="#x" means the HOME page's #x. The "#x" links are left
@@ -53,16 +63,17 @@ REPO = os.path.dirname(HERE)
 SITE = "https://livebythequran.com/"
 NL = "\n"
 
-# The hand-written pages with a twin (life.html and miracles.html are generated but live here).
-# The same list is IITW_TWIN_TOP in js/i18n.js and AR_TOP in sw.js.
+# The pages of the root with a twin. The same list is IITW_TWIN_TOP in js/i18n.js
+# and AR_TOP in sw.js.
 TOP = ["index.html", "quran.html", "prophets.html", "companions.html", "hadith.html",
        "sunnah.html", "stories.html", "judgement.html", "golden.html", "guidance.html",
-       "life.html", "miracles.html", "verify.html", "courses.html", "search.html"]
+       "life.html", "miracles.html", "topics.html", "verify.html", "courses.html", "search.html"]
 
-# verse/ and surah/ and their twins are written together, one language each, by
-# tools/build-verse-pages.py (29 December 2026), with arabic() below; this file
-# only lists them in sitemap-ar.xml.
-BY_VERSES = ("verse/", "surah/")
+# Of those, the ones a builder writes, with their twins; and the folders whose
+# builders do the same (the same names stand in js/i18n.js and js/nav.js).
+BUILT = ("life.html", "miracles.html", "topics.html")
+TOPICS = ("answers", "prophets", "companions", "stories", "hadith", "golden", "judgement", "angels", "sunnah", "adhkar")
+FOLDERS = ("life", "miracles", "verse", "surah") + TOPICS
 
 SITE_AR = "عِش بالقرآن"
 IMAGE_ALT_AR = "عِش بالقرآن — القرآن والحديث والأنبياء والصحابة، بكلامٍ بسيط"
@@ -83,8 +94,9 @@ def write(rel, text):
 def twins():
     """Every English page that has an Arabic twin, as a path from the root."""
     pages = list(TOP)
-    for d in ("life", "miracles", "verse", "surah"):
-        pages += sorted(d + "/" + f for f in os.listdir(os.path.join(REPO, d)) if f.endswith(".html"))
+    for d in FOLDERS:
+        p = os.path.join(REPO, d)
+        pages += sorted(d + "/" + f for f in (os.listdir(p) if os.path.isdir(p) else []) if f.endswith(".html"))
     return pages
 
 
@@ -266,6 +278,40 @@ def ld_ar(raw, title_ar, ctx):
 
 
 # ------------------------------------------------------------ the twin
+# A tag (a ">" may stand inside a quoted value), a comment, or a whole script or
+# style: between two of them stands one text node, as the browser sees it.
+PIECE_RE = re.compile(r"""(<!--.*?-->|<(script|style)\b.*?</\2\s*>|</?[a-zA-Z](?:[^>"']|"[^"]*"|'[^']*')*>)""", re.S | re.I)
+SAID_RE = re.compile(r"""(\s(?:placeholder|title|aria-label)=")([^"]*)(")""")
+
+
+def arabic_words(s, AR):
+    """The words of a page's body that js/i18n.js translates in the browser
+    (iitwTranslateDom), translated here: the same dictionary, the same rule —
+    a whole text node, its spaces collapsed — and the same three attributes.
+    What the dictionary does not hold is left for the browser."""
+    flat = lambda t: " ".join(t.split())
+    if "" not in AR:            # once for each dictionary: its keys with the spaces collapsed
+        for k in list(AR):
+            AR.setdefault(flat(k), AR[k])
+        AR[""] = ""
+    def said(m):
+        t = AR.get(flat(html.unescape(m.group(2))))
+        return m.group(1) + html.escape(t, quote=True) + m.group(3) if t else m.group(0)
+    out, at = [], 0
+    def text(t):
+        ar = AR.get(flat(html.unescape(t))) if t.strip() else None
+        if not ar:
+            return t
+        a = len(t) - len(t.lstrip())
+        b = len(t.rstrip())
+        return t[:a] + html.escape(ar, quote=False) + t[b:]
+    for m in PIECE_RE.finditer(s):
+        out.append(text(s[at:m.start()]))
+        out.append(m.group(1) if m.group(2) or m.group(1).startswith("<!--") else SAID_RE.sub(said, m.group(1)))
+        at = m.end()
+    return "".join(out) + text(s[at:])
+
+
 def must_sub(s, old, new, path):
     if old not in s:
         raise SystemExit("%s: expected %r in the page" % (path, old))
@@ -307,7 +353,9 @@ def arabic(src, path, ctx):
     s = must_sub(s, "</head>", "  " + CHOOSE_AR + "\n</head>", path)
     s = re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)',
                lambda m: m.group(1) + ld_ar(m.group(2), crumb, ctx) + m.group(3), s, flags=re.S)
-    return relink(s, ctx["pages"])
+    s = relink(s, ctx["pages"])
+    i = s.index("<body")
+    return s[:i] + arabic_words(s[i:], ctx["AR"])
 
 
 # ------------------------------------------------------------ the sitemap
@@ -358,31 +406,37 @@ def build():
         got = js_list(rel, name)
         if got != TOP:
             problems.append("%s: %s is %s, not TOP in tools/arpages.py" % (rel, name, got))
+    for rel in ("js/i18n.js", "js/nav.js"):
+        if "|".join(FOLDERS) not in read(rel):
+            problems.append("%s: the list of folders is not FOLDERS in tools/arpages.py (%s)" % (rel, "|".join(FOLDERS)))
     if problems:
         raise SystemExit("\n".join(problems))
     out = {}
     for p in TOP:
+        if p in BUILT:
+            continue
         src = read(p)
         new = with_twins(src, p)
         if new != src:
             out[p] = new
-    for p in pages:
-        if p.startswith(BY_VERSES):
-            continue            # written with its twin by build-verse-pages.py
-        out["ar/" + p] = arabic(out.get(p) or read(p), p, ctx)
+    for p in TOP:
+        if p not in BUILT:
+            out["ar/" + p] = arabic(out.get(p) or read(p), p, ctx)
     out["sitemap-ar.xml"] = sitemap_ar(ctx["pages"])
     out["robots.txt"] = robots_text()
     return out
 
 
 def existing_twins():
+    """the pages under ar/ that this file answers for: not a builder's"""
     found = []
     root = os.path.join(REPO, "ar")
     for d, _, files in os.walk(root):
         for f in files:
             if f.endswith(".html"):
                 found.append(os.path.relpath(os.path.join(d, f), REPO).replace(os.sep, "/"))
-    return [p for p in found if not p.startswith(tuple("ar/" + d for d in BY_VERSES))]
+    theirs = tuple("ar/%s/" % d for d in FOLDERS)
+    return [p for p in found if not p.startswith(theirs) and p[3:] not in BUILT]
 
 
 def main():

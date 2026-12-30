@@ -1624,7 +1624,7 @@ const SUNNAH = [
     title: "Recite Ayat al-Kursi before sleeping",
     titleAr: "قراءة آية الكرسي قبل النوم",
     detail: "Whoever recites Ayat al-Kursi (Surah Al-Baqarah 2:255) when going to bed has a protector from Allah, and no devil comes near him until morning.",
-    detailAr: "من قرأ آية الكرسي (البقرة 255) عند نومه كان عليه من الله حافظ، ولا يقربه شيطان حتى يصبح.",
+    detailAr: "من قرأ آية الكرسي (البقرة ٢٥٥) عند نومه كان عليه من الله حافظ، ولا يقربه شيطان حتى يصبح.",
     arabic: "إِذَا أَوَيْتَ إِلَى فِرَاشِكَ فَاقْرَأْ آيَةَ الْكُرْسِيِّ … لَنْ يَقْرَبَكَ شَيْطَانٌ حَتَّى تُصْبِحَ",
     ref: "Sahih al-Bukhari, Book of the Virtues of the Quran, Hadith 5010",
     strength: "Sahih — Narrated by al-Bukhari",

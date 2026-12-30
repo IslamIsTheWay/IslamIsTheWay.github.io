@@ -339,24 +339,26 @@ def sw_text(cards):
 
 def main():
     files, intro, cards, surahs = build()
-    out = dict(files)
-    out[INDEX] = index_js(intro, cards, surahs)
     marks, days = bvp.site_days(files, lambda p: p == "miracles.html" or p.startswith("miracles/"))
+    count = len(files)
+    out = bvp.each_language(files)
+    extra = bvp.stale_files(out, ["miracles"])
+    out[INDEX] = index_js(intro, cards, surahs)
     out["sitemap.xml"] = sitemap_text(cards, days)
     out["tools/explain/site-lastmod.txt"] = marks
     out["sw.js"] = sw_text(cards)
     same = lambda rel, t: os.path.exists(os.path.join(REPO, rel)) and io.open(os.path.join(REPO, rel), encoding="utf-8").read() == t
     stale = [r for r, t in out.items() if not same(r, t)]
-    extra = [f for f in (os.listdir(OUT) if os.path.isdir(OUT) else []) if f.endswith(".html") and "miracles/" + f not in files]
     if "--check" in sys.argv:
         if stale or extra:
             print("miracle pages out of date (%d, e.g. %s): run python tools/build-miracle-pages.py" % (len(stale) + len(extra), (stale + extra)[0]))
             return 1
-        print("miracle pages: up to date (%d)" % len(files))
+        print("miracle pages: up to date (%d in each language)" % count)
         return 0
-    os.makedirs(OUT, exist_ok=True)
+    for d in ("miracles", "ar/miracles"):
+        os.makedirs(os.path.join(REPO, d), exist_ok=True)
     for f in extra:
-        os.remove(os.path.join(OUT, f))
+        os.remove(os.path.join(REPO, f))
     for rel in stale:
         io.open(os.path.join(REPO, rel), "w", encoding="utf-8", newline="").write(out[rel])
     by = {g: sum(1 for c in cards if c["grade"] == g) for g in GRADES}

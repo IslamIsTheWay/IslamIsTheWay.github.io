@@ -999,6 +999,9 @@ function iitwStaffMessagesKey() {
     if (window.location.pathname.indexOf("/surah/") >= 0) page = "surah";
     /* miracles.html and the pages of its cards, together */
     if (window.location.pathname.indexOf("/miracles/") >= 0) page = "miracles";
+    /* ...and the pages that hold one thing (a prophet, a hadith, a question:
+       tools/build-topic-pages.py), with the list of them, as "topics" */
+    if (/\/(answers|prophets|companions|stories|hadith|golden|judgement|angels|sunnah|adhkar)\//.test(window.location.pathname)) page = "topics";
     iitwCountOnce("total", "iitw-session");
     iitwCountOnce("page-" + page, "iitw-pv-" + page);
   } catch (e) {}
@@ -1501,12 +1504,13 @@ document.addEventListener("DOMContentLoaded", () => {
   // Highlight active nav link based on current page. A verse page belongs
   // to the Quran and a section of the guide (life/<id>.html) to the Quran in
   // Your Life — both on the bar since 13 December 2026 — so those light up
-  // there too. Links on those pages start with "../", hence the last part.
+  // there too; so does the page of one prophet, one hadith, one question.
   const path = window.location.pathname;
-  const current = path.indexOf("/verse/") >= 0 || path.indexOf("/surah/") >= 0 ? "quran.html"
-                : path.indexOf("/life/") >= 0 ? "life.html"
-                : path.indexOf("/miracles/") >= 0 ? "miracles.html"
-                : (path.split("/").pop() || "index.html");
+  const FOLDER_OF = { verse: "quran", surah: "quran", life: "life", miracles: "miracles", answers: "guidance", adhkar: "guidance",
+    prophets: "prophets", companions: "companions", stories: "stories", hadith: "hadith", sunnah: "sunnah", golden: "golden",
+    judgement: "judgement", angels: "judgement" };
+  const folder = FOLDER_OF[(/\/([a-z]+)\/[^\/]*$/.exec(path) || [])[1]];
+  const current = folder ? folder + ".html" : (path.split("/").pop() || "index.html");
   document.querySelectorAll("nav.main-nav a").forEach(link => {
     const file = (link.getAttribute("href") || "").split("#")[0].split("/").pop();
     if (file === current) {
@@ -1781,7 +1785,41 @@ function iitwPersonTextKeys(person) {
    2026: "umar", "uthman", "abubakr", "ابو بكر", "ابراهيم" and "عايشة" all
    returned NOTHING, "isa" put Ishaq (Isaac) above Isa, and "ali" put Abu
    Bakr first. Returns [{ person, score, why }], best first. */
+/* «قصة سيدنا يوسف», «من هو عمر بن الخطاب», «بحث عن خديجة», "story of prophet
+   Musa": how people really ask for a person (30 December 2026: all four found
+   nobody, because every word typed had to be part of the name). The words
+   that only ask are taken off, and only when the sentence as typed names
+   nobody, so that no search that worked is changed by it. */
+const IITW_NAME_ASK = new Set(("قصه قصة قصص حكايه حكاية حكايات سيره سيرة حياه حياة من مين هو هي هوا كان كانت عن على سيدنا سيدتنا السيده السيدة سيده سيدة " +
+  "النبي نبي نبينا الرسول رسول الله الصحابي الصحابيه الصحابية الجليل الجليله الجليلة الخليفه الخليفة الراشد احكيلي احكي لي اعرف معلومات بحث موضوع تعبير نبذه نبذة " +
+  "مختصر مختصره مختصرة كامله كاملة كامل للاطفال عليه عليها السلام رضي عنه عنها عنهما عنهم ارضاه وارضاه صلى وسلم ﷺ في القران القرآن الاسلام الإسلام اسم اللي الذي التي صاحب " +
+  "story stories of the a an prophet prophets messenger companion companions sahabi sahaba caliph imam life biography history seerah sirah who is was what about tell me " +
+  "in islam quran with that whom for kids short full pbuh ra peace be upon him her may allah pleased with").split(" ").map(w => w.replace(/[أإآٱ]/g, "ا")));
+/* «أم المؤمنين عائشة»: taken off after the rest, for «أم سلمة» is a name. */
+const IITW_NAME_ASK2 = new Set(["ام", "المومنين", "المؤمنين", "امهات", "mother", "believers"]);
+/* What a prophet is asked for by, when his name does not come to mind. */
+const IITW_KNOWN_BY = { yunus: ["whale", "الحوت"], nuh: ["ark", "flood", "السفينه", "السفينة", "الطوفان"], salih: ["الناقه", "الناقة"],
+                        sulaiman: ["hoopoe", "الهدهد"], musa: ["pharaoh", "العصا"] };
 function iitwScorePeople(query, people) {
+  const typed = iitwScoreAsTyped(query, people);
+  if (typed.some(x => x.why === "name")) return typed;
+  const fold = w => w.toLowerCase().replace(/[أإآٱ]/g, "ا");
+  const words = String(query || "").replace(/[\u0610-\u061A\u064B-\u065F\u0670\u0640]/g, "").split(/[\s؟?!.،,:«»"]+/).filter(Boolean);
+  const name = words.filter(w => !IITW_NAME_ASK.has(fold(w)));
+  const bare = name.filter(w => !IITW_NAME_ASK2.has(fold(w)));
+  for (const left of [name, bare]) {
+    if (!left.length || left.length === words.length) continue;
+    const found = iitwScoreAsTyped(left.join(" "), people);
+    if (found.some(x => x.why === "name" || x.why === "title")) return found;
+  }
+  if (name.length && name.length <= 2 && !typed.some(x => x.why === "title")) {
+    const by = people.filter(p => (IITW_KNOWN_BY[p.id] || []).some(k => name.some(w => fold(w) === fold(k))));
+    if (by.length) return by.map(person => ({ person, score: 40, why: "title" }));
+  }
+  return typed;
+}
+
+function iitwScoreAsTyped(query, people) {
   const q = String(query || "").trim().toLowerCase();
   if (!q) return [];
   /* A query of nothing but function words names nobody: "the" listed Yahya
@@ -2018,6 +2056,7 @@ function runPersonSearch(query) {
           ? `<li><span class="en-only">${r}</span><span class="ar-only" dir="rtl">${person.refsAr[i]}</span></li>`
           : `<li>${r}</li>`).join("")}</ul>
       </div>
+      <p class="own-page"><a href="${person.category === "prophet" ? "prophets" : "companions"}/${person.id}.html"><span class="en-only">Open it on a page of its own, easy to send</span><span class="ar-only" dir="rtl">افتحها في صفحةٍ وحدها، يسهل إرسالها</span></a></p>
     `;
     resultsEl.appendChild(card);
   });
