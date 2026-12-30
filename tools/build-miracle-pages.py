@@ -292,7 +292,7 @@ def build():
         files[rel] = bvp.page(t[0], clean(c["short"]), SITE + rel, header, footer, head,
                               card_body(c, cards[i - 1] if i else None, cards[i + 1] if i + 1 < len(cards) else None, intro, surahs),
                               stamp, rel, bvp.crumbs_ld([(HUB["h1"], SITE + "miracles.html"), (c["title"], None)]),
-                              title_ar=t[1], desc_ar=clean(c["shortAr"]))
+                              title_ar=t[1], desc_ar=clean(c["shortAr"]), crumb_ar=c["titleAr"])
     files["miracles.html"] = bvp.page(HUB["title"], HUB["desc"] % len(cards), SITE + "miracles.html", header, footer, root_head,
                                       hub_body(intro, cards, surahs), stamp, "miracles.html",
                                       title_ar=HUB["titleAr"], desc_ar=HUB["descAr"] % D(len(cards)))
@@ -313,14 +313,14 @@ def index_js(intro, cards, surahs):
             "window.MIRACLES_INDEX = " + json.dumps({"g": G, "c": rows}, ensure_ascii=False, separators=(",", ":")) + ";\n")
 
 
-def sitemap_text(cards):
+def sitemap_text(cards, days):
     """After the hand-written rows and before the life guide's: the order that
     build-life-pages.py and build-verse-pages.py keep, so none undoes another."""
     sm = io.open(os.path.join(REPO, "sitemap.xml"), encoding="utf-8").read()
     lines = [l for l in sm.split(NL) if l.strip() and "</urlset>" not in l and "/miracles/" not in l and "/miracles.html<" not in l]
     later = lambda l: "/life/" in l or "/life.html<" in l or "/verse/" in l or "/surah/" in l
-    row = "  <url><loc>%s%s</loc><changefreq>monthly</changefreq><priority>%s</priority></url>"
-    rows = [row % (SITE, "miracles.html", "0.8")] + [row % (SITE, "miracles/%s.html" % s, "0.7") for s in sorted(c["slug"] for c in cards)]
+    row = lambda p, pri: "  <url><loc>%s%s</loc><lastmod>%s</lastmod><priority>%s</priority></url>" % (SITE, p, days[p], pri)
+    rows = [row("miracles.html", "0.8")] + [row("miracles/%s.html" % s, "0.7") for s in sorted(c["slug"] for c in cards)]
     return NL.join([l for l in lines if not later(l)] + rows + [l for l in lines if later(l)] + ["</urlset>"]) + NL
 
 
@@ -341,7 +341,9 @@ def main():
     files, intro, cards, surahs = build()
     out = dict(files)
     out[INDEX] = index_js(intro, cards, surahs)
-    out["sitemap.xml"] = sitemap_text(cards)
+    marks, days = bvp.site_days(files, lambda p: p == "miracles.html" or p.startswith("miracles/"))
+    out["sitemap.xml"] = sitemap_text(cards, days)
+    out["tools/explain/site-lastmod.txt"] = marks
     out["sw.js"] = sw_text(cards)
     same = lambda rel, t: os.path.exists(os.path.join(REPO, rel)) and io.open(os.path.join(REPO, rel), encoding="utf-8").read() == t
     stale = [r for r, t in out.items() if not same(r, t)]

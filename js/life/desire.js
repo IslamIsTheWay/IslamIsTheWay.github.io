@@ -4,6 +4,8 @@
   icon: "🕊️",
   title: "Lowering your eyes: desire and staying clean",
   titleAr: "غضّ البصر والعفّة",
+  find: "Quran verses about lowering the gaze, lust and zina",
+  findAr: "آيات عن غض البصر والعفة والشهوة والزنا",
   tile: "Bad pictures and videos, messages with the other sex, being alone together, and how to come back after a fall.",
   tileAr: "الصور والمقاطع السيّئة، والرسائل بين الرجل والمرأة، والخلوة، وكيف ترجع بعد أن تقع.",
   keys: ["lowering the gaze", "haram videos", "bad videos", "porn", "pornography", "porn addiction", "lust", "chastity", "staying clean before marriage", "masturbation", "girlfriend", "boyfriend", "talking to girls", "talking to boys", "غض البصر", "العفة", "الشهوة", "المقاطع الاباحية", "الافلام الاباحية", "الاباحية", "ادمان الاباحية", "العادة السرية", "الحب قبل الزواج", "الكلام مع البنات", "الكلام مع الاولاد", "الخلوة", "=desire", "my desire", "control my desire", "i watch porn", "i keep watching porn", "how to stop watching porn", "فتنة النساء", "بتفرج على اباحية", "ابطل اباحية", "ابطل العادة السرية", "التخلص من العادة السرية", "التخلص من الاباحية", "بكلم بنت", "بكلم ولد", "علاقة مع بنت", "مرتبط ببنت"],

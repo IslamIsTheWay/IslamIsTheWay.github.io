@@ -4,6 +4,8 @@
   icon: "📜",
   title: "Inheritance and wills",
   titleAr: "الميراث والوصيّة",
+  find: "Quran verses about inheritance, wills and a daughter's share",
+  findAr: "آيات عن الميراث والوصية ونصيب البنات",
   tile: "Who gets what, the sister whose share was taken, and the paper you should write today.",
   tileAr: "من يأخذ ماذا، والأخت التي أُخذ نصيبها، والورقة التي ينبغي أن تكتبها اليوم.",
   keys: ["inheritance", "inherit", "will", "last will", "estate", "heirs", "my brothers took my share", "women's inheritance", "dividing the money", "الميراث", "الورث", "المواريث", "التركة", "الوصية", "الورثة", "نصيب البنت", "ميراث البنت", "ميراث المراة", "تقسيم الميراث", "اخواتي اكلوا ورثي", "اخويا اكل ميراثي", "حقي في الورث", "تقسيم التركة", "كتابة الوصية", "islamic inheritance", "took my inheritance", "stole my inheritance", "my share of the inheritance", "how is inheritance divided", "قسمة الورث", "قسمة الميراث", "توزيع الميراث", "توزيع الورث", "ورث ابويا", "ورث امي", "حقي في الميراث", "حق البنت في الميراث", "نصيبي في الورث", "نصيبي من الميراث", "اكلوا ورثي", "واكلين ورثي", "واكلين حقي في الورث", "قسمة البيت بين الاخوات"],

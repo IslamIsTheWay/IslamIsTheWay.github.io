@@ -4,6 +4,8 @@
   icon: "🔁",
   title: "Good habits, and putting things off",
   titleAr: "العادات الطيّبة والتسويف",
+  find: "Quran verses about procrastination, laziness and keeping going",
+  findAr: "آيات عن الكسل والتسويف والاستمرارية",
   tile: "You want to change, and it is always tomorrow. How to start small, and how to keep going.",
   tileAr: "تريد أن تتغيّر، ودائمًا «من بكرة». كيف تبدأ صغيرًا، وكيف تستمرّ.",
   keys: ["habits", "good habits", "procrastination", "laziness", "how to change myself", "discipline", "consistency", "motivation", "routine", "العادات", "عادات كويسة", "التسويف", "التأجيل", "الكسل", "ازاي اتغير", "الانضباط", "الاستمرارية", "الالتزام", "تنظيم اليوم", "من بكرة", "مش بكمل حاجة", "procrastinating", "stop procrastinating", "i keep putting things off", "putting things off", "i am lazy", "how to stop being lazy", "انا كسلان", "بأجل", "باجل الشغل", "ازاي ابطل كسل", "ازاي ابطل تسويف", "انظم وقتي", "willpower", "will power", "قوة الارادة", "ضعف الارادة", "عايز اتغير", "عايزة اتغير", "نفسي اتغير"],

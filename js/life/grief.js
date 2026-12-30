@@ -4,6 +4,8 @@
   icon: "🌧️",
   title: "When you lose somebody you love",
   titleAr: "حين تفقد من تحبّ",
+  find: "Quran verses about the death of a loved one and grief",
+  findAr: "آيات عن الموت والفراق والعزاء وفقدان من تحب",
   tile: "The tears, the first days, what you can still do for them, and seeing them again.",
   tileAr: "الدموع، والأيّام الأولى، وما زلتَ تستطيع أن تفعله لهم، واللقاء بعد الفراق.",
   keys: ["grief", "grieving", "mourning", "bereavement", "death of a loved one", "somebody died", "my father died", "my mother died", "my husband died", "my wife died", "my son died", "my daughter died", "my friend died", "i miss my father", "i miss my mother", "funeral", "condolences", "coping with death", "موت شخص قريب", "وفاة", "العزاء", "الحداد", "مات ابويا", "ابويا مات", "امي ماتت", "جوزي مات", "مراتي ماتت", "ابني مات", "بنتي ماتت", "اخويا مات", "صاحبي مات", "فقدت ابي", "فقدت امي", "وحشني ابويا", "وحشتني امي", "فراق الاحبة", "الحزن على الميت", "الصبر على الموت", "i lost my father", "i lost my mother", "i lost my son", "i lost my daughter", "i lost my husband", "i lost my wife", "i lost my best friend", "passed away", "my brother died", "my sister died", "my grandmother died", "my grandfather died", "اختي ماتت", "جدي مات", "جدتي ماتت", "مات والدي", "توفي والدي", "والدي توفى", "توفت والدتي", "والدتي توفت", "ابويا توفى", "امي توفت", "جوزي توفى", "فقدت ابويا", "فقدت والدي", "فقدت والدتي", "فقدت جوزي", "فقدت زوجتي", "فقدت شخص", "فراق امي", "فراق ابويا"],

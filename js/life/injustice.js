@@ -4,6 +4,8 @@
   icon: "🌩️",
   title: "When injustice seems to win",
   titleAr: "حين يبدو أنّ الظلم ينتصر",
+  find: "Quran verses about injustice, oppression and the oppressor",
+  findAr: "آيات عن الظلم والظالمين ونصر المظلوم",
   tile: "When the one who did wrong sleeps well, the news breaks your heart, and nothing changes.",
   tileAr: "حين ينام الظالم مرتاحًا، وتكسر الأخبار قلبك، ولا يتغيّر شيء.",
   keys: ["injustice", "unfair", "oppression", "corruption", "bribery", "tyranny", "why does allah allow injustice", "where is justice", "the news makes me sad", "الظلم", "الظالم", "انا مظلوم", "اتظلمت", "ظلمني", "ربنا على الظالم", "الفساد", "الواسطة", "المحسوبية", "مفيش عدل", "فين العدل", "ليه ربنا سايب الظالم", "نهاية الظالم", "دعاء المظلوم", "حسبي الله ونعم الوكيل", "اخبار الحروب", "حق مهضوم", "oppressors win", "why do oppressors win", "evil people win", "my boss is unjust", "wronged at work", "الظالم مبسوط", "الظلم في الشغل", "مديري ظالم", "مديري ظلمني", "ظلموني", "اتظلمت في الشغل", "الدنيا ظالمة", "الاخبار وجعاني", "وجع الاخبار", "اخبار الحرب", "اخبار غزة", "اطفال غزة", "غزة", "gaza", "war in the news"],

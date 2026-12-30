@@ -4,6 +4,8 @@
   icon: "🤔",
   title: "When doubts come",
   titleAr: "حين يأتيك الشكّ",
+  find: "Quran verses about doubt: is Allah real, and why do we suffer?",
+  findAr: "آيات عن الشك والوسواس ووجود الله",
   tile: "“Is Allah really there?” Questions about faith, thoughts that frighten you, and what to do with them.",
   tileAr: "«هل الله موجودٌ حقًّا؟» أسئلةٌ عن الإيمان، وأفكارٌ تخيفك، وماذا تفعل بها.",
   keys: ["doubting islam", "is allah real", "does god exist", "atheism", "atheist", "whispers", "waswas", "bad thoughts about allah", "losing my faith", "who created allah", "proof of god", "life after death proof", "هل الله موجود", "اثبات وجود الله", "الالحاد", "ملحد", "الوسواس", "الوساوس", "وسواس قهري", "افكار عن الله", "ايماني ضعيف", "من خلق الله", "الدليل على وجود الله", "البعث بعد الموت", "=doubts", "=الشك", "=الشكوك", "doubts about islam", "doubts about religion", "doubts about god", "doubts about faith", "religious doubts", "i have doubts", "leaving islam", "الشك في الدين", "شك في الدين", "شكوك في الدين", "الشك في الاسلام", "الشك في الله", "الشك في وجود الله", "بشك في الدين", "بشك في ربنا", "شاكك في الدين", "شاكك في ديني", "الشبهات", "هل الاسلام صحيح", "هل الدين حق", "هل ربنا موجود", "فين ربنا", "صديقي ملحد", "ابني ملحد"],

@@ -4,6 +4,8 @@
   icon: "📱",
   title: "Your phone and social media",
   titleAr: "الهاتف ومواقع التواصل",
+  find: "Quran verses about social media, showing off and wasted time",
+  findAr: "آيات عن التواصل الاجتماعي وإضاعة الوقت على الهاتف",
   tile: "Posts that stay after you, secret chats, lost hours, comments, and the love of likes.",
   tileAr: "ما تنشره ويبقى بعدك، والمحادثات السرّيّة، والساعات الضائعة، والتعليقات، وحبّ الإعجابات.",
   keys: ["phone", "mobile phone", "social media", "facebook", "instagram", "tiktok", "whatsapp", "scrolling", "reels", "screen time", "phone addiction", "fake account", "wasting time on my phone", "الموبايل", "الهاتف", "الجوال", "السوشيال ميديا", "مواقع التواصل", "فيسبوك", "انستجرام", "تيك توك", "واتساب", "الريلز", "اللايكات", "المتابعين", "التعليقات", "ادمان الموبايل", "ادمان الهاتف", "حساب وهمي", "تضييع الوقت على الموبايل", "=likes", "=followers", "=comments", "likes and followers", "i am always on my phone", "my child is always on the phone", "my son is always on his phone", "my daughter is always on her phone", "my kids are always on their phones", "internet addiction", "ادمان النت", "ادمان الانترنت", "ابني على الموبايل", "ابني مدمن موبايل", "ماسك الموبايل طول اليوم", "بضيع وقتي على الموبايل"],

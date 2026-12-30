@@ -117,7 +117,8 @@ REDIRECT = ('<script>/* Chose Arabic: open the Arabic address (tools/arpages.py)
 CHOOSE_AR = '<script>try{localStorage.setItem("iitw-lang","ar")}catch(e){}</script>'
 
 TWINS_RE = re.compile(r"<!-- twins: tools/arpages\.py -->.*?<!-- /twins -->", re.S)
-HINT_RE = re.compile(r'\n?[ \t]*<meta name="iitw:(?:title|desc)-ar" content="[^"]*"\s*/?>')
+HINT_RE = re.compile(r'\n?[ \t]*<meta name="iitw:(?:title|desc|crumb)-ar" content="[^"]*"\s*/?>')
+CRUMB_RE = re.compile(r'<meta name="iitw:crumb-ar" content="([^"]+)"')
 
 
 def twin_block(path, arabic=False):
@@ -131,10 +132,13 @@ def twin_block(path, arabic=False):
     return "\n  ".join(lines)
 
 
-def hints(title_ar, desc_ar):
-    """The two tags an English page carries for its twin's Arabic head."""
+def hints(title_ar, desc_ar, crumb_ar=None):
+    """The two tags an English page carries for its twin's Arabic head, and a
+    third where the page's short Arabic name in the breadcrumb is not simply
+    the beginning of its title."""
+    crumb = '\n  <meta name="iitw:crumb-ar" content="%s" />' % html.escape(crumb_ar, quote=True) if crumb_ar else ""
     return ('<meta name="iitw:title-ar" content="%s" />\n  <meta name="iitw:desc-ar" content="%s" />'
-            % (html.escape(title_ar, quote=True), html.escape(desc_ar, quote=True)))
+            % (html.escape(title_ar, quote=True), html.escape(desc_ar, quote=True))) + crumb
 
 
 def strip(head):
@@ -271,6 +275,8 @@ def must_sub(s, old, new, path):
 def arabic(src, path, ctx):
     title_ar = hint(src, "title", path)
     desc_ar = hint(src, "desc", path)
+    crumb = CRUMB_RE.search(src)
+    crumb = html.unescape(crumb.group(1)) if crumb else title_ar
     e = lambda t: html.escape(t, quote=True)
     s = must_sub(src, '<html lang="en">', '<html lang="ar" dir="rtl" class="lang-ar">', path)
     base = '<base href="%s" />' % ("../" * (path.count("/") + 1))
@@ -300,7 +306,7 @@ def arabic(src, path, ctx):
     s = HINT_RE.sub("", s)
     s = must_sub(s, "</head>", "  " + CHOOSE_AR + "\n</head>", path)
     s = re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)',
-               lambda m: m.group(1) + ld_ar(m.group(2), title_ar, ctx) + m.group(3), s, flags=re.S)
+               lambda m: m.group(1) + ld_ar(m.group(2), crumb, ctx) + m.group(3), s, flags=re.S)
     return relink(s, ctx["pages"])
 
 

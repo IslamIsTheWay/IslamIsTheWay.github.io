@@ -4,6 +4,8 @@
   icon: "🛡️",
   title: "Bullying, harassment and blackmail",
   titleAr: "التنمّر والتحرّش والابتزاز",
+  find: "Quran verses about bullying, mocking others and blackmail",
+  findAr: "آيات عن التنمر والسخرية والتحرش والابتزاز",
   tile: "When they laugh at you, touch you or threaten you, and when you are the one standing next to it.",
   tileAr: "حين يسخرون منك أو يلمسونك أو يهدّدونك، وحين تكون أنت الواقف بجانب ذلك.",
   keys: ["bullying", "bully", "harassment", "sexual harassment", "blackmail", "sextortion", "threatened with my photos", "they laugh at me", "body shaming", "my child is bullied", "cyberbullying", "mocking", "stutter", "التنمر", "متنمر", "التحرش", "متحرش", "المعاكسة", "الابتزاز", "ابتزاز الكتروني", "بيهددني بصوري", "بيضحكوا عليا", "السخرية", "ابني بيتعرض للتنمر", "التريقة", "شكلي وحش", "التأتأة", "bullied", "i am bullied", "they bully me", "they make fun of me", "people make fun of me", "threatened with my pictures", "someone is blackmailing me", "بيتنمروا عليا", "يتنمرون علي", "بيتريقوا عليا", "بيسخروا مني", "يسخرون مني", "حد بيهددني", "بيهددوني", "بيبتزني", "ابتزاز", "صوري على النت", "اتعرضت للتحرش", "تحرش", "ابني بيتضرب في المدرسة", "اصحابي بيضحكوا عليا"],

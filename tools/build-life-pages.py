@@ -333,6 +333,13 @@ def check_section(sec):
     for k in ("title", "titleAr", "lead", "leadAr", "icon", "tile", "tileAr"):
         if not sec.get(k):
             bad.append("%s: no %s" % (sid, k))
+    # `find`: what this section is called by somebody who searches for it,
+    # "Quran verses about …" / «آيات عن …», in the words people really type
+    # (Google's own suggestions, 30 December 2026: he asked that the pages come
+    # up when people search with words of their own). The page's title and the
+    # heading of its list are made from it, with the number of verses.
+    if sid != "introduction" and not (str(sec.get("find")).startswith("Quran verses ") and str(sec.get("findAr")).startswith("آيات ")):
+        bad.append('%s: `find` must begin "Quran verses …" and `findAr` «آيات …»' % sid)
     ks = sec.get("keys") or []
     if sid != "introduction" and (len([k for k in ks if re.search("[A-Za-z]", k)]) < 5 or len([k for k in ks if re.search("[\u0621-\u064a]", k)]) < 5):
         bad.append("%s: `keys` needs at least five phrases in each language — the words people type, "
@@ -493,8 +500,10 @@ def section_body(sec, prev, nxt, surahs, explained):
              % ('<div class="en-only">' + lead_paras(sec["lead"]) + '</div>',
                 '<div class="ar-only">' + lead_paras(sec["leadAr"], True) + '</div>'))
     if all(it.get("when") for it in sec["items"]):
-        h.append('<nav class="lq-whens" aria-labelledby="lq-whens-h"><p class="lq-whens-h" id="lq-whens-h">%s</p><ul>%s</ul></nav>'
-                 % (two("Which of these is you today? Tap it to go to its verse.",
+        h.append('<nav class="lq-whens" aria-labelledby="lq-whens-h"><h2 class="lq-whens-h" id="lq-whens-h">%s</h2>'
+                 '<p class="lq-count">%s</p><ul>%s</ul></nav>'
+                 % (two(esc(counted(sec, n)), esc(counted(sec, n, True))),
+                    two("Which of these is you today? Tap it to go to its verse.",
                         "أيّ هذه المواقف موقفك اليوم؟ اضغط عليه لتصل إلى آيته."),
                     "".join('<li><a href="life/%s.html#v-%d-%d"><span class="lq-whens-t">%s</span><span class="lq-whens-r">%s</span></a></li>'
                             % ((sec["id"],) + parse_ref(it["v"])[:2] +
@@ -509,6 +518,36 @@ def section_body(sec, prev, nxt, surahs, explained):
              % (two("%d verses in this section:" % n if n != 1 else "1 verse:",
                     ("%s في هذا القسم:" % arabic_count(n))), chips))
     return section_rest(h, sec, prev, nxt, surahs, explained)
+
+
+def counted(sec, n, ar=False):
+    """"29 Quran verses about money, …" / «٢٩ آية عن الرزق…»"""
+    return arabic_count(n) + sec["findAr"][len("آيات"):] if ar else "%d %s" % (n, sec["find"])
+
+
+def moments(sec, ar=False):
+    """What a search result says under the title: two of the page's own
+    moments, so that a reader sees his own day in it, then what is there. The
+    same two in both languages."""
+    n = verses_in(sec["items"])
+    fits = lambda x: x and len(x) <= 64 and not re.search("[“”«»{?؟]", x)
+    two_of = [it for it in sec["items"] if fits(it.get("when")) and fits(it.get("whenAr"))][:2]
+    if len(two_of) < 2:
+        return ""
+    if ar:
+        return ("لمواقف مثل «%s» أو «%s»: %s بمعانيها بكلامٍ بسيط، وكيف تعيشها، وأمثلة من يومك."
+                % (tuple(it["whenAr"].rstrip(".") for it in two_of) + (arabic_count(n),)))
+    low = lambda x: x[0].lower() + x[1:].rstrip(".")
+    return ("For moments like “%s” or “%s”: %d Quran verses with simple meanings and everyday examples."
+            % (tuple(low(it["when"]) for it in two_of) + (n,)))
+
+
+def titled(sec, ar=False):
+    """The page's name in a search result: the words people type come first."""
+    t = sec["findAr" if ar else "find"]
+    if t[-1] in "?؟" or len(t) > (56 if ar else 66):
+        return t
+    return t + ("، مع شرح بسيط وأمثلة" if ar else ": simple meaning and examples")
 
 
 def short_ar(surahs, v):
@@ -649,35 +688,39 @@ def build():
     for i, sec in enumerate(sections):
         prev = sections[i - 1] if i > 0 else None
         nxt = sections[i + 1] if i + 1 < len(sections) else None
-        title = "%s: Quran verses, and how to live them" % sec["title"]
         files["life/%s.html" % sec["id"]] = bvp.page(
-            title, desc_of(sec), SITE + "life/%s.html" % sec["id"], header, footer, head,
+            titled(sec), moments(sec) or desc_of(sec), SITE + "life/%s.html" % sec["id"], header, footer, head,
             section_body(sec, prev, nxt, surahs, explained), stamp, "life/%s.html" % sec["id"],
             bvp.crumbs_ld([("The Quran in Your Life", SITE + "life.html"), (sec["title"], None)]),
-            title_ar="%s: آياتٌ من القرآن، وكيف تعيشها" % sec["titleAr"], desc_ar=desc_of(sec, True))
+            title_ar=titled(sec, True), crumb_ar=sec["titleAr"],
+            desc_ar=moments(sec, True) or desc_of(sec, True))
     files["life.html"] = bvp.page(
-        "%s — living by the Quran, day by day" % index["title"],
+        "Quran verses by topic: %d areas of life, with simple meaning and examples" % len(sections),
         desc_of(index),
         SITE + "life.html", header, footer, root_head,
         hub_body(index, sections, surahs, explained), stamp, "life.html",
-        title_ar="%s — العيش بالقرآن يومًا بيوم" % index["titleAr"], desc_ar=desc_of(index, True))
+        title_ar="آيات القرآن حسب الموضوع: %s بابًا من أبواب الحياة، بشرح بسيط وأمثلة" % AR_DIGITS(len(sections)), desc_ar=desc_of(index, True))
     return files, sections
 
 
-def sitemap_text(files):
+def mine(path):
+    return path == "life.html" or path.startswith("life/")
+
+
+def sitemap_text(files, days):
     """The site's own rows, then these pages, then the verse and surah pages'
     rows — the order build-verse-pages.py keeps too (it keeps every row that is
     not its own, then writes its own after them), so neither undoes the other."""
     sm = io.open(os.path.join(REPO, "sitemap.xml"), encoding="utf-8").read()
     lines = [l for l in sm.split(NL) if l.strip() and "</urlset>" not in l]
-    mine = lambda l: ("/life/" in l) or ("/life.html<" in l)
+    ours = lambda l: ("/life/" in l) or ("/life.html<" in l)
     theirs = lambda l: "/verse/" in l or "/surah/" in l
-    root = [l for l in lines if not mine(l) and not theirs(l)]
+    root = [l for l in lines if not ours(l) and not theirs(l)]
     verse = [l for l in lines if theirs(l)]
     rows = []
     for name in sorted(files, key=lambda n: (n != "life.html", n)):
-        rows.append("  <url><loc>%s%s</loc><changefreq>monthly</changefreq><priority>%s</priority></url>"
-                    % (SITE, name, "0.8" if name == "life.html" else "0.7"))
+        rows.append("  <url><loc>%s%s</loc><lastmod>%s</lastmod><priority>%s</priority></url>"
+                    % (SITE, name, days[name], "0.9" if name == "life.html" else "0.8"))
     return NL.join(root + rows + verse + ["</urlset>"]) + NL
 
 
@@ -822,7 +865,8 @@ def main():
     if "--counts" in sys.argv or "--set-counts" in sys.argv:
         return count_claims(load()[1], fix="--set-counts" in sys.argv)
     files, sections = build()
-    sm = sitemap_text(files)
+    marks, days = bvp.site_days(files, mine)
+    sm = sitemap_text(files, days)
     sw = sw_text(sections)
     li = life_index_js(sections)
     lf = life_find_js(sections)
@@ -833,6 +877,8 @@ def main():
             stale.append("sitemap.xml")
         if io.open(os.path.join(REPO, "sw.js"), encoding="utf-8").read() != sw:
             stale.append("sw.js")
+        if not os.path.exists(bvp.SITE_LASTMOD) or io.open(bvp.SITE_LASTMOD, encoding="utf-8").read() != marks:
+            stale.append("tools/explain/site-lastmod.txt")
         lip = os.path.join(REPO, LIFE_INDEX)
         if not os.path.exists(lip) or io.open(lip, encoding="utf-8").read() != li:
             stale.append(LIFE_INDEX)
@@ -853,6 +899,7 @@ def main():
         io.open(os.path.join(REPO, name), "w", encoding="utf-8", newline="").write(content)
     io.open(os.path.join(REPO, "sitemap.xml"), "w", encoding="utf-8", newline="").write(sm)
     io.open(os.path.join(REPO, "sw.js"), "w", encoding="utf-8", newline="").write(sw)
+    io.open(bvp.SITE_LASTMOD, "w", encoding="utf-8", newline="").write(marks)
     io.open(os.path.join(REPO, LIFE_INDEX), "w", encoding="utf-8", newline="").write(li)
     io.open(os.path.join(REPO, LIFE_FIND), "w", encoding="utf-8", newline="").write(lf)
     cards = sum(len(s["items"]) for s in sections)

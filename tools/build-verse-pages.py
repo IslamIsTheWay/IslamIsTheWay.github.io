@@ -782,9 +782,10 @@ def crumbs_ld(trail):
 
 
 def page(title, desc, url, header, footer, head, body, stamp, self_path, ld="", scripts_list=None,
-         title_ar=None, desc_ar=None, by_content=False):
+         title_ar=None, desc_ar=None, by_content=False, crumb_ar=None):
     """title/desc are the English page's; title_ar/desc_ar its Arabic twin's
-    (ar/<self_path>, written by tools/arpages.py from the two hint tags)."""
+    (ar/<self_path>, written by tools/arpages.py from the hint tags); crumb_ar
+    is the page's short Arabic name for the twin's breadcrumb."""
     if not (title_ar and desc_ar):
         raise SystemExit(self_path + ": no Arabic title/description for its Arabic twin")
     foot = footer.replace('href="#feedback"', 'href="%s#feedback"' % self_path)
@@ -798,7 +799,7 @@ def page(title, desc, url, header, footer, head, body, stamp, self_path, ld="", 
                .replace("@@DESC@@", html.escape(desc, quote=True))
                .replace("@@URL@@", url)
                .replace("@@TWINS@@", arpages.twin_block(self_path))
-               .replace("@@HINTS@@", arpages.hints(title_ar, desc_ar)) + ld +
+               .replace("@@HINTS@@", arpages.hints(title_ar, desc_ar, crumb_ar)) + ld +
            "</head>\n<body>\n" + header + "\n" + body + "\n" + foot + "\n" + scripts +
            "</body>\n</html>\n")
     return out
@@ -1172,10 +1173,60 @@ def lastmod(files):
     return "".join(rows), days
 
 
-def sitemap_text(files, days):
-    """sitemap.xml with the hand-written root entries kept as they are and the
-    verse and surah pages written after them — regenerated every run."""
+SITE_LASTMOD = os.path.join(REPO, "tools", "explain", "site-lastmod.txt")
+
+
+def site_days(files, mine):
+    """The same for the other generated pages (life/, miracles/, …), in
+    tools/explain/site-lastmod.txt: "path words-hash day". Every generator
+    keeps its own rows (those for which mine(path) is true) and leaves the
+    others' alone. Returns the new file's text and path -> day."""
+    old = {}
+    if os.path.exists(SITE_LASTMOD):
+        for l in io.open(SITE_LASTMOD, encoding="utf-8"):
+            p = l.split()
+            if len(p) == 3:
+                old[p[0]] = p[1:]
+    today, days = datetime.date.today().isoformat(), {}
+    rows = {p: v for p, v in old.items() if not mine(p)}
+    for path, text in files.items():
+        body = text[text.index("<section"): text.rindex("</section>")]
+        w = hashlib.md5(re.sub(r"(?:<[^>]+>|\s)+", " ", body).encode("utf-8")).hexdigest()[:8]
+        was = old.get(path)
+        days[path] = was[1] if was and was[0] == w else today
+        rows[path] = [w, days[path]]
+    return "".join("%s %s %s\n" % (p, rows[p][0], rows[p][1]) for p in sorted(rows)), days
+
+
+def root_days(sm):
+    """The day each MAIN page (index.html, quran.html, …) last changed. What
+    such a page says is mostly drawn from its own scripts, so the page counts
+    as changed when its text or one of those scripts did: not the scripts that
+    every page loads (menus, sharing, translation), and not the stamps."""
+    shared = {"main.js", "nav.js", "i18n.js", "share.js", "stamp.js", "sitesearch.js", "account.js", "offline.js", "listen.js",
+              "reciters.js", "surah-names.js"}
+    files = {}
+    for loc in re.findall(r"<loc>%s([a-z-]*(?:\.html)?)</loc>" % re.escape(SITE), sm):
+        name = loc or "index.html"
+        if name in ("life.html", "miracles.html") or not os.path.exists(os.path.join(REPO, name)):
+            continue            # those two are written, and dated, by their own builders
+        t = io.open(os.path.join(REPO, name), encoding="utf-8").read()
+        body = re.sub(r"\?v=\d+", "", t[t.index("<main") if "<main" in t else t.index("</header>"): t.rindex("</body>")])
+        own = sorted(set(re.findall(r'src="js/([a-z0-9-]+\.js)', t)) - shared)
+        marks = [hashlib.md5(io.open(os.path.join(REPO, "js", j), "rb").read().replace(b"\r\n", b"\n")).hexdigest()
+                 for j in own if os.path.exists(os.path.join(REPO, "js", j))]
+        files[name] = "<section>" + body + " ".join(marks) + "</section>"
+    return site_days(files, lambda p: "/" not in p and p not in ("life.html", "miracles.html"))
+
+
+def sitemap_text(files, days, roots=None):
+    """sitemap.xml with the hand-written root entries kept (only their day is
+    written here, see root_days) and the verse and surah pages after them —
+    regenerated every run."""
     sm = io.open(os.path.join(REPO, "sitemap.xml"), encoding="utf-8").read()
+    for name, day in (roots or {}).items():
+        loc = "<loc>%s%s</loc>" % (SITE, "" if name == "index.html" else name)
+        sm = re.sub(re.escape(loc) + r"(?:<lastmod>[^<]*</lastmod>)?", lambda m: loc + "<lastmod>%s</lastmod>" % day, sm, count=1)
     keep = [l for l in sm.split(NL) if l.strip() and "/verse/" not in l and "/surah/" not in l and "</urlset>" not in l]
     rows = []
     for path in sorted((p for p in files if not p.startswith("ar/")), key=lambda p: (
@@ -1228,7 +1279,9 @@ def main():
     files, names_js = build()
     marks, days = lastmod(files)
     out = dict(files)
-    out["sitemap.xml"] = sitemap_text(files, days)
+    site_marks, roots = root_days(io.open(os.path.join(REPO, "sitemap.xml"), encoding="utf-8").read())
+    out["sitemap.xml"] = sitemap_text(files, days, roots)
+    out["tools/explain/site-lastmod.txt"] = site_marks
     out["js/surah-names.js"] = names_js
     out["tools/explain/pages-lastmod.txt"] = marks
     stale, extra = [], []

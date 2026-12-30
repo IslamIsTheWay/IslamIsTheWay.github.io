@@ -4,6 +4,8 @@
   icon: "🕯️",
   title: "When you see no way out",
   titleAr: "حين لا ترى مخرجًا",
+  find: "Quran verses for when you lose hope, for depression and thoughts of suicide",
+  findAr: "آيات عن اليأس والاكتئاب والتفكير في الانتحار، وعن الأمل بالله",
   tile: "When life is too heavy, when you feel alone, or when you no longer want to go on.",
   tileAr: "حين تثقل الحياة عليك، أو تشعر بالوحدة، أو لا تريد أن تستمرّ.",
   keys: ["despair", "hopeless", "no way out", "i want to die", "suicidal", "suicide", "hurting myself", "depression", "depressed", "lonely", "loneliness", "i feel alone", "panic", "exhausted", "i can't go on", "اليأس", "مفيش امل", "لا امل", "عايز اموت", "اريد ان اموت", "الانتحار", "ايذاء النفس", "اكتئاب", "مكتئب", "حاسس اني لوحدي", "تعبت من الحياة", "مخنوق", "مش قادر اكمل", "=وحيد", "=الوحدة", "انا وحيد", "انا وحيدة", "اشعر بالوحدة", "حاسس بالوحدة", "i feel hopeless", "nobody loves me", "life has no meaning", "i hate myself", "محدش بيحبني", "مكتئبة", "حاسس بالياس", "زهقت من الدنيا", "بكره نفسي", "ماليش قيمة", "الحياة ملهاش معنى"],

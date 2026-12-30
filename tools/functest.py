@@ -2252,9 +2252,9 @@ def life_guide_sections_and_arabic(ctx):
     font = pg.evaluate("() => getComputedStyle(document.querySelector('.lq-verse .q-hafs')).fontFamily")
     check("KFGQPC Hafs" in font, "the verses are not set in the Mushaf's font (%s)" % font)
     check(pg.evaluate("() => document.fonts.check('24px \"KFGQPC Hafs\"')"), "the Mushaf's font did not load")
-    # a verse chip jumps to its card, clear of the sticky header
-    target = pg.evaluate("() => document.querySelectorAll('.lq-chips a')[5].getAttribute('href').split('#')[1]")
-    pg.click(".lq-chips a >> nth=5")
+    # a moment in the list at the top jumps to its card, clear of the sticky header
+    target = pg.evaluate("() => document.querySelectorAll('.lq-whens a')[5].getAttribute('href').split('#')[1]")
+    pg.click(".lq-whens a >> nth=5")
     # the site scrolls smoothly, and a long page takes a while: wait for the
     # card to stop moving rather than for a fixed time
     top = pg.evaluate("""async id => { let last = null;
@@ -2266,7 +2266,11 @@ def life_guide_sections_and_arabic(ctx):
         }
         return last; }""", target)
     head = pg.evaluate("() => document.querySelector('header').getBoundingClientRect().bottom")
-    check(head - 2 <= top <= 160, "the chip for %s left its card at %dpx (header ends at %dpx)" % (target, top, head))
+    check(head - 2 <= top <= 160, "the moment of %s left its card at %dpx (header ends at %dpx)" % (target, top, head))
+    # the page is named in the words people search with, and counts its verses truly
+    named = pg.evaluate("() => [document.title, document.querySelector('.lq-whens h2 .en-only').textContent]")
+    check(named[0].startswith("Quran verses about money") and named[1].startswith("%d Quran verses about money" % want),
+          "the money page is called %r" % named)
     # an area with a moment on every card opens with the list of its moments,
     # each leading to its card (30 Dec 2026); the hub asks what is on your mind
     timed = 0
@@ -2283,7 +2287,7 @@ def life_guide_sections_and_arabic(ctx):
             check(got["list"] == got["cards"] and got["lost"] == 0, "%s: its list of moments does not lead to its cards: %r" % (pg2, got))
         else:
             check(got["chips"] >= got["cards"], "%s: a verse has no chip: %r" % (pg2, got))
-    check(timed >= 17, "only %d areas open with their moments" % timed)
+    check(timed == len(tiles), "only %d of %d areas open with their moments" % (timed, len(tiles)))
     # Listen plays the card's own verse
     first = cards[0]["id"].split("-")
     pg.evaluate("() => { window.__played = []; }")

@@ -4,6 +4,8 @@
   icon: "⛓️",
   title: "Addiction: drugs, drink, gambling and betting apps",
   titleAr: "الإدمان: المخدّرات والخمر والقمار والمراهنات",
+  find: "Quran verses about addiction, alcohol, drugs and gambling",
+  findAr: "آيات عن الإدمان والخمر والمخدرات والقمار",
   tile: "For the one who wants to stop, and for the family that is trying to help.",
   tileAr: "لمن يريد أن يتوقّف، وللأسرة التي تحاول أن تساعده.",
   keys: ["addiction", "drugs", "hashish", "weed", "alcohol", "gambling", "betting", "betting apps", "sports betting", "casino", "smoking", "vaping", "my son is an addict", "relapse", "quit drugs", "الادمان", "المخدرات", "الحشيش", "الخمر", "الكحول", "القمار", "المراهنات", "تطبيقات المراهنات", "الرهان", "الميسر", "السجائر", "الفيب", "ابني مدمن", "انتكاسة", "الترامادول", "الحبوب المخدرة", "=drinking", "drinking alcohol", "i drink alcohol", "stop drinking", "quit smoking", "i am addicted", "my husband drinks", "my husband is an addict", "السجاير", "التدخين", "ابطل سجاير", "ابطل السجاير", "ابطل تدخين", "ابطل حشيش", "ابطل مخدرات", "بشرب حشيش", "بشرب خمرة", "جوزي بيشرب", "جوزي مدمن", "اخويا مدمن", "خسرت فلوسي في المراهنات"],

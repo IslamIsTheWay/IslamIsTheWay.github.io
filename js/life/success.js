@@ -4,6 +4,8 @@
   icon: "🎉",
   title: "When things go well: success and joy",
   titleAr: "حين يفتح الله عليك: النجاح والفرح",
+  find: "Quran verses about success, joy and gratitude",
+  findAr: "آيات عن النجاح والتوفيق والفرح وشكر النعم",
   tile: "You passed, you got the job, the bad time is over. What does Allah ask of you now?",
   tileAr: "نجحت، أو حصلت على الوظيفة، أو انتهت الأيّام الصعبة. فماذا يطلب الله منك الآن؟",
   keys: ["success", "happiness", "joy", "good news", "promotion", "passed the exam", "celebrating", "gratitude", "pride", "النجاح", "نجحت", "الفرح", "خبر حلو", "ترقية", "اتوظفت", "نجاح الثانوية", "شكر النعمة", "سجود الشكر", "الغرور بعد النجاح", "احتفال", "ربنا كرمني", "i passed my exam", "i passed my exams", "i graduated", "my son passed", "i got promoted", "i got the job", "نجحت في الامتحان", "نجحت في", "ابني نجح", "بنتي نجحت", "النجاح في الامتحان", "اترقيت", "اتقبلت في الشغل", "ربنا كرمنا", "عندي خبر حلو", "اتخرجت", "اتخرج", "حفلة التخرج", "التخرج", "ابني اتخرج", "بنتي اتخرجت", "my graduation", "graduation"],

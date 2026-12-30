@@ -4,6 +4,8 @@
   icon: "🧣",
   title: "Your looks: the mirror, clothes and hijab",
   titleAr: "شكلك: المرآة والملابس والحجاب",
+  find: "Quran verses about beauty, body image, hijab and clothes",
+  findAr: "آيات عن الجمال والثقة بالنفس واللباس والحجاب",
   tile: "The mirror, filters, tattoos, hijab, the first white hair: what Allah looks at.",
   tileAr: "المرآة، والفلاتر، والوشم، والحجاب، وأوّل شعرةٍ بيضاء: إلى ماذا ينظر الله؟",
   keys: ["my looks", "body image", "mirror", "beauty", "ugly", "plastic surgery", "tattoo", "hijab", "dyeing hair", "شكلي", "مش عاجبني شكلي", "انا وحش", "انا وحشة", "عمليات التجميل", "الوشم", "الحجاب", "صبغ الشعر", "الشيب", "اللبس", "الموضة", "الثقة بالنفس في الشكل", "الفلاتر", "i hate my looks", "hate how i look", "i hate my face", "i hate my body", "i am ugly", "شكلي وحش", "مش راضية عن شكلي", "مش راضي عن شكلي", "اهتم بشكلي"],

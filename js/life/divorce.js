@@ -4,6 +4,8 @@
   icon: "💔",
   title: "When a marriage ends: divorce",
   titleAr: "حين ينتهي الزواج: الطلاق",
+  find: "Quran verses about divorce, separation and the children",
+  findAr: "آيات عن الطلاق والانفصال والعدة ونفقة الأولاد",
   tile: "Before you say the word, the money, the children in the middle, and life after it.",
   tileAr: "قبل أن تقول الكلمة، والمال، والأولاد في الوسط، والحياة بعده.",
   keys: ["divorce", "divorced", "separation", "i want a divorce", "my husband divorced me", "my wife wants a divorce", "broken marriage", "الطلاق", "طلاق", "مطلقة", "مطلق", "جوزي طلقني", "طلقت مراتي", "مراتي عايزة تتطلق", "الانفصال", "بعد الطلاق", "هنتطلق", "حقوق المطلقة", "getting divorced", "get a divorce", "divorce my wife", "divorce my husband", "my parents are divorcing", "اطلق مراتي", "عايز اطلق", "عايزة اطلق", "اتطلقت", "عايز يطلقني", "هطلق مراتي", "اهلي بيتطلقوا", "ابويا وامي بيتطلقوا", "جوازي بيخلص"],

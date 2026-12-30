@@ -4,6 +4,8 @@
   icon: "🍽️",
   title: "Halal food, and what is on your plate",
   titleAr: "الطعام الحلال، وما في طبقك",
+  find: "Quran verses about halal food, pork and eating",
+  findAr: "آيات عن الطعام الحلال ولحم الخنزير والأكل والشرب",
   tile: "Is this meat allowed? The sweets, the fish, the invitation next door: what the Quran says.",
   tileAr: "هل هذا اللحم حلال؟ والحلوى والسمك ودعوة الجيران: ماذا يقول القرآن؟",
   keys: ["halal", "halal food", "halal meat", "haram food", "is it halal", "pork", "gelatin", "ingredients", "hunting", "seafood", "حلال ولا حرام", "الاكل الحلال", "اللحم الحلال", "الطعام الحرام", "لحم الخنزير", "الجيلاتين", "المكونات", "الصيد", "السمك", "الذبح", "التسمية على الاكل", "اكل الحرام", "الاطعمة المحرمة", "halal or haram food", "what can muslims eat", "what food is haram", "ايه الاكل الحلال", "هل الاكل ده حلال", "اكل حلال"],

@@ -4,6 +4,8 @@
   icon: "🧿",
   title: "Magic, the evil eye and horoscopes",
   titleAr: "السحر والعين والأبراج",
+  find: "Quran verses about magic, the evil eye, jinn and horoscopes",
+  findAr: "آيات عن السحر والعين والجن والأبراج",
   tile: "Fortune tellers, star signs, amulets, bad luck and fear of jinn: what is true, and what protects you.",
   tileAr: "العرّافون، والأبراج، والتمائم، والتشاؤم، والخوف من الجنّ: ما الصحيح منها، وما الذي يحميك.",
   keys: ["black magic", "evil eye", "horoscope", "star sign", "zodiac", "fortune teller", "tarot", "coffee cup reading", "palm reading", "amulet", "blue bead", "bad luck", "jinn", "ruqyah", "someone did magic on me", "الحسد", "الابراج", "حظك اليوم", "برجك", "قراءة الفنجان", "قراءة الكف", "العراف", "تميمة", "الخرزة الزرقاء", "التشاؤم", "النحس", "الرقية", "معمول لي عمل", "الشيخ الروحاني", "=magic", "magic in islam", "is magic real", "=العين", "العين والحسد", "العين حق", "اصابة بالعين", "عين اصابتني", "الدجالين", "=الجن", "الخوف من الجن", "هل الجن موجود", "المس من الجن", "ممسوس", "=السحر", "السحر حقيقي", "حكم السحر", "علاج السحر", "اعراض السحر", "السحر الاسود", "مسحور", "مسحورة", "عامل لي سحر", "عاملين لي عمل", "عامل لي عمل", "bad omen", "محسود", "محسودة", "برج الحمل", "برج الثور", "برج الاسد", "برج العقرب"],

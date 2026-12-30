@@ -4,6 +4,8 @@
   icon: "🌍",
   title: "Colour, class and origin",
   titleAr: "اللون والطبقة والأصل",
+  find: "Quran verses about racism, equality and looking down on people",
+  findAr: "آيات عن العنصرية والمساواة بين الناس",
   tile: "Racism, family pride, looking down on the poor, on workers, on refugees and on people without a name.",
   tileAr: "العنصريّة، والتفاخر بالعائلة، واحتقار الفقير والعامل واللاجئ ومن لا أصل له في عيون الناس.",
   keys: ["racism", "racist", "skin colour", "dark skin", "social class", "poor people", "refugees", "foreigners", "family name", "tribe", "arrogance", "looking down on people", "housemaid", "doorman", "العنصرية", "عنصري", "لون البشرة", "اسمر", "الطبقية", "الطبقات", "اللاجئين", "الاجانب", "اصل وفصل", "ابن ناس", "التكبر على الناس", "الخادمة", "البواب", "يتيم مجهول النسب", "=origin", "=القبيلة", "اسم العائلة", "احتقار الفقراء", "they look down on me", "because i am black", "because i am poor", "علشان لوني", "بيحتقروني", "بيحتقروني علشان فقير", "بيحتقروني علشان شغلي", "يحتقرونني لأنني فقير", "بيبصولي من فوق", "رفضوني علشان فقير", "فرق المستوى"],

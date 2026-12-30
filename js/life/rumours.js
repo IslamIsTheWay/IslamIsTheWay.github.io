@@ -4,6 +4,8 @@
   icon: "📰",
   title: "News, rumours and “forward this”",
   titleAr: "الأخبار والإشاعات و«انشرها»",
+  find: "Quran verses about rumours, fake news and checking first",
+  findAr: "آيات عن الإشاعات ونقل الكلام والتأكد من الأخبار",
   tile: "Before you believe it, before you share it, and when the rumour is about you.",
   tileAr: "قبل أن تصدّق، وقبل أن تنشر، وحين تكون الإشاعة عنك أنت.",
   keys: ["rumours", "rumors", "fake news", "forward this message", "gossip", "scandal", "false accusation", "spreading lies", "conspiracy", "screenshots", "chain message", "الاشاعات", "الشائعات", "اخبار كاذبة", "انشرها", "ارسلها", "النميمة", "فضيحة", "اتهام باطل", "تصوير شاشة", "رسالة متداولة", "=news", "=الاخبار", "الاخبار الكاذبة", "خبر كاذب", "سمعت خبر", "بيقولوا عليا", "بيتكلموا عليا", "الناس بتتكلم عليا", "طلعوا عليا اشاعة", "اشاعة", "people talk about me", "a rumour about me", "اخبار الحرب", "نظرية المؤامرة"],
