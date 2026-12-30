@@ -265,8 +265,18 @@ function iitwTermIndex() {
    So the text is split into words, harakat stripped, and the common attached
    prefixes (و ف ب ك ل and the definite article) and a trailing ta marbuta are
    peeled off before comparing. */
+/* Two words that are spelt like a term and are another word: المحرّم
+   ("forbidden", with a shadda on its ر) is not a mahram, and سنة beside a
+   number or a count is a year, not the Sunnah. The ruling on bank interest
+   was explaining both (30 December 2026). */
+const IITW_NOT_TERMS = [
+  /[ء-ي]*م[ً-ْ]*ح[ً-ْ]*ر[ً-ِْ]*ّ[ً-ْ]*م[ء-ْ]*/g,
+  /[ء-ي]*سنة(?=[ ،]*[٠-٩0-9])/g,
+  /([٠-٩0-9]|ألف|مئة|مائة|كلّ?|منذ)[ ،]+سنة(?![ء-ي])/g
+];
 function iitwArabicWords(text) {
-  const stripped = String(text || "").replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, "");
+  text = IITW_NOT_TERMS.reduce((s, rx) => s.replace(rx, " "), String(text || ""));
+  const stripped = text.replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, "");
   const out = new Set();
   stripped.split(/[^ء-ي]+/).filter(Boolean).forEach(w => {
     out.add(w);

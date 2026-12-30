@@ -12,7 +12,7 @@
   see: [
     { href: "life/faith.html", en: "Faith: knowing Allah", ar: "الإيمان: معرفة الله" },
     { href: "life/questions.html", en: "When you want to ask", ar: "حين تريد أن تسأل" },
-    { href: "quran.html#surah-21-30", en: "One of the verses about creation, and what was found later (the 🔬 button)", ar: "آيةٌ من آيات الخلق، وما اكتُشف بعدها (زرّ 🔬)" }
+    { href: "miracles/big-bang.html", en: "A verse about how everything began, and what science found", ar: "آيةٌ عن بداية كلّ شيء، وما اكتشفه العلم" }
   ],
   items: [
     { v: "14:10",

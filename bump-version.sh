@@ -50,6 +50,10 @@ run tools/build-verse-pages.py
 # with the same shell and the same stamp, so it runs after the verse pages.
 run tools/build-life-pages.py
 
+# The Quran and what science found (miracles.html, miracles/*.html) — built from
+# js/miracles.js, with the life guide's parts, so after it.
+run tools/build-miracle-pages.py
+
 # The Arabic twins (ar/<page>, sitemap-ar.xml, the hreflang links), copied
 # from the finished English pages, so this runs last: after the stamp and
 # after both generators. See tools/arpages.py.

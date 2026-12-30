@@ -193,6 +193,21 @@
       "سورة " + sm.arabic + "، الآية " + toArabicDigits(a) + " (" + toArabicDigits(s) + ":" + toArabicDigits(a) + ")") + '</div>';
   }
 
+  /* A verse that has a card of its own in js/miracles.js: the way to it. The
+     words are the verse pages' (miracle_html in tools/build-verse-pages.py). */
+  function mirHtml(s, a) {
+    var list = (typeof MIRACLES !== "undefined" && MIRACLES[s]) || [];
+    return list.filter(function (c) {
+      var r = c.v.split(":")[1].split("-");
+      return a >= +r[0] && a <= +(r[1] || r[0]);
+    }).map(function (c) {
+      var no = c.grade === "not-established", to = ' <a href="miracles/' + c.slug + '.html">';
+      return '<p class="vp-miracle">🔬 ' + both(
+        (no ? "What people say about this verse:" : "This verse and what science found:") + to + c.title + " →</a>",
+        (no ? "ممّا يُقال عن هذه الآية:" : "هذه الآية وما اكتشفه العلم:") + to + c.titleAr + " ←</a>") + '</p>';
+    }).join("");
+  }
+
   function fill(box, s, a, ok) {
     var under = entryOf(s, a).under;
     var t = (typeof iitwTadabburFor === "function") ? iitwTadabburFor(s) : null;
@@ -201,6 +216,7 @@
       (under ? '<button type="button" class="xp-under" onclick="iitwJumpToTadabburVerse(' + under + ')">🧠 ' +
         both("Explained word by word together with verse " + under + " ↑", "شُرحت كلمةً كلمةً مع الآية " + toArabicDigits(under) + " ↑") + '</button>' : "") +
       (typeof iitwRaghibAyahHtml === "function" ? iitwRaghibAyahHtml(s, a) : "") +
+      mirHtml(s, a) +
       (ok ? "" : failHtml()) +
       /* Its own page (verse/<surah>-<ayah>.html, tools/build-verse-pages.py;
          every verse has one): the address to share, and the one search

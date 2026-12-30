@@ -27,6 +27,8 @@
      data-surah, data-ayah      which verse (for the file name and the link)
      data-ref, data-ref-ar      the reference, in each language
      data-plain, data-plain-ar  the plain sentence, in each language
+     data-path                  the page to send people to, when it is not the
+                                verse's own (miracles/<slug>.html)
    and the verse itself is read from data-verse, or from the element named by
    data-verse-from (a CSS selector), so the Arabic is never retyped here.
 ------------------------------------------------------------- */
@@ -44,7 +46,7 @@
   /* The explanation's page, in the language the picture is in: an Arabic
      reader's friend opens the Arabic page (ar/verse/…, tools/arpages.py). */
   function versePath(d) {
-    return (isArabicUI() ? "/ar/verse/" : "/verse/") + d.surah + "-" + d.ayah + ".html";
+    return (isArabicUI() ? "/ar/" : "/") + (d.path || "verse/" + d.surah + "-" + d.ayah + ".html");
   }
 
   /* Break text into lines that fit `max` pixels at the context's current
@@ -91,9 +93,10 @@
       ctx.fillStyle = "#ffffff";
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
-      ctx.direction = "ltr";
-      ctx.font = "600 44px Poppins, Arial, sans-serif";
-      ctx.fillText("Live by the Quran", W / 2, 75);
+      // in the reader's language, like the sentence below it
+      ctx.direction = ar ? "rtl" : "ltr";
+      ctx.font = ar ? "58px Amiri, serif" : "600 44px Poppins, Arial, sans-serif";
+      ctx.fillText(ar ? "عِش بالقرآن" : "Live by the Quran", W / 2, ar ? 80 : 75);
 
       var maxW = W - 180;
       var FRAME_TOP = 226, FRAME_BOTTOM = H - 150 - 40;     // inside the gold frame
@@ -194,6 +197,7 @@
     return {
       surah: el.getAttribute("data-surah"),
       ayah: el.getAttribute("data-ayah"),
+      path: el.getAttribute("data-path") || "",
       verse: verseText(el),
       ref: el.getAttribute("data-ref") || "",
       refAr: el.getAttribute("data-ref-ar") || "",

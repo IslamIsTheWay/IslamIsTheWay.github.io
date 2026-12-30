@@ -178,7 +178,7 @@ const PRECACHE_CONTENT = [
   "./js/reciters.js", "./js/listen.js", "./js/share.js", "./js/surah-names.js",
   /* The Quran in Your Life, verse by verse: the reader's 🌱 "Live this verse"
      button reads its notes from here (written by tools/build-life-pages.py). */
-  "./js/life-index.js", "./js/life-find.js", "./js/readfirst.js",
+  "./js/life-index.js", "./js/life-find.js", "./js/miracles-index.js", "./js/readfirst.js",
   /* The verse and surah pages carry no version in themselves; this tells
      their scripts which one the site is (written by bump-version.sh). */
   "./js/stamp.js"
@@ -221,6 +221,23 @@ const LIFE_SECTIONS = [
 ];
 PRECACHE_CONTENT.push("./life.html");
 for (const id of LIFE_SECTIONS) PRECACHE_CONTENT.push("./life/" + id + ".html");
+/* The Quran and what science found: miracles.html and a page for each card.
+   WRITTEN BY tools/build-miracle-pages.py from js/miracles.js, like the list
+   above; its --check fails when it is behind. */
+const MIRACLE_PAGES = [
+  "romans-will-win", "three-hundred-and-nine", "sky-guarded-roof", "night-chases-day", "pillars-you-cannot-see",
+  "was-the-moon-once-lit", "big-bang", "sun-runs", "round-earth", "sky-was-smoke",
+  "expanding-universe", "places-of-the-stars", "smaller-than-an-atom", "winds", "mountains",
+  "deep-sea", "clouds-and-hail", "two-seas", "rain-and-springs", "sea-on-fire",
+  "iron", "two-years-of-nursing", "skin-and-pain", "tight-chest", "embryo",
+  "three-darknesses", "boy-or-girl", "fingertips", "mixed-drop", "forelock",
+  "mosquito", "things-you-do-not-know", "milk", "honey", "fly",
+  "spider", "pairs", "fire-from-a-green-tree", "seven-heavens", "sunlight-and-moonlight",
+  "pharaohs-body", "moving-mountains", "moon-split", "travel-to-space", "rose-in-the-sky",
+  "number-19", "ostrich-egg", "black-holes", "at-tariq", "sky-that-gives-back"
+];
+PRECACHE_CONTENT.push("./miracles.html");
+for (const id of MIRACLE_PAGES) PRECACHE_CONTENT.push("./miracles/" + id + ".html");
 /* The Arabic twins: ar/<page>, written by tools/arpages.py (28 December
    2026). BOTH languages are saved: the language switch goes to the other
    address, and offline that address must be there too. It costs about 1MB
@@ -229,10 +246,11 @@ for (const id of LIFE_SECTIONS) PRECACHE_CONTENT.push("./life/" + id + ".html");
    tools/arpages.py: its --check compares. */
 const AR_TOP = ["index.html", "quran.html", "prophets.html", "companions.html", "hadith.html",
   "sunnah.html", "stories.html", "judgement.html", "golden.html", "guidance.html",
-  "life.html", "verify.html", "courses.html", "search.html"];
+  "life.html", "miracles.html", "verify.html", "courses.html", "search.html"];
 PRECACHE_CONTENT.push("./ar/");
 for (const p of AR_TOP) PRECACHE_CONTENT.push("./ar/" + p);
 for (const id of LIFE_SECTIONS) PRECACHE_CONTENT.push("./ar/life/" + id + ".html");
+for (const id of MIRACLE_PAGES) PRECACHE_CONTENT.push("./ar/miracles/" + id + ".html");
 
 /* Hosts handled specially. The reader's fallback (used only if
    js/quran-text.js failed to load) takes the Arabic from quran.com and the

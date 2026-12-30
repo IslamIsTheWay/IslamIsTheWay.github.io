@@ -451,7 +451,7 @@ async function openSurah(surah) {
              js/miracles.js before touching anything here: every card is
              GRADED, and one of them is graded not-established on purpose. -->
         ${iitwMiraclesFor(surah.n) ? `<button onclick="iitwToggleMiracle()" class="rq-btn rq-mir" id="rqMirBtn"
-                title="What this verse said before anyone could check it"><span class="en-only">🔬 The verse and what was found</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">🔬 الآية وما اكتُشف بعدها</span></button>` : ""}
+                title="What this verse said before anyone could check it"><span class="en-only">🔬 What science found</span><span class="ar-only" dir="rtl" style="font-family:'Amiri',serif;">🔬 ما اكتشفه العلم</span></button>` : ""}
         <!-- No 📜 button. Ar-Raghib al-Isfahani's explanation is part of the
              🧠 one: inside the same box under each verse (the owner, 22
              December 2026: two panels "separate the two"). -->
@@ -1133,31 +1133,40 @@ function iitwMiraclesHtml(surahNum) {
            '<span class="en-only">' + c.title + '</span>' +
            '<span class="ar-only" dir="rtl">' + c.titleAr + '</span>' +
            iitwMirGrade(c.grade) + '</div>';
+    /* the label's reason; a card may carry its own (the moon-splitting one:
+       the event is in the Quran, only the photo is not established) */
+    var G = (I.grades && I.grades[c.grade]) || {};
+    h += '<p class="mir-why"><span class="en-only">' + (c.why || G.why || "") + '</span>' +
+         '<span class="ar-only" dir="rtl">' + (c.whyAr || G.whyAr || "") + '</span></p>';
 
     h += '<div class="mir-which">' +
          '<button type="button" class="tad-jump" onclick="iitwJumpToTadabburVerse(' + c.ayah + ')">' +
            '<span class="en-only">verse ' + c.ayah + '</span>' +
            '<span class="ar-only" dir="rtl">الآية ' + num(c.ayah) + '</span></button>' +
-         '<span class="en-only"> — tap to open the surah there</span>' +
-         '<span class="ar-only" dir="rtl"> — انقُر لتفتح السورة عندها</span></div>';
+         '<span class="en-only"> — tap to go to it in the surah</span>' +
+         '<span class="ar-only" dir="rtl"> — اضغط لتذهب إليها في السورة</span></div>';
 
-    h += '<div class="mir-verse" dir="rtl" data-speak>' + c.verse + '</div>';
+    h += '<div class="mir-verse" dir="rtl" data-speak><span class="q-hafs">﴿' + c.verse + '﴾</span></div>';
     h += '<div class="mir-verse-en en-only">' + c.verseEn + '</div>';
+    h += '<div class="mir-short"><span class="en-only">' + c.short + '</span>' +
+         '<span class="ar-only" dir="rtl">' + c.shortAr + '</span></div>';
 
-    h += iitwMirBlock("📖 ", "What the verse says", "ما تقوله الآية", c.says, c.saysAr, "mir-says");
-    h += iitwMirBlock("🕰️ ", "How it was read before any of this was known",
-                      "كيف قُرئت قبل أن يُعرف شيءٌ من هذا", c.classical, c.classicalAr, "mir-classical");
-    h += iitwMirBlock("🔬 ", "What is established now", "ما ثبت اليوم", c.science, c.scienceAr, "mir-science");
-    h += iitwMirBlock("📅 ", "When it became checkable", "متى صار ممكنَ التحقّق", c.when, c.whenAr, "mir-when");
-    if (c.caution || c.cautionAr) {
-      h += iitwMirBlock("⚠️ ", "Before you quote it", "قبل أن تنقلها", c.caution, c.cautionAr, "mir-caution");
-    }
+    /* the same headings as the card's own page (tools/build-miracle-pages.py) */
+    h += iitwMirBlock("📖 ", "What the verse says", "ماذا تقول الآية", c.says, c.saysAr, "mir-says");
+    h += iitwMirBlock("🕰️ ", "How the first Muslims understood it", "كيف فهمها المسلمون الأوائل",
+                      c.classical, c.classicalAr, "mir-classical");
+    h += iitwMirBlock("🔬 ", "What we know today", "ماذا نعرف اليوم", c.science, c.scienceAr, "mir-science");
+    h += iitwMirBlock("📅 ", "Since when we know it", "منذ متى نعرفه", c.when, c.whenAr, "mir-when");
+    h += iitwMirBlock("⚠️ ", "Before you share it", "قبل أن تنشرها", c.caution, c.cautionAr, "mir-caution");
+    h += '<a class="mir-more" href="miracles/' + c.slug + '.html">' +
+         '<span class="en-only">Its own page, to read or to send →</span>' +
+         '<span class="ar-only" dir="rtl">صفحتها وحدها، للقراءة أو للإرسال ←</span></a>';
     h += '</div>';
   });
 
   h += '<div class="mir-foot">' +
-       '<span class="en-only">Nothing here is offered as proof that the Quran is a science book — it is not, and it does not ask to be read as one. The claim is narrower and harder to answer: this is what the words say, and this is the date anyone could first have checked them.</span>' +
-       '<span class="ar-only" dir="rtl">وليس شيءٌ ممّا هنا مقدَّمًا على أنّ القرآن كتابُ علومٍ تجريبيّة — فليس كذلك، ولا يطلب أن يُقرأ كذلك. وإنما الدعوى أضيقُ من ذلك وأعسرُ على الردّ: هذا ما تقوله الألفاظ، وهذا تاريخُ أوّلِ يومٍ صار فيه التحقّقُ ممكنًا.</span></div>';
+       '<span class="en-only">' + (I.foot || "") + ' <a class="mir-more" href="miracles.html">All the verses like these →</a></span>' +
+       '<span class="ar-only" dir="rtl">' + (I.footAr || "") + ' <a class="mir-more" href="miracles.html">كلّ الآيات المشابهة ←</a></span></div>';
 
   h += '</div>';
   return h;
@@ -1173,9 +1182,9 @@ function iitwToggleMiracle() {
   if (btn) {
     btn.classList.toggle("armed", open);
     btn.innerHTML =
-      '<span class="en-only">🔬 ' + (open ? "Hide" : "The verse and what was found") + '</span>' +
+      '<span class="en-only">🔬 ' + (open ? "Hide" : "What science found") + '</span>' +
       '<span class="ar-only" dir="rtl" style="font-family:\'Amiri\',serif;">🔬 ' +
-        (open ? "إخفاء" : "الآية وما اكتُشف بعدها") + '</span>';
+        (open ? "إخفاء" : "ما اكتشفه العلم") + '</span>';
   }
   if (open && window.applyI18n) window.applyI18n();
 }

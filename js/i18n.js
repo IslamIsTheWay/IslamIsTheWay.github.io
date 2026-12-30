@@ -25,6 +25,8 @@ const AR = {
   "The Golden Age of Islam": "العصر الذهبي للإسلام",
   "Guidance": "التوجيه",
   "Quran in Life": "القرآن في حياتك",
+  "Scientific Miracles": "الإعجاز العلمي",
+  "Scientific miracles in the Quran": "الإعجاز العلمي في القرآن",
   "The Quran in Your Life": "القرآن في حياتك",
   "1267 verses across 52 areas of life — faith, prayer, family, money, neighbours, justice, your tongue, the earth — each with what it says, how to live it, and examples from an ordinary day.":
     "١٢٦٧ آيةً في ٥٢ بابًا من أبواب الحياة — الإيمان، والصلاة، والأسرة، والمال، والجيران، والعدل، واللسان، والأرض — ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ.",
@@ -253,6 +255,8 @@ const AR = {
   "WhatsApp number (digits only, with country code)": "رقم واتساب (أرقامًا فقط، مع رمز الدولة)",
   "Demo lesson video link (YouTube etc. — leave empty to hide the Demo button)": "رابط الدرس التعريفيّ (يوتيوب أو غيره — اتركه فارغًا ليختفي الزرّ)",
   "Recently Added": "أحدث الإضافات",
+  "Fifty claims about the Quran and science, checked one by one: the Big Bang, the embryo, the two seas, the Romans, iron, the number 19. For each one: the verse, how the first scholars understood it, what we know today, and an honest label that says how strong it is.": "خمسون موضوعًا عن القرآن والعلم، فُحصت واحدًا واحدًا: الانفجار العظيم، والجنين، والبحران، والروم، والحديد، والرقم ١٩. ولكلٍّ منها: الآية، وكيف فهمها العلماء الأوائل، وماذا نعرف اليوم، وكلمةٌ صريحةٌ تقول ما قوّتها.",
+  "See them all": "شاهدها كلّها",
   "Ar-Raghib al-Isfahani on the Quran": "الراغب الأصفهاني على القرآن",
   "His own explanation of the verses: through the first five surahs from his tafsir, and after them from his dictionary of the Quran — now as far as Surah Al-Mumtahanah. Every word of his is checked letter by letter against the printed book, every verse he connects is in the Mushaf's own text, and the page he said it on is printed with it.": "شرحه بنصّه للآيات: في السور الخمس الأولى من تفسيره، وبعدها من كتابه «المفردات» — وقد بلغ الآن سورة الممتحنة. كلّ كلمةٍ من كلامه مطابَقةٌ على الكتاب المطبوع حرفًا حرفًا، وكلّ آيةٍ يربط بها بخطّ المصحف، ومعها الصفحة التي قالها فيها.",
   "Night reading, bigger text, and one search": "قراءةٌ ليليّة، وخطٌّ أكبر، وبحثٌ واحد",
@@ -1513,11 +1517,11 @@ function iitwTidyArabicRef(t) {
      its own page (also on the life/ and verse/ pages, which have <base>).
    ============================================================ */
 const IITW_AR_PAGE = /^\/ar\//.test(location.pathname);
-/* The hand-written pages with a twin. Every life/ and verse/ page has one
+/* The hand-written pages with a twin. Every life/, miracles/ and verse/ page has one
    too. The same list as TOP in tools/arpages.py: its --check compares. */
 const IITW_TWIN_TOP = ["index.html", "quran.html", "prophets.html", "companions.html", "hadith.html",
   "sunnah.html", "stories.html", "judgement.html", "golden.html", "guidance.html",
-  "life.html", "verify.html", "courses.html", "search.html"];
+  "life.html", "miracles.html", "verify.html", "courses.html", "search.html"];
 
 /* "quran.html#surah-2-255" -> "ar/quran.html#surah-2-255"; null when the
    link is not to a page with a twin. The same rule as twin_href() in
@@ -1532,7 +1536,7 @@ function iitwTwinHref(raw) {
   if (path === "." || path === "./") path = "index.html";
   else if (path.indexOf("./") === 0) path = path.slice(2);
   if (!path || path.indexOf("ar/") === 0) return null;
-  if (IITW_TWIN_TOP.indexOf(path) < 0 && !/^(?:life|verse|surah)\/[a-z0-9-]+\.html$/.test(path)) return null;
+  if (IITW_TWIN_TOP.indexOf(path) < 0 && !/^(?:life|miracles|verse|surah)\/[a-z0-9-]+\.html$/.test(path)) return null;
   return lead + "ar/" + path + rest;
 }
 

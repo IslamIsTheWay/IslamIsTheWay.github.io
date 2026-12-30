@@ -26,6 +26,7 @@ PAGES = ["index.html", "sunnah.html", "hadith.html", "golden.html", "prophets.ht
          "guidance.html?q=how%20do%20I%20treat%20my%20parents",
          "guidance.html?q=I%20lost%20my%20job"]
 PAGES += ["life/" + f for f in sorted(os.listdir(os.path.join(ROOT, "life"))) if f.endswith(".html")]
+PAGES += ["miracles.html"] + ["miracles/" + f for f in sorted(os.listdir(os.path.join(ROOT, "miracles"))) if f.endswith(".html")]
 PAGES += ["verse/" + f for f in ("1-1.html", "2-255.html", "2-286.html", "3-190.html", "18-10.html", "94-5.html")]
 
 VC = [7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,110,98,135,112,78,118,64,77,

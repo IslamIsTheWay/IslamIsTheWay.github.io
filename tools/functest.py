@@ -54,7 +54,7 @@ def check(cond, msg):
 # there, so a test in Arabic opens it directly (twin=False opens the English
 # address and lets the redirect happen, which is what the redirect tests want).
 AR_TWIN = re.compile(r"^(?:(?:index|quran|prophets|companions|hadith|sunnah|stories|judgement|golden|guidance|"
-                     r"life|verify|courses|search)\.html|life/[a-z-]+\.html|verse/[0-9a-z-]+\.html|surah/[0-9]+\.html)(?=$|[?#])")
+                     r"life|miracles|verify|courses|search)\.html|(?:life|miracles)/[a-z0-9-]+\.html|verse/[0-9a-z-]+\.html|surah/[0-9]+\.html)(?=$|[?#])")
 
 
 def ar_address(page):
@@ -710,7 +710,7 @@ def quran_tadabbur_covers_the_long_surahs(ctx):
     total = pg.evaluate("Object.keys(TADABBUR).reduce((n,k) => n + (TADABBUR[k].ayat||[]).length, 0)")
     check(total >= 430, "the tadabbur file has %d verse entries, fewer than the 430 written" % total)
     sci = pg.evaluate("Object.keys(MIRACLES).length")
-    check(sci >= 13, "the science panel covers %d surahs, fewer than the 13 written" % sci)
+    check(sci >= 35, "the science panel covers %d surahs, fewer than the 35 written" % sci)
     # a new entry, drawn in full: its own words and the verse it links to
     pg.goto(BASE + "quran.html#surah-9-6", wait_until="networkidle")
     pg.wait_for_selector("#ayah-6 .xp-btn", timeout=20000)
@@ -1044,7 +1044,9 @@ def guidance_situation_search(ctx):
     pg.wait_for_timeout(400)
     check(len(pg.inner_text("#guidanceResults").strip()) > 5, "an empty question gave no prompt to describe the situation")
     for query, words in (("I feel anxious and worried about the future", ("anxi", "worr", "distress", "grief")),
-                         ("أشعر بالقلق والخوف", ("القلق", "الهم", "الخوف", "الحزن", "hamm", "anxi"))):
+                         # not "hamm": "[O Muhammad]" in a verse the deep search brings later met it,
+                         # so the test passed or failed by how busy the computer was
+                         ("أشعر بالقلق والخوف", ("distress", "الكرب", "القلق"))):
         pg.fill("#situationInput", query)
         pg.click("button[onclick='findGuidance()']")
         pg.wait_for_timeout(1800)
@@ -1905,6 +1907,114 @@ def miracles_romans_pharaoh_space(ctx):
     t = pg.locator("#mi-30-2").inner_text()
     check("هرقل" in t and not re.search("[A-Za-z]{3,}", t), "the Arabic Romans card shows English: %r"
           % [w for w in re.findall("[A-Za-z]{3,}", t)][:5])
+    return pg
+
+
+@scenario
+def a_ruling_has_an_address_and_names_both_sides(ctx):
+    """30 December 2026: guidance.html#ruling-<id> opens the subject the ruling
+    stands in; only the first subject used to be drawn, so such a link led
+    nowhere. The ruling on bank interest says what is agreed (riba is
+    forbidden) and what is not (whether a deposit is a loan), with both sides
+    named; and its glossary does not take المحرّم for a mahram, or a year for
+    the Sunnah. The money pages of the life guide lead to it."""
+    for lang in ("en", "ar"):
+        pg = open_page(ctx, "guidance.html#ruling-fq-bank-interest", lang=lang)
+        r = pg.evaluate("""() => { const e = document.getElementById('ruling-fq-bank-interest'); return e && e.getClientRects().length
+            ? { top: Math.round(e.getBoundingClientRect().top), text: e.innerText, terms: [...e.querySelectorAll('.term-ar')].map(x => x.textContent.trim()) } : null; }""")
+        check(r and -5 <= r["top"] < 400, "the link to one ruling does not open it (%s): %s" % (lang, r and r["top"]))
+        for name in (("Dar al-Ifta", "International Islamic Fiqh Academy", "Most scholars") if lang == "en" else ("دار الإفتاء المصرية", "مجمع الفقه الإسلامي الدولي", "أكثر العلماء")):
+            check(name in r["text"], "the ruling on bank interest does not name %r (%s)" % (name, lang))
+        check("محرم" not in r["terms"] and "سنة" not in r["terms"] and "ربا" in r["terms"], "its glossary explains the wrong words: %s" % r["terms"])
+        pg.close()
+    pg = open_page(ctx, "life/money.html")
+    check(visible_count(pg, "a[href='guidance.html#ruling-fq-bank-interest']") == 1, "life/money.html does not lead to the ruling on bank interest")
+    return pg
+
+
+@scenario
+def miracle_pages_found_and_honest(ctx):
+    """30 December 2026: each card of js/miracles.js has a page of its own
+    (tools/build-miracle-pages.py), so that it can be found and sent. The list
+    shows every card and its counts are the cards'; the label stands above the
+    verse, and the moon's card says that the event is certain and only the
+    photo is not; the shared picture carries the page's own address; the
+    verse's page and the reader's box lead to it. Both searches find a card by
+    a whole phrase, print its label with it, and never by half of one: "a boy
+    and a girl" in a question on inheritance is not that card's subject."""
+    stub = ("window.__shared=null;navigator.canShare=()=>true;"
+            "navigator.share=(d)=>{window.__shared={n:d.files.length,text:d.text};return Promise.resolve();};")
+    pg = open_page(ctx, "miracles.html")
+    r = pg.evaluate("""() => { const n = g => document.querySelectorAll('.mp-tile .mir-' + g).length;
+      return { by: ['strong', 'partial', 'not-established'].map(n), tiles: [...document.querySelectorAll('.mp-tile')].map(a => a.getAttribute('href')),
+        said: [...document.querySelectorAll('.mp-labels .mp-n .en-only')].map(x => parseInt(x.textContent)),
+        menu: !!document.querySelector('header a[href="miracles.html"]') }; }""")
+    check(len(set(r["tiles"])) >= 50 and sum(r["by"]) == len(r["tiles"]), "miracles.html lists %d cards: %s" % (len(r["tiles"]), r["by"]))
+    check(r["by"] == r["said"], "miracles.html says %s cards for its labels and shows %s" % (r["said"], r["by"]))
+    check(r["menu"], "the menu does not lead to miracles.html")
+    dead = pg.evaluate("""async list => { const bad = []; await Promise.all(list.map(async u => {
+        const x = await fetch(u); if (!x.ok) bad.push(u); })); return bad; }""", r["tiles"])
+    check(not dead, "cards whose page does not open: %s" % dead)
+    pg.close()
+    for lang in ("en", "ar"):
+        pg = open_page(ctx, "miracles/moon-split.html", lang=lang, extra=stub)
+        r = pg.evaluate("""() => { const g = document.querySelector('.mp-grade'), v = document.querySelector('.lq-verse .q-hafs');
+          return { above: !!(g.compareDocumentPosition(v) & 4), font: getComputedStyle(v).fontFamily, why: g.innerText, blocks: document.querySelectorAll('.mp-block').length,
+                   text: document.querySelector('.mp-page').innerText }; }""")
+        check(r["above"] and "KFGQPC" in r["font"] and r["blocks"] == 5, "moon-split (%s): the label is not above the verse, or a part is missing: %r" % (lang, {k: r[k] for k in ("above", "font", "blocks")}))
+        check(("both Sahihs" if lang == "en" else "ثابتٌ في القرآن والصحيحين") in r["why"], "moon-split (%s): its label no longer says the event is certain: %r" % (lang, r["why"]))
+        if lang == "ar":
+            left = re.findall("[A-Za-z]{3,}", r["text"])
+            check("/ar/miracles/" in pg.url and not left, "the Arabic page shows English: %r" % left[:5])
+            left = re.findall("[A-Za-z]{3,}", pg.evaluate("async () => { const d = new DOMParser().parseFromString(await (await fetch('ar/miracles.html')).text(), 'text/html');"
+                              " d.querySelectorAll('script,style,.en-only').forEach(x => x.remove()); return d.querySelector('.mp-hub').textContent; }"))
+            check(not left, "ar/miracles.html shows English: %r" % left[:5])
+        pg.wait_for_timeout(1200)
+        pg.click(".share-verse")
+        # the picture waits for its fonts: how long that takes is the computer's
+        # business, not this test's
+        for _ in range(60):
+            sh = pg.evaluate("() => window.__shared")
+            if sh: break
+            pg.wait_for_timeout(250)
+        check(sh and sh["n"] == 1 and sh["text"].endswith(("/ar" if lang == "ar" else "") + "/miracles/moon-split.html"), "the picture is not shared with its page (%s): %r" % (lang, sh))
+        check(not pg._errors, "errors on the page: %s" % pg._errors[:2])
+        pg.close()
+    # the verse's own page, and the box under the verse in the reader
+    pg = open_page(ctx, "verse/21-30.html")
+    check(visible_count(pg, ".vp-miracle a[href='miracles/big-bang.html']") == 1, "verse/21-30.html does not lead to the card about it")
+    pg.goto(BASE + "quran.html#surah-21-30", wait_until="load")
+    pg.wait_for_selector("#ayah-30 .xp-btn", timeout=20000)
+    pg.click("#ayah-30 .xp-btn")
+    pg.wait_for_selector("#ayah-30 .tad-ayah[data-full='1']", timeout=15000)
+    check(visible_count(pg, "#ayah-30 .vp-miracle a[href='miracles/big-bang.html']") == 1, "the reader's box under 21:30 does not lead to the card about it")
+    pg.close()
+    # both searches
+    ask = {"الانفجار العظيم في القرآن": "big-bang", "is the earth flat in the quran": "round-earth", "معجزة الرقم ١٩": "number-19", "هل القمر كان مضيء زمان": "was-the-moon-once-lit",
+           "did the moon really split": "moon-split", "البصمة في القران": "fingertips", "two seas do not mix": "two-seas", "جثة فرعون": "pharaohs-body", "honey in the quran": "honey",
+           "scientific miracles in the quran": "", "الإعجاز العلمي في القرآن": ""}
+    never = ("i have a boy and a girl how do i divide the inheritance", "عندي ولد وبنت وعايز اقسم الميراث", "child sex abuse", "هل الذهب حرام", "ابني عنده حساسية من اللبن",
+             "my car broke down", "i am pregnant and afraid", "كيف أبدأ يومي", "معجزات النبي")
+    pg = open_page(ctx, "guidance.html")
+    pg.evaluate("deepSearch = () => {}")
+    find = """q => { document.getElementById('situationInput').value = q; findGuidance();
+      return [...document.querySelectorAll('#guidanceResults .gd-miracles a')].map(a => [a.getAttribute('href').replace('miracles/', '').replace('.html', ''), !!a.querySelector('.mir-grade')]); }"""
+    for q, slug in ask.items():
+        got = pg.evaluate(find, q)
+        check([slug or "miracles", bool(slug)] in got, "Guidance: %r did not reach the card %s with its label: %s" % (q, slug or "(all)", got))
+    for q in never:
+        check(not pg.evaluate(find, q), "Guidance: %r was answered by a card on the Quran and science" % q)
+    first = pg.evaluate("q => { document.getElementById('situationInput').value = q; findGuidance(); const h = document.querySelectorAll('#guidanceResults h3')[1]; return h ? h.textContent : ''; }", "big bang")
+    check("what science found" in first, "\"big bang\" is answered first by something else: %r" % first)
+    pg.close()
+    pg = open_page(ctx, "search.html", lang="ar")
+    find = "q => { document.getElementById('searchInput').value = q; runSearch(q); return [...document.querySelectorAll('#searchResults a[href*=\"miracles\"]')].map(a => a.getAttribute('href').replace(/^(ar\\/)?(miracles\\/)?/, '').replace('.html', '')); }"
+    for q, slug in ask.items():
+        got = pg.evaluate(find, q)
+        check((slug or "miracles") in got, "the site search: %r did not reach %s: %s" % (q, slug or "miracles.html", got))
+    for q in never:
+        got = pg.evaluate(find, q)
+        check(not got, "the site search: %r found a card on the Quran and science: %s" % (q, got))
     return pg
 
 

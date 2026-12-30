@@ -997,6 +997,8 @@ function iitwStaffMessagesKey() {
        and the panel adds them up under "The Quran in Your Life". */
     if (window.location.pathname.indexOf("/verse/") >= 0) page = "verse";
     if (window.location.pathname.indexOf("/surah/") >= 0) page = "surah";
+    /* miracles.html and the pages of its cards, together */
+    if (window.location.pathname.indexOf("/miracles/") >= 0) page = "miracles";
     iitwCountOnce("total", "iitw-session");
     iitwCountOnce("page-" + page, "iitw-pv-" + page);
   } catch (e) {}
@@ -1503,6 +1505,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const path = window.location.pathname;
   const current = path.indexOf("/verse/") >= 0 || path.indexOf("/surah/") >= 0 ? "quran.html"
                 : path.indexOf("/life/") >= 0 ? "life.html"
+                : path.indexOf("/miracles/") >= 0 ? "miracles.html"
                 : (path.split("/").pop() || "index.html");
   document.querySelectorAll("nav.main-nav a").forEach(link => {
     const file = (link.getAttribute("href") || "").split("#")[0].split("/").pop();

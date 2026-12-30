@@ -21,7 +21,9 @@ PAGES = ["index.html", "quran.html", "guidance.html", "judgement.html", "golden.
          # two of the generated verse pages: the index, and a long entry
          "verse/index.html", "verse/2-255.html",
          # the Quran in Your Life: the guide, and its longest section
-         "life.html", "life/money.html"]
+         "life.html", "life/money.html",
+         # the Quran and what science found: the list, and one card
+         "miracles.html", "miracles/moon-split.html"]
 WIDTH = 375
 MIN_TAP = 36          # CSS px of hit area. Apple asks 44 and the stylesheet
                       # gives 44 to every control it can; 36 is the floor a

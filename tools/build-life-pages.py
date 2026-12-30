@@ -533,10 +533,10 @@ def section_rest(h, sec, prev, nxt, surahs, explained):
                             for x in sec["see"])))
     pager = ['<nav class="vp-pager lq-pager">']
     if prev:
-        pager.append('<a href="life/%s.html">%s</a>' % (prev["id"], two("← " + esc(prev["title"]), esc(prev["titleAr"]) + " →")))
+        pager.append('<a href="life/%s.html">%s</a>' % (prev["id"], two("← " + esc(prev["title"]), "→ " + esc(prev["titleAr"]))))
     pager.append('<a href="life.html" class="vp-reader">%s</a>' % two("All areas of life", "كلّ أبواب الحياة"))
     if nxt:
-        pager.append('<a href="life/%s.html">%s</a>' % (nxt["id"], two(esc(nxt["title"]) + " →", "← " + esc(nxt["titleAr"]))))
+        pager.append('<a href="life/%s.html">%s</a>' % (nxt["id"], two(esc(nxt["title"]) + " →", esc(nxt["titleAr"]) + " ←")))
     pager.append("</nav>")
     h.append("".join(pager))
     h.append("</div></section>")

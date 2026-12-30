@@ -479,14 +479,18 @@ Quran page and more miracles; new areas in "The Quran in your life"; above all, 
 
 How a new area is written: tools/life-drafts/README.md.
 
+- **The scientific miracles have pages of their own, 30 December.** miracles.html and
+  miracles/<slug>.html, 50 of them in both languages, written by tools/build-miracle-pages.py
+  from js/miracles.js (15 new cards, the 35 older ones read again in at-Tabari, al-Qurtubi and
+  Ibn Kathir and in the science, and rewritten in plain words). See PART 52 of the handoff.
+- **The ruling on bank interest is honest now** (js/scholars.js `fq-bank-interest`): riba is
+  forbidden by agreement; whether a bank deposit is a loan is where scholars differ. Both sides
+  are named with their source. A link opens one ruling: guidance.html#ruling-<id>.
+
 **Still open, in this order**
-1. A page of its own for the scientific miracles (they live inside the Quran page only, so
-   Google has no address for them).
-2. js/scholars.js `fq-bank-interest` says "the scholars are agreed": some official bodies in
-   Egypt allowed fixed bank returns, so state the difference honestly.
-3. The moment line (`when` / `whenAr`) for the older 706 cards of the life guide.
-4. Home page cards (index.html, story-1, story-2, revival, rise, gc-consumer) in simple words.
-5. Guidance: a person's name first («قصة ابي بكر»), ghusl words, the Dajjal pointer.
-6. offlinecheck, sitecheck, contrastaudit and searchcheck on the current build.
-7. ar-Raghib in plain Arabic; new explained verses; the QuranEnc translation picker.
-8. Ask him: may sitemap-ar.xml be submitted in Search Console, and may IndexNow be run?
+1. The moment line (`when` / `whenAr`) for the older 706 cards of the life guide.
+2. Home page cards (index.html, story-1, story-2, revival, rise, gc-consumer) in simple words.
+3. Guidance: a person's name first («قصة ابي بكر»), ghusl words, the Dajjal pointer.
+4. offlinecheck, sitecheck, contrastaudit and searchcheck on the current build.
+5. ar-Raghib in plain Arabic; new explained verses; the QuranEnc translation picker.
+6. Ask him: may sitemap-ar.xml be submitted in Search Console, and may IndexNow be run?

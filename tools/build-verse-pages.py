@@ -870,7 +870,31 @@ def under_entry(ayat, n):
 
 
 # ---------------------------------------------------------------- the verse page
-def verse_body(sn, n, meta, qt, entry, ayat, cards, surahs):
+def miracle_links():
+    """(surah, verse) -> the cards of js/miracles.js about it, whose pages are
+    miracles/<slug>.html (tools/build-miracle-pages.py)."""
+    out = {}
+    for s, cards in load_const(os.path.join(REPO, "js", "miracles.js"), "MIRACLES").items():
+        for c in cards:
+            r = c["v"].split(":")[1].split("-")
+            for a in range(int(r[0]), int(r[-1]) + 1):
+                out.setdefault((int(s), a), []).append(c)
+    return out
+
+
+def miracle_html(cards):
+    """One line under the explanation; the same words as mirHtml in js/explain.js."""
+    out = ""
+    for c in cards:
+        no = c["grade"] == "not-established"
+        out += ('<p class="vp-miracle">🔬 <span class="en-only">%s <a href="miracles/%s.html">%s →</a></span>'
+                '<span class="ar-only" dir="rtl">%s <a href="miracles/%s.html">%s ←</a></span></p>\n'
+                % ("What people say about this verse:" if no else "This verse and what science found:", c["slug"], html.escape(c["title"], quote=False),
+                   "ممّا يُقال عن هذه الآية:" if no else "هذه الآية وما اكتشفه العلم:", c["slug"], html.escape(c["titleAr"], quote=False)))
+    return out
+
+
+def verse_body(sn, n, meta, qt, entry, ayat, cards, surahs, miracles=()):
     last = len(qt["a"])
     en = (qt.get("e") or [""] * last)[n - 1] or ""
     verse = qt["a"][n - 1].replace("\u00a0", " ").strip()
@@ -892,15 +916,16 @@ def verse_body(sn, n, meta, qt, entry, ayat, cards, surahs):
                       'with verse %d →</span><span class="ar-only" dir="rtl">🧠 شُرحت كلمةً كلمةً مع الآية %s ←</span></a>'
                       % (sn, u, u, ar_digits(u)))
         inner = life + (box % parts if parts else "")
+    inner += miracle_html(miracles)
     nav = '<nav class="vp-pager">'
     if n > 1:
         nav += ('<a href="verse/%d-%d.html"><span class="en-only">← Verse %d</span>'
-                '<span class="ar-only" dir="rtl">الآية %s →</span></a>' % (sn, n - 1, n - 1, ar_digits(n - 1)))
+                '<span class="ar-only" dir="rtl">→ الآية %s</span></a>' % (sn, n - 1, n - 1, ar_digits(n - 1)))
     nav += ('<a href="quran.html#surah-%d-%d" class="vp-reader"><span class="en-only">Open in the Quran reader</span>'
             '<span class="ar-only" dir="rtl">افتحها في المصحف</span></a>' % (sn, n))
     if n < last:
         nav += ('<a href="verse/%d-%d.html"><span class="en-only">Verse %d →</span>'
-                '<span class="ar-only" dir="rtl">← الآية %s</span></a>' % (sn, n + 1, n + 1, ar_digits(n + 1)))
+                '<span class="ar-only" dir="rtl">الآية %s ←</span></a>' % (sn, n + 1, n + 1, ar_digits(n + 1)))
     nav += ('</nav>\n<p class="vp-all"><a href="surah/%d.html#v%d"><span class="en-only">The whole of Surah %s, verse by verse, '
             'with its meaning →</span><span class="ar-only" dir="rtl">سورة %s كاملةً، آيةً آيةً، بمعانيها ←</span></a></p>'
             % (sn, n, meta["name"], meta["arabic"]))
@@ -1005,13 +1030,13 @@ def surah_body(sn, meta, qt, surahs, story):
     nav = '<nav class="vp-pager">'
     if sn > 1:
         p = surahs[sn - 1]
-        nav += ('<a href="surah/%d.html"><span class="en-only">← Surah %s</span><span class="ar-only" dir="rtl">سورة %s →</span></a>'
+        nav += ('<a href="surah/%d.html"><span class="en-only">← Surah %s</span><span class="ar-only" dir="rtl">→ سورة %s</span></a>'
                 % (sn - 1, p["name"], p["arabic"]))
     nav += ('<a href="verse/index.html" class="vp-reader"><span class="en-only">All 114 surahs</span>'
             '<span class="ar-only" dir="rtl">كلّ السور</span></a>')
     if sn < 114:
         p = surahs[sn + 1]
-        nav += ('<a href="surah/%d.html"><span class="en-only">Surah %s →</span><span class="ar-only" dir="rtl">← سورة %s</span></a>'
+        nav += ('<a href="surah/%d.html"><span class="en-only">Surah %s →</span><span class="ar-only" dir="rtl">سورة %s ←</span></a>'
                 % (sn + 1, p["name"], p["arabic"]))
     h.append(nav + "</nav>\n</div></section>")
     return "".join(h)
@@ -1053,6 +1078,8 @@ def build():
     index = life_entry(os.path.join(LIFE_DIR, "_index.js"), "_index")
     pages |= {"life/%s.html" % s for part in index["parts"] for s in part["sections"]}
     pages |= {"surah/%d.html" % s for s in surahs}
+    miracles = miracle_links()
+    pages |= {"miracles/%s.html" % c["slug"] for cards in miracles.values() for c in cards}
     pages |= {"verse/%d-%d.html" % (s, n) for s, m in surahs.items() for n in range(1, m["verses"] + 1)}
     ctx = {"pages": pages, "AR": {}, "SURAH_AR": {}}
     moulds = {k: mould(head, header, footer, stamp, k and SCRIPTS + RG_SCRIPTS, ctx) for k in (False, True)}
@@ -1085,7 +1112,7 @@ def build():
         entries = {a["n"]: a for a in ayat}
         for n in range(1, len(qt["a"]) + 1):
             entry = entries.get(n)
-            body, rg = verse_body(sn, n, meta, qt, entry, ayat, life.get((sn, n)), surahs)
+            body, rg = verse_body(sn, n, meta, qt, entry, ayat, life.get((sn, n)), surahs, miracles.get((sn, n), ()))
             en = (qt.get("e") or [""] * 300)[n - 1] or ""
             asks = [ask_of("en", sn, n), ask_of("ar", sn, n)]
             add("verse/%d-%d.html" % (sn, n), verse_titles(meta, sn, n),

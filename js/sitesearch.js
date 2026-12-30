@@ -103,6 +103,8 @@ function ssWords(text) {
        out as U+0610-U+064B, a range that holds every Arabic LETTER, and
        every Arabic search on this page returned nothing. */
     .replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, "")
+    /* «الرقم ١٩» is the number 19: the digits an Arabic keyboard types */
+    .replace(/[\u0660-\u0669]/g, function (d) { return d.charCodeAt(0) - 0x660; })
     .split(/[^A-Za-z0-9’'`ء-ي]+/).filter(Boolean);
 }
 
@@ -169,6 +171,8 @@ const SS_SECTIONS = [
    "bidah bid'ah innovation mawlid celebration البدعة البدع المولد الاحتفال"],
   ["guidance.html#adhkar", "The adhkar — morning, evening and sleep", "الأذكار — الصباح والمساء والنوم",
    "adhkar dhikr remembrance morning evening tasbih الأذكار الذكر الصباح المساء التسبيح"],
+  ["miracles.html", "Scientific miracles in the Quran: what holds up, and what does not", "الإعجاز العلمي في القرآن: ما يثبت وما لا يثبت",
+   "scientific miracle miracles sciences إعجاز الإعجاز العلمي علمي علمية العلمية معجزات المعجزات معجزة"],
   ["judgement.html", "The Day of Judgement, stage by stage", "يوم القيامة، مرحلةً مرحلة",
    "judgement judgment qiyamah resurrection scale mizan sirat bridge intercession hawd القيامة البعث الميزان الصراط الشفاعة الحوض"],
   ["judgement.html#treasure", "The mountain of gold: what he ﷺ said, and what we should do", "جبل الذهب: ماذا قال ﷺ، وماذا نفعل؟",
@@ -262,6 +266,16 @@ function ssIndex() {
         kList: own.map(ssSet), kLen: own.map(ssLen), kSaid: ssSaid(own), raw: ssPlainAr(un(c[3])) });
     });
   }
+  /* THE QURAN AND WHAT SCIENCE FOUND (js/miracles-index.js, one row for each
+     page of miracles/). Its phrases are matched whole, like the life
+     guide's. Its label ("Not established") is printed with it, so that
+     nobody meets the claim without it. */
+  if (window.MIRACLES_INDEX) window.MIRACLES_INDEX.c.forEach(function (c) {
+    const g = window.MIRACLES_INDEX.g[c[1]];
+    add({ kind: "miracle", url: "miracles/" + c[0] + ".html", title: c[3], titleAr: c[4], snip: c[5], snipAr: c[6],
+      ref: g[0], refAr: g[1], keys: c[7].join(" "), head: "", body: c[3] + " " + c[4],
+      kList: c[7].map(ssSet), kLen: c[7].map(ssLen), kSaid: ssSaid(c[7]), raw: ssPlainAr(c[4]) });
+  });
   SS_INDEX = E;
   return E;
 }
@@ -342,12 +356,21 @@ function ssPass(q, need, opts, near) {
       };
       /* a subject left with one word must BE the phrase: "are cats haram" is
          not a question about the superstition of the "black cat" */
+      /* A miracle card has the names of everyday things among its phrases —
+         "honey", «المطر» — so ONE word finds it only when that word is the
+         whole phrase, and never through the card's title; it does not answer
+         "is honey halal" (subject); it does not speak for the life guide
+         (own), which has its own cards; and a short word is not a slip of
+         the finger away from it: «الذهب» (gold) is not «الشهب» (meteors). */
+      const mir = e.kind === "miracle";
+      if (mir && near && q.length === 1 && q[0].some(function (f) { return f.length < 5; })) return;
       const inKey = e.kList.some(function (set, i) {
-        return all(q, set) || (!!opts.subject && (opts.subject.length > 1 || e.kLen[i] === 1) && all(opts.subject, set));
+        return ((!mir || q.length > 1 || e.kLen[i] === 1) && all(q, set)) ||
+               (!mir && !!opts.subject && (opts.subject.length > 1 || e.kLen[i] === 1) && all(opts.subject, set));
       });
       const inSaid = !!opts.said && e.kSaid.some(function (k) { return opts.said.indexOf(k) >= 0; });
-      if (inKey || inSaid) out.push({ entry: e, score: 6 * q.length + (inKey ? 1 : 0), key: true, own: q.length > 1 || inSaid });
-      else if (all(q, e.bSet) && ta.every(function (w) { return e.raw.indexOf(w) >= 0; })) out.push({ entry: e, score: 2 * q.length });
+      if (inKey || inSaid) out.push({ entry: e, score: 6 * q.length + (inKey ? 1 : 0), key: true, own: !mir && (q.length > 1 || inSaid) });
+      else if ((!mir || q.length > 1) && all(q, e.bSet) && ta.every(function (w) { return e.raw.indexOf(w) >= 0; })) out.push({ entry: e, score: 2 * q.length });
       return;
     }
     q.forEach(function (forms) {
@@ -396,6 +419,7 @@ const SS_KINDS = [
   { kind: "section", icon: "🧭", en: "Where the site explains it", ar: "أين يشرحه الموقع", page: "guidance.html", pageEn: "the Guidance page", pageAr: "صفحة التوجيه" },
   { kind: "life", icon: "🌱", en: "In the Quran in Your Life", ar: "في «القرآن في حياتك»", page: "life.html", pageEn: "the Quran in Your Life", pageAr: "«القرآن في حياتك»" },
   { kind: "lifecard", icon: "🌿", en: "Verses to live by on this", ar: "آياتٌ تعيش بها في هذا الموضوع", page: "life.html", pageEn: "the Quran in Your Life", pageAr: "«القرآن في حياتك»" },
+  { kind: "miracle", icon: "🔬", en: "The Quran and what science found", ar: "القرآن وما اكتشفه العلم", page: "miracles.html", pageEn: "the scientific miracles page", pageAr: "صفحة الإعجاز العلمي" },
   { kind: "surah",  icon: "📖", en: "In the Quran",       ar: "في القرآن",          page: "quran.html",           pageEn: "the Quran page",   pageAr: "صفحة القرآن" },
   { kind: "story",  icon: "📜", en: "Stories",            ar: "القصص",              page: "stories.html",         pageEn: "the Stories page", pageAr: "صفحة القصص" },
   { kind: "hadith", icon: "💬", en: "Hadith",             ar: "الأحاديث",           page: "hadith.html",          pageEn: "the Hadith page",  pageAr: "صفحة الحديث" },

@@ -9299,3 +9299,75 @@ Gemini proposed a different background for each page and made samples for
 Hadith, Prophets, Quran and a new icon, in his Gemini chat "Website Audit &
 Redesign". Nothing was downloaded or changed on the site.
 `tools/picture-audit.py` repeats the audit.
+
+# PART 52 — The scientific miracles: 50 cards, each on a page of its own (30 December 2026)
+
+The owner, 29 December: more miracles, checked, in simple words; and above everything, pages
+that people can find. The cards opened only from the 🔬 button inside the Quran reader, so
+Google had no address for them and nobody could send one.
+
+**The words** are all in js/miracles.js. Its head carries the six rules; read them first.
+Every card has: the verse (cut from js/quran-text, never typed), what it says, how the first
+Muslims understood it, what we know today, since when, what to be careful about before sharing
+it, a one-line summary, a grade, and the phrases people type. Grades:
+* `strong` — ONE card: the Romans (30:2-4). The words are clear, the fact is settled, and
+  nobody could have known it.
+* `partial` ("A fit, not a proof") — 37. The verse fits what we know, and it also has an old
+  meaning that needs no science. 6:125, 16:15, 24:40, 51:47 and 96:16 were "strong" until this
+  day; by the file's own rule they are not, because the first scholars read them without any
+  science.
+* `not-established` — 12, all in the group `claims`, and only there (the build checks it).
+  A card may carry its own `why`: the moon-splitting card says that the EVENT is in the Quran
+  and both Sahihs, and that only the NASA photo proves nothing. Never let that label stand
+  alone on that card.
+
+**The pages** are written by tools/build-miracle-pages.py (run by bump-version.sh after
+build-life-pages.py, before arpages.py; `--check` in the static checks). It writes
+miracles.html, miracles/<slug>.html, js/miracles-index.js (what the searches read), the rows
+of sitemap.xml and the list MIRACLE_PAGES in sw.js. It stops when a quotation is not the
+Mushaf's letter for letter, when the English is not the site's translation word for word, when
+Quran is typed inside a sentence, or when a language leaks into the other.
+
+**The ways in**: the menu ("Scientific Miracles", in "Read and learn"), the footer, the first
+door of the home page, Recently Added, the verse's own page and the reader's box under the
+verse (`miracle_html` in tools/build-verse-pages.py, `mirHtml` in js/explain.js: same words),
+the site search (kind "miracle") and Guidance (`iitwMiracleHits`).
+
+**How the searches match them**: whole phrases only. On Guidance the words of a phrase must
+stand in order, with one word at most between two of them ("a boy and a girl" in a question on
+inheritance is not the card about who decides it); the words that only ask (Quran, science,
+miracle, verse ...: IITW_MIR_ASK) are taken out of the question first; and when the phrase IS
+the whole question, no other authored answer may be reached by half of it. One-word phrases
+("honey") count only as the whole question. functest: `miracle_pages_found_and_honest`.
+
+**Sources of the facts** (opened on 30 December 2026):
+midge on a mosquito ncbi PMC3833289; altitude himalayanclub.org hj/71/11 and litfl.com/paul-bert;
+honey dressing FDA K072956, honey and cough Cochrane CD007094, no honey before 12 months UF/IFAS
+AA142; limb bones OpenStax Anatomy 8.5; dead water and Nansen en.wikipedia Dead_water; iron
+arXiv 1703.04540; Chinese clay seals AAFS 2021 LW1; lying and the brain PMC2693617; Innocenti
+NBK153475; spider silk eng.cam.ac.uk/node/151 and news.ubc.ca 2016/09/02; photosynthesis Nobel
+Chemistry 1988; Ibn Hazm kalemtayeb.com/safahat/item/17097; sex chromosomes PMC8941642; Cat's Eye
+science.nasa.gov; Rashad Khalifa en.wikipedia; Hertwig and Hunter embryo.asu.edu; black holes
+imagine.gsfc.nasa.gov and islamqa.info 214498; Cousteau's society, letter of 1991, reproduced
+only on wikiislam.net; Ross en.wikipedia; Himalaya crust PMC7886915; Appleton's Nobel lecture;
+al-Baydawi on 10:5 altafsir.com.
+
+Also in this release: in Arabic the arrows of "previous" and "next" pointed the wrong way on
+the verse, surah and life pages (« ← » stood on the right side of its word). hadith.html had
+it right; the generators now agree with it.
+
+## The ruling on bank interest (the same day)
+
+js/scholars.js said "On the ruling itself the scholars are agreed". They are agreed on riba, not
+on whether a bank deposit is a loan, and the official fatwa of the country most readers live in
+says the opposite of the card. It now states both, each with its source, and says which one is
+the view of most scholars and the safer one:
+* International Islamic Fiqh Academy, Resolution 10 (10/2), December 1985: iifa-aifi.org/en/32234.html
+* al-Azhar's Islamic Research Academy: conference of May 1965 (shamela.ws/book/968/1267), and its
+  council of 28 November 2002 (quoted on islamonline.net, the page on the debate about bank interest)
+* Dar al-Ifta, fatwa 5111, 25 August 2020: dar-alifta.org/ar/fatwa/details/15661
+Do not turn it back into one side only. The money cards of the life guide link to it.
+* guidance.html#ruling-<id> opens that ruling (its subject is drawn first).
+* js/terms.js: المحرّم is not a mahram, سنة beside a number is a year (IITW_NOT_TERMS).
+* js/share.js: the picture carries the site's Arabic name in Arabic.
+functest: `a_ruling_has_an_address_and_names_both_sides`.

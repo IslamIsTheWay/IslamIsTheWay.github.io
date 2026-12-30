@@ -46,7 +46,7 @@ STRUCTURAL = {
     ("js/endmap.js", "detail"): "shape",
 }
 
-SKIP = {"js/tadabbur.js", "js/life-index.js", "js/recent.js", "js/surah-names.js",
+SKIP = {"js/tadabbur.js", "js/life-index.js", "js/miracles-index.js", "js/recent.js", "js/surah-names.js",
         "js/quran-search.js", "js/sitesearch.js", "js/main.js", "js/nav.js"}
 # tadabbur.js is checked too, but on its own: it is 4 MB and has its own tools.
 
@@ -107,6 +107,9 @@ def numbers(s, arabic=False):
         s = re.sub(r"^\s*\d+\s*·\s*", "", s)                 # "١٠ · …" list numbering
         s = re.sub(r"(\d+)\s*(ألف|آلاف)", lambda m: m.group(1) + "000", s)
         s = re.sub(r"(\d+)\s*مليون", lambda m: m.group(1) + "000000", s)
+    else:                                               # "200 million" is ٢٠٠ مليون
+        s = re.sub(r"(\d+)[ -]thousand\b", lambda m: m.group(1) + "000", s)
+        s = re.sub(r"(\d+)[ -]million\b", lambda m: m.group(1) + "000000", s)
     s = re.sub(r"(?<=\d),(?=\d{3}\b)", "", s)          # 1,400 -> 1400
     s = re.sub(r"\b(\d\d)(\d\d)\s*[-–]\s*(\d\d)\b",     # 1872-76 -> 1872-1876
                lambda m: m.group(1) + m.group(2) + "-" + m.group(1) + m.group(3), s)

@@ -30,7 +30,7 @@ THE ENGLISH PAGE gets the hreflang links and one line after them: a reader
 who chose Arabic is sent to the Arabic address before anything is drawn.
 Crawlers are never sent (they keep no stored choice anyway).
 
-WHICH PAGES: TOP below, every life/*.html, verse/*.html and surah/*.html. Pages that
+WHICH PAGES: TOP below, every life/, miracles/, verse/ and surah/ page. Pages that
 are not for search (login, staff, meeting, offline, 404, home-preview, the
 angels redirect) have no twin and still switch language in place.
 
@@ -53,11 +53,11 @@ REPO = os.path.dirname(HERE)
 SITE = "https://livebythequran.com/"
 NL = "\n"
 
-# The hand-written pages with a twin (life.html is generated but lives here).
+# The hand-written pages with a twin (life.html and miracles.html are generated but live here).
 # The same list is IITW_TWIN_TOP in js/i18n.js and AR_TOP in sw.js.
 TOP = ["index.html", "quran.html", "prophets.html", "companions.html", "hadith.html",
        "sunnah.html", "stories.html", "judgement.html", "golden.html", "guidance.html",
-       "life.html", "verify.html", "courses.html", "search.html"]
+       "life.html", "miracles.html", "verify.html", "courses.html", "search.html"]
 
 # verse/ and surah/ and their twins are written together, one language each, by
 # tools/build-verse-pages.py (29 December 2026), with arabic() below; this file
@@ -83,7 +83,7 @@ def write(rel, text):
 def twins():
     """Every English page that has an Arabic twin, as a path from the root."""
     pages = list(TOP)
-    for d in ("life", "verse", "surah"):
+    for d in ("life", "miracles", "verse", "surah"):
         pages += sorted(d + "/" + f for f in os.listdir(os.path.join(REPO, d)) if f.endswith(".html"))
     return pages
 

@@ -36,7 +36,7 @@
   var PRIMARY = ["quran.html", "life.html", "golden.html", "judgement.html", "hadith.html"];
   var GROUPS = [
     { en: "Read and learn", ar: "اقرأ وتعلّم",
-      pages: ["prophets.html", "stories.html", "sunnah.html", "companions.html", "courses.html"] },
+      pages: ["miracles.html", "prophets.html", "stories.html", "sunnah.html", "companions.html", "courses.html"] },
     { en: "Check and find", ar: "تحقّق وابحث",
       pages: ["guidance.html", "verify.html", "search.html", "index.html"] }
   ];
@@ -927,7 +927,7 @@
     }
   }
   function siteUrl(path) {
-    var base = location.origin + location.pathname.replace(/\/(life|verse|surah)\/[^\/]*$/, "/").replace(/[^\/]*$/, "");
+    var base = location.origin + location.pathname.replace(/\/(life|miracles|verse|surah)\/[^\/]*$/, "/").replace(/[^\/]*$/, "");
     return base + path;
   }
 
