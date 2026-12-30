@@ -9,7 +9,7 @@ angels/angels-around-you.html 7b93b63b 2026-12-30
 angels/angels-in-the-quran.html 3c679583 2026-12-30
 angels/angels-on-the-night-journey.html 71075214 2026-12-30
 angels/israfil.html 4c443bd4 2026-12-30
-angels/jibril.html 3ec43237 2026-12-30
+angels/jibril.html be77ae3e 2026-12-30
 angels/malik.html 01bbad2d 2026-12-30
 angels/mikail.html e8ccd25f 2026-12-30
 angels/the-angel-of-death.html d373d09c 2026-12-30
@@ -217,7 +217,7 @@ judgement/small-signs-of-the-hour.html 7718ef8b 2026-12-30
 judgement/ten-major-signs-of-the-hour.html c62280e0 2026-12-30
 judgement/the-beast-of-the-earth.html 0fa2d52e 2026-12-30
 judgement/the-book-of-deeds.html 47885632 2026-12-30
-judgement/the-bridge-and-the-basin.html 5ee3d303 2026-12-30
+judgement/the-bridge-and-the-basin.html 265e4146 2026-12-30
 judgement/the-dajjal.html 7ec67f17 2026-12-30
 judgement/the-fire-from-yemen.html 2ac214ba 2026-12-30
 judgement/the-first-thing-you-are-asked-about.html 7c34eede 2026-12-30
@@ -350,11 +350,11 @@ prophets/dhul-kifl.html fc8a3684 2026-12-30
 prophets/harun.html 6a112315 2026-12-30
 prophets/hud.html e17d68d7 2026-12-30
 prophets/ibrahim.html cf6711b9 2026-12-30
-prophets/idris.html 367e0923 2026-12-30
+prophets/idris.html 78b4ceff 2026-12-30
 prophets/ilyas.html 136cfaa8 2026-12-30
-prophets/isa.html 2035ece4 2026-12-30
+prophets/isa.html d15fa5b7 2026-12-30
 prophets/ishaq.html 00b9f456 2026-12-30
-prophets/ismail.html 1fbec467 2026-12-30
+prophets/ismail.html 1fa4b8cc 2026-12-30
 prophets/lut.html 46d2c12a 2026-12-30
 prophets/muhammad.html cc192e4a 2026-12-30
 prophets/musa.html 1aaccbf1 2026-12-30
@@ -369,8 +369,8 @@ prophets/yaqub.html 1e63aa55 2026-12-30
 prophets/yunus.html 34dc9d13 2026-12-30
 prophets/yusha.html 377d972b 2026-12-30
 prophets/yusuf.html feaa1b6e 2026-12-30
-prophets/zakariya.html 239eba7e 2026-12-30
-quran.html 6f881b4e 2026-12-30
+prophets/zakariya.html 60562be5 2026-12-30
+quran.html d35c5d92 2026-12-30
 search.html df9d9d44 2026-12-30
 stories.html 8cf33088 2026-12-30
 stories/abu-dharr-slave.html 278e357d 2026-12-30
