@@ -6,7 +6,7 @@
   titleAr: "الحجّ والعمرة: الرحلة إلى البيت",
   tile: "A duty for whoever is able, the story of the House, what to leave at home, the rites, the sacrifice and the days of Mina, and living the days of Hajj even before you can go.",
   tileAr: "فريضةٌ على من استطاع، وقصّةُ البيت، وما تتركه في بيتك، والمناسك، والأضحيةُ وأيّامُ منى، وكيف تعيش أيّام الحجّ ولو لم تستطع الذهاب بعد.",
-  keys: ["hajj", "umrah", "kaaba", "udhiyah", "qurbani", "eid al-adha", "arafah", "mina", "ten days of dhul hijjah", "الحج", "العمرة", "الكعبة", "الأضحية", "عيد الأضحى", "يوم عرفة", "عرفة", "منى", "عشر ذي الحجة", "الهدي"],
+  keys: ["hajj", "umrah", "kaaba", "udhiyah", "qurbani", "eid al-adha", "arafah", "ten days of dhul hijjah", "الحج", "العمرة", "الكعبة", "الأضحية", "عيد الأضحى", "يوم عرفة", "عشر ذي الحجة", "منى وعرفات", "mina and arafah", "ذبح الهدي", "جبل عرفات"],
   lead: "Hajj is the pillar of Islam that most Muslims spend years preparing for. The Quran tells the story of the House — built by Ibrahim and Isma'il, with a prayer that people's hearts would long for it — and gives the rules of the journey in a few verses: who must go, what to leave behind, and what to remember there.\n\nMuch of it can be lived before you ever stand at 'Arafah: the saving, the intention, the patience in crowds, and the ten days of Dhul Hijjah that belong to everyone, at home or on the road.",
   leadAr: "الحجُّ ركنُ الإسلام الذي يقضي أكثرُ المسلمين سنواتٍ يستعدّون له. والقرآنُ يروي قصّةَ البيت — بناه إبراهيمُ وإسماعيل، ودعا إبراهيمُ أن تهوي إليه قلوبُ الناس — ويذكر أحكامَ الرحلة في آياتٍ قليلة: من يجب عليه، وما يتركه وراءه، وما يذكره هناك.\n\nوكثيرٌ منه يُعاش قبل أن تقف بعرفة: الادّخار، والنيّة، والصبر في الزحام، والأيّام العشر من ذي الحجّة التي هي للجميع، في البيت أو في الطريق.",
   see: [

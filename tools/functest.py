@@ -1099,6 +1099,87 @@ def life_guide_answers_in_every_search(ctx):
     return pg
 
 @scenario
+def read_this_first(ctx):
+    """«عايز أموت» and "my husband hits me" are not searches (js/readfirst.js):
+    on Guidance and on the search page the same human box answers them, with a
+    number to call in one tap, and nothing else under it. Ordinary sentences
+    that share a word with them must never open it."""
+    yes = [("عايز اموت", "tel:16328"), ("مش عايزة اعيش", "tel:16328"), ("هنتحر", "tel:16328"),
+           ("i want to kill myself", "tel:16328"), ("جوزي بيضربني", "tel:15115"), ("عمي بيلمسني", "tel:16000"), ("my husband hits me", "tel:15115")]
+    no = ["how do i end my phone contract", "i cut myself, does it break my wudu", "نفسي اموت وانا ساجد", "امي ماتت", "ضرب الامثال في القرآن",
+          "this verse touched me", "سكرات الموت"]
+    ask = {"search.html": ("searchInput", "runSearch(q)", "searchResults"),
+           "guidance.html": ("situationInput", "findGuidance()", "guidanceResults")}
+    for page, (box, call, out) in ask.items():
+        for lang in ("en", "ar"):
+            pg = open_page(ctx, page, lang=lang)
+            if page == "guidance.html":
+                pg.evaluate("deepSearch = () => {}")
+            js = ("q => { document.getElementById('%s').value = q; %s; const o = document.getElementById('%s');"
+                  "const b = o.querySelector('.gd-selfharm:not(.gd-grief)');"
+                  "return { box: !!b, tel: b ? [...b.querySelectorAll('a[href^=\"tel:\"]')].filter(a => a.getClientRects().length).map(a => a.getAttribute('href')) : [],"
+                  "  other: b ? o.querySelectorAll('.ss-wrap, .theme-card, .ruling-card, .life-sec-hit, .no-results').length : 0,"
+                  "  links: b ? [...b.querySelectorAll('.gd-empty-links a')].map(a => a.getAttribute('href')) : [],"
+                  "  hafs: b ? [...b.querySelectorAll('.gd-sh-ar')].every(p => p.querySelector('.q-hafs')) : true,"
+                  "  text: b ? b.innerText : '' }; }" % (box, call, out))
+            for q, tel in yes:
+                r = pg.evaluate(js, q)
+                check(r["box"], "%s (%s): %r did not open the first box" % (page, lang, q))
+                check(tel in r["tel"], "%s (%s): the box for %r has no %s to tap: %s" % (page, lang, q, tel, r["tel"]))
+                check(r["other"] == 0, "%s (%s): something else is printed with the box for %r" % (page, lang, q))
+                check(any("life/" in h for h in r["links"]) and r["hafs"], "%s (%s): the box for %r lost its link to the guide or the Mushaf's font" % (page, lang, q))
+                if lang == "ar":
+                    left = [w for w in re.findall(r"[A-Za-z]{2,}", r["text"]) if w not in ("findahelpline", "com")]
+                    check(not left, "%s: the box shows English in Arabic mode: %s" % (page, left[:5]))
+            for q in no:
+                check(not pg.evaluate(js, q)["box"], "%s (%s): %r opened the box of a person in danger" % (page, lang, q))
+    # its links land on something real, from the search page too
+    pg = open_page(ctx, "search.html", lang="en")
+    pg.evaluate("q => { document.getElementById('searchInput').value = q; runSearch(q); }", "i want to die")
+    for h in pg.evaluate("[...document.querySelectorAll('#searchResults .gd-empty-links a')].map(a => a.href)"):
+        page, _, frag = h.partition("#")
+        ok = pg.evaluate("async a => { const r = await fetch(a[0]); const s = await r.text(); return r.ok && (!a[1] || s.includes('id=\"' + a[1] + '\"')); }", [page, frag])
+        check(ok, "the box's link %s leads nowhere" % h)
+    return pg
+
+@scenario
+def a_whole_phrase_decides(ctx):
+    """30 Dec 2026. «حد بيهددني بصوري» was answered with the hadith "Allah does
+    not look at your صور", «عندي شك في الدين» with the repaying of debts, and
+    the search page found nothing for either. A sentence that holds one of the
+    guide's phrases whole is answered by that section, first; a word with two
+    meanings («العين», «الدين», «الدجال») never decides on its own."""
+    good = [("حد بيهددني بصوري", "bullying"), ("عندي شك في الدين", "doubts"), ("اصحابي بيتريقوا عليا في المدرسة", "bullying"),
+            ("ابني مدمن حشيش", "addiction"), ("انا وحيد ومحدش بيحبني", "despair"), ("كفالة اليتيم", "weak"),
+            ("they laugh at me at school", "bullying"), ("my son is always on his phone", "phone"), ("is magic real", "magic")]
+    for lang in ("en", "ar"):
+        pg = open_page(ctx, "search.html", lang=lang)
+        ask = "q => { document.getElementById('searchInput').value = q; runSearch(q); return [...document.querySelectorAll('#searchResults a[href*=\"life/\"]')].map(a => a.getAttribute('href').replace(/^.*life\\//, '')); }"
+        for q, sec in good:
+            got = pg.evaluate(ask, q)
+            check(sec + ".html" in got, "%s search: %r did not reach life/%s: %s" % (lang, q, sec, got[:4]))
+        for q, sec in (("الدجال", "magic"), ("الحور العين", "magic"), ("ابي هريرة", "parents")):
+            got = pg.evaluate(ask, q)
+            check(not any(g.startswith(sec) for g in got), "%s search: %r was answered from life/%s" % (lang, q, sec))
+    pg = open_page(ctx, "guidance.html", lang="ar")
+    pg.evaluate("deepSearch = () => {}")
+    ask = """q => { document.getElementById('situationInput').value = q; findGuidance();
+        const o = document.getElementById('guidanceResults'), l = o.querySelector('.life-sec-hit');
+        const first = o.querySelector('.life-sec-hit, .gd-answer, .gd-card-hit, .ruling-card, .hadith-card, .worship-card, .theme-card');
+        return { life: [...o.querySelectorAll('.life-sec-hit')].map(a => a.getAttribute('href').replace(/^.*life\\//, '')), first: !!l && first === l, text: o.innerText }; }"""
+    for q, sec in good:
+        r = pg.evaluate(ask, q)
+        check(r["life"][:1] == [sec + ".html"], "Guidance: %r did not reach life/%s first: %s" % (q, sec, r["life"]))
+    for q in ("حد بيهددني بصوري", "عندي شك في الدين", "انا وحيد ومحدش بيحبني"):
+        check(pg.evaluate(ask, q)["first"], "Guidance: something is printed above the section written for %r" % q)
+    check("الدَّين وقضاؤه" not in pg.evaluate(ask, "عندي شك في الدين")["text"], "a doubt about the religion is answered with the repaying of debts again")
+    check("الدَّين وقضاؤه" in pg.evaluate(ask, "عندي دين")["text"], "«عندي دين» no longer reaches the hadith on debts")
+    for q, sec in (("الحور العين", "magic"), ("يوم الشك", "doubts"), ("وقت السحر", "magic"), ("سورة الجن", "magic"), ("الشك في الصلاة", "doubts")):
+        r = pg.evaluate(ask, q)
+        check(sec + ".html" not in r["life"], "Guidance: %r was answered from life/%s" % (q, sec))
+    return pg
+
+@scenario
 def guidance_finds_the_mountain_of_gold(ctx):
     """The Guidance search reaches the cards on judgement.html#treasure — and
     their keys are specific enough not to claim questions they were not
@@ -1156,22 +1237,39 @@ def guidance_no_fragment_answers(ctx):
 def arabic_mode_ranges_read_left_to_right(ctx):
     """"سورة التوبة (9:34-35)" showed as "(35-9:34)": after Arabic letters the
     bidi rules treat Latin digits as Arabic numbers and the hyphen stops joining
-    them. i18n.js isolates every such range in Arabic mode; this measures it."""
+    them. i18n.js isolates every such range in Arabic mode; this measures it.
+    The same range in Arabic digits, «(٩:٣٤-٣٥)», was backwards too and nobody
+    had measured it (30 December 2026), so both kinds are, wherever they stand."""
+    measure = r"""(sel) => {
+      const RX = /[0-9٠-٩]+:[0-9٠-٩]+\s*[-\u2013]\s*[0-9٠-٩]+/g, out = {n: 0, arabic: 0, bad: []};
+      const w = document.createTreeWalker(document.querySelector(sel), NodeFilter.SHOW_TEXT);
+      let n; while ((n = w.nextNode())) {
+        const s = n.nodeValue; let m; RX.lastIndex = 0;
+        while ((m = RX.exec(s))) {
+          const at = i => { const r = document.createRange(); r.setStart(n, i); r.setEnd(n, i + 1); return r.getBoundingClientRect(); };
+          const a = at(m.index), z = at(m.index + m[0].length - 1);
+          if (!a.width || !z.width || Math.abs(a.top - z.top) > 4) continue;   // hidden, or broken over two lines
+          out.n++; if (/[٠-٩]/.test(m[0])) out.arabic++;
+          if (a.left >= z.left) out.bad.push(s.trim().slice(0, 60));
+        }
+      }
+      return out;
+    }"""
     pg = open_page(ctx, "guidance.html", lang="ar")
     pg.fill("#situationInput", "كنز المال")
     pg.click("button[onclick='findGuidance()']")
     pg.wait_for_timeout(1800)
-    r = pg.evaluate(r"""() => {
-      const w = document.createTreeWalker(document.getElementById('guidanceResults'), NodeFilter.SHOW_TEXT);
-      let n; while ((n = w.nextNode())) { if (/\d+:\d+-\d+/.test(n.nodeValue)) break; }
-      if (!n) return null;
-      n.parentElement.scrollIntoView({block: 'center'});
-      const s = n.nodeValue, m = s.match(/\d+:\d+-\d+/), a = m.index, z = a + m[0].length - 1;
-      const at = i => { const r = document.createRange(); r.setStart(n, i); r.setEnd(n, i + 1); return r.getBoundingClientRect().left; };
-      return at(a) < at(z);
-    }""")
-    check(r is not None, "no verse range was rendered to measure")
-    check(r, "a verse range reads backwards in Arabic mode")
+    seen = pg.evaluate(measure, "#guidanceResults")
+    check(seen["n"] > 0, "no verse range was rendered to measure")
+    check(not seen["bad"], "a verse range reads backwards in Arabic mode: %s" % seen["bad"][:3])
+    arabic = seen["arabic"]
+    for page in ("golden.html", "quran.html?tab=miracles"):
+        pg = open_page(ctx, page, lang="ar")
+        pg.wait_for_timeout(1200)
+        seen = pg.evaluate(measure, "body")
+        arabic += seen["arabic"]
+        check(not seen["bad"], "%s: a verse range reads backwards in Arabic mode: %s" % (page, seen["bad"][:3]))
+    check(arabic > 0, "no range in Arabic digits was measured")
     return pg
 
 
@@ -1954,11 +2052,11 @@ def every_source_line_reads_in_arabic(ctx):
 def life_guide_sections_and_arabic(ctx):
     """The Quran in Your Life (life.html, life/<id>.html — written by
     tools/build-life-pages.py from js/life/). The menu and the home page lead
-    to the guide; the guide leads to all 26 areas; every card in a section
+    to the guide; the guide leads to every area; every card in a section
     carries its verse in the Mushaf's own font, what it says, how to live it,
     an example, and Listen; a verse chip jumps to its card; every link out of
     the guide lands on a page that exists; and in Arabic mode not one English
-    word shows in any of the 27 pages."""
+    word shows in any of its pages."""
     pg = open_page(ctx, "index.html", extra="localStorage.removeItem('iitw-reciter');")
     pg.evaluate("() => {" + AUDIO_STUB + "}")
     pg.add_init_script(AUDIO_STUB)
@@ -1988,6 +2086,8 @@ def life_guide_sections_and_arabic(ctx):
     check(pg.evaluate("() => [...document.querySelectorAll('.lq-intro .lq-card')].every(c => c.querySelector('.q-hafs'))"),
           "a verse in the introduction is not in the Mushaf's text")
 
+    mind = pg.evaluate("() => [...document.querySelectorAll('.lq-feel a')].map(a => a.getAttribute('href'))")
+    check(len(mind) >= 12 and all(m.startswith("life/") for m in mind), "\"What is on your mind today?\" has %d links: %r" % (len(mind), mind[:3]))
     # one area, opened from its tile: every card complete, and its count true
     pg.click("a.lq-tile[href='life/money.html']")
     pg.wait_for_load_state("networkidle")
@@ -2022,6 +2122,23 @@ def life_guide_sections_and_arabic(ctx):
         return last; }""", target)
     head = pg.evaluate("() => document.querySelector('header').getBoundingClientRect().bottom")
     check(head - 2 <= top <= 160, "the chip for %s left its card at %dpx (header ends at %dpx)" % (target, top, head))
+    # an area with a moment on every card opens with the list of its moments,
+    # each leading to its card (30 Dec 2026); the hub asks what is on your mind
+    timed = 0
+    for page, _ in tiles:
+        pg2 = page.split("/")[-1]
+        got = pg.evaluate("""async h => { const d = new DOMParser().parseFromString(await (await fetch(h)).text(), 'text/html');
+            const cards = [...d.querySelectorAll('.lq-card')], w = [...d.querySelectorAll('.lq-whens a')];
+            return { cards: cards.length, when: cards.filter(c => c.querySelector('.lq-when')).length, list: w.length,
+                     lost: w.filter(a => !d.getElementById((a.getAttribute('href') || '').split('#')[1])).length,
+                     chips: d.querySelectorAll('.lq-chips a').length }; }""", BASE + page)
+        check(got["when"] in (0, got["cards"]), "%s: %d of its %d cards have a moment" % (pg2, got["when"], got["cards"]))
+        if got["when"]:
+            timed += 1
+            check(got["list"] == got["cards"] and got["lost"] == 0, "%s: its list of moments does not lead to its cards: %r" % (pg2, got))
+        else:
+            check(got["chips"] >= got["cards"], "%s: a verse has no chip: %r" % (pg2, got))
+    check(timed >= 9, "only %d areas open with their moments" % timed)
     # Listen plays the card's own verse
     first = cards[0]["id"].split("-")
     pg.evaluate("() => { window.__played = []; }")
@@ -2042,7 +2159,7 @@ def life_guide_sections_and_arabic(ctx):
         return out; }""", sorted(hrefs))
     check(not dead, "%d links in the guide lead nowhere: %r" % (len(dead), dead[:3]))
 
-    # Arabic mode: all 27 pages, and the page itself in Arabic
+    # Arabic mode: every page of it, and the page itself in Arabic
     pg.evaluate("() => { localStorage.setItem('iitw-lang', 'ar'); }")
     for page in ["life.html"] + [t[0] for t in tiles]:
         pg.goto(BASE + page, wait_until="domcontentloaded")

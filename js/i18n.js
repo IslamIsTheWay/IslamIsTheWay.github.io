@@ -26,10 +26,10 @@ const AR = {
   "Guidance": "التوجيه",
   "Quran in Life": "القرآن في حياتك",
   "The Quran in Your Life": "القرآن في حياتك",
-  "1026 verses across 35 areas of life — faith, prayer, family, money, neighbours, justice, your tongue, the earth — each with what it says, how to live it, and examples from an ordinary day.":
-    "١٠٢٦ آيةً في ٣٥ بابًا من أبواب الحياة — الإيمان، والصلاة، والأسرة، والمال، والجيران، والعدل، واللسان، والأرض — ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ.",
-  "How to live by the Quran, one area of life at a time: 1026 verses in 35 sections, each with what it says, how to live it, examples from an ordinary day, and the Sunnah beside it — every verse in the Mushaf's own text and every hadith with its reference.":
-    "كيف تعيش بالقرآن، بابًا بابًا من أبواب الحياة: ١٠٢٦ آيةً في ٣٥ قسمًا، ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ، والسنّة بجانبها — كلّ آيةٍ بنصّ المصحف نفسه، وكلّ حديثٍ بمرجعه.",
+  "1150 verses across 44 areas of life — faith, prayer, family, money, neighbours, justice, your tongue, the earth — each with what it says, how to live it, and examples from an ordinary day.":
+    "١١٥٠ آيةً في ٤٤ بابًا من أبواب الحياة — الإيمان، والصلاة، والأسرة، والمال، والجيران، والعدل، واللسان، والأرض — ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ.",
+  "How to live by the Quran, one area of life at a time: 1150 verses in 44 sections, each with what it says, how to live it, examples from an ordinary day, and the Sunnah beside it — every verse in the Mushaf's own text and every hadith with its reference.":
+    "كيف تعيش بالقرآن، بابًا بابًا من أبواب الحياة: ١١٥٠ آيةً في ٤٤ قسمًا، ولكلّ آيةٍ معناها، وكيف تعيشها، وأمثلةٌ من يومك العاديّ، والسنّة بجانبها — كلّ آيةٍ بنصّ المصحف نفسه، وكلّ حديثٍ بمرجعه.",
   "Start reading": "ابدأ القراءة",
   "When the forbidden is called by another name": "حين يُسمّى الحرام بغير اسمه",
   "Satan’s oldest trick, from the tree in the Garden to today: riba called interest, uncovering called freedom, a bribe called a tip. Each card puts the new name beside the name Allah and His Messenger ﷺ gave the same thing, with the verse and an authentic hadith.":
@@ -1476,7 +1476,21 @@ function iitwTranslateReference(text) {
       const ar = map[iitwNormSurah(name)];
       return ar ? "سورة " + ar + " " : whole;
     });
-  return out;
+  return iitwTidyArabicRef(out);
+}
+
+/* The replacements above leave the English line's punctuation behind, and an
+   "and" that stands alone: «صحيح البخاري 6018 و صحيح مسلم 47, حديث أبو
+   هريرة». Put right only when the whole line has become Arabic. */
+function iitwTidyArabicRef(t) {
+  if (/[A-Za-z]/.test(t.replace(/«[^«»]*»/g, "")) || !/[\u0621-\u064A]/.test(t)) return t;
+  return t
+    .replace(/\s*,(?=\s|$)/g, "،")
+    .replace(/\s*;(?=\s|$)/g, "؛")
+    .replace(/(^|[\s(])و\s+(?=[\u0621-\u064A])/g, "$1و")
+    .replace(/((?:^|\s)و?(?:عن|حديث|رواية|إلى|سنن)\s+)أبو(?=\s)/g, "$1أبي")
+    // and the digits of the sources typed in Arabic by hand: «حديث ١٣٥»
+    .replace(/[0-9]/g, d => "٠١٢٣٤٥٦٧٨٩"[+d]);
 }
 
 /* ============================================================
@@ -1636,6 +1650,13 @@ const AR_LOOSE = {};
    in one piece. Applied to every text node in Arabic mode, so it holds for
    references, data and anything rendered later, not one field at a time. */
 function iitwIsolateRanges(s) {
+  /* The same line in Arabic digits, «(٩:٣٤-٣٥)», came out as «(٣٥-٩:٣٤)» too,
+     and an isolate does not help: these digits take an Arabic neighbour's
+     direction inside it as well. An override (LRO … PDF) does. Only where a
+     surah's number leads; «٢٠–٢٢» after a surah's name reads rightly as it is. */
+  if (/[٠-٩]\s*[-\u2013]\s*[٠-٩]/.test(s))
+    s = s.replace(/[٠-٩]+:[٠-٩]+\s*[-\u2013]\s*[٠-٩]+(?::[٠-٩]+)?/g, (m, off, str) =>
+      str.charAt(off - 1) === "\u202D" ? m : "\u202D" + m + "\u202C");
   if (!/\d\s*[-\u2013]\s*\d/.test(s)) return s;
   return s.replace(/\d+(?::\d+)?\s*[-\u2013]\s*\d+(?::\d+)?/g, (m, off, str) =>
     str.charAt(off - 1) === "\u2066" ? m : "\u2066" + m + "\u2069");

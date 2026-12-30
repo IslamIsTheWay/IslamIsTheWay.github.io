@@ -1,7 +1,7 @@
 ## racism | 🌍 | Colour, class and origin | اللون والطبقة والأصل
 T: Racism, family pride, looking down on the poor, on workers, on refugees and on people without a name.
 t: العنصريّة، والتفاخر بالعائلة، واحتقار الفقير والعامل واللاجئ ومن لا أصل له في عيون الناس.
-K: racism, racist, skin colour, dark skin, class, social class, poor people, refugees, foreigners, family name, origin, tribe, arrogance, looking down on people, housemaid, doorman, العنصرية, عنصري, لون البشرة, اسمر, الطبقية, الطبقات, الفقراء, اللاجئين, الاجانب, اصل وفصل, ابن ناس, العائلة, القبيلة, التكبر على الناس, الخادمة, البواب, يتيم مجهول النسب
+K: racism, racist, skin colour, dark skin, social class, poor people, refugees, foreigners, family name, tribe, arrogance, looking down on people, housemaid, doorman, العنصرية, عنصري, لون البشرة, اسمر, الطبقية, الطبقات, اللاجئين, الاجانب, اصل وفصل, ابن ناس, التكبر على الناس, الخادمة, البواب, يتيم مجهول النسب, =origin, =القبيلة, اسم العائلة, احتقار الفقراء, they look down on me, because i am black, because i am poor, علشان لوني, بيحتقروني, بيحتقروني علشان فقير, بيحتقروني علشان شغلي, يحتقرونني لأنني فقير, بيبصولي من فوق, رفضوني علشان فقير, فرق المستوى
 D: In the time of the Prophet ﷺ the rich men of Makkah said: we would sit with you, if you sent these poor people away. Allah answered them, and the answer is still in the Quran.¶Read this page as a mirror. It is easy to see racism in other countries. It is harder to hear it in our own jokes and at our own weddings.
 d: في زمن النبيّ ﷺ قال أغنياء مكّة: كنّا سنجلس معك لو أبعدتَ هؤلاء الفقراء. فأجابهم الله، وما زال الجواب في القرآن.¶فاقرأ هذه الصفحة كأنّها مرآة. من السهل أن ترى العنصريّة في بلادٍ أخرى، والأصعب أن تسمعها في نكاتنا وفي أعراسنا.
 > life/nations.html | Nations and peoples: one human family | الأمم والشعوب: أسرةٌ بشريّةٌ واحدة
@@ -19,14 +19,14 @@ E: A Sudanese family moves in next door. You bring them a plate of food, and you
 e: تسكن بجانبكم أسرةٌ سودانيّة. فتحملون إليهم طبقًا من الطعام، وتسألونهم ماذا يأكلون في رمضان في بلدهم.
 E: Two men apply for a job. One of them has “the right” family name. You cover the names and read what they can do.
 e: يتقدّم رجلان إلى وظيفة، ولأحدهما اسم عائلةٍ «مهمّ». فتغطّي الأسماء، وتقرأ ما الذي يعرف كلّ واحدٍ أن يفعله.
-H: The Prophet ﷺ said: “You are the children of Adam, and Adam was made from dust.” | «الناس بنو آدم، وآدم من تراب». | Jami at-Tirmidhi 3956 — outside the two Sahihs, graded Hasan by al-Albani | جامع الترمذيّ ٣٩٥٦ — خارج الصحيحين، حسّنه الألباني
+H: The Prophet ﷺ said: “People are the children of Adam, and Adam was made from dust.” | «الناس بنو آدم، وآدم من تراب». | Jami at-Tirmidhi 3956 — outside the two Sahihs, graded Hasan by al-Albani | جامع الترمذيّ ٣٩٥٦ — خارج الصحيحين، حسّنه الألباني
 = 35:27-28
 K: beauty of colours, black mountains, white skin cream, اختلاف الالوان, تفتيح البشرة
 W: When you are told that your colour is a mistake.
 w: حين يقال لك إنّ لونك عيب.
 S: Allah sends down rain and brings out fruits of many colours. In the mountains there are white streaks, red ones and deep black ones. People and animals have different colours in the same way.
 s: يُنزل الله المطر فيُخرج به ثمراتٍ كثيرة الألوان. وفي الجبال خطوطٌ بيضاء وحمراء وسوداء شديدة السواد. وكذلك الناس والحيوانات ألوانها مختلفة.
-L: Allah puts your colour in one line with fruits and mountains. Nobody says that a black mountain is ugly. Your colour was chosen by the same hand.
+L: Allah puts your colour in one line with fruits and mountains. Nobody says that a black mountain is ugly. The One who chose your colour chose theirs too.
 l: يضع الله لونك في صفٍّ واحدٍ مع الثمار والجبال. ولا أحد يقول إنّ الجبل الأسود قبيح. فالذي اختار لونك هو الذي اختار ألوانها.
 E: Your little girl asks for a cream “to become white”. You read her this verse and look at pictures of mountains with her.
 e: تطلب ابنتك الصغيرة كريمًا «لتصير بيضاء». فتقرأ لها هذه الآية، وتنظران معًا إلى صور الجبال.
@@ -61,7 +61,7 @@ H: Sa'd said: “This verse came down about six people. I was one of them, and I
 W: When you want to say about somebody: “Nothing good will ever come of him.”
 w: حين تريد أن تقول عن أحد: «لن يأتي منه خيرٌ أبدًا».
 S: Nuh said: I will not send away those who believe. And I do not say about people whom you look down on that Allah will never give them any good. Allah knows best what is inside them.
-s: قال نوح: لن أطرد الذين آمنوا. ولا أقول عمّن تحتقرونهم إنّ الله لن يعطيهم خيرًا أبدًا. فالله أعلم بما في أنفسهم.
+s: قال نوح: لن أطرد الذين آمنوا. ولا أقول عمّن تحتقرونهم إنّ الله لن يعطيهم خيرًا أبدًا. فالله أعلم بما في داخلهم.
 L: You see a person for a minute. Allah sees all of him. So never write the end of somebody else's story.
 l: أنت ترى الإنسان دقيقة، والله يراه كلّه. فلا تكتب أبدًا نهاية قصّة غيرك.
 E: “A boy from that street? He will end up in prison.” The boy is standing behind you and he hears it. Say something else, and say it louder.
@@ -86,8 +86,8 @@ H: A rich man walked past, and people praised him. A poor man walked past, and t
 K: why is he the boss, why did he get chosen, ليه هو مش انا, حظوظ الناس
 W: When a “small” person gets something you wanted for a “big” one.
 w: حين ينال شخصٌ «صغيرٌ» شيئًا كنتَ تراه لشخصٍ «كبير».
-S: They said: why was this Quran not sent down to a great man from one of the two cities? Are they the ones who share out the mercy of your Lord? We shared out their living among them, and gave some more than others, so that people work for one another. And the mercy of your Lord is better than all they collect.
-s: قالوا: لماذا لم ينزل هذا القرآن على رجلٍ عظيمٍ من إحدى المدينتين؟ هل هم الذين يوزّعون رحمة ربّك؟ نحن قسمنا بينهم معيشتهم، وأعطينا بعضهم أكثر من بعض، ليعمل بعضهم لبعض. ورحمة ربّك خيرٌ من كلّ ما يجمعون.
+S: They said: why was the Quran not sent down to an important man from one of the two cities, Makkah or Ta'if? Are they the ones who share out the mercy of Allah? It is Allah who shared out their living among them, and gave some more than others, so that people work for one another. And His mercy is better than all they collect.
+s: قالوا: لماذا لم ينزل القرآن على رجلٍ مهمٍّ من إحدى المدينتين، مكّة أو الطائف؟ فهل هم الذين يوزّعون رحمة الله؟ لا، بل هو الذي قسم أرزاقهم، وأعطى بعضهم أكثر من بعض، ليعمل بعضهم لبعض. ورحمته أفضل من كلّ ما يجمعون.
 L: They looked for greatness in a house and a purse, and they missed the best of all people, who was living among them. Look again at the people you never look at.
 l: بحثوا عن العظمة في بيتٍ وفي كيس مال، ففاتهم خير الناس وهو يعيش بينهم. فانظر مرّةً أخرى إلى من لا تنظر إليهم أبدًا.
 E: The new manager is the son of a driver, and people talk. You say: “Let us see how he works.”
@@ -125,7 +125,7 @@ K: football fans fighting, nationalism, fanaticism, التعصب, التعصب �
 W: When you defend “your side” before you ask who is right.
 w: حين تدافع عن «جماعتك» قبل أن تسأل من على حقّ.
 S: Those who did not believe filled their hearts with blind pride, the pride of the time of ignorance. Allah sent calm down on His Messenger and on the believers, and made them hold on to the word of taqwa.
-s: ملأ الذين كفروا قلوبهم بعصبيّةٍ عمياء، عصبيّة زمن الجاهليّة. فأنزل الله الهدوء على رسوله وعلى المؤمنين، وثبّتهم على كلمة التقوى.
+s: ملأ الذين كفروا قلوبهم بعصبيّةٍ عمياء، عصبيّة زمن الجاهليّة. فأنزل الله الهدوء في قلب رسوله وقلوب المؤمنين، وثبّتهم على كلمة التقوى.
 L: There are two hearts in this verse: one that boils and one that is calm. When you feel the heat of “we” and “they”, ask for the calm.
 l: في الآية قلبان: قلبٌ يغلي وقلبٌ هادئ. فإذا شعرتَ بحرارة «نحن» و«هم» فاطلب الهدوء.
 E: Your club lost and people begin to insult the city of the other team. You close the page and call your friend from that city.

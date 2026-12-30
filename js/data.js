@@ -2154,7 +2154,7 @@ const HADITHS = [
     strength: "Sahih — Narrated by Muslim",
     explain: "People judge by looks and money; Allah does not. He looks at the heart — its sincerity, its fear of Him, its intention — and at the deeds that come from it. So a poor or plain-looking person whose heart and deeds are sound is greater with Allah than a rich, handsome one who has neither.",
     explainAr: "الناس يحكمون بالشكل والمال، والله لا يحكم بهما. إنما ينظر إلى القلب، بإخلاصه وخوفه منه ونيته، وإلى الأعمال التي تخرج منه. فالفقير أو البسيط الشكل إذا صلح قلبه وعمله أعظم عند الله من غنيٍّ جميلٍ ليس عنده ذلك.",
-    keys: ["heart","hearts","appearance","looks","beauty","wealth","money","rich","poor","judging people","showing off","sincerity","insecure","القلب","القلوب","المظهر","الشكل","الصور","المال","الغنى","الفقر","الإخلاص","قلبي","شكلي","مالي","أقارن نفسي"]
+    keys: ["heart","hearts","appearance","looks","beauty","wealth","money","rich","poor","judging people","showing off","sincerity","insecure","القلب","القلوب","المظهر","الشكل","المال","الغنى","الفقر","الإخلاص","قلبي","شكلي","مالي","أقارن نفسي"]
   },
   {
     arabic: "يَسِّرُوا وَلَا تُعَسِّرُوا وَبَشِّرُوا وَلَا تُنَفِّرُوا",
@@ -4797,7 +4797,7 @@ const PROPHET_STORIES = [
     lessonAr: "قُضي هنا في أمرين معًا. الأوّل: أنّ لصاحب الحقّ أن يتكلّم، وأنّ إغلاظه في طلب حقّه لا يُسقط أنّ الحقّ له — فقد دفع النبي ﷺ عن حقّ الغريم في الشكوى أمام أصحابه، والغريم يُغلظ عليه في تلك الساعة. والثاني: أنّ الدَّين لم يُقضَ بمثله، بل بخيرٍ منه، والعلّة المذكورة أنّ خير الناس أحسنهم قضاءً. فأُجيبت الغِلظة ببعيرٍ أفضل. وانظر ما ليس في الخبر: لم يبدأ بتعليمه الأدب، ولم يعلّق القضاء على اعتذار.",
     ref: "Sahih al-Bukhari, Book of Loans and Settling Debts, Hadith 2390",
     strength: "Sahih — Agreed upon (al-Bukhari and Muslim)",
-    keys: ["debt","loan","money","owed","creditor","rudeness","anger","justice","repay","الدين","القرض","المال","الغريم","الإغلاظ","العدل","القضاء","حسن القضاء"]
+    keys: ["debt","loan","money","owed","creditor","rudeness","anger","justice","repay","=الدين","القرض","المال","الغريم","الإغلاظ","العدل","القضاء","حسن القضاء"]
   },
   {
     id: "religion-is-easy",

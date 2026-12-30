@@ -212,7 +212,9 @@ _grams = {}
 # each added by hand, never a phrase retold from a verse.
 SAID_AS_CREED = ["أن لا إله إلا الله", "لا إله إلا الله",
                  # the words the Prophet ﷺ taught for anger (al-Bukhari 6115)
-                 "أعوذ بالله من الشيطان الرجيم"]
+                 "أعوذ بالله من الشيطان الرجيم",
+                 # said by Ibrahim and by Muhammad, peace be upon them (al-Bukhari 4563)
+                 "حسبنا الله ونعم الوكيل"]
 
 
 def creed_spans(t):
@@ -278,7 +280,8 @@ def typed_runs(text, n=RUN):
 # hadith's own text. What people SAY is not a quotation of the verse it also
 # stands in; those few are listed here, by hand.
 SAID_IN_MARKS = ["الحمد لله", "سبحان الله", "إن شاء الله", "ما شاء الله", "الله أكبر",
-                 "بسم الله", "أستغفر الله", "لا إله إلا الله"]
+                 "بسم الله", "أستغفر الله", "لا إله إلا الله",
+                 "حسبي الله", "توكلت على الله", "لا أعلم"]
 
 
 def marked_quran(text):
@@ -339,7 +342,7 @@ def check_section(sec):
     seen = set()
     for i, it in enumerate(sec.get("items", [])):
         where = "%s #%d (%s)" % (sid, i + 1, it.get("v"))
-        texts = [(k, it.get(k)) for k in ("say", "sayAr", "live", "liveAr", "note", "noteAr")]
+        texts = [(k, it.get(k)) for k in ("when", "whenAr", "say", "sayAr", "live", "liveAr", "note", "noteAr")]
         texts += [("ex", x) for x in it.get("ex") or []] + [("exAr", x) for x in it.get("exAr") or []]
         for hd in it.get("hadith") or []:
             texts += [("hadith " + k, hd.get(k)) for k in ("en", "ar", "src", "srcAr")]
@@ -356,6 +359,13 @@ def check_section(sec):
         for k in ("say", "sayAr", "live", "liveAr"):
             if not it.get(k):
                 bad.append("%s: no %s" % (where, k))
+        # `when`: the moment a reader needs this verse. All the cards of a
+        # section have one or none has: the section's list of moments is built
+        # from them, and a card without one would be missing from it.
+        if bool(it.get("when")) != bool(it.get("whenAr")):
+            bad.append("%s: `when` in one language only" % where)
+        if bool(it.get("when")) != bool(sec["items"][0].get("when")):
+            bad.append("%s: some cards of this section have `when` and some have not" % where)
         ex, exar = it.get("ex") or [], it.get("exAr") or []
         # Two at least: the owner asked for two examples on every verse (27
         # November 2026), "just in case that one isn't understandable".
@@ -363,7 +373,7 @@ def check_section(sec):
             bad.append("%s: %d examples in English, %d in Arabic — every card needs two or more, "
                        "the same number in both" % (where, len(ex), len(exar)))
         # the Arabic half must be Arabic (a quoted «title» may stay as written)
-        for k in ("sayAr", "liveAr", "noteAr"):
+        for k in ("whenAr", "sayAr", "liveAr", "noteAr"):
             t = re.sub(r"«[^«»]*»", "", it.get(k) or "")
             if t and LATIN.search(t):
                 bad.append("%s: English inside %s: %r" % (where, k, LATIN.search(t).group(0)))
@@ -401,6 +411,15 @@ def paras(t, rtl=False):
                    for p in str(t).split("\n\n"))
 
 
+def lead_paras(t, rtl=False):
+    """A lead may give a helpline: its number is one tap to call. The numbers
+    were looked up on 30 December 2026 (see js/readfirst.js)."""
+    def call(m):
+        west = m.group(0).translate(str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789"))
+        return '<a class="gd-tel" href="tel:%s">%s</a>' % (west, m.group(0))
+    return re.sub(r"16328|16023|16000|١٦٣٢٨|١٦٠٢٣|١٦٠٠٠|(?<=internet is )108|(?<=الإنترنت )١٠٨", call, paras(t, rtl))
+
+
 LISTEN = ('<div class="vp-listen lq-listen" data-surah="%d" data-ayah="%d" data-to="%d">'
           '<button type="button" class="vp-listen-btn"><span aria-hidden="true">▶</span> '
           '<span class="en-only">Listen</span><span class="ar-only" dir="rtl">استمع</span></button>'
@@ -412,6 +431,12 @@ def card(it, surahs, explained, sid):
     meta = surahs[s]
     anchor = "v-%d-%d" % (s, a1)
     h = ['<article class="lq-card" id="%s">' % anchor]
+    # The moment first, then the verse: he asked (29 December 2026) that each
+    # verse show where, when and why it is used. It is the card's heading, so
+    # a reader who scrolls stops at his own moment, and a screen reader can
+    # jump from one to the next.
+    if it.get("when"):
+        h.append('<h2 class="lq-when"><span aria-hidden="true">🕒</span> %s</h2>' % two(bold(it["when"]), bold(it["whenAr"])))
     h.append('<div class="tad-verse-ar lq-verse" dir="rtl" lang="ar"><span class="q-hafs">﴿%s﴾</span></div>'
              % verse_ar(s, a1, a2))
     h.append('<p class="lq-ref">%s</p>' % two(ref_en(meta, s, a1, a2), ref_ar(meta, s, a1, a2)))
@@ -465,8 +490,17 @@ def section_body(sec, prev, nxt, surahs, explained):
     h.append('<h1 class="lq-title"><span aria-hidden="true">%s</span> %s</h1>'
              % (sec["icon"], two(esc(sec["title"]), esc(sec["titleAr"]))))
     h.append('<div class="lq-lead">%s%s</div>'
-             % ('<div class="en-only">' + paras(sec["lead"]) + '</div>',
-                '<div class="ar-only">' + paras(sec["leadAr"], True) + '</div>'))
+             % ('<div class="en-only">' + lead_paras(sec["lead"]) + '</div>',
+                '<div class="ar-only">' + lead_paras(sec["leadAr"], True) + '</div>'))
+    if all(it.get("when") for it in sec["items"]):
+        h.append('<nav class="lq-whens" aria-labelledby="lq-whens-h"><p class="lq-whens-h" id="lq-whens-h">%s</p><ul>%s</ul></nav>'
+                 % (two("Which of these is you today? Tap it to go to its verse.",
+                        "أيّ هذه المواقف موقفك اليوم؟ اضغط عليه لتصل إلى آيته."),
+                    "".join('<li><a href="life/%s.html#v-%d-%d"><span class="lq-whens-t">%s</span><span class="lq-whens-r">%s</span></a></li>'
+                            % ((sec["id"],) + parse_ref(it["v"])[:2] +
+                               (two(bold(it["when"]), bold(it["whenAr"])), two(it["v"], short_ar(surahs, it["v"]))))
+                            for it in sec["items"])))
+        return section_rest(h, sec, prev, nxt, surahs, explained)
     chips = "".join('<a href="life/%s.html#v-%d-%d">%s</a>'
                     % ((sec["id"],) + parse_ref(it["v"])[:2] + (two(it["v"], AR_DIGITS(it["v"])),))
                     for it in sec["items"])
@@ -474,12 +508,28 @@ def section_body(sec, prev, nxt, surahs, explained):
              '<span class="lq-count">%s</span>%s</nav>'
              % (two("%d verses in this section:" % n if n != 1 else "1 verse:",
                     ("%s في هذا القسم:" % arabic_count(n))), chips))
+    return section_rest(h, sec, prev, nxt, surahs, explained)
+
+
+def short_ar(surahs, v):
+    """«فصّلت ٢٠–٢٢»: an Arabic reader knows a surah by its name, not its number"""
+    s, a1, a2 = parse_ref(v)
+    return "%s %s%s" % (surahs[s]["arabic"], AR_DIGITS(a1), "–" + AR_DIGITS(a2) if a2 > a1 else "")
+
+
+def outside(href):
+    """a link to another website opens beside this one"""
+    return ' target="_blank" rel="noopener"' if href.startswith("http") else ""
+
+
+def section_rest(h, sec, prev, nxt, surahs, explained):
+    """the cards, what else is on the site, and the way to the next section"""
     for it in sec["items"]:
         h.append(card(it, surahs, explained, sec["id"]))
     if sec.get("see"):
         h.append('<div class="lq-see"><div class="lq-label">🔗 %s</div><ul>%s</ul></div>'
                  % (two("More on this elsewhere on the site", "وفي الموقع أيضًا"),
-                    "".join('<li><a href="%s">%s</a></li>' % (x["href"], two(esc(x["en"]), esc(x["ar"])))
+                    "".join('<li><a href="%s"%s>%s</a></li>' % (x["href"], outside(x["href"]), two(esc(x["en"]), esc(x["ar"])))
                             for x in sec["see"])))
     pager = ['<nav class="vp-pager lq-pager">']
     if prev:
@@ -517,6 +567,11 @@ def hub_body(index, sections, surahs, explained):
              % (two(esc(index["howTitle"]), esc(index["howTitleAr"])),
                 '<ol class="en-only">' + "".join("<li>%s</li>" % bold(x) for x in index["how"]) + "</ol>",
                 '<ol class="ar-only" dir="rtl">' + "".join("<li>%s</li>" % bold(x) for x in index["howAr"]) + "</ol>"))
+    # what people come with, in their own words, each leading to its place
+    if index.get("feel"):
+        h.append('<nav class="lq-feel" aria-labelledby="lq-feel-h"><h2 id="lq-feel-h">%s</h2><div class="lq-chips">%s</div></nav>'
+                 % (two(esc(index["feelTitle"]), esc(index["feelTitleAr"])),
+                    "".join('<a href="%s">%s</a>' % (x["href"], two(esc(x["en"]), esc(x["ar"]))) for x in index["feel"])))
     # then the contents, so a reader who came for one thing reaches it at once
     h.append('<nav class="lq-parts" aria-label="Areas of life">')
     for part in index["parts"]:
@@ -561,6 +616,14 @@ def build():
            ("listening note", (index.get("listen") or {}).get("noteAr"))]
     hub += [("how", x) for x in index.get("how", []) + index.get("howAr", [])]
     hub += [("part title", p.get("titleAr")) for p in index["parts"]]
+    hub += [("feel", x.get("ar")) for x in index.get("feel") or []]
+    # a link to a card must find it: a verse taken out of a section would
+    # leave the reader at the top of a long page with no word why
+    anchors = {"life/%s.html#v-%d-%d" % ((sec["id"],) + parse_ref(it["v"])[:2]) for sec in sections for it in sec["items"]}
+    anchors |= {"life/%s.html" % sec["id"] for sec in sections}
+    for where, x in [("hub", x) for x in index.get("feel") or []] + [(sec["id"], x) for sec in sections for x in sec.get("see") or []]:
+        if x["href"].startswith("life/") and x["href"] not in anchors:
+            problems.append("%s links to %s, which is not in the guide" % (where, x["href"]))
     for sec in sections:
         hub += [("%s title" % sec["id"], sec.get("titleAr"))]
         hub += [("%s see" % sec["id"], x.get("ar")) for x in sec.get("see") or []]
@@ -586,12 +649,12 @@ def build():
     for i, sec in enumerate(sections):
         prev = sections[i - 1] if i > 0 else None
         nxt = sections[i + 1] if i + 1 < len(sections) else None
-        title = "%s — what the Quran says, and how to live it" % sec["title"]
+        title = "%s: Quran verses, and how to live them" % sec["title"]
         files["life/%s.html" % sec["id"]] = bvp.page(
             title, desc_of(sec), SITE + "life/%s.html" % sec["id"], header, footer, head,
             section_body(sec, prev, nxt, surahs, explained), stamp, "life/%s.html" % sec["id"],
             bvp.crumbs_ld([("The Quran in Your Life", SITE + "life.html"), (sec["title"], None)]),
-            title_ar="%s — ماذا يقول القرآن، وكيف تعيشه" % sec["titleAr"], desc_ar=desc_of(sec, True))
+            title_ar="%s: آياتٌ من القرآن، وكيف تعيشها" % sec["titleAr"], desc_ar=desc_of(sec, True))
     files["life.html"] = bvp.page(
         "%s — living by the Quran, day by day" % index["title"],
         desc_of(index),

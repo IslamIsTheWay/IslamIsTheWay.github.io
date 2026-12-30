@@ -1,7 +1,7 @@
 ## bullying | 🛡️ | Bullying, harassment and blackmail | التنمّر والتحرّش والابتزاز
 T: When they laugh at you, touch you or threaten you, and when you are the one standing next to it.
 t: حين يسخرون منك أو يلمسونك أو يهدّدونك، وحين تكون أنت الواقف بجانب ذلك.
-K: bullying, bully, harassment, sexual harassment, blackmail, sextortion, threatened with my photos, they laugh at me, body shaming, my child is bullied, cyberbullying, mocking, stutter, التنمر, متنمر, التحرش, متحرش, المعاكسة, الابتزاز, ابتزاز الكتروني, بيهددني بصوري, بيضحكوا عليا, السخرية, ابني بيتعرض للتنمر, التريقة, شكلي وحش, التأتأة
+K: bullying, bully, harassment, sexual harassment, blackmail, sextortion, threatened with my photos, they laugh at me, body shaming, my child is bullied, cyberbullying, mocking, stutter, التنمر, متنمر, التحرش, متحرش, المعاكسة, الابتزاز, ابتزاز الكتروني, بيهددني بصوري, بيضحكوا عليا, السخرية, ابني بيتعرض للتنمر, التريقة, شكلي وحش, التأتأة, bullied, i am bullied, they bully me, they make fun of me, people make fun of me, threatened with my pictures, someone is blackmailing me, بيتنمروا عليا, يتنمرون علي, بيتريقوا عليا, بيسخروا مني, يسخرون مني, حد بيهددني, بيهددوني, بيبتزني, ابتزاز, صوري على النت, اتعرضت للتحرش, تحرش, ابني بيتضرب في المدرسة, اصحابي بيضحكوا عليا
 D: If somebody hurts you, it is not your fault: not your body, not your clothes, not your way of speaking. In the Quran the shame is always on the one who does it.¶Tell somebody. In Egypt the child helpline is 16000, and the police line for blackmail on the internet is 108.
 d: إن آذاك أحدٌ فليس الذنب ذنبك: لا جسدك، ولا ملابسك، ولا طريقة كلامك. وفي القرآن يقع العار دائمًا على من يؤذي.¶أخبر أحدًا. وفي مصر خطّ نجدة الطفل ١٦٠٠٠، وخطّ الشرطة لجرائم الابتزاز على الإنترنت ١٠٨.
 > life/hurt.html | When people hurt you | حين يؤذيك الناس
@@ -12,7 +12,7 @@ K: making fun of someone, nicknames, calling names, السخرية من النا
 W: When a joke needs a person to laugh at.
 w: حين تحتاج النكتة إلى إنسانٍ نضحك عليه.
 S: No group may laugh at another group; they may be better than them. No women may laugh at other women; they may be better than them. Do not insult one another, and do not call one another bad names.
-s: لا تسخر جماعةٌ من جماعة، فقد يكونون خيرًا منهم. ولا نساءٌ من نساء، فقد يكنّ خيرًا منهنّ. ولا يعِب بعضكم بعضًا، ولا تنادوا بعضكم بأسماء سيّئة.
+s: لا تسخر جماعةٌ من جماعة، فقد يكون هؤلاء أفضل من أولئك. ولا تسخر نساءٌ من نساء، فقد يكنّ أفضل منهنّ. ولا يعِب بعضكم بعضًا، ولا تنادوا بعضكم بأسماء سيّئة.
 L: The test for a joke is simple: does he laugh too? If only the others are laughing, it is not a joke any more. Call people by the name they like.
 l: اختبار النكتة سهل: هل يضحك هو أيضًا؟ إن كان الآخرون وحدهم يضحكون فهي لم تعد نكتة. ونادِ الناس بالاسم الذي يحبّونه.
 E: At school everybody calls him “the fat one”. You begin to call him by his real name, loudly, in front of all of them.
@@ -24,8 +24,8 @@ H: Aishah once made a remark to the Prophet ﷺ about how short Safiyyah was. He
 K: pranks, prank videos, مقالب, فيديوهات المقالب
 W: Before a prank, or a video that shows somebody looking stupid.
 w: قبل مقلبٍ أو فيديو يُظهر أحدًا في صورة الأحمق.
-S: Musa told his people what Allah had ordered, and they asked: “Are you making fun of us?” He said: “I ask Allah to protect me from being one of the ignorant.”
-s: أخبر موسى قومه بما أمر الله به، فقالوا: «هل تسخر منّا؟» فقال: «أطلب من الله أن يحميني من أن أكون من الجاهلين».
+S: Musa told his people what Allah had ordered, and they asked: “Are you making fun of us?” He said: “I ask Allah to protect me from being an ignorant man who does such a thing.”
+s: أخبر موسى قومه بما أمر الله به، فقالوا: «هل تسخر منّا؟» فقال: «أطلب من الله أن يحميني من أن أصير جاهلًا يفعل مثل هذا».
 L: For Musa, making fun of people was something that ignorant people do. You can be funny without making anybody small.
 l: كانت السخرية من الناس عند موسى فعلًا من أفعال الجاهلين. ويمكنك أن تكون مضحكًا دون أن تصغّر أحدًا.
 E: You want to frighten your friend, film it and post it. You imagine him watching it at home with his mother. You leave it.
@@ -38,7 +38,7 @@ K: stuttering, speech problem, accent, disabled, التهتهة, لثغة, له�
 W: When they laugh at the way you speak or at a disability.
 w: حين يضحكون على طريقة كلامك أو على إعاقة.
 S: Pharaoh asked: am I not better than this man, who is nothing and can hardly speak clearly? He was talking about Musa.
-s: قال فرعون: أليس من الواضح أنّي خيرٌ من هذا الرجل الذي لا قيمة له، ولا يكاد يتكلّم بوضوح؟ وكان يقصد موسى.
+s: قال فرعون: ألستُ خيرًا من هذا الرجل الذي لا قيمة له، ولا يكاد يتكلّم بوضوح؟ وكان يقصد موسى.
 L: One of the greatest prophets was mocked for his speech. Allah did not choose somebody else. He sent him as he was, and gave him his brother to help. Remember who said this sentence, and whose name people love today.
 l: سُخر من واحدٍ من أعظم الأنبياء بسبب كلامه. ولم يختر الله غيره. بل أرسله كما هو، وأعطاه أخاه ليساعده. فتذكّر من الذي قال هذه الجملة، واسم من يحبّه الناس اليوم.
 E: Your son stutters and does not want to go to school. You tell him about Musa. Then you go to the teacher together.
@@ -92,7 +92,7 @@ L: “Is there not one?” That question is asked again every day, in every crow
 l: «أليس فيكم واحد؟» يُسأل هذا السؤال كلّ يومٍ من جديد، في كلّ جمع. وكثيرًا ما يكفي شخصٌ واحد. فكن أنت ذلك الواحد: قف بجانب المتأذّي، وكلّمه، واطلب المساعدة.
 E: Five boys stand around one in the school yard. You walk up to him, not to them: “Come, the teacher is looking for you.” And you take him away with you.
 e: خمسة أولادٍ حول ولدٍ واحدٍ في فناء المدرسة. فتذهب إليه هو لا إليهم: «تعال، المعلّم يبحث عنك». وتأخذه معك.
-E: On the train a man does not leave a woman alone. You sit down next to her and ask loudly: “Is everything all right?”
+E: On the train a man does not leave a woman alone. You go and stand near her and ask loudly: “Is everything all right?”
 e: في القطار رجلٌ لا يترك امرأةً في حالها. فتقف بقربها وتسأل بصوتٍ عالٍ: «هل كلّ شيءٍ بخير؟»
 H: The Prophet ﷺ said: “Help your brother, whether he does wrong or is wronged.” They asked: “How do we help him when he does wrong?” He said that you stop him from doing it. | «انصر أخاك ظالمًا أو مظلومًا». قالوا: يا رسول الله، هذا ننصره مظلومًا، فكيف ننصره ظالمًا؟ قال: «تأخذ فوق يديه»، أي تمنعه من الظلم. | Sahih al-Bukhari 2444 — from Anas | صحيح البخاري ٢٤٤٤ — عن أنس رضي الله عنه
 = 28:17
@@ -108,7 +108,7 @@ e: يرسلون إليك مقطعًا يُضرب فيه ولد. فلا تنشر�
 E: Last year you laughed with the others. You find him today and say: “I should have helped you. I am sorry.”
 e: في العام الماضي ضحكتَ مع الآخرين. فتذهب إليه اليوم وتقول: «كان عليّ أن أساعدك. أنا آسف».
 = 4:148
-K: he threatens to publish my photos, online blackmail what to do, بيهددني ينشر صوري, اعمل ايه لو حد بيبتزني, هل اشتكي, فضيحة صور
+K: he threatens to publish my photos, online blackmail what to do, بيهددني ينشر صوري, بيهددني بصوري, حد بيهددني, بيهددوني, يهددني, threatening me, threatens me, blackmailing me, اعمل ايه لو حد بيبتزني, هل اشتكي, فضيحة صور
 W: When somebody threatens you, and you are afraid to talk.
 w: حين يهدّدك أحد، وتخاف أن تتكلّم.
 S: Allah does not like bad things to be said out loud, except by somebody who was wronged. He hears, and He knows.
@@ -123,8 +123,8 @@ e: تخبرك ابنتك بشيءٍ كهذا. فالجملة الأولى تحد
 K: their words hurt me, كلامهم بيوجعني, صدري ضيق من كلام الناس
 W: When their words follow you home.
 w: حين يتبعك كلامهم إلى البيت.
-S: We know well that your heart becomes tight because of what they say. So praise your Lord, bow down with those who bow down, and serve your Lord until death comes to you.
-s: نحن نعلم جيّدًا أنّ صدرك يضيق بسبب ما يقولون. فسبّح ربّك واحمده، وكن من الساجدين، واعبد ربّك حتى يأتيك الموت.
+S: We know well that your heart becomes tight because of what they say. So praise your Lord, bow down with those who bow down, and go on worshipping Him until the last day of your life.
+s: نحن نعلم جيّدًا أنّ صدرك يضيق بسبب ما يقولون. فسبّح ربّك واحمده، واسجد مع الساجدين، وابقَ على عبادته إلى آخر يومٍ في عمرك.
 L: This was said to the Prophet ﷺ himself. So words hurt even the strongest heart, and Allah does not say “do not be so sensitive”. He says: I know. Then He gives you a place to put it down: the ground, in sujud.
 l: قيل هذا للنبيّ ﷺ نفسه. فالكلام يؤلم حتى أقوى قلب، والله لا يقول «لا تكن حسّاسًا هكذا»، بل يقول: أنا أعلم. ثمّ يعطيك مكانًا تضع فيه الحمل: الأرض، في السجود.
 E: You come home from school and close the door. You say to Allah in sujud exactly what they called you, and you leave it there.

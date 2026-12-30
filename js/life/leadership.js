@@ -8,7 +8,7 @@
   titleAr: "القيادة والمسؤولية والأمانة العامّة",
   tile: "Consultation, choosing the competent and honest, and how the Quran describes tyranny.",
   tileAr: "الشورى، واختيار القويّ الأمين، وكيف يصف القرآن الطغيان.",
-  keys: ["leader", "leadership", "ruler", "tyrant", "tyranny", "consultation", "shura", "politics", "oppressive ruler", "القيادة", "القائد", "الحاكم", "الحاكم الظالم", "الطغيان", "فرعون", "الشورى", "المسؤولية", "السياسة", "المنصب"],
+  keys: ["=leader", "leadership", "ruler", "tyrant", "tyranny", "consultation", "shura", "politics", "oppressive ruler", "القيادة", "القائد", "الحاكم", "الحاكم الظالم", "الطغيان", "=فرعون", "الشورى", "المسؤولية", "السياسة", "المنصب"],
   lead: "Every position of authority — a president, a manager, a head of a family, a committee chair — is a trust (amanah), not a prize. The Quran sets out how authority should work: consult people, choose the competent and the honest, judge with justice, plan ahead, and never use power for pride or corruption.\n\nAnd it describes the opposite in detail, through Pharaoh: dividing the people into factions, silencing every view but his own, and making fools of them until they obeyed. Knowing both pictures helps you recognise good leadership — and be it, wherever you lead.",
   leadAr: "كلّ منصبٍ فيه سلطة، رئيسًا أو مديرًا أو ربّ أسرة أو رئيس لجنة، أمانةٌ لا غنيمة. والقرآن يبيّن كيف ينبغي أن تكون السلطة: شاوِر الناس، واختر القويّ الأمين، واحكم بالعدل، وخطّط للمستقبل، ولا تستعمل القوّة للتكبّر أو الفساد.\n\nويصف القرآن الصورة المعاكسة بالتفصيل من خلال فرعون: تقسيم الناس شِيَعًا، وإسكات كلّ رأيٍ غير رأيه، واستخفاف قومه حتى أطاعوه. ومعرفة الصورتين تساعدك على تمييز القيادة الصالحة، وعلى أن تكون أنت قائدًا صالحًا حيث تقود.",
   see: [

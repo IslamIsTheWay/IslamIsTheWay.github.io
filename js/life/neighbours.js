@@ -6,7 +6,7 @@
   titleAr: "الجيران والضيوف والزيارات",
   tile: "Your neighbour's rights, honouring guests, asking permission, greetings, and the manners of gatherings.",
   tileAr: "حقّ الجار، وإكرام الضيف، والاستئذان، والسلام، وآداب المجالس.",
-  keys: ["neighbour", "neighbor", "noisy neighbours", "guests", "visiting", "asking permission to enter", "greeting", "hosting", "الجار", "الجيران", "جاري", "جاري يؤذيني", "الضيف", "إكرام الضيف", "الاستئذان", "رد السلام", "آداب الزيارة", "آداب المجالس"],
+  keys: ["neighbour", "neighbor", "noisy neighbours", "guests", "=visiting", "asking permission to enter", "greeting", "hosting", "الجار", "الجيران", "جاري", "جاري يؤذيني", "الضيف", "إكرام الضيف", "الاستئذان", "رد السلام", "آداب الزيارة", "آداب المجالس", "visiting people"],
   lead: "Islam is lived on the street and on the staircase as much as in the mosque. The Quran gives the neighbour a place right after parents and relatives, teaches how to host and how to be a guest, how to knock and when to leave, how to greet, how to make room, and what to talk about in private.\n\nThe Prophet ﷺ tied all of it to faith itself: whoever believes in Allah and the Last Day does not harm his neighbour, and honours his guest.",
   leadAr: "يُعاش الإسلام في الشارع وعلى الدرج كما يُعاش في المسجد. فالقرآن يضع الجار بعد الوالدين والأقارب مباشرة، ويعلّمك كيف تستضيف وكيف تكون ضيفًا، وكيف تطرق الباب ومتى تنصرف، وكيف تسلّم، وكيف تُفسح لغيرك، وفيمَ تتحدّث سرًّا.\n\nوقد ربط النبي ﷺ ذلك كلّه بالإيمان نفسه: فمن كان مؤمنًا حقًّا لا يؤذي جاره، ويُكرم ضيفه.",
   see: [

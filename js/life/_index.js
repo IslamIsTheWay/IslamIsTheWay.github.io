@@ -14,6 +14,8 @@
   parts: [
     { title: "You and Allah", titleAr: "أنت والله",
       sections: ["faith", "prayer", "hajj", "repentance", "hardship"] },
+    { title: "Today's problems", titleAr: "مشاكل اليوم",
+      sections: ["phone", "despair", "addiction", "desire", "doubts", "bullying", "rumours", "racism", "magic"] },
     { title: "You and yourself", titleAr: "أنت ونفسك",
       sections: ["self", "youth", "envy", "character", "tongue", "mind", "names", "health", "time"] },
     { title: "You and your family", titleAr: "أنت وأهلك",
@@ -22,6 +24,27 @@
       sections: ["giving", "money", "work", "neighbours", "friends", "justice", "hurt", "weak", "differ"] },
     { title: "You and the world", titleAr: "أنت والعالم",
       sections: ["community", "leadership", "nations", "earth", "travel", "hereafter"] }
+  ],
+
+  // what people come with, in the words they would use themselves
+  feelTitle: "What is on your mind today?",
+  feelTitleAr: "ما الذي يشغلك اليوم؟",
+  feel: [
+    { en: "I see no way out", ar: "لا أرى مخرجًا", href: "life/despair.html" },
+    { en: "I cannot put my phone down", ar: "لا أستطيع أن أترك هاتفي", href: "life/phone.html" },
+    { en: "I fall into the same sin again and again", ar: "أقع في الذنب نفسه كلّ مرّة", href: "life/desire.html#v-4-31" },
+    { en: "I have doubts about my faith", ar: "عندي شكٌّ في إيماني", href: "life/doubts.html" },
+    { en: "I want to stop drugs, drink or betting", ar: "أريد أن أترك المخدّرات أو الخمر أو المراهنات", href: "life/addiction.html" },
+    { en: "Somebody is threatening me", ar: "شخصٌ يهدّدني", href: "life/bullying.html#v-4-148" },
+    { en: "They laugh at me", ar: "يسخرون منّي", href: "life/bullying.html#v-15-97" },
+    { en: "There is a rumour about me", ar: "هناك إشاعةٌ عنّي", href: "life/rumours.html#v-24-11" },
+    { en: "I am afraid of magic or the evil eye", ar: "أخاف من السحر أو العين", href: "life/magic.html" },
+    { en: "Somebody hurt me and I cannot forgive", ar: "آذاني شخصٌ ولا أستطيع أن أسامح", href: "life/hurt.html" },
+    { en: "I compare myself with others", ar: "أقارن نفسي بغيري", href: "life/envy.html" },
+    { en: "I have a debt", ar: "عليّ دَين", href: "life/giving.html#v-2-280" },
+    { en: "We argue at home", ar: "نتشاجر في البيت", href: "life/marriage.html" },
+    { en: "My children do not listen to me", ar: "أولادي لا يسمعون كلامي", href: "life/children.html" },
+    { en: "Somebody I love is ill or has died", ar: "شخصٌ أحبّه مريضٌ أو مات", href: "life/hardship.html" }
   ],
 
   whyTitle: "Why live by the Quran? In its own words",

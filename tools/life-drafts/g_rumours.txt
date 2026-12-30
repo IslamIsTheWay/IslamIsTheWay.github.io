@@ -1,7 +1,7 @@
 ## rumours | 📰 | News, rumours and “forward this” | الأخبار والإشاعات و«انشرها»
 T: Before you believe it, before you share it, and when the rumour is about you.
 t: قبل أن تصدّق، وقبل أن تنشر، وحين تكون الإشاعة عنك أنت.
-K: rumours, rumors, fake news, news, forward this message, gossip, scandal, false accusation, spreading lies, conspiracy, screenshots, chain message, الاخبار, الاشاعات, الشائعات, اخبار كاذبة, انشرها, ارسلها, النميمة, فضيحة, اتهام باطل, سمعت ان, بيقولوا, تصوير شاشة, رسالة متداولة
+K: rumours, rumors, fake news, forward this message, gossip, scandal, false accusation, spreading lies, conspiracy, screenshots, chain message, الاشاعات, الشائعات, اخبار كاذبة, انشرها, ارسلها, النميمة, فضيحة, اتهام باطل, تصوير شاشة, رسالة متداولة, =news, =الاخبار, الاخبار الكاذبة, خبر كاذب, سمعت خبر, بيقولوا عليا, بيتكلموا عليا, الناس بتتكلم عليا, طلعوا عليا اشاعة, اشاعة, people talk about me, a rumour about me, اخبار الحرب, نظرية المؤامرة
 D: A rumour once ran through Madinah for a whole month. It was about Aishah, the wife of the Prophet ﷺ, and it was a lie. Allah sent down verses about it, and every one of them fits the phone in your hand.¶The rule is short: check, keep quiet, or say something true.
 d: دارت مرّةً في المدينة إشاعةٌ شهرًا كاملًا. كانت عن عائشة زوجة النبيّ ﷺ، وكانت كذبًا. وأنزل الله فيها آيات، وكلّ واحدةٍ منها تناسب الهاتف الذي في يدك.¶والقاعدة قصيرة: تأكّد، أو اسكت، أو قل شيئًا صحيحًا.
 > life/tongue.html | Your tongue: words that build and words that destroy | لسانك: كلماتٌ تبني وكلماتٌ تهدم
@@ -61,8 +61,8 @@ e: يرسلون في المجموعة صورةً لمحادثةٍ خاصّةٍ �
 K: celebrity scandal, leaked video, فضائح المشاهير, فيديو مسرب, نشر الفضيحة
 W: When a scandal is everywhere and it is true.
 w: حين تكون الفضيحة في كلّ مكان، وهي صحيحة.
-S: Those who love it when shameful things spread among the believers will have a painful punishment in this life and in the next. Allah knows, and you do not know.
-s: الذين يحبّون أن تنتشر الأشياء المخجلة بين المؤمنين لهم عذابٌ مؤلمٌ في الدنيا والآخرة. والله يعلم وأنتم لا تعلمون.
+S: Whoever loves it when shameful things spread among the believers will have a painful punishment in this life and in the next. Allah knows what you do not know.
+s: من يحبّ أن تنتشر الأشياء المخجلة بين المؤمنين فله عذابٌ مؤلمٌ في هذه الحياة وفي الآخرة. والله يعلم ما لا تعلمه أنت.
 L: Even if it is true, it is not yours to carry. A thing that is seen every day stops looking bad. If there was a crime, the police need it. The group does not.
 l: حتى لو كانت صحيحةً فليس لك أن تنقلها. فالشيء الذي يُرى كلّ يومٍ لا يعود يبدو سيّئًا. وإن كانت هناك جريمةٌ فالشرطة تحتاج إليها، لا المجموعة.
 E: Everybody is looking for the “leaked video”. You do not look for it, you do not ask for it, and you do not say how bad it is.
@@ -85,8 +85,8 @@ e: زميلٌ يأتيك دائمًا بأخبار الآخرين. فتقول ل
 K: fake hadith, send this to 10 people, fake religious message, حديث مكذوب, ارسلها لعشرة, حديث غير صحيح
 W: When a message says: “The Prophet said… send it to ten people!”
 w: حين تقول الرسالة: «قال النبيّ… أرسلها إلى عشرة أشخاص!»
-S: How terrible it will be for those who write the book with their own hands and then say “this is from Allah”, to earn a small price with it.
-s: ويلٌ لمن يكتبون الكتاب بأيديهم ثمّ يقولون «هذا من عند الله»، ليكسبوا به ثمنًا قليلًا.
+S: How terrible it will be for those who write words with their own hands and then tell people that Allah sent them down, to earn a little money with them.
+s: ويلٌ لمن يكتب بيده كلامًا ثمّ يقول للناس إنّ الله هو الذي أنزله، ليكسب به مالًا قليلًا.
 L: Nobody may put words into the mouth of Allah or His Messenger, not even beautiful words and not even with a good heart. If there is no source, do not send it. And no message brings bad luck because you did not send it.
 l: لا يجوز لأحدٍ أن ينسب كلامًا إلى الله أو رسوله، ولو كان كلامًا جميلًا، ولو كانت نيّته طيّبة. فإن لم يكن هناك مصدرٌ فلا ترسله. ولا توجد رسالةٌ تجلب النحس لأنّك لم ترسلها.
 E: “Whoever sends this gets good news tonight; whoever deletes it will be sad for seven years.” You delete it and you sleep well.
@@ -99,9 +99,9 @@ K: arguing about religion online, giving fatwa without knowledge, الجدال �
 W: When everybody in the comments has a fatwa.
 w: حين يكون لكلّ واحدٍ في التعليقات فتوى.
 S: There are people who argue about Allah with no knowledge, no guidance and no clear book.
-s: من الناس من يجادل في الله بلا علمٍ ولا هدايةٍ ولا كتابٍ واضح.
-L: Three questions before you argue about religion: do I know it, did I learn it from somebody who knows, and can I show where it is written? If not, say the three best words: “I do not know.”
-l: ثلاثة أسئلةٍ قبل أن تجادل في الدين: هل أعلم هذا؟ وهل تعلّمته ممّن يعلم؟ وهل أستطيع أن أُري أين كُتب؟ فإن لم يكن فقل أفضل كلمتين: «لا أعلم».
+s: هناك ناسٌ يجادلون في أمر الله، وليس عندهم علمٌ ولا هدايةٌ ولا كتابٌ واضح.
+L: Three questions before you argue about religion: do I know it, did I learn it from somebody who knows, and can I show where it is written? If not, say the best thing you can say here: “I do not know.”
+l: ثلاثة أسئلةٍ قبل أن تجادل في الدين: هل أعلم هذا؟ وهل تعلّمته ممّن يعلم؟ وهل أستطيع أن أُري أين كُتب؟ فإن لم يكن فقل أفضل ما يُقال هنا: «لا أعلم».
 E: Someone asks online whether his fast is valid. You feel an answer coming. You write: “Ask a scholar,” and you give him the number of the fatwa line.
 e: يسأل أحدهم على الإنترنت هل صومه صحيح. وتشعر أنّ عندك جوابًا. فتكتب: «اسأل عالمًا»، وتعطيه رقم دار الإفتاء.
 E: You watched one short clip and now you want to correct the imam. You go to him after the prayer and you ask, instead of correcting.
@@ -126,7 +126,7 @@ S: People told them: a big army has gathered against you, so be afraid. It only 
 s: قال لهم الناس: لقد اجتمع عليكم جيشٌ كبير، فخافوا. فلم يزدهم ذلك إلا إيمانًا، وقالوا: «يكفينا الله، وهو أفضل من نعتمد عليه».
 L: They did not say that the army was not there. They said who was with them. Read the news once a day, not fifty times. Then say this sentence, and do the one useful thing you can do.
 l: لم يقولوا إنّ الجيش غير موجود، بل قالوا من معهم. فاقرأ الأخبار مرّةً في اليوم لا خمسين مرّة. ثمّ قل هذه الجملة، وافعل الشيء النافع الوحيد الذي تقدر عليه.
-E: You have been watching pictures of war until two in the morning. You put the phone away, make dua for those people by name of their city, and send them what you can.
+E: You have been watching pictures of war until two in the morning. You put the phone away, you make dua for the people of that city, and you send them what you can.
 e: ظللتَ تشاهد صور الحرب حتى الثانية ليلًا. فتترك الهاتف، وتدعو لأهل تلك المدينة، وترسل إليهم ما تقدر عليه.
 E: There is talk at work that people will lose their jobs. You say “Allah is enough for us”, and you finish today's work well.
 e: يقولون في العمل إنّ بعض الموظّفين سيُطردون. فتقول «حسبنا الله ونعم الوكيل»، وتُكمل عمل اليوم جيّدًا.

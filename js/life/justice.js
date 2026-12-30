@@ -6,7 +6,7 @@
   titleAr: "العدل، والحكم على الناس",
   tile: "Fairness even against yourself, honest testimony, checking news before believing it, and not judging people's hearts.",
   tileAr: "العدل ولو على نفسك، والشهادة بالحقّ، والتثبّت من الأخبار، وألّا تحكم على قلوب الناس.",
-  keys: ["justice", "testimony", "false witness", "false accusation", "judging people", "unfair", "suspicion", "العدل", "الشهادة", "شهادة الزور", "الحكم على الناس", "سوء الظن", "مظلوم", "اتهام باطل", "الظلم", "nobody believes me", "falsely accused", "محدش مصدقني", "اتهموني ظلم", "شاهد زور"],
+  keys: ["justice", "false witness", "judging people", "unfair", "suspicion", "العدل", "شهادة الزور", "الحكم على الناس", "سوء الظن", "مظلوم", "الظلم", "nobody believes me", "falsely accused", "محدش مصدقني", "اتهموني ظلم", "شاهد زور", "كتمان الشهادة", "الشهادة في المحكمة", "testify in court"],
   lead: "Justice is not only for courts and rulers. It is in what you say about your relatives, how you settle a quarrel between your children, what you forward in a group chat, and how quickly you decide that someone is a bad person.\n\nThe Quran asks for justice even against yourself and your family, forbids testimony that is false or hidden, tells you to check news before acting on it, and reminds you that you see only the outside of people — Allah alone sees their hearts.",
   leadAr: "العدل ليس للمحاكم والحكّام وحدهم. فهو فيما تقوله عن أقاربك، وفي طريقة فصلك في خلافٍ بين أولادك، وفيما تعيد إرساله في مجموعات المحادثة، وفي سرعة حكمك على أحدٍ بأنّه إنسانٌ سيّئ.\n\nيطلب القرآن العدل ولو على نفسك وأهلك، ويحرّم الشهادة الكاذبة وكتمان الشهادة، ويأمرك بالتأكّد من الأخبار قبل أن تتصرّف بناءً عليها، ويذكّرك بأنّك لا ترى من الناس إلا ظاهرهم، والله وحده يرى قلوبهم.",
   see: [

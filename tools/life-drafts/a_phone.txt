@@ -1,7 +1,7 @@
 ## phone | 📱 | Your phone and social media | الهاتف ومواقع التواصل
-T: Posts that stay after you, secret chats, endless scrolling, comments, and the love of likes.
+T: Posts that stay after you, secret chats, lost hours, comments, and the love of likes.
 t: ما تنشره ويبقى بعدك، والمحادثات السرّيّة، والساعات الضائعة، والتعليقات، وحبّ الإعجابات.
-K: phone, mobile phone, social media, facebook, instagram, tiktok, whatsapp, scrolling, reels, likes, followers, comments, screen time, phone addiction, fake account, wasting time on my phone, الموبايل, الهاتف, الجوال, السوشيال ميديا, مواقع التواصل, فيسبوك, انستجرام, تيك توك, واتساب, الريلز, اللايكات, المتابعين, التعليقات, ادمان الموبايل, ادمان الهاتف, حساب وهمي, تضييع الوقت على الموبايل
+K: phone, mobile phone, social media, facebook, instagram, tiktok, whatsapp, scrolling, reels, screen time, phone addiction, fake account, wasting time on my phone, الموبايل, الهاتف, الجوال, السوشيال ميديا, مواقع التواصل, فيسبوك, انستجرام, تيك توك, واتساب, الريلز, اللايكات, المتابعين, التعليقات, ادمان الموبايل, ادمان الهاتف, حساب وهمي, تضييع الوقت على الموبايل, =likes, =followers, =comments, likes and followers, i am always on my phone, my child is always on the phone, my son is always on his phone, my daughter is always on her phone, my kids are always on their phones, internet addiction, ادمان النت, ادمان الانترنت, ابني على الموبايل, ابني مدمن موبايل, ماسك الموبايل طول اليوم, بضيع وقتي على الموبايل
 D: There was no phone when the Quran came down. But everything that happens on a phone was already there: talking in secret, showing off, laughing at people, passing on what you heard, and losing your day.¶The verses are general. Here we apply them to the phone in your hand.
 d: لم يكن هناك هاتفٌ حين نزل القرآن. لكنّ كلّ ما يحدث على الهاتف كان موجودًا: الكلام في السرّ، وحبّ الظهور، والسخرية من الناس، ونقل ما تسمعه، وضياع اليوم.¶فالآيات عامّة، ونحن هنا نطبّقها على الهاتف الذي في يدك.
 > life/tongue.html | Your tongue: the same rules, for words you say | لسانك: القواعد نفسها للكلام الذي تقوله
@@ -24,7 +24,7 @@ H: The Prophet ﷺ said that whoever starts a good practice in Islam gets its re
 W: When you think: “I deleted it, so it never happened.”
 w: حين تقول لنفسك: «مسحتُها، فكأنّها لم تكن».
 S: On that Day people are told: this book of Ours tells the truth about you. We had everything written down that you used to do.
-s: يقال للناس في ذلك اليوم: هذا كتابنا يتكلّم عنكم بالحقّ. لقد كتبنا كلّ ما فعلتموه.
+s: يقال للناس في ذلك اليوم: هذا كتابنا يتكلّم عنكم بالحقّ. وقد أمرنا بأن يُكتب كلّ ما كنتم تفعلونه.
 L: Deleting a message only hides it from people. What removes it from your book is tawbah: you stop, you are sorry, you ask Allah to forgive you, and you put it right with the person.
 l: مسح الرسالة يخفيها عن الناس فقط. أمّا الذي يمحوها من كتابك فهو التوبة: تتوقّف، وتندم، وتطلب من الله أن يغفر لك، وتُصلح الأمر مع صاحبه.
 E: You wrote something bad about a colleague in a group and deleted it after a minute. Three people had already read it. You write: “What I said about him was wrong. I am sorry.”
@@ -87,13 +87,13 @@ E: You take a photo in front of a rented car as if it were yours, and two hundre
 e: تتصوّر أمام سيّارةٍ مستأجرةٍ كأنّها سيّارتك، ويهنّئك مئتا شخص. فتمسح الصورة.
 E: People thank you online for a good project. Your colleague did most of the work. You write his name at the top.
 e: يشكرك الناس على الإنترنت على عملٍ جميل، وزميلك هو الذي عمل أكثره. فتكتب اسمه في أوّل المنشور.
-H: The Prophet ﷺ said: “Whoever pretends to have what he was not given is like someone who wears two garments of lies.” | «المتشبّع بما لم يُعطَ كلابس ثوبَي زور». أي من يتظاهر بما ليس عنده كمن يلبس الكذب من فوقه ومن تحته. | Sahih al-Bukhari 5219 and Sahih Muslim 2130 — from Asma | صحيح البخاري ٥٢١٩ وصحيح مسلم ٢١٣٠ — عن أسماء رضي الله عنها
+H: The Prophet ﷺ said: “Whoever pretends to have what he was not given is like someone who wears two garments of lies.” Such a person is dressed in lies from top to bottom. | «المتشبّع بما لم يُعطَ كلابس ثوبَي زور». أي من يتظاهر بما ليس عنده كمن يلبس الكذب من فوقه ومن تحته. | Sahih al-Bukhari 5219 and Sahih Muslim 2130 — from Asma | صحيح البخاري ٥٢١٩ وصحيح مسلم ٢١٣٠ — عن أسماء رضي الله عنها
 = 58:7
 K: private messages, chatting with a girl, secret chat, المحادثات السرية, الشات الخاص
 W: When a private chat turns into something it should not be.
 w: حين تتحوّل محادثةٌ خاصّة إلى ما لا ينبغي.
-S: No three people speak in secret without Allah being the fourth, and no five without Him being the sixth. Fewer or more, He is with them wherever they are: He knows it all. And on the Day of Judgement He will tell them what they did.
-s: إذا تكلّم ثلاثةٌ في السرّ فالله رابعهم، وإذا كانوا خمسةً فهو سادسهم. وإن كانوا أقلّ أو أكثر فهو معهم أينما كانوا، ويعلم كلّ شيء. ثمّ يخبرهم يوم القيامة بما فعلوا.
+S: No three people speak in secret without Allah being the fourth, and no five without Him being the sixth. Fewer or more, He is with them by His knowledge, wherever they are, and nothing is hidden from Him. And on the Day of Judgement He will tell them what they did.
+s: إذا تكلّم ثلاثةٌ في السرّ فالله رابعهم، وإذا كانوا خمسةً فهو سادسهم. وإن كانوا أقلّ أو أكثر فهو معهم بعلمه أينما كانوا، ولا يخفى عليه شيء. ثمّ يخبرهم يوم القيامة بما فعلوا.
 L: No chat is really secret. Allah knows every word of it. So write like someone who knows that.
 l: لا توجد محادثةٌ سرّيّةٌ حقًّا. فالله يعلم كلّ كلمةٍ فيها. فاكتب كتابة من يعلم ذلك.
 E: A married man begins to joke by message every night with a woman from work. He asks himself: “Would I send this if my wife could read it?” He ends it politely.
@@ -146,7 +146,7 @@ L: The Quran is not a sound in the background. Listen for five minutes and do no
 l: القرآن ليس صوتًا في الخلفيّة. اسمعه خمس دقائق ولا تفعل معها شيئًا آخر. وإن لم تستطع أن تسمع الآن فأغلقه، وارجع إليه فيما بعد.
 E: In the car you play Surah Yusuf. The phone goes into your bag, and at the red light you do not pick it up.
 e: في السيّارة تُشغّل سورة يوسف. فتضع الهاتف في حقيبتك، ولا تمسكه عند الإشارة الحمراء.
-E: During the Friday sermon the phone stays in your pocket, even if it moves.
+E: During the Friday sermon the phone stays in your pocket, even if it buzzes.
 e: وفي خطبة الجمعة يبقى الهاتف في جيبك، حتى لو اهتزّ.
 H: The Prophet ﷺ said: “If you say to your friend on Friday, ‘Be quiet!’, while the imam is giving the sermon, then you have spoken when you should not.” | «إذا قلت لصاحبك يوم الجمعة: أنصت، والإمام يخطب، فقد لغوت». أي تكلّمتَ بما لا ينبغي في ذلك الوقت. | Sahih al-Bukhari 934 and Sahih Muslim 851 — from Abu Hurairah | صحيح البخاري ٩٣٤ وصحيح مسلم ٨٥١ — عن أبي هريرة رضي الله عنه
 N: Many scholars say that this order is a duty when you pray behind an imam. Outside the prayer it is good manners with the words of Allah.

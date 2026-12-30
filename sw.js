@@ -178,7 +178,7 @@ const PRECACHE_CONTENT = [
   "./js/reciters.js", "./js/listen.js", "./js/share.js", "./js/surah-names.js",
   /* The Quran in Your Life, verse by verse: the reader's 🌱 "Live this verse"
      button reads its notes from here (written by tools/build-life-pages.py). */
-  "./js/life-index.js", "./js/life-find.js",
+  "./js/life-index.js", "./js/life-find.js", "./js/readfirst.js",
   /* The verse and surah pages carry no version in themselves; this tells
      their scripts which one the site is (written by bump-version.sh). */
   "./js/stamp.js"
@@ -210,11 +210,13 @@ for (let qs = 1; qs <= 114; qs++) PRECACHE_CONTENT.push("./js/explain/ar/" + qs 
    the sections it builds (and its --check fails when it is behind) — edit
    js/life/, not this. */
 const LIFE_SECTIONS = [
-  "faith", "prayer", "hajj", "repentance", "hardship", "self", "youth",
-  "envy", "character", "tongue", "mind", "names", "health", "time",
-  "parents", "marriage", "women", "children", "questions", "siblings", "giving",
-  "money", "work", "neighbours", "friends", "justice", "hurt", "weak",
-  "differ", "community", "leadership", "nations", "earth", "travel", "hereafter"
+  "faith", "prayer", "hajj", "repentance", "hardship", "phone", "despair",
+  "addiction", "desire", "doubts", "bullying", "rumours", "racism", "magic",
+  "self", "youth", "envy", "character", "tongue", "mind", "names",
+  "health", "time", "parents", "marriage", "women", "children", "questions",
+  "siblings", "giving", "money", "work", "neighbours", "friends", "justice",
+  "hurt", "weak", "differ", "community", "leadership", "nations", "earth",
+  "travel", "hereafter"
 ];
 PRECACHE_CONTENT.push("./life.html");
 for (const id of LIFE_SECTIONS) PRECACHE_CONTENT.push("./life/" + id + ".html");

@@ -1,18 +1,19 @@
 ## despair | 🕯️ | When you see no way out | حين لا ترى مخرجًا
 T: When life is too heavy, when you feel alone, or when you no longer want to go on.
 t: حين تثقل الحياة عليك، أو تشعر بالوحدة، أو لا تريد أن تستمرّ.
-K: despair, hopeless, no way out, i want to die, suicidal, suicide, hurting myself, depression, depressed, lonely, loneliness, i feel alone, panic, exhausted, i can't go on, اليأس, مفيش امل, لا امل, عايز اموت, اريد ان اموت, الانتحار, ايذاء النفس, اكتئاب, مكتئب, وحيد, الوحدة, حاسس اني لوحدي, تعبت من الحياة, مخنوق, مش قادر اكمل
+K: despair, hopeless, no way out, i want to die, suicidal, suicide, hurting myself, depression, depressed, lonely, loneliness, i feel alone, panic, exhausted, i can't go on, اليأس, مفيش امل, لا امل, عايز اموت, اريد ان اموت, الانتحار, ايذاء النفس, اكتئاب, مكتئب, حاسس اني لوحدي, تعبت من الحياة, مخنوق, مش قادر اكمل, =وحيد, =الوحدة, انا وحيد, انا وحيدة, اشعر بالوحدة, حاسس بالوحدة, i feel hopeless, nobody loves me, life has no meaning, i hate myself, محدش بيحبني, مكتئبة, حاسس بالياس, زهقت من الدنيا, بكره نفسي, ماليش قيمة, الحياة ملهاش معنى
 D: If you are thinking of hurting yourself, please stop reading and tell a person now: somebody at home, a friend, a doctor. Do not stay alone tonight. In Egypt the mental health line 16328 answers day and night. In another country, call your emergency number.¶If you are only very tired and very sad, sit down. Allah spoke to people who felt exactly like this, and among them were prophets.
 d: إن كنتَ تفكّر في إيذاء نفسك فاترك القراءة من فضلك، وأخبر إنسانًا الآن: أحدًا في البيت، أو صديقًا، أو طبيبًا. ولا تبقَ وحدك الليلة. وفي مصر يردّ خطّ الصحّة النفسيّة ١٦٣٢٨ ليلًا ونهارًا. وفي بلدٍ آخر اتّصل برقم الطوارئ عندك.¶وإن كنتَ متعبًا جدًّا وحزينًا جدًّا فقط، فاجلس. فقد كلّم الله ناسًا شعروا بهذا تمامًا، وكان منهم أنبياء.
 > life/hardship.html | When life is hard: patience and relief | حين تصعب الحياة: الصبر والفرج
 > life/mind.html | Your mind: worry, thoughts and calm | عقلك: القلق والأفكار والهدوء
 > guidance.html | Tell the site what you are going through | احكِ للموقع ما الذي تمرّ به
+> https://findahelpline.com/ | Free help lines in other countries (another website) | خطوط مساعدةٍ مجّانيّة في بلادٍ أخرى (موقعٌ آخر بالإنجليزيّة)
 = 4:29
 K: suicide in islam, wish i was dead, حكم الانتحار, اتمنى الموت, افكار انتحارية, صديقي يريد الانتحار
 W: When you wish you were not here any more.
 w: حين تتمنّى أنّك لم تعد موجودًا.
-S: The end of the verse puts two things side by side: do not kill yourselves, and Allah is always merciful to you. He forbids it because He cares for you, not because He is tired of you.
-s: يضع آخر الآية شيئين جنبًا إلى جنب: لا تقتلوا أنفسكم، والله رحيمٌ بكم دائمًا. فهو ينهى عن ذلك لأنّك غالٍ عنده، لا لأنّه تعب منك.
+S: The end of the verse puts two things side by side: do not kill yourselves, and Allah is always merciful to you. He forbids it because He is merciful to you. And His mercy is open to you now, just as you are.
+s: يضع آخر الآية شيئين جنبًا إلى جنب: لا تقتلوا أنفسكم، والله رحيمٌ بكم دائمًا. فهو ينهى عن ذلك رحمةً بك. وباب رحمته مفتوحٌ لك الآن، وأنت كما أنت.
 L: The wish to die is pain that is speaking, and pain changes. What you need now is not an answer to everything. It is one person beside you. Say it out loud to somebody today, in simple words: “I am not all right.”
 l: تمنّي الموت ألمٌ يتكلّم، والألم يتغيّر. ولستَ تحتاج الآن إلى جوابٍ عن كلّ شيء، بل إلى إنسانٍ واحدٍ بجانبك. قلها اليوم بصوتٍ مسموعٍ لأحد، وبكلماتٍ بسيطة: «أنا لستُ بخير».
 E: You call your sister: “I am afraid of my own thoughts. Can you come?” She comes, and she stays the night. In the morning you go to a doctor together.
@@ -47,7 +48,7 @@ E: You are 45 and you want to learn a new trade. People laugh. You sign up for t
 e: عمرك خمسٌ وأربعون سنةً وتريد أن تتعلّم مهنةً جديدة. ويضحك الناس. فتسجّل في الدورة مع ذلك.
 = 42:28
 W: When you look back and see only dry years.
-w: حين تنظر خلفك فلا ترى إلا سنينًا جافّة.
+w: حين تنظر خلفك فلا ترى إلا سنين جافّة.
 S: Allah is the One who sends down the rain after people have already lost hope, and He spreads His mercy everywhere.
 s: الله هو الذي يُنزل المطر بعد أن يفقد الناس الأمل، وينشر رحمته في كلّ مكان.
 L: Rain does not come on the day we choose. The verse puts the help exactly after the moment when people gave up. So do not take a hard moment for the end of the story.
@@ -72,7 +73,7 @@ e: لا تستطيع أن تصل إلى أخيك بعد حادثٍ في الطر
 K: calm my heart, medicine for depression, السكينة, دواء الاكتئاب
 W: When you cannot calm down, however hard you try.
 w: حين لا تستطيع أن تهدأ مهما حاولت.
-S: Allah sent calm down into the hearts of the believers, so that their faith would grow. This was at Hudaybiyah, on a day when they had been stopped on the road to Makkah and were very sad.
+S: Allah sent calm down into the hearts of the believers, so that their faith would grow. This was at Hudaybiyah, on a day when they were kept from entering Makkah and were very sad.
 s: أنزل الله الهدوء في قلوب المؤمنين ليزيد إيمانهم. وكان ذلك في الحديبية، في يومٍ مُنعوا فيه من دخول مكّة وكانوا حزينين جدًّا.
 L: Calm is something that comes down to you. You cannot always make it yourself. Ask for it, and stand where it usually comes down: in prayer, with the Quran, among good people. A doctor and medicine are also from the mercy of Allah.
 l: الهدوء شيءٌ ينزل عليك، ولا تستطيع دائمًا أن تصنعه بنفسك. فاطلبه، وقف حيث ينزل عادةً: في الصلاة، ومع القرآن، وبين الناس الطيّبين. والطبيب والدواء من رحمة الله أيضًا.
@@ -84,7 +85,7 @@ e: في الثالثة ليلًا تتوقّف عن الجدال مع أفكار
 W: When you are in the middle of it, and there is nobody else to call.
 w: حين تكون في وسط الشدّة، ولا يوجد أحدٌ غير الله تناديه.
 S: Who saves you from the dark places of the land and the sea, when you call Him out loud and in secret and promise to be thankful? Allah saves you from that, and from every other hard thing.
-s: من الذي ينجّيك من ظلمات البرّ والبحر، حين تدعوه بصوتٍ عالٍ وفي السرّ، وتَعِد بأن تكون من الشاكرين؟ الله ينجّيك منها ومن كلّ ضيقٍ آخر.
+s: من الذي ينجّيك حين تحيط بك الظلمات في البرّ أو في البحر، فتدعوه بصوتٍ عالٍ وفي السرّ، وتَعِد بأن تشكره؟ الله ينجّيك منها ومن كلّ ضيقٍ آخر.
 L: Call Him both ways: out loud when you are alone in the car, and silently when people are around you. And when you are out of it, remember who took you out.
 l: نادِه بالطريقتين: بصوتٍ عالٍ حين تكون وحدك في السيّارة، وفي سرّك حين يكون الناس حولك. وإذا خرجتَ من الشدّة فتذكّر من أخرجك منها.
 E: You park the car, close the windows, and tell Allah everything, in your own words and your own dialect. He understands it.
@@ -119,8 +120,8 @@ e: عليك أن تخبر والديك أنّك رسبت. فتقول الدعا�
 K: afraid of someone, scared to go, خايف من شخص, الخوف من المواجهة
 W: When you must go to somebody or something that you are afraid of.
 w: حين يجب أن تذهب إلى شخصٍ أو شيءٍ تخاف منه.
-S: Musa and his brother were afraid of Pharaoh. Allah said to them: do not be afraid. I am with you both. I hear, and I see.
-s: خاف موسى وأخوه من فرعون. فقال الله لهما: لا تخافا، إنّني معكما، أسمع وأرى.
+S: Musa and his brother were afraid of Pharaoh. Allah calmed them: He is with them both, and He hears and sees everything.
+s: خاف موسى وأخوه من فرعون. فطمأنهما الله وأخبرهما أنّه معهما، يسمع كلّ شيءٍ ويراه.
 L: Allah did not tell them that the road was not dangerous. He told them that they were not alone on it. Say to yourself at the door: “He hears this, and He sees this.”
 l: لم يقل الله لهما إنّ الطريق ليس خطرًا، بل قال إنّهما ليسا وحدهما فيه. فقل لنفسك عند الباب: «هو يسمع هذا، وهو يرى هذا».
 E: You go to court against somebody who has more money than you. You bring your papers in order, and you walk in with this verse.

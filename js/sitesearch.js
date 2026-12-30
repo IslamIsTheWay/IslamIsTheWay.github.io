@@ -241,7 +241,7 @@ function ssIndex() {
       const s = I.s[id], f = F.s[id] || ["", "", []];
       add({ kind: "life", url: "life/" + id + ".html", title: s[0] + " " + un(s[1]), titleAr: s[0] + " " + un(s[2]),
         snip: un(f[0]), snipAr: un(f[1]), keys: f[2].join(" "), head: "", body: [un(s[1]), un(s[2]), un(f[0]), un(f[1])].join(" "),
-        kList: f[2].map(ssSet), raw: ssPlainAr([un(s[2]), un(f[1])].join(" ")) });
+        kList: f[2].map(ssSet), kSaid: ssSaid(f[2]), raw: ssPlainAr([un(s[2]), un(f[1])].join(" ")) });
     });
     I.c.forEach(function (c) {
       const own = F.c[c[0] + "|" + c[1]] || [], s = I.s[c[0]] || ["", "", ""];
@@ -250,7 +250,7 @@ function ssIndex() {
         title: (su ? "Surah " + su.name + " " : "") + c[1] + " — " + un(s[1]),
         titleAr: (su ? "سورة " + su.arabic + " " : "") + ssArNum(c[1]) + " — " + un(s[2]),
         snip: un(c[2]), snipAr: un(c[3]), keys: own.join(" "), head: "", body: un(c[2]) + " " + un(c[3]),
-        kList: own.map(ssSet), raw: ssPlainAr(un(c[3])) });
+        kList: own.map(ssSet), kSaid: ssSaid(own), raw: ssPlainAr(un(c[3])) });
     });
   }
   SS_INDEX = E;
@@ -261,6 +261,23 @@ function ssIndex() {
 function ssUnHtml(h) {
   return String(h || "").replace(/<[^>]+>/g, "").replace(/&quot;/g, '"').replace(/&#39;/g, "'")
     .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+}
+/* A whole sentence — «حد بيهددني بصوري», "they laugh at me at school" — is
+   longer than the phrase it holds, so asking for every one of its words in
+   one phrase found nothing. The other way round is just as safe: every word
+   of the PHRASE stands in the sentence, side by side. Only for a phrase of
+   three written words, or of two that carry meaning. */
+function ssSay(t) {
+  return " " + ssWords(t).map(function (w) {
+    /* «ومحدش بيحبني»: the «و» is "and", not part of the word */
+    return ssFoldAr(w.toLowerCase().replace(/[’`']/g, "")).replace(/^و(?=[ء-ي]{4})/, "");
+  }).join(" ") + " ";
+}
+function ssSaid(keys) {
+  return keys.filter(function (k) {
+    const w = ssWords(k);
+    return w.length >= 2 && (w.length >= 3 || /[ء-ي]/.test(k) || w.filter(function (x) { return ssForms(x).length; }).length >= 2);
+  }).map(ssSay);
 }
 function ssArNum(s) {
   return String(s).replace(/[0-9]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[+d]; });
@@ -316,6 +333,7 @@ function ssPass(q, need, opts, near) {
       };
       const inKey = e.kList.some(all);
       if (inKey) out.push({ entry: e, score: 6 * q.length + 1 });
+      else if (opts.said && e.kSaid.some(function (k) { return opts.said.indexOf(k) >= 0; })) out.push({ entry: e, score: 6 * q.length });
       else if (all(e.bSet) && ta.every(function (w) { return e.raw.indexOf(w) >= 0; })) out.push({ entry: e, score: 2 * q.length });
       return;
     }
@@ -349,7 +367,7 @@ function ssSearch(query, opts) {
   const q = ssWords(query).map(ssForms).filter(function (f) { return f.length; });
   if (!q.length) return [];
   const need = q.length <= 2 ? q.length : Math.ceil(q.length * 0.6);
-  opts = Object.assign({ ta: ssTaWords(query) }, opts);
+  opts = Object.assign({ ta: ssTaWords(query), said: ssSay(query) }, opts);
   const exact = ssPass(q, need, opts, false);
   if (exact.length) return exact;
   return ssPass(q, need, opts, true);

@@ -1,7 +1,7 @@
 ## addiction | ⛓️ | Addiction: drugs, drink, gambling and betting apps | الإدمان: المخدّرات والخمر والقمار والمراهنات
 T: For the one who wants to stop, and for the family that is trying to help.
 t: لمن يريد أن يتوقّف، وللأسرة التي تحاول أن تساعده.
-K: addiction, drugs, hashish, weed, alcohol, drinking, gambling, betting, betting apps, sports betting, casino, smoking, vaping, my son is an addict, relapse, quit drugs, الادمان, المخدرات, الحشيش, الخمر, الكحول, القمار, المراهنات, تطبيقات المراهنات, الرهان, الميسر, السجائر, الفيب, ابني مدمن, انتكاسة, ازاي ابطل, الترامادول, الحبوب المخدرة
+K: addiction, drugs, hashish, weed, alcohol, gambling, betting, betting apps, sports betting, casino, smoking, vaping, my son is an addict, relapse, quit drugs, الادمان, المخدرات, الحشيش, الخمر, الكحول, القمار, المراهنات, تطبيقات المراهنات, الرهان, الميسر, السجائر, الفيب, ابني مدمن, انتكاسة, الترامادول, الحبوب المخدرة, =drinking, drinking alcohol, i drink alcohol, stop drinking, quit smoking, i am addicted, my husband drinks, my husband is an addict, السجاير, التدخين, ابطل سجاير, ابطل السجاير, ابطل تدخين, ابطل حشيش, ابطل مخدرات, بشرب حشيش, بشرب خمرة, جوزي بيشرب, جوزي مدمن, اخويا مدمن, خسرت فلوسي في المراهنات
 D: An addiction is not only a bad habit. It is a sin that also became an illness, so it needs both: turning back to Allah, and real treatment.¶Please do not stop suddenly on your own after using alcohol or strong pills for a long time, because that can be dangerous. Go to a doctor. In Egypt the Fund for Drug Control answers day and night on 16023; the treatment is free and nobody is told.
 d: الإدمان ليس عادةً سيّئةً فقط. هو ذنبٌ صار مرضًا أيضًا، فيحتاج إلى الاثنين: الرجوع إلى الله، والعلاج الحقيقيّ.¶ولا تتوقّف فجأةً وحدك من فضلك إذا طال تعاطيك للخمر أو للحبوب القويّة، فقد يكون ذلك خطرًا. اذهب إلى طبيب. وفي مصر يردّ صندوق مكافحة الإدمان ليلًا ونهارًا على الرقم ١٦٠٢٣، والعلاج مجّانيّ، ولا يُخبَر به أحد.
 > life/health.html | Your body is a trust: health and illness | جسدك أمانة: الصحّة والمرض
@@ -11,8 +11,8 @@ d: الإدمان ليس عادةً سيّئةً فقط. هو ذنبٌ صار م
 K: why is gambling haram, why is alcohol haram, ليه الخمر حرام, ليه القمار حرام, لماذا حرم القمار
 W: When somebody asks: “What harm does it do?”
 w: حين يسأل أحد: «وما الضرر في ذلك؟»
-S: Satan uses drink and gambling to do two things: to make you hate one another, and to keep you away from remembering Allah and from the prayer. Then comes a question: will you stop now?
-s: يستعمل الشيطان الخمر والقمار لشيئين: أن يكره بعضكم بعضًا، وأن يبعدكم عن ذكر الله وعن الصلاة. ثمّ يأتي سؤال: فهل تتوقّفون الآن؟
+S: Satan uses drink and gambling to do two things: to make you hate one another, and to pull you away from Allah and from your prayer. Then comes a question: will you stop now?
+s: يستعمل الشيطان الخمر والقمار لشيئين: أن يكره بعضكم بعضًا، وأن يشغلكم عن الله وعن صلاتكم. ثمّ يأتي سؤال: فهل تتوقّفون الآن؟
 L: Look at your own life and check the two things the verse names. Who in your house is angry with you because of this? And when did you last pray? The answer to the question is one word: yes.
 l: انظر إلى حياتك أنت، وافحص الشيئين اللذين ذكرتهما الآية. من في بيتك غاضبٌ منك بسبب هذا؟ ومتى صلّيتَ آخر مرّة؟ وجواب السؤال كلمةٌ واحدة: نعم.
 E: You lost your brother's money on a betting app, and you no longer speak to each other. The verse told you about it before it happened.
@@ -82,7 +82,7 @@ e: اليوم الأوّل: تقول لأبيك الحقيقة. وكانت أص�
 E: The money for one box of cigarettes goes into a jar every evening. At the end of the month you give part of it to somebody in need.
 e: تضع كلّ مساءٍ ثمن علبة السجائر في وعاء. وفي آخر الشهر تعطي جزءًا منه لمحتاج.
 = 3:200
-K: relapse, craving, withdrawal, انتكست, اعراض الانسحاب, الرجوع للمخدرات
+K: relapse, craving, withdrawal symptoms, انتكست, اعراض الانسحاب, الرجوع للمخدرات
 W: When the craving comes, or when you have slipped.
 w: حين تأتي الرغبة الشديدة، أو حين تزلّ قدمك.
 S: You who believe: be patient, help each other to be patient, stay at your post, and be mindful of Allah, so that you may succeed.
@@ -98,8 +98,8 @@ H: The Prophet ﷺ said: “Whoever tries to be patient, Allah will make him pat
 K: way out of addiction, الخروج من الادمان, التعافي من الادمان
 W: When everything looks dark, and you cannot see the end.
 w: حين يبدو كلّ شيءٍ مظلمًا، ولا ترى النهاية.
-S: Allah is the friend and helper of those who believe. He takes them out of many darknesses into the light.
-s: الله ناصر الذين آمنوا وصديقهم. يُخرجهم من ظلماتٍ كثيرةٍ إلى النور.
+S: Allah takes care of those who believe: He loves them and helps them. He takes them out of many darknesses into the light.
+s: الله يتولّى أمر المؤمنين: يحبّهم وينصرهم، ويُخرجهم من ظلماتٍ كثيرةٍ إلى النور.
 L: The verse says He takes them out. So they were inside. Being in the dark does not mean that Allah left you. Ask Him every day to take you by the hand, and walk while you ask.
 l: تقول الآية إنّه يُخرجهم. إذن كانوا في الداخل. فكونك في الظلام لا يعني أنّ الله تركك. اطلب منه كلّ يومٍ أن يأخذ بيدك، وامشِ وأنت تطلب.
 E: In every sujud you say: “My Lord, take me out of this.” And after the prayer you go to your treatment.
@@ -112,8 +112,8 @@ W: When you think it is too late, or when somebody in your family thinks so.
 w: حين تظنّ أنّ الوقت قد فات، أو حين يظنّ ذلك شخصٌ من أهلك.
 S: Turn back to your Lord and give yourself to Him before the punishment comes. The verse just before it says to those who went too far: do not lose hope in the mercy of Allah.
 s: ارجع إلى ربّك وسلّم نفسك له قبل أن يأتي العذاب. والآية التي قبلها مباشرةً تقول لمن زاد في الذنوب: لا تفقد الأمل في رحمة الله.
-L: Two things together: the door is open, and it is not open for ever. That is why today is better than Monday. And if it is your son, keep both too: your love stays, and the money for drugs stops.
-l: شيئان معًا: الباب مفتوح، ولن يبقى مفتوحًا إلى الأبد. ولهذا فاليوم أفضل من يوم الاثنين. وإن كان المدمن ابنك فاجمع بين شيئين أيضًا: يبقى حبّك له، ويتوقّف مال المخدّرات.
+L: Two things together: the door is open, and it is not open for ever. That is why today is better than “next week”. And if it is your son, keep both too: your love stays, and the money for drugs stops.
+l: شيئان معًا: الباب مفتوح، ولن يبقى مفتوحًا إلى الأبد. ولهذا فاليوم أفضل من «الأسبوع القادم». وإن كان المدمن ابنك فاجمع بين شيئين أيضًا: يبقى حبّك له، ويتوقّف مال المخدّرات.
 E: You always say: “I will stop after the wedding, after the exams, after Eid.” You wash, pray two rak'ahs, and make today the day.
 e: تقول دائمًا: «سأتوقّف بعد العرس، بعد الامتحانات، بعد العيد». فتغتسل، وتصلّي ركعتين، وتجعل اليوم هو اليوم.
 E: Your brother comes home drunk. You do not curse him. In the morning, when he is sober, you say: “I love you. I will go to the clinic with you today.”

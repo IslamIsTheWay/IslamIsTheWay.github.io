@@ -1,12 +1,12 @@
 ## doubts | 🤔 | When doubts come | حين يأتيك الشكّ
 T: “Is Allah really there?” Questions about faith, thoughts that frighten you, and what to do with them.
 t: «هل الله موجودٌ حقًّا؟» أسئلةٌ عن الإيمان، وأفكارٌ تخيفك، وماذا تفعل بها.
-K: doubts, doubting islam, is allah real, does god exist, atheism, atheist, whispers, waswas, bad thoughts about allah, losing my faith, who created allah, proof of god, life after death proof, الشك, الشكوك, هل الله موجود, اثبات وجود الله, الالحاد, ملحد, الوسواس, الوساوس, وسواس قهري, افكار عن الله, ايماني ضعيف, من خلق الله, الدليل على وجود الله, البعث بعد الموت
+K: doubting islam, is allah real, does god exist, atheism, atheist, whispers, waswas, bad thoughts about allah, losing my faith, who created allah, proof of god, life after death proof, هل الله موجود, اثبات وجود الله, الالحاد, ملحد, الوسواس, الوساوس, وسواس قهري, افكار عن الله, ايماني ضعيف, من خلق الله, الدليل على وجود الله, البعث بعد الموت, =doubts, =الشك, =الشكوك, doubts about islam, doubts about religion, doubts about god, doubts about faith, religious doubts, i have doubts, leaving islam, الشك في الدين, شك في الدين, شكوك في الدين, الشك في الاسلام, الشك في الله, الشك في وجود الله, بشك في الدين, بشك في ربنا, شاكك في الدين, شاكك في ديني, الشبهات, هل الاسلام صحيح, هل الدين حق, هل ربنا موجود, فين ربنا, صديقي ملحد, ابني ملحد
 D: A question is not a sin. Ibrahim asked his Lord a question, and Allah answered him. A thought that comes to you and that you do not want is not a sin either.¶Do not hide a doubt, and do not feed it all night on the internet. Look at it in daylight, ask somebody who knows, and keep praying while you look.
 d: السؤال ليس ذنبًا. فقد سأل إبراهيم ربّه، فأجابه الله. والفكرة التي تأتيك وأنت لا تريدها ليست ذنبًا أيضًا.¶فلا تُخفِ الشكّ، ولا تُطعمه طوال الليل على الإنترنت. انظر إليه في ضوء النهار، واسأل من يعلم، واستمرّ في صلاتك وأنت تبحث.
 > life/faith.html | Faith: knowing Allah | الإيمان: معرفة الله
 > life/questions.html | When you want to ask | حين تريد أن تسأل
-> miracles.html | Scientific miracles in the Quran | الإعجاز العلميّ في القرآن
+> quran.html#surah-21-30 | One of the verses about creation, and what was found later (the 🔬 button) | آيةٌ من آيات الخلق، وما اكتُشف بعدها (زرّ 🔬)
 = 14:10
 K: who made the universe, من خلق الكون, هل للكون خالق
 W: When the thought comes: “What if there is nobody there?”
@@ -25,8 +25,8 @@ W: When somebody says: “It all just happened by itself.”
 w: حين يقول أحد: «كلّ شيءٍ حدث من نفسه».
 S: Three questions, one after another. Were they made from nothing? Did they make themselves? Or did they make the heavens and the earth? The truth is that they are not sure of anything.
 s: ثلاثة أسئلةٍ متتالية. هل وُجدوا من لا شيء؟ هل صنعوا أنفسهم؟ أم هم صنعوا السماوات والأرض؟ والحقيقة أنّهم ليسوا متأكّدين من شيء.
-L: Take the questions slowly, one at a time, and answer each one honestly for yourself. Nothing makes nothing. And you did not make yourself: you did not even choose your birthday. What is left?
-l: خذ الأسئلة ببطء، واحدًا بعد الآخر، وأجب عن كلّ واحدٍ بصدقٍ مع نفسك. لا شيء لا يصنع شيئًا. وأنت لم تصنع نفسك، بل لم تختر حتى يوم ميلادك. فماذا بقي؟
+L: Take the questions slowly, one at a time, and answer each one honestly for yourself. “Nothing” cannot make anything. And you did not make yourself: you did not even choose your birthday. What is left?
+l: خذ الأسئلة ببطء، واحدًا بعد الآخر، وأجب عن كلّ واحدٍ بصدقٍ مع نفسك. العدم لا يصنع شيئًا. وأنت لم تصنع نفسك، بل لم تختر حتى يوم ميلادك. فماذا بقي؟
 E: A colleague says that the universe came from nothing. You ask politely: “Have you ever seen nothing make something?” And you listen to the answer.
 e: يقول زميلٌ إنّ الكون جاء من لا شيء. فتسأله بأدب: «هل رأيتَ لا شيء يصنع شيئًا؟» وتسمع جوابه.
 E: You write the three questions on a paper and think about them on the way to work. No video, no comments. Only you and the questions.
@@ -49,7 +49,7 @@ K: science and god, order in the universe, العلم والايمان, نظام
 W: When you think that faith is afraid of looking closely.
 w: حين تظنّ أنّ الإيمان يخاف من النظر الدقيق.
 S: Allah made seven heavens, one above another. You will see no mistake in what the Most Merciful made. Look again: do you see any crack? Look twice more: your eyes will come back tired, without finding one.
-s: خلق الله سبع سماواتٍ بعضها فوق بعض. ولن ترى خطأً في ما خلقه الرحمن. انظر مرّةً أخرى: هل ترى شقًّا؟ ثمّ انظر مرّتين: سترجع عيناك متعبتين ولم تجدا شيئًا.
+s: السماوات السبع التي خلقها الله بعضها فوق بعض. ولن ترى خطأً في ما خلقه الرحمن. انظر مرّةً أخرى: هل ترى شقًّا؟ ثمّ انظر مرّتين: سترجع عيناك متعبتين ولم تجدا شيئًا.
 L: The Quran does not say “close your eyes and believe”. It says: look, then look again. So learn and read and ask. Science is a way of looking at what Allah made.
 l: لا يقول القرآن «أغمض عينيك وآمن»، بل يقول: انظر، ثمّ انظر مرّةً أخرى. فتعلّم، واقرأ، واسأل. فالعلم طريقةٌ للنظر في ما خلقه الله.
 E: You study biology and somebody says that you must choose between the laboratory and the mosque. You go to both.
@@ -57,7 +57,7 @@ e: تدرس الأحياء، ويقول لك أحدهم إنّ عليك أن ت�
 E: On a clear night you look at the sky for ten minutes without your phone. You do what the verse says, word for word.
 e: في ليلةٍ صافيةٍ تنظر إلى السماء عشر دقائق بلا هاتف. فتفعل ما تقوله الآية حرفًا بحرف.
 = 36:78-79
-K: life after death, bones, resurrection proof, البعث, كيف يحيي الله الموتى
+K: life after death, who will give life to bones, resurrection proof, البعث, كيف يحيي الله الموتى
 W: When you ask how dust can become a person again.
 w: حين تسأل كيف يصير التراب إنسانًا من جديد.
 S: A man asked: who will bring bones back to life after they have fallen to dust? He forgot how he himself was made. Say: the One who made them the first time will bring them back.
@@ -69,7 +69,7 @@ e: تقف عند قبر جدّك وتأتيك الفكرة: «هل صار ترا
 E: A builder who has built a house once can build it again, even after it has fallen down.
 e: البنّاء الذي بنى بيتًا مرّةً يستطيع أن يبنيه مرّةً أخرى، حتى لو سقط كلّه.
 = 45:24
-K: only this life, materialism, evolution, الدنيا فقط, الدهريون
+K: only this life, materialism, nothing after death, الدنيا فقط, لا شيء بعد الموت
 W: When you hear: “Science says that there is nothing after death.”
 w: حين تسمع: «العلم يقول إنّه لا شيء بعد الموت».
 S: Some people say: there is only this life. We die and we live, and only time destroys us. The verse answers: they do not know that. They are only guessing.
@@ -84,8 +84,8 @@ e: يضحك صديقٌ من إيمانك. فتبقى هادئًا: «عندي أ
 K: is the quran from god, who wrote the quran, هل القرآن من عند الله, من كتب القرآن
 W: When you wonder whether a man wrote the Quran.
 w: حين تتساءل هل كتب القرآنَ إنسان.
-S: If you doubt what We sent down to Our servant, then bring one surah like it, and call anybody you like to help you.
-s: إن كنتم تشكّون في ما أنزلناه على عبدنا فأتوا بسورةٍ واحدةٍ مثله، ونادوا من شئتم ليساعدكم.
+S: If you have doubts about this Book that We sent down to Our servant Muhammad, then write one surah like it, and call anybody you like to help you.
+s: إن كان عندكم شكٌّ في هذا الكتاب الذي أنزلناه على عبدنا محمّد، فاكتبوا سورةً واحدةً مثله، ونادوا من شئتم ليساعدكم.
 L: The Quran speaks to people who doubt, and it gives them a test. The best Arabs of that time tried everything to stop it, even war, and they did not bring one surah. The shortest one has only three verses. Read it with this in mind.
 l: يخاطب القرآن من يشكّ، ويعطيه اختبارًا. وقد جرّب أفصح العرب في ذلك الزمن كلّ شيءٍ ليوقفوه، حتى الحرب، ولم يأتوا بسورةٍ واحدة. وأقصر سورةٍ فيه ثلاث آياتٍ فقط. فاقرأه وأنت تتذكّر هذا.
 E: You read about the Quran for months, but you have never read it from beginning to end. You start today with two pages and their meaning.
@@ -96,7 +96,7 @@ e: يرسل إليك أحدهم «عشرة أخطاء في القرآن». فت�
 W: When you ask Allah for a sign.
 w: حين تطلب من الله علامة.
 S: Allah will show people His signs in the far horizons and in themselves, until it is clear to them that this is the truth.
-s: سيُري الله الناس آياته في الآفاق البعيدة وفي أنفسهم، حتى يتبيّن لهم أنّ هذا هو الحقّ.
+s: سيُري الله الناس علاماته في الآفاق البعيدة وفي داخلهم هم، حتى يظهر لهم بوضوحٍ أنّ هذا هو الحقّ.
 L: Two places to look: far away, and inside yourself. Many people wait for a voice from the sky and do not notice the signs they are walking past. Write down one sign every evening for a week.
 l: مكانان تنظر فيهما: بعيدًا، وفي داخلك. وكثيرٌ من الناس ينتظرون صوتًا من السماء، ولا يلاحظون العلامات التي يمرّون بها. فاكتب كلّ مساءٍ علامةً واحدةً لمدّة أسبوع.
 E: Far away: you read that there are more galaxies than you can count in your whole life. Inside you: a small cut on your finger closed by itself in four days.
@@ -125,8 +125,8 @@ S: Al-Khidr said to Musa: you will not be able to be patient with me. How could 
 s: قال الخضر لموسى: لن تستطيع أن تصبر معي. وكيف تصبر على شيءٍ لا تعرفه كلّه؟
 L: Musa was a prophet, and still he saw only half of the picture: a damaged boat, a wall that was repaired for nothing. Later he was told the other half. We often see only the first half. It is honest to say: “I do not understand this, and I still trust Him.”
 l: كان موسى نبيًّا، ومع ذلك لم يرَ إلا نصف الصورة: سفينةً خُرقت، وجدارًا أُصلح بلا أجر. ثمّ أُخبر بالنصف الآخر. ونحن كثيرًا ما نرى النصف الأوّل فقط. فمن الصدق أن تقول: «لا أفهم هذا، وما زلتُ أثق به».
-E: A small child sees his mother hold him down while a stranger pushes a needle into his arm. He cannot understand it. And it is love.
-e: يرى طفلٌ صغيرٌ أمّه تمسكه، وشخصٌ غريبٌ يغرز إبرةً في ذراعه. فلا يستطيع أن يفهم. وهو حبّ.
+E: A small child sees his mother hold him down while a stranger pushes a needle into his arm. He cannot understand it. And still, it is love.
+e: يرى طفلٌ صغيرٌ أمّه تمسكه، وشخصٌ غريبٌ يغرز إبرةً في ذراعه. فلا يستطيع أن يفهم ذلك. ومع هذا فهو حبّ.
 E: A friend has just lost her child. You do not explain anything to her. You sit with her, you cry with her, and you bring food.
 e: فقدت صديقتكِ طفلها منذ قليل. فلا تشرحين لها شيئًا. تجلسين معها، وتبكين معها، وتُحضرين الطعام.
 = 22:11
@@ -158,10 +158,10 @@ H: The Prophet ﷺ often said: “O You who turns the hearts, keep my heart firm
 K: new muslim, i know nothing about islam, مسلم جديد, لا اعرف شيئا عن الدين
 W: When you feel that you know nothing and are starting from zero.
 w: حين تشعر أنّك لا تعرف شيئًا وتبدأ من الصفر.
-S: Allah says to the Prophet ﷺ: you did not know what the Book was, or faith. But We made it a light, and with it We guide those We will.
-s: يقول الله للنبيّ ﷺ: لم تكن تعرف ما الكتاب ولا ما الإيمان. لكنّنا جعلناه نورًا نهدي به من نشاء.
-L: If the Prophet ﷺ was told “you did not know”, then you need not be ashamed of not knowing. A light does not ask how long you were in the dark. Learn one small thing today.
-l: إذا كان النبيّ ﷺ قد قيل له «لم تكن تعلم»، فلا تخجل أنت من أنّك لا تعلم. والنور لا يسأل كم بقيتَ في الظلام. فتعلّم اليوم شيئًا صغيرًا واحدًا.
+S: Allah says to the Prophet ﷺ: before this you did not know what the Book was, or faith. Then Allah made this Quran a light, and with it He shows the way to whom He wills.
+s: يقول الله للنبيّ ﷺ: لم تكن تعرف قبل هذا ما الكتاب ولا ما الإيمان. ثمّ جعل الله هذا القرآن نورًا يدلّ به من يشاء على الطريق.
+L: If the Prophet ﷺ himself learned all of this from his Lord, then you need not be ashamed of not knowing. A light does not ask how long you were in the dark. Learn one small thing today.
+l: إذا كان النبيّ ﷺ نفسه قد تعلّم كلّ هذا من ربّه، فلا تخجل أنت من أنّك لا تعلم. والنور لا يسأل كم بقيتَ في الظلام. فتعلّم اليوم شيئًا صغيرًا واحدًا.
 E: You are 50 and cannot read the Quran. You start with a teacher and the letter alif, next to children of seven.
 e: عمرك خمسون سنةً ولا تستطيع أن تقرأ القرآن. فتبدأ مع معلّمٍ من حرف الألف، بجانب أطفالٍ في السابعة.
 E: You became a Muslim last month and everybody gives you advice. You choose three things: the prayer, one short surah, and one good friend.

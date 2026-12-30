@@ -6,7 +6,7 @@
   titleAr: "الضعفاء: اليتامى والفقراء والعمّال وذوو الإعاقة",
   tile: "Orphans, the poor, those who ask, workers and servants, the sick and the disabled, refugees and the very old — and the reward of caring for them.",
   tileAr: "اليتيم، والفقير، والسائل، والعامل والخادم، والمريض وذو الإعاقة، واللاجئ والمسنّ، وأجر رعايتهم.",
-  keys: ["orphans", "orphan", "poor people", "disability", "disabled", "refugees", "servants", "the elderly", "beggar", "special needs", "اليتيم", "الأيتام", "الفقراء", "المساكين", "ذوي الإعاقة", "ذوي الاحتياجات الخاصة", "اللاجئين", "الخدم", "المسنين", "كبار السن", "السائل"],
+  keys: ["orphans", "orphan", "poor people", "disability", "disabled", "refugees", "the elderly", "beggar", "special needs", "اليتيم", "الأيتام", "كفالة اليتيم", "كفالة يتيم", "كافل اليتيم", "sponsoring an orphan", "looking after an orphan", "الفقراء", "المساكين", "ذوي الإعاقة", "ذوي الاحتياجات الخاصة", "اللاجئين", "الخدم", "المسنين", "كبار السن", "domestic servants", "السائل والمحروم"],
   lead: "A society is measured by how it treats those who cannot defend themselves. Again and again the Quran names them — the orphan, the poor, the one who asks, the worker, the blind man — and ties the way we treat them to our faith in the Day of Judgement.\n\nThe Prophet ﷺ was himself an orphan, and he promised that the one who looks after an orphan will be with him in Paradise, as close as two fingers.",
   leadAr: "يُقاس المجتمع بطريقة معاملته لمن لا يستطيع الدفاع عن نفسه. والقرآن يذكرهم مرّةً بعد مرّة: اليتيم، والفقير، والسائل، والعامل، والأعمى، ويربط معاملتنا لهم بإيماننا بيوم الحساب.\n\nوقد كان النبي ﷺ نفسه يتيمًا، ووعد بأنّ كافل اليتيم يكون معه في الجنّة، قريبًا منه كقرب الإصبعين.",
   see: [

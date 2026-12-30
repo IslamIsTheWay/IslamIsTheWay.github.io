@@ -6,7 +6,7 @@
   titleAr: "الأرض والحيوان والبيئة",
   tile: "Caring for the earth Allah entrusted to us: no corruption, no waste, mercy to animals, and water and plants as signs.",
   tileAr: "رعاية الأرض التي استخلفنا الله فيها: لا فساد، ولا تبذير، ورحمةٌ بالحيوان، والماء والنبات آيات.",
-  keys: ["environment", "nature", "animals", "water", "pollution", "climate", "trees", "kindness to animals", "البيئة", "الطبيعة", "الحيوان", "الرفق بالحيوان", "الماء", "التلوث", "الزرع", "المناخ", "الإفساد في الأرض"],
+  keys: ["environment", "nature", "animals", "=water", "pollution", "climate", "trees", "kindness to animals", "البيئة", "الطبيعة", "الحيوان", "الرفق بالحيوان", "=الماء", "التلوث", "الزرع", "المناخ", "الإفساد في الأرض", "wasting water", "إسراف الماء", "توفير الماء"],
   lead: "Allah made people successors on the earth and settled them in it to build it, not to ruin it. The Quran forbids spreading corruption once the earth has been set right, says that the harm seen on land and sea comes from what people's hands have done, and calls animals communities like us.\n\nWater, plants and animals are signs to reflect on and blessings to be grateful for — and the Prophet ﷺ taught that there is reward in mercy to every living creature.",
   leadAr: "جعل الله الناس خلفاء في الأرض، وأسكنهم فيها ليعمروها، لا ليخرّبوها. والقرآن يحرّم تخريب الأرض بعد إصلاحها، ويخبر أنّ ما يظهر من ضررٍ في اليابسة والبحار نتيجةٌ لأعمال الناس، ويسمّي الحيوانات أممًا مثلنا.\n\nفالماء والنبات والحيوان آياتٌ للتفكّر، ونعمٌ للشكر، وقد علّم النبي ﷺ أنّ في الرحمة بكلّ كائنٍ حيٍّ أجرًا.",
   see: [
