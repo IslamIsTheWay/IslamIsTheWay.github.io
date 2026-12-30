@@ -370,7 +370,7 @@ prophets/yunus.html 34dc9d13 2026-12-30
 prophets/yusha.html 377d972b 2026-12-30
 prophets/yusuf.html feaa1b6e 2026-12-30
 prophets/zakariya.html 60562be5 2026-12-30
-quran.html d35c5d92 2026-12-30
+quran.html f3a42473 2026-12-30
 search.html df9d9d44 2026-12-30
 stories.html 8cf33088 2026-12-30
 stories/abu-dharr-slave.html 278e357d 2026-12-30
