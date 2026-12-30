@@ -1,6 +1,6 @@
 adhkar/adhkar-after-prayer.html 252e42f7 2026-12-30
 adhkar/adhkar-before-sleep.html afc65846 2026-12-30
-adhkar/dua-for-worry-and-distress.html 1206af2f 2026-12-30
+adhkar/dua-for-worry-and-distress.html d64014b2 2026-12-30
 adhkar/dua-when-you-wake-up.html 9fcfd669 2026-12-30
 adhkar/morning-and-evening-adhkar.html 69cd1114 2026-12-30
 adhkar/tasbih.html e4a8a1ee 2026-12-30
@@ -365,12 +365,12 @@ prophets/shith.html 3676111b 2026-12-30
 prophets/shuayb.html bb38f0a5 2026-12-30
 prophets/sulaiman.html bb3732c3 2026-12-30
 prophets/yahya.html 8e3aac16 2026-12-30
-prophets/yaqub.html 2b949cf4 2026-12-30
+prophets/yaqub.html 1e63aa55 2026-12-30
 prophets/yunus.html 34dc9d13 2026-12-30
 prophets/yusha.html 377d972b 2026-12-30
-prophets/yusuf.html 55c841b1 2026-12-30
+prophets/yusuf.html feaa1b6e 2026-12-30
 prophets/zakariya.html 239eba7e 2026-12-30
-quran.html 1ab67408 2026-12-30
+quran.html 6f881b4e 2026-12-30
 search.html df9d9d44 2026-12-30
 stories.html 8cf33088 2026-12-30
 stories/abu-dharr-slave.html 278e357d 2026-12-30
