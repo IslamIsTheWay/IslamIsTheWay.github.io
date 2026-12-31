@@ -352,7 +352,7 @@ prophets/hud.html 446881c2 2026-12-31
 prophets/ibrahim.html f1dab982 2026-12-31
 prophets/idris.html 4879df28 2026-12-30
 prophets/ilyas.html bc3900f3 2026-12-31
-prophets/isa.html d15fa5b7 2026-12-30
+prophets/isa.html 77dfd334 2026-12-31
 prophets/ishaq.html b1b3f202 2026-12-31
 prophets/ismail.html 2f5d8c40 2026-12-31
 prophets/lut.html ca1cc6c0 2026-12-31
@@ -370,7 +370,7 @@ prophets/yunus.html ff8dbe5c 2026-12-31
 prophets/yusha.html 377d972b 2026-12-30
 prophets/yusuf.html feaa1b6e 2026-12-30
 prophets/zakariya.html fa5343e6 2026-12-30
-quran.html f4c629bc 2026-12-31
+quran.html 73b27035 2026-12-31
 search.html df9d9d44 2026-12-30
 stories.html 8cf33088 2026-12-30
 stories/abu-dharr-slave.html 278e357d 2026-12-30
