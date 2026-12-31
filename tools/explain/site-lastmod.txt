@@ -98,7 +98,7 @@ companions/umm-habibah.html 732faf54 2026-12-30
 companions/umm-salamah.html 9c5101fc 2026-12-30
 companions/umm-sulaym.html 9dc076d2 2026-12-30
 companions/usama.html 6b0ed82f 2026-12-30
-companions/uthman.html 7320626c 2026-12-30
+companions/uthman.html 2b5472bf 2026-12-31
 companions/zaid.html a0937600 2026-12-31
 companions/zayd-thabit.html a4bb646b 2026-12-30
 companions/zaynab-jahsh.html f47948d3 2026-12-31
@@ -225,7 +225,7 @@ judgement/the-great-intercession.html 7b5b21ac 2026-12-30
 judgement/the-last-man-to-enter-paradise.html c010b08d 2026-12-30
 judgement/the-return-of-isa.html 85503e4c 2026-12-30
 judgement/the-scales.html c5e72f1d 2026-12-30
-judgement/the-smoke.html 3755529b 2026-12-30
+judgement/the-smoke.html 91577d8a 2026-12-31
 judgement/the-standing-and-the-sweat.html 5af79f54 2026-12-30
 judgement/the-sun-rises-from-the-west.html 72333bb4 2026-12-30
 judgement/the-three-landslides.html d892f685 2026-12-30
@@ -348,7 +348,7 @@ prophets/danyal.html 9705c7ee 2026-12-30
 prophets/dawud.html 82383a7c 2026-12-30
 prophets/dhul-kifl.html 5111a12b 2026-12-31
 prophets/harun.html ce69e2b4 2026-12-30
-prophets/hud.html 14029663 2026-12-30
+prophets/hud.html 446881c2 2026-12-31
 prophets/ibrahim.html f1dab982 2026-12-31
 prophets/idris.html 4879df28 2026-12-30
 prophets/ilyas.html bc3900f3 2026-12-31
@@ -356,7 +356,7 @@ prophets/isa.html d15fa5b7 2026-12-30
 prophets/ishaq.html b1b3f202 2026-12-31
 prophets/ismail.html 2f5d8c40 2026-12-31
 prophets/lut.html ca1cc6c0 2026-12-31
-prophets/muhammad.html 704b8994 2026-12-31
+prophets/muhammad.html bdd0bee8 2026-12-31
 prophets/musa.html b750bc79 2026-12-30
 prophets/nuh.html 2447995e 2026-12-31
 prophets/salih.html ff761684 2026-12-30
@@ -370,7 +370,7 @@ prophets/yunus.html ff8dbe5c 2026-12-31
 prophets/yusha.html 377d972b 2026-12-30
 prophets/yusuf.html feaa1b6e 2026-12-30
 prophets/zakariya.html fa5343e6 2026-12-30
-quran.html 2583d2e7 2026-12-31
+quran.html b68baf1a 2026-12-31
 search.html df9d9d44 2026-12-30
 stories.html 8cf33088 2026-12-30
 stories/abu-dharr-slave.html 278e357d 2026-12-30
