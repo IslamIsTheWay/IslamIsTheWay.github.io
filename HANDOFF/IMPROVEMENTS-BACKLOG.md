@@ -487,10 +487,18 @@ How a new area is written: tools/life-drafts/README.md.
   forbidden by agreement; whether a bank deposit is a loan is where scholars differ. Both sides
   are named with their source. A link opens one ruling: guidance.html#ruling-<id>.
 
+**Done 29-31 December 2026** (HANDOFF PART 53): the moment line for all 906 cards; 335 topic pages in each
+language; every verse in simple words (6,236); the ten languages (al-Fatihah and 93-114 explained);
+all site audits on the build of 31 December; the three sitemaps in Search Console, and IndexNow.
+
 **Still open, in this order**
-1. The moment line (`when` / `whenAr`) for the older 706 cards of the life guide.
-2. Home page cards (index.html, story-1, story-2, revival, rise, gc-consumer) in simple words.
-3. Guidance: a person's name first («قصة ابي بكر»), ghusl words, the Dajjal pointer.
-4. offlinecheck, sitecheck, contrastaudit and searchcheck on the current build.
-5. ar-Raghib in plain Arabic; new explained verses; the QuranEnc translation picker.
-6. Ask him: may sitemap-ar.xml be submitted in Search Console, and may IndexNow be run?
+1. More surahs in the ten languages: 67, 36, 18, 55, 56, then 78-92 (tools/lang/README.md). Hausa, Swahili
+   and Pashto: a native reader first.
+2. Pages for more everyday questions, each with a source that was read. Search Console shows that these
+   bring the readers: dogs, New Year and birthdays, touching the Quran without wudu, the beard, instalments.
+3. Home page cards (index.html, story-1, story-2, revival, rise, gc-consumer) in simple words.
+4. Guidance: a person's name first («قصة ابي بكر», «من هو عمر بن الخطاب»), ghusl words, the Dajjal pointer.
+5. Site search: «اصحاب اليمين», «حد غدر بيا», «طموحي كبير», «هل القطط حلال», "is coffee haram".
+6. ar-Raghib in plain Arabic; new explained verses; simpler definitions in js/terms.js.
+7. Ask him: is an-Nisa 77-78 understood now? Did the site open on his iPhone without internet?
+8. He must change the two staff passwords himself.

@@ -9371,3 +9371,95 @@ Do not turn it back into one side only. The money cards of the life guide link t
 * js/terms.js: المحرّم is not a mahram, سنة beside a number is a year (IITW_NOT_TERMS).
 * js/share.js: the picture carries the site's Arabic name in Arabic.
 functest: `a_ruling_has_an_address_and_names_both_sides`.
+
+# PART 53 — Pages for search engines, every verse in simple words, and ten more languages (30-31 December 2026)
+
+Read this part first if you continue the site: it is the present state. In three days the owner
+asked for four things, in his order: (1) everything new must be found by searches in many wordings;
+(2) the verses explained so that he understands them; (3) the ten languages; (4) finish, and do not
+stop at groups. His words are quoted where they decide something.
+
+## 1. Topic pages: one address for one question (commit d5ba697a92)
+
+Google shows pages, not cards inside a long page. `tools/build-topic-pages.py` writes 335 pages in
+each language from the site's own data: answers (15 rulings, 8 hard questions), prophets 29,
+companions 65, stories 57, hadith 55, judgement 30, angels 11, sunnah 18, adhkar 6, golden 41.
+All of them are listed on topics.html. Titles are written the way people ask.
+* **One language for one address, everywhere now**: English at /…, Arabic at /ar/…, joined by
+  hreflang and canonical. life/ and miracles/ were changed to this as well. The Arabic is written at
+  build time (`arpages.py` and the dictionary of js/i18n.js), not only in the browser.
+* Arabic references («البقرة ٢٥٥», «النساء ٧٧–٧٨») open their verse like the English ones (js/main.js);
+  tools/refcheck.py reads them the same way and checks every one.
+* sitemap.xml and sitemap-ar.xml: 6,804 addresses each, with true dates (tools/explain/site-lastmod.txt).
+* Two rulings were corrected after reading the fatwas themselves: prayer while travelling (Ibn Baz four
+  days, Ibn Uthaymeen no fixed number) and years of missed prayers (most scholars and Dar al-Ifta:
+  make them up; Ibn Taymiyyah, Ibn Baz, Ibn Uthaymeen: repentance and voluntary prayer).
+
+**Where the site stands in searches (31 December, honest).** The domain is three weeks old. Google holds
+about 830 pages (704 the day before). Thirteen different wordings, English and Arabic, on Google and Bing:
+not on the first page in any. livebyquran.com, another site with almost the same name, comes first even for
+"livebythequran". Search Console, 28 days: 3 clicks, 359 impressions, average place 16; guidance.html alone
+has 146 impressions at place 10.8, from rare, long questions in Arabic. So pages that answer one everyday
+question are what this site can win with. What helps most is links from outside: his YouTube descriptions,
+WhatsApp, Facebook. Bing holds 8 pages; Bing Webmaster Tools needs him to sign in once and import
+the site from Search Console. **Never promise the first page.**
+
+After a release: `python tools/indexnow.py <addresses>` (Bing, Yandex and others). Search Console
+(his Edge, property livebythequran.com) has the three sitemaps; send one again when many pages are new.
+
+## 2. «ماذا تقول الآية»: every verse in simple words (all 6,236, commits b539d5e2fd to d246612930)
+
+The owner read the box under an-Nisa 77-78 and did not understand it: "أنا عايز شرح يكون بسيط أفهمه هو
+بيتكلم على إيه وأعرف أتدبره… ويستخدم كلمات بسيطة… وأمثلة عشان أفهم." What was wrong: the box told what the
+whole passage wants, not what this verse says; "they" were never named; the words were hard; no example of what
+is wrong and what is right.
+
+* One file for each surah: `tools/explain/simple/<surah>.txt`. The format and the rules of writing are in the
+  README beside them. `tools/build-explain.py` refuses a missing verse, six words in a row as in the
+  Mushaf, Latin letters or Western digits in the Arabic, a hadith without its source.
+* 692 stories and facts, each with its number, read in the book itself; 969 examples (situation ✗ wrong ✓ right).
+* One spelling in the English: Makkah, Madinah, Paradise, Hell, "the Fire", zakah, Aad, "the trumpet is blown".
+* It stands first in the ONE box under the verse in the reader, on the verse page and on the surah page.
+* A Companion's name is followed by «رضي الله عنه / عنها / عنهما» at its first mention in each line of the Arabic.
+* Weak hadiths that were looked up and left out are listed in the same README and must not come back:
+  among them Tha'labah (9:75), Barsisa (59:16), "it has a sweetness" (74:11), "five before five".
+
+## 3. The ten languages (commit 5e222d335e)
+
+"Put the 10 most spoken languages by Muslims … make sure that the translations are done correctly and
+the explanations are done correctly. All that is crucial."
+
+Urdu, Indonesian, Bengali, Hindi, Persian, Turkish, Hausa, French, Pashto, Swahili. Read
+**`tools/lang/README.md`** before touching anything. In short:
+* /<lang>/ and /<lang>/surah/1..114, written by `tools/build-lang-pages.py` from tools/lang/.
+* The meaning of the Quran: a published translation from QuranEnc, unchanged, with its translator, source and
+  version. We never translate the Quran ourselves.
+* Our simple explanation: translated for 25 surahs so far: al-Fatihah, Ya-Sin, al-Mulk and 93-114. A surah is
+  translated whole or not at all. The other surahs say that it is not ready and are `noindex`.
+* Hausa, Swahili and Pashto have not been read by a native speaker. Never claim that they have.
+* The order of the ten is our own estimate from Pew's figures for each country, not a published ranking.
+* These pages are light: css/lang.css, js/lang.js, js/count.js (cut out of js/main.js), js/listen.js and
+  js/reading.js with the page's own words (`window.IITW_LP`).
+* A phone that speaks one of the ten sees one line under the header that offers its page (js/nav.js);
+  closing it closes it for good. The footer of every page lists the ten.
+* tools/textscan.py now flags Ã and Â only before a byte of mangled text: Turkish, Hausa and French use them.
+
+## 4. Tools and habits that changed
+
+* `bump-version.sh` also runs build-explain, build-lang-pages, build-verse-pages, build-life-pages,
+  build-miracle-pages, build-topic-pages and arpages, in this order, and stops on any failure.
+* The builders share tools/explain/site-lastmod.txt: never run two of them at the same time.
+* css/style.css, main.js, nav.js, listen.js, reading.js, share.js, i18n.js and the header/footer of verify.html are
+  named by content hash in all 12,702 verse and surah pages. Make all such edits first, then build once.
+* 71 browser scenarios (tools/functest.py, two parts side by side about four minutes) and the static checks
+  (about one minute) before every commit; sitecheck, contrast, phone, search and offline checks after it.
+* GitHub Pages allows 1 GB; the site holds about 350 MB. No page for each verse in the new languages.
+
+## 5. Open
+
+1. More surahs in the ten languages: 55, 56, 18, then 78-92, then the rest (weeks).
+2. Ask him whether an-Nisa 77-78 is understood now. He has not answered yet.
+3. Pages for more everyday questions, each with a source that was read (this is what searches bring).
+4. **He must change the two staff passwords himself** (`python tools/staff-password.py <account>`): old copies
+   are in the public history of this repository. The main admin's also in Supabase `lbq_private.staff`.
+5. The rest: IMPROVEMENTS-BACKLOG.md, "Still open".

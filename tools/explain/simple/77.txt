@@ -1,6 +1,6 @@
 # al-Mursalat (77). Based on al-Muyassar.
 1 | Allah swears by the winds that are sent out one after the other. | يحلف الله بالرياح التي يرسلها واحدة بعد الأخرى.
-story 1 | Umm al-Fadl heard Ibn Abbas, her son, reading this surah. She said: "My dear son, by Allah, with your reading you have reminded me of something. This surah is the last thing that I heard from the Messenger of Allah ﷺ. He read it in the Maghrib prayer." | سمعت أمّ الفضل ابنها ابن عبّاس يقرأ هذه السورة. فقالت: يا بُنيّ، والله لقد ذكّرتني بقراءتك هذه السورة. إنّها لآخر ما سمعت من رسول الله ﷺ، يقرأ بها في المغرب. | Sahih al-Bukhari 763 | صحيح البخاري ٧٦٣
+story 1 | Umm al-Fadl heard Ibn Abbas, her son, reading this surah. She said: "My dear son, by Allah, with your reading you have reminded me of something. This surah is the last thing that I heard from the Messenger of Allah ﷺ. He read it in the Maghrib prayer." | سمعت أمّ الفضل ابنها ابن عبّاس رضي الله عنهما يقرأ هذه السورة. فقالت: يا بُنيّ، والله لقد ذكّرتني بقراءتك هذه السورة. إنّها لآخر ما سمعت من رسول الله ﷺ، يقرأ بها في المغرب. | Sahih al-Bukhari 763 | صحيح البخاري ٧٦٣
 2 | He swears by the winds that blow like a storm. | ويحلف بالرياح التي تهبّ عاصفة.
 3 | He swears by the angels who spread out the clouds. | ويحلف بالملائكة التي تنشر السحاب.
 4 | He swears by the angels who bring down what separates the truth from lies. | ويحلف بالملائكة التي تنزل بما يفرّق بين الحقّ والباطل.
@@ -16,7 +16,7 @@ story 1 | Umm al-Fadl heard Ibn Abbas, her son, reading this surah. She said: "M
 14 | What will make you know what the Day of Decision is like? | وما الذي يجعلك تعرف كيف يكون يوم الفصل؟
 15 | How terrible that day will be for those who said that this day is a lie! | ويل في ذلك اليوم لمن قالوا إنّ هذا اليوم كذب!
 ex 12-15 | The hearing in court has been put off for the second time. ✗ You throw the papers away: "They have forgotten me." ✓ You use the extra weeks and give back what you took, before anybody asks for it. A day that is put off is still a day that comes. | جلسة المحكمة أُجّلت للمرّة الثانية. ✗ ترمي الأوراق وتقول: لقد نسوني. ✓ تستغلّ هذه الأسابيع وتردّ ما أخذته، قبل أن يطلبه منك أحد. فاليوم المؤجّل يوم سيأتي أيضًا.
-16 | Did We not destroy the peoples of long ago (such as the people of Nuh, Ad and Thamud)? | ألم نهلك أقوامًا عاشوا من زمن بعيد (مثل قوم نوح وعاد وثمود)؟
+16 | Did We not destroy the peoples of long ago (such as the people of Nuh, Aad and Thamud)? | ألم نهلك أقوامًا عاشوا من زمن بعيد (مثل قوم نوح وعاد وثمود)؟
 17 | Then We let later peoples follow them. | ثمّ جعلنا أقوامًا بعدهم يلحقون بهم.
 18 | This is what We do with those who do evil. | هذا ما نفعله بالمجرمين.
 19 | How terrible that day will be for those who knew how these peoples ended, and still called the truth a lie! | ويل في ذلك اليوم لمن عرفوا نهاية هذه الأقوام، ومع ذلك كذّبوا بالحقّ!

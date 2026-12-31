@@ -32,8 +32,9 @@ Never edit those by hand. `bump-version.sh` runs it; `--check` is one of the sta
 
 - A surah is translated whole or not at all: the builder stops when a line is missing or is one too many.
 - The sources are not repeated here. The builder takes them from the English file and writes the names of
-  the books in the page's language (`bukhari`, `muslim`, `dawud` in `<lang>.txt`). A new kind of source
-  needs its own word there.
+  the books in the page's language (`bukhari`, `muslim`, `dawud`, `tirmidhi`, `ibnmajah` in `<lang>.txt`)
+  and the grade beside those outside the two Sahihs (`hasan`, `sahih`). A new kind of source needs its own
+  word there and its line in `BOOKS` or `GRADES` of the builder.
 - Translate from the English **and** the Arabic together. Where they differ, the Arabic decides.
 - The same style as the source: short everyday sentences, "you" (the polite form where the language has
   one), no rhetoric. Speech in the quotation marks of that language.
@@ -51,7 +52,8 @@ surah again, correct them, then `python tools/build-lang-pages.py --read 97` (or
 
 The words of the pages, `key = text`. In the texts `{s}` is the surah's name, `{n}` its number, `{c}` the
 number of verses, `{w}` the translator, `{v}` the version, `{x}` a name or number, `{a}`-`{b}` verses.
-`names` holds the 114 names as that people writes them.
+`names` holds the 114 names as that people writes them. The home page of a language lists al-Fatihah and
+the explained surahs from 78 on under `prayer_h`, every other explained surah under `more_h`.
 
 ## Search engines
 

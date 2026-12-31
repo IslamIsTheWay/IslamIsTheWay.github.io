@@ -2,9 +2,9 @@
 1 | The day that is certain to come! | اليوم الذي سيأتي حقًّا!
 2 | What is this day that is certain to come? | ما هو هذا اليوم الذي سيأتي حقًّا؟
 3 | What will make you know how terrible it is? (It is the Day of Rising.) | وما الذي يجعلك تعرف كم هو مخيف؟ (إنّه يوم القيامة.)
-4 | The people of Thamud and the people of Ad said that this day, which strikes hearts with fear, is a lie. | قوم ثمود وقوم عاد قالوا إنّ هذا اليوم، الذي يضرب القلوب بالخوف، كذب.
+4 | The people of Thamud and the people of Aad said that this day, which strikes hearts with fear, is a lie. | قوم ثمود وقوم عاد قالوا إنّ هذا اليوم، الذي يضرب القلوب بالخوف، كذب.
 5 | Thamud were destroyed by a cry that was louder than anything else. | فأمّا ثمود فأهلكتهم صيحة أعلى من كلّ صوت.
-6 | And Ad were destroyed by an icy, howling wind that nothing could stop. | وأمّا عاد فأهلكتهم ريح باردة لها صوت مخيف، لا يقدر أحد أن يوقفها.
+6 | And Aad were destroyed by an icy, howling wind that nothing could stop. | وأمّا عاد فأهلكتهم ريح باردة لها صوت مخيف، لا يقدر أحد أن يوقفها.
 7 | Allah sent it over them for seven nights and eight days without a break. You could have seen the people lying there, as if they were the trunks of hollow palm trees. | أرسلها الله عليهم بلا توقّف: سبع ليال وثمانية أيّام. ولو كنت هناك لرأيت الناس ممدّدين على الأرض، كأنّهم جذوع نخل فارغة من الداخل.
 8 | Can you see even one of them who is left? | فهل ترى واحدًا بقي منهم؟
 9 | Pharaoh did evil too. So did those before him, and the towns that were turned upside down (the towns of the people of Lut). | وفرعون أيضًا فعل الشرّ. وكذلك من كانوا قبله، والبلاد التي انقلبت رأسًا على عقب (بلاد قوم لوط).
@@ -35,7 +35,7 @@ ex 19-24 | Your little girl comes running from school and waves her certificate:
 32 | And they will be told: "Then fasten him with a chain that is seventy arm's lengths long!" | ويقال لهم: ثمّ اربطوه بسلسلة طولها سبعون ذراعًا!
 33 | That is because he did not believe in Allah, the Greatest. | وذلك لأنّه لم يكن يؤمن بالله العظيم.
 34 | And he did not ask others to feed the poor. | ولم يكن يدعو غيره إلى إطعام الفقير.
-note 34 | The Prophet ﷺ told his companion Abu Dharr: "When you cook broth, put a lot of water in it, and look after your neighbours." | قال رسول الله ﷺ لصاحبه أبي ذرّ: يا أبا ذرّ، إذا طبخت مرقة فأكثر ماءها وتعاهد جيرانك. | Sahih Muslim 2625 | صحيح مسلم ٢٦٢٥
+note 34 | The Prophet ﷺ told his companion Abu Dharr: "When you cook broth, put a lot of water in it, and look after your neighbours." | قال رسول الله ﷺ لصاحبه أبي ذرّ رضي الله عنه: يا أبا ذرّ، إذا طبخت مرقة فأكثر ماءها وتعاهد جيرانك. | Sahih Muslim 2625 | صحيح مسلم ٢٦٢٥
 ex 33-34 | On the staff noticeboard there is a list: "Food boxes for ten families". ✗ You walk past, because you have no money left this month. ✓ You take the list and go from desk to desk with it. The verse does not only ask whether you gave. It asks whether you encouraged others. | على لوحة الإعلانات في العمل ورقة: صناديق طعام لعشر عائلات. ✗ تمرّ من أمامها، لأنّه لم يبق معك مال هذا الشهر. ✓ تأخذ الورقة وتدور بها من مكتب إلى مكتب. فالآية لا تسأل فقط هل أعطيت، بل هل شجّعت غيرك.
 35 | So today he has no close friend here. | فليس له اليوم هنا صديق قريب.
 36 | And he has no food but pus. | وليس له طعام إلّا الصديد.

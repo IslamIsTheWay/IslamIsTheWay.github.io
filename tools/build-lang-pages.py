@@ -147,17 +147,20 @@ def spaced(lang, t):
     return re.sub(r"« ", "«\u00a0", re.sub(r" ([!?:;»])", "\u00a0\\1", t)) if lang == "fr" else t
 
 
-BOOKS = [(re.compile(r"^Sahih al-Bukhari (\d+)$"), "bukhari"), (re.compile(r"^Sahih Muslim (\d+)$"), "muslim"),
-         (re.compile(r"^Sunan Abi Dawud (\d+) — outside the two Sahihs, graded Hasan by al-Albani$"), "dawud")]
+BOOKS = {"Sahih al-Bukhari": "bukhari", "Sahih Muslim": "muslim", "Sunan Abi Dawud": "dawud",
+         "Jami' at-Tirmidhi": "tirmidhi", "Sunan Ibn Majah": "ibnmajah"}
+GRADES = {"outside the two Sahihs, graded Hasan by al-Albani": "hasan",
+          "outside the two Sahihs, authenticated by al-Albani": "sahih"}
+REF = re.compile(r"^(%s) (\d+(?:, \d+)*)(?: — (.*))?$" % "|".join(BOOKS))
 
 
 def book(lang, w, ref):
-    for rx, k in BOOKS:
-        m = rx.match(ref)
-        if m:
-            return put(w[k], x=num(lang, m.group(1)))
-    raise SystemExit('a source with no name in the other languages yet: "%s" (BOOKS in this file, and '
-                     'its line in every tools/lang/<lang>.txt)' % ref)
+    """The source of a line in the page's language: the book, its number and, outside the two Sahihs, its grade."""
+    m = REF.match(ref)
+    if not m or m.group(3) and m.group(3) not in GRADES:
+        raise SystemExit('a source with no name in the other languages yet: "%s" (BOOKS and GRADES in this '
+                         'file, and their lines in every tools/lang/<lang>.txt)' % ref)
+    return put(w[BOOKS[m.group(1)]], x=num(lang, m.group(2))) + (" " + w[GRADES[m.group(3)]] if m.group(3) else "")
 
 
 def verses(lang, w, a, b):
@@ -315,11 +318,13 @@ def home_main(all_w, lang, counts, done):
         address(lang, n), num(lang, n), esc(w["names"][n - 1]),
         "" if lang in RTL else ' <span class="lp-ar" lang="ar" dir="rtl">%s</span>' % ARABIC[n - 1],
         "💬 " if n in done[lang] else "", esc(put(w["count"], c=num(lang, counts[n - 1])))))
-    return ('      <h1 class="vp-title">%s</h1>\n      <p class="vp-lead">%s</p>\n'
-            '      <h2 class="lp-h2">%s</h2>\n      <ul class="lp-list">%s</ul>\n'
+    group = lambda k, ns: '      <h2 class="lp-h2">%s</h2>\n      <ul class="lp-list">%s</ul>\n' % (
+        esc(w[k]), "".join(li(n) for n in ns)) if ns else ""
+    short = [n for n in sorted(done[lang]) if n == 1 or n > 77]      # al-Fatihah and Juz Amma: what people pray with
+    return ('      <h1 class="vp-title">%s</h1>\n      <p class="vp-lead">%s</p>\n' % (esc(w["home_h1"]), esc(w["home_lead"])) +
+            group("prayer_h", short) + group("more_h", sorted(done[lang] - set(short))) +
             '      <h2 class="lp-h2">%s</h2>\n      <p class="vp-lead">%s</p>\n      <ul class="lp-list">%s</ul>\n'
             '      <p class="lp-src">%s %s</p>\n' % (
-                esc(w["home_h1"]), esc(w["home_lead"]), esc(w["prayer_h"]), "".join(li(n) for n in sorted(done[lang])),
                 esc(w["all_h"]), esc(w["all_p"]), "".join(li(n) for n in range(1, 115)),
                 esc(put(w["src_tr"], w=w["who"], v=Meaning(lang).version)), esc(w["src_ex"])))
 

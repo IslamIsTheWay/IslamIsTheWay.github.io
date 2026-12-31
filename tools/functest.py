@@ -2836,11 +2836,15 @@ def ten_languages_long_surah_home_and_missing_sound(ctx):
     check("internet" in pg.inner_text(".vp-listen-msg"), "no word in French that the sound needs a connection")
     pg.goto(BASE + "bn/index.html", wait_until="networkidle")
     n = pg.evaluate("[...document.querySelectorAll('.lp-list')].map(l => l.children.length)")
-    check(n == [23, 114], "the Bengali home does not list its surahs: %r" % n)
+    check(len(n) == 3 and n[0] == 23 and n[1] >= 2 and n[2] == 114, "the Bengali home does not list its surahs: %r" % n)
     check(pg.evaluate("document.querySelectorAll('link[rel=alternate]').length") == 13, "the home does not name its twelve sisters")
     pg.click(".lp-list a[href='bn/surah/1.html']")
     pg.wait_for_load_state("networkidle")
     check(visible_count(pg, ".lv-say") == 7, "al-Fatihah in Bengali: not seven explained verses")
+    pg.goto(BASE + "sw/surah/36.html", wait_until="networkidle")
+    check(visible_count(pg, ".lv-say") == 83 and visible_count(pg, ".lv") == 83, "Ya-Sin in Swahili: not every verse has its simple explanation")
+    check(pg.query_selector("meta[name=robots]") is None, "an explained surah is still hidden from search engines")
+    check("Sahih al-Bukhari 4803" in pg.inner_text("main"), "the source of the note under Ya-Sin 38 is missing")
     return pg
 
 

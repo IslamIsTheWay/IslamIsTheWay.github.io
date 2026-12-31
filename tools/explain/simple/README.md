@@ -34,3 +34,15 @@ THE EXAMPLE
 - a scene a reader can meet: home, school, work, the phone, the street, money, illness, marriage;
 - ✗ what people do that the verse calls wrong, then ✓ what is right, and why, in the verse's own point;
 - not the same scene twice in one surah.
+
+SPELLING, the same in every file (also in ../asks): Makkah, Madinah, Paradise, Hell, "the Fire", zakah, Aad,
+"the trumpet is blown" («يُنفخ في البوق»); no "Woe". In the Arabic, speech is written قال: … without « ».
+
+LOOKED UP AND LEFT OUT (weak, or not established): do not bring them back
+- Abu Dawud 909, 1402, 1518, 1630, 1680, 2178, 2819, 3001, 3121, 3893, 4703, 5081, 5093, 5142, 5173, 5178;
+- at-Tirmidhi 2117, 2459, 2585, 2892, 3064, 3075, 3176, 3187, 3190, 3191, 3199, 3232, 3298;
+- Ibn Majah 2703, 3126, 3660, 3819;
+- al-Walid ibn al-Mughirah saying of the Quran "it has a sweetness" (74:11); Umar hearing al-Haqqah before
+  he believed; Utbah ibn Rabi'ah and Fussilat; the "gharaniq"; Tha'labah who refused zakah (9:75-77);
+  the monk Barsisa (59:16); "take five before five" (its chain is broken).
+Grades: al-Albani's, as printed at dorar.net or sunnah.com. A tool can misread a grade: look at the page.
