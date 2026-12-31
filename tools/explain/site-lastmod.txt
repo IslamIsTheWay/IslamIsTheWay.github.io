@@ -10,7 +10,7 @@ angels/angels-in-the-quran.html 3c679583 2026-12-30
 angels/angels-on-the-night-journey.html 71075214 2026-12-30
 angels/israfil.html 4c443bd4 2026-12-30
 angels/jibril.html be77ae3e 2026-12-30
-angels/malik.html 3907f1dd 2026-12-31
+angels/malik.html fb4e63ab 2026-12-31
 angels/mikail.html e8ccd25f 2026-12-30
 angels/the-angel-of-death.html 1383ddc7 2026-12-31
 angels/the-angel-of-the-mountains.html e3877093 2026-12-30
@@ -207,7 +207,7 @@ hadith/your-mother-then-your-father.html e399ec69 2026-12-30
 index.html cb4efa49 2026-12-30
 judgement.html 0ff4e6d7 2026-12-30
 judgement/even-your-mother.html b430349a 2026-12-31
-judgement/gates-of-paradise-and-hell.html 32eee274 2026-12-31
+judgement/gates-of-paradise-and-hell.html 303809b9 2026-12-31
 judgement/giving-people-back-their-rights.html 638231c5 2026-12-30
 judgement/how-long-is-the-day-of-judgement.html 870b70cc 2026-12-30
 judgement/how-will-the-world-end.html fb12cbbe 2026-12-30
@@ -370,7 +370,7 @@ prophets/yunus.html ff8dbe5c 2026-12-31
 prophets/yusha.html 377d972b 2026-12-30
 prophets/yusuf.html feaa1b6e 2026-12-30
 prophets/zakariya.html fa5343e6 2026-12-30
-quran.html 6505bd40 2026-12-31
+quran.html 2583d2e7 2026-12-31
 search.html df9d9d44 2026-12-30
 stories.html 8cf33088 2026-12-30
 stories/abu-dharr-slave.html 278e357d 2026-12-30
