@@ -114,6 +114,212 @@ ex 76 | Mtu kazini anaeneza uongo kukuhusu. ✗ Unakesha usiku kucha ukiyafikiri
 82 | Anapotaka kitu, hukiambia tu: "Kuwa!" Nacho huwa.
 83 | Basi Mwenyezi Mungu ni mkamilifu, ametakasika na kila kasoro. Mkononi mwake umo ufalme wa kila kitu, na nyinyi nyote mtarudi kwake.
 ex 77-83 | Umesimama kwenye kaburi la mtu unayempenda na unauliza: je, huu kweli ndio mwisho? ✗ Unafikiri: sasa yeye ni udongo tu. ✓ Unasema: Yule aliyemwumba akiwa si kitu atamrudisha. Unamwombea dua, na unaishi kwa ajili ya siku mtakayokutana.
+# 55
+1 | Mwingi wa Rehema: huyu ni Mwenyezi Mungu, na neema zote za sura hii zinatoka katika rehema Yake.
+2 | Amewafundisha watu Qur'ani. Ameifanya iwe rahisi kusoma, kuhifadhi na kuelewa. Hii ndiyo neema ya kwanza Anayoitaja hapa.
+3 | Amemuumba mwanadamu.
+4 | Na amemfundisha mwanadamu kuzungumza, ili aweze kusema anachofikiri na anachohisi.
+ex 1-4 | Unasoma maoni ya kipuuzi ya mtu, na vidole vyako tayari viko kwenye kibodi. ✗ Unaandika jibu kali linalomfanya kila mtu amcheke. ✓ Unakumbuka ni nani aliyekufundisha kuzungumza. Unaandika neno zuri, au huandiki chochote.
+5 | Jua na mwezi huenda kwa hesabu kamili, na havichelewi kamwe.
+6 | Nyota (au mimea midogo isiyo na shina) na miti humsujudia Mwenyezi Mungu: hufanya hasa kile Alichoviumbia.
+7 | Ameiinua mbingu juu sana ya ardhi. Na Ameweka mizani, yaani: Amewaamuru wote wawe waadilifu.
+8 | Amefanya hivi ili msidanganye mnapopima au mnapohukumu.
+9 | Basi pimeni kwa uadilifu, na msiwape watu pungufu ya haki yao kamwe.
+ex 7-9 | Mkataba wako unasema saa nane za kazi. ✗ Unatumia saa tatu kati yake kwenye simu, kisha unachukua mshahara wote. ✓ Unafanya kazi saa zote unazolipwa. Mizani si ya matufaha na mchele tu.
+10 | Ameitandaza ardhi kwa ajili ya vyote vinavyoishi juu yake.
+11 | Humo mna matunda, na mitende ambayo tende zake hukua ndani ya kifuniko.
+12 | Humo mna nafaka ndani ya maganda yake (chakula chenu, na majani makavu ya mifugo yenu), na mimea yenye harufu nzuri.
+13 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha nyinyi wawili, enyi watu na majini? (Swali hili linakuja mara 31 katika sura hii. Kila mara linakuuliza kuhusu neema uliyoisikia sasa hivi.)
+note 13 | Mtume ﷺ aliwasomea masahaba wake sura hii, nao wakanyamaza. Akawaambia kwamba majini walijibu vizuri zaidi. Kila alipofika kwenye swali hili, majini walisema: "Hatukanushi neema Yako yoyote, Mola wetu. Sifa zote ni Zako."
+ex 10-13 | Kuna matunda mezani, na tufaha si tamu sana. ✗ Unalilalamikia muda wote wa chakula. ✓ Unasema walichosema majini: hatukanushi neema Yako yoyote, Mola wetu. Kisha unakula, na nusu yake unampa mtoto wako.
+14 | Alimuumba mtu wa kwanza, Adamu, kwa udongo mkavu kama udongo wa chungu.
+15 | Na alimuumba jini wa kwanza kwa mwali safi wa moto.
+note 15 | Mtume ﷺ alisema kwamba malaika waliumbwa kwa nuru, majini kwa mwali wa moto, na Adamu kwa kile mlichokwisha kuelezwa: udongo.
+16 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Aliwaumba mlipokuwa si chochote.)
+17 | Jua halichomozi wala halizami mahali pamoja mwaka mzima. Mwenyezi Mungu ni Mola wa mahali pawili pa mbali zaidi linapochomoza, wakati wa joto na wakati wa baridi, na wa mahali pawili pa mbali zaidi linapozama.
+18 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Joto na baridi, kupanda na kuvuna, vyote vinatokana na hili.)
+19 | Ameziachia bahari mbili zitiririke na zikutane: moja ni maji matamu, na nyingine ni ya chumvi.
+20 | Kati yake kuna kizuizi msichokiona, hivyo moja haiifuniki nyingine.
+21 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Mna maji matamu ya kunywa, na bahari iliyojaa chakula.)
+22 | Humo hutoka lulu na marijani.
+23 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Ameweka vitu vizuri hata chini kabisa ya bahari.)
+24 | Ni Zake meli zinazosafiri baharini, zilizoinuka kama milima.
+25 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Meli zinawaletea chakula na bidhaa kutoka mbali.)
+26 | Kila anayeishi duniani atakufa.
+27 | Ni Mola wako pekee atakayebaki: Uso Wake utabaki, wenye utukufu na ukarimu.
+ex 26-27 | Mtu uliyejenga maisha yako yote kumzunguka anakuacha, au anafariki. ✗ Unasema: sina chochote kilichobaki. ✓ Unalia, na hilo linaruhusiwa. Kisha unasema: wote huondoka, na Mola wangu hubaki. Na usiku huu unazungumza Naye.
+28 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Maisha haya yanaisha, lakini yupo Mola asiyekwisha, na Atatenda haki.)
+29 | Wote walioko mbinguni na duniani humwomba Yeye wanachohitaji. Kila siku Yuko katika jambo: hutoa na huzuia, huwainua wengine na huwashusha wengine.
+note 29 | Mtume ﷺ aliieleza aya hii: miongoni mwa mambo Yake ni kusamehe dhambi, kuondoa dhiki, kuwainua watu fulani na kuwashusha wengine.
+ex 29 | Unahitaji kazi, na umemwomba mtu yuleyule mara tatu. ✗ Unampigia simu mara ya nne, na Mwenyezi Mungu humwombi hata mara moja. ✓ Unamwomba Mwenyezi Mungu kila siku, kisha unapiga simu zako. Wote humwomba Yeye, Naye hachoki nawe.
+30 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Unaweza kumwomba leo, bila miadi.)
+31 | Tutawafanyia hesabu, enyi makundi mawili makubwa, watu na majini. Tutawalipa waliotii, na tutawaadhibu wasiotii.
+32 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Amewaambia kuhusu siku hiyo kabla haijafika, ili muweze kujiandaa.)
+33 | Enyi majini na watu! Mkiweza kuvuka mipaka ya mbingu na ardhi na kumkimbia Mwenyezi Mungu, basi fanyeni hivyo! Hamwezi, isipokuwa Yeye awape uwezo.
+ex 33 | Unasafiri kwenda mji ambao hakuna anayekujua. ✗ Huko unakunywa pombe na unaacha swala zako: nani atasema? ✓ Unaswali huko kama unavyoswali nyumbani. Umetoka katika mtaa wako, lakini hujatoka katika ufalme wa Mwenyezi Mungu.
+34 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Aliyekudhulumu naye hawezi kumkimbia.)
+35 | Miali ya moto na shaba iliyoyeyuka vitatumwa juu yenu, na hamtaweza kuokoana.
+36 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Hata onyo hili ni neema: unalisikia wakati bado kuna muda.)
+37 | Siku ya Kiyama mbingu itapasuka. Itakuwa nyekundu kama waridi, na itayeyuka kama mafuta ya moto.
+38 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Siku hiyo Yeye ndiye anayeweza kukuweka salama.)
+39 | Siku hiyo malaika hawatahitaji kumuuliza mtu wala jini yeyote: ulifanya kosa gani?
+40 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Huko hakuna anayeadhibiwa kwa jambo ambalo hakulifanya.)
+41 | Waliofanya maovu watajulikana kwa alama zao. Malaika watawakamata kwa nywele za juu ya paji la uso na kwa miguu yao, na kuwatupa Motoni.
+42 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Leo mlango wa kurudi Kwake bado uko wazi.)
+43 | Wataambiwa: hii ndiyo Jahannamu mliyoiita uongo.
+44 | Watakwenda na kurudi kati ya moto wake na maji yanayochemka.
+45 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Amewaonya kuhusu mahali hapa ili msipaone kamwe.)
+46 | Lakini yupo aliyeogopa siku atakayosimama mbele ya Mola wake. Alimtii na akaacha Alichokataza. Yeye atapata bustani mbili Peponi.
+note 46 | Mtume ﷺ alisema: "Kuna pepo mbili ambazo vyombo vyake na vyote vilivyomo ni vya fedha, na pepo mbili ambazo vyombo vyake na vyote vilivyomo ni vya dhahabu."
+ex 46 | Mtu anasogeza bahasha ya pesa mezani kwako ili usaini karatasi yake. Hakuna anayetazama. ✗ Unaiweka kwenye droo. ✓ Unairudisha, kwa sababu siku moja utasimama mbele ya Mwenyezi Mungu. Kwa wakati huu mmoja kuna bustani mbili.
+47 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Anatoa bustani mbili kwa hofu moja iliyo moyoni.)
+48 | Bustani zote mbili zimejaa matawi mabichi yenye matunda.
+49 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Humo mna kivuli, na matunda kila upande.)
+50 | Humo mna chemchemi mbili zinazotiririka.
+51 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Huko kuna maji safi siku zote.)
+52 | Humo mna aina mbili za kila tunda.
+53 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Anatoa, kisha anatoa mara mbili.)
+54 | Watu wa bustani hizi wataegemea vitanda ambavyo ndani yake mna hariri nzito. Matunda yataning'inia karibu sana, hata wataweza kuyachuma wakiwa wameketi.
+55 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Baada ya uchovu wote wa maisha haya, huja mapumziko.)
+56 | Humo mna wake wasiomtazama yeyote isipokuwa waume zao. Hakuna mtu wala jini aliyewahi kuwagusa kabla yao.
+57 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Huko mapenzi ni safi, na hakuna anayemsaliti mwenzake.)
+58 | Wao ni angavu na wazuri kama yakuti na marijani.
+59 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Anaieleza Pepo ili uitamani na uifanyie kazi.)
+60 | Malipo ya aliyetenda mema katika maisha haya yanaweza kuwa nini isipokuwa mema? Mwenyezi Mungu humpa Pepo.
+ex 60 | Kwa miaka mingi wazazi wako walijinyima vitu ili wewe usome. ✗ Sasa unawatembelea mara mbili kwa mwaka, siku za Idi. ✓ Unawapigia simu leo, unawauliza wanahitaji nini, na unalifanya. Wema hulipwa kwa wema.
+61 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Hakuna wema wowote ulioufanya unaopotea Kwake.)
+62 | Chini kidogo ya bustani hizo mbili kuna bustani nyingine mbili.
+63 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Pepo ina nafasi nyingi, na si kwa walio bora zaidi tu.)
+64 | Hizi mbili ni za kijani kibichi sana, hata zinaonekana karibu nyeusi.
+65 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Hakuna kinachokauka humo kamwe.)
+66 | Katika hizi mbili mna chemchemi mbili zinazobubujika na hazikomi.
+67 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Hakuna anayepata kiu humo.)
+68 | Katika hizi mbili mna matunda, mitende na makomamanga.
+69 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Anayataja matunda mnayoyajua, na yale ya Peponi ni bora zaidi sana.)
+70 | Katika bustani zote hizi mna wake wenye tabia njema na nyuso nzuri.
+71 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Aya inataja tabia njema kwanza, kisha uzuri.)
+72 | Wana macho mazuri, na wanaishi salama katika mahema yao wenyewe.
+note 72 | Mtume ﷺ alisema kwamba Peponi kuna hema la lulu moja yenye uwazi ndani, ambalo upana wake ni maili sitini.
+73 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Nyumba ya huko ni salama, na hakuna anayelazimika kuiacha.)
+74 | Hakuna mtu wala jini aliyewagusa kabla ya waume zao.
+75 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Aliyejiepusha na haramu hapa hupewa kilicho bora zaidi huko.)
+76 | Watu wa bustani hizi wataegemea mito ya kijani na mazulia mazuri kabisa.
+77 | Basi ni neema ipi ya Mola wenu mnayoweza kuikanusha? (Hii ndiyo mara ya mwisho Anakuuliza. Jibu lako ni nini?)
+78 | Jina la Mola wako ni tukufu kiasi gani, na lina heri nyingi kiasi gani! Yeye ni Mwenye utukufu, na ni mkarimu kwa wale Anaowapenda.
+note 78 | Baada ya kila swala, Mtume ﷺ alisema maneno yanayofanana na maneno ya mwisho ya sura hii: "Ewe Mwenyezi Mungu, Wewe ndiwe Amani, na amani hutoka Kwako. Umebarikiwa Wewe, Mwenye utukufu na ukarimu."
+ex 77-78 | Unaifunga Qur'ani mwishoni mwa sura hii na unachukua simu yako. ✗ Kwa dakika moja umeyasahau maswali yote 31. ✓ Kabla hujasimama, unataja kwa sauti neema tatu za leo: nimelala, ninaona, mama yangu yu hai. Na unasema: Alhamdulillah.
+# 56
+1 | Fikiria wakati litakapotokea tukio kubwa: Siku ya Kiyama.
+2 | Litakapokuja, hakuna atakayeweza kusema kwamba ni uongo.
+3 | Litawashusha baadhi ya watu na kuwainua wengine. Maadui wa Mwenyezi Mungu watashuka Motoni, na waliompenda na kumtii watapanda Peponi.
+ex 1-3 | Kila asubuhi unapita mbele ya mlinzi wa jengo. ✗ Humsalimii, kwa sababu si mtu muhimu. ✓ Unamsalimia kwa jina lake na kuuliza habari za watoto wake. Siku inayowainua wengine na kuwashusha wengine, huenda yeye akawa juu yako sana.
+4 | Siku hiyo ardhi itatikisika kwa nguvu sana.
+5 | Milima itasagwa iwe vipande vidogo.
+6 | Itakuwa vumbi linalopeperuka hewani.
+7 | Na nyinyi, watu wote, mtakuwa makundi matatu.
+8 | Kundi la kwanza ni watu wa upande wa kulia. Wana furaha iliyoje, na mahali pao ni pa juu kiasi gani!
+9 | Kundi la pili ni watu wa upande wa kushoto. Hali yao ni mbaya kiasi gani!
+10 | Kundi la tatu ni wale waliokuwa daima wa kwanza kutenda mema. Watakuwa wa kwanza kuingia Peponi pia.
+11 | Hao ndio walio karibu zaidi na Mwenyezi Mungu kuliko watu wote.
+12 | Wanaishi katika bustani za furaha.
+ex 10-12 | Msikitini wanasema kwamba kuna familia inayohitaji pesa za upasuaji. ✗ Unatazama huku na huku: nitasubiri nione wengine wanatoa nini. ✓ Wewe ni wa kwanza kutoa kitu, hata kama ni kidogo. Kuwa wa kwanza katika wema ndiko kunakomweka mtu karibu na Mwenyezi Mungu.
+13 | Wengi wa hawa waliotangulia ni wa vizazi vya mwanzo.
+14 | Na wachache wao ni wa vizazi vya baadaye.
+15 | Wanakaa juu ya vitanda vilivyofumwa kwa dhahabu.
+16 | Wanaviegemea kwa starehe, wakitazamana.
+17 | Wavulana wanaobaki vijana milele huwazunguka na kuwahudumia.
+18 | Huwaletea vikombe, mabirika, na bilauri zilizojazwa kutoka chemchemi ya mvinyo inayotiririka Peponi.
+19 | Si kama mvinyo wa maisha haya: hauwaumizi kichwa, wala hauwapotezei akili.
+20 | Wana matunda yoyote wanayoyachagua.
+21 | Na wana nyama ya ndege yeyote wanayemtamani.
+22 | Wana wake wenye macho makubwa na mazuri.
+23 | Wake hawa wanang'aa na ni wazuri, kama lulu zilizobaki salama ndani ya makombe yake.
+24 | Haya yote ni malipo ya mema waliyoyafanya katika maisha haya.
+25 | Peponi hawasikii kamwe maneno ya upuuzi, wala neno lenye dhambi.
+26 | Wanachosikia ni maneno mazuri tu, na kila mmoja akimwambia mwenzake "amani".
+ex 25-26 | Umekaa na marafiki, na mazungumzo yanageukia mtu ambaye hayupo. ✗ Unaongeza kisa chako, na wote wanacheka. ✓ Unasema: tumwache. Na unazungumza kuhusu jambo lingine. Hicho ni kipande kidogo cha jioni za Peponi.
+27 | Sasa watu wa upande wa kulia. Wana furaha iliyoje!
+28 | Watu wa upande wa kulia wanaishi kati ya miti ya matunda isiyo na miiba. (Mti unaotajwa hapa ni mkunazi, ambao katika maisha haya una miiba mingi.)
+29 | Kuwazunguka watu wa upande wa kulia kuna migomba iliyojaa matunda, safu juu ya safu.
+30 | Peponi wana kivuli kinachoendelea na kuendelea na hakiishi kamwe.
+note 30 | Mtume ﷺ alisema kwamba Peponi kuna mti mkubwa sana. Mpanda farasi anaweza kusafiri katika kivuli chake kwa miaka mia moja na asifike mwisho wake.
+31 | Peponi wana maji yanayotiririka daima.
+32 | Peponi wana matunda, matunda mengi sana.
+33 | Matunda ya Peponi hayana msimu ambao yanakwisha, na hakuna anayewazuia kuyapata.
+34 | Wana vitanda vya juu na laini.
+35 | Wanawake wa Peponi: Mwenyezi Mungu huwaumba upya, kwa namna mpya na kamilifu isiyofanana na maisha haya.
+36 | Mwenyezi Mungu huwafanya wanawake wa Peponi kuwa mabikira.
+37 | Wamejaa upendo kwa waume zao, na wote wana umri mmoja.
+38 | Wake hawa ni wa watu wa upande wa kulia.
+39 | Wengi wa watu wa upande wa kulia ni wa vizazi vya mwanzo.
+40 | Na wengi wao ni wa vizazi vya baadaye pia. (Basi usiseme: Pepo ilikuwa ya watu wa zamani tu.)
+ex 27-40 | Hii ni kazi yako ya tatu wiki hii, miguu inauma, na hakuna kivuli mtaani. ✗ Unasema: maisha ni ya wengine, si yangu. ✓ Unafanya kazi kwa uaminifu, na unafikiria kivuli kisichoisha. Watu wengi wa nyakati za baadaye wamo humo, na wewe unaweza kuwa mmoja wao.
+41 | Na watu wa upande wa kushoto. Hali yao ni mbaya kiasi gani!
+42 | Watu wa upande wa kushoto wamo katika upepo unaounguza na maji yanayochemka.
+43 | Kivuli pekee walicho nacho ni moshi mweusi.
+44 | Kivuli hicho cha moshi si cha baridi, wala hakipendezi kukitazama.
+45 | Kabla ya haya, katika maisha yao duniani, waliishi katika anasa. Walifurahia haramu na hawakuwasikiliza mitume.
+46 | Waliendelea kufanya kosa kubwa kabisa, kuabudu wengine pamoja na Mwenyezi Mungu, na hawakuwahi kupanga kuacha.
+ex 45-46 | Unajua kwamba unachofanya ni kosa. ✗ Unasema: nitaacha baada ya kuoa, au baada ya Ramadhani. ✓ Unaacha leo, na ukianguka tena unaomba msamaha na kuacha tena. Kilichowaangamiza watu hao ni kwamba waliendelea na hawakuwahi kupanga kuacha.
+47 | Walikuwa wakisema: "Tukifa na kuwa vumbi na mifupa, je, kweli tutafufuliwa?" Walidhani haiwezekani.
+48 | "Na babu zetu wa zamani sana, je, nao watarudi?"
+49 | Wajibu, ewe Muhammad ﷺ: ndiyo! Watu walioishi mwanzo na watu walioishi mwisho, wote watarudi.
+50 | Wote watakusanywa kwa wakati uliopangwa, siku ambayo Mwenyezi Mungu anaijua.
+51 | Kisha Mwenyezi Mungu anazungumza na watu waliopotea njia na wanaoiita siku hii uongo.
+52 | Katika Jahannamu watu hawa watakula kutoka mti wa Zaqqum, mti wenye sura mbaya sana.
+53 | Watakuwa na njaa sana hata wajaze matumbo yao kwa mti huo.
+54 | Na juu yake watakunywa maji yanayochemka.
+55 | Watayanywa kama ngamia wenye kiu ambao wana ugonjwa usiowaacha watosheke kamwe.
+56 | Hivi ndivyo watakavyopokelewa Siku ya Kiyama watu walioiita siku hiyo uongo.
+57 | Sisi tuliwaumba wakati hamkuwa chochote. Basi kwa nini hamwamini kwamba tunaweza kuwafufua?
+58 | Fikirieni tone la majimaji ambalo mtoto huanzia.
+59 | Je, ni nyinyi mnaomuumba mwanadamu kutokana na tone hilo, au ni Sisi?
+60 | Tumepanga wakati wa kufa kwa kila mmoja wenu, na hakuna kinachoweza kutuzuia.
+61 | Tunaweza kuwabadilisha, na kuwaumba tena kwa umbo msilolijua.
+62 | Mnajua jinsi mlivyoumbwa mara ya kwanza. Basi kwa nini hamfikiri: Yeye aliyelifanya hilo mara moja anaweza kulifanya tena?
+ex 57-62 | Umembeba mtoto wa siku mbili. Miezi tisa iliyopita alikuwa tone. ✗ Unapiga picha, na hufikirii kitu kingine. ✓ Unatazama vidole vyake na unasema: Yeye aliyemuumba huyu kutokana na tone hakika anaweza kumfufua baba yangu.
+63 | Fikirieni mbegu mnazozipanda ardhini.
+64 | Je, ni nyinyi mnaoziotesha mbegu, au ni Sisi?
+65 | Tungetaka, tungeifanya mimea iwe mikavu na iliyovunjikavunjika kabla ya mavuno. Kisha mngesimama hapo, mkishangazwa na yaliyotokea.
+66 | Kisha mngesema: "Tumepoteza pesa zetu zote!"
+67 | Na mngesema: "Hapana, ni mbaya zaidi. Hatukubakiwa na chochote!"
+ex 63-67 | Duka lako limeuza zaidi mwezi huu kuliko wakati wowote. ✗ Unasema: nimefanya yote mwenyewe. ✓ Unasema: mimi nilifungua mlango na nikafanya kazi, na Mwenyezi Mungu akawaleta wateja. Na unatoa sehemu ya faida kwa mtu mwenye shida.
+68 | Fikirieni maji mnayokunywa.
+69 | Je, ni nyinyi mlioyateremsha maji haya kutoka mawinguni, au ni Sisi?
+70 | Tungetaka, tungeyafanya maji yawe ya chumvi sana hata asiweze mtu yeyote kuyanywa. Basi kwa nini hamshukuru?
+ex 68-70 | Unapiga mswaki. ✗ Unaacha bomba likitiririka muda wote. ✓ Unalifunga, kisha unakunywa glasi yako taratibu na unasema Alhamdulillah. Kutopoteza neema pia ni njia ya kushukuru.
+71 | Fikirieni moto mnaouwasha.
+72 | Je, ni nyinyi mliouumba mti unaowapa kuni za moto, au ni Sisi?
+73 | Tuliufanya moto huu ili uwakumbushe Moto wa Jahannamu, na uwasaidie wasafiri, wanaouhitaji kwa mwanga, joto na chakula.
+74 | Basi sema jinsi Mola wako, Mkuu kuliko wote, alivyo mkamilifu, na jinsi Alivyo mbali na kila ubaya.
+note 74 | Unasema hivi kila unaporukuu katika swala. Mtume ﷺ alipokuwa akirukuu alisema "Subhana Rabbiyal-Adhim", yaani: Mola wangu, Mkuu kuliko wote, ni mkamilifu kiasi gani!
+75 | Mwenyezi Mungu anaapa kwa maeneo ya mbinguni ambako nyota huzama.
+story 75-82 | Siku moja mvua ilinyesha wakati wa Mtume ﷺ. Baadhi ya watu walimshukuru Mwenyezi Mungu na wakasema: hii ni rehema Yake. Wengine wakasema: nyota fulani imesema kweli tena. Ndipo zikateremka aya kuanzia hapa hadi aya ya 82.
+76 | Laiti mngejua, hiki ni kiapo kikubwa sana.
+77 | Hiki ndicho Anachokiapia: Qur'ani ni tukufu na imejaa heri.
+78 | Qur'ani iko katika kitabu kilichoko kwa Mwenyezi Mungu, ambacho hakuna anayeweza kukifikia wala kukibadilisha.
+79 | Ni walio safi tu wanaokigusa kitabu hicho: malaika, ambao Mwenyezi Mungu amewatakasa na kila dhambi. (Basi mtu naye anapaswa kutawadha kabla ya kuigusa Qur'ani.)
+80 | Qur'ani imeteremshwa na Mola wa kila kitu na wa kila mtu.
+81 | Je, hii ndiyo Qur'ani ambayo hamuitilii maanani, na mnaiita uongo?
+82 | Mwenyezi Mungu anawapa mvua na chakula. Na badala ya kumshukuru mnasema kwamba hayakutoka Kwake!
+ex 75-82 | Unafaulu mtihani mgumu. ✗ Unasema: ilikuwa ni kalamu yangu ya bahati, na nyota yangu ilikuwa nzuri wiki hii. ✓ Unasema: Mwenyezi Mungu amenipa, Alhamdulillah. Kalamu na nyota hazikukupa chochote.
+83 | Basi mnaweza kufanya nini mtu anapokuwa anakufa, na roho yake imefika kooni?
+84 | Wakati huo mnasimama kumzunguka anayekufa na kutazama tu.
+85 | Sisi tuko karibu naye zaidi kuliko nyinyi, kupitia malaika Wetu, lakini hamwaoni.
+86 | Mnasema kwamba hakuna atakayewahukumu kamwe kwa mliyoyafanya. Basi onyesheni mlivyo na nguvu mtu anapokuwa anakufa.
+87 | Irudisheni roho yake mwilini mwake, kama mnayosema ni kweli! Hamwezi.
+note 83 | Unachoweza kumfanyia mtu anayekufa: Mtume ﷺ alituambia tumsaidie kusema "la ilaha illallah" (hakuna mungu isipokuwa Mwenyezi Mungu).
+ex 83-87 | Bibi yako yuko hospitalini, nawe una shughuli nyingi. ✗ Unasema: nitakwenda mwishoni mwa wiki. ✓ Unakwenda usiku huu. Unamshika mkono, na unasema "la ilaha illallah" kwa upole kando yake. Roho inayoondoka haiwezi kuitwa irudi.
+88 | Huenda aliyekufa ni miongoni mwa walio karibu zaidi na Mwenyezi Mungu, waliokuwa daima wa kwanza kutenda mema.
+89 | Basi yeye ana mapumziko, furaha, na bustani iliyojaa raha.
+90 | Au huenda ni miongoni mwa watu wa upande wa kulia.
+91 | Basi huambiwa: "Amani iwe juu yako! Uko salama, kwa sababu wewe ni miongoni mwa watu wa upande wa kulia."
+92 | Au huenda ni miongoni mwa walioiita kweli uongo na wakapotea njia.
+93 | Basi hupokelewa kwa kinywaji cha maji yanayochemka.
+94 | Na huungua katika Moto wa Jahannamu.
+95 | Yote uliyoyasikia katika sura hii ni kweli kabisa. Hakuna shaka ndani yake.
+96 | Basi sema jinsi Mola wako, Mkuu kuliko wote, alivyo mkamilifu.
+ex 88-96 | Unarudi nyumbani kutoka mazishini. ✗ Kufikia jioni imekuwa siku kama siku nyingine yoyote. ✓ Unajiuliza: kama ingekuwa mimi leo, ningekuwa katika kundi gani kati ya hayo matatu? Na usiku huu unafanya jambo moja ambalo wangelifanya wale walio wa kwanza daima katika wema.
 # 67
 1 | Ametukuka Mwenyezi Mungu, na heri nyingi sana hutoka kwake! Mkononi mwake umo ufalme wote, wa dunia hii na wa Akhera, naye anaweza kila kitu.
 note 1 | Mtume ﷺ alisema kwamba sura moja yenye aya thelathini ilimwombea mtu mmoja mpaka akasamehewa: ni sura hii.

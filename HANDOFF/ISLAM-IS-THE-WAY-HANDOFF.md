@@ -9434,7 +9434,8 @@ Urdu, Indonesian, Bengali, Hindi, Persian, Turkish, Hausa, French, Pashto, Swahi
 * /<lang>/ and /<lang>/surah/1..114, written by `tools/build-lang-pages.py` from tools/lang/.
 * The meaning of the Quran: a published translation from QuranEnc, unchanged, with its translator, source and
   version. We never translate the Quran ourselves.
-* Our simple explanation: translated for 25 surahs so far: al-Fatihah, Ya-Sin, al-Mulk and 93-114. A surah is
+* Our simple explanation: translated for 27 surahs so far: al-Fatihah, Ya-Sin, ar-Rahman, al-Waqi'ah, al-Mulk and
+  93-114. A surah is
   translated whole or not at all. The other surahs say that it is not ready and are `noindex`.
 * Hausa, Swahili and Pashto have not been read by a native speaker. Never claim that they have.
 * The order of the ten is our own estimate from Pew's figures for each country, not a published ranking.
@@ -9457,7 +9458,7 @@ Urdu, Indonesian, Bengali, Hindi, Persian, Turkish, Hausa, French, Pashto, Swahi
 
 ## 5. Open
 
-1. More surahs in the ten languages: 55, 56, 18, then 78-92, then the rest (weeks).
+1. More surahs in the ten languages: 18, then 78-92, then the rest (weeks).
 2. Ask him whether an-Nisa 77-78 is understood now. He has not answered yet.
 3. Pages for more everyday questions, each with a source that was read (this is what searches bring).
 4. **He must change the two staff passwords himself** (`python tools/staff-password.py <account>`): old copies

@@ -58,7 +58,7 @@ the explained surahs from 78 on under `prayer_h`, every other explained surah un
 ## Search engines
 
 A surah that has our explanation is in `sitemap-lang.xml` and is tied to its English and Arabic sisters
-(hreflang, both ways). A surah with nothing but the published translation is `noindex, follow`: 1,140
+(hreflang, both ways). A surah with nothing but the published translation is `noindex, follow`: hundreds of
 pages that repeat another site's text would count against ours. As soon as its explanation is added, it
 joins the sitemap by itself.
 
@@ -69,5 +69,6 @@ no page for each verse in these languages.
 
 ## What comes next (most read first)
 
-Ayat al-Kursi with 2:285-286, 67, 36, 18, 55, 56, then 78-92, then the rest. The whole explanation is about
+Done: 1, 36, 55, 56, 67, 93-114. Next: 18, then 78-92, then the rest. Ayat al-Kursi and 2:285-286 are read
+every day, but they belong to surah 2 and a surah is translated whole: undecided. The whole explanation is about
 400,000 tokens of writing in one language: weeks of work for ten.

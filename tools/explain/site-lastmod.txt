@@ -38,7 +38,7 @@ answers/why-do-muslim-women-wear-hijab.html 8155c203 2026-12-30
 answers/will-allah-forgive-me.html 99b0341b 2026-12-30
 answers/wiping-over-socks.html 501065d1 2026-12-30
 answers/working-in-a-haram-job.html 829616d5 2026-12-30
-bn/index.html cf8abccc 2026-12-31
+bn/index.html 831d6957 2026-12-31
 bn/surah/1.html e6a4c77b 2026-12-31
 bn/surah/10.html 02555b95 2026-12-31
 bn/surah/100.html 8225372b 2026-12-31
@@ -104,8 +104,8 @@ bn/surah/51.html 233b83c5 2026-12-31
 bn/surah/52.html 75039bdf 2026-12-31
 bn/surah/53.html f424eadf 2026-12-31
 bn/surah/54.html c0208b47 2026-12-31
-bn/surah/55.html b474cb5f 2026-12-31
-bn/surah/56.html f9f75c51 2026-12-31
+bn/surah/55.html 13d92109 2026-12-31
+bn/surah/56.html c3346ef2 2026-12-31
 bn/surah/57.html 0111223d 2026-12-31
 bn/surah/58.html f8119c6a 2026-12-31
 bn/surah/59.html 9de5adeb 2026-12-31
@@ -220,7 +220,7 @@ companions/zaynab-jahsh.html f47948d3 2026-12-31
 companions/zaynab-khuzaymah.html ed4d65aa 2026-12-30
 companions/zubayr.html ecc8f274 2026-12-30
 courses.html 50c97002 2026-12-31
-fa/index.html f8e63dcb 2026-12-31
+fa/index.html 9b923465 2026-12-31
 fa/surah/1.html 44468fa1 2026-12-31
 fa/surah/10.html c5f72ac4 2026-12-31
 fa/surah/100.html a29d9945 2026-12-31
@@ -286,8 +286,8 @@ fa/surah/51.html 36363410 2026-12-31
 fa/surah/52.html e23cad69 2026-12-31
 fa/surah/53.html 11528d82 2026-12-31
 fa/surah/54.html f8218c2d 2026-12-31
-fa/surah/55.html dfeea548 2026-12-31
-fa/surah/56.html b8465e02 2026-12-31
+fa/surah/55.html 02627240 2026-12-31
+fa/surah/56.html b053522f 2026-12-31
 fa/surah/57.html 7072f74a 2026-12-31
 fa/surah/58.html b779e5dd 2026-12-31
 fa/surah/59.html baf6ec4b 2026-12-31
@@ -335,7 +335,7 @@ fa/surah/96.html f12961f6 2026-12-31
 fa/surah/97.html 80d134f7 2026-12-31
 fa/surah/98.html a1c8aee2 2026-12-31
 fa/surah/99.html d7d71257 2026-12-31
-fr/index.html 80b53c99 2026-12-31
+fr/index.html 5985a763 2026-12-31
 fr/surah/1.html 33d80d70 2026-12-31
 fr/surah/10.html 8cd0210c 2026-12-31
 fr/surah/100.html 5bea20fb 2026-12-31
@@ -401,8 +401,8 @@ fr/surah/51.html dddf4722 2026-12-31
 fr/surah/52.html 86e7a84a 2026-12-31
 fr/surah/53.html a436bb18 2026-12-31
 fr/surah/54.html cd62398e 2026-12-31
-fr/surah/55.html f05eff6c 2026-12-31
-fr/surah/56.html 9f4cb67b 2026-12-31
+fr/surah/55.html 6e18a2e4 2026-12-31
+fr/surah/56.html 9c13834f 2026-12-31
 fr/surah/57.html 8f4a95c3 2026-12-31
 fr/surah/58.html 18335e09 2026-12-31
 fr/surah/59.html f69b0512 2026-12-31
@@ -493,7 +493,7 @@ golden/uqlidisi.html 318d6cc7 2026-12-30
 golden/zahrawi.html b9a16727 2026-12-30
 golden/zarqali.html 6259ae0d 2026-12-30
 guidance.html d23e6755 2026-12-31
-ha/index.html 452c7367 2026-12-31
+ha/index.html 4f9ab019 2026-12-31
 ha/surah/1.html 807c60a0 2026-12-31
 ha/surah/10.html f868c5de 2026-12-31
 ha/surah/100.html a053fb08 2026-12-31
@@ -559,8 +559,8 @@ ha/surah/51.html b9fb5f38 2026-12-31
 ha/surah/52.html f1f88cf7 2026-12-31
 ha/surah/53.html ae419f02 2026-12-31
 ha/surah/54.html f131aed7 2026-12-31
-ha/surah/55.html 40712dcc 2026-12-31
-ha/surah/56.html 6f17fb93 2026-12-31
+ha/surah/55.html 7822ed3f 2026-12-31
+ha/surah/56.html 354822fe 2026-12-31
 ha/surah/57.html 008690a1 2026-12-31
 ha/surah/58.html 7836dbc3 2026-12-31
 ha/surah/59.html b8b5a08c 2026-12-31
@@ -664,7 +664,7 @@ hadith/what-is-arrogance.html d479dd62 2026-12-30
 hadith/whoever-cheats-us.html a72db0aa 2026-12-30
 hadith/whoever-shows-no-mercy.html df319c4e 2026-12-30
 hadith/your-mother-then-your-father.html e399ec69 2026-12-30
-hi/index.html 22f837e7 2026-12-31
+hi/index.html 4d845b77 2026-12-31
 hi/surah/1.html 11bd47d6 2026-12-31
 hi/surah/10.html df1895ce 2026-12-31
 hi/surah/100.html 78718995 2026-12-31
@@ -730,8 +730,8 @@ hi/surah/51.html 18b482a6 2026-12-31
 hi/surah/52.html 7210f977 2026-12-31
 hi/surah/53.html 31122dd6 2026-12-31
 hi/surah/54.html 745eea9e 2026-12-31
-hi/surah/55.html 08aaa4ba 2026-12-31
-hi/surah/56.html b3eecdf9 2026-12-31
+hi/surah/55.html 629ad118 2026-12-31
+hi/surah/56.html 6089ccdf 2026-12-31
 hi/surah/57.html 7a684140 2026-12-31
 hi/surah/58.html aee3c1cb 2026-12-31
 hi/surah/59.html 5cd1b706 2026-12-31
@@ -779,7 +779,7 @@ hi/surah/96.html f4b44fbf 2026-12-31
 hi/surah/97.html 5e6959a6 2026-12-31
 hi/surah/98.html 53b39885 2026-12-31
 hi/surah/99.html 26a691e7 2026-12-31
-id/index.html 8d301eeb 2026-12-31
+id/index.html 0b6974ba 2026-12-31
 id/surah/1.html 18d21882 2026-12-31
 id/surah/10.html f743d6b1 2026-12-31
 id/surah/100.html 73b38daa 2026-12-31
@@ -845,8 +845,8 @@ id/surah/51.html fa937b78 2026-12-31
 id/surah/52.html d01b4d7d 2026-12-31
 id/surah/53.html 8e531bd6 2026-12-31
 id/surah/54.html 11551cac 2026-12-31
-id/surah/55.html 06478848 2026-12-31
-id/surah/56.html f5f7ea5f 2026-12-31
+id/surah/55.html faff2414 2026-12-31
+id/surah/56.html fd6d39fb 2026-12-31
 id/surah/57.html 136575eb 2026-12-31
 id/surah/58.html b80c47f0 2026-12-31
 id/surah/59.html 123c4cb7 2026-12-31
@@ -1060,7 +1060,7 @@ prophets/yunus.html ff8dbe5c 2026-12-31
 prophets/yusha.html 377d972b 2026-12-30
 prophets/yusuf.html feaa1b6e 2026-12-30
 prophets/zakariya.html fa5343e6 2026-12-30
-ps/index.html 423d4c4a 2026-12-31
+ps/index.html 6878b95c 2026-12-31
 ps/surah/1.html 5ebba4aa 2026-12-31
 ps/surah/10.html 4cb5ec32 2026-12-31
 ps/surah/100.html 36731405 2026-12-31
@@ -1126,8 +1126,8 @@ ps/surah/51.html cc16630e 2026-12-31
 ps/surah/52.html 23e8b93e 2026-12-31
 ps/surah/53.html 5a4ee597 2026-12-31
 ps/surah/54.html 8a321fa5 2026-12-31
-ps/surah/55.html 1da951bf 2026-12-31
-ps/surah/56.html 71a124fc 2026-12-31
+ps/surah/55.html d8b7d3b5 2026-12-31
+ps/surah/56.html a3e2b2fb 2026-12-31
 ps/surah/57.html 6fa2c1e5 2026-12-31
 ps/surah/58.html dd97b7c8 2026-12-31
 ps/surah/59.html d3e2661e 2026-12-31
@@ -1254,7 +1254,7 @@ sunnah/purity.html fa39a759 2026-12-30
 sunnah/quran.html 15af21ff 2026-12-30
 sunnah/sleep.html 33a9f8f5 2026-12-30
 sunnah/travel.html 6beca5b0 2026-12-30
-sw/index.html 2db4b77a 2026-12-31
+sw/index.html 3af4afb2 2026-12-31
 sw/surah/1.html 42ab6417 2026-12-31
 sw/surah/10.html 97efbd7e 2026-12-31
 sw/surah/100.html dc6d8a8a 2026-12-31
@@ -1320,8 +1320,8 @@ sw/surah/51.html ac7bb947 2026-12-31
 sw/surah/52.html 5f9d265d 2026-12-31
 sw/surah/53.html a5194ce1 2026-12-31
 sw/surah/54.html ec283b1e 2026-12-31
-sw/surah/55.html 7d367208 2026-12-31
-sw/surah/56.html bc01a8a1 2026-12-31
+sw/surah/55.html ca425a24 2026-12-31
+sw/surah/56.html 10a951db 2026-12-31
 sw/surah/57.html e62fcc26 2026-12-31
 sw/surah/58.html d84c2d2e 2026-12-31
 sw/surah/59.html ca467749 2026-12-31
@@ -1370,7 +1370,7 @@ sw/surah/97.html 5e138cc8 2026-12-31
 sw/surah/98.html 0f59fe37 2026-12-31
 sw/surah/99.html 5c9093c6 2026-12-31
 topics.html cc553ff7 2026-12-30
-tr/index.html 58cd4269 2026-12-31
+tr/index.html dbcdd547 2026-12-31
 tr/surah/1.html 51e4d304 2026-12-31
 tr/surah/10.html 287ca165 2026-12-31
 tr/surah/100.html 772d5acb 2026-12-31
@@ -1436,8 +1436,8 @@ tr/surah/51.html 28e70021 2026-12-31
 tr/surah/52.html 47badb45 2026-12-31
 tr/surah/53.html 94fc9ff0 2026-12-31
 tr/surah/54.html b15858e9 2026-12-31
-tr/surah/55.html 3441c5f4 2026-12-31
-tr/surah/56.html 66f41309 2026-12-31
+tr/surah/55.html 34d2c0df 2026-12-31
+tr/surah/56.html 40e7f371 2026-12-31
 tr/surah/57.html 04cd55ce 2026-12-31
 tr/surah/58.html 9494d106 2026-12-31
 tr/surah/59.html 72ae30d8 2026-12-31
@@ -1485,7 +1485,7 @@ tr/surah/96.html aa7fa775 2026-12-31
 tr/surah/97.html 47394d30 2026-12-31
 tr/surah/98.html 0aca9f74 2026-12-31
 tr/surah/99.html e0bf54da 2026-12-31
-ur/index.html 7a4551f7 2026-12-31
+ur/index.html 73c2c374 2026-12-31
 ur/surah/1.html 04eb9229 2026-12-31
 ur/surah/10.html 39a044bc 2026-12-31
 ur/surah/100.html 5f6816f8 2026-12-31
@@ -1551,8 +1551,8 @@ ur/surah/51.html 8c45d9da 2026-12-31
 ur/surah/52.html d946e071 2026-12-31
 ur/surah/53.html 06e221ea 2026-12-31
 ur/surah/54.html fea713a0 2026-12-31
-ur/surah/55.html 39f5c4cb 2026-12-31
-ur/surah/56.html d5d51455 2026-12-31
+ur/surah/55.html 843f37ce 2026-12-31
+ur/surah/56.html 79d7fdd5 2026-12-31
 ur/surah/57.html 7fe47372 2026-12-31
 ur/surah/58.html 520f3fc1 2026-12-31
 ur/surah/59.html 2166a81a 2026-12-31

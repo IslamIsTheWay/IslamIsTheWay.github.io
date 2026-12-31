@@ -488,11 +488,11 @@ How a new area is written: tools/life-drafts/README.md.
   are named with their source. A link opens one ruling: guidance.html#ruling-<id>.
 
 **Done 29-31 December 2026** (HANDOFF PART 53): the moment line for all 906 cards; 335 topic pages in each
-language; every verse in simple words (6,236); the ten languages (al-Fatihah and 93-114 explained);
+language; every verse in simple words (6,236); the ten languages (27 surahs explained: 1, 36, 55, 56, 67, 93-114);
 all site audits on the build of 31 December; the three sitemaps in Search Console, and IndexNow.
 
 **Still open, in this order**
-1. More surahs in the ten languages: 67, 36, 18, 55, 56, then 78-92 (tools/lang/README.md). Hausa, Swahili
+1. More surahs in the ten languages: 18, then 78-92, then the rest (tools/lang/README.md). Hausa, Swahili
    and Pashto: a native reader first.
 2. Pages for more everyday questions, each with a source that was read. Search Console shows that these
    bring the readers: dogs, New Year and birthdays, touching the Quran without wudu, the beard, instalments.
