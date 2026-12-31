@@ -9645,7 +9645,7 @@ html.lang-ar .tp-page ol { list-style-type: arabic-indic; }
   display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2px 16px;
   padding: 0 16px 14px; color: rgba(230,244,234,0.85); font-size: .95rem; line-height: 1.9;
 }
-.foot-langs a { display: inline-block; padding: 7px 2px; color: inherit; }
+.foot-langs a { display: inline-block; min-width: 44px; padding: 7px 4px; text-align: center; color: inherit; }
 .foot-langs a:hover { color: #fff; text-decoration: underline; }
 .lang-offer {
   display: flex; align-items: center; justify-content: center; gap: 10px; padding: 6px 12px;
