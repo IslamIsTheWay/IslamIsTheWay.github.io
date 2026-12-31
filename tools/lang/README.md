@@ -69,6 +69,6 @@ no page for each verse in these languages.
 
 ## What comes next (most read first)
 
-Done: 1, 36, 55, 56, 67, 93-114. Next: 18, then 78-92, then the rest. Ayat al-Kursi and 2:285-286 are read
+Done: 1, 18, 36, 55, 56, 67, 93-114. Next: 78-92, then the rest. Ayat al-Kursi and 2:285-286 are read
 every day, but they belong to surah 2 and a surah is translated whole: undecided. The whole explanation is about
 400,000 tokens of writing in one language: weeks of work for ten.

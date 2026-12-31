@@ -9434,8 +9434,8 @@ Urdu, Indonesian, Bengali, Hindi, Persian, Turkish, Hausa, French, Pashto, Swahi
 * /<lang>/ and /<lang>/surah/1..114, written by `tools/build-lang-pages.py` from tools/lang/.
 * The meaning of the Quran: a published translation from QuranEnc, unchanged, with its translator, source and
   version. We never translate the Quran ourselves.
-* Our simple explanation: translated for 27 surahs so far: al-Fatihah, Ya-Sin, ar-Rahman, al-Waqi'ah, al-Mulk and
-  93-114. A surah is
+* Our simple explanation: translated for 28 surahs so far: al-Fatihah, al-Kahf, Ya-Sin, ar-Rahman, al-Waqi'ah,
+  al-Mulk and 93-114. A surah is
   translated whole or not at all. The other surahs say that it is not ready and are `noindex`.
 * Hausa, Swahili and Pashto have not been read by a native speaker. Never claim that they have.
 * The order of the ten is our own estimate from Pew's figures for each country, not a published ranking.
