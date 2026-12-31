@@ -4,7 +4,7 @@ adhkar/dua-for-worry-and-distress.html d64014b2 2026-12-30
 adhkar/dua-when-you-wake-up.html 9fcfd669 2026-12-30
 adhkar/morning-and-evening-adhkar.html 69cd1114 2026-12-30
 adhkar/tasbih.html e4a8a1ee 2026-12-30
-angels/angel-names-that-are-not-proven.html b56b7b91 2026-12-30
+angels/angel-names-that-are-not-proven.html 7e999c4f 2026-12-31
 angels/angels-around-you.html 7b93b63b 2026-12-30
 angels/angels-in-the-quran.html 3c679583 2026-12-30
 angels/angels-on-the-night-journey.html 71075214 2026-12-30
@@ -12,7 +12,7 @@ angels/israfil.html 4c443bd4 2026-12-30
 angels/jibril.html be77ae3e 2026-12-30
 angels/malik.html 01bbad2d 2026-12-30
 angels/mikail.html e8ccd25f 2026-12-30
-angels/the-angel-of-death.html ef8ac413 2026-12-30
+angels/the-angel-of-death.html 1383ddc7 2026-12-31
 angels/the-angel-of-the-mountains.html e3877093 2026-12-30
 angels/the-angel-of-the-womb.html 387f1974 2026-12-30
 answers/does-islam-oppress-women.html 27982b89 2026-12-30
@@ -231,7 +231,7 @@ judgement/the-sun-rises-from-the-west.html 72333bb4 2026-12-30
 judgement/the-three-landslides.html d892f685 2026-12-30
 judgement/the-trumpet.html 23bc45af 2026-12-30
 judgement/two-kinds-of-faces.html f300d576 2026-12-30
-judgement/what-happens-when-you-die.html 791f3eed 2026-12-30
+judgement/what-happens-when-you-die.html 5d6b6f64 2026-12-31
 judgement/what-will-allah-ask-you-about.html df0f165a 2026-12-30
 judgement/who-comes-out-of-the-fire.html 9aad82ff 2026-12-30
 judgement/will-we-see-allah.html e81b59d9 2026-12-30
@@ -355,10 +355,10 @@ prophets/ilyas.html 136cfaa8 2026-12-30
 prophets/isa.html d15fa5b7 2026-12-30
 prophets/ishaq.html 61fd67be 2026-12-30
 prophets/ismail.html 1fa4b8cc 2026-12-30
-prophets/lut.html b3a88a37 2026-12-30
+prophets/lut.html ca1cc6c0 2026-12-31
 prophets/muhammad.html cc192e4a 2026-12-30
 prophets/musa.html b750bc79 2026-12-30
-prophets/nuh.html 21718e4f 2026-12-30
+prophets/nuh.html 2447995e 2026-12-31
 prophets/salih.html ff761684 2026-12-30
 prophets/samuel.html b537de57 2026-12-30
 prophets/shith.html 674a9f58 2026-12-30
@@ -370,7 +370,7 @@ prophets/yunus.html b1936881 2026-12-30
 prophets/yusha.html 377d972b 2026-12-30
 prophets/yusuf.html feaa1b6e 2026-12-30
 prophets/zakariya.html fa5343e6 2026-12-30
-quran.html 523b6510 2026-12-30
+quran.html 4145da77 2026-12-31
 search.html df9d9d44 2026-12-30
 stories.html 8cf33088 2026-12-30
 stories/abu-dharr-slave.html 278e357d 2026-12-30
