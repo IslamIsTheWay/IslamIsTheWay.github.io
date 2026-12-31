@@ -11,7 +11,7 @@ happened and the original is already lost.
   python tools/textscan.py            list what is mangled
   python tools/textscan.py --check    fail if anything is (used by CI)
 """
-import io, os, sys
+import io, os, re, sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXT = (".html", ".js", ".json", ".css", ".md", ".webmanifest")
@@ -19,9 +19,13 @@ SKIP = (".git", "node_modules", "HANDOFF", ".claude")
 
 # The tell-tales: the Latin-1 reading of a UTF-8 lead byte, and the
 # replacement character.
+# (The two-byte ones are Ã or Â and then the second byte, 0x80-0xBF, as Latin-1
+# or as Windows-1252 shows it. Without that second character they are letters:
+# Turkish writes Âdiyât, and Hausa's published translation Ãdamu.)
+SECOND = "[\u0080-\u00bf" + bytes(b for b in range(0x80, 0xA0) if b not in (0x81, 0x8D, 0x8F, 0x90, 0x9D)).decode("cp1252") + "]"
+TWO = [(re.compile(chr(0x00C3) + SECOND), "Ã - a UTF-8 two-byte character read as Latin-1"),
+       (re.compile(chr(0x00C2) + SECOND), "Â - a UTF-8 two-byte character read as Latin-1")]
 BAD = [
-    (chr(0x00C3), "Ã - a UTF-8 two-byte character read as Latin-1"),
-    (chr(0x00C2), "Â - a UTF-8 two-byte character read as Latin-1"),
     (chr(0x00E2) + chr(0x0080), "â€ - a UTF-8 three-byte character read as Latin-1"),
     (chr(0x00D8) + chr(0x008C), "Ø - Arabic read as Latin-1"),
     (chr(0xFFFD), "U+FFFD - the text was decoded wrongly and is already lost"),
@@ -39,8 +43,8 @@ for root, dirs, files in os.walk(HERE):
         except Exception:
             continue
         for n, line in enumerate(text.splitlines(), 1):
-            for mark, why in BAD:
-                if mark in line:
+            for mark, why in TWO + BAD:
+                if (mark in line) if isinstance(mark, str) else mark.search(line):
                     rel = os.path.relpath(path, HERE).replace(os.sep, "/")
                     hits.append((rel, n, why, line.strip()[:90]))
                     break

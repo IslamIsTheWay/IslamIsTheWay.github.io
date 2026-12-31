@@ -30,13 +30,19 @@
   const boxes = document.querySelectorAll(".vp-listen");
   if (!boxes.length) return;
 
+  /* The pages in the ten other languages (tools/build-lang-pages.py) bring
+     their own words; everywhere else there is no such thing. */
+  const LP = window.IITW_LP || null;
+
   function arabic() {
+    if (LP) return document.documentElement.dir === "rtl";     // the reciters' names in Arabic letters
     try { return localStorage.getItem("iitw-lang") === "ar"; } catch (e) { return false; }
   }
 
   // the button's words, in both languages; CSS shows the reader's
   function label(btn, playing) {
-    btn.innerHTML = playing
+    if (LP) btn.textContent = playing ? "■ " + LP.stop : "▶ " + LP.listen;
+    else btn.innerHTML = playing
       ? '<span aria-hidden="true">■</span> <span class="en-only">Stop</span><span class="ar-only" dir="rtl">إيقاف</span>'
       : '<span aria-hidden="true">▶</span> <span class="en-only">Listen</span><span class="ar-only" dir="rtl">استمع</span>';
     btn.setAttribute("aria-pressed", playing ? "true" : "false");
@@ -46,6 +52,7 @@
     const msg = box.querySelector(".vp-listen-msg");
     if (!msg) return;
     if (!en) { msg.textContent = ""; msg.hidden = true; return; }
+    if (LP) { msg.textContent = LP.noaudio; msg.hidden = false; return; }
     if (typeof iitwSay === "function") iitwSay(msg, en, ar);
     else msg.textContent = arabic() ? ar : en;
     msg.hidden = false;
@@ -64,7 +71,7 @@
       if (r.id === now) o.selected = true;
       sel.appendChild(o);
     });
-    sel.setAttribute("aria-label", ar ? "القارئ" : "Reciter");
+    sel.setAttribute("aria-label", LP ? LP.reciter : ar ? "القارئ" : "Reciter");
   }
 
   let el = null;          // the one audio element

@@ -2774,6 +2774,103 @@ def saved_verses_from_any_page(ctx):
     return pg
 
 
+@scenario
+def ten_languages_a_surah_page(ctx):
+    """30 December 2026: "put the 10 most spoken languages by Muslims". A page in
+    one of them (tools/build-lang-pages.py) speaks only that language, buttons
+    included, and its visit is recorded in that language."""
+    import json
+    rows = []
+    ctx.route("**supabase.co**", lambda r: (rows.extend(json.loads(r.request.post_data or "[]")), r.fulfill(status=201, body=""))[1])
+    pg = open_page(ctx, "tr/surah/112.html?lbq-test=1")
+    check(pg.evaluate("document.documentElement.lang") == "tr", "the Turkish page does not say it is Turkish")
+    check(visible_count(pg, ".lv") == 4 and visible_count(pg, ".lv-say") == 4, "al-Ikhlas: not four verses, each with its simple explanation")
+    check(pg.inner_text(".vp-listen-btn").strip() == "▶ Sureyi dinle", "the listen button: %r" % pg.inner_text(".vp-listen-btn"))
+    check(pg.evaluate("document.querySelectorAll('.vp-reciter-pick option').length") > 3, "no reciters to choose from")
+    check(pg.get_attribute("#themeToggle", "title") == "Gece modu", "the night button is not in Turkish")
+    pg.click("#themeToggle")
+    check(pg.evaluate("document.documentElement.getAttribute('data-theme')") == "dark", "the night button does nothing")
+    check(pg.get_attribute("#themeToggle", "title") == "Gündüz modu", "the day button is not in Turkish")
+    said = pg.evaluate("document.body.innerText")
+    for w in ("Listen", "Reciter", "undefined", "استمع"):
+        check(w not in said, "a word of another language on the Turkish page: " + w)
+    pg.click(".lp-langs summary")
+    check(pg.evaluate("document.querySelector('.lp-langs').open") and visible_count(pg, ".lp-langs a") == 12, "the list of languages does not open with its twelve")
+    check(pg.inner_text(".lp-langs a[aria-current]") == "Türkçe", "the list does not mark the page's own language")
+    pg.keyboard.press("Escape")
+    check(not pg.evaluate("document.querySelector('.lp-langs').open"), "Escape does not close the list")
+    pg.wait_for_timeout(2800)
+    check(any(r["event"] == "view" and r["lang"] == "tr" and r["page"].endswith("/tr/surah/112.html") for r in rows),
+          "the visit is not recorded as Turkish: %r" % rows[:2])
+    pg.click(".lp-langs summary")
+    pg.click(".lp-langs a[lang=ur]")
+    pg.wait_for_load_state("networkidle")
+    check(pg.url.split("?")[0].endswith("/ur/surah/112.html"), "the list does not lead to the same surah in Urdu: " + pg.url)
+    check(pg.evaluate("document.documentElement.dir") == "rtl", "Urdu is not right to left")
+    check(re.search("[\u0621-\u064a]", pg.evaluate("document.querySelector('.vp-reciter-pick option').textContent")), "the reciters are not in Arabic letters")
+    pg.evaluate("localStorage.setItem('iitw-lang','ar')")
+    pg.click(".lp-langs summary")
+    pg.click(".lp-langs a[lang=en]")
+    pg.wait_for_load_state("networkidle")
+    check(pg.url.split("?")[0].endswith("/surah/112.html") and "/ar/" not in pg.url, "English chosen, but the page opened is " + pg.url)
+    return pg
+
+
+@scenario
+def ten_languages_long_surah_home_and_missing_sound(ctx):
+    """A surah not explained yet in the language says so and leads to where it
+    is; "go to verse"; the translator's notes; the list of all surahs; and a
+    recitation that cannot play says so in the reader's words."""
+    pg = open_page(ctx, "fr/surah/2.html")
+    check(pg.evaluate("(document.querySelector('meta[name=robots]') || {}).content") == "noindex, follow", "a page that only repeats a published translation is offered to search engines")
+    check(visible_count(pg, ".lv") == 286 and visible_count(pg, ".lv-say") == 0, "al-Baqarah in French: wrong verses")
+    pg.fill(".lp-goto input", "255")
+    pg.click(".lp-goto button")
+    pg.wait_for_timeout(700)
+    top = pg.evaluate("document.getElementById('v255').getBoundingClientRect().top")
+    check(0 <= top < 260 and pg.url.endswith("#v255"), "go to verse 255 stopped at %s" % top)
+    pg.click("#v1 .lv-fn summary")
+    check(visible_count(pg, "#v1 .lv-fn p") >= 1, "the translator's note does not open")
+    pg.click(".vp-listen-btn")
+    pg.wait_for_selector(".vp-listen-msg:not([hidden])", timeout=15000)
+    check("internet" in pg.inner_text(".vp-listen-msg"), "no word in French that the sound needs a connection")
+    pg.goto(BASE + "bn/index.html", wait_until="networkidle")
+    n = pg.evaluate("[...document.querySelectorAll('.lp-list')].map(l => l.children.length)")
+    check(n == [23, 114], "the Bengali home does not list its surahs: %r" % n)
+    check(pg.evaluate("document.querySelectorAll('link[rel=alternate]').length") == 13, "the home does not name its twelve sisters")
+    pg.click(".lp-list a[href='bn/surah/1.html']")
+    pg.wait_for_load_state("networkidle")
+    check(visible_count(pg, ".lv-say") == 7, "al-Fatihah in Bengali: not seven explained verses")
+    return pg
+
+
+@scenario
+def ten_languages_offered_to_their_readers(ctx):
+    """One line under the header for a phone that speaks one of the ten, to
+    the same surah; closed once, closed for good. Nobody else sees it."""
+    pg = open_page(ctx, "surah/112.html")
+    check(visible_count(pg, ".lang-offer") == 0, "an English phone in America is offered another language")
+    for locale, words, where in (("tr-TR", "Türkçe", "/tr/surah/112.html"), ("en-PK", "اردو", "/ur/surah/112.html")):
+        c = ctx.browser.new_context(locale=locale, viewport={"width": 390, "height": 844}, service_workers="block")
+        try:
+            for host in BLOCK:
+                c.route("**" + host + "**", lambda r: r.abort())
+            q = open_page(c, "surah/112.html")
+            check(visible_count(q, ".lang-offer a") == 1 and words in q.inner_text(".lang-offer"), "%s: not offered its language" % locale)
+            check(q.evaluate("document.documentElement.scrollWidth - innerWidth") <= 0, "the offer makes the page wider than the phone")
+            href = q.evaluate("document.querySelector('.lang-offer a').href")
+            check(href.endswith(where), "%s: the offer leads to %s" % (locale, href))
+            q.goto(BASE + "quran.html", wait_until="networkidle")
+            check(q.evaluate("document.querySelector('.lang-offer a').href").endswith(where[:4]), "a page with no sister does not lead to the language's home")
+            q.click(".lang-offer button")
+            q.goto(BASE + "hadith.html", wait_until="networkidle")
+            check(visible_count(q, ".lang-offer") == 0, "closed, and back again on the next page")
+            check(not q._errors, "page errors: " + "; ".join(q._errors[:2]))
+        finally:
+            c.close()
+    return pg
+
+
 def main():
     want = [a for a in sys.argv[1:] if not a.startswith("--")]
     part = next((a[7:].split("/") for a in sys.argv[1:] if a.startswith("--part=")), ["1", "1"])

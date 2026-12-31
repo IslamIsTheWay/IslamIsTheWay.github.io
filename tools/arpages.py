@@ -100,6 +100,29 @@ def twins():
     return pages
 
 
+# The ten other languages (tools/build-lang-pages.py), by how many Muslims speak and read them.
+LANGS = ("ur", "id", "bn", "hi", "fa", "tr", "ha", "fr", "ps", "sw")
+_explained = {}
+
+
+def explained(lang):
+    """The surahs whose simple explanation stands in this language: only their pages are for search engines."""
+    if lang not in _explained:
+        p = os.path.join(HERE, "lang", "explain", lang + ".txt")
+        t = io.open(p, encoding="utf-8").read() if os.path.exists(p) else ""
+        _explained[lang] = set(int(n) for n in re.findall(r"^# (\d+)[ \r]*$", t, re.M))
+    return _explained[lang]
+
+
+def lang_twins(path):
+    """[(language, address)]: the same page in the other languages. A surah's page where it is explained,
+    and the site's home <-> each language's own first page. Both sides must name each other."""
+    m = re.match(r"surah/(\d+)\.html$", path)
+    if m:
+        return [(l, "%s%s/%s" % (SITE, l, path)) for l in LANGS if int(m.group(1)) in explained(l)]
+    return [(l, SITE + l + "/") for l in LANGS if explained(l)] if path == "index.html" else []
+
+
 def en_url(path):
     return SITE if path == "index.html" else SITE + path
 
@@ -136,8 +159,9 @@ CRUMB_RE = re.compile(r'<meta name="iitw:crumb-ar" content="([^"]+)"')
 def twin_block(path, arabic=False):
     lines = ["<!-- twins: tools/arpages.py -->",
              '<link rel="alternate" hreflang="en" href="%s" />' % en_url(path),
-             '<link rel="alternate" hreflang="ar" href="%s" />' % ar_url(path),
-             '<link rel="alternate" hreflang="x-default" href="%s" />' % en_url(path)]
+             '<link rel="alternate" hreflang="ar" href="%s" />' % ar_url(path)]
+    lines += ['<link rel="alternate" hreflang="%s" href="%s" />' % x for x in lang_twins(path)]
+    lines.append('<link rel="alternate" hreflang="x-default" href="%s" />' % en_url(path))
     if not arabic:
         lines.append(REDIRECT)
     lines.append("<!-- /twins -->")
@@ -379,10 +403,11 @@ def sitemap_ar(pages):
 
 def robots_text():
     r = read("robots.txt")
-    line = "Sitemap: %ssitemap-ar.xml" % SITE
-    if line in r:
-        return r
-    return r.rstrip("\n") + NL + line + NL
+    for name in ("sitemap-ar.xml", "sitemap-lang.xml"):       # the second: tools/build-lang-pages.py
+        line = "Sitemap: " + SITE + name
+        if line not in r:
+            r = r.rstrip("\n") + NL + line + NL
+    return r
 
 
 def js_list(rel, name):

@@ -1102,3 +1102,47 @@
     }, 0);
   });
 })();
+
+/* ---------- The Quran in the reader's own language ----------
+   Ten more languages have the Quran, its published translation and the
+   simple explanation: /tr/, /ur/ … (tools/build-lang-pages.py). A reader
+   whose phone speaks one of them gets one line under the header, in that
+   language, to the same surah if it is there and to the language's own page
+   if it is not. Closed once, it stays closed. The words are put here by
+   that builder ("offer" in tools/lang/<lang>.txt). */
+(function () {
+  var OFFERS = /* >>> offers: tools/build-lang-pages.py */{ur: "یہ اردو میں پڑھیں", id: "Baca ini dalam bahasa Indonesia", bn: "এটি বাংলায় পড়ুন", hi: "इसे हिंदी में पढ़ें", fa: "این را به فارسی بخوان", tr: "Bunu Türkçe oku", ha: "Karanta wannan da Hausa", fr: "Lire ceci en français", ps: "دا په پښتو ولوله", sw: "Soma hii kwa Kiswahili"}/* <<< offers */;
+  /* an English phone in a country whose Muslims read one of them */
+  var PLACE = { PK: "ur", BD: "bn", ID: "id", TR: "tr", TZ: "sw", IR: "fa", AF: "ps" };
+  function mine() {
+    var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+    var first = String(list[0] || ""), code = first.slice(0, 2).toLowerCase();
+    if (OFFERS[code]) return code;
+    if (code !== "en") return "";
+    for (var i = 1; i < list.length; i++) if (OFFERS[String(list[i]).slice(0, 2).toLowerCase()]) return String(list[i]).slice(0, 2).toLowerCase();
+    return PLACE[(/-([A-Z]{2})$/.exec(first) || [])[1]] || "";
+  }
+  document.addEventListener("DOMContentLoaded", function () {
+    try {
+      if (window.IITW_LP || /\/(staff|login|meeting)\.html$/.test(location.pathname)) return;
+      if (localStorage.getItem("iitw-offer") === "no" || localStorage.getItem("iitw-lang") === "ar") return;
+      var code = mine(), header = document.querySelector("header.site-header");
+      if (!code || !header) return;
+      var twin = document.querySelector('link[rel="alternate"][hreflang="' + code + '"]');
+      var bar = document.createElement("div"), a = document.createElement("a"), x = document.createElement("button");
+      bar.className = "lang-offer";
+      bar.lang = code;
+      bar.dir = code === "ur" || code === "fa" || code === "ps" ? "rtl" : "ltr";
+      /* the page's own origin: a preview's reader stays in the preview */
+      a.href = twin ? new URL(twin.href).pathname : new URL(code + "/", document.baseURI).pathname;
+      a.textContent = "🌐 " + OFFERS[code];
+      x.type = "button";
+      x.textContent = "✕";
+      x.setAttribute("aria-label", "✕");
+      x.onclick = function () { try { localStorage.setItem("iitw-offer", "no"); } catch (e) {} bar.remove(); };
+      bar.appendChild(a);
+      bar.appendChild(x);
+      header.parentNode.insertBefore(bar, header.nextSibling);
+    } catch (e) {}
+  });
+})();

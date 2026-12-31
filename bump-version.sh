@@ -41,6 +41,11 @@ printf '/* Written by bump-version.sh: the version of the site, for the verse an
 # print the same parts.
 run tools/build-explain.py
 
+# The Quran in ten more languages (/tr/, /ur/ …), sitemap-lang.xml and
+# js/count.js. Before the verse pages, because it writes a line of js/nav.js,
+# which they name by its content.
+run tools/build-lang-pages.py
+
 # A page for every verse and every surah, in both languages (verse/, surah/,
 # ar/verse/, ar/surah/). After the stamp above: verse pages name main.js,
 # style.css… by their content, so whatever this script writes comes first.

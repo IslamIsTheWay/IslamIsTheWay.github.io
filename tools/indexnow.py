@@ -36,9 +36,10 @@ if len(sys.argv) > 1 and only is None:
     urls = sys.argv[1:]
 else:
     # Both sitemaps: the English pages, and their Arabic twins under ar/
-    # (sitemap-ar.xml, written by tools/arpages.py since 28 December 2026).
+    # (sitemap-ar.xml, written by tools/arpages.py since 28 December 2026), and
+    # the pages in the ten other languages (tools/build-lang-pages.py).
     urls = []
-    for name in ("sitemap.xml", "sitemap-ar.xml"):
+    for name in ("sitemap.xml", "sitemap-ar.xml", "sitemap-lang.xml"):
         sm = urllib.request.urlopen("https://%s/%s" % (HOST, name), timeout=60).read().decode("utf-8")
         urls += re.findall(r"<loc>([^<]+)</loc>", sm)
 if only is not None:

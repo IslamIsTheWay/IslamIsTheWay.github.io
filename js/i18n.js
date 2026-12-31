@@ -405,6 +405,7 @@ const AR = {
     "سؤال عن دورة، أو تصويب لما قرأت، أو فكرة لتحسين الموقع — يسعدنا تواصلك معنا.",
   "Browse the courses": "تصفّح الدورات",
   "Send feedback": "أرسل ملاحظاتك",
+  "Other languages": "لغات أخرى",
 
   // ---- Feedback (injected on every page) ----
   "Tell Us What You Think": "قل لنا رأيك",

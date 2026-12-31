@@ -40,13 +40,16 @@
     var t = get(THEME_KEY);
     return (t === "dark" || t === "light") ? t : (systemDark() ? "dark" : "light");
   }
+  /* a page in one of the ten other languages brings its own words */
+  var LP = window.IITW_LP || null;
+
   function applyTheme(t) {
     document.documentElement.setAttribute("data-theme", t);
     var b = document.getElementById("themeToggle");
     if (b) {
       b.textContent = t === "dark" ? "☀️" : "🌙";
-      b.setAttribute("title", t === "dark" ? "Daylight" : "Night reading");
-      b.setAttribute("aria-label", t === "dark" ? "Switch to the light theme" : "Switch to the dark theme");
+      b.setAttribute("title", LP ? (t === "dark" ? LP.day : LP.night) : t === "dark" ? "Daylight" : "Night reading");
+      b.setAttribute("aria-label", LP ? (t === "dark" ? LP.day : LP.night) : t === "dark" ? "Switch to the light theme" : "Switch to the dark theme");
       b.setAttribute("aria-pressed", t === "dark" ? "true" : "false");
       // its title and label just changed: put them back in the reader's language
       if (window.applyI18n) window.applyI18n();
@@ -103,13 +106,13 @@
     var wrap = document.createElement("span");
     wrap.className = "reading-tools";
     wrap.setAttribute("role", "group");
-    wrap.setAttribute("aria-label", "Reading comfort");
+    if (!LP) wrap.setAttribute("aria-label", "Reading comfort");
 
-    wrap.appendChild(button("textSmaller", "A−", "Smaller text — تصغير النصّ",
+    wrap.appendChild(button("textSmaller", "A−", LP ? LP.smaller : "Smaller text — تصغير النصّ",
       function () { stepSize(-1); }, "reading-btn reading-size"));
-    wrap.appendChild(button("textBigger", "A+", "Larger text — تكبير النصّ",
+    wrap.appendChild(button("textBigger", "A+", LP ? LP.larger : "Larger text — تكبير النصّ",
       function () { stepSize(1); }, "reading-btn reading-size"));
-    wrap.appendChild(button("themeToggle", "🌙", "Night reading — الوضع الليلي",
+    wrap.appendChild(button("themeToggle", "🌙", LP ? LP.night : "Night reading — الوضع الليلي",
       window.iitwToggleTheme, "reading-btn reading-theme"));
 
     var burger = bar.querySelector(".nav-toggle");

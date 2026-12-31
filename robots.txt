@@ -5,3 +5,4 @@ Disallow: /meeting.html
 
 Sitemap: https://livebythequran.com/sitemap.xml
 Sitemap: https://livebythequran.com/sitemap-ar.xml
+Sitemap: https://livebythequran.com/sitemap-lang.xml

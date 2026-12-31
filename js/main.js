@@ -7,8 +7,11 @@
    opening a video link, or coming back to the dashboard later, meant signing in
    again and losing everything that had been typed. It is kept in localStorage
    now, with a deliberate expiry so a shared computer is not left open forever. */
+/* >>> js/count.js — the parts between these marks are copied into js/count.js
+   by tools/build-lang-pages.py, for the pages in the ten other languages */
 const IITW_STAFF_KEY = "iitw-staff-session";
 const IITW_STAFF_HOURS = 12;
+/* <<< js/count.js */
 
 function iitwStaffLogin(user) {
   try {
@@ -527,6 +530,7 @@ function iitwRecitationRefAr(r) {
    requests from this site, {"value": N}, and 404 "Key not found" for a
    counter never hit. It has no namespaces, so every key carries the prefix.
    The old numbers stay on abacus; see PART 44 of the handoff. */
+/* >>> js/count.js — the parts between these marks are copied into js/count.js */
 const IITW_COUNTER = {
   host: "countapi.mileshilliard.com",
   since: "2026-11-20",
@@ -534,6 +538,7 @@ const IITW_COUNTER = {
   hit(key) { return "https://countapi.mileshilliard.com/api/v1/hit/" + this.prefix + encodeURIComponent(key); },
   get(key) { return "https://countapi.mileshilliard.com/api/v1/get/" + this.prefix + encodeURIComponent(key); }
 };
+/* <<< js/count.js */
 
 /* ---------- Anonymous visit analytics ----------
    Counts visits, and how many visits opened each page, using the counting
@@ -563,6 +568,7 @@ const IITW_COUNTER = {
    they are joined as they are. A name that is also part of an ordinary
    browser's name (Sogou's browser, Telegram's or LinkedIn's in-app browser)
    is left out: those are people. */
+/* >>> js/count.js — the parts between these marks are copied into js/count.js */
 const IITW_NOT_A_PERSON = new RegExp([
   "googlebot", "google-inspectiontool", "googleother", "google-extended", "adsbot", "mediapartners",
   "apis-google", "feedfetcher", "storebot-google", "bingbot", "bingpreview", "msnbot", "adidxbot",
@@ -627,6 +633,7 @@ function iitwCountOnce(key, seen) {
     fetch(IITW_COUNTER.hit(key)).catch(() => {});
   } catch (e) {}
 }
+/* <<< js/count.js */
 
 /* ---------- The full record — the owner's Supabase (15 December 2026) ----------
    The counter above keeps one number per page. The owner asked for more:
@@ -669,12 +676,14 @@ function iitwCountOnce(key, seen) {
    last row goes out with sendBeacon, the one way a closing page is sure
    to be heard on an iPhone.
    All of it sits in try/catch: if Supabase is down, no page notices. */
+/* >>> js/count.js — the parts between these marks are copied into js/count.js */
 const IITW_CLOUD = {
   url: "https://uvuvbrxqrljnqazlaqxp.supabase.co/rest/v1/rpc/lbq_add" +
        "?apikey=sb_publishable_d5k_5EPDr9IM810XwzuRvA_fRidJjfC",
   /* the same address for another of our functions (supabase/messages.sql) */
   rpc(fn) { return this.url.replace("/rpc/lbq_add?", "/rpc/" + fn + "?"); }
 };
+/* <<< js/count.js */
 
 /* Call one of our Supabase functions and read its answer. The argument
    goes as plain text, like the rows above, so the browser sends it without
@@ -714,6 +723,7 @@ function iitwStaffMessagesKey() {
     return k && k.key ? k : null;
   } catch (e) { return null; }
 }
+/* >>> js/count.js — the parts between these marks are copied into js/count.js */
 (function () {
   let test = false;
   try {
@@ -779,6 +789,7 @@ function iitwStaffMessagesKey() {
     /* The page's language: i18n.js sets the class at DOMContentLoaded, after
        this runs, so the first row reads the saved choice it is set from. */
     const langNow = () => {
+      if (window.IITW_LP) return document.documentElement.lang;      // a page in one of the ten other languages
       if (document.documentElement.classList.contains("lang-ar")) return "ar";
       try { return localStorage.getItem("iitw-lang") === "ar" ? "ar" : "en"; } catch (e) { return "en"; }
     };
@@ -1002,6 +1013,8 @@ function iitwStaffMessagesKey() {
     /* ...and the pages that hold one thing (a prophet, a hadith, a question:
        tools/build-topic-pages.py), with the list of them, as "topics" */
     if (/\/(answers|prophets|companions|stories|hadith|golden|judgement|angels|sunnah|adhkar)\//.test(window.location.pathname)) page = "topics";
+    /* ...and the pages in the ten other languages (tools/build-lang-pages.py) as "lang" */
+    if (window.IITW_LP) page = "lang";
     iitwCountOnce("total", "iitw-session");
     iitwCountOnce("page-" + page, "iitw-pv-" + page);
   } catch (e) {}
@@ -1012,6 +1025,7 @@ function iitwStaffMessagesKey() {
     window.IITW_COUNT_LATER = [];
   } catch (e) {}
 })();
+/* <<< js/count.js */
 
 /* ---------- Text-to-speech for Hadith (Arabic + English) ----------
    Fixes two bugs: (1) the 🔊 button emoji was being read aloud as

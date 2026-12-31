@@ -862,6 +862,12 @@ def stale_files(files, folders):
 
 def fill(form, rel, title, desc, ld, body, arabic=False, root=False):
     m = dict(MOULD, rel=ROOT_REL) if root else MOULD
+    # the mould was made before the page had a name: its sisters in the ten
+    # other languages (a surah explained there) are named here
+    sisters = arpages.lang_twins(rel)
+    if sisters:
+        last = '<link rel="alternate" hreflang="x-default"'
+        form = form.replace(last, "".join('<link rel="alternate" hreflang="%s" href="%s" />\n  ' % x for x in sisters) + last, 1)
     return (form.replace(m["title_ar" if arabic else "title"], html.escape(title, quote=True))
                 .replace(m["desc_ar" if arabic else "desc"], html.escape(desc, quote=True))
                 .replace(m["rel"], rel).replace(m["ld"], ld).replace(m["body"], body))
