@@ -507,6 +507,206 @@ ex 25-26 | Bir video "Dünya gelecek yıl sona erecek, işte tarihi" diyor. ✗ 
 29 | De ki: O Rahmân'dır. O'na inandık ve her işimizde O'na güveniriz. Yakında hangimizin yolunu açıkça kaybettiğini bileceksiniz.
 30 | De ki: Diyelim ki bir sabah uyandınız ve bütün suyunuz, ulaşamayacağınız kadar yerin derinine çekilmiş. Size akan suyu Allah'tan başka kim getirebilir?
 ex 30 | Binanızda su bütün gün kesiktir ve evde her şey durur. ✗ Su gelince şirketten şikâyet eder ve unutursun. ✓ İlk bardağı içip Allah'a şükredersin ve bugünden sonra musluğu açık bırakmazsın.
+# 78
+1 | Mekke halkı birbirine neyi soruyor? (Ölülerin yeniden yaşayacağına inanmıyorlardı.)
+2 | O büyük haberi soruyorlar: herkesin yeniden diriltileceğini söyleyen Kur'an'ı.
+3 | Bu, üzerinde anlaşamadıkları haberdir: Kimi ondan şüphe eder, kimi ona yalan der.
+4 | Hayır, sandıkları gibi değil. Gerçeği öğrenecekler.
+5 | Bir kez daha: Cezayı gördüklerinde onu kesinlikle öğrenecekler.
+ex 1-5 | Bir cenazede biri "Gidip de dönen var mı ki bize anlatsın?" diyor. ✗ Herkes güler ve konuyu değiştirir. ✓ Dersin ki: Bize Allah haber verdi, bizi ilk kez yaratan da O'dur. Bugün de hesaba çekilecek biri gibi yaşarsın.
+6 | (Şimdi Allah onlara yarattıklarını hatırlatıyor.) Yeryüzünü, üzerinde rahatça yaşayasınız diye bir döşek gibi düz yapmadık mı?
+7 | Dağları, yeryüzünü sağlam tutan kazıklar gibi yapmadık mı?
+8 | Sizi çiftler hâlinde, erkek ve dişi olarak yarattık.
+9 | Uykunuzu bedenleriniz için bir dinlenme yaptık.
+10 | Geceyi, giysilerin sizi örttüğü gibi karanlığıyla sizi örten bir örtü yaptık.
+11 | Gündüzü, çalışıp geçiminizi kazanasınız diye yaptık.
+12 | Üzerinize yedi sağlam gök kurduk.
+13 | Güneşi, yanan ve ışık veren bir lamba yaptık.
+14 | Yağmur bulutlarından bol su indiririz.
+15 | Bu suyla yerden insanlar için tahıl, hayvanlar için bitki çıkarırız.
+16 | Ve ağaçları sık bahçeler çıkarırız. (Bütün bunları yapanın, sizi yeniden diriltmeye elbette gücü yeter.)
+ex 6-16 | Dinlenmiş uyanıyor, pencereyi açıyorsun; ışık, su ve ekmek var. ✗ "Sıradan bir gün daha" diye düşünürsün. ✓ Kendi yapmadığın şeyleri sayarsın: uyku, güneş, yağmur, tahıl. O zaman "Bizi yeniden diriltecek" sözü artık tuhaf gelmez.
+17 | Allah'ın insanlar arasında hüküm vereceği günün belirlenmiş bir vakti vardır.
+18 | O gün Sûr'a (büyük bir boruya) üflenir ve kabirlerinizden topluluklar hâlinde çıkarsınız.
+19 | Gök açılır ve melekler insin diye birçok kapı gibi olur.
+20 | Dağlar yerlerinden kaldırılır; sonunda bir serap gibi olurlar: gördüğünü sandığın ama orada olmayan bir şey gibi.
+21 | Cehennem bekliyor, içine girecekleri gözlüyor.
+22 | Orası, kötülükte haddi aşanların varacağı yerdir.
+23 | Orada çağlar boyu, hiç bitmeyen bir zaman kalacaklar.
+24 | Orada serin bir şey tatmayacaklar, susuzluklarını gideren bir içecek de bulamayacaklar.
+25 | Onlara yalnızca kaynar su ve pis irin var.
+26 | Bu, yaptıklarına uygun, adil bir karşılıktır.
+27 | Hesaba çekileceklerini hiç beklemiyorlardı.
+28 | Ayetlerimize de yalan dediler.
+29 | Ama Biz her şeyi saydık ve bir kitaba yazdık.
+30 | Öyleyse tadın onu. Cezanız hiç azalmayacak, yalnızca artacak.
+ex 21-30 | Kasadan her hafta biraz para alıyorsun. ✗ "Kimse saymıyor" dersin. ✓ Okursun ki her şey sayılmış ve yazılmıştır. Parayı geri koyar ve bu işi bırakırsın.
+31 | Allah'tan korkanlar ise kazanacak: Güvende olacak ve umduklarına kavuşacaklar.
+32 | Bahçeleri ve üzümleri olacak.
+33 | Aynı yaşta genç eşleri olacak.
+34 | Ağzına kadar dolu kadehleri olacak.
+35 | Orada ne boş söz duyacaklar ne de yalan.
+36 | Bu, Rabbinden bir karşılıktır; fazlasıyla yeten bir armağandır.
+37 | O, göklerin, yerin ve ikisi arasındaki her şeyin Rabbidir; Rahmân'dır. O gün hiç kimse izni olmadan O'nunla konuşamaz.
+38 | O gün Cebrail ve melekler sıra sıra dururlar. Rahmân'ın izin verdiği kimseden başkası konuşmaz; o da yalnızca doğru olanı söyler.
+39 | O gün gerçekten gelecek. Öyleyse isteyen, iyilik yaparak şimdiden Rabbine dönen bir yol tutsun.
+40 | Sizi yakın bir cezaya karşı uyardık. O gün her insan kendi ellerinin yaptığına bakacak; inanmayan da "Keşke toprak olsaydım!" diyecek.
+ex 39-40 | "Bir gün" yapacağın işlerin listesi var: bir borcu ödemek, babanı aramak. ✗ Listeyi sonraya bırakırsın. ✓ Uyumadan önce birini yaparsın. Ayet buna, yol hâlâ açıkken Rabbine dönmek diyor.
+# 79
+1 | Allah, gerçeği reddedenlerin canlarını şiddetle ve acıyla çekip alan meleklere yemin ediyor.
+2 | Müminlerin canlarını yumuşakça ve kolayca alan meleklere yemin ediyor.
+3 | Sanki yüzüyormuş gibi gökten inen ve göğe çıkan meleklere yemin ediyor.
+4 | Allah'ın buyruğunu yerine getirmek için yarışan meleklere yemin ediyor.
+5 | Allah'ın kendilerine verdiği işleri yürüten meleklere de yemin ediyor. (Allah bütün bunlara, yeniden diriltileceğinizi bildirmek için yemin ediyor.)
+6 | Bu, Sûr'a ilk üflenişin bütün yeryüzünü sarsacağı ve herkesin öleceği gün olacak.
+7 | Onu ikinci bir üfleyiş izler ve herkes yeniden dirilir.
+8 | O gün bazı kalpler korkudan hızla çarpacak.
+9 | O kalplerin sahipleri utançla yere bakacak.
+10 | Bu insanlar dünyada şöyle diyorlar: "Gerçekten eski hâlimizle hayata döndürülecek miyiz?"
+11 | "Çürümüş kemikler olduktan sonra bile mi?" diye soruyorlar.
+12 | Alay ederek de şöyle diyorlar: "Öyle bir şey olursa, o zaman kaybettik demektir!"
+13 | Bu Allah'a kolaydır: Yalnızca tek bir haykırış olacak.
+14 | Ve bir anda yeryüzünün üstünde diri olacaklar.
+ex 10-14 | Bir arkadaşın "Kemikler nasıl yeniden canlanır? Gerçekçi ol" diyor. ✗ İnancından utanır ve susarsın. ✓ Sakince cevap verirsin: Hangisi daha zor: bir şeyi ilk kez yapmak mı, onu yeniden yapmak mı?
+15 | Musa'nın hikâyesini duydun mu?
+16 | Rabbi Musa'ya kutsal Tuva vadisinde seslendi.
+17 | Ona dedi ki: "Firavun'a git! O, kötülükte haddi aştı."
+18 | "Firavun'a söyle: Günahlarından arınmak ister misin?" dedi.
+19 | "Ona de ki: Sana Rabbinin yolunu göstereyim, O'ndan korkasın" dedi.
+ex 17-19 | Yanlış yapan ve herkese bağıran bir akrabanla konuşman gerekiyor. ✗ Söze "İçimizde en kötüsü sensin" diye başlarsın. ✓ Bir soruyla başlarsın; Musa'ya Firavun'a karşı bile böyle yapması söylenmişti: Birlikte bir çıkış yolu bulmamızı ister misin?
+20 | Musa ona büyük mucizeyi gösterdi: Asası bir yılana dönüştü.
+21 | Ama Firavun ona yalan dedi ve karşı geldi.
+22 | Sonra sırtını döndü ve Musa'ya karşı var gücüyle çalıştı.
+23 | Halkını topladı ve onlara seslendi.
+24 | "Ben sizin en yüce rabbinizim!" dedi.
+25 | Bunun üzerine Allah onu hem bu hayatta hem ahirette cezalandırdı. (Denizde boğuldu.)
+26 | Bu hikâyede Allah'tan korkan herkes için bir ders vardır.
+27 | Hangisini yaratmak daha zor: sizi mi, yoksa Allah'ın kurduğu göğü mü?
+28 | Onun tavanını yükseltti ve onu kusursuz yaptı.
+29 | Gecesini karanlık yaptı, gündüzünün ışığını ortaya çıkardı.
+30 | Bundan sonra yeryüzünü yaydı.
+31 | Ondan suyunu ve yeşil bitkilerini çıkardı.
+32 | Dağları onun içine sağlamca yerleştirdi.
+33 | Bütün bunlar siz ve hayvanlarınız yararlanasınız diyedir.
+34 | Ama sonra en büyük felaket gelecek: Kıyamet günü.
+35 | O gün her insan yaptığı her şeyi hatırlayacak.
+36 | Cehennem de gören herkese gösterilecek.
+37 | O zaman iki türlü insan olacak. Birinciler kötülükte haddi aşanlardır.
+38 | Bunlar bu hayatı seçip ahireti bıraktılar.
+39 | Onların evi cehennemdir.
+40 | İkinciler, Rablerinin önünde duracakları günden korkanlardır. Canlarının çektiği haram şeylerden kendilerini alıkoydular.
+41 | Onların evi cennettir.
+ex 37-41 | Vakit geç, yalnızsın ve telefonun elinde. ✗ "Yalnızca bu seferlik, elimde değil" dersin. ✓ Telefonu başka bir odaya koyarsın. Kendini bir kez alıkoymak: Bu ayet cenneti tam da bunun için vaat ediyor.
+42 | Sana kıyameti soruyorlar, ey Muhammed ﷺ: "Ne zaman gelecek?"
+43 | Bunun cevabı sende değil.
+44 | Onun ne zaman olacağını yalnızca Rabbin bilir.
+45 | Senin işin yalnızca ondan korkanları uyarmaktır.
+46 | Onu gördükleri gün, bu dünyada yalnızca bir akşam ya da bir sabah kadar yaşadıklarını sanacaklar.
+ex 42-46 | Dünyanın tam olarak hangi yıl sona ereceğini anlatan videolar izliyorsun. ✗ Tarihi dert edersin. ✓ Neyi hazırladığını sorarsın. Peygamber'e ﷺ bile bu zamanı bilmediği söylendi.
+# 80
+1 | Peygamber ﷺ yüzünü ekşitti ve başka tarafa döndü.
+2 | Bunu yaptı, çünkü o meşgulken görme engelli bir adam yanına gelmişti.
+story 1-10 | Peygamber ﷺ puta tapanların ileri gelenlerinden biriyle konuşuyor, onun Müslüman olmasını umuyordu. Gözleri görmeyen İbn Ümmü Mektûm (r.a.) geldi ve "Ey Allah'ın Elçisi, bana öğret" dedi. Peygamber ﷺ ondan yüz çevirip öbür adama döndü. Bunun üzerine bu ayetler onu düzeltmek için indi.
+3 | Nereden bileceksin, ey Muhammed ﷺ? Belki bu görmeyen adam günahlarından arınacak.
+4 | Ya da belki bir şey öğrenecek ve bu ona fayda verecek.
+5 | Ama başka bir adam var; sana ihtiyacı olmadığını sanıyor.
+6 | Bütün ilgini o adama veriyorsun.
+7 | Oysa o, günahlarından arınmak istemezse bu senin suçun değil.
+8 | Görmeyen adam ise sana koşarak geldi (çünkü öğrenmek istiyordu).
+9 | O, Allah'tan da korkuyor.
+10 | Sen ise onu bırakıp başkasıyla meşgul oluyorsun.
+ex 1-10 | Dükkânında zengin bir müşteri var; o sırada yoksul bir kadın bir şey sormak için içeri giriyor. ✗ Ona bakmazsın bile. ✓ Yüzünü ona döner, bir dakikanı ayırırsın. Allah, kendi Peygamberi'ni ﷺ, bunu göremeyen bir adama karşı bir kez yüzünü ekşittiği için bile düzeltti.
+11 | Hayır, bunu bir daha yapma. Bu Kur'an bir öğüttür.
+12 | İsteyen ondan öğrenir; zengin de olsa, yoksul da olsa.
+13 | Kur'an değerli sayfalarda yazılıdır.
+14 | Bu sayfalar yüce ve tertemizdir.
+15 | Onlar yazan meleklerin ellerindedir.
+16 | Bu melekler değerli ve iyidir.
+17 | Gerçeği reddeden kişi yok olsun! Ne kadar da nankör!
+18 | Hatırlasın: Allah onu hangi şeyden yarattı?
+19 | Allah onu küçük bir damladan yarattı ve ona adım adım biçim verdi.
+20 | Sonra ona yolu kolaylaştırdı: Onu annesinin karnından çıkardı, ona iyiyi ve kötüyü gösterdi.
+21 | Sonra onu öldürür ve kabre koydurur.
+22 | Sonra dilediği zaman onu yeniden diriltir.
+23 | Hayır, o Allah'ın kendisine buyurduğunu yapmadı.
+ex 17-23 | İyi bir iş ve güzel bir araba sahibi oldun. ✗ "Hepsini kendim yaptım" dersin. ✓ Bir damla olarak başladığını, bir kabirde biteceğini ve ikisini de senin yapmadığını hatırlarsın. "Allah'ım, sana şükürler olsun" dersin.
+24 | İnsan yediği yemeği düşünsün: O nereden geldi?
+25 | Biz bol bol yağmur yağdırdık.
+26 | Sonra bitkiler çıksın diye toprağı yardık.
+27 | Orada tahıl yetiştirdik.
+28 | Orada üzüm ve sebze yetiştirdik.
+29 | Orada zeytin ve hurma ağaçları yetiştirdik.
+30 | Orada büyük ağaçlarla dolu bahçeler yetiştirdik.
+31 | Orada meyve ve ot da yetiştirdik.
+32 | Bunların hepsi siz ve hayvanlarınız yararlanasınız diyedir.
+ex 24-32 | Önünde bir tabak pilav var. ✗ "Yine aynı yemek" diye yakınırsın. ✓ Ona bir an bakarsın: yağmur, toprak, tohum, aylarca güneş. "Bismillah" dersin ve kalanını çöpe atmazsın.
+33 | Ama sonra kulakları sağır eden ses gelecek (Kıyamet günü üflenen Sûr).
+34 | O gün insan kardeşinden kaçacak.
+35 | Annesinden ve babasından kaçacak.
+36 | Eşinden ve çocuklarından da kaçacak.
+37 | O gün herkesin kendi derdi ona yetecek.
+38 | O gün bazı yüzler parlak olacak.
+39 | Onlar gülecek ve güzel haberle sevinecek.
+40 | O gün başka yüzler ise tozla kaplı olacak.
+41 | Bu yüzleri karanlık kaplayacak.
+42 | İşte onlar gerçeği reddeden ve büyük kötülük yapan insanlardır.
+ex 33-42 | Bir arkadaşın mahkemede onun için yalan söylemeni istiyor: "Biz kardeşiz." ✗ Onu sevdiğin için bunu yaparsın. ✓ Ona hayır dersin. O gün o senden kaçacak, yalan ise sende kalacak.
+# 81
+1 | Kıyamet günü geldiğinde güneş dürülecek ve ışığını kaybedecek.
+2 | Yıldızlar düşecek ve sönecek.
+3 | Dağlar yerlerinden oynatılacak.
+4 | Gebe develer kendi hâline bırakılacak. (Onlar insanların sahip olduğu en değerli şeydi. Ama o gün kimse onları düşünmeyecek.)
+5 | Vahşi hayvanlar bir araya toplanacak.
+6 | Denizler tutuşturulacak.
+7 | Her insan kendi benzerleriyle bir araya konacak.
+8 | Diri diri gömülen kız bebeğe sorulacak.
+9 | Ona hangi günah yüzünden öldürüldüğü sorulacak. (Hiçbir günahı yoktu. İslam'dan önce bazı babalar kız bebeklerini diri diri gömerdi.)
+10 | İnsanların yaptıklarının yazıldığı sayfalar açılacak.
+11 | Gök yerinden kaldırılacak.
+12 | Cehennem ateşi iyice alevlendirilecek.
+13 | Cennet de oraya gireceklere yaklaştırılacak.
+14 | O gün her insan yanında ne getirdiğini bilecek.
+ex 8-9 | Bir aile doğacak bebeğin kız olduğunu öğreniyor. ✗ Yüzleri düşer ve biri "Bir dahakine inşallah erkek olur" der. ✓ Erkek olsaydı ne kadar sevineceklerse o kadar sevinirler. Allah haksızlığa uğrayan her kızın hesabını soracak.
+ex 10-14 | Uyumadan önce telefonundaki fotoğraflara bakıyorsun. ✗ Yalnızca resimlere bakarsın. ✓ Günün kendisi için sorarsın: Bugün hangi sayfayı doldurdum? Ona bir şey eklemek için hâlâ vaktin var.
+15 | Allah, gündüz gizlenen yıldızlara yemin ediyor.
+16 | Bu yıldızlar hareket eder, sonra yerlerine girer.
+17 | Karanlığıyla geldiği zaman geceye yemin ediyor.
+18 | Ağarmaya başladığı zaman sabaha da yemin ediyor.
+19 | Allah'ın yemin ederek söylediği şudur: Bu Kur'an'ı değerli bir elçi, melek Cebrail getirmiştir.
+20 | Cebrail güçlüdür ve Allah katında yüksek bir yeri vardır.
+21 | Melekler ona itaat eder ve o, taşıdığı mesaj konusunda güvenilirdir.
+22 | Çok iyi tanıdığınız Muhammed ﷺ de deli değildir.
+23 | Muhammed ﷺ, Cebrail'i açık gökyüzünde, asıl hâliyle gerçekten gördü.
+24 | Peygamber ﷺ kendisine gönderilenlerden hiçbir şeyi saklamaz.
+25 | Bu Kur'an bir şeytanın sözü değildir.
+26 | Öyleyse bu Kur'an'ı bırakıp nereye gidiyorsunuz?
+27 | Kur'an herkes için yalnızca bir öğüttür.
+28 | O, içinizden doğru yolda yürümek isteyenler içindir.
+29 | Ama her şeyin Rabbi olan Allah da istemedikçe siz bunu isteyemezsiniz.
+ex 26-29 | Kendini kaybolmuş hissediyor, bir saat boyunca öğüt videolarına bakıyorsun. ✗ Bir kişinin görüşünden öbürününkine gidersin. ✓ "Nereye gidiyorsunuz?" sorusunu duyar, beş dakikalığına Kur'an'ı açar ve Allah'tan sana doğru olanı istetmesini dilersin.
+# 82
+1 | Kıyamet günü geldiğinde gök yarılacak.
+2 | Yıldızlar düşüp dağılacak.
+3 | Denizler taşıp birbirine karışacak.
+4 | Kabirlerin altı üstüne getirilecek ve ölüler dışarı çıkacak.
+5 | O gün her insan ne yaptığını ve neyi yapmadan bıraktığını bilecek.
+6 | Ey insan! Seni cömert Rabbine karşı bu kadar umursamaz yapan nedir?
+7 | O seni yarattı; seni eksiksiz ve dengeli yaptı.
+8 | Seni dilediği biçimde bir araya getirdi.
+ex 6-8 | Hastaydın ve iyileştin. ✗ Bırakacağına söz verdiğin günaha hemen geri dönersin. ✓ Kendine ayetin sorusunu sorarsın: O bana bu kadar cömert davrandı; peki beni bu kadar umursamaz yapan ne?
+9 | Hayır! Gerçek şu ki siz hesap gününe inanmıyorsunuz.
+10 | Ama sizi gözleyen melekler var.
+11 | Bu melekler değerlidir ve her şeyi yazarlar.
+12 | Yaptığınız her şeyi bilirler.
+ex 10-12 | Kırıcı bir yorum yazıyor ve "Bir saat sonra silerim" diyorsun. ✗ Silince her yerden yok olacağını sanırsın. ✓ Yazan melekleri hatırlarsın. Bunun üzerine senin hakkında yazacakları güzel bir şey ararsın.
+13 | İyi insanlar mutluluk içinde olacak.
+14 | Büyük kötülük yapanlar ise ateşte olacak.
+15 | Kıyamet günü bu ateşe girecekler.
+16 | Ondan hiçbir zaman uzaklaşamayacaklar.
+17 | Kıyamet gününün ne kadar büyük olduğunu sana ne anlatabilir?
+18 | Bir kez daha: Onu sana ne anlatabilir?
+19 | O, kimsenin kimse için hiçbir şey yapamayacağı bir gündür. O gün her şey yalnızca Allah'ın elindedir.
+ex 13-19 | İşlerini her zaman tanıdıkların sayesinde hallediyorsun. ✗ Orada da birinin seni kurtaracağını sanırsın. ✓ Tek başına duracak biri gibi hazırlanırsın: namazın, borçların, dilin.
 # 87
 1 | De ki: En yüce olan Rabbin her türlü kusurdan uzaktır.
 2 | Her şeyi O yarattı ve eksiksiz yaptı.

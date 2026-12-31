@@ -507,6 +507,206 @@ ex 25-26 | Video inasema: dunia itakwisha mwakani, na tarehe ni hii. ✗ Unaitum
 29 | Sema: Yeye ndiye Mwingi wa Rehema. Tumemwamini, na kwake tunategemea katika kila jambo. Karibuni mtajua ni nani kati yetu aliyepotea waziwazi.
 30 | Sema: tuseme mnaamka asubuhi na maji yenu yote yamezama chini sana ardhini, msipoweza kuyafikia. Ni nani, asiyekuwa Mwenyezi Mungu, awezaye kuwaletea maji yanayotiririka?
 ex 30 | Maji yamekatika katika jengo lenu kwa siku nzima, na kila kitu nyumbani kimesimama. ✗ Yanaporudi, unailalamikia kampuni kisha unasahau. ✓ Unakunywa glasi ya kwanza na kumshukuru Mwenyezi Mungu, na kuanzia leo huachi bomba wazi.
+# 78
+1 | Watu wa Makka wanaulizana kuhusu nini? (Hawakuamini kwamba wafu wataishi tena.)
+2 | Wanauliza kuhusu habari kubwa: Qur'ani, inayosema kwamba kila mtu atafufuliwa.
+3 | Ni habari wasiyokubaliana juu yake: wengine wanaitilia shaka, na wengine wanaiita uongo.
+4 | Hapana, si kama wanavyodhani. Wataujua ukweli.
+5 | Tena: hakika wataujua, watakapoiona adhabu.
+ex 1-5 | Kwenye mazishi mtu fulani anasema: "Ni nani aliyewahi kurudi akatuambia?" ✗ Kila mtu anacheka na kubadilisha mada. ✓ Unasema: Mwenyezi Mungu ametuambia, na Yeye ndiye aliyetuumba mara ya kwanza. Na leo unaishi kama mtu atakayeulizwa.
+6 | (Sasa Mwenyezi Mungu anawakumbusha alivyoviumba.) Je, hatukuifanya ardhi kuwa tambarare na rahisi kwenu kuishi juu yake, kama tandiko?
+7 | Je, hatukuifanya milima kuwa kama vigingi vinavyoishikilia ardhi iwe imara?
+8 | Tuliwaumba jozi jozi, mwanamume na mwanamke.
+9 | Tuliufanya usingizi wenu kuwa mapumziko ya miili yenu.
+10 | Tuliufanya usiku uwafunike kwa giza lake, kama nguo zinavyowafunika.
+11 | Tuliufanya mchana ili mfanye kazi na kutafuta riziki yenu.
+12 | Tulijenga juu yenu mbingu saba zenye nguvu.
+13 | Tulilifanya jua kuwa taa inayowaka na kutoa mwanga.
+14 | Tunateremsha maji mengi kutoka kwenye mawingu ya mvua.
+15 | Kwa maji haya tunatoa ardhini nafaka kwa ajili ya watu na mimea kwa ajili ya wanyama.
+16 | Na tunatoa bustani zenye miti iliyosongamana. (Aliyefanya haya yote hakika anaweza kuwafufua.)
+ex 6-16 | Unaamka ukiwa umepumzika, unafungua dirisha, na kuna mwanga, maji na mkate. ✗ Unafikiri: siku nyingine ya kawaida tu. ✓ Unahesabu ambavyo hukuvitengeneza mwenyewe: usingizi, jua, mvua, nafaka. Hapo maneno "Atatufufua" hayasikiki tena kuwa ya ajabu.
+17 | Siku ambayo Mwenyezi Mungu atahukumu kati ya watu ina wakati maalumu.
+18 | Siku hiyo baragumu litapulizwa, nanyi mtatoka makaburini mwenu makundi kwa makundi.
+19 | Mbingu itafunguka na kuwa kama milango mingi, ili malaika washuke.
+20 | Milima itaondolewa mahali pake mpaka iwe kama mazigazi: kitu unachodhani unakiona, kumbe hakipo.
+21 | Jahannamu inasubiri, inawavizia watu wake.
+22 | Ndipo mahali wanapoishia waliovuka mipaka katika uovu.
+23 | Watakaa humo dahari na dahari, bila mwisho.
+24 | Humo hawataonja kitu chochote cha baridi, wala kinywaji cha kuondoa kiu yao.
+25 | Watapata maji yanayochemka na usaha mchafu tu.
+26 | Haya ni malipo ya haki yanayolingana na walichokifanya.
+27 | Hawakutarajia kamwe kwamba watafanyiwa hesabu.
+28 | Na waliziita aya zetu uongo.
+29 | Lakini tulikihesabu kila kitu na kukiandika katika kitabu.
+30 | Basi ionjeni. Adhabu yenu haitapungua kamwe; itazidi tu.
+ex 21-30 | Unachukua pesa kutoka kwenye kisanduku cha pesa cha duka, kidogo kila wiki. ✗ Unasema: hakuna anayehesabu. ✓ Unasoma: kila kitu kimehesabiwa na kuandikwa. Unazirudisha pesa na kuacha.
+31 | Lakini waliomcha Mwenyezi Mungu watafaulu: watakuwa salama na watapata walichokitumaini.
+32 | Watapata bustani na zabibu.
+33 | Watapata wake vijana wenye umri mmoja.
+34 | Na watapata vikombe vilivyojaa hadi juu.
+35 | Humo hawatasikia maneno ya upuuzi wala uongo.
+36 | Ni malipo kutoka kwa Mola wako, zawadi ambayo ni zaidi ya kutosha.
+37 | Yeye ni Mola wa mbingu na ardhi na vyote vilivyo kati yake, Mwingi wa Rehema. Siku hiyo hakuna atakayeweza kusema naye bila idhini yake.
+38 | Siku hiyo Jibrili na malaika watasimama safu safu. Hakuna atakayesema isipokuwa yule ambaye Mwingi wa Rehema atampa idhini, naye atasema lililo sahihi tu.
+39 | Siku hiyo itakuja kweli. Basi anayetaka, ashike sasa njia ya kurudi kwa Mola wake, kwa kutenda mema.
+40 | Tumewaonya juu ya adhabu iliyo karibu. Siku hiyo kila mtu ataangalia kile ambacho mikono yake mwenyewe ilikifanya, na yule ambaye hakuamini atasema: "Laiti ningekuwa udongo!"
+ex 39-40 | Una orodha ya mambo utakayoyafanya "siku moja": kulipa deni, kumpigia simu baba yako. ✗ Unaiacha orodha hiyo kwa baadaye. ✓ Unafanya moja kati ya hayo kabla ya kulala. Aya hii inaita hilo kushika njia ya kurudi wakati bado iko wazi.
+# 79
+1 | Mwenyezi Mungu anaapa kwa malaika wanaozing'oa roho za walioikataa haki, kwa nguvu na kwa maumivu.
+2 | Anaapa kwa malaika wanaozichukua roho za waumini kwa upole na kwa urahisi.
+3 | Anaapa kwa malaika wanaoshuka kutoka mbinguni na kupanda, kana kwamba wanaogelea.
+4 | Anaapa kwa malaika wanaoshindana mbio kutekeleza anachoamuru Mwenyezi Mungu.
+5 | Na anaapa kwa malaika wanaoshughulikia mambo ambayo Mwenyezi Mungu amewakabidhi. (Kwa haya yote Mwenyezi Mungu anaapa kwamba mtafufuliwa.)
+6 | Itakuwa siku ambayo mpulizo wa kwanza wa baragumu utaitikisa ardhi yote, na kila mtu atakufa.
+7 | Mpulizo wa pili utaufuata, na kila mtu atafufuka.
+8 | Siku hiyo kuna mioyo itakayodunda kwa nguvu kwa hofu.
+9 | Macho yao yatatazama chini kwa aibu.
+10 | Katika maisha haya watu hao husema: "Je, kweli tutarudishwa kwenye uhai kama tulivyokuwa?"
+11 | Huuliza: "Hata baada ya kuwa mifupa iliyooza?"
+12 | Na husema kwa dhihaka: "Hilo likitokea, basi tumepata hasara!"
+13 | Ni rahisi kwa Mwenyezi Mungu: utakuwa ukelele mmoja tu.
+14 | Na papo hapo watakuwa hai juu ya uso wa ardhi.
+ex 10-14 | Rafiki anasema: "Mifupa itaishije tena? Sema jambo la busara." ✗ Unaona aibu kwa imani yako na unanyamaza. ✓ Unajibu kwa utulivu: lipi ni gumu zaidi, kutengeneza kitu mara ya kwanza au kukirudisha?
+15 | Je, umesikia kisa cha Musa?
+16 | Mola wake alimwita Musa katika bonde takatifu la Tuwa.
+17 | Akamwambia: "Nenda kwa Firauni! Amevuka mipaka katika uovu."
+18 | Akamwambia: "Mwambie Firauni: Je, ungependa kujitakasa na dhambi zako?"
+19 | Akamwambia: "Sema: Nitakuonyesha njia ya kwenda kwa Mola wako, ili umche."
+ex 17-19 | Unalazimika kuzungumza na ndugu anayefanya makosa na kumfokea kila mtu. ✗ Unaanza kwa kusema: wewe ndiye mbaya zaidi kati yetu. ✓ Unaanza kwa swali, kama Musa alivyoamrishwa kufanya hata kwa Firauni: ungependa tutafute suluhisho pamoja?
+20 | Musa alimwonyesha muujiza mkubwa: fimbo yake iligeuka kuwa nyoka.
+21 | Lakini Firauni aliuita uongo na akaasi.
+22 | Kisha akampa mgongo na kufanya kila juhudi dhidi ya Musa.
+23 | Akawakusanya watu wake na kuwaita kwa sauti.
+24 | Akasema: "Mimi ndiye mola wenu aliye juu kabisa!"
+25 | Basi Mwenyezi Mungu akamwadhibu, katika maisha haya na katika Akhera. (Alizama baharini.)
+26 | Katika kisa hiki kuna funzo kwa yeyote anayemcha Mwenyezi Mungu.
+27 | Ni kipi kigumu zaidi kukiumba: nyinyi, au mbingu ambayo Mwenyezi Mungu aliijenga?
+28 | Aliinua paa lake juu na akaifanya kamilifu.
+29 | Aliufanya usiku wake kuwa wa giza na akautoa mwanga wa mchana wake.
+30 | Baada ya hapo aliitandaza ardhi.
+31 | Alitoa ndani yake maji yake na mimea yake ya kijani.
+32 | Aliisimika milima ndani yake ikawa imara.
+33 | Haya yote ni kwa manufaa yenu na ya wanyama wenu.
+34 | Lakini kisha litakuja janga kubwa kuliko yote: Siku ya Kiyama.
+35 | Siku hiyo kila mtu atakumbuka yote aliyoyafanya.
+36 | Na Jahannamu itaonyeshwa kwa kila anayeona.
+37 | Hapo kutakuwa na aina mbili za watu. Wa kwanza walivuka mipaka katika uovu.
+38 | Watu hawa walichagua maisha haya na kuiacha Akhera.
+39 | Makao yao ni Jahannamu.
+40 | Wa pili waliiogopa siku watakayosimama mbele ya Mola wao. Na walijizuia na mambo ya haramu waliyoyatamani.
+41 | Makao yao ni Pepo.
+ex 37-41 | Usiku umeenda, uko peke yako, na simu iko mkononi mwako. ✗ Unasema: mara hii tu, siwezi kujizuia. ✓ Unaiweka simu katika chumba kingine. Kujizuia mara moja: aya hii inaahidi Pepo kwa jambo hilo hasa.
+42 | Wanakuuliza, ewe Muhammad ﷺ, kuhusu Kiyama: "Kitakuja lini?"
+43 | Huna jibu la hilo.
+44 | Mola wako peke yake ndiye anayejua kitakuwa lini.
+45 | Kazi yako ni kuwaonya wale wanaokiogopa tu.
+46 | Siku watakapokiona, wataona kana kwamba waliishi katika dunia hii jioni moja tu, au asubuhi moja.
+ex 42-46 | Unatazama video kuhusu mwaka hasa wa mwisho wa dunia. ✗ Unahangaika kuhusu tarehe. ✓ Unajiuliza umeandaa nini. Hata Mtume ﷺ aliambiwa kwamba hajui wakati wake.
+# 80
+1 | Mtume ﷺ alikunja uso na kugeuka.
+2 | Alifanya hivyo kwa sababu kipofu mmoja alimjia alipokuwa na shughuli.
+story 1-10 | Mtume ﷺ alikuwa akizungumza na kiongozi mmoja wa waabudu masanamu, akitumaini kwamba atakuwa Mwislamu. Ibn Umm Maktum (radhi za Mwenyezi Mungu ziwe juu yake), ambaye alikuwa kipofu, alikuja na kusema: "Ewe Mtume wa Mwenyezi Mungu, nifundishe." Mtume ﷺ akageuka kutoka kwake na kumwelekea yule mwingine. Ndipo aya hizi zikateremka ili kumsahihisha.
+3 | Unajuaje, ewe Muhammad ﷺ? Huenda kipofu huyu akajitakasa na dhambi.
+4 | Au huenda akajifunza jambo litakalomfaa.
+5 | Lakini kuna mtu mwingine anayedhani kwamba hakuhitaji.
+6 | Mtu huyo ndiye unayempa umakini wako wote.
+7 | Lakini si kosa lako ikiwa hataki kujitakasa na dhambi zake.
+8 | Kipofu alikujia kwa haraka (kwa sababu alitaka kujifunza).
+9 | Naye anamcha Mwenyezi Mungu.
+10 | Lakini wewe unamwacha na kushughulika na mtu mwingine.
+ex 1-10 | Mteja tajiri yuko dukani kwako, na mwanamke maskini anaingia kuuliza jambo. ✗ Humtazami hata kidogo. ✓ Unamgeuzia uso wako na kumpa dakika moja ya wakati wako. Mwenyezi Mungu alimsahihisha hata Mtume wake ﷺ kwa kukunja uso mara moja tu mbele ya mtu ambaye hata hakuweza kuuona.
+11 | Hapana, usifanye hivyo tena. Qur'ani hii ni ukumbusho.
+12 | Anayetaka anaweza kujifunza kutoka humo, awe tajiri au maskini.
+13 | Qur'ani imeandikwa katika kurasa zilizoheshimiwa.
+14 | Kurasa hizi ni za hadhi ya juu na ni safi.
+15 | Zimo mikononi mwa malaika wanaoandika.
+16 | Malaika hawa ni watukufu na wema.
+17 | Na aangamie anayeikataa haki! Hana shukrani hata kidogo!
+18 | Na akumbuke: Mwenyezi Mungu alimuumba kutokana na nini?
+19 | Mwenyezi Mungu alimuumba kutokana na tone dogo la majimaji, na akamtengeneza hatua kwa hatua.
+20 | Kisha akamrahisishia njia: alimtoa tumboni mwa mama yake, na akamwonyesha wema na uovu.
+21 | Kisha humfisha na kumpa kaburi.
+22 | Kisha, atakapotaka, atamfufua.
+23 | Hapana, hajafanya aliyoamrishwa na Mwenyezi Mungu.
+ex 17-23 | Umepata kazi nzuri na gari zuri. ✗ Unasema: nimefanya yote mwenyewe. ✓ Unakumbuka kwamba ulianza kama tone na utaishia kaburini, na kwamba yote mawili si kazi yako. Unasema: nakushukuru, ewe Mwenyezi Mungu.
+24 | Mwanadamu na afikirie chakula anachokula: kimetoka wapi?
+25 | Tulimimina mvua nyingi.
+26 | Kisha tukaipasua ardhi kwa ajili ya mimea.
+27 | Tukaotesha ndani yake nafaka.
+28 | Tukaotesha ndani yake zabibu na mboga.
+29 | Tukaotesha ndani yake mizeituni na mitende.
+30 | Tukaotesha ndani yake bustani zilizojaa miti mikubwa.
+31 | Na tukaotesha ndani yake matunda na nyasi.
+32 | Haya yote ni kwa manufaa yenu na ya wanyama wenu.
+ex 24-32 | Sahani ya wali iko mbele yako. ✗ Unalalamika kwamba ni chakula kilekile tena. ✓ Unaitazama kwa muda mfupi: mvua, udongo, mbegu, miezi ya jua. Unasema bismillah, na hutupi kilichobaki.
+33 | Lakini kisha itakuja sauti ya kutia uziwi (sauti ya baragumu Siku ya Kiyama).
+34 | Siku hiyo mtu atamkimbia ndugu yake.
+35 | Atamkimbia mama yake na baba yake.
+36 | Na atamkimbia mke wake na watoto wake.
+37 | Siku hiyo kila mmoja atakuwa na mahangaiko yake yanayomtosha.
+38 | Siku hiyo nyuso fulani zitang'aa.
+39 | Zitacheka na kufurahia habari njema.
+40 | Nyuso nyingine siku hiyo zitafunikwa na vumbi.
+41 | Na giza litazifunika nyuso hizo.
+42 | Hao ndio watu walioikataa haki na kufanya uovu mkubwa.
+ex 33-42 | Rafiki anakuomba useme uongo kwa ajili yake mahakamani: "Sisi ni ndugu." ✗ Unafanya hivyo kwa upendo. ✓ Unamwambia hapana. Siku hiyo atakukimbia, na uongo utabaki nawe.
+# 81
+1 | Siku ya Kiyama itakapokuja, jua litakunjwa na kupoteza mwanga wake.
+2 | Nyota zitaanguka na kuzimika.
+3 | Milima itaondolewa mahali pake.
+4 | Ngamia wenye mimba wataachwa bila mtu wa kuwatunza. (Walikuwa mali ya thamani kuliko zote walizomiliki watu. Lakini siku hiyo hakuna atakayewafikiria.)
+5 | Wanyama wa porini watakusanywa pamoja.
+6 | Bahari zitawashwa moto.
+7 | Kila mtu atawekwa pamoja na wanaofanana naye.
+8 | Mtoto wa kike aliyezikwa akiwa hai ataulizwa swali.
+9 | Ataulizwa aliuawa kwa dhambi gani. (Hakuwa na dhambi yoyote. Kabla ya Uislamu baadhi ya akina baba waliwazika mabinti zao wachanga wakiwa hai.)
+10 | Kurasa za matendo ya watu zitafunguliwa.
+11 | Mbingu itaondolewa mahali pake.
+12 | Moto wa Jahannamu utawashwa kwa nguvu.
+13 | Na Pepo italetwa karibu na watu wake.
+14 | Siku hiyo kila mtu atajua alichokuja nacho.
+ex 8-9 | Familia inasikia kwamba mtoto mchanga ni msichana. ✗ Nyuso zao zinabadilika, na mtu anasema: mara nyingine mvulana, Inshallah. ✓ Wanafurahi kama ambavyo wangefurahi kwa mvulana. Mwenyezi Mungu atauliza kuhusu kila msichana aliyedhulumiwa.
+ex 10-14 | Kabla ya kulala unapitia picha kwenye simu yako. ✗ Unatazama picha tu. ✓ Unajiuliza kuhusu siku yenyewe: nimejaza ukurasa gani leo? Bado una muda wa kuongeza kitu.
+15 | Mwenyezi Mungu anaapa kwa nyota zinazojificha mchana.
+16 | Nyota hizi husafiri, kisha huingia mahali pake.
+17 | Anaapa kwa usiku unapokuja na giza lake.
+18 | Na anaapa kwa asubuhi inapoanza kung'aa.
+19 | Kwa viapo hivi Mwenyezi Mungu anasema: Qur'ani hii ililetwa na mjumbe mtukufu, malaika Jibrili.
+20 | Jibrili ana nguvu, na ana hadhi ya juu mbele ya Mwenyezi Mungu.
+21 | Malaika humtii, naye ni mwaminifu kwa ujumbe.
+22 | Na Muhammad ﷺ, mnayemjua vizuri, si mwendawazimu.
+23 | Muhammad ﷺ alimwona Jibrili kweli katika anga safi, kwa umbo lake halisi.
+24 | Mtume ﷺ hafichi chochote katika yale aliyoteremshiwa.
+25 | Qur'ani hii si maneno ya shetani.
+26 | Basi mnakwenda wapi, mnapoiacha Qur'ani hii?
+27 | Qur'ani ni ukumbusho tu kwa watu wote.
+28 | Ni kwa yeyote kati yenu anayetaka kwenda njia iliyonyooka.
+29 | Lakini hamwezi kulitaka hilo isipokuwa Mwenyezi Mungu naye akitaka, Mola wa kila kitu.
+ex 26-29 | Unahisi umepotea, na unatazama video za ushauri kwa saa moja. ✗ Unatoka kwenye maoni ya mtu mmoja na kwenda kwenye ya mwingine. ✓ Unasikia swali "Mnakwenda wapi?", unafungua Qur'ani kwa dakika tano, na unamwomba Mwenyezi Mungu akufanye utake lililo sahihi.
+# 82
+1 | Siku ya Kiyama itakapokuja, mbingu itapasuka.
+2 | Nyota zitaanguka na kutawanyika.
+3 | Bahari zitafurika na kuchanganyika.
+4 | Na makaburi yatapinduliwa, na wafu watatoka.
+5 | Siku hiyo kila mtu atajua alichokifanya na alichokiacha bila kukifanya.
+6 | Ewe mwanadamu! Ni nini kilichokufanya usimjali Mola wako mkarimu?
+7 | Alikuumba, na akakufanya mkamilifu na mwenye ulinganifu.
+8 | Alikuunda kwa umbo alilotaka.
+ex 6-8 | Uliugua kisha ukapona. ✗ Unarudi mara moja kwenye dhambi uliyoahidi kuiacha. ✓ Unajiuliza swali la aya: Alikuwa mkarimu sana kwangu, basi ni nini kilichonifanya nisijali?
+9 | Hapana! Ukweli ni kwamba hamwiamini Siku ya Kiyama.
+10 | Lakini kuna malaika wanaowaangalia.
+11 | Malaika hawa ni watukufu, nao huandika kila kitu.
+12 | Wanajua kila mnachokifanya.
+ex 10-12 | Unaandika maoni ya kuumiza na kusema: nitayafuta baada ya saa moja. ✗ Unadhani kuyafuta kunayaondoa kila mahali. ✓ Unawakumbuka malaika wanaoandika. Basi unatafuta kitu kizuri ili wakiandike kukuhusu.
+13 | Watu wema watakuwa katika furaha.
+14 | Na watu wanaofanya uovu mkubwa watakuwa katika Moto.
+15 | Wataingia katika moto huu Siku ya Kiyama.
+16 | Na hawataondoka humo kamwe.
+17 | Ni nini kitakachokufanya uelewe ukubwa wa Siku ya Kiyama?
+18 | Tena: ni nini kitakachokufanya uelewe?
+19 | Ni siku ambayo hakuna atakayeweza kumfanyia mwingine chochote. Siku hiyo kila kitu kimo mikononi mwa Mwenyezi Mungu peke yake.
+ex 13-19 | Kila mara unatatua mambo kwa kumjua mtu fulani. ✗ Unadhani huko pia kuna mtu atakayekupitisha. ✓ Unajiandaa kama mtu atakayesimama peke yake: swala yako, madeni yako, ulimi wako.
 # 87
 1 | Sema kwamba Mola wako, Aliye Juu kabisa, yuko mbali na kila kasoro.
 2 | Yeye aliumba kila kitu na akakikamilisha.
