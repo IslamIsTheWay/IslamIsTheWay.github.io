@@ -10,7 +10,7 @@ angels/angels-in-the-quran.html 3c679583 2026-12-30
 angels/angels-on-the-night-journey.html 71075214 2026-12-30
 angels/israfil.html 4c443bd4 2026-12-30
 angels/jibril.html be77ae3e 2026-12-30
-angels/malik.html 01bbad2d 2026-12-30
+angels/malik.html 3907f1dd 2026-12-31
 angels/mikail.html e8ccd25f 2026-12-30
 angels/the-angel-of-death.html 1383ddc7 2026-12-31
 angels/the-angel-of-the-mountains.html e3877093 2026-12-30
@@ -99,9 +99,9 @@ companions/umm-salamah.html 9c5101fc 2026-12-30
 companions/umm-sulaym.html 9dc076d2 2026-12-30
 companions/usama.html 6b0ed82f 2026-12-30
 companions/uthman.html 7320626c 2026-12-30
-companions/zaid.html 3ed2734d 2026-12-30
+companions/zaid.html a0937600 2026-12-31
 companions/zayd-thabit.html a4bb646b 2026-12-30
-companions/zaynab-jahsh.html ec878c10 2026-12-30
+companions/zaynab-jahsh.html f47948d3 2026-12-31
 companions/zaynab-khuzaymah.html ed4d65aa 2026-12-30
 companions/zubayr.html ecc8f274 2026-12-30
 courses.html d34db2d6 2026-12-30
@@ -206,7 +206,7 @@ hadith/whoever-shows-no-mercy.html df319c4e 2026-12-30
 hadith/your-mother-then-your-father.html e399ec69 2026-12-30
 index.html cb4efa49 2026-12-30
 judgement.html 0ff4e6d7 2026-12-30
-judgement/even-your-mother.html fc28173c 2026-12-30
+judgement/even-your-mother.html b430349a 2026-12-31
 judgement/gates-of-paradise-and-hell.html fd6216ad 2026-12-30
 judgement/giving-people-back-their-rights.html 638231c5 2026-12-30
 judgement/how-long-is-the-day-of-judgement.html 870b70cc 2026-12-30
@@ -356,7 +356,7 @@ prophets/isa.html d15fa5b7 2026-12-30
 prophets/ishaq.html 61fd67be 2026-12-30
 prophets/ismail.html 1fa4b8cc 2026-12-30
 prophets/lut.html ca1cc6c0 2026-12-31
-prophets/muhammad.html cc192e4a 2026-12-30
+prophets/muhammad.html 704b8994 2026-12-31
 prophets/musa.html b750bc79 2026-12-30
 prophets/nuh.html 2447995e 2026-12-31
 prophets/salih.html ff761684 2026-12-30
@@ -370,7 +370,7 @@ prophets/yunus.html b1936881 2026-12-30
 prophets/yusha.html 377d972b 2026-12-30
 prophets/yusuf.html feaa1b6e 2026-12-30
 prophets/zakariya.html fa5343e6 2026-12-30
-quran.html 4145da77 2026-12-31
+quran.html 39ea32cc 2026-12-31
 search.html df9d9d44 2026-12-30
 stories.html 8cf33088 2026-12-30
 stories/abu-dharr-slave.html 278e357d 2026-12-30
