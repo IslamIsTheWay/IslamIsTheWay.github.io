@@ -1,0 +1,54 @@
+# al-Mursalat (77). Based on al-Muyassar.
+1 | Allah swears by the winds that are sent out one after the other. | يحلف الله بالرياح التي يرسلها واحدة بعد الأخرى.
+story 1 | Umm al-Fadl heard Ibn Abbas, her son, reading this surah. She said: "My dear son, by Allah, with your reading you have reminded me of something. This surah is the last thing that I heard from the Messenger of Allah ﷺ. He read it in the Maghrib prayer." | سمعت أمّ الفضل ابنها ابن عبّاس يقرأ هذه السورة. فقالت: يا بُنيّ، والله لقد ذكّرتني بقراءتك هذه السورة. إنّها لآخر ما سمعت من رسول الله ﷺ، يقرأ بها في المغرب. | Sahih al-Bukhari 763 | صحيح البخاري ٧٦٣
+2 | He swears by the winds that blow like a storm. | ويحلف بالرياح التي تهبّ عاصفة.
+3 | He swears by the angels who spread out the clouds. | ويحلف بالملائكة التي تنشر السحاب.
+4 | He swears by the angels who bring down what separates the truth from lies. | ويحلف بالملائكة التي تنزل بما يفرّق بين الحقّ والباطل.
+5 | And He swears by the angels who bring the reminder of Allah to the prophets. | ويحلف بالملائكة التي توصل كلام الله إلى الأنبياء.
+6 | It comes down as a warning, and so that nobody can say: "I did not know." | وهو ينزل ليحذّر الناس، وحتى لا يقول أحد: لم أكن أعرف.
+7 | This is what Allah swears about: what you were promised will certainly happen. | والذي يحلف الله عليه هو أنّ ما وُعدتم به سيحدث حتمًا.
+8 | It will happen when the light of the stars goes out. | وسيحدث حين ينطفئ نور النجوم.
+9 | It will happen when the sky splits open. | وسيحدث حين تنشقّ السماء.
+10 | It will happen when the mountains are blown away like dust. | وسيحدث حين تطير الجبال كالغبار.
+11 | And it will happen when the messengers are gathered at the time that was set for them. | وسيحدث حين يُجمع الرسل في الموعد الذي حُدّد لهم.
+12 | To which day has all this been put off? | إلى أيّ يوم أُجّل كلّ هذا؟
+13 | It has been put off to the Day of Decision, when Allah will judge between all people. | لقد أُجّل إلى يوم الفصل، حين يحكم الله بين كلّ الناس.
+14 | What will make you know what the Day of Decision is like? | وما الذي يجعلك تعرف كيف يكون يوم الفصل؟
+15 | How terrible that day will be for those who said that this day is a lie! | ويل في ذلك اليوم لمن قالوا إنّ هذا اليوم كذب!
+ex 12-15 | The hearing in court has been put off for the second time. ✗ You throw the papers away: "They have forgotten me." ✓ You use the extra weeks and give back what you took, before anybody asks for it. A day that is put off is still a day that comes. | جلسة المحكمة أُجّلت للمرّة الثانية. ✗ ترمي الأوراق وتقول: لقد نسوني. ✓ تستغلّ هذه الأسابيع وتردّ ما أخذته، قبل أن يطلبه منك أحد. فاليوم المؤجّل يوم سيأتي أيضًا.
+16 | Did We not destroy the peoples of long ago (such as the people of Nuh, Ad and Thamud)? | ألم نهلك أقوامًا عاشوا من زمن بعيد (مثل قوم نوح وعاد وثمود)؟
+17 | Then We let later peoples follow them. | ثمّ جعلنا أقوامًا بعدهم يلحقون بهم.
+18 | This is what We do with those who do evil. | هذا ما نفعله بالمجرمين.
+19 | How terrible that day will be for those who knew how these peoples ended, and still called the truth a lie! | ويل في ذلك اليوم لمن عرفوا نهاية هذه الأقوام، ومع ذلك كذّبوا بالحقّ!
+20 | Did We not create you from weak water (a drop of sperm)? | ألم نخلقكم من ماء ضعيف (وهو النطفة)؟
+21 | We put it in a safe place (your mother's womb). | ووضعناه في مكان آمن (وهو رحم الأمّ).
+22 | It stayed there until a time that was set. | وبقي هناك إلى وقت محدّد.
+23 | We decided all of this. How perfectly We decide! | نحن قدّرنا كلّ هذا. وما أحسن تقديرنا!
+24 | How terrible that day will be for those who were once such a drop, and still called the truth a lie! | ويل في ذلك اليوم لمن كانوا قطرة كهذه، ومع ذلك كذّبوا بالحقّ!
+25 | Did We not make the earth a place that holds you all? | ألم نجعل الأرض مكانًا يجمعكم كلّكم؟
+26 | It holds the living on it, and the dead in it. | فهي تحمل الأحياء فوقها، وتضمّ الأموات في داخلها.
+27 | We put firm, high mountains on it, and We gave you sweet water to drink. | ووضعنا فوقها جبالًا ثابتة عالية، وسقيناكم ماء عذبًا.
+28 | How terrible that day will be for those who drank this water, and still called the truth a lie! | ويل في ذلك اليوم لمن شربوا هذا الماء، ومع ذلك كذّبوا بالحقّ!
+29 | Those who refused the truth will be told: "Go now to the Fire that you called a lie!" | ويقال لمن رفضوا الحقّ: اذهبوا الآن إلى النار التي كنتم تكذّبون بها!
+30 | They will be told: "Go to a shadow (of smoke) that rises in three pillars!" | ويقال لهم: اذهبوا إلى ظلّ (من الدخان) له ثلاثة فروع!
+31 | This shadow gives no shade, and it does not protect from the flames. | هذا الظلّ لا يبرّد أحدًا، ولا يحمي من اللهب.
+32 | The fire throws out sparks as big as castles. | والنار ترمي بشرر كبير كالقصور.
+33 | They look like a herd of dark yellow camels. | كأنّه قطيع من الجمال الصفراء الداكنة.
+34 | How terrible that day will be for those who said that this fire is a lie! | ويل في ذلك اليوم لمن قالوا إنّ هذه النار كذب!
+35 | That is a day on which they will not speak. | ذلك يوم لن يتكلّموا فيه.
+36 | They will not be allowed to make excuses either. | ولن يُسمح لهم أيضًا بأن يقدّموا أعذارًا.
+37 | How terrible that day will be for those who called the truth a lie, and now have no excuse left! | ويل في ذلك اليوم لمن كذّبوا بالحقّ، ولم يبق لهم أيّ عذر!
+38 | They will be told: "This is the Day of Decision. We have brought you together with the peoples of long ago." | ويقال لهم: هذا هو يوم الفصل. وقد جمعناكم مع الأقوام التي سبقتكم.
+39 | They will be told: "If you know a trick that saves you, then try it on Me!" | ويقال لهم: إن كنتم تعرفون حيلة تنقذكم فجرّبوها معي!
+40 | How terrible that day will be for those who called the truth a lie, and now know no way out! | ويل في ذلك اليوم لمن كذّبوا بالحقّ، ولم يجدوا أيّ مخرج!
+41 | Those who fear Allah will be in the shade and by springs of water. | أمّا من يخافون الله فسيكونون في الظلّ وعند عيون الماء.
+42 | They will have every fruit that they like. | ولهم كلّ فاكهة يحبّونها.
+43 | They will be told: "Eat and drink, and enjoy it! This is for what you used to do." | ويقال لهم: كلوا واشربوا بهناء! فهذا مقابل ما كنتم تعملونه.
+44 | This is how We reward people who do good. | هكذا نكافئ من يعملون الخير.
+45 | How terrible that day will be for those who said that this garden is a lie! | ويل في ذلك اليوم لمن قالوا إنّ هذه الجنّة كذب!
+46 | You who do evil: eat and have fun for a little while! | يا أيّها المجرمون: كلوا الآن وافرحوا وقتًا قصيرًا!
+47 | How terrible that day will be for those who only wanted to have fun, and called the truth a lie! | ويل في ذلك اليوم لمن أرادوا المتعة فقط، وكذّبوا بالحقّ!
+48 | When they are told: "Bow down in prayer!", they do not do it. | وحين يُطلب منهم أن يركعوا لله في الصلاة لا يفعلون.
+ex 48 | In the gym you bend your back forty times for a flat stomach. ✗ When the call to prayer comes from the mosque next door, you say: "My back hurts today." ✓ Between two exercises you pray four rak'ahs in the quiet corner behind the bicycles. Your back was made for that first. | في الصالة الرياضيّة تحني ظهرك أربعين مرّة من أجل بطن مشدود. ✗ وحين يؤذّن المسجد المجاور تقول: ظهري يؤلمني اليوم. ✓ بين تمرينين تصلّي أربع ركعات في الركن الهادئ خلف الدرّاجات. فظهرك خُلق لهذا أوّلًا.
+49 | How terrible that day will be for those who never bowed down to Allah, and called the truth a lie! | ويل في ذلك اليوم لمن لم يركعوا لله أبدًا، وكذّبوا بالحقّ!
+50 | If they do not believe in this Quran, what words will they ever believe in? | إن لم يؤمنوا بهذا القرآن، فأيّ كلام يمكن أن يؤمنوا به بعده؟

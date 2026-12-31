@@ -1,13 +1,13 @@
 # al-Qari'ah
-1 | The day that strikes hearts with fear! | اليوم الذي يضرب القلوب بالخوف!
-2 | What is the day that strikes? | ما هو هذا اليوم؟
+1 | The day that strikes hearts with fear is coming! | سيأتي اليوم الذي يضرب القلوب بالخوف!
+2 | What is this day that strikes hearts? | ما هو هذا اليوم الذي يضرب القلوب؟
 3 | What will make you know how terrible it is? (It is the Day of Judgement.) | وما الذي يجعلك تعرف كم هو مخيف؟ (إنّه يوم القيامة.)
 4 | On that day people will be like moths flying in every direction. | في ذلك اليوم يكون الناس مثل الفراش الذي يطير في كلّ اتّجاه.
 5 | And the mountains will be like coloured wool that has been pulled apart. | وتكون الجبال مثل الصوف الملوّن المنفوش.
-6 | Then the one whose good deeds weigh heavy, | فمن كانت حسناته ثقيلة في الميزان،
-7 | will have a life he is happy with. | فسيعيش عيشة يرضى بها.
-8 | But the one whose good deeds weigh little, | ومن كانت حسناته خفيفة في الميزان،
-9 | his home will be the deep pit. | فبيته الحفرة العميقة.
-10 | What will make you know what it is? | وما الذي يجعلك تعرف ما هي؟
+6 | Some people's good deeds will weigh heavy on the scales. | فبعض الناس تكون حسناتهم ثقيلة في الميزان.
+7 | They will have a life that makes them happy. | وهؤلاء سيعيشون عيشة يرضون بها.
+8 | But other people's good deeds will weigh little. | وبعضهم تكون حسناتهم خفيفة في الميزان.
+9 | Their home will be the deep pit. | وهؤلاء بيتهم الحفرة العميقة.
+10 | What will make you know what this pit is? | وما الذي يجعلك تعرف ما هي هذه الحفرة؟
 11 | It is a very hot fire. | هي نار شديدة الحرارة.
 ex 6-9 | You stand on the scales every morning and count each kilo. ✗ The other scale never comes to your mind. ✓ You ask in the evening: what did I put on it today? A smile, a prayer on time, a debt let go. | تقف على الميزان كلّ صباح وتعدّ كلّ كيلو. ✗ ولا يخطر الميزان الآخر على بالك أبدًا. ✓ تسأل في المساء: ماذا وضعت فيه اليوم؟ ابتسامة، وصلاة في وقتها، ودين تنازلت عنه.

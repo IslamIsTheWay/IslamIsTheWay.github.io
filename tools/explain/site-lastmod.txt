@@ -207,13 +207,13 @@ hadith/your-mother-then-your-father.html e399ec69 2026-12-30
 index.html cb4efa49 2026-12-30
 judgement.html 0ff4e6d7 2026-12-30
 judgement/even-your-mother.html b430349a 2026-12-31
-judgement/gates-of-paradise-and-hell.html 65fdd05a 2026-12-31
+judgement/gates-of-paradise-and-hell.html ca1023e7 2026-12-31
 judgement/giving-people-back-their-rights.html 638231c5 2026-12-30
 judgement/how-long-is-the-day-of-judgement.html 870b70cc 2026-12-30
 judgement/how-will-the-world-end.html fb12cbbe 2026-12-30
 judgement/questions-in-the-grave.html 726cbd21 2026-12-30
 judgement/seven-in-the-shade-of-allah.html f4c6a5a2 2026-12-30
-judgement/small-signs-of-the-hour.html ff126840 2026-12-31
+judgement/small-signs-of-the-hour.html d7817253 2026-12-31
 judgement/ten-major-signs-of-the-hour.html 09c1ef84 2026-12-30
 judgement/the-beast-of-the-earth.html 21b413c5 2026-12-30
 judgement/the-book-of-deeds.html ce43452b 2026-12-31
@@ -224,8 +224,8 @@ judgement/the-first-thing-you-are-asked-about.html 7c34eede 2026-12-30
 judgement/the-great-intercession.html 7b5b21ac 2026-12-30
 judgement/the-last-man-to-enter-paradise.html c010b08d 2026-12-30
 judgement/the-return-of-isa.html 85503e4c 2026-12-30
-judgement/the-scales.html e22865b5 2026-12-31
-judgement/the-smoke.html 91577d8a 2026-12-31
+judgement/the-scales.html b8ffb9cc 2026-12-31
+judgement/the-smoke.html daa26a74 2026-12-31
 judgement/the-standing-and-the-sweat.html 5af79f54 2026-12-30
 judgement/the-sun-rises-from-the-west.html 72333bb4 2026-12-30
 judgement/the-three-landslides.html d892f685 2026-12-30
@@ -348,7 +348,7 @@ prophets/danyal.html 9705c7ee 2026-12-30
 prophets/dawud.html 82383a7c 2026-12-30
 prophets/dhul-kifl.html 5111a12b 2026-12-31
 prophets/harun.html ce69e2b4 2026-12-30
-prophets/hud.html 446881c2 2026-12-31
+prophets/hud.html 51f1c8ec 2026-12-31
 prophets/ibrahim.html f1dab982 2026-12-31
 prophets/idris.html 4879df28 2026-12-30
 prophets/ilyas.html bc3900f3 2026-12-31
@@ -370,7 +370,7 @@ prophets/yunus.html ff8dbe5c 2026-12-31
 prophets/yusha.html 377d972b 2026-12-30
 prophets/yusuf.html feaa1b6e 2026-12-30
 prophets/zakariya.html fa5343e6 2026-12-30
-quran.html f2451fab 2026-12-31
+quran.html 453d66d7 2026-12-31
 search.html df9d9d44 2026-12-30
 stories.html 8cf33088 2026-12-30
 stories/abu-dharr-slave.html 278e357d 2026-12-30

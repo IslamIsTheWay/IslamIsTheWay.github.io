@@ -101,7 +101,7 @@ ex 88-89 | You are sitting with the notary, dividing three flats among your chil
 91 | Hell will be shown to those who went astray. | وتظهر جهنّم أمام من ضلّوا.
 92 | They will be asked: "Where are those whom you used to worship?" | ويُسألون: أين من كنتم تعبدونهم؟
 93 | They will be asked: "You worshipped them beside Allah. Can they help you now, or even help themselves?" | ويُسألون: كنتم تعبدونهم غير الله. فهل يساعدونكم الآن، أو يساعدون أنفسهم؟
-94 | Then they will be thrown into hell head first, the idols and those who followed them. | ثمّ يُرمون في جهنّم على رؤوسهم، الأصنام ومن اتّبعوها.
+94 | Then they will be thrown into Hell head first, the idols and those who followed them. | ثمّ يُرمون في جهنّم على رؤوسهم، الأصنام ومن اتّبعوها.
 95 | And all the helpers of Iblis (Satan) will be thrown in with them. | ويُرمى معهم كلّ جنود إبليس (الشيطان).
 96 | There they will quarrel with each other, and they will admit that they were wrong. | وهناك يتشاجر بعضهم مع بعض، ويعترفون بأنّهم أخطؤوا.
 97 | They will say: "By Allah, we had really lost the way!" | فيقولون: والله لقد كنّا ضالّين حقًّا!
@@ -225,7 +225,7 @@ ex 181-183 | You sell home-made jam on the internet. The label says half a kilo,
 212 | They are even kept from listening to it (when it is spoken in the sky). | بل هي ممنوعة حتى من سماعه (حين يُذكر في السماء).
 213 | So call to no other god beside Allah, or you will be one of those who are punished! | فلا تناد أيّ إله غير الله، وإلّا عوقبت مع من يُعاقبون!
 214 | And warn your closest relatives! | وحذّر أقرب أقاربك!
-story 214 | When this verse came down, the Prophet ﷺ called the families of Mecca together. To each he said: "I cannot save you from Allah." And at the end he said: "Fatimah, daughter of Muhammad, ask me for anything you want from my money. But I cannot save you from Allah." | لمّا نزلت هذه الآية جمع النبيّ ﷺ عائلات مكّة. وقال لكلّ منها: لا أغني عنكم من الله شيئًا. وقال في النهاية: يا فاطمة بنت محمّد، سليني ما شئت من مالي، لا أغني عنك من الله شيئًا. | Sahih al-Bukhari 2753 | صحيح البخاري ٢٧٥٣
+story 214 | When this verse came down, the Prophet ﷺ called the families of Makkah together. To each he said: "I cannot save you from Allah." And at the end he said: "Fatimah, daughter of Muhammad, ask me for anything you want from my money. But I cannot save you from Allah." | لمّا نزلت هذه الآية جمع النبيّ ﷺ عائلات مكّة. وقال لكلّ منها: لا أغني عنكم من الله شيئًا. وقال في النهاية: يا فاطمة بنت محمّد، سليني ما شئت من مالي، لا أغني عنك من الله شيئًا. | Sahih al-Bukhari 2753 | صحيح البخاري ٢٧٥٣
 ex 214 | You post reminders for four thousand followers. ✗ Your own sister finds out from the internet what you are thinking about. ✓ You ring her tonight: "How are you, really?" The list of the Prophet ﷺ began with his family. | تنشر مواعظ لأربعة آلاف متابع. ✗ وأختك تعرف من الإنترنت ما يدور في رأسك. ✓ تتّصل بها الليلة وتسألها: كيف حالك حقًّا؟ فالنبيّ ﷺ بدأ بأهله.
 215 | Be gentle with the believers who follow you! | وكن لطيفًا مع المؤمنين الذين يتبعونك!
 216 | If your relatives do not obey you, say: "I have nothing to do with what you do." | فإن لم يطعك أقاربك فقل: لا علاقة لي بما تعملونه.

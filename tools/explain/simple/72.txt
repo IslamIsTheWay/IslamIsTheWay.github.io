@@ -16,7 +16,7 @@ ex 6 | Your baby has been crying every night for a week. ✗ You hang a paper wi
 12 | They said: "Now we are sure that we cannot get away from Allah, neither here on the earth nor by running away." | وقالوا: نحن الآن متأكّدون أنّنا لن نفلت من الله، لا هنا في الأرض ولا بالهرب.
 13 | They said: "When we heard the guidance, we believed in it. Whoever believes in his Lord need not fear that he will get less than he earned or that he will be wronged." | وقالوا: لمّا سمعنا الهداية آمنّا بها. ومن آمن بربّه فلن يخاف أن ينقص أجره، ولا أن يظلمه أحد.
 14 | They said: "Some of us have given ourselves to Allah, and others do wrong. Those who have given themselves to Allah have found the right way." | وقالوا: بعضنا أسلم نفسه لله، وبعضنا ظالمون. ومن أسلم نفسه لله فقد وجد الطريق الصحيح.
-15 | They said: "And those who do wrong will be firewood for hell." | وقالوا: أمّا الظالمون فسيكونون حطبًا لجهنّم.
+15 | They said: "And those who do wrong will be firewood for Hell." | وقالوا: أمّا الظالمون فسيكونون حطبًا لجهنّم.
 16 | If people and jinn kept to the right way, We would send them plenty of water. | لو ثبت الناس والجنّ على الطريق الصحيح لأنزلنا عليهم ماء كثيرًا.
 17 | We would do that to test them. And whoever turns away from the reminder of his Lord, He will lead him into a punishment that gets harder and harder. | نفعل ذلك لنختبرهم. ومن ابتعد عن ذكر ربّه أدخله في عذاب يزداد شدّة.
 ex 16-17 | The new job pays twice as much, and the new flat has a view of the sea. ✗ The mosque is "too far away" now, and Fajr is "only for this month" at nine. ✓ On your first evening you look for the nearest mosque before you look for the nearest pizza. | الوظيفة الجديدة راتبها ضعف القديم، والشقّة الجديدة تطلّ على البحر. ✗ المسجد صار الآن بعيدًا جدًّا، والفجر صار في التاسعة، هذا الشهر فقط. ✓ في أوّل ليلة تبحث عن أقرب مسجد قبل أن تبحث عن أقرب مطعم بيتزا.
@@ -26,7 +26,7 @@ ex 18 | Two families in the village quarrel over who has the key of the mosque. 
 20 | Say: "I call only on my Lord, and I worship nobody beside Him." | قل: أنا أدعو ربّي وحده، ولا أعبد معه أحدًا.
 21 | Say: "I have no power to harm you or to put you on the right way." | قل: لا أقدر أن أضرّكم، ولا أن أضعكم على الطريق الصحيح.
 22 | Say: "Nobody can protect me from Allah (if I disobey Him), and I will find no place to hide from Him." | قل: لا أحد يقدر أن يحميني من الله (إن عصيته)، ولن أجد مكانًا أختبئ فيه منه.
-23 | Say: "I can only pass on to you the messages that come from Allah." Whoever disobeys Allah and His Messenger will have the fire of hell. Such people will stay there forever. | قل: كلّ ما أقدر عليه أن أوصل إليكم ما أرسلني الله به. ومن عصى الله ورسوله فله نار جهنّم. وأمثاله سيبقون فيها إلى الأبد.
+23 | Say: "I can only pass on to you the messages that come from Allah." Whoever disobeys Allah and His Messenger will have the fire of Hell. Such people will stay there forever. | قل: كلّ ما أقدر عليه أن أوصل إليكم ما أرسلني الله به. ومن عصى الله ورسوله فله نار جهنّم. وأمثاله سيبقون فيها إلى الأبد.
 24 | One day they will see what they were promised (the punishment). Then they will know whose helpers are weaker, and whose number is smaller. | سيأتي يوم يرون فيه ما وُعدوا به (وهو العقاب). حينها يعرفون من مساعدوه أضعف، ومن عدده أقلّ.
 25 | Say: "I do not know whether what you were promised is near, or whether my Lord will let it wait for a long time." | قل: أنا لا أعلم هل ما وُعدتم به قريب، أم سيؤخّره ربّي وقتًا طويلًا.
 26 | Only He knows what is hidden, and He does not show it to anybody. | هو وحده يعلم ما هو مخفيّ، ولا يُظهره لأحد.

@@ -16,11 +16,11 @@ ex 8-9 | The contract is ready: a big sponsor for your football club, only the s
 11 | He speaks badly about people and carries tales from one to the other. | يعيب الناس من ورائهم، وينقل الكلام بينهم ليفسد ما بينهم.
 12 | He holds back everything good, goes too far and is full of sin. | يمنع كلّ خير، ويتجاوز الحدّ، ومليء بالذنوب.
 13 | He is rude and hard, and on top of that he pretends to belong to a family that is not his. | وهو قاس وقح، وفوق ذلك يدّعي أنّه من عائلة ليست عائلته.
-note 10-13 | The Prophet ﷺ said: "Shall I tell you who the people of paradise are? Everyone who is weak and is looked down on. If he swore by Allah that something will happen, Allah would make it happen. And shall I tell you who the people of the fire are? Everyone who is rude, hard and proud." | قال النبيّ ﷺ: ألا أخبركم بأهل الجنّة؟ كلّ ضعيف متضعّف، لو أقسم على الله لأبرّه. ألا أخبركم بأهل النار؟ كلّ عتلّ (أي غليظ) جوّاظ (أي متعال شرّير) مستكبر. | Sahih al-Bukhari 4918 | صحيح البخاري ٤٩١٨
+note 10-13 | The Prophet ﷺ said: "Shall I tell you who the people of Paradise are? Everyone who is weak and is looked down on. If he swore by Allah that something will happen, Allah would make it happen. And shall I tell you who the people of the Fire are? Everyone who is rude, hard and proud." | قال النبيّ ﷺ: ألا أخبركم بأهل الجنّة؟ كلّ ضعيف متضعّف، لو أقسم على الله لأبرّه. ألا أخبركم بأهل النار؟ كلّ عتلّ (أي غليظ) جوّاظ (أي متعال شرّير) مستكبر. | Sahih al-Bukhari 4918 | صحيح البخاري ٤٩١٨
 14 | He is like that only because he has money and sons. | وكلّ هذا لأنّ عنده مالًا وأولادًا.
 15 | When Our verses are read to him, he says: "Stories from old times!" | وحين تُقرأ عليه آياتنا يقول: حكايات من الزمن القديم!
 16 | We will put a mark on his nose, so that everybody knows him. | سنضع على أنفه علامة، حتى يعرفه الجميع بها.
-17 | We tested the people of Mecca (with hunger), as We once tested the owners of a garden. They swore that they would pick all its fruit early in the morning. | لقد اختبرنا أهل مكّة (بالجوع)، كما اختبرنا من قبلهم أصحاب بستان. فقد حلفوا أن يقطفوا كلّ ثماره في الصباح الباكر.
+17 | We tested the people of Makkah (with hunger), as We once tested the owners of a garden. They swore that they would pick all its fruit early in the morning. | لقد اختبرنا أهل مكّة (بالجوع)، كما اختبرنا من قبلهم أصحاب بستان. فقد حلفوا أن يقطفوا كلّ ثماره في الصباح الباكر.
 18 | And they did not say: "If Allah wills." | ولم يقولوا: إن شاء الله.
 19 | Then a disaster from your Lord (a fire) came over the garden at night, while they were asleep. | فنزلت على البستان ليلًا مصيبة من عند ربّك (وهي نار)، وهم نائمون.
 20 | In the morning it was burned black, like the dark night. | وفي الصباح كان محترقًا أسود، مثل الليل المظلم.
@@ -34,7 +34,7 @@ note 10-13 | The Prophet ﷺ said: "Shall I tell you who the people of paradise 
 28 | The best of them said: "Did I not tell you that you should praise Allah (and say: If Allah wills)?" | قال أفضلهم: ألم أقل لكم أن تسبّحوا الله (وتقولوا: إن شاء الله)؟
 29 | They said: "Our Lord is perfect! It was we who did wrong." | فقالوا: ربّنا كامل لا عيب فيه! نحن الذين ظلمنا.
 30 | Then they turned to each other and blamed each other. | ثمّ التفت بعضهم إلى بعض، يلوم كلّ منهم الآخر.
-31 | They said: "Woe to us! We really went too far." | وقالوا: ويل لنا! لقد تجاوزنا الحدّ حقًّا.
+31 | They said: "What have we done! We really went too far." | وقالوا: ويل لنا! لقد تجاوزنا الحدّ حقًّا.
 32 | They said: "Perhaps our Lord will give us a better garden in place of this one. We turn to our Lord with hope." | وقالوا: ربّما يعطينا ربّنا بستانًا أفضل منه. ونحن نرجع إلى ربّنا ونرجو خيره.
 ex 17-32 | The orange trees behind your house are full, and the children of the poor street always come at picking time. ✗ This year you pick at five in the morning, so that nobody sees it. ✓ You pick at ten, and you leave two trees for them. It is not the fence that protects a garden, it is the share of the poor. | أشجار البرتقال خلف بيتك ممتلئة، وأولاد الشارع الفقير يأتون دائمًا وقت القطاف. ✗ هذه السنة تقطف في الخامسة صباحًا حتى لا يراك أحد. ✓ تقطف في العاشرة، وتترك لهم شجرتين. فالذي يحمي البستان ليس السور، بل نصيب الفقير.
 33 | That is what punishment in this life is like. But the punishment of the next life is greater, if they only knew! | هكذا يكون العقاب في الدنيا. أمّا عقاب الآخرة فأكبر من ذلك، لو أنّهم يعلمون!

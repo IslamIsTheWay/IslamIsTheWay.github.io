@@ -1,6 +1,6 @@
 # al-Qamar (54). Based on al-Muyassar.
 1 | The last hour has come near, and the moon has split in two. | اقتربت القيامة، وانقسم القمر نصفين.
-story 1 | The people of Mecca asked the Prophet ﷺ to show them a sign. So he showed them how the moon split in two. | سأل أهل مكّة النبيّ ﷺ أن يريهم آية، فأراهم انشقاق القمر. | Sahih al-Bukhari 3637 | صحيح البخاري ٣٦٣٧
+story 1 | The people of Makkah asked the Prophet ﷺ to show them a sign. So he showed them how the moon split in two. | سأل أهل مكّة النبيّ ﷺ أن يريهم آية، فأراهم انشقاق القمر. | Sahih al-Bukhari 3637 | صحيح البخاري ٣٦٣٧
 2 | But when the idol worshippers see a sign, they turn away and say: "This is only magic, and it will pass." | لكن حين يرى المشركون علامة يبتعدون ويقولون: هذا مجرّد سحر، وسيذهب.
 3 | They call the truth a lie and follow their own wishes. But everything will be settled one day. | هم يقولون إنّ الحقّ كذب، ويتّبعون رغباتهم. لكنّ كلّ أمر سيُحسم في يومه.
 ex 2-3 | Your wife shows you the receipt: she had paid the electricity bill after all. ✗ "Then the receipt must be wrong!" ✓ "You are right. I am sorry that I did not believe you." Whoever has already decided will not be convinced even by a moon in two halves. | زوجتك تريك الإيصال: لقد دفعت فاتورة الكهرباء فعلًا. ✗ تقول: إذن الإيصال فيه خطأ! ✓ تقول: معك حقّ، وأنا آسف أنّي لم أصدّقك. فمن قرّر من البداية لن يقنعه حتى قمر انقسم نصفين.
@@ -46,13 +46,13 @@ ex 23-25 | The boy from the third floor, whose bicycle you used to repair, gives
 40 | We made the Quran easy to remember, with stories like that of Lut. Is there anybody who takes it to heart? | لقد جعلنا القرآن سهلًا للحفظ والفهم، بقصص مثل قصّة لوط. فهل من أحد يأخذ منه درسًا؟
 41 | The warnings came to Pharaoh's people too. | وجاء التحذير إلى قوم فرعون أيضًا.
 42 | They called all Our signs lies. So We punished them, as only somebody can who is almighty and has power over everything. | فقالوا إنّ آياتنا كلّها كذب. فعاقبناهم كما يعاقب القويّ الذي يقدر على كلّ شيء.
-43 | People of Mecca, are the unbelievers among you better than those people? Or does it stand in the holy books that nothing will happen to you? | يا أهل مكّة، هل الكفّار منكم أفضل من أولئك؟ أم مكتوب في الكتب المقدّسة أنّه لن يحدث لكم شيء؟
+43 | People of Makkah, are the unbelievers among you better than those people? Or does it stand in the holy books that nothing will happen to you? | يا أهل مكّة، هل الكفّار منكم أفضل من أولئك؟ أم مكتوب في الكتب المقدّسة أنّه لن يحدث لكم شيء؟
 44 | Or do they say: "We are many, and we will win"? | أم يقولون: نحن كثيرون وسننتصر؟
 45 | All of them together will be beaten, and they will run away. | سيُهزمون كلّهم معًا، ويهربون.
-story 45 | This verse came down in Mecca, when the Muslims were few and weak. Years later, on the day of Badr, the Prophet ﷺ prayed in his tent: "O Allah, I ask You for what You promised!" Abu Bakr took his hand: "That is enough, Messenger of Allah!" Then he went out in his armour and recited this verse. And that is how it came. | نزلت هذه الآية في مكّة، حين كان المسلمون قليلين وضعفاء. وبعد سنين، يوم بدر، كان النبيّ ﷺ يدعو في خيمته: اللهمّ إنّي أنشدك عهدك ووعدك! فأخذ أبو بكر بيده وقال: حسبك يا رسول الله. فخرج وعليه درعه وهو يقرأ هذه الآية. وهكذا حدث. | Sahih al-Bukhari 4875 | صحيح البخاري ٤٨٧٥
+story 45 | This verse came down in Makkah, when the Muslims were few and weak. Years later, on the day of Badr, the Prophet ﷺ prayed in his tent: "O Allah, I ask You for what You promised!" Abu Bakr took his hand: "That is enough, Messenger of Allah!" Then he went out in his armour and recited this verse. And that is how it came. | نزلت هذه الآية في مكّة، حين كان المسلمون قليلين وضعفاء. وبعد سنين، يوم بدر، كان النبيّ ﷺ يدعو في خيمته: اللهمّ إنّي أنشدك عهدك ووعدك! فأخذ أبو بكر بيده وقال: حسبك يا رسول الله. فخرج وعليه درعه وهو يقرأ هذه الآية. وهكذا حدث. | Sahih al-Bukhari 4875 | صحيح البخاري ٤٨٧٥
 46 | But their real time is the last hour. And the last hour is even worse and more bitter. | لكنّ موعدهم الحقيقيّ هو القيامة. والقيامة أسوأ وأمرّ.
 47 | Those who do evil have gone astray and will burn. | المجرمون في ضلال، وسيحترقون.
-48 | One day they will be dragged into the fire on their faces. They will be told: "Taste how hell burns!" | وسيأتي يوم يُجرّون فيه إلى النار على وجوههم. ويقال لهم: ذوقوا كيف تحرق جهنّم!
+48 | One day they will be dragged into the Fire on their faces. They will be told: "Taste how Hell burns!" | وسيأتي يوم يُجرّون فيه إلى النار على وجوههم. ويقال لهم: ذوقوا كيف تحرق جهنّم!
 49 | We created everything with a fixed measure. | لقد خلقنا كلّ شيء بمقدار محدّد.
 note 49 | The Prophet ﷺ said: "Everything comes with a measure (that Allah has decided), even weakness and cleverness." | قال النبيّ ﷺ: كلّ شيء بقدر، حتى العجز والكيس (أي الذكاء والنشاط). | Sahih Muslim 2656 | صحيح مسلم ٢٦٥٦
 50 | We command only once, and it happens as fast as the blink of an eye. | نأمر مرّة واحدة فقط، فيحدث الأمر بسرعة مثل طرفة العين.

@@ -14,7 +14,7 @@
 13 | How can it help them to remember now? A messenger who makes things clear had already come to them. | كيف ينفعهم أن يتذكّروا الآن؟ لقد جاءهم من قبل رسول يوضّح لهم.
 14 | They turned away from him and said: "Somebody taught him this. He is mad!" | لكنّهم ابتعدوا عنه وقالوا: لقد علّمه أحدهم هذا. وهو مجنون!
 15 | We will take the punishment away for a little while, and you will go back to your old ways. | سنرفع العذاب مدّة قصيرة، وسترجعون إلى ما كنتم عليه.
-story 10-15 | When the people of Mecca went on refusing, a terrible hunger came, until they ate bones. They were so weak that they saw something like smoke between them and the sky. They begged the Prophet ﷺ for a du'a, he prayed, and it rained. But when life was good again, they went back to their old ways. (Other scholars say that the smoke is a sign of the last hour that is still to come.) | لمّا ظلّ أهل مكّة يرفضون أصابهم جوع شديد حتى أكلوا العظام. وكان الرجل من ضعفه يرى بينه وبين السماء ما يشبه الدخان. فطلبوا من النبيّ ﷺ أن يدعو لهم، فدعا، ونزل المطر. لكن لمّا عادت الراحة رجعوا إلى ما كانوا عليه. (ويقول علماء آخرون إنّ الدخان من علامات القيامة، ولم يأت بعد.) | Sahih al-Bukhari 4821 | صحيح البخاري ٤٨٢١
+story 10-15 | When the people of Makkah went on refusing, a terrible hunger came, until they ate bones. They were so weak that they saw something like smoke between them and the sky. They begged the Prophet ﷺ for a du'a, he prayed, and it rained. But when life was good again, they went back to their old ways. (Other scholars say that the smoke is a sign of the last hour that is still to come.) | لمّا ظلّ أهل مكّة يرفضون أصابهم جوع شديد حتى أكلوا العظام. وكان الرجل من ضعفه يرى بينه وبين السماء ما يشبه الدخان. فطلبوا من النبيّ ﷺ أن يدعو لهم، فدعا، ونزل المطر. لكن لمّا عادت الراحة رجعوا إلى ما كانوا عليه. (ويقول علماء آخرون إنّ الدخان من علامات القيامة، ولم يأت بعد.) | Sahih al-Bukhari 4821 | صحيح البخاري ٤٨٢١
 16 | One day We will strike with the greatest blow of all. Then We will punish them. | وسيأتي يوم نضرب فيه أكبر ضربة. وعندها سنعاقبهم.
 17 | Before them We tested the people of Pharaoh, and a noble messenger (Musa) came to them. | وقبلهم امتحنّا قوم فرعون، وجاءهم رسول كريم (هو موسى).
 18 | He said: "Give the servants of Allah (the children of Israel) to me! I am a messenger whom you can trust." | فقال: سلّموا إليّ عباد الله (بني إسرائيل)! أنا رسول تقدرون أن تثقوا به.
@@ -35,7 +35,7 @@ ex 25-29 | The richest man in the street has died. His flat is being cleared: fo
 31 | We saved them from Pharaoh. He put himself above everybody, and he was one of those who go much too far. | أنقذناهم من فرعون. فقد كان يرفع نفسه فوق الجميع، وكان ممّن يتجاوزون كلّ حدّ.
 32 | We knew them, and We chose them above all other people (of their time). | وقد اخترناهم ونحن نعرفهم، وفضّلناهم على كلّ الناس (في زمنهم).
 33 | We gave them signs that clearly put them to the test. | وأعطيناهم آيات كان فيها امتحان واضح لهم.
-34 | But the people of Mecca say something else. | لكنّ أهل مكّة يقولون كلامًا آخر.
+34 | But the people of Makkah say something else. | لكنّ أهل مكّة يقولون كلامًا آخر.
 35 | They say: "We die only once, and that is all. We will not be raised." | يقولون: نموت مرّة واحدة وينتهي كلّ شيء. ولن نقوم من الموت.
 36 | They say: "Bring our fathers back, if you are telling the truth!" | ويقولون: أعيدوا آباءنا إلى الحياة، إن كنتم تقولون الحقّ!
 37 | Are they better than the people of Tubba (a king of Yemen) and those before them? We destroyed them, because they did evil. | هل هم أفضل من قوم تُبّع (ملك من اليمن) ومن كانوا قبلهم؟ لقد أهلكناهم لأنّهم كانوا مجرمين.
@@ -44,11 +44,11 @@ ex 25-29 | The richest man in the street has died. His flat is being cleared: fo
 40 | The Day of Judgement is the time that is set for all of them. | ويوم الحكم هو الموعد المحدّد لهم جميعًا.
 41 | On that day no friend will be able to do anything for his friend, and nobody will help them. | في ذلك اليوم لن يقدر صديق أن يفعل شيئًا لصديقه، ولن ينجدهم أحد.
 42 | Only those to whom Allah shows mercy will be helped. He is almighty and full of mercy. | لا يُنجد إلّا من يرحمه الله. وهو القويّ، ورحمته واسعة.
-43 | There is a tree of Zaqqum in hell. | في جهنّم شجرة اسمها الزقّوم.
+43 | There is a tree of Zaqqum in Hell. | في جهنّم شجرة اسمها الزقّوم.
 44 | It is the food of those who are full of sin. | وهي طعام من امتلأ بالذنوب.
 45 | It boils in the bellies like melted metal. | وهي تغلي في البطون مثل المعدن الذائب.
 46 | It boils as boiling water boils. | وغليانها مثل غليان الماء الحارّ جدًّا.
-47 | (The guards will be told:) "Take him, and drag him into the middle of hell!" | (ويقال للحرّاس:) أمسكوه، وجرّوه إلى وسط جهنّم!
+47 | (The guards will be told:) "Take him, and drag him into the middle of Hell!" | (ويقال للحرّاس:) أمسكوه، وجرّوه إلى وسط جهنّم!
 48 | (They will be told:) "Then pour the punishment over his head: boiling water!" | (ويقال لهم:) ثمّ صبّوا فوق رأسه العذاب: ماء يغلي!
 49 | (He will be told:) "Taste it! You were always so mighty and so noble!" | (ويقال له:) ذق! ألم تكن دائمًا القويّ والكريم بين الناس؟
 50 | (They will be told:) "This is what you always doubted." | (ويقال لهم:) هذا هو ما كنتم تشكّون فيه دائمًا.
@@ -58,9 +58,9 @@ ex 49-50 | The guard at the gate asks you for your card, as he asks everybody. �
 53 | They will wear fine silk and heavy silk, and they will sit face to face. | ويلبسون حريرًا رقيقًا وحريرًا سميكًا، ويجلسون وجهًا لوجه.
 54 | That is how it will be. And We will give them wives with beautiful, large eyes. | هكذا سيكون الأمر. ونزوّجهم نساء عيونهنّ واسعة جميلة.
 55 | There they will call for every kind of fruit, and they will be safe. | وهناك يطلبون كلّ أنواع الفاكهة، وهم آمنون.
-56 | They will never taste death there again, after the one death (in this world). Allah has protected them from the punishment of hell. | ولن يذوقوا الموت هناك مرّة أخرى، بعد الموت الأوّل (في الدنيا). وقد حماهم الله من عذاب جهنّم.
-note 56 | The Prophet ﷺ said that when all are in their places, death itself will be brought and slaughtered between paradise and the fire. Then a voice will call: "People of paradise, there is no more death! People of the fire, there is no more death!" | قال النبيّ ﷺ إنّه إذا صار أهل الجنّة إلى الجنّة وأهل النار إلى النار، جيء بالموت حتى يُذبح بينهما. ثمّ ينادي مناد: يا أهل الجنّة لا موت، ويا أهل النار لا موت. | Sahih al-Bukhari 6548 | صحيح البخاري ٦٥٤٨
+56 | They will never taste death there again, after the one death (in this world). Allah has protected them from the punishment of Hell. | ولن يذوقوا الموت هناك مرّة أخرى، بعد الموت الأوّل (في الدنيا). وقد حماهم الله من عذاب جهنّم.
+note 56 | The Prophet ﷺ said that when all are in their places, death itself will be brought and slaughtered between Paradise and the Fire. Then a voice will call: "People of Paradise, there is no more death! People of the Fire, there is no more death!" | قال النبيّ ﷺ إنّه إذا صار أهل الجنّة إلى الجنّة وأهل النار إلى النار، جيء بالموت حتى يُذبح بينهما. ثمّ ينادي مناد: يا أهل الجنّة لا موت، ويا أهل النار لا موت. | Sahih al-Bukhari 6548 | صحيح البخاري ٦٥٤٨
 57 | It is a gift from your Lord. This is the greatest success. | وهذا فضل من ربّك. وهذا هو الفوز الأكبر.
-note 57 | The Prophet ﷺ said: "Nobody will get into paradise by his deeds alone." They asked: "Not even you, Messenger of Allah?" He said: "Not even I, unless my Lord covers me with His mercy." | قال النبيّ ﷺ: ما من أحد يُدخله عمله الجنّة. فقيل: ولا أنت يا رسول الله؟ قال: ولا أنا، إلّا أن يتغمّدني ربّي برحمة. | Sahih Muslim 2816 | صحيح مسلم ٢٨١٦
+note 57 | The Prophet ﷺ said: "Nobody will get into Paradise by his deeds alone." They asked: "Not even you, Messenger of Allah?" He said: "Not even I, unless my Lord covers me with His mercy." | قال النبيّ ﷺ: ما من أحد يُدخله عمله الجنّة. فقيل: ولا أنت يا رسول الله؟ قال: ولا أنا، إلّا أن يتغمّدني ربّي برحمة. | Sahih Muslim 2816 | صحيح مسلم ٢٨١٦
 58 | We made the Quran easy in your language, so that people take it to heart. | وقد سهّلنا القرآن بلغتك، لكي يتذكّر الناس.
 59 | So wait, Muhammad ﷺ! They are waiting too. | فانتظر يا محمّد! فهم أيضًا ينتظرون.
