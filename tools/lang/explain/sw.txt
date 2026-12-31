@@ -507,6 +507,161 @@ ex 25-26 | Video inasema: dunia itakwisha mwakani, na tarehe ni hii. ✗ Unaitum
 29 | Sema: Yeye ndiye Mwingi wa Rehema. Tumemwamini, na kwake tunategemea katika kila jambo. Karibuni mtajua ni nani kati yetu aliyepotea waziwazi.
 30 | Sema: tuseme mnaamka asubuhi na maji yenu yote yamezama chini sana ardhini, msipoweza kuyafikia. Ni nani, asiyekuwa Mwenyezi Mungu, awezaye kuwaletea maji yanayotiririka?
 ex 30 | Maji yamekatika katika jengo lenu kwa siku nzima, na kila kitu nyumbani kimesimama. ✗ Yanaporudi, unailalamikia kampuni kisha unasahau. ✓ Unakunywa glasi ya kwanza na kumshukuru Mwenyezi Mungu, na kuanzia leo huachi bomba wazi.
+# 87
+1 | Sema kwamba Mola wako, Aliye Juu kabisa, yuko mbali na kila kasoro.
+2 | Yeye aliumba kila kitu na akakikamilisha.
+3 | Alikipa kila kitu kipimo chake, na akamwonyesha kila kiumbe jinsi ya kuishi.
+4 | Yeye ndiye anayeotesha nyasi za kijani.
+5 | Kisha huzigeuza kuwa majani makavu meusi.
+ex 1-5 | Unamwona ndege akiwalisha makinda yake. ✗ Unasema: ni maumbile tu. ✓ Unauliza: nani alimfundisha hilo? Na katika sijda yako inayofuata unasema "Subhana Rabbiyal A'la" kwa moyo wako, si kwa ulimi wako tu.
+6 | Tutakufundisha kuisoma Qur'ani, ewe Muhammad ﷺ, na hutaisahau.
+7 | Utasahau tu kile ambacho Mwenyezi Mungu anataka ukisahau. Yeye anajua kinachosemwa kwa sauti na kinachofichwa.
+8 | Na tutakurahisishia njia iliyo rahisi.
+9 | Basi wakumbushe watu, pale ambapo ukumbusho unaweza kusaidia.
+10 | Anayemwogopa Mwenyezi Mungu atausikiliza.
+11 | Na mwenye bahati mbaya kuliko wote atajitenga na ukumbusho huo.
+12 | Mtu huyu ataingia katika moto mkubwa.
+13 | Humo hatakufa akapumzika, wala hataishi maisha yenye faida kwake.
+ex 9-13 | Dada yako ameacha kuswali. ✗ Unamkumbusha kila siku, mbele ya watu wote, mpaka anatoka chumbani. ✓ Unachagua wakati wa utulivu na sentensi moja ya upole. Aya inasema: pale ambapo ukumbusho unaweza kusaidia.
+14 | Amefaulu aliyejisafisha na dhambi.
+15 | Yeye hulikumbuka jina la Mola wake na huswali.
+16 | Lakini nyinyi watu mnachagua maisha haya.
+17 | Ilhali Akhera ni bora zaidi na inadumu zaidi.
+18 | Jambo hili liliandikwa pia katika vitabu vya kwanza.
+19 | Ni vitabu vya Ibrahim na Musa.
+ex 14-19 | Mechi inaanza wakati wa swala. ✗ Unasema: swala inaweza kusubiri, mechi haiwezi. ✓ Unaswali kwanza. Baada ya mwaka mmoja hutakumbuka matokeo ya mechi.
+# 88
+1 | Je, umesikia habari za siku itakayowafunika watu wote kwa hofu yake? (Ni Siku ya Kiyama.)
+2 | Siku hiyo kutakuwa na nyuso zilizoinama na kudhalilika.
+3 | Watu hawa walifanya kazi wakachoka, na haikuwafaa kitu.
+4 | Wataingia katika moto mkali sana.
+5 | Watanyweshwa maji ya chemchemi inayochemka.
+6 | Hawatakuwa na chakula ila mmea mkavu wenye miiba.
+7 | Mmea huu haumpi mtu nguvu, wala hauondoi njaa.
+8 | Nyuso nyingine siku hiyo zitakuwa angavu na zenye furaha.
+9 | Watu hawa wataifurahia kazi waliyoifanya katika maisha ya dunia.
+10 | Watakuwa katika bustani iliyo juu.
+11 | Humo hawatasikia neno la upuuzi wala neno baya.
+12 | Katika bustani hii kuna chemchemi inayotiririka.
+13 | Humo kuna makochi ya juu.
+14 | Humo kuna vikombe vilivyotayarishwa.
+15 | Humo kuna mito ya kuegemea iliyopangwa safu safu.
+16 | Na humo kuna mazulia yaliyotandazwa kila mahali.
+ex 2-9 | Unafanya kazi kwa bidii sana ili watu waseme hongera, na unaacha swala ili umalize kazi. ✗ Unadhani kuchoka peke yake kunatosha. ✓ Kabla ya kuanza unauliza: hili ni kwa ajili ya nani, na je, ninalifanya kwa njia iliyo sahihi? Ndipo uchovu huo utakufurahisha huko.
+17 | Je, hawawaangalii ngamia: jinsi Mwenyezi Mungu alivyowaumba kwa namna ya ajabu?
+18 | Je, hawaiangalii mbingu: jinsi Mwenyezi Mungu alivyoiinua juu sana?
+19 | Je, hawaiangalii milima: jinsi Mwenyezi Mungu alivyoisimamisha imara ardhini?
+20 | Je, hawaiangalii ardhi: jinsi Mwenyezi Mungu alivyoitandaza ili waishi juu yake?
+ex 17-20 | Uko ndani ya basi, karibu na dirisha. ✗ Safari nzima unaangalia simu yako tu. ✓ Unaangalia nje dakika tano, na unajiuliza kilima, mbingu na wanyama vilitokeaje. Hiyo pia ni ibada, na hapa Mwenyezi Mungu anaitaka.
+21 | Basi wakumbushe, ewe Muhammad ﷺ. Kazi yako ni kukumbusha tu.
+22 | Kazi yako si kuwalazimisha.
+23 | Lakini pia kuna watu wanaogeuka na kuikataa haki.
+24 | Mwenyezi Mungu atamwadhibu mtu kama huyo kwa adhabu kubwa kuliko zote.
+25 | Watu wote watarudi kwetu.
+26 | Kisha ni juu yetu kuwafanyia hesabu.
+ex 21-26 | Mwanao aliyekwisha kuwa mtu mzima hasikilizi unapozungumza kuhusu dini. ✗ Unapiga kelele, unatishia na unaacha kuzungumza naye. ✓ Unalisema kwa upole, unaacha mlango wazi, na unamwombea usiku. Hata Mtume ﷺ aliambiwa: kazi yako si kuwalazimisha.
+# 89
+1 | Mwenyezi Mungu anaapa kwa alfajiri.
+2 | Anaapa kwa mausiku kumi (kumi ya kwanza ya mwezi wa Dhul-Hijjah).
+3 | Anaapa kwa kila kitu kilicho viwili viwili na kila kitu kilicho peke yake.
+4 | Na anaapa kwa usiku unapopita.
+5 | Je, kiapo hicho hakimtoshi mwenye akili?
+6 | Je, hukuona jinsi Mola wako alivyowafanyia watu wa Adi?
+7 | Walikuwa kabila la Iram, lililokuwa na majengo juu ya nguzo ndefu.
+8 | Hawakuwahi kuumbwa watu wenye nguvu kama wao katika nchi yoyote.
+9 | Na aliwafanyia nini Thamudi, waliochonga nyumba katika miamba ya bondeni?
+10 | Na alimfanyia nini Firauni, aliyekuwa na majeshi makubwa sana?
+11 | Wote walivuka mipaka na kuwadhulumu watu katika nchi hizo.
+12 | Na walieneza uovu mwingi humo.
+13 | Basi Mola wako akawamiminia adhabu moja baada ya nyingine.
+14 | Mola wako anawatazama daima wanaodhulumu.
+ex 6-14 | Mtu mwenye nguvu katika mji wako anachukua ardhi za watu, na hakuna anayeweza kumgusa. ✗ Unasema: basi dhuluma ndiyo inayoshinda. ✓ Unasoma yaliyowapata watu waliokuwa na nguvu nyingi kuliko yeye. Unafanya unaloweza, na unajua ni nani anayetazama.
+15 | Mwenyezi Mungu anapomjaribu mtu kwa kumpa raha na wingi wa mali, yeye husema: "Mola wangu amenipa heshima." (Anadhani maana yake ni kwamba Mwenyezi Mungu yuko radhi naye.)
+16 | Lakini anapomjaribu kwa kumpa kidogo tu, yeye husema: "Mola wangu amenidhalilisha." (Anadhani maana yake ni kwamba Mwenyezi Mungu hampendi.)
+ex 15-16 | Biashara ya rafiki yako inakua na yako imefungwa. ✗ Unasema: Mwenyezi Mungu anampenda yeye, si mimi. ✓ Unasema: yeye anajaribiwa kwa vingi na mimi kwa vichache. Kila mmoja wetu atafanya nini navyo?
+17 | Hapana, sivyo hivyo! Kosa la kweli ni kwamba hamumheshimu yatima.
+18 | Hamhimizani kumlisha maskini.
+19 | Mnakula urithi wa wengine kwa uroho.
+20 | Na mnapenda mali kupita kiasi.
+ex 17-20 | Unajiuliza kama Mwenyezi Mungu yuko radhi nawe, kisha unaangalia akaunti yako ya benki. ✗ Namba kubwa inakufanya ujisikie salama. ✓ Unaangalia yale ambayo aya hii inayahesabu: je, nilimheshimu yatima? Je, niliwaomba wengine wamlishe mtu? Je, nilimwachia dada yangu fungu lake?
+21 | Hapana! Siku moja ardhi itavunjwa vipande vipande, itapondwa tena na tena.
+22 | Mola wako atakuja, pamoja na malaika safu baada ya safu.
+23 | Na siku hiyo Jahannamu italetwa. Hapo mtu atakumbuka. Lakini kukumbuka wakati huo kutamsaidia nini?
+24 | Atasema: "Laiti ningetanguliza kitu kwa ajili ya maisha yangu ya kweli!"
+25 | Siku hiyo hakuna anayeadhibu kama Mwenyezi Mungu anavyoadhibu.
+26 | Na hakuna anayewafunga madhalimu kama Mwenyezi Mungu anavyowafunga.
+27 | Lakini mtu mwema ataambiwa: "Ewe nafsi iliyotulia, yenye amani na Mwenyezi Mungu!"
+28 | Ataambiwa: "Rudi kwa Mola wako! Wewe uko radhi naye, naye yuko radhi nawe."
+29 | Mwenyezi Mungu atamwambia: "Ingia miongoni mwa waja wangu wema!"
+30 | Na Mwenyezi Mungu atamwambia: "Ingia katika Pepo yangu!"
+ex 24-30 | Unapanga safari yako ya likizo kwa uangalifu: tiketi, mizigo, pesa. ✗ Kwa safari iliyo ndefu kuliko zote hujaandaa kitu. ✓ Wiki hii unatanguliza kitu kimoja: deni lililolipwa, ugomvi uliosuluhishwa, swala ya usiku. Aya inasema kwamba maisha hayo ndiyo maisha ya kweli.
+# 90
+1 | Mwenyezi Mungu anaapa kwa mji huu, Makka.
+2 | Na wewe, Muhammad ﷺ, unaishi katika mji huu.
+3 | Na Mwenyezi Mungu anaapa kwa Adamu, baba wa watu wote, na kwa watoto wake wote.
+4 | Tulimuumba mwanadamu aishi kwa juhudi na uchovu.
+ex 4 | Unasema: nikimaliza shule nitapumzika; kisha: nikioa; kisha: watoto wakikua. ✗ Unakasirika kwa sababu mapumziko hayaji kamwe. ✓ Unajua kwamba maisha haya yaliumbwa kwa juhudi. Kwa hiyo unachagua kuchoka kwa ajili ya jambo jema.
+5 | Je, mwanadamu anadhani kwamba hakuna mwenye uwezo juu yake?
+6 | Anasema kwa majivuno: "Nimetumia pesa nyingi sana!"
+7 | Je, anadhani kwamba hakuna aliyemwona?
+8 | Tulimpa macho mawili ya kuonea.
+9 | Tulimpa ulimi na midomo miwili ya kusemea.
+10 | Na tulimwonyesha njia mbili: njia ya wema na njia ya uovu.
+11 | Lakini hakujaribu kuipanda njia ngumu.
+12 | Utajuaje njia ngumu ni ipi?
+13 | Ni kumwacha huru mtumwa.
+14 | Au ni kuwalisha watu siku ya njaa.
+15 | Unampa chakula hicho yatima wa ukoo wako.
+16 | Au unampa maskini asiye na kitu ila vumbi analolalia.
+17 | Na ni kuwa miongoni mwa wale walioamini, wanaousiana kuwa na subira na huruma.
+18 | Hao ndio watu wa upande wa kulia (watu wa Peponi).
+19 | Lakini wale waliozikataa aya zetu ndio watu wa upande wa kushoto (watu wa Motoni).
+20 | Watakuwa ndani ya moto uliofungwa pande zote.
+ex 5-7 | Ulitumia pesa nyingi kwa harusi ili mtaa mzima uizungumzie. ✗ Unasema kwa fahari iligharimu kiasi gani. ✓ Unauliza kile ambacho aya inauliza: je, hakuna aliyeona pesa hizo zilikwenda wapi?
+ex 11-18 | Ni mwisho wa mwezi, nawe pia huna pesa nyingi, na mayatima wa binamu yako hawana chakula cha jioni. ✗ Unasema: mambo yakiwa mazuri, nitasaidia. ✓ Unatuma nusu ya ulicho nacho. Kutoa wakati ni vigumu: huko ndiko kupanda kunakozungumziwa na aya hii.
+# 91
+1 | Mwenyezi Mungu anaapa kwa jua na mwanga wake.
+2 | Anaapa kwa mwezi unapolifuata jua.
+3 | Anaapa kwa mchana unapolionyesha jua waziwazi.
+4 | Anaapa kwa usiku unapolifunika jua.
+5 | Anaapa kwa mbingu na Aliyeijenga.
+6 | Anaapa kwa ardhi na Aliyeitandaza.
+7 | Na anaapa kwa nafsi ya mwanadamu na Aliyeikamilisha.
+8 | Mwenyezi Mungu aliifundisha kila nafsi lipi ni baya na lipi ni jema.
+9 | Kwa viapo hivi Mwenyezi Mungu anasema: amefaulu aliyeisafisha nafsi yake.
+10 | Na amepata hasara aliyeizika nafsi yake katika dhambi.
+ex 7-10 | Unahisi kitu kinakubana ndani yako kabla tu hujafanya kosa. ✗ Unaongeza sauti ya muziki ili usikihisi. ✓ Unasimama. Hisia hiyo Mwenyezi Mungu ndiye aliyeiweka ndani yako, ili uzijue njia mbili.
+11 | Watu wa Thamudi walimwita nabii wao mwongo, kwa sababu walikuwa wamevuka mipaka katika uovu.
+12 | Mtu mwovu kuliko wote wa Thamudi aliinuka ili amuue ngamia.
+13 | Mtume wa Mwenyezi Mungu, Saleh, alikuwa amewaambia: "Huyu ni ngamia wa Mwenyezi Mungu. Mwacheni, na mwacheni anywe maji katika siku yake."
+14 | Lakini hawakumwamini Saleh, na wakamuua ngamia. Basi Mola wao akawaangamiza wote kwa sababu ya dhambi yao.
+15 | Naye haogopi yatakayofuata. (Hakuna anayeweza kumtaka atoe hesabu.)
+ex 11-15 | Mvulana mmoja darasani anamsukuma yule dhaifu, na wengine wanamrekodi. ✗ Unasema: mimi sikumgusa, nilitazama tu. ✓ Unaingilia kati au unamwita mtu mzima. Mtu mmoja ndiye aliyemuua ngamia, na wote walioridhia waliadhibiwa pamoja naye.
+# 92
+1 | Mwenyezi Mungu anaapa kwa usiku unapofunika kila kitu.
+2 | Anaapa kwa mchana unapong'aa.
+3 | Na anaapa kwa Aliyeumba mwanamume na mwanamke (yaani Mwenyezi Mungu mwenyewe).
+4 | Kwa viapo hivi Mwenyezi Mungu anasema: nyinyi watu mnajitahidi kwa mambo yaliyo tofauti sana.
+5 | Kuna watu wanaotoa na wanaomwogopa Mwenyezi Mungu.
+6 | Wanaamini malipo yaliyo bora kabisa (Pepo).
+7 | Kwa watu hawa tutairahisisha njia ya wema.
+8 | Lakini pia kuna watu wanaojiwekea kila kitu wenyewe, na wanadhani kwamba hawamhitaji Mwenyezi Mungu.
+9 | Wanasema kwamba malipo yaliyo bora kabisa ni uongo.
+10 | Kwa watu hawa tutairahisisha njia ya uovu (wanateleza kutoka uovu mmoja hadi mwingine).
+11 | Pesa za mtu kama huyo hazitamsaidia atakapoanguka Motoni.
+note 5-10 | Masahaba waliuliza: ikiwa kila kitu kimeshaandikwa, kwa nini tufanye matendo? Mtume ﷺ alisema: "Fanyeni matendo, kwa maana kila mtu hurahisishiwa lile aliloumbiwa." Kisha akazisoma aya hizi.
+ex 5-10 | Mara ya kwanza ulipompa maskini pesa ilikuwa vigumu; uongo wa kwanza pia ulikuwa mgumu. ✗ Huoni kwamba uongo wa pili unakuja kwa urahisi zaidi. ✓ Leo unatoa tena kidogo. Kile unachokirudia kinakuwa njia yako rahisi.
+12 | Ni juu yetu kuonyesha njia iliyo sawa.
+13 | Akhera na dunia hii ni zetu.
+14 | Basi nimewaonya juu ya moto unaowaka kwa nguvu.
+15 | Hakuna atakayeungua katika moto huu ila mwenye bahati mbaya kuliko wote.
+16 | Huyo ndiye aliyeiita haki uongo na akageuka.
+17 | Lakini anayemwogopa Mwenyezi Mungu kuliko wote atawekwa mbali na Moto.
+18 | Huyo ndiye anayetoa mali yake ili ajisafishe na dhambi.
+19 | Halipi wema aliotendewa na mtu.
+20 | Anataka tu kumridhisha Mola wake, Aliye Juu kabisa.
+21 | Na hakika ataridhika na kile ambacho Mwenyezi Mungu atampa.
+ex 17-21 | Unamsaidia rafiki kuhama nyumba. ✗ Baadaye unasema: baada ya yote niliyokufanyia! ✓ Ulifanya kwa ajili ya Mwenyezi Mungu, kwa hiyo unasahau. Aya inamsifu asiyesubiri malipo kutoka kwa mtu.
 # 93
 1 | Mwenyezi Mungu anaapa kwa mwanga wa asubuhi jua linapopanda.
 2 | Na anaapa kwa usiku unapokuwa na giza na utulivu.

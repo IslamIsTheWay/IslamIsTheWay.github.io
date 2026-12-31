@@ -2835,8 +2835,12 @@ def ten_languages_long_surah_home_and_missing_sound(ctx):
     pg.wait_for_selector(".vp-listen-msg:not([hidden])", timeout=15000)
     check("internet" in pg.inner_text(".vp-listen-msg"), "no word in French that the sound needs a connection")
     pg.goto(BASE + "bn/index.html", wait_until="networkidle")
-    n = pg.evaluate("[...document.querySelectorAll('.lp-list')].map(l => l.children.length)")
-    check(len(n) == 3 and n[0] == 23 and n[1] >= 2 and n[2] == 114, "the Bengali home does not list its surahs: %r" % n)
+    lists = pg.evaluate("[...document.querySelectorAll('.lp-list')].map(l => [...l.querySelectorAll('a')].map(a => parseInt(a.getAttribute('href').split('/').pop())))")
+    # what the home must show is read from the translation itself, so the test grows with it
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "lang", "explain", "bn.txt"), encoding="utf-8") as f:
+        told = sorted(int(x[2:]) for x in f if re.match(r"# \d+\s*$", x))
+    check(len(told) >= 28 and lists == [[n for n in told if n == 1 or n > 77], [n for n in told if 1 < n < 78], list(range(1, 115))],
+          "the Bengali home does not list its surahs: %r, the translation holds %r" % (lists[:2], told))
     check(pg.evaluate("document.querySelectorAll('link[rel=alternate]').length") == 13, "the home does not name its twelve sisters")
     pg.click(".lp-list a[href='bn/surah/1.html']")
     pg.wait_for_load_state("networkidle")
