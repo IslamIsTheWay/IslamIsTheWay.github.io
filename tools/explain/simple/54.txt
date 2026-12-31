@@ -1,0 +1,64 @@
+# al-Qamar (54). Based on al-Muyassar.
+1 | The last hour has come near, and the moon has split in two. | اقتربت القيامة، وانقسم القمر نصفين.
+story 1 | The people of Mecca asked the Prophet ﷺ to show them a sign. So he showed them how the moon split in two. | سأل أهل مكّة النبيّ ﷺ أن يريهم آية، فأراهم انشقاق القمر. | Sahih al-Bukhari 3637 | صحيح البخاري ٣٦٣٧
+2 | But when the idol worshippers see a sign, they turn away and say: "This is only magic, and it will pass." | لكن حين يرى المشركون علامة يبتعدون ويقولون: هذا مجرّد سحر، وسيذهب.
+3 | They call the truth a lie and follow their own wishes. But everything will be settled one day. | هم يقولون إنّ الحقّ كذب، ويتّبعون رغباتهم. لكنّ كلّ أمر سيُحسم في يومه.
+ex 2-3 | Your wife shows you the receipt: she had paid the electricity bill after all. ✗ "Then the receipt must be wrong!" ✓ "You are right. I am sorry that I did not believe you." Whoever has already decided will not be convinced even by a moon in two halves. | زوجتك تريك الإيصال: لقد دفعت فاتورة الكهرباء فعلًا. ✗ تقول: إذن الإيصال فيه خطأ! ✓ تقول: معك حقّ، وأنا آسف أنّي لم أصدّقك. فمن قرّر من البداية لن يقنعه حتى قمر انقسم نصفين.
+4 | They have already heard enough stories (of earlier peoples) to keep them away from evil. | لقد سمعوا من قصص الأوّلين ما يكفي ليبعدهم عن الشرّ.
+5 | This Quran is perfect wisdom. But warnings do not help people who do not want to hear them. | هذا القرآن حكمة كاملة. لكنّ التحذير لا ينفع من لا يريد أن يسمع.
+6 | So turn away from them, Muhammad ﷺ! One day the caller will call them to something terrible. | فابتعد عنهم يا محمّد! وسيأتي يوم يناديهم فيه المنادي إلى شيء رهيب.
+7 | With their eyes down, they will come out of their graves like locusts that swarm everywhere. | وعيونهم إلى الأرض، سيخرجون من قبورهم مثل جراد ينتشر في كلّ مكان.
+8 | They will hurry towards the caller. Those who refused the truth will say: "This is a hard day!" | وسيسرعون نحو المنادي. ويقول من رفضوا الحقّ: هذا يوم صعب!
+9 | Before them the people of Nuh (Noah) called the truth a lie. They called Our servant a liar and said: "He is mad!" And they threatened him. | وقبلهم قال قوم نوح إنّ الحقّ كذب. فقد كذّبوا عبدنا، وقالوا: هو مجنون! وهدّدوه.
+10 | So he called to his Lord: "I am beaten. Help me!" | فنادى ربّه: لقد غلبوني، فانصرني!
+ex 10 | You have tried everything with your brother and his pills: talking, crying, hiding the money. ✗ "It is hopeless, I am giving up on him." ✓ In sujud you say: "My Lord, this is stronger than I am. Help me!" And in the morning you ring the free helpline and ask what to do next. | جرّبت كلّ شيء مع أخيك وأقراصه: الكلام، والبكاء، وإخفاء المال. ✗ تقول: لا أمل فيه، لقد استسلمت. ✓ تقول في سجودك: يا ربّ، هذا أقوى منّي، فانصرني! وفي الصباح تتّصل بالخطّ المجّانيّ لعلاج الإدمان، وتسأل عن الخطوة التالية.
+11 | Then We opened the gates of the sky, and water poured down. | ففتحنا أبواب السماء، فنزل ماء كثير جدًّا.
+12 | And We let springs burst out of the earth. So the two waters met, as it had been decided. | وفجّرنا الأرض عيون ماء. فالتقى الماءان كما كان مقدّرًا.
+13 | We carried Nuh on a ship made of planks and nails. | وحملنا نوحًا على سفينة من ألواح ومسامير.
+14 | It sailed under Our eyes (under Our protection). That was the reward for him whom they had refused to believe. | وكانت تسير أمام أعيننا (أي في حمايتنا). وكان هذا مكافأة لمن رفضوا أن يصدّقوه.
+15 | We left it behind as a sign. Is there anybody who takes it to heart? | وتركناها علامة لمن بعدهم. فهل من أحد يأخذ منها درسًا؟
+16 | How terrible were My punishment and My warnings to the people of Nuh! | فكيف كان عقابي وتحذيري لقوم نوح!
+17 | We made the Quran easy to remember, with stories like that of Nuh. Is there anybody who takes it to heart? | لقد جعلنا القرآن سهلًا للحفظ والفهم، بقصص مثل قصّة نوح. فهل من أحد يأخذ منه درسًا؟
+ex 17 | You know the whole opening song of a cartoon from your childhood by heart. ✗ "I have a bad memory, I cannot learn any Quran." ✓ One verse a week, on a piece of paper next to the kettle. After a year the paper has become a whole surah. | أنت تحفظ أغنية مسلسل كرتون من طفولتك كلمة كلمة. ✗ تقول: ذاكرتي ضعيفة، لا أقدر أن أحفظ القرآن. ✓ آية واحدة في الأسبوع، على ورقة بجانب غلّاية الشاي. وبعد سنة تصير الأوراق سورة كاملة.
+18 | Aad called the truth a lie too. How terrible were My punishment and My warnings! | وقال قوم عاد أيضًا إنّ الحقّ كذب. فكيف كان عقابي وتحذيري!
+19 | We sent an icy, howling wind against them, on a terrible day that did not end. | أرسلنا عليهم ريحًا باردة لها صوت مخيف، في يوم رهيب لا ينتهي.
+20 | It tore people up, as if they were palm trees pulled out by their roots. | كانت تقتلع الناس، كأنّهم نخل خُلع من جذوره.
+21 | How terrible were My punishment and My warnings to Aad! | فكيف كان عقابي وتحذيري لعاد!
+22 | We made the Quran easy to remember, with stories like that of Aad. Is there anybody who takes it to heart? | لقد جعلنا القرآن سهلًا للحفظ والفهم، بقصص مثل قصّة عاد. فهل من أحد يأخذ منه درسًا؟
+23 | Thamud called the warnings lies too. | وقال قوم ثمود أيضًا إنّ التحذير كذب.
+24 | They said (about the prophet Salih): "Are we to follow one single man from among us? Then we would be lost and mad!" | وقالوا (عن النبيّ صالح): هل نتّبع رجلًا واحدًا منّا؟ إذن نكون ضالّين ومجانين!
+25 | They said: "Was the reminder given to him, and to none of us? No, he is a liar who wants to be great!" | وقالوا: هل نزل الذكر عليه وحده من بيننا كلّنا؟ لا، بل هو كذّاب يريد أن يصير كبيرًا!
+ex 23-25 | The boy from the third floor, whose bicycle you used to repair, gives the speech on Friday. ✗ "What can he teach me?" ✓ You listen to what he says, and not to how old he is. Thamud only saw "one of us", and so they did not see a prophet. | الولد الذي يسكن في الدور الثالث، وكنت تصلح له درّاجته، يخطب يوم الجمعة. ✗ تقول: وماذا سيعلّمني هذا؟ ✓ تسمع ما يقوله، لا كم عمره. فثمود لم يروا إلّا واحدًا منهم، ولذلك لم يروا نبيًّا.
+26 | Allah said: "Tomorrow they will know who is the liar who wants to be great." | فقال الله: غدًا سيعلمون من هو الكذّاب الذي يريد أن يصير كبيرًا.
+27 | He said to Salih: "We will send them the she-camel as a test. So watch them, and be patient!" | وقال لصالح: سنرسل إليهم الناقة امتحانًا لهم. فراقبهم واصبر!
+28 | He said: "Tell them that the water is shared between them and the camel! Each may drink only on his own day." | وقال: أخبرهم أنّ الماء مقسوم بينهم وبين الناقة! وكلّ واحد يشرب في يومه فقط.
+29 | But they called their friend, and he took hold of the camel and killed her. | لكنّهم نادوا صاحبهم، فأمسك بالناقة وقتلها.
+30 | How terrible were My punishment and My warnings to Thamud! | فكيف كان عقابي وتحذيري لثمود!
+31 | We sent one single cry over them. Then they lay there like the dry, broken twigs of a farmer's fence. | أرسلنا عليهم صيحة واحدة فقط. فصاروا مثل الأغصان اليابسة المكسّرة التي يصنع منها المزارع سورًا.
+32 | We made the Quran easy to remember, with stories like that of Thamud. Is there anybody who takes it to heart? | لقد جعلنا القرآن سهلًا للحفظ والفهم، بقصص مثل قصّة ثمود. فهل من أحد يأخذ منه درسًا؟
+33 | The people of Lut (Lot) called the warnings lies too. | وقال قوم لوط أيضًا إنّ التحذير كذب.
+34 | We sent a storm of stones against them. We saved only the family of Lut, just before dawn. | فأرسلنا عليهم عاصفة من حجارة. ولم ننقذ إلّا أهل لوط، قبل الفجر بقليل.
+35 | That was a gift from Us. This is how We reward everyone who is thankful. | كان ذلك نعمة منّا. وهكذا نكافئ كلّ من يشكر.
+36 | Lut had warned them of Our punishment, but they doubted his warnings. | وكان لوط قد حذّرهم من عقابنا، لكنّهم شكّوا في تحذيره.
+37 | They even wanted to have his guests, to do shameful things with them. So We made them blind. They were told: "Taste My punishment and My warnings!" | بل أرادوا أن يأخذوا ضيوفه ليفعلوا بهم الفاحشة. فأعميناهم. وقيل لهم: ذوقوا عقابي وتحذيري!
+38 | Early in the morning a punishment came over them that did not leave them any more. | وفي الصباح الباكر جاءهم عذاب لم يتركهم بعد ذلك.
+39 | Again they were told: "Taste My punishment and My warnings!" | وقيل لهم مرّة أخرى: ذوقوا عقابي وتحذيري!
+40 | We made the Quran easy to remember, with stories like that of Lut. Is there anybody who takes it to heart? | لقد جعلنا القرآن سهلًا للحفظ والفهم، بقصص مثل قصّة لوط. فهل من أحد يأخذ منه درسًا؟
+41 | The warnings came to Pharaoh's people too. | وجاء التحذير إلى قوم فرعون أيضًا.
+42 | They called all Our signs lies. So We punished them, as only somebody can who is almighty and has power over everything. | فقالوا إنّ آياتنا كلّها كذب. فعاقبناهم كما يعاقب القويّ الذي يقدر على كلّ شيء.
+43 | People of Mecca, are the unbelievers among you better than those people? Or does it stand in the holy books that nothing will happen to you? | يا أهل مكّة، هل الكفّار منكم أفضل من أولئك؟ أم مكتوب في الكتب المقدّسة أنّه لن يحدث لكم شيء؟
+44 | Or do they say: "We are many, and we will win"? | أم يقولون: نحن كثيرون وسننتصر؟
+45 | All of them together will be beaten, and they will run away. | سيُهزمون كلّهم معًا، ويهربون.
+story 45 | This verse came down in Mecca, when the Muslims were few and weak. Years later, on the day of Badr, the Prophet ﷺ prayed in his tent: "O Allah, I ask You for what You promised!" Abu Bakr took his hand: "That is enough, Messenger of Allah!" Then he went out in his armour and recited this verse. And that is how it came. | نزلت هذه الآية في مكّة، حين كان المسلمون قليلين وضعفاء. وبعد سنين، يوم بدر، كان النبيّ ﷺ يدعو في خيمته: اللهمّ إنّي أنشدك عهدك ووعدك! فأخذ أبو بكر بيده وقال: حسبك يا رسول الله. فخرج وعليه درعه وهو يقرأ هذه الآية. وهكذا حدث. | Sahih al-Bukhari 4875 | صحيح البخاري ٤٨٧٥
+46 | But their real time is the last hour. And the last hour is even worse and more bitter. | لكنّ موعدهم الحقيقيّ هو القيامة. والقيامة أسوأ وأمرّ.
+47 | Those who do evil have gone astray and will burn. | المجرمون في ضلال، وسيحترقون.
+48 | One day they will be dragged into the fire on their faces. They will be told: "Taste how hell burns!" | وسيأتي يوم يُجرّون فيه إلى النار على وجوههم. ويقال لهم: ذوقوا كيف تحرق جهنّم!
+49 | We created everything with a fixed measure. | لقد خلقنا كلّ شيء بمقدار محدّد.
+note 49 | The Prophet ﷺ said: "Everything comes with a measure (that Allah has decided), even weakness and cleverness." | قال النبيّ ﷺ: كلّ شيء بقدر، حتى العجز والكيس (أي الذكاء والنشاط). | Sahih Muslim 2656 | صحيح مسلم ٢٦٥٦
+50 | We command only once, and it happens as fast as the blink of an eye. | نأمر مرّة واحدة فقط، فيحدث الأمر بسرعة مثل طرفة العين.
+51 | We have destroyed people who were like you. Is there anybody who takes it to heart? | لقد أهلكنا ناسًا كانوا مثلكم. فهل من أحد يأخذ من ذلك درسًا؟
+52 | Everything that they did stands in the books of the angels. | كلّ شيء فعلوه مكتوب في كتب الملائكة.
+53 | Everything, small or great, is written down. | وكلّ شيء، صغيرًا كان أو كبيرًا، مسجّل فيها.
+54 | Those who fear Allah will be in gardens with rivers. | أمّا من يخافون الله فسيكونون في جنّات وأنهار.
+55 | They will sit in a place of truth, near a King who has power over everything. | سيجلسون في مكان كلّه صدق، قريبًا من ملك يقدر على كلّ شيء.
+ex 54-55 | The landlord asks: "Are there damp patches in the flat?", and the buyer is standing next to him. ✗ You look at the ceiling and say nothing. ✓ "Yes, behind the wardrobe." The flat costs less now. But whoever wants to sit in the place of truth begins to sit there today. | يسألك المشتري وأنت تبيع شقّتك: هل فيها رطوبة؟ ✗ تنظر إلى السقف ولا تقول شيئًا. ✓ تقول: نعم، خلف الدولاب. صار ثمن الشقّة أقلّ. لكن من يريد أن يجلس في مكان الصدق يبدأ الجلوس فيه من اليوم.

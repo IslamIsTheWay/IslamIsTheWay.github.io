@@ -207,13 +207,13 @@ hadith/your-mother-then-your-father.html e399ec69 2026-12-30
 index.html cb4efa49 2026-12-30
 judgement.html 0ff4e6d7 2026-12-30
 judgement/even-your-mother.html b430349a 2026-12-31
-judgement/gates-of-paradise-and-hell.html 303809b9 2026-12-31
+judgement/gates-of-paradise-and-hell.html 65fdd05a 2026-12-31
 judgement/giving-people-back-their-rights.html 638231c5 2026-12-30
 judgement/how-long-is-the-day-of-judgement.html 870b70cc 2026-12-30
 judgement/how-will-the-world-end.html fb12cbbe 2026-12-30
 judgement/questions-in-the-grave.html 726cbd21 2026-12-30
 judgement/seven-in-the-shade-of-allah.html f4c6a5a2 2026-12-30
-judgement/small-signs-of-the-hour.html 7718ef8b 2026-12-30
+judgement/small-signs-of-the-hour.html ff126840 2026-12-31
 judgement/ten-major-signs-of-the-hour.html 09c1ef84 2026-12-30
 judgement/the-beast-of-the-earth.html 21b413c5 2026-12-30
 judgement/the-book-of-deeds.html 47885632 2026-12-30
@@ -359,7 +359,7 @@ prophets/lut.html ca1cc6c0 2026-12-31
 prophets/muhammad.html bdd0bee8 2026-12-31
 prophets/musa.html b750bc79 2026-12-30
 prophets/nuh.html 2447995e 2026-12-31
-prophets/salih.html ff761684 2026-12-30
+prophets/salih.html dbda61f5 2026-12-31
 prophets/samuel.html b537de57 2026-12-30
 prophets/shith.html 674a9f58 2026-12-30
 prophets/shuayb.html 262cf260 2026-12-30
@@ -370,7 +370,7 @@ prophets/yunus.html ff8dbe5c 2026-12-31
 prophets/yusha.html 377d972b 2026-12-30
 prophets/yusuf.html feaa1b6e 2026-12-30
 prophets/zakariya.html fa5343e6 2026-12-30
-quran.html b68baf1a 2026-12-31
+quran.html f4c629bc 2026-12-31
 search.html df9d9d44 2026-12-30
 stories.html 8cf33088 2026-12-30
 stories/abu-dharr-slave.html 278e357d 2026-12-30
