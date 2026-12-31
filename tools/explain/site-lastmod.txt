@@ -216,7 +216,7 @@ judgement/seven-in-the-shade-of-allah.html f4c6a5a2 2026-12-30
 judgement/small-signs-of-the-hour.html ff126840 2026-12-31
 judgement/ten-major-signs-of-the-hour.html 09c1ef84 2026-12-30
 judgement/the-beast-of-the-earth.html 21b413c5 2026-12-30
-judgement/the-book-of-deeds.html 47885632 2026-12-30
+judgement/the-book-of-deeds.html ce43452b 2026-12-31
 judgement/the-bridge-and-the-basin.html 265e4146 2026-12-30
 judgement/the-dajjal.html 7ec67f17 2026-12-30
 judgement/the-fire-from-yemen.html 2ac214ba 2026-12-30
@@ -224,7 +224,7 @@ judgement/the-first-thing-you-are-asked-about.html 7c34eede 2026-12-30
 judgement/the-great-intercession.html 7b5b21ac 2026-12-30
 judgement/the-last-man-to-enter-paradise.html c010b08d 2026-12-30
 judgement/the-return-of-isa.html 85503e4c 2026-12-30
-judgement/the-scales.html c5e72f1d 2026-12-30
+judgement/the-scales.html e22865b5 2026-12-31
 judgement/the-smoke.html 91577d8a 2026-12-31
 judgement/the-standing-and-the-sweat.html 5af79f54 2026-12-30
 judgement/the-sun-rises-from-the-west.html 72333bb4 2026-12-30
@@ -370,7 +370,7 @@ prophets/yunus.html ff8dbe5c 2026-12-31
 prophets/yusha.html 377d972b 2026-12-30
 prophets/yusuf.html feaa1b6e 2026-12-30
 prophets/zakariya.html fa5343e6 2026-12-30
-quran.html 73b27035 2026-12-31
+quran.html f2451fab 2026-12-31
 search.html df9d9d44 2026-12-30
 stories.html 8cf33088 2026-12-30
 stories/abu-dharr-slave.html 278e357d 2026-12-30
