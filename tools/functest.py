@@ -2790,6 +2790,9 @@ def main():
             if (at - 1) % parts != part - 1:
                 continue
             ctx = b.new_context(viewport={"width": 1280, "height": 900}, service_workers="block")
+            # the same minute open_page() gives a page: with two parts side by side a
+            # plain pg.goto() has run past Playwright's own 30 seconds and failed for nothing
+            ctx.set_default_navigation_timeout(60000)
             blocked = BLOCK if not getattr(fn, "needs_network", False) else ("abacus.jasoncameron.dev", "countapi.mileshilliard.com")
             for host in blocked:
                 ctx.route("**" + host + "**", lambda r: r.abort())
